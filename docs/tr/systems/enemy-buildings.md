@@ -52,10 +52,10 @@ Goblin Kalesi ve Ölümsüz Kalesi, tüm haritada en fazla birer kez görünebil
 |------------|-------|
 | HP | 2.500 |
 | Maksimum Muhafız | 3 |
-| Muhafız Takviyesi | Her 150 tikte bir (~30 saniye), azami sayıya kadar |
+| Muhafız Takviyesi | Her 30 saniyede bir, azami sayıya kadar |
 | Altın Hırsızlığı | 5g × (1 + luck ÷ 10) |
 | Saldırı Hasarı | 8 + ATK/4 |
-| Hırsızlık Bekleme Süresi | 45 tik |
+| Hırsızlık Bekleme Süresi | 9 saniye |
 
 ---
 
@@ -90,7 +90,7 @@ Bir harita başladığından fazla kaleyi asla geri almaz; hiç kaleyle başlama
 
 1. Maceraperestler kalenin yakınına ulaşır
 2. Önce **muhafız düşmanlarla** (en fazla 3) savaşırlar
-3. Kalenin yakınındayken **altın çalabilirler**
+3. Kalenin yakınındayken **altın çalabilirler**, ama dövüşün ortasında değil: soygun dövüş bitene kadar bekler
 4. Altın tükendiğinde **surlara saldırabilirler**
 5. Sur HP'si sıfıra düştüğünde kale yıkılır
 

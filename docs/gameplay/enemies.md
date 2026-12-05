@@ -8,44 +8,54 @@ Enemies spawn naturally in wilderness areas across the map, threatening your adv
 
 ## Enemy Types
 
-| Enemy | HP | ATK | DEF | Speed | XP | Gold | Attack Range | Vision | Spawn Terrain | Danger Level |
-|-------|-----|-----|-----|-------|-----|------|-------------|--------|--------------|-------------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Forest | 1 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Mountain | 2 |
-| **Skeleton** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Mountain | 3 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Forest | 4 |
-| **Dragon** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Mountain | 5 |
-| **Dire Wolf** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Forest | 2 |
-| **Orc Brute** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Mountain | 4 |
-| **Goblin Archer** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Mountain | 3 |
-| **Sand Wraith** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Desert | 3 |
-| **Dark Cultist** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Forest | 3 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Mountain | 5 |
-| **Giant Spider** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Forest | 2 |
-| **Giant Rat** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grassland | 1 |
-| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Grassland | 2 |
-| **Harpy** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Grassland | 3 |
-| **Pikeman** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Mountain | 3 |
-| **Shieldbearer** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Mountain | 4 |
-| **Sapper** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Forest | 4 |
-| **Siege Beast** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Mountain | 5 |
-| **Goblin Shaman** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Forest | 2 |
-| **Bandit Saboteur** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Forest | 3 |
-| **Venom Scorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Desert | 3 |
-| **Sand Guardian** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Desert | 4 |
-| **Goblin Supply Courier** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Enemy Necromancer** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Mountain | 4 |
-| **Wraith Hunter** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Mountain | 4 |
-| **Venom Spitter** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Swamp | 4 |
-| **Hex Binder** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Forest | 4 |
-| **Vampire Bat** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Mountain | 3 |
-| **Fission Slime** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Swamp | 3 |
+| Enemy | HP | ATK | DEF | Speed | XP | Gold | Attack Range | Vision | Spawn Terrain | Danger Level | Fear |
+|-------|-----|-----|-----|-------|-----|------|-------------|--------|--------------|-------------|------|
+| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Forest | 1 | 2 |
+| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Mountain | 2 | 3 |
+| **Skeleton** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Mountain | 3 | 6 |
+| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Forest | 4 | 7 |
+| **Dragon** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Mountain | 5 | 18 |
+| **Dire Wolf** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Forest | 2 | 5 |
+| **Orc Brute** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Mountain | 4 | 9 |
+| **Goblin Archer** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Mountain | 3 | 4 |
+| **Sand Wraith** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Desert | 3 | 9 |
+| **Dark Cultist** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Forest | 3 | 8 |
+| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Mountain | 5 | 14 |
+| **Giant Spider** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Forest | 2 | 6 |
+| **Giant Rat** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grassland | 1 | 1 |
+| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Grassland | 2 | 3 |
+| **Harpy** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Grassland | 3 | 6 |
+| **Pikeman** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Mountain | 3 | 5 |
+| **Shieldbearer** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Mountain | 4 | 5 |
+| **Sapper** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Forest | 4 | 4 |
+| **Siege Beast** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Mountain | 5 | 13 |
+| **Goblin Shaman** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Forest | 2 | 4 |
+| **Bandit Saboteur** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Forest | 3 | 4 |
+| **Venom Scorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Desert | 3 | 6 |
+| **Sand Guardian** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Desert | 4 | 10 |
+| **Goblin Supply Courier** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Enemy Necromancer** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Mountain | 4 | 11 |
+| **Wraith Hunter** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Mountain | 4 | 11 |
+| **Venom Spitter** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Swamp | 4 | 7 |
+| **Hex Binder** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Forest | 4 | 9 |
+| **Vampire Bat** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Mountain | 3 | 5 |
+| **Fission Slime** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Swamp | 3 | 6 |
+| **Cave Crawler** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Moss | 2 | 3 |
+| **Spore Shambler** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Moss | 3 | 6 |
+| **Mycelid Shaman** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Moss | 3 | 5 |
+| **Crystal Golem** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Crystal floor | 5 | 9 |
+| **Deep Lurker** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Crystal floor | 5 | 8 |
+| **Shard Wisp** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Crystal floor | 4 | 7 |
+| **Blind Stalker** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalt | 6 | 11 |
+| **Magma Wyrmling** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalt | 7 | 13 |
+| **Abyssal Horror** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalt | 8 | 15 |
+| **Warden of the Depths** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalt | 9 | 20 |
 
 **The host**: four enemies fight as a line and its siege. A Pikeman's blow holds the hero it lands on back for a moment. A Shieldbearer now and then raises a shield over itself and the monsters beside it. A Sapper lays a charge that is marked on the ground before it goes off (it never does if the Sapper falls first) and hits buildings three times as hard. A Siege Beast is slow, hard to bring down, and hits buildings four times as hard.
 
 Dragon, Goblin Archer, Dark Cultist, Venom Spitter, Hex Binder — fire their own ranged projectiles; every other ordinary kind strikes within 3 tiles.
 
-An enemy takes its turn once every 4 ticks. Its speed gives it a step every 3 ÷ speed turns, rounded down (at least 1), and every enemy then walks three tenths faster: that wait is divided by 1.3, the fraction carried over to its next steps, and is never under one turn. So a step comes every turn at speed 1.6 and above, about two steps in 3 turns at 1.1–1.4, about three in 7 at 0.8–1.0, about one in 3 for the Troll and one in 4 or 5 at 0.5–0.6.
+An enemy takes a turn every 0.8 seconds. Its speed gives it a step every 3 ÷ speed turns, rounded down (at least 1), and every enemy then walks three tenths faster: that wait is divided by 1.3, the fraction carried over to its next steps, and is never under one turn. So a step comes every turn at speed 1.6 and above, about two steps in 3 turns at 1.1–1.4, about three in 7 at 0.8–1.0, about one in 3 for the Troll and one in 4 or 5 at 0.5–0.6.
 
 ### Ranks
 
@@ -65,7 +75,7 @@ As your guild grows (adventurers plus Markets), some monsters spawn with a rank 
 
 - Enemies wander near their spawn point
 - They have a vision range and will actively chase adventurers they detect
-- Each tick a quarter of the enemies (in rotating groups) run their roaming logic, so each one updates at most every 4 ticks
+- Each enemy decides afresh where to roam about every 0.8 seconds
 
 ### Target Priority
 
@@ -88,7 +98,7 @@ When an invasion event triggers, enemies head straight for the player's castle a
 | Setting | Value |
 |---------|-------|
 | Spawn interval | 35 seconds of game time, 1 second less per adventurer or Market, at least 5 seconds (halved in Defend campaign levels) |
-| Maximum count | `(adventurers + Markets) × 2` (adjustable in difficulty settings), shrinking as Enemy Strongholds are razed to as little as 25% |
+| Maximum count | Twice the number of adventurers and Markets (adjustable in difficulty settings), shrinking as Enemy Strongholds are razed to as little as 25% |
 | Base minimum | At least 6 enemies |
 
 Enemies spawn based on **terrain type**:
@@ -98,6 +108,9 @@ Enemies spawn based on **terrain type**:
 - **Grassland** — Giant Rat, Bandit, Harpy
 - **Desert** — Sand Wraith, Venom Scorpion, Sand Guardian
 - **Swamp** — Venom Spitter, Fission Slime
+- **Basalt** — Blind Stalker, Magma Wyrmling, Abyssal Horror, Warden of the Depths
+- **Crystal floor** — Crystal Golem, Deep Lurker, Shard Wisp
+- **Moss** — Cave Crawler, Spore Shambler, Mycelid Shaman
 
 :::note[Dragons]
 Dragons and Trolls are the most dangerous enemies (danger level 5). With an attack range of 16, 550 HP, and gouts of flame for projectiles, Dragons are best dealt with using ranged adventurers and arrow towers; the Troll has more HP and attack but must close in.
@@ -128,7 +141,7 @@ Dragons and Trolls are the most dangerous enemies (danger level 5). With an atta
 
 **Tactical reinforcements in raids**: Goblin Fortress → Goblin Shaman; Bandit Camp → Bandit Saboteur; Sand Tomb → Venom Scorpion, Sand Guardian; Undead Castle → Enemy Necromancer, Wraith Hunter.
 
-Campaign raids obey the campaign enemy list; free kingdoms use the full lair troop pool.
+Campaign raids obey the campaign enemy list; Sandbox Mode uses the full lair troop pool.
 
 **Venom Spitter** — Warns for 3s before poisoning a 2-tile zone from up to 8 tiles away: 4 HP/s for 5s, every 18s. Kill the fragile spitter before impact, leave the warning, or provide antidotes and cleansing.
 

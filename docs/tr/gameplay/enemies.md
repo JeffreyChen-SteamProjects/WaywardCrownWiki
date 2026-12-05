@@ -8,44 +8,54 @@ Düşmanlar harita genelindeki vahşi bölgelerde doğal olarak ortaya çıkar v
 
 ## Düşman Türleri
 
-| Düşman | HP | ATK | DEF | Hız | XP | Altın | Saldırı Menzili | Görüş | Doğma Arazisi | Tehlike Seviyesi |
-|--------|-----|-----|-----|-----|-----|-------|-----------------|-------|---------------|-----------------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Orman | 1 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Dağ | 2 |
-| **İskelet** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Dağ | 3 |
-| **Zombi** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Orman | 4 |
-| **Ejderha** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Dağ | 5 |
-| **Dev Kurt** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Orman | 2 |
-| **Ork Kabadayı** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Dağ | 4 |
-| **Goblin Okçu** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Dağ | 3 |
-| **Kum Hortlağı** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Çöl | 3 |
-| **Karanlık Tarikatçı** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Orman | 3 |
-| **Trol** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Dağ | 5 |
-| **Dev Örümcek** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Orman | 2 |
-| **Dev Sıçan** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Çayırlık | 1 |
-| **Haydut** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Çayırlık | 2 |
-| **Harpi** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Çayırlık | 3 |
-| **Mızrakçı** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Dağ | 3 |
-| **Kalkan Taşıyıcı** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Dağ | 4 |
-| **Lağımcı** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Orman | 4 |
-| **Kuşatma Canavarı** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Dağ | 5 |
-| **Goblin şamanı** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Orman | 2 |
-| **Haydut sabotajcı** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Orman | 3 |
-| **Zehirli akrep** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Çöl | 3 |
-| **Kumtaşı muhafızı** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Çöl | 4 |
-| **Goblin ikmal taşıyıcısı** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Düşman nekromans** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Dağ | 4 |
-| **Hayalet avcısı** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Dağ | 4 |
-| **Zehir tükürücü** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Bataklık | 4 |
-| **Lanet bağlayıcı** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Orman | 4 |
-| **Vampir yarasa** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Dağ | 3 |
-| **Bölünen balçık** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Bataklık | 3 |
+| Düşman | HP | ATK | DEF | Hız | XP | Altın | Saldırı Menzili | Görüş | Doğma Arazisi | Tehlike Seviyesi | Korku |
+|--------|-----|-----|-----|-----|-----|-------|-----------------|-------|---------------|-----------------|------|
+| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Orman | 1 | 2 |
+| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Dağ | 2 | 3 |
+| **İskelet** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Dağ | 3 | 6 |
+| **Zombi** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Orman | 4 | 7 |
+| **Ejderha** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Dağ | 5 | 18 |
+| **Dev Kurt** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Orman | 2 | 5 |
+| **Ork Kabadayı** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Dağ | 4 | 9 |
+| **Goblin Okçu** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Dağ | 3 | 4 |
+| **Kum Hortlağı** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Çöl | 3 | 9 |
+| **Karanlık Tarikatçı** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Orman | 3 | 8 |
+| **Trol** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Dağ | 5 | 14 |
+| **Dev Örümcek** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Orman | 2 | 6 |
+| **Dev Sıçan** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Çayırlık | 1 | 1 |
+| **Haydut** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Çayırlık | 2 | 3 |
+| **Harpi** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Çayırlık | 3 | 6 |
+| **Mızrakçı** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Dağ | 3 | 5 |
+| **Kalkan Taşıyıcı** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Dağ | 4 | 5 |
+| **Lağımcı** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Orman | 4 | 4 |
+| **Kuşatma Canavarı** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Dağ | 5 | 13 |
+| **Goblin şamanı** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Orman | 2 | 4 |
+| **Haydut sabotajcı** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Orman | 3 | 4 |
+| **Zehirli akrep** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Çöl | 3 | 6 |
+| **Kumtaşı muhafızı** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Çöl | 4 | 10 |
+| **Goblin ikmal taşıyıcısı** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Düşman nekromans** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Dağ | 4 | 11 |
+| **Hayalet avcısı** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Dağ | 4 | 11 |
+| **Zehir tükürücü** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Bataklık | 4 | 7 |
+| **Lanet bağlayıcı** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Orman | 4 | 9 |
+| **Vampir yarasa** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Dağ | 3 | 5 |
+| **Bölünen balçık** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Bataklık | 3 | 6 |
+| **Mağara sürüngeni** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Yosun | 2 | 3 |
+| **Spor yürüyeni** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Yosun | 3 | 6 |
+| **Miselyum şamanı** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Yosun | 3 | 5 |
+| **Kristal golem** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Kristal zemin | 5 | 9 |
+| **Derin pusucu** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Kristal zemin | 5 | 8 |
+| **Kıymık ışıltısı** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Kristal zemin | 4 | 7 |
+| **Kör avcı** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Bazalt | 6 | 11 |
+| **Magma yavrusu** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Bazalt | 7 | 13 |
+| **Uçurum dehşeti** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Bazalt | 8 | 15 |
+| **Derinliklerin muhafızı** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Bazalt | 9 | 20 |
 
 **Ordu**: dört düşman bir hat ve kuşatma birliği olarak savaşır. Mızrakçı vurduğu kahramanı bir an için yavaşlatır. Kalkan Taşıyıcı ara sıra kendisinin ve yanındaki canavarların üzerine kalkan kaldırır. Lağımcı, patlamadan önce yerde işaretlenen bir patlayıcı yerleştirir (önce kendisi düşerse hiç patlamaz) ve binalara üç kat sert vurur. Kuşatma Canavarı yavaştır, zor devrilir ve binalara dört kat sert vurur.
 
 Ejderha, Goblin Okçu, Karanlık Tarikatçı, Zehir tükürücü, Lanet bağlayıcı — kendilerine özgü menzilli atış yapar; diğer sıradan türler 3 kare içinde yakın dövüşür.
 
-Bir düşmanın sırası her 4 tikte bir gelir. Hızı ona her 3 ÷ hız sırada bir adım verir, aşağı yuvarlanır (en az 1) ve her düşman bunun üstüne onda üç daha hızlı yürür: bu bekleme 1.3'e bölünür, kesir sonraki adımlara aktarılır ve hiçbir zaman bir sıradan kısa olmaz. Böylece 1.6 ve üzeri hızda her sırada bir adım, 1.1–1.4'te 3 sırada yaklaşık iki adım, 0.8–1.0'da 7 sırada yaklaşık üç adım, Trol'de yaklaşık her 3 sırada bir adım ve 0.5–0.6'da her 4–5 sırada bir adım atılır.
+Bir düşmanın sırası her 0,8 saniyede bir gelir. Hızı ona her 3 ÷ hız sırada bir adım verir, aşağı yuvarlanır (en az 1) ve her düşman bunun üstüne onda üç daha hızlı yürür: bu bekleme 1.3'e bölünür, kesir sonraki adımlara aktarılır ve hiçbir zaman bir sıradan kısa olmaz. Böylece 1.6 ve üzeri hızda her sırada bir adım, 1.1–1.4'te 3 sırada yaklaşık iki adım, 0.8–1.0'da 7 sırada yaklaşık üç adım, Trol'de yaklaşık her 3 sırada bir adım ve 0.5–0.6'da her 4–5 sırada bir adım atılır.
 
 ### Rütbeler
 
@@ -65,7 +75,7 @@ Loncanız büyüdükçe (maceraperestler artı Pazarlar), bazı canavarlar statl
 
 - Düşmanlar doğma noktalarının yakınında dolaşır
 - Görüş menzilleri vardır ve fark ettikleri maceraperestleri aktif olarak kovalar
-- Her tick'te düşmanların dörtte biri (dönüşümlü gruplar halinde) dolaşma mantığını çalıştırır; böylece her düşman en fazla 4 tick'te bir güncellenir
+- Her düşman nerede dolaşacağına yaklaşık her 0,8 saniyede bir yeniden karar verir
 
 ### Hedef Önceliği
 
@@ -88,7 +98,7 @@ Bir istila olayı tetiklendiğinde düşmanlar en kısa yoldan doğruca oyuncunu
 | Ayar | Değer |
 |------|-------|
 | Doğma aralığı | 35 saniye oyun süresi; her maceraperest veya Pazar için 1 saniye daha az, en az 5 saniye (Savunma kampanya bölümlerinde yarıya iner) |
-| Maksimum sayı | `(maceraperestler + Pazarlar) × 2` (zorluk ayarlarında düzenlenebilir); Düşman Kaleleri yıkıldıkça en düşük %25'e kadar azalır |
+| Maksimum sayı | Maceraperest ve Pazar sayısının iki katı (zorluk ayarlarında düzenlenebilir); Düşman Kaleleri yıkıldıkça en düşük %25'e kadar azalır |
 | Temel minimum | En az 6 düşman |
 
 Düşmanlar **arazi türüne** göre doğar:
@@ -98,6 +108,9 @@ Düşmanlar **arazi türüne** göre doğar:
 - **Çayırlık** — Dev Sıçan, Haydut, Harpi
 - **Çöl** — Kum Hortlağı, Zehirli akrep, Kumtaşı muhafızı
 - **Bataklık** — Zehir tükürücü, Bölünen balçık
+- **Bazalt** — Kör avcı, Magma yavrusu, Uçurum dehşeti, Derinliklerin muhafızı
+- **Kristal zemin** — Kristal golem, Derin pusucu, Kıymık ışıltısı
+- **Yosun** — Mağara sürüngeni, Spor yürüyeni, Miselyum şamanı
 
 :::note[Ejderhalar]
 Ejderhalar ve Troller en tehlikeli düşmanlardır (tehlike seviyesi 5). 16 saldırı menzili, 550 HP ve alev püskürtüleriyle Ejderhalarla en iyi şekilde uzun menzilli maceraperestler ve ok kuleleri ile mücadele edilir; Trolün HP'si ve saldırısı daha yüksektir ama yakına gelmek zorundadır.
@@ -128,7 +141,7 @@ Ejderhalar ve Troller en tehlikeli düşmanlardır (tehlike seviyesi 5). 16 sald
 
 **Baskınlarda taktik takviyeler**: Goblin Kalesi → Goblin şamanı; Haydut Kampı → Haydut sabotajcı; Kum Mezarı → Zehirli akrep, Kumtaşı muhafızı; Ölümsüz Kalesi → Düşman nekromans, Hayalet avcısı.
 
-Sefer baskınları seferin düşman listesine uyar; özgür krallıklar tüm in birliklerini kullanır.
+Sefer baskınları seferin düşman listesine uyar; Sandbox Modu tüm in birliklerini kullanır.
 
 **Zehir tükürücü** — En çok 8 kareden 2 kare yarıçaplı alanı seçer, 3sn uyarıdan sonra 5sn boyunca 4 can/sn zehir verir; aralık 18sn. Zayıf tükürücüyü isabetten önce öldürün, uyarıdan çıkın veya panzehir ve arınma sağlayın.
 

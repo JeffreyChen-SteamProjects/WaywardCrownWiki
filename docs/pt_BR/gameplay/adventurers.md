@@ -48,7 +48,9 @@ Todas as classes de herói do jogo, escritas a partir dos seus dados: as seis qu
 | **Caravaneiro** | Comércio | Depósito | 55–115 | AGI | 3 | Tiro Preciso, Evasão, Tiro Múltiplo, Olho de Águia, Marca de Rota |
 | **Inquisidor** | Tirania | Tribunal | 65–130 | INT | 3 | Projétil de Fogo, Escudo de Mana, Provocar, Arquimago, Marca do Pavor, Juramento de Ferro |
 | **Executor** | Tirania | Escritório de Tributos | 90–170 | FOR | 3 | Golpe Poderoso, Muro de Escudos, Berserker, Senhor da Guerra, Veredito das Correntes |
-| **Alquimista** | — | Guilda de alquimia | 45–85 | INT | 8 | Agulhas precisas, Avental de campo, Mistura precisa, Mestre destilador, Alquimia de campo |
+| **Alquimista** | — | Guilda de alquimia | 45–85 | INT | 8 | Dardos Precisos, Avental de Campo, Mistura Precisa, Mestre Destilador, Alquimia de Campo |
+| **Anão** | — | Salão anão | 90–150 | FOR | 3 | Nascido da pedra, Barba de ferro, Ritmo do martelo, Coração da montanha, Quebra-terra, Pele de pedra |
+| **Druida** | — | Bosque druida | 55–95 | INT | 8 | Pele de casca, Vigor Selvagem, Tempestade de folhas, Coração da mata, Raízes enredantes, Rejuvenescer, Explosão de espinhos |
 <!-- hero-classes:end -->
 
 ---
@@ -191,26 +193,14 @@ Todas as classes de herói do jogo, escritas a partir dos seus dados: as seis qu
 
 ## Sistema de Estados
 
-Os aventureiros transitam entre os seguintes estados:
-
-```
-IDLE
-  ├─→ MOVING_TO_BOUNTY
-  ├─→ EXPLORING
-  ├─→ PATROLLING
-  ├─→ REPAIRING — Apenas Construtor
-  └─→ FIGHTING
-        └─→ RETURNING
-              └─→ LODGING
-                    └─→ IDLE
-```
+Os detalhes de um herói dizem o que ele está fazendo. De **Ocioso** ele parte **Indo à recompensa**, **Explorando**, **Patrulhando** ou **Reparando** (só o Construtor), ou entra **Em combate**; depois de uma luta ele está **Retornando** para casa, depois **Descansando**, e então **Ocioso** de novo.
 
 ---
 
 ## Sistema de Hospedagem
 
 - Com pouca vida, os aventureiros vão descansar e se curar no lugar mais próximo com vaga: a própria guilda (a que os recrutou ou a para onde se mudaram), uma estalagem ou um acampamento selvagem. O castelo só abriga um herói sem guilda; quem tem a guilda cheia espera lá por uma cama. Entre lugares quase tão próximos, a própria guilda vem primeiro (conta 8 casas mais perto); quem foge para salvar a vida pega o mais próximo
-- Aventureiros hospedados entram no estado **LODGING**: desaparecem do mapa e ficam invulneráveis
+- Aventureiros hospedados entram no estado **Descansando**: desaparecem do mapa e ficam invulneráveis
 - Cada construção pode hospedar até **3** hóspedes
 - Se uma construção for destruída, todos os hóspedes dentro dela são liberados imediatamente
 - Os aventureiros saem da hospedagem automaticamente quando seu HP é totalmente restaurado
@@ -223,7 +213,7 @@ IDLE
 |------|-----------|
 | Nível máximo | 20 |
 | XP base | 40 XP (para alcançar Nv. 2) |
-| Fórmula de XP | `40 × 1.6^(level-1)` |
+| XP para o próximo nível | 40, multiplicado por 1,6 a cada nível além do primeiro (40 no nível 1, 64 no nível 2, cerca de 102 no nível 3) |
 | XP por eliminação | Varia por tipo de inimigo (10 – 160 XP) |
 | XP por golpe | Cada golpe concede 1/5 da XP de eliminação |
 | Abate compartilhado | O ouro e o XP de um abate são divididos sem nada a mais: o herói que deu o último golpe fica com 60% quando outros participam, e o resto vai em partes iguais para até 3 heróis que lutam a até 6 casas ou que, a até 10 casas, cuidaram de outro herói nos últimos 30 segundos |
@@ -241,21 +231,19 @@ Cada aventureiro tem quatro valores de personalidade (0.0 – 1.0) que influenci
 
 | Traço | Efeito |
 |-------|--------|
-| **Ganância (gold)** | Valores mais altos significam que o aventureiro se importa mais com a recompensa |
-| **Segurança (safety)** | Valores mais altos significam que o aventureiro evita perigo |
-| **Glória (glory)** | Valores mais altos significam que o aventureiro prefere missões de combate |
-| **Curiosidade (curiosity)** | Valores mais altos significam que o aventureiro prefere exploração |
+| **Ganância** | Valores mais altos significam que o aventureiro se importa mais com a recompensa |
+| **Segurança** | Valores mais altos significam que o aventureiro evita perigo |
+| **Glória** | Valores mais altos significam que o aventureiro prefere missões de combate |
+| **Curiosidade** | Valores mais altos significam que o aventureiro prefere exploração |
 
 Os detalhes de um herói mostram cada valor em uma palavra: **baixa** abaixo de 0,35, **moderada** até 0,7 e **alta** a partir de 0,7.
 
-**Fórmula de Atração de Recompensa**:
+**Como um herói pesa uma recompensa**:
 
-```
-level_scale = max(1, level × 0.6)
-attraction  = reward / 100 / level_scale × greed + fame × glory - danger × safety
-            + 0.3 × curiosity (Explore only) + renown bonus
-            - distance × 0.02 / level_scale - danger × 2 (when HP < 40%)
-```
+- A recompensa conta pela ganância do herói, um centésimo dela por moeda de ouro, e conta menos quanto maior o nível do herói (a partir do nível 2 o herói a divide por nível × 0,6)
+- A fama da recompensa conta pela glória do herói, e o perigo conta contra ele pela sua cautela
+- Uma recompensa de Exploração ganha um pouco mais de um herói curioso (0,3 × curiosidade), e o renome acrescenta um pouco
+- A distância subtrai, também menos para um nível mais alto, e um herói abaixo de 40% da vida conta o perigo duas vezes mais
 
 - Um marcador de **Aviso** nunca é aceito
 - Uma recompensa abaixo de **nível × 20** de ouro é recusada de imediato
@@ -270,7 +258,7 @@ attraction  = reward / 100 / level_scale × greed + fame × glory - danger × sa
 Um herói sem nada para fazer compara tudo o que está ao seu alcance e escolhe o melhor: uma recompensa, uma tarefa na cidade ou explorar.
 
 - **Tarefas**: comprar equipamento melhor na ferraria, repor poções no mercado, estudar na biblioteca, passar uma noite na estalagem (15 de ouro; uma fonte ou um jardim é grátis) ou voltar para casa quando ferido ou cansado. Cada uma exige a construção, o ouro e uma necessidade real, e o herói caminha até essa construção para fazê-la. Enquanto houver um monstro à vista ou um covil conhecido de pé, um herói sadio não tira a noite de folga: vai atrás do mais próximo que ousa enfrentar (um covil em qualquer nível, inclusive o 1, se o gosto pela glória vencer a cautela) ou explora. Onde um monstro foi visto há pouco, a caça continua por três minutos, até a coroa ver o lugar vazio; o herói que não marcha sobre um covil conhecido caça ao redor dele, fora do próprio alcance do muro.
-- **Compromisso**: um herói termina a viagem que começou. Só uma exploração é abandonada, depois de 150 ticks, por algo claramente melhor. O perigo continua em primeiro lugar: um herói gravemente ferido segue para o local de descanso mais próximo.
+- **Compromisso**: um herói termina a viagem que começou. Só uma exploração é abandonada, depois de 30 segundos, por algo claramente melhor. O perigo continua em primeiro lugar: um herói gravemente ferido segue para o local de descanso mais próximo.
 - **Fortalezas**: em qualquer nível, inclusive o 1, heróis ousados marcham por conta própria contra fortalezas inimigas conhecidas quando têm coragem de enfrentar uma sozinhos; qualquer herói pode roubá-las, o ladrão mais que todos.
 - **Apoio**: um herói cuja classe cuida dos outros (cura, protege, anima ou os cobre) e que não tem trabalho próprio caminha com um grupo: o herói mais próximo em até 30 casas a caminho do trabalho de uma recompensa ou de uma marcha, ou em combate, cujo trabalho ele ousa enfrentar com esse grupo. Ele o segue quando se move e o deixa quando o grupo morre, para ou volta para casa, quando ele mesmo está ferido ou após 2 minutos.
 - **Memória**: um herói guarda algumas coisas que lhe aconteceram, cada uma por alguns minutos. Aquele cuja guilda foi atacada valoriza recompensas de defesa 30% a mais; aquele que outro herói ajudou quando estava gravemente ferido, ou que foi pago por uma recompensa ao lado de outro, valoriza mais uma recompensa que esse herói detém; aquele que voltou para casa gravemente ferido, ou viu um herói assim cair, quer chances melhores a até 12 casas do lugar. O painel do herói mostra o que ele lembra.
@@ -278,7 +266,7 @@ Um herói sem nada para fazer compara tudo o que está ao seu alcance e escolhe 
 - **O que um herói mostra**: um herói se encolhe quando é atingido, ergue a mão quando sua habilidade dispara, comemora quando sobe de nível e desaba onde cai antes que a poeira o leve. Com “reduzir movimento” (Configurações), ele não faz nada disso.
 - **Inclinações de classe**: cada classe tem seus hábitos. Guerreiros lutam até ficarem gravemente feridos e gostam de atacar fortalezas; magos ficam perto da cidade, recuam cedo e gostam de estudar; patrulheiros viajam para longe e preferem recompensas de exploração; ladrões vão atrás da recompensa mais bem paga e roubam fortalezas; guardas e construtores ficam na cidade. A cautela e a curiosidade de cada herói mudam isso um pouco, e o painel dele lista suas inclinações. O alcance de cada herói também é próprio: quanto mais ousado e curioso, mais ele se afasta do castelo, de modo que dois heróis da mesma classe não ficam no mesmo terreno. O herói procura primeiro a terra desconhecida dentro do seu alcance; quando não resta nenhuma, vai um pouco mais longe e atravessa até o outro lado do seu alcance em vez de ficar rodeando a vila.
 - **Revidar**: quando um monstro atacou um herói nos últimos dois segundos, mais ou menos (uma mordida, um golpe, uma flecha ou uma habilidade; um golpe desviado também conta), o herói revida: vai primeiro atrás daquele monstro, antes de qualquer outra coisa (a viagem, um roubo, uma tarefa), onde quer que ele esteja; se o monstro atira de fora da visão do herói, ele caminha até lá, e o enfrenta quando o tem ao alcance. Toda classe faz isso, inclusive o Construtor, que fora isso nunca luta e só enfrenta o monstro que o atacou. O revide dura enquanto aquele monstro estiver vivo e ainda puder ser encontrado: à vista do herói, ou ainda visível no mapa por ter atacado um herói. Ele acaba quando o monstro cai ou some de vista, ou quando o herói perde a coragem e decide fugir; então o herói larga a perseguição e decide de novo. Um herói a caminho de casa ou do descanso não revida. O monstro que atacou um herói aparece no mapa por 10 segundos, onde quer que esteja, para que o atacante seja visto na hora.
-- **Fugir de uma luta**: abaixo da metade do HP, um herói em combate pensa em fugir aos 50%, 40%, 30%, 20% e 10% do HP, uma vez em cada degrau, e quanto mais baixo ele está, mais provável é que fuja. A disposição para fugir vem da cautela da classe e da vontade de segurança do próprio herói; as classes que lutam até a morte (Cavaleiro Sepulcral, Juramentado, Executor, Cavaleiro do Escudo) fogem com um décimo da disposição da mais cautelosa. Chance de já ter fugido quando a luta deixa o herói com 10% do HP: Mago, cerca de 92%; Patrulheiro, 68%; Guerreiro, 55%; Juramentado, 19%. Um herói que leva o troco do monstro que atacou decide do mesmo jeito. Quando não sobra nenhum monstro por perto, o herói abaixo do ponto de retirada da classe vai se curar.
+- **Fugir de uma luta**: abaixo da metade do HP, um herói em combate pensa em fugir aos 50%, 40%, 30%, 20% e 10% do HP, uma vez em cada degrau, e quanto mais baixo ele está, mais provável é que fuja. A cada vez, ele pesa o medo contra a coragem. O medo soma o do monstro mais feroz por perto (cada tipo de monstro tem o seu: rato gigante 1, goblin 3, esqueleto 6, troll 14, dragão 18, e um de elite, mais), a profundidade do ferimento e a disposição da classe para fugir (o ponto de retirada dela, de 15% a 50% do HP, que a vontade de segurança do próprio herói mexe um pouco; as classes que lutam até a morte, Cavaleiro Sepulcral, Juramentado, Executor e Cavaleiro do Escudo, não somam nada). A coragem é o nível dele, o que um traço ousado acrescenta (Corajoso e Fanático 4, Estoico e Escolhido 3, Robusto 2) e a firmeza que o equipamento lhe dá. Quanto mais o medo passa da coragem, mais provável é que fuja. Um herói de nível 1 diante de um monstro de medo 5 já fugiu quando a luta o deixa com 10% do HP em cerca de 83% das vezes como Mago, 64% como Patrulheiro, 55% como Guerreiro e 32% como Juramentado; no nível 20 são 62%, 27%, 12% e quase nunca, e contra um troll no nível 1, 89%, 76%, 69% e 51%. Um herói que leva o troco do monstro que atacou decide do mesmo jeito. Quando não sobra nenhum monstro por perto, o herói abaixo do ponto de retirada da classe vai se curar.
 - **Lendo um herói**: o painel de um herói diz o que ele está fazendo e por quê, para onde vai, do que precisa e como está em relação a cada recompensa aberta: a caminho, ocupado ou o motivo da recusa, com a recompensa que o faria mudar de ideia. O painel de uma recompensa agrupa os heróis por esses motivos, os mais fáceis de convencer primeiro. O painel termina com o histórico do herói, seus últimos oito feitos com a hora de jogo de cada um: o equipamento que comprou e o que estudou, as recompensas que aceitou e o que o decidiu (o pagamento, outros que já estavam nela ou o que ele lembra), quanto recebeu e ao lado de quem, quem veio em seu socorro quando estava gravemente ferido e quando voltou para casa.
 
 ## Aventureiros e facções
@@ -306,13 +294,11 @@ Os detalhes do herói mostram até três companheiros, a origem do vínculo e se
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Combinações de combate
 
-Cada prova independente começa com oito heróis de nível 8. O capital total de 7000 ouro inclui edifícios, melhorias necessárias, pesquisas, uma poção por herói, reagentes ou suprimentos finitos e 200 ouro por herói. O restante fica no tesouro. Heróis decidem seus movimentos e habilidades; guie-os com edifícios e recompensas. Todo inimigo é veterano ou mais forte e marcha sobre o castelo de longe, sem ser visto; uma prova dura até 20 minutos.
-
-Ambas as variantes venceram com sementes 17 e 73. Os tempos descrevem o encontro inicial, não uma campanha inteira. Defensores vivos permanecem após a queda do posto.
+Cada prova independente começa com oito heróis Nv.8 e 7000 de ouro de capital total cobrindo edifícios, melhorias necessárias, pesquisas, uma poção por herói, reagentes ou suprimentos de cerco finitos e 200o por herói (o restante fica no tesouro). Os heróis se movem e conjuram por conta própria; guie-os com edifícios e recompensas. Todo inimigo é veterano ou mais forte e marcha de longe sem ser visto; cada prova dura até 20 minutos.
 
 #### Sustentação com escudos
 
-Escudos e cura precisam de atacantes contra armaduras.
+Escudos e cura ainda precisam de causadores de dano para quebrar armaduras pesadas.
 
 | # | Heróis | Edifícios | Pesquisa | Capital | Tempo (s) | Vivos | Dano/s | Cura / absorção dos escudos |
 |---|---|---|---|---|---|---|---|---|
@@ -321,7 +307,7 @@ Escudos e cura precisam de atacantes contra armaduras.
 
 #### Controle venenoso
 
-Veneno exige reagentes pagos e perde valor contra purificação e alvos dispersos.
+Veneno consome frascos pagos e perde força contra purificação ou inimigos espalhados.
 
 | # | Heróis | Edifícios | Pesquisa | Capital | Tempo (s) | Vivos | Dano/s | Cura / absorção dos escudos |
 |---|---|---|---|---|---|---|---|---|
@@ -330,7 +316,7 @@ Veneno exige reagentes pagos e perde valor contra purificação e alvos disperso
 
 #### Torres a distância
 
-Torres cobrem áreas fixas; caçadores e sapadores ameaçam a retaguarda exposta.
+Torres vigiam terreno fixo; caçadores e sapadores punem uma retaguarda exposta.
 
 | # | Heróis | Edifícios | Pesquisa | Capital | Tempo (s) | Vivos | Dano/s | Cura / absorção dos escudos |
 |---|---|---|---|---|---|---|---|---|
@@ -339,7 +325,7 @@ Torres cobrem áreas fixas; caçadores e sapadores ameaçam a retaguarda exposta
 
 #### Expedição animal
 
-Animais dependem de guardiões vivos; frentes resistentes atrasam sua explosão.
+Companheiros dependem de guardiões vivos; linhas de frente resistentes amortecem sua explosão.
 
 | # | Heróis | Edifícios | Pesquisa | Capital | Tempo (s) | Vivos | Dano/s | Cura / absorção dos escudos |
 |---|---|---|---|---|---|---|---|---|
@@ -348,7 +334,7 @@ Animais dependem de guardiões vivos; frentes resistentes atrasam sua explosão.
 
 #### Avanço corpo a corpo
 
-Avanços corpo a corpo sofrem com zonas de veneno e fogo cruzado.
+Uma investida corpo a corpo rápida fica vulnerável a nuvens de veneno e fogo cruzado.
 
 | # | Heróis | Edifícios | Pesquisa | Capital | Tempo (s) | Vivos | Dano/s | Cura / absorção dos escudos |
 |---|---|---|---|---|---|---|---|---|
@@ -357,7 +343,7 @@ Avanços corpo a corpo sofrem com zonas de veneno e fogo cruzado.
 
 #### Ruptura de cerco
 
-Suprimentos de cerco são finitos. Proteja a rota e destrua o posto antes de novos guardas.
+Suprimentos de cerco são finitos; proteja a linha de suprimentos e arrase o covil antes dos reforços.
 
 | # | Heróis | Edifícios | Pesquisa | Capital | Tempo (s) | Vivos | Dano/s | Cura / absorção dos escudos |
 |---|---|---|---|---|---|---|---|---|

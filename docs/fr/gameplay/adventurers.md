@@ -48,7 +48,9 @@ Toutes les classes de héros du jeu, écrites à partir de ses données : les si
 | **Caravanier** | Commerce | Dépôt caravanier | 55–115 | AGI | 3 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Marque de route |
 | **Inquisiteur** | Tyrannie | Tribunal | 65–130 | INT | 3 | Trait de feu, Bouclier de mana, Provocation, Archimage, Marque d'effroi, Serment de fer |
 | **Exécuteur** | Tyrannie | Bureau des levées | 90–170 | FOR | 3 | Frappe puissante, Mur de boucliers, Berserker, Seigneur de guerre, Verdict des chaînes |
-| **Alchimiste** | — | Guilde des alchimistes | 45–85 | INT | 8 | Aiguilles précises, Tablier de terrain, Mélange précis, Maître distillateur, Alchimie de terrain |
+| **Alchimiste** | — | Guilde des alchimistes | 45–85 | INT | 8 | Fléchettes mesurées, Tablier de terrain, Dosage précis, Maître distillateur, Alchimie de terrain |
+| **Nain** | — | Salle naine | 90–150 | FOR | 3 | Né de la pierre, Barbe de fer, Rythme du marteau, Cœur de la montagne, Brise-terre, Peau de pierre |
+| **Druide** | — | Bosquet druidique | 55–95 | INT | 8 | Peau d'écorce, Vigueur sauvage, Tempête de feuilles, Cœur du bois, Racines enlaçantes, Régénération, Éclat d'épines |
 <!-- hero-classes:end -->
 
 ---
@@ -191,26 +193,14 @@ Toutes les classes de héros du jeu, écrites à partir de ses données : les si
 
 ## Système d'états
 
-Les aventuriers transitent entre les états suivants :
-
-```
-IDLE
-  ├─→ MOVING_TO_BOUNTY
-  ├─→ EXPLORING
-  ├─→ PATROLLING
-  ├─→ REPAIRING — Builder only
-  └─→ FIGHTING
-        └─→ RETURNING
-              └─→ LODGING
-                    └─→ IDLE
-```
+Les détails d'un héros disent ce qu'il fait. Depuis **Inactif**, il part – **En route vers la prime**, **Exploration**, **En patrouille** ou **Réparation** (le Bâtisseur seulement) – ou passe **Au combat** ; après un combat vient le **Retour** chez lui, puis **Au repos**, et il redevient **Inactif**.
 
 ---
 
 ## Système d'hébergement
 
 - Les aventuriers vont se reposer et se soigner quand leurs PV sont bas, au lieu le plus proche qui a de la place : leur propre guilde (celle qui les a recrutés, ou celle où ils ont emménagé), une auberge ou un camp sauvage. Le château n'héberge qu'un héros sans guilde ; celui dont la guilde est pleine y attend un lit. Entre lieux presque aussi proches, leur guilde passe en premier (elle compte 8 cases plus près) ; celui qui fuit pour sa vie prend le plus proche
-- Les aventuriers hébergés entrent dans l'état **LODGING** : ils disparaissent de la carte et deviennent invulnérables
+- Les aventuriers hébergés entrent dans l'état **Au repos** : ils disparaissent de la carte et deviennent invulnérables
 - Chaque bâtiment peut héberger jusqu'à **3** occupants
 - Si un bâtiment est détruit, tous les occupants à l'intérieur sont immédiatement libérés
 - Les aventuriers quittent l'hébergement automatiquement une fois leurs HP entièrement restaurés
@@ -223,7 +213,7 @@ IDLE
 |---------|-------------|
 | Niveau maximum | 20 |
 | XP de base | 40 XP (pour atteindre le Nv. 2) |
-| Formule XP | `40 × 1.6^(level-1)` |
+| XP jusqu'au niveau suivant | 40, multiplié par 1,6 pour chaque niveau après le premier (40 au niveau 1, 64 au niveau 2, environ 102 au niveau 3) |
 | XP d'élimination | Varie selon le type d'ennemi (10 – 160 XP) |
 | XP de combat | Chaque coup accorde 1/5 des XP d'élimination |
 | Victoire partagée | L'or et l'XP d'une victoire sont partagés sans rien ajouter : le héros qui a porté le dernier coup garde 60 % quand d'autres y ont part, et le reste va à parts égales à 3 héros au plus qui combattent à moins de 6 cases ou qui, à moins de 10 cases, ont pris soin d'un autre héros dans les 30 dernières secondes |
@@ -241,21 +231,19 @@ Chaque aventurier possède quatre valeurs de personnalité (0,0 – 1,0) qui inf
 
 | Trait | Effet |
 |-------|--------|
-| **Cupidité (gold)** | Des valeurs élevées signifient que l'aventurier accorde plus d'importance à la récompense |
-| **Sécurité (safety)** | Des valeurs élevées signifient que l'aventurier évite le danger |
-| **Gloire (glory)** | Des valeurs élevées signifient que l'aventurier préfère les missions de combat |
-| **Curiosité (curiosity)** | Des valeurs élevées signifient que l'aventurier préfère l'exploration |
+| **Cupidité** | Des valeurs élevées signifient que l'aventurier accorde plus d'importance à la récompense |
+| **Sécurité** | Des valeurs élevées signifient que l'aventurier évite le danger |
+| **Gloire** | Des valeurs élevées signifient que l'aventurier préfère les missions de combat |
+| **Curiosité** | Des valeurs élevées signifient que l'aventurier préfère l'exploration |
 
 Les détails d'un héros donnent chaque valeur en un mot : **faible** sous 0,35, **modérée** jusqu'à 0,7, **forte** à partir de 0,7.
 
-**Formule d'attraction des primes** :
+**Comment un héros pèse une prime** :
 
-```
-level_scale = max(1, level × 0.6)
-attraction  = reward / 100 / level_scale × greed + fame × glory - danger × safety
-            + 0.3 × curiosity (Explore only) + renown bonus
-            - distance × 0.02 / level_scale - danger × 2 (when HP < 40%)
-```
+- La récompense compte selon la cupidité du héros, un centième par pièce d'or, et compte d'autant moins que son niveau est élevé (dès le niveau 2, le héros la divise par son niveau × 0,6)
+- La renommée de la prime compte selon son goût de la gloire, et son danger contre lui selon sa prudence
+- Une prime d'exploration gagne un peu auprès d'un héros curieux (0,3 × curiosité), et le prestige ajoute un peu
+- La distance retranche, là encore moins pour un niveau élevé, et un héros sous 40 % de ses points de vie compte le danger deux fois de plus
 
 - Un marqueur **Avertissement** n'est jamais pris
 - Une récompense inférieure à **niveau × 20** pièces d'or est refusée d'emblée
@@ -270,7 +258,7 @@ attraction  = reward / 100 / level_scale × greed + fame × glory - danger × sa
 Un héros désœuvré compare tout ce qui s'offre à lui et choisit le mieux : une prime, une course en ville ou l'exploration.
 
 - **Courses** : acheter un meilleur équipement à la forge, refaire le plein de potions au marché, étudier à la bibliothèque, passer une soirée à l'auberge (15 or ; une fontaine ou un jardin est gratuit), ou rentrer s'il est blessé ou fatigué. Chacune exige le bâtiment, l'or et un vrai besoin, et le héros se rend à ce bâtiment pour la faire. Tant qu'un monstre est en vue ou qu'un repaire connu tient debout, un héros valide ne prend pas de soirée libre : il s'attaque au plus proche qu'il ose affronter (un repaire à tout niveau, le niveau 1 compris, si son goût de la gloire l'emporte sur sa prudence), ou explore. Là où un monstre a été vu récemment, on chasse encore trois minutes, jusqu'à ce que la couronne voie l'endroit vide ; un héros qui ne marche pas sur un repaire connu chasse autour, hors de sa propre portée du mur.
-- **Engagement** : un héros termine le trajet qu'il a commencé. Seule une exploration est abandonnée, après 150 ticks, pour quelque chose de nettement mieux. Le danger passe toujours d'abord : un héros gravement blessé rejoint le lieu de repos le plus proche.
+- **Engagement** : un héros termine le trajet qu'il a commencé. Seule une exploration est abandonnée, après 30 secondes, pour quelque chose de nettement mieux. Le danger passe toujours d'abord : un héros gravement blessé rejoint le lieu de repos le plus proche.
 - **Forteresses** : à tout niveau, le niveau 1 compris, les héros audacieux marchent d'eux-mêmes sur les forteresses ennemies connues quand ils osent en affronter une seuls ; tout héros peut les piller, le voleur plus que tout autre.
 - **Soutien** : un héros dont la classe prend soin des autres (soigne, protège, encourage ou les couvre) et qui n'a pas de travail à lui marche avec un groupe : le héros le plus proche dans un rayon de 30 cases en route vers le travail d'une prime ou une marche, ou en plein combat, et dont il ose affronter le travail avec ce groupe. Il le suit quand il se déplace et le quitte quand le groupe meurt, s'arrête ou rentre, quand il est lui-même blessé ou au bout de 2 minutes.
 - **Mémoire** : un héros garde quelques-unes des choses qui lui sont arrivées, chacune quelques minutes. Celui dont la guilde a été attaquée accorde 30 % de valeur en plus aux primes de défense ; celui qu'un autre héros a aidé alors qu'il était gravement blessé, ou qui a été payé pour une prime aux côtés d'un autre, accorde plus de valeur à une prime que tient ce héros ; celui qui est rentré gravement blessé, ou a vu tomber un tel héros, veut de meilleures chances à moins de 12 cases du lieu. Le panneau du héros indique ce dont il se souvient.
@@ -278,7 +266,7 @@ Un héros désœuvré compare tout ce qui s'offre à lui et choisit le mieux : u
 - **Ce que montre un héros** : un héros tressaille quand il est touché, lève une main quand sa compétence se déclenche, jubile quand il gagne un niveau et s'affaisse là où il tombe avant que la poussière ne l'emporte. Avec « réduire les animations » (Paramètres), il ne fait rien de tout cela.
 - **Penchants des classes** : chaque classe a ses habitudes. Les guerriers se battent jusqu'à être gravement blessés et aiment attaquer les forteresses ; les mages restent près de la ville, se replient tôt et aiment étudier ; les rôdeurs voyagent loin et préfèrent les primes d'exploration ; les voleurs visent la prime la mieux payée et pillent les forteresses ; les gardes et les bâtisseurs restent en ville. La prudence et la curiosité propres à chaque héros nuancent cela, et son panneau indique ses penchants. Le rayon d'action est lui aussi propre à chaque héros : plus il est audacieux et curieux, plus il s'éloigne du château, si bien que deux héros d'une même classe ne restent pas sur le même terrain. Un héros va d'abord vers les terres inconnues de son rayon ; quand il n'en reste plus, il pousse un peu plus loin et traverse jusqu'à l'autre bout de son rayon au lieu de tourner autour de la ville.
 - **Riposter** : quand un monstre a attaqué un héros dans les deux dernières secondes environ (une morsure, un coup, une flèche ou une compétence ; un coup esquivé compte aussi), le héros riposte : il s'en prend d'abord à ce monstre-là, avant tout le reste (son trajet, un vol, une course), où qu'il se trouve ; s'il tire depuis hors de sa vue, le héros marche jusqu'à lui, et le combat une fois à portée. Toutes les classes le font, le Bâtisseur compris, qui sinon ne se bat jamais et ne combat que le monstre qui l'a frappé. La riposte dure tant que ce monstre vit et qu'on peut encore le trouver : en vue du héros, ou encore visible sur la carte pour avoir frappé un héros. Elle prend fin quand le monstre tombe ou est perdu de vue, ou quand le héros perd courage et décide de fuir ; le héros abandonne alors la poursuite et décide à nouveau. Un héros qui rentre chez lui ou va se reposer ne riposte pas. Le monstre qui a frappé un héros reste visible sur la carte pendant 10 secondes, où qu'il soit, pour qu'on voie tout de suite l'agresseur.
-- **Fuir un combat** : sous la moitié de ses HP, un héros au combat se demande s'il doit fuir à 50 %, 40 %, 30 %, 20 % et 10 % de ses HP, une fois à chaque palier, et plus il est bas, plus il a de chances de fuir. Sa facilité à fuir dépend de la prudence de sa classe et de son propre goût pour la sécurité ; les classes qui se battent jusqu'à la mort (Chevalier des tombes, Juré de guerre, Exécuteur, Chevalier au bouclier) fuient dix fois moins volontiers que la plus prudente. Chances d'avoir fui quand un combat a ramené le héros à 10 % : environ 92 % pour un Mage, 68 % pour un Rôdeur, 55 % pour un Guerrier et 19 % pour un Juré de guerre. Un héros à qui le monstre qu'il a frappé rend les coups décide de la même façon. Une fois qu'aucun monstre ne rôde plus, un héros sous le seuil de retraite de sa classe va se soigner.
+- **Fuir un combat** : sous la moitié de ses HP, un héros au combat se demande s'il doit fuir à 50 %, 40 %, 30 %, 20 % et 10 % de ses HP, une fois à chaque palier, et plus il est bas, plus il a de chances de fuir. À chaque fois, il met sa peur en balance avec son courage. Sa peur additionne celle du monstre le plus féroce autour de lui (chaque sorte de monstre a sa propre peur : rat géant 1, gobelin 3, squelette 6, troll 14, dragon 18, et davantage pour un monstre d'élite), la profondeur de sa blessure et le penchant de sa classe à fuir (son seuil de retraite, de 15 % à 50 % des HP, que le goût du héros pour la sécurité déplace un peu ; les classes qui se battent jusqu'à la mort, Chevalier des tombes, Juré de guerre, Exécuteur et Chevalier au bouclier, n'ajoutent rien). Son courage, c'est son niveau, ce qu'ajoute un trait audacieux (Brave et Fanatique 4, Stoïque et Élu 3, Robuste 2) et l'aplomb que lui donne ce qu'il porte. Plus sa peur dépasse son courage, plus il a de chances de fuir. Un héros de niveau 1 face à un monstre de peur 5 a déjà fui, quand un combat l'a ramené à 10 %, environ 83 % du temps s'il est Mage, 64 % s'il est Rôdeur, 55 % s'il est Guerrier et 32 % s'il est Juré de guerre ; au niveau 20, c'est 62 %, 27 %, 12 % et presque jamais, et face à un troll au niveau 1, 89 %, 76 %, 69 % et 51 %. Un héros à qui le monstre qu'il a frappé rend les coups décide de la même façon. Une fois qu'aucun monstre ne rôde plus, un héros sous le seuil de retraite de sa classe va se soigner.
 - **Lire un héros** : le panneau d'un héros indique ce qu'il fait et pourquoi, où il va, ce dont il a besoin et sa position sur chaque prime ouverte : en route, occupé, ou la raison de son refus avec la prime qui le ferait changer d'avis. Le panneau d'une prime classe les héros selon ces raisons, les plus faciles à convaincre en premier. Le panneau se termine par le parcours du héros, ses huit derniers faits avec l'heure de jeu de chacun : l'équipement acheté et ce qu'il a étudié, les primes qu'il a prises et ce qui l'a décidé (la paie, d'autres déjà dessus ou ses souvenirs), ce qu'il a touché et aux côtés de qui, qui est venu à son aide quand il était gravement blessé, et quand il est rentré.
 
 ## Aventuriers et factions
@@ -306,13 +294,11 @@ Les détails du héros montrent jusqu’à trois compagnons, l’origine du lien
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Associations de combat
 
-Chaque épreuve indépendante commence avec huit héros de niveau 8. Le capital total de 7000 or comprend bâtiments, améliorations nécessaires, recherches, une potion par héros, réactifs ou ravitaillement limités et 200 or par héros. Le reste demeure au trésor. Les héros décident de leurs déplacements et compétences ; guidez-les par les bâtiments et primes. Chaque ennemi est vétéran ou plus fort et marche sur le château depuis le lointain, sans être vu ; une épreuve dure jusqu'à 20 minutes.
-
-Les deux variantes ont gagné avec les graines 17 et 73. Les temps concernent la rencontre initiale, pas toute une campagne. Les gardes vivants restent après la chute du camp.
+Chaque épreuve indépendante débute avec huit héros niv. 8 et 7000 or de capital total couvrant bâtiments, améliorations requises, recherches, une potion par héros, réactifs ou ravitaillements de siège limités et 200 or par héros (le reste demeure au trésor). Les héros se déplacent et lancent leurs compétences d'eux-mêmes ; guidez-les par vos bâtiments et primes. Chaque ennemi est de rang vétéran ou supérieur et marche depuis le lointain hors de vue ; chaque épreuve dure jusqu'à 20 minutes.
 
 #### Endurance des boucliers
 
-Boucliers et soins demandent des attaquants contre les armures.
+Boucliers et soins ont toujours besoin d'attaquants pour fendre les armures lourdes.
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
@@ -321,7 +307,7 @@ Boucliers et soins demandent des attaquants contre les armures.
 
 #### Contrôle par poison
 
-Le poison exige des réactifs payés ; purification et dispersion le réduisent.
+Le poison consomme des fioles payées et perd de son mordant face à la purification ou aux ennemis dispersés.
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
@@ -330,7 +316,7 @@ Le poison exige des réactifs payés ; purification et dispersion le réduisent.
 
 #### Tours à distance
 
-Les tours couvrent un lieu fixe ; chasseurs et sapeurs menacent un arrière exposé.
+Les tours tiennent un terrain fixe ; chasseurs et sapeurs punissent des arrières exposés.
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
@@ -339,7 +325,7 @@ Les tours couvrent un lieu fixe ; chasseurs et sapeurs menacent un arrière expo
 
 #### Expédition animale
 
-Les compagnons dépendent de gardiens vivants ; les fronts robustes ralentissent leur frappe.
+Les compagnons dépendent de gardiens vivants ; une première ligne solide émousse leur assaut.
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
@@ -348,7 +334,7 @@ Les compagnons dépendent de gardiens vivants ; les fronts robustes ralentissent
 
 #### Assaut au contact
 
-L’assaut au contact craint les zones de poison et les tirs croisés.
+Une poussée rapide en mêlée craint les nuages de poison et les tirs croisés.
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
@@ -357,7 +343,7 @@ L’assaut au contact craint les zones de poison et les tirs croisés.
 
 #### Percée de siège
 
-Le ravitaillement de siège est limité. Protégez sa route et rasez le camp avant le remplacement des gardes.
+Le ravitaillement de siège est compté ; gardez la ligne d'approvisionnement et rasez le repaire avant l'arrivée des renforts.
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|

@@ -7,7 +7,7 @@ Ogni modello parte da **Creatore e workshop su Steam** (menu principale, gestion
 ## I passi comuni
 
 1. **Nuovo progetto**: scegli un modello, un nome e una cartella. La finestra mostra dove andrà il progetto prima di scrivere qualcosa.
-2. **Modifica progetto**: un plugin si apre nell'editor dei plugin; una mappa o una campagna si apre con **Apri l'editor di terreno / campagna**, in un processo a sé che carica solo ciò che il progetto richiede. Salva prima del passo successivo: controlli, prove e pubblicazione usano i file salvati.
+2. **Modifica progetto**: un plugin si apre nell'editor dei plugin; una mappa o una campagna si apre con **Apri Editor Mappe / Campagne**, in una finestra a sé che carica solo ciò che il progetto richiede. Salva prima del passo successivo: controlli, prove e pubblicazione usano i file salvati.
 3. **Convalida contenuto**: ogni problema dice dove si trova; un doppio clic apre l'editor in quel punto.
 4. **Prova di gioco**: una partita separata con solo questo progetto e ciò che richiede. Il suo rapporto elenca cosa si è caricato e, mentre è in corso, il tempo di tick, la memoria e l'atlante degli sprite, valutati da ok a troppo pesante.
 5. **Esporta…**: uno ZIP o una cartella con lo stesso ID di progetto, da conservare o condividere.
@@ -36,7 +36,7 @@ Il modello contiene una classe di eroe, un nemico, un edificio che recluta la cl
 1. Modifica nella scheda **Oggetti**. La barra sceglie un tipo; ogni definizione è elencata con il nome e l'immagine che le darebbe il gioco, e quella selezionata è mostrata in anteprima (chi cammina, cammina). **Nuovo…** ne aggiunge una in base a ciò su cui si fonda e al nome; immagine e suono si scelgono o si importano nelle sue righe; il modulo delle proprietà mostra in grigio i valori presi dalla definizione di base e segnala subito un valore fuori dai limiti del gioco. **Avanzate** mostra la riga che aggiunge per ID e il JSON della definizione. Il nome si dà in ogni lingua del plugin, nelle righe sottostanti (**Aggiungi lingua** ne dà un'altra al plugin); una via del castello ha tabelle per i suoi effetti e le sue specializzazioni, e righe per gli altri testi.
 2. Risorse: la scheda **Risorse** accetta i file immagine trascinati e confronta ciascuno con i limiti di dimensione e memoria. L'aspetto di casella del modello usa `preview.png` come immagine d'esempio; sostituiscila lì.
 3. Sostituzioni: **Copia dal gioco…** aggiunge una copia completa di un personaggio del gioco con il tuo ID, che sostituisce l'originale dove è usato. Una definizione con un ID integrato (per esempio `SLIME` con base `SLIME`) cambia lo slime del gioco finché il plugin è attivo; **Profili di contenuto** mostra quale sostituzione prevale.
-4. Versioni: **Versione del progetto** è la versione del progetto; **Versioni di gioco supportate** è l'intervallo di versioni del gioco che accetta (`*` per tutte; una build di sviluppo accetta solo `*`).
+4. Versioni: **Versione del progetto** è la versione del progetto; **Versioni di gioco supportate** è l'intervallo di versioni del gioco che accetta (`*` per tutte).
 
 ## Tutorial dei boss (plugin + campagna con due livelli)
 
@@ -46,7 +46,7 @@ Il modello è una cartella con un plugin e una campagna di due livelli che lo ri
 2. Pubblica prima il plugin, poi la campagna: la finestra di pubblicazione suggerisce l'elemento del Workshop del plugin come elemento richiesto.
 3. Alza la **Versione del progetto** del plugin a ogni modifica; tieni l'intervallo della campagna abbastanza ampio da accettarla.
 
-## Missione di regno (un livello: briefing, taglie, ondate, un boss)
+## Missione di regno (livello singolo: briefing, taglie, ondate, boss)
 
 Il modello è un livello del regno con un briefing, una città, una tana, le bandiere Esplora, Uccidi e Difendi della corona, due ondate annunciate, un boss con nome e un ritrovamento facoltativo. Smontalo livello per livello nel pannello della campagna, poi segui i passi comuni.
 
@@ -64,19 +64,17 @@ Un modello non contiene nessun vero ID di elemento del Workshop, nessun account 
 
 ## Dati facoltativi delle rovine
 
-Mappe e livelli della campagna accettano al massimo due voci `relics` con la capacità `relics`. Ogni voce ha un `id` univoco, un tipo `ancient_beacon`, `sealed_tomb` o `lost_station` e un `target` corrispondente all’`objective_id` di un edificio esistente. Le opzioni fisse consentono al massimo due decisioni; script arbitrari e rami ciclici vengono rifiutati. La scoperta da sola non addebita costi né avvia una scadenza. I salvataggi conservano scelte accettate, costi, rimborsi e ricompense uniche.
-
-Il luogo del prototipo richiede `type: BEACON`.
+Una mappa o un livello della campagna può avere al massimo due siti di reliquia, creati nell'editor delle reliquie (**Rami delle reliquie**): ognuno è un faro antico, una tomba sigillata o una stazione perduta, posto su un edificio già piazzato sulla mappa. Un sito offre al massimo due decisioni tra le sue opzioni fisse; tutto il resto viene rifiutato. La scoperta da sola non addebita costi né avvia una scadenza. I salvataggi conservano scelte accettate, costi, rimborsi e ricompense uniche.
 
 ## Logistica goblin facoltativa
 
-Mappe e livelli possono dichiarare la capacità `lair_expansion` e una lista omonima di massimo quattro piani. Ogni piano richiede `id` e `target`, che indica una tenda goblin esistente tramite il suo `objective_id` univoco. Il trasportatore deve arrivare e un lavoratore vivo costruire sul posto. Convogli, scorte, difensori e incursioni condividono un budget finito: massimo quattro cicli e 64 nuove unità per origine. Perdere l’avamposto ritarda e indebolisce le incursioni non partite; distruggere la base ferma la produzione ma lascia superstiti e avamposti facoltativi. Gli avamposti non aggiungono basi obbligatorie alla vittoria. Senza piani resta il calendario precedente. I trasportatori portano casse riconoscibili, con animazioni e suoni propri, e compaiono solo nei convogli assegnati. Dopo la ricognizione puoi mettere una taglia sul trasportatore in movimento. Ucciderlo annulla quel carico e ritarda la produzione; le scorte superstiti restano in battaglia. Carico e taglia si liquidano una sola volta; annullare segue le normali regole di rimborso. Gli avamposti mostrano impalcature, tettoie di rifornimento complete e macerie proprie. Un lavoratore vivo costruisce il sito attaccabile; prima del completamento non genera difensori. Distruggerlo ritarda gli attacchi non partiti e riporta il raduno alla base. Distruggere la base ferma la produzione ma conserva superstiti e avamposti isolati. Ogni origine mantiene al massimo una rovina decorativa, senza difensori né obiettivi di vittoria aggiunti.
+Una mappa o un livello della campagna può attivare l'espansione delle tane goblin per al massimo quattro delle sue tende goblin. Il trasportatore deve arrivare e un lavoratore vivo costruire sul posto. Convogli, scorte, difensori e incursioni condividono un budget finito: massimo quattro cicli e 64 nuove unità per origine. Perdere l’avamposto ritarda e indebolisce le incursioni non partite; distruggere la base ferma la produzione ma lascia superstiti e avamposti facoltativi. Gli avamposti non aggiungono basi obbligatorie alla vittoria. Una tenda lasciata fuori mantiene le sue incursioni abituali. I trasportatori portano casse riconoscibili, con animazioni e suoni propri, e compaiono solo nei convogli assegnati. Dopo la ricognizione puoi mettere una taglia sul trasportatore in movimento. Ucciderlo annulla quel carico e ritarda la produzione; le scorte superstiti restano in battaglia. Carico e taglia si liquidano una sola volta; annullare segue le normali regole di rimborso. Gli avamposti mostrano impalcature, tettoie di rifornimento complete e macerie proprie. Un lavoratore vivo costruisce il sito attaccabile; prima del completamento non genera difensori. Distruggerlo ritarda gli attacchi non partiti e riporta il raduno alla base. Distruggere la base ferma la produzione ma conserva superstiti e avamposti isolati. Ogni origine mantiene al massimo una rovina decorativa, senza difensori né obiettivi di vittoria aggiunti.
 
 Il modulo Espansione delle tane è condiviso da mappe e campagne: fino a quattro tende goblin, tempi di protezione, preparazione, consegna, costruzione, raduno e attesa, cicli, budget condiviso, scorte e otto rettangoli vietati per origine. Tempi in secondi di gioco, a passi di 0,2. Applicare aggiorna la bozza; annullare conserva i valori. Svuotare le origini della mappa disattiva l’espansione. La disattivazione esplicita del livello prevale sulla mappa; altrimenti una lista vuota ne eredita le impostazioni. Origini duplicate o mancanti e zone fuori mappa sono respinte prima del salvataggio.
 
 Il limite condiviso degli avamposti va da uno a quattro per mappa. Un convoglio per un nuovo sito prenota il posto prima di partire; al limite, le altre origini attendono senza emettere unità o accumulare incursioni. Un avamposto orfano vivo mantiene il posto fino alla distruzione.
 
-Per abilità annunciate di mostri e BOSS, cast_range opzionale (1–32 caselle) sceglie il bersaglio; radius resta l’area d’impatto. La morte del lanciatore annulla l’avviso.
+Per abilità annunciate di mostri e boss, una gittata di lancio opzionale (1–32 caselle) sceglie il bersaglio; il raggio resta l’area d’impatto. La morte del lanciatore annulla l’avviso.
 
 Il livello dei rifornimenti nemici mostra solo punti e siti osservati. Produzione, salute, tesoro e difensori della base, fase/progresso del posto e posizioni del convoglio hanno tempi separati. Fuori vista resta l’ultimo valore; costruzione o demolizione nascosta non cambia l’immagine nota. Un’altra ricognizione aggiorna i dati. La rotta conserva al massimo sedici punti osservati. Avvisi unici dopo il caricamento; briefing sulle quattro strategie contro il budget finito.
 

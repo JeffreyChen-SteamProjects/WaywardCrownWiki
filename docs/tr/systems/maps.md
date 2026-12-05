@@ -2,7 +2,7 @@
 title: "Haritalar ve Arazi"
 ---
 
-Oyun haritası izometrik 2:1 projeksiyonla oluşturulur ve birden fazla arazi türünü destekler.
+Harita yukarıdan eğik bir açıyla, baklava biçimli karolar hâlinde görünür ve birçok arazi türü içerir.
 
 ---
 
@@ -12,28 +12,27 @@ Oyun haritası izometrik 2:1 projeksiyonla oluşturulur ve birden fazla arazi t�
 |---------|-------|
 | Varsayılan boyut | 1000 x 1000 karo |
 | Ayarlanabilir aralık | 250 ~ 1000 karo |
-| Karo boyutu | 256 piksel |
-| Projeksiyon | İzometrik 2:1 (elmas) |
 
 ---
 
 ## Arazi Türleri
 
-| Arazi | Geçilebilir | Hareket Maliyeti | Temel Yükseklik | Düşman Oluşumu |
+| Arazi | Geçilebilir | Hareket Maliyeti | Konumu | Düşman Oluşumu |
 |-------|-------------|------------------|-----------------|----------------|
-| **Çayırlık** | Evet | 1 | 0 | Dev Sıçan, Haydut, Harpi |
-| **Orman** | Evet | 2 | 0,5 | Slime, Zombi, Dev Kurt, Dev Örümcek, Karanlık Tarikatçı |
-| **Dağ** | Evet | 3 | 5,0 | Goblin, İskelet, Ejderha, Ork Kabadayı, Goblin Okçu, Trol |
-| **Su** | Hayır | -- | -1,0 | -- |
-| **Kasaba** | Evet | 1 | 0 | -- |
-| **Yol** | Evet | 1 | 0 | -- |
-| **Bataklık** | Evet | 3 | -0,3 | -- |
-| **Çöl** | Evet | 2 | 0,2 | Kum Hortlağı |
-| **Çamur** | Evet | 2 | -0,1 | -- |
-| **Kar** | Evet | 1 | 0,2 | Dev Sıçan, Haydut, Harpi |
-| **Tepeler** | Evet | 1 | 1,6 | Dev Sıçan, Haydut, Harpi |
-| **Çorak arazi** | Evet | 2 | 0,3 | Kum Hortlağı |
-| **Çiçekli çayır** | Evet | 1 | 0 | Dev Sıçan, Haydut, Harpi |
+| **Çayırlık** | Evet | 1 | Düz | Dev Sıçan, Haydut, Harpi |
+| **Orman** | Evet | 2 | Biraz yüksek | Slime, Zombi, Dev Kurt, Dev Örümcek, Karanlık Tarikatçı |
+| **Dağ** | Evet | 3 | Yüksek | Goblin, İskelet, Ejderha, Ork Kabadayı, Goblin Okçu, Trol |
+| **Su** | Hayır | -- | Alçak | -- |
+| **Kasaba** | Evet | 1 | Düz | -- |
+| **Yol** | Evet | 1 | Düz | -- |
+| **Bataklık** | Evet | 3 | Biraz çukur | -- |
+| **Çöl** | Evet | 2 | Biraz yüksek | Kum Hortlağı |
+| **Çamur** | Evet | 2 | Biraz çukur | -- |
+| **Kar** | Evet | 1 | Biraz yüksek | Dev Sıçan, Haydut, Harpi |
+| **Tepeler** | Evet | 1 | Yüksekçe | Dev Sıçan, Haydut, Harpi |
+| **Çorak arazi** | Evet | 2 | Biraz yüksek | Kum Hortlağı |
+| **Çiçekli çayır** | Evet | 1 | Düz | Dev Sıçan, Haydut, Harpi |
+| **Bozkır** | Evet | 1 | Düz | Dev Sıçan, Haydut, Harpi |
 
 :::tip[Hareket Maliyeti]
 Düşük sayılar daha hızlı hareket anlamına gelir. Yol ve Kasaba en düşük hareket maliyetine (1) sahipken, Dağ ve Bataklık en yüksek maliyete (3) sahiptir. Yolları iyi kullanmak maceraperest seyahat verimliliğini büyük ölçüde artırabilir.
@@ -45,11 +44,11 @@ Düşük sayılar daha hızlı hareket anlamına gelir. Yol ve Kasaba en düşü
 
 Harita üç görünürlük katmanına sahiptir:
 
-| Durum | Parlaklık | Açıklama |
+| Durum | Görünüş | Açıklama |
 |-------|-----------|----------|
-| **Keşfedilmemiş** | 0 (tamamen karanlık) | Hiçbir maceraperest veya bina tarafından görülmemiş |
-| **Keşfedilmiş** | 115 (koyu gri) | Daha önce görülmüş ama şu anda görüş alanında değil |
-| **Görünür** | 255 (tamamen aydınlık) | Şu anda bir maceraperestin veya binanın görüş alanında |
+| **Keşfedilmemiş** | Tamamen karanlık | Hiçbir maceraperest veya bina tarafından görülmemiş |
+| **Keşfedilmiş** | Loş | Daha önce görülmüş ama şu anda görüş alanında değil |
+| **Görünür** | Tamamen aydınlık | Şu anda bir maceraperestin veya binanın görüş alanında |
 
 **Ne, nerede çizilir.** Sizin olan her zaman çizilir: binalar, kahramanlar, köylüler, vergi tahsildarları, kervanlar ve ödül bayrakları, kimsenin görmediği yerde de. Bir in ya da antik kalıntı, herhangi bir parçası görüldüğü anda çizilir ve çizili kalır. O andan sonra kahramanlar da ini bilir ve kendiliklerinden üzerine gidebilir. Canavarlar yalnızca bir kahraman onları görürken çizilir. Bir boyutsal yarığın portalları, zeminleri görüldüğü anda mor ışık halkaları olarak çizilir.
 
@@ -73,13 +72,13 @@ Büyücüler ve Kolcular tam olarak saldırı menzilleri kadar uzağı görür (
 
 ## Harita Oluşturma
 
-Sandbox modu haritaları **Değer Gürültüsü** (Value Noise) algoritması kullanılarak rastgele oluşturulur:
+Sandbox haritaları her seferinde rastgele yapılır:
 
-1. Arazi gürültüsü oluştur -> arazi türlerini belirle
-2. Yükseklik gürültüsü oluştur -> yükseklik farklılıklarını belirle
-3. Kaleyi yerleştir -> haritanın orta yarısında rastgele bir noktada bir Kasaba alanı oluştur
-4. Hazine sandıklarını dağıt -> vahşi doğaya max(10, 250 × W × H ÷ 1000²) sandık dağıt
-5. Düşman kalelerini oluştur -> Kaleden uzağa yerleştir
+1. Arazi yerleştirilir
+2. Toprağa yükseklikleri verilir: dağlar eteklerinden sıranın ortasına doğru yükselir, tepeler çevreledikleri dağlara doğru tırmanır ve yamaçlar yumuşatılır; böylece yüksek yerler basamak gibi değil yamaç gibi görünür. Haritası kendi yüksekliklerini getirmeyen bir bölüm (eğitim, demo krallığı, seferler) bunları araziden aynı şekilde alır. Bir yamaçta ya da dağda kurulan bina, alanının ortalama yüksekliğine düzlenmiş zeminde durur.
+3. Kale ve Kasaba alanı, haritanın orta yarısında rastgele bir noktaya yerleştirilir
+4. Hazine sandıkları vahşi doğaya dağıtılır: 1000 × 1000 karoluk bir haritada 250, daha küçük bir haritada alanıyla orantılı olarak daha az, ama asla 10'dan az
+5. Düşman kaleleri Kaleden uzağa yerleştirilir
 
 ---
 
@@ -87,7 +86,7 @@ Sandbox modu haritaları **Değer Gürültüsü** (Value Noise) algoritması kul
 
 | Özellik | Değer |
 |---------|-------|
-| Başlangıç sayısı | max(10, 250 × W × H ÷ 1000²) |
+| Başlangıç sayısı | 1000 × 1000 haritada 250, daha küçük haritada orantılı olarak daha az, en az 10 |
 | Altın aralığı | 20 ~ 55 altın |
 | Konum | Kasaba dışındaki geçilebilir alanlar |
 

@@ -8,7 +8,7 @@ Tryb kampanii oferuje wielopoziomowe scenariusze, każdy z określonymi warunkam
 
 ## Wbudowane kampanie
 
-Gra zawiera wbudowaną **Kampanię samouczka** (5 poziomów), która prowadzi nowych graczy przez różne mechaniki gry. Ma własny przycisk, pierwszy w menu głównym.
+Gra zawiera wbudowaną **Kampanię samouczka** (6 poziomów), która prowadzi nowych graczy przez różne mechaniki gry. Ma własny przycisk, pierwszy w menu głównym. Każdy poziom z celami pokazuje je w ramce „Cele” w prawym górnym rogu mapy: zwycięstwo wraz z postępem i pozostałe cele, każdy odhaczany, gdy tylko zostanie spełniony. To, o co prosi rozdział samouczka, trafia do ramki, dopóki tego nie zrobisz; przycisk, który trzeba nacisnąć, świeci się, a strzałka na mapie pokazuje, dokąd iść (przy krawędzi mapy, gdy miejsce jest poza ekranem). Każda strona paneli bocznych jest objaśniana tam, gdzie po raz pierwszy się przydaje: rozdział prosi, by ją otworzyć, a gdy jej panel jest zwinięty, ramka wskazuje jej ikonę na pasku.
 
 ---
 
@@ -55,25 +55,17 @@ Wybierz pieczęć, by po prawej przeczytać jej poziom: fabułę i cele, przybli
 
 ### Tworzenie mapy
 
-Plik `map_route.json` kampanii kładzie jej poziomy na mapie. Tworzy się go w zakładce **Mapa** edytora kampanii: każdy węzeł to poziom we współrzędnych `x`, `y` (od 0 do 1 od lewego górnego rogu), z węzłami, na które czeka (`after`), i liczbą tych, które trzeba wygrać (`need`, wszystkie, gdy pominięte); `minutes` to szacunek z odprawy, a `reward` jednorazowa nagroda (`trade_subsidy`, `build_discount` lub `escort_supply`, z `amount`). `links` to linie atramentu, `end` ostatni węzeł, a `art` obraz: `demo_frontier` albo plik PNG lub JPG w folderze kampanii (najwyżej 8192 piksele na bok i 16 milionów łącznie; inaczej gładki pergamin). **Sprawdź trasę** rysuje podgląd. Jedyny węzeł bez `after` to start; mapę musi dać się przejść do końca w jakiejś kolejności, a Warsztat wymaga, by każdy węzeł był poziomem tej samej kampanii albo kampanii dołączonej do gry.
+Własna kampania może rozmieścić swoje poziomy na takiej mapie: tworzy się ją w zakładce **Mapa** edytora kampanii. Każde miejsce na mapie to jeden poziom, ustawiony tam, gdzie leży na arkuszu, z miejscami, na które czeka, i liczbą tych, które trzeba wygrać (wszystkie, chyba że poprosisz o mniej). Podaj minuty, które szacuje odprawa, i, jeśli chcesz, jednorazową nagrodę na następny poziom (dotację handlową, zniżkę na budowę albo zaopatrzenie eskorty, każda z kwotą). Narysuj linie atramentu między miejscami, oznacz ostatnie i wybierz arkusz: rubieże z dema albo obraz PNG lub JPG przechowywany w kampanii (najwyżej 8192 piksele na bok i 16 milionów łącznie; inaczej gładki pergamin). **Sprawdź trasę** rysuje podgląd. Jedyne miejsce, które na nic nie czeka, to start; mapę musi dać się przejść do końca w jakiejś kolejności, a Warsztat wymaga, by każde miejsce było poziomem tej samej kampanii albo kampanii dołączonej do gry.
 
 ### Mapa poziomów kampanii
 
-Każdą kampanię wybiera się na pergaminie. Jej `level_map.json` rozmieszcza poziomy; tworzy się go w zakładce **Mapa poziomów** edytora kampanii. `places` daje każdemu poziomowi, według jego stałego `id`, współrzędne `x`, `y` (od 0 do 1 od lewego górnego rogu); `links` to linie atramentu między dwoma poziomami; `art` to obraz (jeden z gry albo PNG lub JPG w folderze kampanii, z tymi samymi limitami co mapa wyprawy). Bez pliku, albo gdy pomija jakiś poziom, poziomy stoją wzdłuż drogi na gładkim pergaminie, połączone według `requires` albo po kolei w kampanii granej w kolejności. O tym, czy poziom jest otwarty, nadal decydują jego `requires`. Trasa wyprawy (`expedition.json`) rozmieszcza mapy tak samo: `art` oraz `x` i `y` każdego węzła; trasa bez nich jest układana według kroków.
+Każdą kampanię wybiera się na pergaminie. Jej poziomy rozmieszcza się w zakładce **Mapa poziomów** edytora kampanii: zaznacz *Rozmieść poziomy na własnej mapie (w przeciwnym razie ustawią się wzdłuż pergaminowego szlaku)*, postaw każdy poziom tam, gdzie leży na arkuszu, narysuj linie atramentu między dwoma poziomami i wybierz arkusz (jeden z gry albo obraz PNG lub JPG przechowywany w kampanii, z tymi samymi limitami co mapa wyprawy). Bez mapy poziomów, albo dla poziomu, który ona pomija, poziomy stoją wzdłuż drogi na gładkim pergaminie, połączone według poziomów, na które każdy czeka, albo po kolei w kampanii granej w kolejności. O tym, czy poziom jest otwarty, nadal decydują poziomy, na które czeka. Trasa wyprawy rozmieszcza mapy tak samo, z arkuszem i miejscem dla każdego kroku; trasa bez nich jest układana według kroków.
 
 ### Tworzenie trasy
 
-Kampania staje się wyprawą, gdy obok jej `campaign.json` leży plik `expedition.json`. Zbuduj go w zakładce **Trasa wyprawy** edytora kampanii: przypisz każdemu węzłowi poziom kampanii i złoto, które daje następnemu węzłowi (od 0 do 2000), wypisz drogi dalej, a potem wybierz start i koniec. **Sprawdź trasę** mówi, ile tras z tego wychodzi. Kontrole Warsztatu wymagają, by każdy węzeł wskazywał poziom tej samej kampanii albo kampanii dołączonej do gry. Test gry może zagrać trasę od jej startu.
+Kampania staje się wyprawą w zakładce **Trasa wyprawy** edytora kampanii: zaznacz *Uruchamiaj poziomy tej kampanii jako trasę wyprawy*, przypisz każdemu węzłowi poziom kampanii i złoto, które daje następnemu węzłowi (od 0 do 2000), wypisz ścieżki z jednego węzła do następnego, a potem wybierz start i koniec. **Sprawdź trasę** mówi, ile tras z tego wychodzi i ile węzłów ma każda. Kontrole Warsztatu wymagają, by każdy węzeł wskazywał poziom tej samej kampanii albo kampanii dołączonej do gry. Test gry może zagrać trasę od jej startu.
 
-```json
-{
-  "version": 1, "id": "frontier", "start": "camp", "end": "pass", "length": 4,
-  "nodes": [{"id": "trade", "campaign": "expedition.frontier", "level": "trade", "grants": {"gold": 300}}, "..."],
-  "edges": [["camp", "trade"], ["trade", "tomb"], "..."]
-}
-```
-
-Trasa musi prowadzić od startu do końca, bez pętli; każdy węzeł musi leżeć na jakiejś trasie, a każda trasa musi być tak długa jak `length`. `requires` wymienia funkcje, których trasa potrzebuje poza `expeditions` (na przykład `relics` albo `lair_expansion`). Trasa, której poziom nie jest zainstalowany albo której wydaniu brakuje wymaganej funkcji, nadal widnieje na ekranie wyprawy wraz z powodem, ale nie da się jej rozpocząć. Poziom może zależeć od przebiegu podejścia dzięki warunkom wyzwalaczy `expedition_won` i `expedition_lacks` (`{"node": "<id>"}`), a cele `complete_relic` (ukończone prace przy relikcie) i `intercept_supply` (N wrogich kurierów z zaopatrzeniem zabitych, zanim dostarczą ładunek, albo zburzone wszystkie obozy, które ich wysyłają) dają węzłowi zadanie.
+Trasa musi prowadzić od startu do końca, bez pętli; każdy węzeł musi leżeć na jakiejś trasie, a wszystkie trasy muszą mieć tę samą długość. Trasa, której poziom nie jest zainstalowany albo która potrzebuje czegoś, czego to wydanie gry nie ma (reliktów albo rozbudowy kryjówek goblinów), nadal widnieje na ekranie wyprawy wraz z powodem, ale nie da się jej rozpocząć. Wyzwalacze poziomu mogą zależeć od przebiegu wyprawy (warunki `expedition_won` i `expedition_lacks`, każdy wskazujący węzeł), a cele *Dokończ prace przy ruinie* i *Odetnij wrogie zaopatrzenie* (określona liczba wrogich kurierów z zaopatrzeniem zabitych, zanim dostarczą ładunek, albo zburzone wszystkie obozy, które ich wysyłają) dają węzłowi zadanie.
 
 ---
 
@@ -81,96 +73,59 @@ Trasa musi prowadzić od startu do końca, bez pętli; każdy węzeł musi leże
 
 Każdy poziom kampanii może mieć jeden z następujących warunków zwycięstwa:
 
-| `victory` | Warunek | Opis |
-|---|---------|------|
-| `free` | **Tryb swobodny** | Brak określonego warunku zwycięstwa; graj dowolnie |
-| `destroy_enemy_buildings` | **Zniszcz wszystkie twierdze** | Wyeliminuj wszystkie twierdze wrogów na mapie |
-| `survive_ticks` | **Przetrwaj określony czas** | Utrzymaj Zamek przy życiu przez określoną liczbę taktów |
-| `reach_gold` | **Zgromadź złoto** | Osiągnij docelową ilość złota w skarbcu |
-| `destroy_building` | **Zniszcz konkretną twierdzę** | Zniszcz konkretny typ twierdzy wrogów |
-| `defend` | **Broń Zamku** | Nie dopuść do zniszczenia Zamku w określonym czasie |
-| `collect_chests` | **Zbierz wszystkie skrzynie** | Otwórz każdą skrzynię ze skarbami na mapie |
-| `secure_trade` | **Zabezpiecz szlak handlowy** | Opłacono `victory_value` kursów karawany i zniszczono wszystkie twierdze wroga na mapie |
+| Warunek | Opis |
+|---------|------|
+| **Tryb swobodny** | Brak określonego warunku zwycięstwa; graj dowolnie |
+| **Zniszcz wszystkie twierdze** | Wyeliminuj wszystkie twierdze wrogów na mapie |
+| **Przetrwaj określony czas** | Utrzymaj Zamek przy życiu przez określony czas |
+| **Zgromadź złoto** | Osiągnij docelową ilość złota w skarbcu |
+| **Zniszcz konkretną twierdzę** | Zniszcz każdą twierdzę wrogów jednego rodzaju |
+| **Broń Zamku** | Nie dopuść do zniszczenia Zamku w określonym czasie |
+| **Zbierz wszystkie skrzynie** | Otwórz każdą skrzynię ze skarbami na mapie |
+| **Zabezpiecz szlak handlowy** | Opłacono określoną liczbę kursów karawany i zniszczono wszystkie twierdze wroga na mapie |
+| **Oczyść loch** | Drużyna wraca z lochu z łupami określoną liczbę razy (co najmniej raz) |
 
 ---
 
 ## Struktura kampanii
 
-Kampanie są przechowywane jako foldery w katalogu `campaigns/`:
-
-```
-campaigns/
-└── tutorial/
-    ├── campaign.json     # Metadane kampanii i lista poziomów
-    ├── level1.json       # Mapa poziomu 1
-    ├── level2.json       # Mapa poziomu 2
-    └── ...
-```
-
-### Format campaign.json
-
-```json
-{
-  "name": "Tutorial Campaign",
-  "description": "Learn the basic game mechanics",
-  "levels": [
-    {
-      "map": "level1.json",
-      "title": "A New Beginning",
-      "intro": "Welcome to Wayward Crown...",
-      "outro": "Congratulations on clearing this level!",
-      "starting_gold": 500,
-      "victory": "destroy_enemy_buildings",
-      "victory_value": 0,
-      "victory_target": "",
-      "unlocked_buildings": [],
-      "carry_over": {"gold": true, "adventurers": true},
-      "triggers": [
-        {"id": "welcome", "condition": "tick_reached", "params": {"value": 2},
-         "action": "show_message", "action_params": {"text_key": "tut_welcome"}}
-      ]
-    }
-  ]
-}
-```
+Kampania to osobny projekt: jej nazwa, autor i opis, lista poziomów i mapa dla każdego poziomu. Zacznij ją przyciskiem **Nowy projekt** w **Twórca i warsztat Steam** albo **Nowa kampania** na karcie Kampanie menedżera map i edytuj w edytorze kampanii: panel obok mapy zawiera kampanię i ustawienia każdego poziomu, a zapis zapisuje je w kampanii.
 
 ### Ustawienia poziomu
 
-| Pole | Opis |
-|------|------|
-| `map` | Ścieżka pliku mapy (względna wobec folderu kampanii) |
-| `title` | Tytuł poziomu |
-| `intro` | Tekst wprowadzający |
-| `outro` | Tekst po ukończeniu |
-| `starting_gold` | Złoto początkowe (0 – 10⁷) |
-| `victory` | Typ warunku zwycięstwa |
-| `victory_value` | Wartość warunku zwycięstwa (np. liczba taktów przetrwania, docelowa ilość złota itp.) (0 – 10⁹) |
-| `unlocked_buildings` | Biała lista dostępnych budynków (ogranicza opcje budowania gracza). Pusta lista pozwala na wszystkie budynki; `unlock_building` dopisuje do niepustej listy. |
-| `victory_target` | Typ twierdzy dla `destroy_building` (np. `DRAGON_NEST`); w innych przypadkach ignorowany |
-| `carry_over` | Co przechodzi z poprzedniego poziomu: `gold`, `adventurers`, `research`, `path` (droga zamku i jej specjalizacja) (każde true/false). To, co poziom wymienia w `carry_over`, jest brane z innego poziomu tej samej kampanii, gdy gracz przechodzi prosto dalej, i w tej chwili zapisywane; każda ponowna próba poziomu zaczyna się od tego zapisu. Poziom uruchomiony z mapy kampanii niczego nie przenosi, a to, czego poziom nie wymienia (także badania i ścieżka zamku), nie przetrwa zmiany mapy. |
-| `triggers` | Zdarzenia skryptowe: `condition` + `params`, `action` + `action_params`, opcjonalnie `id`, `after` (czeka na ten wyzwalacz) i `once`. Warunki: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`. Akcje: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `reveal`. Wyzwalacz, który nie jest obiektem lub ma pole z niewłaściwym rodzajem wartości, jest pomijany i zgłaszany w konsoli. `chests_opened`, `enemy_killed_count` i `bounties_completed` liczą od początku poziomu. Powtarzający się wyzwalacz (`once: false`) działa w każdym tiku, w którym spełniony jest jego warunek, więc weryfikacja odrzuca taki, który przywołuje wrogów, płaci, wystawia zlecenie lub uruchamia zdarzenie; spotkanie z bossem zaczyna się raz i nigdy dopiero po jego własnej porażce. Fala `spawn_enemies` może mieć `march` (`castle` albo `road`): wtedy maszeruje na zamek lub na najbliższą faktorię, zamiast błąkać się tam, gdzie się pojawiła. `reveal` (`x`, `y`, `radius` od 1 do 40) pokazuje graczowi miejsce: teren w tym promieniu staje się zbadany. `ticks_after_step` liczy swoje `value` od ticku, w którym zadziałał wyzwalacz wskazany w `after`. Parametr `show_message` zapisany jako `i18n:<key>` jest tłumaczony, zanim trafi do tekstu, więc komunikat może nazwać panel lub budynek słowami samej gry. |
-| `id` | Stała nazwa poziomu dla postępów i `requires` (litery, cyfry, `.`, `-`, `_`); gdy pominięta, `level<n>` według pozycji |
-| `requires` | Poziomy, które trzeba najpierw ukończyć: `id` poziomu tej kampanii albo `<id kampanii>/<id poziomu>` |
-| `ruleset` | Tylko `kingdom` i można je pominąć: każdy poziom toczy się według zasad królestwa. Poziom lub mapa, które podają `classic` albo nie podają niczego, są rozgrywane jako królestwo; nieznana nazwa jest odrzucana |
-| `castle_level` | Poziom zamku, z którym zaczyna się poziom (1–3); gdy pominięty, stołp |
-| `time_limit` | Liczba tików, jaką może trwać poziom; gdy miną bez wygranej, poziom jest przegrany. 0 lub pominięte: bez limitu |
-| `advice` | Co radzi odprawa; jak inne teksty może być kluczem `i18n:` |
-| `side_quests` | Do dwóch opcjonalnych znalezisk na poziomie, każde `{"kind", "x", "y"}` z kind spośród `supply_party`, `guarded_cache`, `lair_treasure`; `enemy` lub `lair` może wskazać, kto tam jest |
-| `objectives` | Do 8 dodatkowych warunków zwycięstwa, każdy `{"victory", "value", "target", "required"}` z dowolnym zwycięstwem oprócz `free`. Poziom jest wygrany, gdy spełnione są zwycięstwo główne (jeśli nie `free`) i wszystkie wymagane; opcjonalne są liczone w wierszu celu i wymienione w wynikach |
-| `defeats` | Do 4 dodatkowych sposobów przegranej, każdy `{"kind", "value"}`: `heroes_lost`, `buildings_lost` lub `caravans_lost` osiąga wartość od początku poziomu |
-| `hero_bonds_disabled` | `true`: na tym poziomie bohaterowie nie zawierają nowych więzi i nie zapraszają towarzyszy (dotychczasowe więzi zostają); pominięte: więzi jak zwykle |
+Edytor kampanii nazywa każde ustawienie tak jak poniżej.
 
-Sama kampania może mieć `id` (nazwę, pod którą zapisywane są jej postępy) oraz `"linear": false` (niezależne wyzwania: wygrana nie prowadzi do następnego poziomu). Może też wymienić `blocked_events`: nazwy zdarzeń losowych, których jej poziomy nigdy nie losują (na przykład `DRAGON_NEST`). Oraz `roster`: rodzaje wrogów (nazwy takie jak `GOBLIN`), które wędrują i najeżdżają na jej poziomach; bez niego wszystkie.
+| Ustawienie | Opis |
+|------|------|
+| **Tytuł** | Tytuł poziomu |
+| **Wstęp** | Tekst wprowadzający |
+| **Zakończenie** | Tekst po ukończeniu |
+| **Początkowe złoto** | Złoto początkowe (0 – 10 milionów) |
+| **Warunek zwycięstwa** | Co wygrywa poziom |
+| **Wartość celu** | Liczba zwycięstwa: czas do przetrwania (w tikach, 300 na minutę), złoto do zgromadzenia, kursy do opłacenia… (0 – 1 miliard) |
+| **Typ celu** | Rodzaj twierdzy dla *Zniszcz konkretną twierdzę*; pod nim widać, czy pochodzi z gry, czy z wtyczki, i ile ich stoi na mapie |
+| **Odblokowane budynki (puste = wszystkie)** | Ogranicza opcje budowania gracza. Pusta lista pozwala na wszystkie budynki; `unlock_building` wyzwalacza dopisuje do niepustej listy. |
+| **Przenieś z poprzedniego poziomu** | Co przechodzi z poprzedniego poziomu: Złoto, Bohaterowie, Badania i Droga zamku (z jej specjalizacją), każde zaznaczone lub nie. To, co poziom przenosi, jest brane z poziomu przed nim, gdy gracz przechodzi prosto dalej, i w tej chwili zapisywane; każda ponowna próba poziomu zaczyna się od tego zapisu. Poziom uruchomiony z mapy kampanii niczego nie przenosi, a to, czego poziom nie zaznacza (także badania i droga zamku), nie przetrwa zmiany mapy. |
+| **Wyzwalacze** | Zdarzenia skryptowe, tworzone w edytorze wyzwalaczy (**Edytuj wyzwalacze…**). Każdy wyzwalacz ma **ID**, opcjonalne **Po (ID wyzwalacza)**, które każe mu czekać na inny wyzwalacz, **Uruchom tylko raz**, **Warunek** i **Akcja**, każde z własnymi polami. Warunki, tak jak wymienia je edytor: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Akcje: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` i `bounties_completed` liczą od początku poziomu. Wyzwalacz, który działa więcej niż raz, działa w każdej chwili, gdy spełniony jest jego warunek, więc weryfikacja odrzuca taki, który przywołuje wrogów, płaci, wystawia zlecenie lub uruchamia zdarzenie; spotkanie z bossem zaczyna się raz i nigdy dopiero po jego własnej porażce. Fali `spawn_enemies` można nadać **Cel marszu** (zamek albo drogę): wtedy maszeruje na zamek lub na najbliższą faktorię, zamiast błąkać się tam, gdzie się pojawiła. `reveal` (pole i promień od 1 do 40) pokazuje graczowi miejsce: teren w tym promieniu staje się zbadany. `ticks_after_step` liczy od chwili, w której zadziałał wyzwalacz wskazany w **Po**. `show_message` może zamiast tekstu podać klucz językowy, więc komunikat nazywa panel lub budynek słowami samej gry, w języku gracza. `hero_fallen` zachodzi, gdy poległo tylu bohaterów; `page_opened`, gdy gracz otworzył tę stronę panelu bocznego (np. `tab_vault`, Skład łupów); `dungeon_found`, `dungeon_sent` i `item_given`, gdy zobaczono wejście do lochu, drużyna zeszła na dół, a bohater nosi znalezisko. `grant_item` wkłada przedmiot do Składu łupów. |
+| **Początkowy poziom zamku** | Poziom zamku, z którym zaczyna się poziom (1–3); gdy pominięty, stołp |
+| **Limit czasu (tiki; 300 = 1 min)** | Jak długo może trwać poziom; gdy czas minie bez wygranej, poziom jest przegrany. *Brak*: bez limitu |
+| **Porada w odprawie** | Co radzi odprawa |
+| **Cel opcjonalny** | Do dwóch opcjonalnych znalezisk na poziomie, każde z własnym polem: oblężony tabor z zaopatrzeniem, strzeżona skrytka albo skarb leża |
+| **Dodatkowe cele** | Do 8 dodatkowych warunków zwycięstwa, każdy ze swoją **Wartość** i **Cel**, **Wymagany** lub nie; dowolne zwycięstwo oprócz *Trybu swobodnego*. Poziom jest wygrany, gdy spełnione są zwycięstwo główne (jeśli nie *Tryb swobodny*) i wszystkie wymagane; opcjonalne są liczone w wierszu celu i wymienione w wynikach |
+| **Warunki porażki** | Do 4 dodatkowych sposobów przegranej: polegli bohaterowie, utracone budynki lub utracone karawany osiągają ustawioną liczbę (**Porażka przy**) od początku poziomu |
+| **Wyłącz więzi bohaterów** | Na tym poziomie bohaterowie nie zawierają nowych więzi i nie zapraszają towarzyszy (dotychczasowe więzi zostają) |
+
+Kampanię można też rozgrywać jako niezależne wyzwania, w których wygrana nie prowadzi do następnego; może wymienić zdarzenia losowe, których jej poziomy nigdy nie losują, oraz rodzaje wrogów, które wędrują i najeżdżają na jej poziomach (wszystkie, chyba że wymieni niektóre).
 
 :::tip[Obsługa lokalizacji]
-Teksty kampanii mogą używać znaczników `i18n:KEY`, które automatycznie wyświetlą odpowiednie tłumaczenie na podstawie języka gracza.
+Każdy tekst kampanii można zamiast tego podać jako klucz językowy; wtedy jest pokazywany w języku gracza.
 :::
 
 ---
 
 ## Kampania demo
 
-Fabularną kampanię demo (`campaigns/demo_kingdom/`) otwiera się z menu głównego. Tak jak samouczek zapisuje ją `game/systems/demo_campaign.py`.
+Fabularną kampanię demo otwiera się z menu głównego.
 
 | Misja | Cel | Przegrywasz, gdy | Start |
 |---|---|---|---|
@@ -178,9 +133,9 @@ Fabularną kampanię demo (`campaigns/demo_kingdom/`) otwiera się z menu głów
 | 2. Cienie na szlaku handlowym | Doprowadzić do trzech opłaconych kursów karawany i zniszczyć obóz rabusiów | Zamek upadnie | 2400 złota, zamek na poziomie 2, małe miasto i dwie brukowane drogi |
 | 3. Noc Zgrzytokła | Pokonać Wodza Zgrzytokła | Zamek upadnie | 3000 złota, zamek na poziomie 2 i miasto z sześcioma budynkami |
 
-Misja 1 zaczyna się obok ruin kuźni i targu: ekipa korony odbudowuje je bez kosztów, najpierw kuźnię, a to, co postawisz, także twoja pierwsza gildia, czeka za nimi na swoją kolej, chyba że oznaczysz to jako pierwsze. W misji 1 komunikaty prowadzą od pierwszej gildii do pierwszego bohatera, targu i poborcy podatków. Po około 48 sekundach korona na własny koszt wystawia zlecenie „Zbadaj” w pobliżu obozu; gdy bohater je wykona, pojawia się prośba o wystawienie zlecenia „Zabij” na obóz. W misji 2 korona zleca zbadanie obu miejsc pod faktorię, rabusie raz urządzają zasadzkę na drodze południowej (zapowiedzianą 20 sekund wcześniej), a pierwszy utracony budynek przynosi 400 złota pomocy. W misji 3 jeden najazd nadchodzi wschodnią drogą w tiku 1000, a drugi północną w tiku 2500, a Wódz Zgrzytokieł w tiku 4300, każdy zapowiedziany 100 tików wcześniej; zburzenie jego twierdzy to wyprawa warta łupu, ale zwycięstwo daje tylko pokonanie jego samego. W misjach 1 i 2 można postawić Gildię budowniczych do napraw; w misji 3 zamek, już na 2. poziomie, od razu może obrać drogę, a zburzona twierdza przestaje wysyłać własne najazdy. Misje 2 i 3 zachowują badania z poprzedniej misji, gdy przechodzisz prosto dalej; każda ponowna próba zaczyna się jak pierwsza, a misja wybrana na mapie zaczyna się bez nich.
+Misja 1 zaczyna się obok ruin kuźni i targu: ekipa korony odbudowuje je bez kosztów, najpierw kuźnię, a to, co postawisz, także twoja pierwsza gildia, czeka za nimi na swoją kolej, chyba że oznaczysz to jako pierwsze. W misji 1 komunikaty prowadzą od pierwszej gildii do pierwszego bohatera, targu i poborcy podatków. Po około 48 sekundach korona na własny koszt wystawia zlecenie „Zbadaj” w pobliżu obozu; gdy bohater je wykona, pojawia się prośba o wystawienie zlecenia „Zabij” na obóz. W misji 2 korona zleca zbadanie obu miejsc pod faktorię, rabusie raz urządzają zasadzkę na drodze południowej (zapowiedzianą 20 sekund wcześniej), a pierwszy utracony budynek przynosi 400 złota pomocy. W misji 3 jeden najazd nadchodzi wschodnią drogą po około 3 minutach 20 sekundach, drugi północną po około 8 minutach 20 sekundach, a Wódz Zgrzytokieł po około 14 minutach 20 sekundach, każdy zapowiedziany 20 sekund wcześniej; zburzenie jego twierdzy to wyprawa warta łupu, ale zwycięstwo daje tylko pokonanie jego samego. W misjach 1 i 2 można postawić Gildię budowniczych do napraw; w misji 3 zamek, już na 2. poziomie, od razu może obrać drogę, a zburzona twierdza przestaje wysyłać własne najazdy. Misje 2 i 3 zachowują badania z poprzedniej misji, gdy przechodzisz prosto dalej; każda ponowna próba zaczyna się jak pierwsza, a misja wybrana na mapie zaczyna się bez nich.
 
-Wyzwania (`campaigns/demo_challenges/`, `"linear": false`) są zapisywane w ten sam sposób. *Cienkie złoto* otwiera się po misji 2: 600 złota, zamek 2. poziomu, małe miasto z faktorią na południowej drodze i 15 minut (`time_limit`) na zburzenie obozu goblinów i obozu bandytów, który napada na drogę; bandyci dwa razy próbują drogi, zanim zaczną się napady samego obozu. *Utrzymaj drogę* otwiera się po misji 3: faktoria jest już otwarta, rabusie nadchodzą drogą południową co 500 tików, za każdym razem trochę silniejsi, a w 14 minut i 20 sekund trzeba doprowadzić do 9 opłaconych kursów karawany. Wolne królestwo (Wolne królestwo w wersji demo albo Tryb piaskownicy w pełnej grze) nie ma celu; w oknie startowym można poprosić, by Wódz Zgrzytokieł przyszedł raz, 20 minut po rozpoczęciu (`game/systems/free_kingdom.py`). W *Utrzymaj drogę* każdy najazd maszeruje na faktorię: faktoria, której nikt nie broni, zostaje zburzona, a jej karawana znika razem z nią, więc bezczynność oznacza przegraną.
+Wyzwania są od siebie niezależne. *Cienkie złoto* otwiera się po misji 2: 600 złota, zamek 2. poziomu, małe miasto z faktorią na południowej drodze i 15 minut na zburzenie obozu goblinów i obozu bandytów, który napada na drogę; bandyci dwa razy próbują drogi, zanim zaczną się napady samego obozu. *Utrzymaj drogę* otwiera się po misji 3: faktoria jest już otwarta, rabusie nadchodzą drogą południową co 100 sekund, za każdym razem trochę silniejsi, a w 14 minut i 20 sekund trzeba doprowadzić do 9 opłaconych kursów karawany. Tryb piaskownicy (w wersji demo i w pełnej grze) nie ma celu; w oknie startowym można poprosić, by Wódz Zgrzytokieł przyszedł raz, 20 minut po rozpoczęciu. W *Utrzymaj drogę* każdy najazd maszeruje na faktorię: faktoria, której nikt nie broni, zostaje zburzona, a jej karawana znika razem z nią, więc bezczynność oznacza przegraną.
 
 **Wyzwania z bossami** wybiera się w menu głównym, na ich własnej pergaminowej mapie. Z każdym z trzech bossów — wodzem Zgrzytokłem, wydmowym skorpionem i popielnym tyranem — walczy się osobno. Budynki i badania opłacono już z 14000 zł, a bohaterowie to ci, których zwerbują twoje gildie: boss przybywa po dziesięciu minutach, odliczanie widać w wierszu celu, a minutę wcześniej ostrzega komunikat. Pokonanie bossa daje zwycięstwo. Utrzymanie placówki i zburzenie świątyni kultystów, która przysyła strażników tyrana, to cele dodatkowe: ich niewykonanie nigdy nie oznacza porażki. Na poziomie Trudny każdy boss używa wzmocnionych ataków przy tych samych progach zdrowia.
 
@@ -188,53 +143,17 @@ Wyzwania (`campaigns/demo_challenges/`, `"linear": false`) są zapisywane w ten 
 
 1. W Creator / Workshop wybierz **Nowy projekt**, potem **Misja królestwa** i nowy folder. Dostajesz grywalny poziom: miasto, obóz goblinów na wschodzie, zlecenia korony „Zbadaj”, „Zabij” i „Broń”, dwie zapowiedziane fale i wodza jako nazwanego bossa.
 2. Otwórz go w edytorze kampanii. Formularz poziomu ma historię (wstęp), radę z odprawy, złoto na start i zwycięstwo; niżej początkowy poziom zamku, limit czasu i do dwóch opcjonalnych znalezisk z ich polami.
-3. Namaluj mapę: przesuń miasto, leże i drogi. Miejsce musi być osiągalne z zamku, inaczej to, co na nim stoi, jest pomijane przy starcie poziomu. Budynek w pliku mapy może mieć `"ruin"` (od 1 do 99): zaczyna jako budowa z takim procentem wykonanej pracy, a ekipa korony kończy go bez kosztów.
+3. Namaluj mapę: przesuń miasto, leże i drogi. Miejsce musi być osiągalne z zamku, inaczej to, co na nim stoi, jest pomijane przy starcie poziomu. Budynek postawiony na mapie może zaczynać jako ruina z częścią wykonanej pracy, którą ekipa korony kończy bez kosztów.
 4. Otwórz wyzwalacze, aby zmienić komunikaty, zlecenia korony (`post_bounty`), fale (`spawn_enemies`) i czas przybycia bossa (`spawn_boss`). Warunek `enemy_building_seen` czeka, aż leże będzie widoczne.
-5. W `campaign.json` pole `roster` wymienia potwory wędrujące po mapie, a `blocked_events` zdarzenia losowe, które nigdy nie są losowane.
-6. Zweryfikuj: kontrole wskazują po polu błędny poziom zamku, limit czasu, opcjonalne znalezisko, wpis obsady lub zdarzenie. Potem zagraj poziom z obszaru roboczego; wybrana tam trudność ustala wielkość najazdów, fal i złota na start.
+5. Szablon już wymienia potwory wędrujące po mapie i zdarzenia losowe, których nigdy nie losuje; zachowaj je albo zmień.
+6. Zweryfikuj: kontrole wskazują błędny poziom zamku, limit czasu, opcjonalne znalezisko, potwora lub zdarzenie i ustawienie, w którym się znajduje. Potem zagraj poziom z obszaru roboczego; wybrana tam trudność ustala wielkość najazdów, fal i złota na start.
 7. Najpierw opublikuj prywatnie, a publicznie udostępnij, gdy gra się tak, jak chcesz.
 
 <!-- gameplay-preparation:start -->
 
-Bohaterowie porównują dostępne sklepy, ceny i rzeczywistą liczbę miejsc noclegowych. Po odwrocie regenerują się przed niebezpieczną pracą; szczegóły wyprawy pokazują przygotowanie i dostępny odpoczynek. Własne poziomy mogą oferować do trzech kompletnych planów zwycięstwa z zachowaniem wspólnych wymagań. Klasyczne poziomy z jednym warunkiem wygrywają po osiągnięciu celu w ostatnim dozwolonym ticku; alternatywne plany zachowują pierwszeństwo porażki.
+Bohaterowie porównują dostępne sklepy, ceny i rzeczywistą liczbę miejsc noclegowych. Po odwrocie regenerują się przed niebezpieczną pracą; szczegóły wyprawy pokazują przygotowanie i dostępny odpoczynek. Własne poziomy mogą oferować do trzech kompletnych planów zwycięstwa z zachowaniem wspólnych wymagań. Poziom z jednym warunkiem zwycięstwa nadal jest wygrany, gdy jego cel zostanie osiągnięty w ostatniej chwili limitu czasu; alternatywne plany zachowują pierwszeństwo porażki.
 
-```json
-{
-  "victory": "free",
-  "objectives": [
-    {
-      "victory": "protect_building",
-      "target": "trade-post"
-    }
-  ],
-  "victory_plans": [
-    {
-      "id": "commerce",
-      "title": "i18n:victory_kind_caravan_rounds",
-      "objectives": [
-        {
-          "victory": "caravan_rounds",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "id": "assault",
-      "title": "i18n:victory_kind_destroy_building",
-      "objectives": [
-        {
-          "victory": "destroy_building",
-          "target": "GOBLIN_TENT"
-        }
-      ]
-    }
-  ]
-}
-```
-
-```json
-{"type": "TRADING_POST", "x": 100, "y": 80, "objective_id": "trade-post"}
-```
+W regułach edytora *Ukończ dowolny jeden plan* daje poziomowi do trzech planów zwycięstwa, każdy z **ID planu**, tytułem i do czterech własnych celów (na przykład jeden plan z dwoma opłaconymi kursami karawany, drugi, który burzy namiot goblinów); poziom wygrywa ten plan, który zostanie ukończony pierwszy. Cele wspólne dla wszystkich planów, takie jak *Ochrona wskazanego budynku*, nadal muszą być spełnione. Każdy budynek postawiony na mapie ma własne ID celu, które cel ochrony wskazuje jako swój cel.
 
 Szczegóły wyprawy prowadzą do dostępnych sklepów z miksturami i odpoczynków oraz pokazują nauczone leczenie i tarcze sojuszników. Sklepy zapisują wizyty, średni czas podróży i ataki. Wyniki podają jeden główny plan zwycięstwa i jednoczesne osiągnięcia, z jednorazowym rozliczeniem podstawowym.
 
@@ -246,7 +165,7 @@ Na mapach ze starożytną latarnią wybierz odkryte miejsce, aby zobaczyć koszt
 
 ## Opcjonalne zaopatrzenie goblinów
 
-Mapy i poziomy mogą zadeklarować funkcję `lair_expansion` i listę najwyżej czterech planów. Każdy plan wymaga `id` i `target`, wskazującego istniejący namiot goblinów przez unikatowe `objective_id`. Przewoźnik musi dotrzeć, a żywy pracownik budować na miejscu. Konwoje, eskorty, obrońcy i najazdy dzielą skończony budżet: najwyżej cztery cykle i 64 nowe jednostki na źródło. Utrata posterunku opóźnia i osłabia niewysłany najazd; zniszczenie bazy kończy produkcję, lecz pozostawia żywe jednostki i opcjonalne posterunki. Posterunki nie zwiększają obowiązkowych baz do zwycięstwa. Bez planów działa dawny harmonogram. Przewoźnicy niosą charakterystyczne skrzynie, mają własne animacje i dźwięki i pojawiają się tylko w przydzielonych konwojach. Po zwiadzie można wyznaczyć nagrodę za ruchomego przewoźnika. Jego śmierć anuluje ten ładunek i opóźnia produkcję; żywa eskorta pozostaje w walce. Ładunek i nagroda są rozliczane raz; anulowanie stosuje zwykłe zasady zwrotu. Posterunki mają własne rusztowania, gotowe wiaty zaopatrzenia i zgliszcza. Żywy robotnik buduje miejsce podatne na atak; przed ukończeniem nie powstają nowi obrońcy. Zniszczenie posterunku opóźnia niewysłane ataki i przenosi zbiórkę do głównej kryjówki. Jej zniszczenie zatrzymuje produkcję, lecz pozostawia żywe oddziały i osierocone posterunki. Źródło zachowuje najwyżej jedną dekoracyjną ruinę bez obrońców i nowych celów zwycięstwa.
+Mapa lub poziom kampanii może włączyć rozbudowę kryjówek goblinów dla najwyżej czterech swoich namiotów goblinów. Przewoźnik musi dotrzeć, a żywy pracownik budować na miejscu. Konwoje, eskorty, obrońcy i najazdy dzielą skończony budżet: najwyżej cztery cykle i 64 nowe jednostki na źródło. Utrata posterunku opóźnia i osłabia niewysłany najazd; zniszczenie bazy kończy produkcję, lecz pozostawia żywe jednostki i opcjonalne posterunki. Posterunki nie zwiększają obowiązkowych baz do zwycięstwa. Namiot, którego nie wybrano, zachowuje zwykłe najazdy. Przewoźnicy niosą charakterystyczne skrzynie, mają własne animacje i dźwięki i pojawiają się tylko w przydzielonych konwojach. Po zwiadzie można wyznaczyć nagrodę za ruchomego przewoźnika. Jego śmierć anuluje ten ładunek i opóźnia produkcję; żywa eskorta pozostaje w walce. Ładunek i nagroda są rozliczane raz; anulowanie stosuje zwykłe zasady zwrotu. Posterunki mają własne rusztowania, gotowe wiaty zaopatrzenia i zgliszcza. Żywy robotnik buduje miejsce podatne na atak; przed ukończeniem nie powstają nowi obrońcy. Zniszczenie posterunku opóźnia niewysłane ataki i przenosi zbiórkę do głównej kryjówki. Jej zniszczenie zatrzymuje produkcję, lecz pozostawia żywe oddziały i osierocone posterunki. Źródło zachowuje najwyżej jedną dekoracyjną ruinę bez obrońców i nowych celów zwycięstwa.
 
 Formularz Rozbudowa kryjówek służy mapom i kampaniom: do czterech namiotów goblinów, czasy ochrony, przygotowania, dostawy, budowy, zbiórki i oczekiwania, cykle, wspólny budżet, eskorta i osiem zakazanych prostokątów na źródło. Czas w sekundach gry, co 0,2. Zastosowanie zmienia szkic autora; anulowanie zachowuje wartości. Puste źródła mapy wyłączają rozbudowę. Wyraźne wyłączenie poziomu ma pierwszeństwo; inaczej jego pusta lista dziedziczy mapę. Duplikaty, brakujące źródła i strefy poza mapą są odrzucane przed zapisem.
 
@@ -266,7 +185,75 @@ Potwory nie ruszają miejsca reliktu, nawet jego własni strażnicy: ani go nie 
 
 Relikt to nie jednorazowy wybór. Z przyjętych prac możesz wycofać się w każdej chwili, a to, co nie zostało wydane, wraca; potem, tak jak po niepowodzeniu prac, miejsce jest proponowane ponownie, od nowa, dopóki stoi, więc możesz wybrać tę samą gałąź albo inną, aż któraś zostanie ukończona. *Pozostaw bez zmian* znaczy tylko: nie teraz.
 
-**Lochy.** Mapa każdego poziomu (swobodnej gry, kampanii i wyzwań, samouczka, mapy niestandardowej) ma jedno lub dwa wejścia do lochów na dzikich terenach; mapa, na której autor umieścił własne, zachowuje je. Jak każde dawne miejsce na dzikich terenach, wejście pojawia się na mapie dopiero, gdy królestwo je zobaczy, i wcześniej nie można nikogo tam wysłać. Nic ich nie atakuje i nikomu nie służą. Wybierz jedno, zaznacz od jednego do czterech bohaterów, a panel jeszcze przed wysłaniem pokaże szansę, że drużyna wróci z łupem: siła każdego bohatera (poziom, broń i pancerz, zdrowie), trochę więcej za każdą inną klasę w drużynie, przeciw lochowi, który staje się trudniejszy po każdym oczyszczeniu. Bohaterowie idą do wejścia i znikają na mniej więcej minutę. Jeśli wygrają, przynoszą dwie rzeczy: część ekwipunku, której nie sprzedaje żadna kuźnia (*Prastare Ostrze* lub *Kolczuga Strażnika Grobów*: dwa stopnie ponad najlepsze z kuźni; *Amulet z Kurhanu*: 60 zdrowia więcej), oraz jedno z dwojga: *Księga Wglądu* (od razu poziom) lub *Napar Odnowy* (pełne zdrowie i pełny pas mikstur), a loch odpoczywa 10 minut. Jeśli przegrają, ginie cała drużyna (pierścień przeciw śmierci i tak wyprowadza tego, kto go nosi). Łupy czekają na stronie **Skład łupów** w zapisach, aż dasz je któremuś bohaterowi; bohater nosi tylko jedną część ekwipunku z lochu, a nowa odsyła starą z powrotem do składu.
+**Lochy.** Mapa każdego poziomu (swobodnej gry, kampanii i wyzwań, samouczka, mapy niestandardowej) ma jedno lub dwa wejścia do lochów na dzikich terenach; mapa, na której autor umieścił własne, zachowuje je. Jak każde dawne miejsce na dzikich terenach, wejście pojawia się na mapie dopiero, gdy królestwo je zobaczy, i wcześniej nie można nikogo tam wysłać. Wejścia leżą daleko od miasta, nic nie może ich uszkodzić, a wejście jest niczyje, dopóki królestwo go nie znajdzie; wtedy staje się królewskie. Nic ich nie atakuje i nikomu nie służą. Ich schody prowadzą w dół, do jednego podziemia pod całą mapą: jaskinie połączone tunelami, potwory, które tam żyją, i ich legowiska, skrzynie, a w najgłębszej jaskini strażnik głębin. Wybierz wejście, zaznacz od jednego do czterech bohaterów, a panel jeszcze przed wysłaniem pokaże siłę drużyny obok zdrowia i ciosów strażnika; gdy jedna drużyna jest na dole, może za nią zejść kolejna. Bohaterowie idą do wejścia i schodzą w dół. Pod ziemią przebijają się do strażnika jaskinia po jaskini, według tych samych zasad co na powierzchni (ich atak, obrona, uniki i mikstury), i zabierają to, co kryją skrzynie; zawracają do najbliższych schodów przed walką, którą by przegrali, albo gdy któryś z nich jest ciężko ranny, a nie ma już nic do picia. Kto padnie na dole, przepada (pierścień przeciw śmierci i tak raz ratuje tego, kto go nosi). Co drużyna zabije, pozostaje martwe, a co otworzy, pozostaje otwarte, więc następna drużyna dociera dalej, a im głębiej leżą skrzynie, tym lepsze rzeczy w nich są, aż po skarb samego strażnika. Drużyna wraca na powierzchnię z łupem: ekwipunkiem, którego nie sprzedaje żadna kuźnia (*Prastare Ostrze* lub *Kolczuga Strażnika Grobów*: dwa stopnie ponad najlepsze z kuźni; *Amulet z Kurhanu*: 60 zdrowia więcej), i rzeczami do użycia, takimi jak *Księga Wglądu* (od razu poziom) lub *Napar Odnowy* (pełne zdrowie i pełny pas mikstur). Łupy czekają na stronie **Skład łupów** w zapisach, aż dasz je któremuś bohaterowi; bohater nosi tylko jedną część ekwipunku z lochu, a nowa odsyła starą z powrotem do składu. Bohaterowie pod ziemią zostają na liście bohaterów, oznaczeni jako „Pod ziemią”, z takim zdrowiem, jakie mają na dole; wybranie jednego z listy przenosi mapę do schodów, którymi zszedł. Przycisk „Pod ziemią” na górnym pasku (Z) przełącza mapę na same podziemia i z powrotem: widać tam jaskinie, które królestwo już widziało, ciemne poza pochodniami bohaterów i światłem przy schodach, a także potwory i drużyny, które z nimi walczą; pod ziemią nic się nie buduje. Gdy patrzysz, bohaterowie radzą sobie tam sami: idą z drużyną od jaskini do jaskini, walczą z tym, co spotkają, otwierają skrzynie po łupy i wycofują się do schodów, gdy drużyna nie da już rady. Pod ziemią możesz wywieszać flagi zwiadu i zabicia w jaskiniach, które królestwo widziało, oraz rzucać królewskie zaklęcia działające od razu (nie trwające ani zwiad): drużyny na dole idą do flag przed strażnikiem głębin, a bohaterowie z góry mogą sami zejść po którąś z nich. Każde schody są pod ziemią także wyjściem: bohater, który ucieka albo chce wrócić do domu, biegnie do najbliższych i sam wspina się na górę, a drużyna idzie dalej bez niego. Im głębiej, tym bardziej podziemia się zmieniają: przy schodach są grzybowe jaskinie porośnięte mchem, w środku kryształowe groty z jasnego kamienia, a na samym dnie otchłań z czarnego bazaltu. W grzybowych jaskiniach są kałuże, w kryształowych grotach jeziora; przez płytką wodę bohaterowie brodzą wolniej, przez głęboką nikt nie przejdzie, ale żadne jezioro nie zamyka drogi dalej. Drużyna rusza dalej dopiero, gdy wszyscy jej bohaterowie dotrą do jaskini: kto przyjdzie pierwszy, czeka na resztę. Każde schody prowadzą na dole do przestronnej sali z szerokimi tunelami, więc wyjście nigdy nie zagradza drogi. Szpitalnik idący z drużyną dodaje otuchy całej drużynie, sobie też: odwaga wszystkich rośnie o 50, dopóki ma co najmniej 30% zdrowia, więc drużyna ze swoim uzdrowicielem nie rozbiega się przy pierwszej ranie. Wysyłając drużynę, wybierasz też warstwę do zbadania: aż na samo dno, do strażnika, albo jedną warstwę (grzybowe jaskinie, kryształowe groty lub otchłań), przez której wszystkie jaskinie przejdzie, zanim wróci. Za pierwszym razem schodzi tam pieszo; gdy drużyny królestwa już tam były, kolejne zaczynają od razu w tej warstwie. Listę bohaterów można sortować według siły, poziomu, klasy, imienia lub zdrowia, a kolejną drużynę można wysłać, zanim poprzednia zbierze się przy wejściu. Każda warstwa ma w jaskiniach własną roślinność i skały (świecące grzyby i mech, kiście kryształów i stalagmity, kolce obsydianu, ogniste szczeliny i stare kości), a to, co świeci, rozjaśnia mrok wokół. Potwory na dole żyją tylko pod ziemią i nie pojawiają się na powierzchni: pełzacze, zarodnikowe truposze i grzybni szamani w grzybowych jaskiniach; kryształowe golemy, głębinowi czatownicy przy wodzie i odłamkowe ogniki w kryształowych grotach; ślepi łowcy, magmowe smoczęta i otchłanne grozy w otchłani; a w najgłębszej jaskini strażnik głębin, który rozłupuje ziemię i przyzywa łowców. Każda warstwa ma własne leże: zarodnikowe łoże, kryształową pustkę i otchłanną szczelinę.
+
+<!-- items:begin (written by tools/item_docs.py from the game's data; do not edit) -->
+Wszystkie przedmioty w grze, spisane z jej danych. Czekają w składzie łupów, aż dasz je bohaterowi: bohater nosi jedną broń, jedną zbroję i jeden talizman, a przedmiot do użycia zużywa się przy daniu. Niepotrzebne sprzedasz za złoto; pełny skład sprzedaje to, co przychodzi.
+
+| Przedmiot | Poziom | Miejsce | Skąd | Działanie |
+|---|---|---|---|---|
+| **Zardzewiały Kord** | 1 | broń | potwory | +1 do poziomu broni (łączy się z ulepszeniami z Kuźni) |
+| **Kościana Pałka** | 1 | broń | potwory | +1 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>+4% szansy na trafienie krytyczne |
+| **Goblini Kozik** | 1 | broń | potwory | +1 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>5% szansy na podwójny cios |
+| **Pikowany Kaftan** | 1 | pancerz | potwory | +1 do poziomu pancerza (łączy się z ulepszeniami z Kuźni) |
+| **Kamizela ze Skóry** | 1 | pancerz | potwory | +1 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>+15 maks. PŻ po założeniu |
+| **Królicza Łapka** | 1 | błyskotka | potwory | +15% złota ze skrzyń i zabitych potworów |
+| **Kościany Urok** | 1 | błyskotka | potwory | +20 maks. PŻ po założeniu |
+| **Perła Szlamu** | 1 | błyskotka | potwory | Przywraca 2 PŻ co 5 s |
+| **Maść Lecznicza** | 1 | przedmiot jednorazowy (używany przy nadaniu) | potwory | Natychmiast przywraca 50% maks. PŻ |
+| **Zawiniątko Mikstur** | 1 | przedmiot jednorazowy (używany przy nadaniu) | potwory, leża | +2 niesionych mikstur |
+| **Tojadowy Nóż** | 2 | broń | potwory, leża | +1 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>+8% szansy na trafienie krytyczne |
+| **Szabla Bandyty** | 2 | broń | potwory, leża | +2 do poziomu broni (łączy się z ulepszeniami z Kuźni) |
+| **Ząbkowana Włócznia** | 2 | broń | leża | +2 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>6% szansy na podwójny cios |
+| **Nitowana Kolczuga** | 2 | pancerz | potwory, leża | +2 do poziomu pancerza (łączy się z ulepszeniami z Kuźni) |
+| **Kirys z Ciernistej Skóry** | 2 | pancerz | leża | +1 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>Odbija 15% otrzymanych obrażeń w zwarciu w napastników |
+| **Buty Wiatrobiegacza** | 2 | błyskotka | potwory, leża | Szybszy ruch po trudnym terenie (+1) |
+| **Wisior Sokolego Oka** | 2 | błyskotka | leża | +6% szansy na trafienie krytyczne |
+| **Sygnet Kupca** | 2 | błyskotka | leża | +30% złota ze skrzyń i zabitych potworów |
+| **Dziennik Weterana** | 2 | przedmiot jednorazowy (używany przy nadaniu) | leża | Daje 50% PD potrzebnych do kolejnego poziomu |
+| **Elementarz Zabijaki** | 2 | przedmiot jednorazowy (używany przy nadaniu) | potwory, leża | Na stałe uczy: Ciężkie Ciosy<br>+4 ataku |
+| **Podręcznik Żelaznej Skóry** | 2 | przedmiot jednorazowy (używany przy nadaniu) | leża | Na stałe uczy: Żelazna Skóra<br>+4 obrony |
+| **Traktat Łowcy** | 2 | przedmiot jednorazowy (używany przy nadaniu) | potwory, leża | Na stałe uczy: Bystre Oko<br>+6% szansy na trafienie krytyczne |
+| **Orkowy Młot Bojowy** | 3 | broń | leża | +3 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>-5% szansy na unik (ciężki) |
+| **Wampirzy Sztylet** | 3 | broń | leża, lochy | +1 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>Przywraca PŻ równe 12% zadanych obrażeń |
+| **Miecz Żaru** | 3 | broń | leża, lochy | +2 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>+10% szansy na trafienie krytyczne |
+| **Krasnoludzki topór runiczny** | 3 | broń | kuźnie krasnoludów | +3 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>+4% szansy na trafienie krytyczne |
+| **Krasnoludzki młot bojowy** | 3 | broń | kuźnie krasnoludów | +2 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>8% szansy na podwójny cios |
+| **Skóry Cienia** | 3 | pancerz | leża, lochy | +1 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>+10% szansy na unik |
+| **Kolczuga Kroczącego po Falach** | 3 | pancerz | leża | +2 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>Szybszy ruch po trudnym terenie (+1) |
+| **Zbroja Bastionu** | 3 | pancerz | leża | +3 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>-5% szansy na unik (ciężki) |
+| **Krasnoludzka zbroja płytowa** | 3 | pancerz | kuźnie krasnoludów | +3 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>+20 maks. PŻ po założeniu |
+| **Krasnoludzka kolczuga** | 3 | pancerz | kuźnie krasnoludów | +2 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>Odbija 10% otrzymanych obrażeń w zwarciu w napastników |
+| **Monokl Uczonego** | 3 | błyskotka | leża, lochy | +25% zdobywanych PD |
+| **Obrączka Chyżonogiego** | 3 | błyskotka | leża | Szybszy ruch po trudnym terenie (+1)<br>+6% szansy na unik |
+| **Kamień Serca** | 3 | błyskotka | leża, lochy | Przywraca 6 PŻ co 5 s |
+| **Krasnoludzki pierścień runiczny** | 3 | błyskotka | kuźnie krasnoludów | O 30% mniejsza skłonność do paniki i ucieczki<br>+20 maks. PŻ po założeniu |
+| **Napar Odnowy** | 3 | przedmiot jednorazowy (używany przy nadaniu) | leża, lochy | Natychmiast przywraca 100% maks. PŻ<br>+3 niesionych mikstur |
+| **Talizman przeciw Śmierci** | 3 | przedmiot jednorazowy (używany przy nadaniu) | leża, lochy | Natychmiast nadaje odwrócenie śmierci |
+| **Napar Chyżości** | 3 | przedmiot jednorazowy (używany przy nadaniu) | lochy | +2 stałej zręczności |
+| **Kodeks Furii** | 3 | przedmiot jednorazowy (używany przy nadaniu) | leża, lochy | Na stałe uczy: Bitewna Furia<br>+10% ataku |
+| **Zwój Kroku Wiatru** | 3 | przedmiot jednorazowy (używany przy nadaniu) | leża, lochy | Na stałe uczy: Krok Wiatru<br>+6% szansy na unik |
+| **Kodeks Gildii** | 3 | przedmiot jednorazowy (używany przy nadaniu) | leża, lochy | Odblokowuje kolejną umiejętność z drzewka klasy bohatera przed wymaganym poziomem |
+| **Prastare Ostrze** | 4 | broń | lochy | +2 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>+6% szansy na trafienie krytyczne |
+| **Bliźniacze Kły** | 4 | broń | lochy | +2 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>18% szansy na podwójny cios |
+| **Kolczuga Strażnika Grobów** | 4 | pancerz | lochy | +2 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>+30 maks. PŻ po założeniu |
+| **Płaszcz z Trollowej Skóry** | 4 | pancerz | leża, lochy | +2 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>Przywraca 5 PŻ co 5 s |
+| **Amulet z Kurhanu** | 4 | błyskotka | lochy | +60 maks. PŻ po założeniu |
+| **Brosza Lwiego Serca** | 4 | błyskotka | lochy | O 60% mniejsza skłonność do paniki i ucieczki<br>+25 maks. PŻ po założeniu |
+| **Lustrzana Osłona** | 4 | błyskotka | lochy | Odbija 25% otrzymanych obrażeń w zwarciu w napastników<br>+5% szansy na unik |
+| **Eliksir Potęgi** | 4 | przedmiot jednorazowy (używany przy nadaniu) | lochy | +3 na stałe do głównej cechy ataku bohatera |
+| **Księga Wglądu** | 4 | przedmiot jednorazowy (używany przy nadaniu) | lochy | Natychmiast daje +1 poziom |
+| **Grimuar Sztuk Cienia** | 4 | przedmiot jednorazowy (używany przy nadaniu) | lochy | Na stałe uczy: Sztuki Cienia<br>+8% szansy na unik<br>+6% szansy na trafienie krytyczne |
+| **Księga Krzepy Olbrzyma** | 4 | przedmiot jednorazowy (używany przy nadaniu) | lochy | Na stałe uczy: Krzepa Olbrzyma<br>+15% maks. PŻ |
+| **Dwuręcznik ze Smoczej Kości** | 5 | broń | lochy, bossowie | +4 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>+12% szansy na trafienie krytyczne |
+| **Łamacz Koron** | 5 | broń | bossowie | +3 do poziomu broni (łączy się z ulepszeniami z Kuźni)<br>15% szansy na podwójny cios<br>Przywraca PŻ równe 8% zadanych obrażeń |
+| **Hauberk z Łusek Żmija** | 5 | pancerz | lochy, bossowie | +4 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>+60 maks. PŻ po założeniu |
+| **Widmowy Całun** | 5 | pancerz | lochy, bossowie | +1 do poziomu pancerza (łączy się z ulepszeniami z Kuźni)<br>+22% szansy na unik |
+| **Pióro Feniksa** | 5 | błyskotka | lochy, bossowie | Nadaje świeże odwrócenie śmierci co 10 min |
+| **Siedmiomilowe Buty** | 5 | błyskotka | lochy, bossowie | Szybszy ruch po trudnym terenie (+2)<br>+10% szansy na unik |
+| **Ambrozja Korony** | 5 | przedmiot jednorazowy (używany przy nadaniu) | bossowie | Natychmiast daje +2 poziom |
+| **Brewiarz Świętego Wojownika** | 5 | przedmiot jednorazowy (używany przy nadaniu) | lochy, bossowie | Na stałe uczy: Droga Świętego Wojownika<br>+8% ataku<br>+3 obrony |
+<!-- items:end -->
 
 Poniżej domyślne warunki grobowca i stacji. Wybierz odkryte miejsce, aby zobaczyć rzeczywiste koszty autora, pozostały pierwotny termin i wyniki; gra trwa podczas wyborów.
 
@@ -274,7 +261,7 @@ Sekcja opcjonalna kroniki śledzi odkryte relikty, wybraną gałąź, postęp, p
 
 Liczba opcjonalnych reliktów: 0 wyłącza generowanie. Do dwóch różnych reliktów na dostępnym otwartym terenie poza bezpieczną strefą zamku; drogi i trasy pozostają wolne. Bez płatności ani prac przed przyjęciem wyboru. Miejsca leżą 21–80 pól od zamku i muszą przejść sprawdzenie zwykłej trasy robotników.
 
-Reguły mapy i poziomy korzystają z edytora do dwóch pierwotnych miejsc, stałych opcji oraz ograniczonych kosztów, nagród, pracy i terminów. Anuluj zachowuje szkic; Zastosuj sprawdza źródła bez uruchamiania gry. Pusta lista poziomu dziedziczy mapę; `relics_disabled: true` wyłącza dziedziczenie. Wyczyszczenie reliktów osobnej mapy usuwa szablony przy zapisie.
+Reguły mapy i poziomy korzystają z edytora do dwóch pierwotnych miejsc, stałych opcji oraz ograniczonych kosztów, nagród, pracy i terminów. Anuluj zachowuje szkic; Zastosuj sprawdza źródła bez uruchamiania gry. Poziom, który nie ustawia własnych reliktów, bierze relikty mapy, a może też relikty mapy wyłączyć. Wyczyszczenie reliktów mapy usuwa je przy zapisie.
 
 **Zapieczętowany grobowiec**
 
@@ -291,9 +278,9 @@ Reguły mapy i poziomy korzystają z edytora do dwóch pierwotnych miejsc, stał
 
 Demo i pełna gra mają wszystkie cztery; każde włącza się tylko tam, gdzie prosi o to mapa, poziom lub ustawienie, a stare zapisy, mapy i wtyczki nie włączają ich same.
 
-- **Rozrost legowisk**: kurierzy zaopatrzenia, placówki i ograniczone ofensywy goblińskiego namiotu. W wolnej grze *Rozbudowa goblinów z ograniczonym zaopatrzeniem* (domyślnie włączony).
-- **Więzi bohaterów**: relacje, zaproszenia, wspólne wędrówki i rozstania, lista i panel powodów. W wolnej grze *Więzi bohaterów* (domyślnie włączone).
-- **Ruiny**: pradawna latarnia, zapieczętowany grobowiec i zaginiona stacja, każda z dwoma głównymi wyborami. W wolnej grze *Liczba opcjonalnych reliktów* (domyślnie 0).
-- **Wyprawy**: rundy, trasy, lista przechodząca z mapy na mapę, ponowne próby i *Wyprawa pograniczna* z sześciu map i czterech tras; gdy czegoś brakuje, wyprawa mówi czego i nie oferuje tras na pół gotowych.
+- **Rozrost legowisk**: kurierzy zaopatrzenia, placówki i ograniczone ofensywy goblińskiego namiotu. Włącza je mapa lub poziom (a poziom może wyłączyć te z mapy); w wolnej grze *Rozbudowa goblinów z ograniczonym zaopatrzeniem* (domyślnie włączony).
+- **Więzi bohaterów**: relacje, zaproszenia, wspólne wędrówki i rozstania, lista i panel powodów. Włączone, chyba że poziom zaznacza *Wyłącz więzi bohaterów*; w wolnej grze *Więzi bohaterów* (domyślnie włączone).
+- **Ruiny**: pradawna latarnia, zapieczętowany grobowiec i zaginiona stacja, każda z dwoma głównymi wyborami. Stawia je mapa lub poziom (a poziom może wyłączyć te z mapy); w wolnej grze *Liczba opcjonalnych reliktów* (domyślnie 0).
+- **Wyprawy**: rundy, trasy, lista przechodząca z mapy na mapę, ponowne próby i *Wyprawa pograniczna* z sześciu map i czterech tras; trasa, której brakuje poziomu albo czegoś, czego to wydanie gry nie ma, mówi czego i nie jest oferowana na pół gotowa.
 
-Nie w tej wersji: rozrost innych ras wrogów, więcej ruin, dłuższe wyprawy i losowe trasy oraz ceny i walki ruin ustalone prawdziwą grą.
+Nie w tej wersji: rozrost innych ras wrogów, więcej ruin, dłuższe wyprawy i losowe trasy.

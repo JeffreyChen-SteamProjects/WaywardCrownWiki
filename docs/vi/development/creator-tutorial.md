@@ -7,7 +7,7 @@ Mọi mẫu đều bắt đầu ở **Creator & Steam Workshop** (menu chính, t
 ## Các bước chung
 
 1. **Dự án mới**: chọn mẫu, tên và thư mục. Hộp thoại cho thấy dự án sẽ nằm ở đâu trước khi ghi bất cứ gì.
-2. **Chỉnh sửa dự án**: plugin mở trong trình sửa plugin; bản đồ hoặc chiến dịch mở bằng **Mở trình sửa địa hình / chiến dịch**, trong một tiến trình riêng chỉ tải những gì dự án cần. Hãy lưu trước bước tiếp theo: kiểm tra, chơi thử và xuất bản dùng các tệp đã lưu.
+2. **Chỉnh sửa dự án**: plugin mở trong trình sửa plugin; bản đồ hoặc chiến dịch mở bằng **Mở Trình chỉnh sửa Bản đồ / Chiến dịch**, trong một cửa sổ riêng chỉ tải những gì dự án cần. Hãy lưu trước bước tiếp theo: kiểm tra, chơi thử và xuất bản dùng các tệp đã lưu.
 3. **Xác thực nội dung**: mỗi vấn đề cho biết nó ở đâu; nhấp đúp sẽ mở trình sửa tại đó.
 4. **Chơi thử**: một ván riêng chỉ có dự án này và những gì nó cần. Báo cáo liệt kê những gì đã tải và, trong lúc chạy, thời gian tick, bộ nhớ và atlas sprite, xếp mức từ ổn tới quá nặng.
 5. **Xuất…**: một tệp ZIP hoặc thư mục giữ nguyên ID dự án, để cất giữ hoặc chia sẻ.
@@ -36,7 +36,7 @@ Mẫu có một lớp anh hùng, một kẻ địch, một công trình tuyển 
 1. Chỉnh sửa trong thẻ **Đối tượng**. Thanh phía trên chọn loại; mỗi định nghĩa được liệt kê với tên và hình mà trò chơi sẽ dùng cho nó, và mục đang chọn được xem trước (đơn vị biết đi sẽ đi). **Mới…** thêm một định nghĩa theo thứ nó dựa trên và tên của nó; hình và âm thanh được chọn hoặc nhập ngay trong các hàng của nó; biểu mẫu thuộc tính làm mờ các giá trị lấy từ định nghĩa gốc và đánh dấu ngay giá trị nằm ngoài giới hạn của trò chơi. **Nâng cao** hiện hàng thêm theo ID và JSON của định nghĩa. Tên được đặt theo từng ngôn ngữ của plugin, ở các hàng bên dưới (**Thêm ngôn ngữ** cho plugin thêm một ngôn ngữ); một con đường của lâu đài có bảng cho hiệu ứng và chuyên môn, và các hàng cho những văn bản khác.
 2. Tài nguyên: thẻ **Tài nguyên** nhận các tệp ảnh được thả vào và so mỗi tệp với giới hạn kích thước và bộ nhớ. Diện mạo ô đất của mẫu dùng `preview.png` làm ảnh ví dụ; hãy thay nó ở đó.
 3. Ghi đè: **Sao chép từ trò chơi…** thêm một bản sao đầy đủ của một nhân vật trong game dưới ID của bạn, thay cho bản gốc ở nơi nó được dùng. Một định nghĩa dùng ID có sẵn (ví dụ `SLIME` với gốc `SLIME`) thay đổi slime của chính game khi plugin đang bật; **Hồ sơ nội dung** cho biết ghi đè của plugin nào thắng.
-4. Phiên bản: **Phiên bản dự án** là phiên bản của chính dự án; **Phiên bản trò chơi được hỗ trợ** là khoảng phiên bản game mà nó chấp nhận (`*` cho mọi phiên bản; bản dựng phát triển chỉ chấp nhận `*`).
+4. Phiên bản: **Phiên bản dự án** là phiên bản của chính dự án; **Phiên bản trò chơi được hỗ trợ** là khoảng phiên bản game mà nó chấp nhận (`*` cho mọi phiên bản).
 
 ## Hướng dẫn tạo trùm (plugin + chiến dịch hai màn)
 
@@ -46,7 +46,7 @@ Mẫu là một thư mục có một plugin và một chiến dịch hai màn c�
 2. Xuất bản plugin trước, rồi tới chiến dịch: cửa sổ xuất bản sẽ gợi ý vật phẩm Workshop của plugin làm vật phẩm bắt buộc.
 3. Tăng **Phiên bản dự án** của plugin mỗi lần sửa; giữ khoảng của chiến dịch đủ rộng để chấp nhận nó.
 
-## Nhiệm vụ vương quốc (một màn: tóm tắt, lệnh treo thưởng, các đợt, một trùm)
+## Nhiệm vụ vương quốc (một màn: tóm tắt, lệnh treo thưởng, các đợt địch, trùm)
 
 Mẫu là một màn vương quốc với lời giao nhiệm vụ, một thị trấn, một hang ổ, các cờ Khám phá, Tiêu diệt và Phòng thủ của hoàng gia, hai đợt tấn công được báo trước, một trùm có tên và một vật tìm thấy tùy chọn. Hãy tháo rời từng màn trong bảng chiến dịch, rồi theo các bước chung.
 
@@ -64,19 +64,17 @@ Mẫu không có ID vật phẩm Workshop thật, tài khoản Steam hay đườ
 
 ## Dữ liệu di tích tùy chọn
 
-Bản đồ và màn chiến dịch nhận tối đa hai mục `relics` với khả năng `relics`. Mỗi mục có `id` duy nhất, loại `ancient_beacon`, `sealed_tomb` hoặc `lost_station`, cùng `target` khớp `objective_id` của công trình hiện có. Các lựa chọn cố định cho phép tối đa hai quyết định; mã lệnh tùy ý và nhánh lặp bị từ chối. Chỉ khám phá không trừ tiền hay bắt đầu thời hạn. Bản lưu giữ lựa chọn đã chấp nhận, chi phí, hoàn tiền và phần thưởng một lần.
-
-Địa điểm mẫu yêu cầu `type: BEACON`.
+Một bản đồ hoặc một màn chiến dịch có thể chứa tối đa hai địa điểm di tích, tạo trong trình sửa di tích (**Nhánh di tích**): mỗi địa điểm là một đèn hiệu cổ, một lăng mộ niêm phong hoặc một trạm thất lạc, đặt trên một công trình đã có trên bản đồ. Một địa điểm đưa ra tối đa hai quyết định từ các lựa chọn cố định của nó; mọi thứ khác đều bị từ chối. Chỉ khám phá không trừ tiền hay bắt đầu thời hạn. Bản lưu giữ lựa chọn đã chấp nhận, chi phí, hoàn tiền và phần thưởng một lần.
 
 ## Tiếp tế goblin tùy chọn
 
-Bản đồ và màn có thể khai báo khả năng `lair_expansion` cùng danh sách tối đa bốn kế hoạch. Mỗi kế hoạch cần `id` và `target` trỏ đến lều goblin hiện có bằng `objective_id` duy nhất. Người vận chuyển phải thật sự đến nơi và người làm còn sống phải xây tại chỗ. Đoàn hàng, hộ vệ, quân thủ và tập kích dùng chung ngân sách hữu hạn: tối đa bốn lượt và 64 quân mới mỗi nguồn. Mất tiền đồn trì hoãn và làm yếu cuộc tập kích chưa xuất phát; phá căn cứ dừng sản xuất mới nhưng giữ quân còn sống và tiền đồn tùy chọn. Tiền đồn không tăng căn cứ bắt buộc cho chiến thắng. Không có kế hoạch thì dùng lịch cũ. Người vận chuyển mang thùng hàng riêng, có hoạt ảnh và âm thanh riêng, chỉ xuất hiện trong đoàn được giao. Sau khi trinh sát, có thể treo thưởng người vận chuyển đang di chuyển. Hạ gục sẽ hủy lô hàng đó và trì hoãn sản xuất; hộ vệ sống sót vẫn ở chiến trường. Hàng và thưởng được quyết toán một lần; hủy áp dụng quy tắc hoàn tiền thông thường. Tiền đồn có hình giàn giáo, mái kho tiếp tế hoàn thành và đống đổ nát riêng. Công nhân sống phải xây địa điểm có thể bị tấn công; chưa xong thì không tạo quân phòng thủ mới. Phá tiền đồn trì hoãn đợt tấn công chưa xuất phát và đưa tập kết về sào huyệt chính. Phá sào huyệt dừng sản xuất nhưng giữ đơn vị sống và tiền đồn mồ côi. Mỗi nguồn giữ tối đa một đống đổ nát trang trí, không tạo phòng thủ hay thêm mục tiêu chiến thắng.
+Một bản đồ hoặc một màn chiến dịch có thể bật việc mở rộng sào huyệt của goblin cho tối đa bốn Lều Goblin của nó. Người vận chuyển phải thật sự đến nơi và người làm còn sống phải xây tại chỗ. Đoàn hàng, hộ vệ, quân thủ và tập kích dùng chung ngân sách hữu hạn: tối đa bốn lượt và 64 quân mới mỗi nguồn. Mất tiền đồn trì hoãn và làm yếu cuộc tập kích chưa xuất phát; phá căn cứ dừng sản xuất mới nhưng giữ quân còn sống và tiền đồn tùy chọn. Tiền đồn không tăng căn cứ bắt buộc cho chiến thắng. Lều không được chọn vẫn tập kích như thường lệ. Người vận chuyển mang thùng hàng riêng, có hoạt ảnh và âm thanh riêng, chỉ xuất hiện trong đoàn được giao. Sau khi trinh sát, có thể treo thưởng người vận chuyển đang di chuyển. Hạ gục sẽ hủy lô hàng đó và trì hoãn sản xuất; hộ vệ sống sót vẫn ở chiến trường. Hàng và thưởng được quyết toán một lần; hủy áp dụng quy tắc hoàn tiền thông thường. Tiền đồn có hình giàn giáo, mái kho tiếp tế hoàn thành và đống đổ nát riêng. Công nhân sống phải xây địa điểm có thể bị tấn công; chưa xong thì không tạo quân phòng thủ mới. Phá tiền đồn trì hoãn đợt tấn công chưa xuất phát và đưa tập kết về sào huyệt chính. Phá sào huyệt dừng sản xuất nhưng giữ đơn vị sống và tiền đồn mồ côi. Mỗi nguồn giữ tối đa một đống đổ nát trang trí, không tạo phòng thủ hay thêm mục tiêu chiến thắng.
 
 Biểu mẫu Mở rộng sào huyệt dùng chung cho bản đồ và chiến dịch: tối đa bốn lều yêu tinh, thời gian bảo vệ, chuẩn bị, giao hàng, xây dựng, tập kết và chờ, vòng, ngân sách chung, hộ vệ và tám vùng chữ nhật cấm mỗi nguồn. Thời gian là giây trong trò chơi, bước 0,2. Áp dụng cập nhật bản nháp; hủy giữ nguyên. Xóa nguồn bản đồ sẽ tắt mở rộng. Tắt rõ ràng ở màn sẽ ưu tiên hơn bản đồ; nếu không, danh sách màn trống kế thừa bản đồ. Nguồn trùng hoặc thiếu và vùng ngoài bản đồ bị từ chối trước khi lưu.
 
 Giới hạn tiền đồn chung của bản đồ từ một đến bốn. Đoàn tiếp tế cho địa điểm mới giữ chỗ trước khi xuất phát; khi đầy, nguồn khác chờ mà không tạo đơn vị hay tích đợt tập kích. Tiền đồn mồ côi còn sống giữ chỗ đến khi bị phá.
 
-Kỹ năng có cảnh báo của quái và BOSS có thể dùng cast_range (1–32 ô) để chọn tầm nhắm; radius vẫn là vùng trúng. Kẻ dùng phép chết sẽ hủy cảnh báo.
+Kỹ năng có cảnh báo của quái và BOSS có thể đặt tầm thi triển tùy chọn (1–32 ô) để chọn mục tiêu; bán kính vẫn là vùng trúng. Kẻ dùng phép chết sẽ hủy cảnh báo.
 
 Lớp tình báo tiếp tế địch chỉ hiện điểm đường và địa điểm đã quan sát. Sản xuất, máu, kho và phòng thủ sào huyệt, giai đoạn/tiến độ tiền đồn và vị trí đoàn có thời gian quan sát riêng. Ngoài tầm nhìn giữ giá trị cuối; xây hoặc phá ẩn không đổi hình đã biết. Trinh sát lại sẽ cập nhật. Tuyến nhớ tối đa mười sáu điểm. Thông báo không lặp sau tải; bản hướng dẫn giải thích bốn chiến lược đối phó ngân sách hữu hạn.
 

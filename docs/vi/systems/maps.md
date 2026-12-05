@@ -2,7 +2,7 @@
 title: "Bản đồ và địa hình"
 ---
 
-Bản đồ trò chơi được hiển thị bằng phép chiếu đẳng cự 2:1 và hỗ trợ nhiều loại địa hình.
+Bản đồ được nhìn từ trên xuống theo góc nghiêng, chia thành các ô hình thoi, và có nhiều loại địa hình.
 
 ---
 
@@ -12,28 +12,27 @@ Bản đồ trò chơi được hiển thị bằng phép chiếu đẳng cự 2
 |------------|---------|
 | Kích thước mặc định | 1000 x 1000 ô |
 | Phạm vi điều chỉnh | 250 ~ 1000 ô |
-| Kích thước ô | 256 pixel |
-| Phép chiếu | Đẳng cự 2:1 (hình thoi) |
 
 ---
 
 ## Các loại địa hình
 
-| Địa hình | Đi qua được | Chi phí di chuyển | Độ cao cơ bản | Kẻ thù sinh ra |
+| Địa hình | Đi qua được | Chi phí di chuyển | Địa thế | Kẻ thù sinh ra |
 |----------|-------------|-------------------|---------------|----------------|
-| **Đồng cỏ** | Có | 1 | 0 | Chuột khổng lồ, Thổ phỉ, Harpy |
-| **Rừng** | Có | 2 | 0.5 | Slime, Zombie, Sói dữ, Nhện khổng lồ, Giáo đồ bóng tối |
-| **Núi** | Có | 3 | 5.0 | Goblin, Bộ xương, Rồng, Orc lực lưỡng, Cung thủ Goblin, Troll |
-| **Nước** | Không | -- | -1.0 | -- |
-| **Thị trấn** | Có | 1 | 0 | -- |
-| **Đường** | Có | 1 | 0 | -- |
-| **Đầm lầy** | Có | 3 | -0.3 | -- |
-| **Sa mạc** | Có | 2 | 0.2 | Oan hồn cát |
-| **Bùn** | Có | 2 | -0.1 | -- |
-| **Tuyết** | Có | 1 | 0.2 | Chuột khổng lồ, Thổ phỉ, Harpy |
-| **Đồi** | Có | 1 | 1.6 | Chuột khổng lồ, Thổ phỉ, Harpy |
-| **Đất cằn** | Có | 2 | 0.3 | Oan hồn cát |
-| **Đồng hoa** | Có | 1 | 0 | Chuột khổng lồ, Thổ phỉ, Harpy |
+| **Đồng cỏ** | Có | 1 | Bằng phẳng | Chuột khổng lồ, Thổ phỉ, Harpy |
+| **Rừng** | Có | 2 | Hơi nhô cao | Slime, Zombie, Sói dữ, Nhện khổng lồ, Giáo đồ bóng tối |
+| **Núi** | Có | 3 | Cao | Goblin, Bộ xương, Rồng, Orc lực lưỡng, Cung thủ Goblin, Troll |
+| **Nước** | Không | -- | Thấp | -- |
+| **Thị trấn** | Có | 1 | Bằng phẳng | -- |
+| **Đường** | Có | 1 | Bằng phẳng | -- |
+| **Đầm lầy** | Có | 3 | Hơi trũng | -- |
+| **Sa mạc** | Có | 2 | Hơi nhô cao | Oan hồn cát |
+| **Bùn** | Có | 2 | Hơi trũng | -- |
+| **Tuyết** | Có | 1 | Hơi nhô cao | Chuột khổng lồ, Thổ phỉ, Harpy |
+| **Đồi** | Có | 1 | Nhô cao | Chuột khổng lồ, Thổ phỉ, Harpy |
+| **Đất cằn** | Có | 2 | Hơi nhô cao | Oan hồn cát |
+| **Đồng hoa** | Có | 1 | Bằng phẳng | Chuột khổng lồ, Thổ phỉ, Harpy |
+| **Thảo nguyên** | Có | 1 | Bằng phẳng | Chuột khổng lồ, Thổ phỉ, Harpy |
 
 :::tip[Chi phí di chuyển]
 Số thấp hơn có nghĩa là di chuyển nhanh hơn. Đường và Thị trấn có chi phí di chuyển thấp nhất (1), trong khi Núi và Đầm lầy có chi phí cao nhất (3). Sử dụng đường đi tốt có thể cải thiện đáng kể hiệu quả di chuyển của nhà phiêu lưu.
@@ -45,11 +44,11 @@ Số thấp hơn có nghĩa là di chuyển nhanh hơn. Đường và Thị tr�
 
 Bản đồ có ba lớp khả kiến:
 
-| Trạng thái | Độ sáng | Mô tả |
+| Trạng thái | Trông thế nào | Mô tả |
 |------------|---------|-------|
-| **Chưa khám phá** | 0 (tối hoàn toàn) | Chưa từng được nhà phiêu lưu hay công trình nào nhìn thấy |
-| **Đã khám phá** | 115 (xám đen) | Đã nhìn thấy trước đó nhưng hiện không nằm trong tầm nhìn |
-| **Đang nhìn thấy** | 255 (sáng hoàn toàn) | Hiện đang nằm trong tầm nhìn của nhà phiêu lưu hoặc công trình |
+| **Chưa khám phá** | Tối hoàn toàn | Chưa từng được nhà phiêu lưu hay công trình nào nhìn thấy |
+| **Đã khám phá** | Mờ tối | Đã nhìn thấy trước đó nhưng hiện không nằm trong tầm nhìn |
+| **Đang nhìn thấy** | Sáng hoàn toàn | Hiện đang nằm trong tầm nhìn của nhà phiêu lưu hoặc công trình |
 
 **Cái gì được vẽ ở đâu.** Những gì của bạn luôn được vẽ: công trình, anh hùng, dân làng, người thu thuế, đoàn buôn và cờ treo thưởng, kể cả trên vùng đất không ai nhìn thấy. Một hang ổ hay phế tích cổ được vẽ ngay khi bất kỳ phần nào của nó đã được nhìn thấy, và cứ thế ở lại. Từ đó các anh hùng cũng biết đến hang ổ ấy và có thể tự mình tấn công nó. Quái vật chỉ được vẽ khi có anh hùng nhìn thấy chúng. Các cổng của một khe nứt chiều không được vẽ thành những vòng sáng tím ngay khi vùng đất của chúng đã được nhìn thấy.
 
@@ -73,13 +72,13 @@ Pháp sư và Xạ thủ nhìn xa đúng bằng tầm tấn công của mình (1
 
 ## Tạo bản đồ
 
-Bản đồ Chế độ tự do được tạo ngẫu nhiên bằng thuật toán **Value Noise**:
+Bản đồ Chế độ tự do được tạo ngẫu nhiên mỗi lần:
 
-1. Tạo nhiễu địa hình -> xác định loại địa hình
-2. Tạo nhiễu độ cao -> xác định biến đổi độ cao
-3. Đặt Lâu đài -> thiết lập khu vực Thị trấn tại một điểm ngẫu nhiên trong nửa trung tâm bản đồ
-4. Rải rương kho báu -> max(10, 250 × W × H ÷ 1000²) rương phân bố khắp vùng hoang dã
-5. Tạo Căn cứ kẻ thù -> đặt xa Lâu đài
+1. Địa hình được bố trí
+2. Vùng đất được định độ cao: núi cao dần từ chân lên giữa dãy, đồi leo dần về phía dãy núi mà nó bao quanh, và sườn dốc được làm mượt, nên vùng cao trông như sườn dốc chứ không phải những bậc thang. Màn chơi có bản đồ không kèm độ cao riêng (phần hướng dẫn, vương quốc của bản Demo, các chuyến viễn chinh) cũng lấy độ cao từ địa hình theo cùng cách đó. Công trình dựng trên sườn dốc hay trên núi đứng trên nền được san phẳng ở độ cao trung bình của khu đất.
+3. Lâu đài và khu vực Thị trấn của nó được đặt tại một điểm ngẫu nhiên trong nửa trung tâm bản đồ
+4. Rương kho báu được rải khắp vùng hoang dã: 250 rương trên bản đồ 1000 × 1000 ô, ít hơn trên bản đồ nhỏ hơn theo tỉ lệ diện tích, không bao giờ dưới 10
+5. Căn cứ kẻ thù được đặt xa Lâu đài
 
 ---
 
@@ -87,7 +86,7 @@ Bản đồ Chế độ tự do được tạo ngẫu nhiên bằng thuật toá
 
 | Thuộc tính | Giá trị |
 |------------|---------|
-| Số lượng ban đầu | max(10, 250 × W × H ÷ 1000²) |
+| Số lượng ban đầu | 250 trên bản đồ 1000 × 1000, theo tỉ lệ trên bản đồ nhỏ hơn, ít nhất 10 |
 | Phạm vi vàng | 20 ~ 55g |
 | Vị trí | Khu vực đi qua được bên ngoài Thị trấn |
 

@@ -18,64 +18,68 @@ La recherche s'achète dans le bâtiment auquel elle appartient : celle d'une cl
 | Cabane du rôdeur | 1 | **Yeux perçants** | Rôdeur | 150 | Les rôdeurs voient 2 cases plus loin dans le brouillard de guerre. |
 | Cabane du rôdeur | 2 | **Bottes véloces** | Rôdeur | 350 | Les rôdeurs se déplacent plus vite. |
 | Cabane du rôdeur | 3 | **Chasseur de primes** | Rôdeur | 700 | Les rôdeurs gagnent 50 % d'XP en plus sur les primes. |
-| Poste de garde | 1 | **Garde vigilante** | Garde | 200 | Les gardes gagnent +4 en défense. |
+| Poste de garde | 1 | **Garde vigilante** | Garde | 200 | Les gardes gagnent +4 de DÉF. |
 | Poste de garde | 3 | **Ange gardien** | Garde | 800 | Les gardes gagnent +25 % de PV max. |
 | Guilde des bâtisseurs | 2 | **Outils robustes** | Bâtisseur | 300 | Les bâtisseurs réparent 50 % plus vite. |
-| Guilde des voleurs | 2 | **Lames empoisonnées** | Voleur | 300 | Les coups des voleurs empoisonnent les ennemis, qui perdent 1 % de leurs HP max chaque seconde pendant 5 secondes. Le poison ne se cumule pas : un nouveau coup le relance. |
+| Guilde des voleurs | 2 | **Lames empoisonnées** | Voleur | 300 | Les coups des voleurs empoisonnent l'ennemi à hauteur de 1 % de ses PV max par seconde pendant 5 s. Ne se cumule pas ; chaque nouveau coup réinitialise la durée. |
 | Bibliothèque | 1 | **Murs fortifiés** | Toutes les classes | 250 | Tous les bâtiments et le château gagnent +25 % de PV max (rétroactif). |
 | Bibliothèque | 2 | **Sens du trésor** | Toutes les classes | 350 | Les coffres donnent 50 % d'or en plus. |
 | Bibliothèque | 3 | **Tactiques de siège** | Toutes les classes | 850 | +50 % de dégâts contre les forteresses ennemies. |
-| Bibliothèque | 3 | **Entraînement héroïque** | Toutes les classes | 900 | Tous les aventuriers gagnent +15 % d'expérience. |
-| Temple | 2 | **Médecin de campagne** | Toutes les classes | 400 | Les aventuriers au repos guérissent 50 % plus vite. |
-| Bastion | 1 | **Pavois** | Chevalier au bouclier | 300 | Chevalier au bouclier : +4 en défense. |
-| Bastion | 1 | **Frappe du bouclier** | Chevalier au bouclier | 350 | Chevalier au bouclier : +3 attaque. |
-| Bastion | 1 | **Tissage protecteur** | Chevalier au bouclier | 450 | Chevalier au bouclier : bouclier du serment +20%, au plus 50% des PV maximaux du lanceur ; durée inchangée, non cumulable. |
-| Camp sauvage | 1 | **Vol juste** | Éclaireur | 300 | Éclaireur : +4 en attaque. |
-| Ossuaire | 1 | **Harnois sans mort** | Chevalier des tombes | 300 | Chevalier des tombes : +4 en défense. |
-| Sanctuaire | 1 | **Exercice du rempart** | Toutes les classes | 350 | Bastion : sa protection porte 5 cases plus loin. |
+| Bibliothèque | 3 | **Entraînement héroïque** | Toutes les classes | 900 | Tous les héros gagnent +15 % d'XP. |
+| Temple | 2 | **Médecin de campagne** | Toutes les classes | 400 | Les héros qui se reposent dans les bâtiments guérissent 50 % plus vite. |
+| Bastion | 1 | **Pavois** | Chevalier au bouclier | 300 | Chevalier au bouclier : +4 de DÉF. |
+| Bastion | 1 | **Frappe du bouclier** | Chevalier au bouclier | 350 | Chevalier au bouclier : +3 ATQ. |
+| Bastion | 1 | **Tissage protecteur** | Chevalier au bouclier | 450 | Chevalier au bouclier : Bouclier du serment +20 % (plafonné à 50 % des PV du lanceur) ; même durée, non cumulable. |
+| Camp sauvage | 1 | **Vol juste** | Éclaireur | 300 | Éclaireur : +4 d'ATQ. |
+| Ossuaire | 1 | **Harnois sans mort** | Chevalier des tombes | 300 | Chevalier des tombes : +4 de DÉF. |
+| Sanctuaire | 1 | **Exercice du rempart** | Toutes les classes | 350 | L'aura de bouclier du Bastion porte 5 cases plus loin. |
 | Sanctuaire | 1 | **Chirurgie de campagne** | Toutes les classes | 400 | Sanctuaire et Prière de guérison soignent 50 % de plus. |
-| Sanctuaire | 1 | **Serment du soigneur** | Hospitalier | 300 | Hospitalier : +3 en défense. |
-| Sanctuaire | 1 | **Discipline curative** | Hospitalier | 400 | Hospitalier : ses soins +20% ; soins collectifs inchangés. |
-| Sanctuaire | 1 | **Armure du soigneur** | Hospitalier | 300 | Hospitalier : +2 défense. |
+| Sanctuaire | 1 | **Serment du soigneur** | Hospitalier | 300 | Hospitalier : +3 de DÉF. |
+| Sanctuaire | 1 | **Discipline curative** | Hospitalier | 400 | Hospitalier : soins personnels +20 % ; soins collectifs inchangés. |
+| Sanctuaire | 1 | **Armure du soigneur** | Hospitalier | 300 | Hospitalier : +2 DÉF. |
 | Pavillon des bêtes | 1 | **Science des pistes** | Toutes les classes | 300 | Les héros explorent 15 % plus loin du château. |
-| Pavillon des bêtes | 1 | **Remèdes d'herboriste** | Toutes les classes | 350 | Les auberges et le temple de la ville soignent de nouveau à plein rythme. |
-| Pavillon des bêtes | 1 | **Peaux de bête** | Gardien des bêtes | 300 | Gardien des bêtes : +3 en défense. |
-| Pavillon des bêtes | 1 | **Dressage de meute** | Gardien des bêtes | 450 | Chiens, ours et faucons vivants d’un gardien des bêtes vivant : +2 attaque. Nombre et entretien inchangés. |
-| Pavillon des bêtes | 1 | **Garde bestiale** | Gardien des bêtes | 300 | Gardien des bêtes : +3 défense. |
-| Crypte | 1 | **Pacte des tombes** | Toutes les classes | 350 | L'entretien d'un garde invoqué est réduit de moitié. |
-| Crypte | 1 | **Lien de moelle** | Toutes les classes | 400 | Ossuaire : entretient un garde de plus. |
-| Crypte | 1 | **Grimoires interdits** | Nécromancien | 300 | Nécromancien : +5 en attaque. |
-| Prévôté | 1 | **Rôles d'impôt** | Toutes les classes | 300 | La caisse d'un bâtiment contient 50 % de plus. |
-| Prévôté | 1 | **Patrouilles des routes** | Toutes les classes | 350 | Un percepteur transporte 50 % de plus. |
-| Prévôté | 1 | **Ordres permanents** | Prévôt | 300 | Prévôt : +3 en attaque. |
-| Poste de péage | 1 | **Exercice d'arbalète** | Garde des routes | 300 | Garde des routes : +4 en attaque. |
-| Halle de guerre | 1 | **Exercices de guerre** | Toutes les classes | 350 | Chaque ennemi tué donne 20 % d'expérience de plus à son héros. |
-| Halle de guerre | 1 | **Salle des trophées** | Toutes les classes | 400 | Chaque ennemi tué rapporte 15 % d'or de plus. |
-| Halle de guerre | 1 | **Serment de sang** | Juré de guerre | 300 | Juré de guerre : +5 en attaque. |
-| Intendance | 1 | **Garde de la bannière** | Porte-bannière | 300 | Porte-bannière : +3 en défense. |
-| Intendance | 1 | **Ravitaillement de siège** | Porte-bannière | 500 | Porte-bannières approvisionnés : +25% dégâts aux murs ; chaque frappe consomme toujours un ravitaillement. |
-| Académie | 1 | **Harmonisation tellurique** | Toutes les classes | 350 | Les sorts royaux coûtent 20 % de moins. |
-| Académie | 1 | **Lien runique** | Toutes les classes | 400 | Les compétences actives des héros sont de nouveau prêtes 15 % plus tôt. |
-| Académie | 1 | **Tranchant runique** | Lame-sort | 300 | Lame-sort : +4 en attaque. |
-| Flèche | 1 | **Cristal de concentration** | Adepte | 300 | Adepte : +5 en attaque. |
-| Guilde marchande | 1 | **Chartes de commerce** | Toutes les classes | 350 | Chaque aller-retour d'une caravane rapporte 20 % de plus. |
-| Guilde marchande | 1 | **Achats en gros** | Toutes les classes | 400 | Les bâtiments coûtent 10 % de moins. |
-| Guilde marchande | 1 | **Acier à gages** | Escorteur | 300 | Escorteur : +3 en défense. |
-| Dépôt caravanier | 1 | **Endurci par la route** | Caravanier | 300 | Caravanier : +3 en défense. |
-| Dépôt caravanier | 1 | **Contrats de fret** | Toutes les classes | 350 | Chaque aller-retour d'une caravane rapporte encore 20 % de plus. |
-| Tribunal | 1 | **Levée de fer** | Toutes les classes | 350 | Bureau des levées : ne perd rien de ce qu'il saisit. |
-| Tribunal | 1 | **Règne de la peur** | Toutes les classes | 400 | Le château et les tours d'archers subissent 15 % de moins de chaque coup. |
-| Tribunal | 1 | **Édit de zèle** | Inquisiteur | 300 | Inquisiteur : +4 en attaque. |
-| Bureau des levées | 1 | **Lourde maille** | Exécuteur | 300 | Exécuteur : +4 en défense. |
+| Pavillon des bêtes | 1 | **Remèdes d'herboriste** | Toutes les classes | 350 | Les auberges et le temple soignent de nouveau à pleine vitesse. |
+| Pavillon des bêtes | 1 | **Peaux de bête** | Gardien des bêtes | 300 | Gardien des bêtes : +3 de DÉF. |
+| Pavillon des bêtes | 1 | **Dressage de meute** | Gardien des bêtes | 450 | Les chiens, ours et faucons vivants du Gardien des bêtes gagnent +2 ATQ tant que leur maître vit. Aucun changement de nombre ni d'entretien. |
+| Pavillon des bêtes | 1 | **Garde bestiale** | Gardien des bêtes | 300 | Gardien des bêtes : +3 DÉF. |
+| Crypte | 1 | **Pacte des tombes** | Toutes les classes | 350 | L'entretien des gardes invoqués est réduit de moitié. |
+| Crypte | 1 | **Lien de moelle** | Toutes les classes | 400 | Chaque Ossuaire peut entretenir 1 garde supplémentaire. |
+| Crypte | 1 | **Grimoires interdits** | Nécromancien | 300 | Nécromancien : +5 d'ATQ. |
+| Prévôté | 1 | **Rôles d'impôt** | Toutes les classes | 300 | Les caisses des bâtiments contiennent 50 % d'or en plus. |
+| Prévôté | 1 | **Patrouilles des routes** | Toutes les classes | 350 | Les percepteurs transportent 50 % d'or en plus par trajet. |
+| Prévôté | 1 | **Ordres permanents** | Prévôt | 300 | Prévôt : +3 d'ATQ. |
+| Poste de péage | 1 | **Exercice d'arbalète** | Garde des routes | 300 | Garde des routes : +4 d'ATQ. |
+| Halle de guerre | 1 | **Exercices de guerre** | Toutes les classes | 350 | Les héros gagnent 20 % d'XP en plus par ennemi tué. |
+| Halle de guerre | 1 | **Salle des trophées** | Toutes les classes | 400 | Les ennemis abattus laissent 15 % d'or en plus. |
+| Halle de guerre | 1 | **Serment de sang** | Juré de guerre | 300 | Juré de guerre : +5 d'ATQ. |
+| Intendance | 1 | **Garde de la bannière** | Porte-bannière | 300 | Porte-bannière : +3 de DÉF. |
+| Intendance | 1 | **Ravitaillement de siège** | Porte-bannière | 500 | Porte-bannières ravitaillés : +25 % de dégâts aux murs des places fortes ; chaque coup consomme toujours 1 ravitaillement d'assaut. |
+| Académie | 1 | **Harmonisation tellurique** | Toutes les classes | 350 | Les sorts royaux coûtent 20 % d'or en moins. |
+| Académie | 1 | **Lien runique** | Toutes les classes | 400 | Les compétences actives des héros se rechargent 15 % plus vite. |
+| Académie | 1 | **Tranchant runique** | Lame-sort | 300 | Lame-sort : +4 d'ATQ. |
+| Flèche | 1 | **Cristal de concentration** | Adepte | 300 | Adepte : +5 d'ATQ. |
+| Guilde marchande | 1 | **Chartes de commerce** | Toutes les classes | 350 | Les allers-retours de caravanes rapportent 20 % d'or en plus. |
+| Guilde marchande | 1 | **Achats en gros** | Toutes les classes | 400 | Les bâtiments coûtent 10 % d'or en moins. |
+| Guilde marchande | 1 | **Acier à gages** | Escorteur | 300 | Escorteur : +3 de DÉF. |
+| Dépôt caravanier | 1 | **Endurci par la route** | Caravanier | 300 | Caravanier : +3 de DÉF. |
+| Dépôt caravanier | 1 | **Contrats de fret** | Toutes les classes | 350 | Les allers-retours de caravanes rapportent 20 % d'or supplémentaires. |
+| Tribunal | 1 | **Levée de fer** | Toutes les classes | 350 | Le Bureau des levées conserve 100 % de chaque pièce saisie. |
+| Tribunal | 1 | **Règne de la peur** | Toutes les classes | 400 | Le château et les tours à flèches subissent 15 % de dégâts en moins. |
+| Tribunal | 1 | **Édit de zèle** | Inquisiteur | 300 | Inquisiteur : +4 d'ATQ. |
+| Bureau des levées | 1 | **Lourde maille** | Exécuteur | 300 | Exécuteur : +4 de DÉF. |
 | Institut des sorts | 1 | **Hâte** | Toutes les classes | 300 | Les héros de toute classe peuvent apprendre Hâte à l'Institut des sorts. |
 | Institut des sorts | 1 | **Autoguérison** | Toutes les classes | 350 | Les héros de toute classe peuvent apprendre Autoguérison à l'Institut des sorts. |
 | Institut des sorts | 2 | **Protection** | Toutes les classes | 350 | Les héros de toute classe peuvent apprendre Protection à l'Institut des sorts. |
 | Institut des sorts | 3 | **Étincelle** | Toutes les classes | 400 | Les héros de toute classe peuvent apprendre Étincelle à l'Institut des sorts. |
-| Tour de givre | 1 | **Treillis de givre** | Toutes les classes | 400 | Tours de givre : ralentissement de 8 à 10 s ; résistance du boss maintenue, sans dégâts supplémentaires. |
-| Fanal | 1 | **Lentilles de balise** | Toutes les classes | 250 | Balises : +6 cases de vision ; sans attaque ni cumul. |
-| Autel de purification | 1 | **Portée purifiante** | Toutes les classes | 350 | Autels purifiants : rayon de 7 à 9 ; sans soins, retrait des boucliers ou remise à zéro de résistance. |
-| Guilde des alchimistes | 1 | **Fioles scellées** | Alchimiste | 300 | Alchimiste : +3 défense ; prix et réserve inchangés. |
-| Guilde des alchimistes | 2 | **Réactifs caustiques** | Alchimiste | 450 | Alchimiste : +1 dégât par dose de poison ; cinq doses, une fiole payée, réserve limitée à six. |
+| Tour de givre | 1 | **Treillis de givre** | Toutes les classes | 400 | Tours de givre : le ralentissement dure 10 s au lieu de 8 s ; la résistance au contrôle des boss reste en vigueur, sans dégâts supplémentaires. |
+| Fanal | 1 | **Lentilles de balise** | Toutes les classes | 250 | Fanaux : +6 de rayon de vue ; ni attaque ni cumul. |
+| Autel de purification | 1 | **Portée purifiante** | Toutes les classes | 350 | Autels de purification : rayon porté de 7 à 9 cases ; ni soin, ni retrait de bouclier, ni réinitialisation de la résistance au contrôle. |
+| Guilde des alchimistes | 1 | **Fioles scellées** | Alchimiste | 300 | Alchimiste : +3 DÉF ; prix des réactifs et limite de stock inchangés. |
+| Guilde des alchimistes | 2 | **Réactifs caustiques** | Alchimiste | 450 | Alchimiste : fioles de poison +1 PV/s ; toujours 5 ticks par dose, 1 fiole payée par lancer, limite de 6 fioles. |
+| Salle naine | 1 | **Acier runique** | Nain | 300 | Nain : +4 en défense. |
+| Salle naine | 1 | **Forges profondes** | Toutes les classes | 400 | Les forges naines souterraines fabriquent l'équipement en 60 % du temps habituel. |
+| Bosquet druidique | 1 | **Écorce** | Druide | 300 | Druide : +3 en défense. |
+| Bosquet druidique | 1 | **Main verte** | Toutes les classes | 350 | Les druides plantent deux fois plus vite. |
 
 - **Médecin de campagne**: N'est pas vendu à un royaume sur la voie Mort-vivant
 

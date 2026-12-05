@@ -48,7 +48,9 @@ Todas las clases de héroe del juego, escritas a partir de sus datos: las seis q
 | **Caravanero** | Comercio | Depósito | 55–115 | AGI | 3 | Disparo preciso, Evasión, Disparo múltiple, Ojo de águila, Marca de Ruta |
 | **Inquisidor** | Tiranía | Tribunal | 65–130 | INT | 3 | Dardo de fuego, Escudo de maná, Provocar, Archimago, Marca del Terror, Juramento de Hierro |
 | **Ejecutor** | Tiranía | Oficina de Tributos | 90–170 | FUE | 3 | Golpe poderoso, Muro de escudos, Berserker, Señor de la guerra, Veredicto de Cadenas |
-| **Alquimista** | — | Gremio de alquimia | 45–85 | INT | 8 | Agujas precisas, Delantal de campo, Mezcla precisa, Maestro destilador, Alquimia de campo |
+| **Alquimista** | — | Gremio de alquimia | 45–85 | INT | 8 | Dardos certeros, Delantal de campo, Mezcla precisa, Maestro destilador, Alquimia de campo |
+| **Enano** | — | Salón enano | 90–150 | FUE | 3 | Nacido de la piedra, Barba de hierro, Ritmo de martillo, Corazón de la montaña, Quiebratierra, Piel de piedra |
+| **Druida** | — | Arboleda druida | 55–95 | INT | 8 | Piel de corteza, Vigor salvaje, Tormenta de hojas, Corazón del bosque, Raíces enredadoras, Rejuvenecer, Estallido de espinas |
 <!-- hero-classes:end -->
 
 ---
@@ -191,26 +193,14 @@ Todas las clases de héroe del juego, escritas a partir de sus datos: las seis q
 
 ## Sistema de Estados
 
-Los aventureros transitan entre los siguientes estados:
-
-```
-IDLE
-  ├─→ MOVING_TO_BOUNTY
-  ├─→ EXPLORING
-  ├─→ PATROLLING
-  ├─→ REPAIRING — Solo Constructor
-  └─→ FIGHTING
-        └─→ RETURNING
-              └─→ LODGING
-                    └─→ IDLE
-```
+Los detalles de un héroe dicen qué está haciendo. Desde **Inactivo** sale **Yendo a la misión**, **Explorando**, **Patrullando** o **Reparando** (solo el Constructor), o empieza a estar **En combate**; tras un combate va **Regresando** a casa, luego **Descansando** y después vuelve a estar **Inactivo**.
 
 ---
 
 ## Sistema de Alojamiento
 
 - Los aventureros van a descansar y curarse con poca vida al lugar más cercano con sitio: su propio gremio (el que los reclutó o al que se mudaron), una posada o un campamento salvaje. El castillo solo acoge a un héroe sin gremio; el que tiene el gremio lleno espera allí una cama. Entre lugares casi igual de cerca, su propio gremio va primero (cuenta 8 casillas más cerca); el que huye para salvar la vida toma el más cercano
-- Los aventureros alojados entran en el estado **LODGING**: desaparecen del mapa y se vuelven invulnerables
+- Los aventureros alojados aparecen como **Descansando**: desaparecen del mapa y se vuelven invulnerables
 - Cada edificio puede alojar hasta **3** huéspedes
 - Si un edificio es destruido, todos los huéspedes en su interior son liberados inmediatamente
 - Los aventureros abandonan el alojamiento automáticamente una vez que su HP se restaura por completo
@@ -223,7 +213,7 @@ IDLE
 |----------|-------------|
 | Nivel máximo | 20 |
 | XP base | 40 XP (para alcanzar Nv. 2) |
-| Fórmula de XP | `40 × 1.6^(level-1)` |
+| XP para el siguiente nivel | 40, multiplicado por 1,6 por cada nivel después del primero (40 en el nivel 1, 64 en el nivel 2, unos 102 en el nivel 3) |
 | XP por eliminación | Varía según el tipo de enemigo (10 – 160 XP) |
 | XP por golpe | Cada golpe otorga 1/5 de la XP de eliminación |
 | Baja compartida | El oro y la XP de una baja se reparten sin añadir nada: el héroe que dio el último golpe se queda con el 60 % cuando otros participan, y el resto va a partes iguales a un máximo de 3 héroes que luchan en 6 casillas o que, en 10 casillas, atendieron a otro héroe en los últimos 30 segundos |
@@ -241,21 +231,19 @@ Cada aventurero tiene cuatro valores de personalidad (0.0 – 1.0) que influyen 
 
 | Rasgo | Efecto |
 |-------|--------|
-| **Codicia (gold)** | Valores más altos significan que el aventurero se preocupa más por la recompensa |
-| **Seguridad (safety)** | Valores más altos significan que el aventurero evita el peligro |
-| **Gloria (glory)** | Valores más altos significan que el aventurero prefiere misiones de combate |
-| **Curiosidad (curiosity)** | Valores más altos significan que el aventurero prefiere la exploración |
+| **Codicia** | Valores más altos significan que el aventurero se preocupa más por la recompensa |
+| **Seguridad** | Valores más altos significan que el aventurero evita el peligro |
+| **Gloria** | Valores más altos significan que el aventurero prefiere misiones de combate |
+| **Curiosidad** | Valores más altos significan que el aventurero prefiere la exploración |
 
 Los detalles de un héroe muestran cada valor con una palabra: **baja** por debajo de 0,35, **moderada** hasta 0,7 y **alta** desde 0,7.
 
-**Fórmula de Atracción de Recompensa**:
+**Cómo valora un héroe una recompensa**:
 
-```
-level_scale = max(1, level × 0.6)
-attraction  = reward / 100 / level_scale × greed + fame × glory - danger × safety
-            + 0.3 × curiosity (Explore only) + renown bonus
-            - distance × 0.02 / level_scale - danger × 2 (when HP < 40%)
-```
+- El pago cuenta según la codicia del héroe, una centésima por cada moneda de oro, y cuenta menos cuanto más alto es su nivel (desde el nivel 2 el héroe lo divide por su nivel × 0,6)
+- La fama de la recompensa cuenta según su gloria, y el peligro en su contra según su prudencia
+- Una recompensa de Exploración gana algo más con un héroe curioso (0,3 × curiosidad), y el renombre suma un poco
+- La distancia resta, de nuevo menos cuanto más alto es el nivel, y un héroe por debajo del 40 % de su salud cuenta el peligro dos veces más
 
 - Un marcador de **Advertencia** nunca se acepta
 - Una recompensa inferior a **nivel × 20** de oro se rechaza de entrada
@@ -270,7 +258,7 @@ attraction  = reward / 100 / level_scale × greed + fame × glory - danger × sa
 Un héroe sin nada que hacer compara todo lo que tiene a su alcance y elige lo mejor: una misión, un recado en la ciudad o explorar.
 
 - **Recados**: comprar mejor equipo en la herrería, reponer pociones en el mercado, estudiar en la biblioteca, pasar una velada en la posada (15 de oro; una fuente o un jardín es gratis) o volver a casa cuando está herido o cansado. Cada uno requiere el edificio, el oro y una necesidad real, y el héroe camina hasta ese edificio para hacerlo. Mientras haya un monstruo a la vista o una guarida conocida en pie, un héroe sano no se toma la tarde libre: va por el más cercano que se atreva a enfrentar (una guarida a cualquier nivel, también el 1, si su gusto por la gloria supera su cautela) o explora. Donde se vio un monstruo hace poco se sigue cazando tres minutos, hasta que la corona ve el sitio vacío; el héroe que no marcha sobre una guarida conocida caza a su alrededor, fuera de su propio alcance del muro.
-- **Compromiso**: un héroe termina el viaje que empezó. Solo abandona una exploración, pasados 150 ticks, por algo claramente mejor. El peligro sigue siendo lo primero: un héroe malherido va al lugar de descanso más cercano.
+- **Compromiso**: un héroe termina el viaje que empezó. Solo abandona una exploración, pasados 30 segundos, por algo claramente mejor. El peligro sigue siendo lo primero: un héroe malherido va al lugar de descanso más cercano.
 - **Fortalezas**: a cualquier nivel, también el 1, los héroes audaces marchan por su cuenta contra las fortalezas enemigas conocidas cuando se atreven con una a solas; cualquier héroe puede saquearlas, el ladrón el que más.
 - **Apoyo**: un héroe cuya clase atiende a otros (cura, protege, anima o los cubre) y que no tiene trabajo propio camina con un grupo: el héroe más cercano en 30 casillas que va hacia el trabajo de una recompensa o una marcha, o que está en combate, y cuyo trabajo se atreve a afrontar con ese grupo. Lo sigue cuando se mueve y lo deja cuando el grupo muere, se detiene o vuelve a casa, cuando él mismo está herido o tras 2 minutos.
 - **Memoria**: un héroe guarda algunas cosas que le pasaron, cada una durante unos minutos. Aquel cuyo gremio fue atacado valora un 30 % más las recompensas de defensa; aquel a quien otro héroe ayudó estando malherido, o que cobró una recompensa junto a otro, valora más una recompensa que tenga ese héroe; aquel que volvió a casa malherido, o vio caer a un héroe así, quiere mejores probabilidades a 12 casillas del lugar. El panel del héroe muestra lo que recuerda.
@@ -278,7 +266,7 @@ Un héroe sin nada que hacer compara todo lo que tiene a su alcance y elige lo m
 - **Lo que muestra un héroe**: un héroe se encoge cuando lo golpean, levanta una mano cuando se activa su habilidad, celebra cuando sube de nivel y se desploma donde cae antes de que el polvo se lo lleve. Con «reducir el movimiento» (Ajustes) no hace nada de esto.
 - **Inclinaciones de clase**: cada clase tiene sus costumbres. Los guerreros luchan hasta quedar malheridos y les gusta asaltar fortalezas; los magos se quedan cerca de la ciudad, se retiran pronto y les gusta estudiar; los exploradores viajan lejos y prefieren las misiones de exploración; los ladrones van a por la misión mejor pagada y roban en fortalezas; los guardias y los constructores se quedan en la ciudad. La cautela y la curiosidad de cada héroe lo matizan un poco, y su panel muestra sus inclinaciones. El radio de cada héroe también es propio: cuanto más audaz y curioso es, más se aleja del castillo, de modo que dos héroes de la misma clase no se quedan en el mismo terreno. El héroe busca primero la tierra desconocida dentro de su radio; cuando no queda ninguna, se aleja un poco más y cruza hasta el otro lado de su radio en lugar de dar vueltas alrededor del pueblo.
 - **Devolver el golpe**: si un monstruo ha atacado a un héroe en los últimos dos segundos más o menos (un mordisco, un golpe, una flecha o una habilidad; también cuenta un golpe esquivado), el héroe responde: va primero a por ese mismo monstruo, antes que cualquier otra cosa (su viaje, un robo, un recado), esté donde esté; si le dispara desde fuera de su vista, camina hasta él, y lo combate en cuanto lo tiene al alcance. Lo hacen todas las clases, también el Constructor, que si no nunca lucha y solo pelea contra el monstruo que lo golpeó. La respuesta dura mientras ese monstruo viva y se le pueda encontrar: a la vista del héroe, o aún visible en el mapa por haber atacado a un héroe. Termina cuando el monstruo cae o se pierde de vista, o cuando al héroe le falla el valor y decide huir; entonces el héroe deja la persecución y vuelve a decidir. Un héroe que va camino de casa o a descansar no responde. El monstruo que atacó a un héroe se ve en el mapa durante 10 segundos, esté donde esté, para que el atacante se vea enseguida.
-- **Huir de un combate**: por debajo de la mitad de sus HP, un héroe en combate se plantea huir al 50%, 40%, 30%, 20% y 10% de sus HP, una vez en cada escalón, y cuanto más bajo ha caído, más probable es que huya. Las ganas de huir dependen de la prudencia de su clase y de su propio deseo de seguridad; las clases que luchan hasta la muerte (Caballero Sepulcral, Juramentado, Ejecutor, Caballero del Escudo) huyen con una décima parte de las ganas de la más prudente. Probabilidad de haber huido cuando un combate deja al héroe al 10%: Mago, alrededor del 92%; Explorador, del 68%; Guerrero, del 55%; Juramentado, del 19%. Un héroe al que le devuelve el golpe el monstruo que atacó decide igual. Cuando ya no queda ningún monstruo cerca, un héroe por debajo del punto de retirada de su clase se va a curar.
+- **Huir de un combate**: por debajo de la mitad de sus HP, un héroe en combate se plantea huir al 50%, 40%, 30%, 20% y 10% de sus HP, una vez en cada escalón, y cuanto más bajo ha caído, más probable es que huya. Cada vez sopesa su miedo frente a su valor. Su miedo es la suma del miedo del monstruo más feroz que tiene cerca (cada tipo de monstruo tiene el suyo: rata gigante 1, goblin 3, esqueleto 6, trol 14, dragón 18, y uno de élite, más), de lo honda que es su herida y de lo dispuesta a huir que está su clase (su punto de retirada, del 15% al 50% de los HP, que el propio afán de seguridad del héroe mueve un poco; las clases que luchan hasta la muerte, Caballero Sepulcral, Juramentado, Ejecutor y Caballero del Escudo, no suman nada). Su valor es su nivel, lo que añade un rasgo audaz (Valiente y Fanático 4, Estoico y Elegido 3, Robusto 2) y la entereza que le da lo que lleva puesto. Cuanto más supera su miedo a su valor, más probable es que huya. Un héroe de nivel 1 frente a un monstruo de miedo 5 ya ha huido cuando un combate lo deja al 10% en torno al 83% de las veces si es Mago, el 64% si es Explorador, el 55% si es Guerrero y el 32% si es Juramentado; a nivel 20 es el 62%, el 27%, el 12% y casi nunca, y contra un trol a nivel 1, el 89%, el 76%, el 69% y el 51%. Un héroe al que le devuelve el golpe el monstruo que atacó decide igual. Cuando ya no queda ningún monstruo cerca, un héroe por debajo del punto de retirada de su clase se va a curar.
 - **Leer a un héroe**: el panel de un héroe dice qué hace y por qué, adónde va, qué necesita y cuál es su postura ante cada misión abierta: en camino, ocupado o el motivo por el que la rechazó, con la recompensa que le haría cambiar de idea. El panel de una misión agrupa a los héroes por esos motivos, los más fáciles de convencer primero. El panel termina con el historial del héroe, sus ocho últimos hechos con la hora de juego de cada uno: el equipo que compró y lo que estudió, las misiones que aceptó y lo que lo decidió (la paga, otros que ya estaban en ella o lo que recuerda), lo que cobró y junto a quién, quién acudió en su ayuda cuando estaba malherido y cuándo volvió a casa.
 
 ## Aventureros y facciones
@@ -306,13 +294,11 @@ Los detalles del héroe muestran hasta tres compañeros, el origen del vínculo 
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Combinaciones de combate
 
-Cada prueba independiente empieza con ocho héroes de nivel 8. El capital total de 7000 oro incluye edificios, mejoras necesarias, investigaciones, una poción por héroe, reactivos o suministros finitos y 200 oro por héroe. El resto queda en el tesoro. Los héroes deciden sus movimientos y habilidades; guíalos con edificios y recompensas. Cada enemigo es veterano o más fuerte y marcha sin ser visto desde lejos contra el castillo; una prueba dura hasta 20 minutos.
-
-Ambas variantes ganaron con las semillas 17 y 73. Los tiempos representan el encuentro inicial, no una campaña entera. Los defensores vivos permanecen tras caer el puesto.
+Cada prueba independiente empieza con ocho héroes de Nv. 8 y 7000 de oro de capital total que cubren edificios, mejoras necesarias, investigación, una poción por héroe, reactivos o suministros de asedio finitos y 200o por héroe (el resto queda en el tesoro). Los héroes se mueven y lanzan habilidades por su cuenta; guíalos con edificios y misiones. Cada enemigo es veterano o superior y marcha sin ser visto desde lejos; cada prueba dura hasta 20 minutos.
 
 #### Resistencia con escudos
 
-Escudos y curación necesitan atacantes contra armaduras.
+Escudos y curación siguen necesitando atacantes para abrir armaduras pesadas.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -321,7 +307,7 @@ Escudos y curación necesitan atacantes contra armaduras.
 
 #### Control con veneno
 
-El veneno requiere reactivos pagados y pierde valor ante purificación y objetivos dispersos.
+El veneno gasta frascos pagados y pierde fuerza ante purificación o enemigos dispersos.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -330,7 +316,7 @@ El veneno requiere reactivos pagados y pierde valor ante purificación y objetiv
 
 #### Torres a distancia
 
-Las torres cubren zonas fijas; cazadores y zapadores amenazan la retaguardia expuesta.
+Las torres defienden terreno fijo; cazadores y zapadores castigan una retaguardia expuesta.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -339,7 +325,7 @@ Las torres cubren zonas fijas; cazadores y zapadores amenazan la retaguardia exp
 
 #### Expedición con animales
 
-Los animales dependen de guardianes vivos; un frente resistente retrasa su ataque.
+Los compañeros dependen de guardianes vivos; una primera línea sólida frena su embestida.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -348,7 +334,7 @@ Los animales dependen de guardianes vivos; un frente resistente retrasa su ataqu
 
 #### Asalto cuerpo a cuerpo
 
-El asalto cuerpo a cuerpo es vulnerable a zonas venenosas y fuego cruzado.
+Una carga rápida cuerpo a cuerpo es vulnerable a nubes de veneno y fuego cruzado.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -357,7 +343,7 @@ El asalto cuerpo a cuerpo es vulnerable a zonas venenosas y fuego cruzado.
 
 #### Brecha de asedio
 
-Los suministros de asedio son finitos. Protege su ruta y derriba el puesto antes de los refuerzos.
+Los suministros de asedio son finitos; protege la ruta de abasto y arrasa la guarida antes de que lleguen refuerzos.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|

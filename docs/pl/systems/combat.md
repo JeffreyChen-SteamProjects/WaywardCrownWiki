@@ -8,10 +8,10 @@ Walka jest w pełni automatyczna. Poszukiwacze przygód i wrogowie wchodzą w st
 
 ## Przebieg walki
 
-1. **Wykrycie** — Poszukiwacz przygód dostrzega wroga w swoim polu widzenia (sprawdzane co 2 tick)
+1. **Wykrycie** — Poszukiwacz przygód dostrzega wroga w swoim polu widzenia (rozgląda się kilka razy na sekundę)
 2. **Zbliżanie** — Jeśli wróg jest widoczny, ale poza zasięgiem ataku, poszukiwacz przygód go ściga
 3. **Atak** — Gdy znajdą się w zasięgu ataku, obie strony zaczynają walczyć
-4. **Rozstrzygnięcie** — Obrażenia są rozstrzygane co 5 tick
+4. **Rozstrzygnięcie** — Ciosy padają raz na sekundę
 
 ---
 
@@ -19,22 +19,18 @@ Walka jest w pełni automatyczna. Poszukiwacze przygód i wrogowie wchodzą w st
 
 ### Poszukiwacz przygód atakujący wroga
 
-| Typ | Formuła obrażeń |
+| Typ | Obrażenia |
 |-----|-----------------|
-| Walka wręcz | `ATK × 2` (globalny mnożnik obrażeń) |
-| Dystansowy | `ATK` (obrażenia od pocisku, bez mnożnika) |
+| Walka wręcz | Dwukrotność ataku (ATK × 2) |
+| Dystansowy | Atak (ATK), niesiony przez pocisk |
 
 ### Wróg atakujący poszukiwacza przygód
 
-```
-Obrażenia = (ATK wroga + random(0~2)) × 2
-```
+Obrażenia = (ATK wroga + losowo od 0 do 2) × 2
 
 ### Obrona
 
-```
-Rzeczywiste obrażenia = max(1, Obrażenia - DEF)
-```
+Otrzymane obrażenia = obrażenia minus DEF celu, ale zawsze co najmniej 1
 
 ### Unik
 
@@ -46,6 +42,7 @@ Rzeczywiste obrażenia = max(1, Obrażenia - DEF)
 | Złodziej: Uniki | +10% |
 | Złodziej: Taniec cieni | +18% |
 | Łowca: Przełamanie wiatru | +25% |
+| Uciekający poszukiwacz przygód | co najmniej 60% (własny wskaźnik, jeśli wyższy) |
 
 ---
 
@@ -55,16 +52,16 @@ Każda jednostka walcząca na dystans wystrzeliwuje własny pocisk, więc strza�
 
 | Klasa | Typ pocisku |
 |-------|------------|
-| Łowca | Strzała (arrow) |
-| Tropiciel | Oszczep (javelin) |
-| Strażnik Traktów | Bełt kuszy (bolt) |
-| Mag | Kula ognia (fireball) |
-| Adept | Odłamek światła (light_shard) |
-| Goblin łucznik (wróg) | Prymitywna strzała (goblin_arrow) |
-| Mroczny kultysta (wróg) | Mroczna kula (dark_orb) |
-| Smok (wróg) | Struga ognia (dragon_flame) |
+| Łowca | Strzała |
+| Tropiciel | Oszczep |
+| Strażnik Traktów | Bełt kuszy |
+| Mag | Kula ognia |
+| Adept | Odłamek światła |
+| Goblin łucznik (wróg) | Prymitywna strzała |
+| Mroczny kultysta (wróg) | Mroczna kula |
+| Smok (wróg) | Struga ognia |
 
-Pociski lecą w kierunku celu co tick po wystrzeleniu i zadają obrażenia przy trafieniu. Każdy jest rysowany zgodnie z kierunkiem lotu: ten, który leci w górę mapy, widać od tyłu, a ten, który leci w poprzek, z boku.
+Pociski lecą w kierunku celu po wystrzeleniu i zadają obrażenia przy trafieniu. Każdy jest rysowany zgodnie z kierunkiem lotu: ten, który leci w górę mapy, widać od tyłu, a ten, który leci w poprzek, z boku.
 
 ---
 
@@ -103,8 +100,10 @@ Za każdym razem, gdy poszukiwacz przygód trafia wroga — czy to wręcz, czy p
 
 ### Warunki ucieczki poszukiwacza przygód
 
-- HP < 30% (HP_CRITICAL)
+- Poniżej 30% zdrowia
 - Prawdopodobieństwo ucieczki zależy od cechy osobowości Bezpieczeństwo
+- Złodziej idący okraść twierdzę lub ją okradający porównuje każdego potwora w zasięgu wzroku (i tych wokół twierdzy) z własną siłą; gdy uzna, że nie wygra, porzuca złoto i ucieka
+- Bohater w trakcie walki nie próbuje kraść: dopóki walka trwa, nie zaczyna kradzieży i nie bierze złota. Rozpoczęta kradzież czeka, a po walce bohater na nowo ocenia, czy odważy się ją dokończyć
 
 ### Użycie mikstur
 

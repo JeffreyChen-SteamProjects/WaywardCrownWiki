@@ -52,10 +52,10 @@ The Goblin Fortress and Undead Castle can each appear at most once on the entire
 |------|-------|
 | HP | 2,500 |
 | Max Guards | 3 |
-| Guard Refill | One every 150 ticks (~30 seconds) up to the maximum |
+| Guard Refill | One every 30 seconds up to the maximum |
 | Gold Theft | 5g × (1 + luck ÷ 10) |
 | Attack Damage | 8 + ATK/4 |
-| Theft Cooldown | 45 ticks |
+| Theft Cooldown | 9 seconds |
 
 ---
 
@@ -90,7 +90,7 @@ A map never gets more strongholds back than it began with, and one that began wi
 
 1. Adventurers reach the vicinity of the stronghold
 2. They first engage the **guard enemies** (up to 3)
-3. While near the stronghold, they can **steal gold**
+3. While near the stronghold, they can **steal gold**, but not in the middle of a fight: the theft waits until the fight is over
 4. Once the gold is depleted, they can **attack the walls**
 5. When wall HP reaches zero, the stronghold is destroyed
 

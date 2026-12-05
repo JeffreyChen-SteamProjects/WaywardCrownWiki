@@ -8,10 +8,10 @@ Der Kampf läuft vollständig automatisch ab. Abenteurer und Feinde kämpfen, so
 
 ## Kampfablauf
 
-1. **Erkennung** — Ein Abenteurer entdeckt einen Feind in seinem Sichtfeld (wird alle 2 Ticks geprüft)
+1. **Erkennung** — Ein Abenteurer entdeckt einen Feind in seinem Sichtfeld (er sieht sich mehrmals pro Sekunde um)
 2. **Annäherung** — Ist der Feind sichtbar, aber außerhalb der Angriffsreichweite, verfolgt der Abenteurer ihn
 3. **Angriff** — Sobald beide in Angriffsreichweite sind, beginnt der Kampf
-4. **Auswertung** — Der Schaden wird alle 5 Ticks verrechnet
+4. **Auswertung** — Schläge treffen einmal pro Sekunde
 
 ---
 
@@ -19,22 +19,18 @@ Der Kampf läuft vollständig automatisch ab. Abenteurer und Feinde kämpfen, so
 
 ### Abenteurer greift Feind an
 
-| Typ | Schadensformel |
+| Typ | Schaden |
 |-----|---------------|
-| Nahkampf | `ATK × 2` (globaler Schadensmultiplikator) |
-| Fernkampf | `ATK` (Projektilschaden, kein Multiplikator) |
+| Nahkampf | Doppelter Angriff (ATK × 2) |
+| Fernkampf | Sein Angriff (ATK), vom Projektil getragen |
 
 ### Feind greift Abenteurer an
 
-```
-Schaden = (Feind-ATK + Zufall(0~2)) × 2
-```
+Schaden = (ATK des Feindes + zufällig 0 bis 2) × 2
 
 ### Verteidigung
 
-```
-Tatsächlicher Schaden = max(1, Schaden - DEF)
-```
+Erlittener Schaden = der Schaden abzüglich der DEF des Ziels, aber immer mindestens 1
 
 ### Ausweichen
 
@@ -46,6 +42,7 @@ Tatsächlicher Schaden = max(1, Schaden - DEF)
 | Dieb: Ausweichmanöver | +10% |
 | Dieb: Schattentanz | +18% |
 | Waldläufer: Windbruch | +25% |
+| Fliehender Abenteurer | mindestens 60% (die eigene Rate, wenn höher) |
 
 ---
 
@@ -55,16 +52,16 @@ Jede Einheit, die aus der Ferne kämpft, verschießt ein eigenes Projektil, soda
 
 | Klasse | Projektiltyp |
 |--------|-------------|
-| Waldläufer | Pfeil (arrow) |
-| Pfadfinder | Wurfspeer (javelin) |
-| Straßenwächter | Armbrustbolzen (bolt) |
-| Magier | Feuerball (fireball) |
-| Adept | Lichtsplitter (light_shard) |
-| Goblin-Bogenschütze (Feind) | Grober Pfeil (goblin_arrow) |
-| Dunkler Kultist (Feind) | Dunkle Kugel (dark_orb) |
-| Drache (Feind) | Flammenstoß (dragon_flame) |
+| Waldläufer | Pfeil |
+| Pfadfinder | Wurfspeer |
+| Straßenwächter | Armbrustbolzen |
+| Magier | Feuerball |
+| Adept | Lichtsplitter |
+| Goblin-Bogenschütze (Feind) | Grober Pfeil |
+| Dunkler Kultist (Feind) | Dunkle Kugel |
+| Drache (Feind) | Flammenstoß |
 
-Projektile bewegen sich nach dem Abfeuern jeden Tick auf das Ziel zu und verursachen beim Treffer Schaden. Jedes wird in der Richtung gezeichnet, in die es fliegt: Eines, das die Karte hinauffliegt, sieht man von hinten, eines, das quer fliegt, von der Seite.
+Projektile fliegen nach dem Abfeuern auf das Ziel zu und verursachen beim Treffer Schaden. Jedes wird in der Richtung gezeichnet, in die es fliegt: Eines, das die Karte hinauffliegt, sieht man von hinten, eines, das quer fliegt, von der Seite.
 
 ---
 
@@ -103,8 +100,10 @@ Jedes Mal, wenn ein Abenteurer einen Feind trifft — ob im Nahkampf oder mit ei
 
 ### Fluchtbedingungen für Abenteurer
 
-- LP < 30% (LP_KRITISCH)
+- Unter 30 % seiner Lebenspunkte
 - Die Fluchtwahrscheinlichkeit wird durch die Persönlichkeitseigenschaft Sicherheit beeinflusst
+- Ein Dieb auf dem Weg zu einer Festung oder beim Plündern vergleicht jedes Monster in seiner Sichtweite (und die um die Festung) mit seiner eigenen Stärke; glaubt er, nicht gewinnen zu können, lässt er das Gold liegen und flieht
+- Ein Held im Kampf versucht keinen Diebstahl: Bis der Kampf vorbei ist, fängt er keinen an und nimmt kein Gold. Ein begonnener Diebstahl ruht, und nach dem Kampf wägt der Held neu ab, ob er sich noch traut
 
 ### Trankverwendung
 

@@ -13,7 +13,7 @@ title: "Wayward Crown"
 - **Économie approfondie** — Équilibrez les récompenses de primes, les investissements en bâtiments, les taxes du marché et les dépenses des aventuriers
 - **Batailles à grande échelle** — Supporte des milliers d'aventuriers et des dizaines de milliers d'ennemis simultanément sur le champ de bataille
 - **Niveaux personnalisés** — Éditeur de cartes et éditeur de campagnes intégrés pour créer et partager vos propres scénarios
-- **Système de plugins** — Modifiez les classes, ennemis et bâtiments intégrés et ajoutez des packs de langue sans modifier le code source
+- **Système de plugins** — Modifiez les classes, ennemis et bâtiments intégrés et ajoutez des packs de langue, avec les outils de création du jeu lui-même
 - **15 langues** — Anglais, chinois traditionnel, chinois simplifié, japonais, coréen, russe, allemand, français et plus
 
 ---
@@ -22,10 +22,10 @@ title: "Wayward Crown"
 
 | Mode | Description |
 |------|-------------|
-| **Tutoriel** | Le premier bouton du menu principal : cinq chapitres qui apprennent le jeu pas à pas |
+| **Tutoriel** | Le premier bouton du menu principal : six chapitres qui apprennent le jeu pas à pas |
 | **Bac à sable** | Un royaume libre commencé de zéro sur une grande carte générée aléatoirement, avec difficulté et taille de carte ajustables et un boss facultatif |
 | **Carte personnalisée** | Chargez des niveaux créés avec l'éditeur de cartes |
-| **Campagne** | Scénarios à plusieurs niveaux, comprend une campagne tutoriel intégrée (5 niveaux) |
+| **Campagne** | Scénarios à plusieurs niveaux, comprend une campagne tutoriel intégrée (6 niveaux) |
 | **Charger une sauvegarde** | Continuez une partie précédente |
 
 ---

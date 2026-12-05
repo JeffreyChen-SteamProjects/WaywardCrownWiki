@@ -13,7 +13,7 @@ title: "Wayward Crown"
 - **Głęboka ekonomia** — Balansuj wypłaty za zlecenia, inwestycje w budynki, podatki rynkowe i wydatki poszukiwaczy przygód
 - **Bitwy na dużą skalę** — Obsługuje tysiące poszukiwaczy przygód i dziesiątki tysięcy wrogów na polu bitwy jednocześnie
 - **Niestandardowe poziomy** — Wbudowany edytor map i edytor kampanii do tworzenia i udostępniania własnych scenariuszy
-- **System pluginów** — Zmieniaj wbudowane klasy, wrogów i budynki oraz dodawaj pakiety językowe bez modyfikowania kodu źródłowego
+- **System pluginów** — Zmieniaj wbudowane klasy, wrogów i budynki oraz dodawaj pakiety językowe za pomocą własnych narzędzi twórcy w grze
 - **15 języków** — Angielski, chiński tradycyjny, chiński uproszczony, japoński, koreański, rosyjski, niemiecki, francuski i inne
 
 ---
@@ -22,10 +22,10 @@ title: "Wayward Crown"
 
 | Tryb | Opis |
 |------|------|
-| **Samouczek** | Pierwszy przycisk menu głównego: pięć rozdziałów, które krok po kroku uczą gry |
+| **Samouczek** | Pierwszy przycisk menu głównego: sześć rozdziałów, które krok po kroku uczą gry |
 | **Tryb piaskownicy** | Wolne królestwo zaczynane od zera na losowo wygenerowanej dużej mapie, z regulowaną trudnością i rozmiarem mapy oraz opcjonalnym bossem |
 | **Mapa niestandardowa** | Wczytaj poziomy stworzone w edytorze map |
-| **Kampania** | Scenariusze wielopoziomowe, zawiera wbudowaną kampanię samouczka (5 poziomów) |
+| **Kampania** | Scenariusze wielopoziomowe, zawiera wbudowaną kampanię samouczka (6 poziomów) |
 | **Wczytaj grę** | Kontynuuj poprzednią grę |
 
 ---

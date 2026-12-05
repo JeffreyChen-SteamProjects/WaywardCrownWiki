@@ -20,7 +20,7 @@ Standalone maps and campaign levels share objectives, defeat rules, triggers and
 - **Randomize** — Generate a random map to start from
 - **Undo / Redo** — Up to 30 steps (Ctrl+Z / Ctrl+Y)
 - **Map Settings** — Size (100 – 1000 tiles per side), name, author and other details, starting gold and a victory condition
-- **Save/Load** — Save maps to the `maps/` directory; Close, Esc and New ask before dropping unsaved changes (Save / Discard / Cancel), and discarding a campaign that was never saved removes its folder again
+- **Save/Load** — Save the map under its name; Close, Esc and New ask before dropping unsaved changes (Save / Discard / Cancel), and discarding a campaign that was never saved removes its folder again
 - **Objects…** — Edit hero classes, monsters, buildings, strongholds and bosses in a content pack of your own, in the object editor. The button lists your packs and **New content pack…**, and needs no saved map. A pack is a plugin that stands by itself; saving it loads the content again, so what it defines can be placed at once. A map or campaign comes to require a pack only when it is saved with something of the pack's on it
 - **Test play** — Start the saved map, or the campaign at the level being edited, in a game of its own, with the content packs it requires and nothing else of yours
 - **Panels** — The brushes and the map's rules (or the campaign) are panels of tabs beside the map: drag one to the other side or out of the window, close it, and bring it back with **Panels**. Terrains, buildings, strongholds and bosses are chosen by their pictures, and the editor and the windows it opens (the object editor, the trigger editor, the map's details) can be maximised
@@ -31,12 +31,12 @@ A map holds the heroes and the monsters you place: they stand there when the gam
 
 - Grassland, Forest, Mountain, Water, Desert, Road, Mud, Swamp, Snow, Hills, Badlands, Meadow
 
-### Save Format
+### What a Map Keeps
 
-Maps are stored in JSON format in the `maps/` directory and include:
+A saved map keeps:
 
-- Terrain data (a compressed NumPy array)
-- Height data
+- Its terrain
+- Its heights
 - Buildings, Enemy Strongholds, treasure chests, and the heroes and monsters placed
 - Castle position
 - Map details, starting gold and victory condition
@@ -52,7 +52,7 @@ Campaigns are created, opened, imported and exported on the Campaigns tab of the
 ### Features
 
 - **Level Ordering** — Move levels up and down with the arrow buttons
-- **Victory Conditions** — Set victory conditions for each level, including the stronghold type for `destroy_building`
+- **Victory Conditions** — Set victory conditions for each level, including the stronghold type for *Destroy every structure of a kind*
 - **Story Text** — Set intro and completion text
 - **Starting Resources** — Set the initial gold for each level
 - **Carry-over** — Keep gold, adventurers and research from the previous level
@@ -64,37 +64,32 @@ Campaigns are created, opened, imported and exported on the Campaigns tab of the
 
 ### Victory Condition Options
 
-The editors list these by name, in your language; the type below is what a map or a campaign file stores.
+The editors list these by name, in your language.
 
-| Type | Description |
+| Victory condition | Description |
 |------|-------------|
-| `free` | Free mode, no victory condition |
-| `destroy_enemy_buildings` | Destroy all enemy outposts |
-| `survive_ticks` | Survive for a specified duration |
-| `reach_gold` | Accumulate a specified amount of gold |
-| `destroy_building` | Destroy a specific type of outpost |
-| `defend` | Defend the Castle for a specified duration |
-| `collect_chests` | Collect all treasure chests |
-| `defeat_boss` | Defeat a named boss, placed on the map or started by a trigger |
-| `secure_trade` | See a number of caravan round trips paid and destroy all enemy outposts |
+| **No objective** | Free mode, no victory condition |
+| **Destroy every enemy structure** | Destroy all enemy outposts |
+| **Survive for a time** | Survive for a specified duration |
+| **Accumulate gold** | Accumulate a specified amount of gold |
+| **Destroy every structure of a kind** | Destroy a specific type of outpost |
+| **Keep the castle alive for a time** | Defend the Castle for a specified duration |
+| **Open every chest** | Collect all treasure chests |
+| **Defeat a named boss** | Defeat a named boss, placed on the map or started by a trigger |
+| **Caravan round trips and no enemy structures left** | See a number of caravan round trips paid and destroy all enemy outposts |
+| **Return from a dungeon with loot** | Bring a party back from a dungeon with its finds a number of times |
 
-### Save Structure
+### What a Campaign Keeps
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Campaign metadata
-├── level1.json           # Level 1 map
-├── level2.json           # Level 2 map
-└── level3.json           # Level 3 map
-```
+A campaign keeps its name, author and description, every level's settings and one map for each level together, in a folder of its own; the map manager exports and imports it whole.
 
 ---
 
 ## Sharing Custom Content
 
-- Map and campaign folders can be shared by simply copying them, or with the map manager's export and import
-- Place received maps into `maps/` to load them from the main menu
-- Place received campaigns into `campaigns/` to see them in the main menu
+- Maps and campaigns are shared with the map manager's export and import
+- A map you import is listed on the Maps tab, ready to play from the main menu
+- A campaign you import is listed on the Campaigns tab and in the main menu's campaigns
 - When the game runs through Steam, the map manager's **Publish to Workshop** puts one of your maps or campaigns on the Steam Workshop, and the ones you subscribe to appear in its lists marked [Workshop]. Steam keeps those up to date, so they cannot be edited, renamed or deleted; **Duplicate** makes a map of your own
 - A content pack is installed by itself: publish it or share its ZIP on its own, and whoever installs it finds its classes, monsters, buildings and strongholds in their own games, with no map needed. A map or campaign that places something from a pack requires that plugin: publish the pack first (the publish window then suggests the pack's Workshop item as a required item)
 

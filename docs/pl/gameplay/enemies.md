@@ -8,44 +8,54 @@ Wrogowie pojawiają się naturalnie na dzikich obszarach mapy, zagrażając twoi
 
 ## Typy wrogów
 
-| Wróg | HP | ATK | DEF | Szybkość | XP | Złoto | Zasięg ataku | Wizja | Teren pojawienia | Poziom zagrożenia |
-|------|-----|-----|-----|----------|-----|-------|-------------|-------|-----------------|-------------------|
-| **Szlam** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Las | 1 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Góry | 2 |
-| **Szkielet** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Góry | 3 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Las | 4 |
-| **Smok** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Góry | 5 |
-| **Wilkor** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Las | 2 |
-| **Ork siłacz** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Góry | 4 |
-| **Goblin łucznik** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Góry | 3 |
-| **Piaskowa zjawa** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Pustynia | 3 |
-| **Mroczny kultysta** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Las | 3 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Góry | 5 |
-| **Olbrzymi pająk** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Las | 2 |
-| **Olbrzymi szczur** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Łąka | 1 |
-| **Bandyta** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Łąka | 2 |
-| **Harpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Łąka | 3 |
-| **Pikinier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Góry | 3 |
-| **Tarczownik** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Góry | 4 |
-| **Saper** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Las | 4 |
-| **Bestia oblężnicza** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Góry | 5 |
-| **Gobliński szaman** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Las | 2 |
-| **Bandycki sabotażysta** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Las | 3 |
-| **Jadowity skorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Pustynia | 3 |
-| **Piaskowcowy strażnik** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Pustynia | 4 |
-| **Gobliński przewoźnik** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Wrogi nekromanta** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Góry | 4 |
-| **Łowca widm** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Góry | 4 |
-| **Plujnik jadu** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Bagno | 4 |
-| **Wiązacz klątw** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Las | 4 |
-| **Nietoperz wampir** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Góry | 3 |
-| **Dzielący się śluz** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Bagno | 3 |
+| Wróg | HP | ATK | DEF | Szybkość | XP | Złoto | Zasięg ataku | Wizja | Teren pojawienia | Poziom zagrożenia | Strach |
+|------|-----|-----|-----|----------|-----|-------|-------------|-------|-----------------|-------------------|------|
+| **Szlam** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Las | 1 | 2 |
+| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Góry | 2 | 3 |
+| **Szkielet** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Góry | 3 | 6 |
+| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Las | 4 | 7 |
+| **Smok** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Góry | 5 | 18 |
+| **Wilkor** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Las | 2 | 5 |
+| **Ork siłacz** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Góry | 4 | 9 |
+| **Goblin łucznik** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Góry | 3 | 4 |
+| **Piaskowa zjawa** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Pustynia | 3 | 9 |
+| **Mroczny kultysta** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Las | 3 | 8 |
+| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Góry | 5 | 14 |
+| **Olbrzymi pająk** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Las | 2 | 6 |
+| **Olbrzymi szczur** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Łąka | 1 | 1 |
+| **Bandyta** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Łąka | 2 | 3 |
+| **Harpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Łąka | 3 | 6 |
+| **Pikinier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Góry | 3 | 5 |
+| **Tarczownik** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Góry | 4 | 5 |
+| **Saper** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Las | 4 | 4 |
+| **Bestia oblężnicza** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Góry | 5 | 13 |
+| **Gobliński szaman** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Las | 2 | 4 |
+| **Bandycki sabotażysta** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Las | 3 | 4 |
+| **Jadowity skorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Pustynia | 3 | 6 |
+| **Piaskowcowy strażnik** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Pustynia | 4 | 10 |
+| **Gobliński przewoźnik** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Wrogi nekromanta** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Góry | 4 | 11 |
+| **Łowca widm** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Góry | 4 | 11 |
+| **Plujnik jadu** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Bagno | 4 | 7 |
+| **Wiązacz klątw** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Las | 4 | 9 |
+| **Nietoperz wampir** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Góry | 3 | 5 |
+| **Dzielący się śluz** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Bagno | 3 | 6 |
+| **Jaskiniowy pełzacz** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Mech | 2 | 3 |
+| **Zarodnikowy truposz** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Mech | 3 | 6 |
+| **Grzybni szaman** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Mech | 3 | 5 |
+| **Kryształowy golem** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Kryształowe dno | 5 | 9 |
+| **Głębinowy czatownik** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Kryształowe dno | 5 | 8 |
+| **Odłamkowy ognik** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Kryształowe dno | 4 | 7 |
+| **Ślepy łowca** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Bazalt | 6 | 11 |
+| **Magmowe smoczę** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Bazalt | 7 | 13 |
+| **Otchłanna groza** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Bazalt | 8 | 15 |
+| **Strażnik głębin** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Bazalt | 9 | 20 |
 
 **Zastęp**: czterech wrogów walczy jako szyk i oddział oblężniczy. Cios, który zadaje Pikinier, na chwilę spowalnia trafionego bohatera. Tarczownik co jakiś czas wznosi tarczę nad sobą i potworami obok. Saper podkłada ładunek, który przed wybuchem jest zaznaczony na ziemi (nie wybucha, jeśli Saper padnie wcześniej), i uderza w budynki trzy razy mocniej. Bestia oblężnicza jest powolna, trudna do powalenia i uderza w budynki cztery razy mocniej.
 
 Smok, Goblin łucznik, Mroczny kultysta, Plujnik jadu, Wiązacz klątw — strzelają własnymi pociskami; pozostałe zwykłe typy atakują do 3 pól.
 
-Wróg ma swoją turę raz na 4 takty. Jego szybkość daje mu krok co 3 ÷ szybkość tur, w zaokrągleniu w dół (co najmniej 1), a każdy wróg chodzi potem o trzy dziesiąte szybciej: to czekanie dzieli się przez 1,3, ułamek przechodzi na następne kroki i nigdy nie jest krótsze niż jedna tura. Krok przypada więc w każdej turze przy szybkości od 1,6, około dwóch kroków na 3 tury przy 1,1–1,4, około trzech na 7 przy 0,8–1,0, mniej więcej krok co 3 tury u Trolla i krok co 4–5 tur przy 0,5–0,6.
+Wróg ma swoją turę co 0,8 sekundy. Jego szybkość daje mu krok co 3 ÷ szybkość tur, w zaokrągleniu w dół (co najmniej 1), a każdy wróg chodzi potem o trzy dziesiąte szybciej: to czekanie dzieli się przez 1,3, ułamek przechodzi na następne kroki i nigdy nie jest krótsze niż jedna tura. Krok przypada więc w każdej turze przy szybkości od 1,6, około dwóch kroków na 3 tury przy 1,1–1,4, około trzech na 7 przy 0,8–1,0, mniej więcej krok co 3 tury u Trolla i krok co 4–5 tur przy 0,5–0,6.
 
 ### Rangi
 
@@ -65,7 +75,7 @@ Wraz z rozwojem twojej gildii (poszukiwacze przygód plus Targi) niektóre potwo
 
 - Wrogowie wędrują w pobliżu swojego punktu pojawienia
 - Mają zasięg widzenia i aktywnie gonią wykrytych poszukiwaczy przygód
-- W każdym ticku logikę wędrowania wykonuje ćwierć wrogów (w rotujących grupach), więc każdy z nich aktualizuje się najwyżej co 4 ticki
+- Każdy wróg na nowo decyduje, dokąd wędrować, mniej więcej co 0,8 sekundy
 
 ### Priorytet celów
 
@@ -88,7 +98,7 @@ Gdy wydarzenie inwazji się uruchomi, wrogowie kierują się prosto do zamku gra
 | Ustawienie | Wartość |
 |-----------|---------|
 | Interwał pojawiania | 35 sekund czasu gry, o 1 sekundę mniej na każdego poszukiwacza przygód lub Targ, co najmniej 5 sekund (o połowę krócej w poziomach kampanii typu Obrona) |
-| Maksymalna liczba | `(adventurers + Markets) × 2` (regulowane w ustawieniach trudności), maleje wraz z niszczeniem Twierdz wrogów, nawet do 25% |
+| Maksymalna liczba | Dwukrotność liczby poszukiwaczy przygód i targów (regulowane w ustawieniach trudności), maleje wraz z niszczeniem Twierdz wrogów, nawet do 25% |
 | Bazowe minimum | Co najmniej 6 wrogów |
 
 Wrogowie pojawiają się na podstawie **typu terenu**:
@@ -98,6 +108,9 @@ Wrogowie pojawiają się na podstawie **typu terenu**:
 - **Łąka** — Olbrzymi szczur, Bandyta, Harpia
 - **Pustynia** — Piaskowa zjawa, Jadowity skorpion, Piaskowcowy strażnik
 - **Bagno** — Plujnik jadu, Dzielący się śluz
+- **Bazalt** — Ślepy łowca, Magmowe smoczę, Otchłanna groza, Strażnik głębin
+- **Kryształowe dno** — Kryształowy golem, Głębinowy czatownik, Odłamkowy ognik
+- **Mech** — Jaskiniowy pełzacz, Zarodnikowy truposz, Grzybni szaman
 
 :::note[Smoki]
 Smoki i Trolle to najgroźniejsi wrogowie (poziom zagrożenia 5). Ze Smokami, które mają zasięg ataku 16, 550 HP i strugi ognia jako pociski, najlepiej radzić sobie za pomocą poszukiwaczy przygód dystansowych i wież strzelniczych; Troll ma więcej HP i ataku, ale musi podejść blisko.
@@ -128,7 +141,7 @@ Smoki i Trolle to najgroźniejsi wrogowie (poziom zagrożenia 5). Ze Smokami, kt
 
 **Taktyczne posiłki najazdów**: Forteca goblinów → Gobliński szaman; Obóz bandytów → Bandycki sabotażysta; Piaskowy grobowiec → Jadowity skorpion, Piaskowcowy strażnik; Zamek nieumarłych → Wrogi nekromanta, Łowca widm.
 
-Najazdy kampanii stosują jej listę wrogów; wolne królestwa używają wszystkich oddziałów kryjówki.
+Najazdy kampanii stosują jej listę wrogów; tryb piaskownicy używa wszystkich oddziałów kryjówki.
 
 **Plujnik jadu** — Ostrzega przez 3s przed trucizną w promieniu 2 pól z odległości do 8: 4 PŻ/s na 5s, co 18s. Zabij słabego plujnika przed trafieniem, opuść ostrzeżenie lub przygotuj antidotum i oczyszczenie.
 

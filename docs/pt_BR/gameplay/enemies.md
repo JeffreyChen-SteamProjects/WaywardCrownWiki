@@ -8,44 +8,54 @@ Os inimigos surgem naturalmente em áreas selvagens pelo mapa, ameaçando seus a
 
 ## Tipos de Inimigos
 
-| Inimigo | HP | ATK | DEF | Velocidade | XP | Ouro | Alcance de Ataque | Visão | Terreno de Surgimento | Nível de Perigo |
-|---------|-----|-----|-----|------------|-----|------|-------------------|-------|----------------------|-----------------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Floresta | 1 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montanha | 2 |
-| **Esqueleto** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montanha | 3 |
-| **Zumbi** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Floresta | 4 |
-| **Dragão** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montanha | 5 |
-| **Lobo atroz** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Floresta | 2 |
-| **Bruto orc** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montanha | 4 |
-| **Arqueiro goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montanha | 3 |
-| **Espectro da areia** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 |
-| **Cultista sombrio** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Floresta | 3 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montanha | 5 |
-| **Aranha gigante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Floresta | 2 |
-| **Rato gigante** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Planície | 1 |
-| **Bandido** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Planície | 2 |
-| **Harpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Planície | 3 |
-| **Piqueiro** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montanha | 3 |
-| **Porta-escudo** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montanha | 4 |
-| **Sapador** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Floresta | 4 |
-| **Besta de cerco** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montanha | 5 |
-| **Xamã goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Floresta | 2 |
-| **Sabotador bandido** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Floresta | 3 |
-| **Escorpião venenoso** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 |
-| **Guardião de arenito** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 |
-| **Transportador goblin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Necromante inimigo** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montanha | 4 |
-| **Caçador espectral** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montanha | 4 |
-| **Cuspidor de veneno** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Pântano | 4 |
-| **Vinculador de maldições** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Floresta | 4 |
-| **Morcego vampiro** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montanha | 3 |
-| **Limo físsil** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Pântano | 3 |
+| Inimigo | HP | ATK | DEF | Velocidade | XP | Ouro | Alcance de Ataque | Visão | Terreno de Surgimento | Nível de Perigo | Medo |
+|---------|-----|-----|-----|------------|-----|------|-------------------|-------|----------------------|-----------------|------|
+| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Floresta | 1 | 2 |
+| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montanha | 2 | 3 |
+| **Esqueleto** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montanha | 3 | 6 |
+| **Zumbi** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Floresta | 4 | 7 |
+| **Dragão** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montanha | 5 | 18 |
+| **Lobo atroz** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Floresta | 2 | 5 |
+| **Bruto orc** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montanha | 4 | 9 |
+| **Arqueiro goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montanha | 3 | 4 |
+| **Espectro da areia** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 | 9 |
+| **Cultista sombrio** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Floresta | 3 | 8 |
+| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montanha | 5 | 14 |
+| **Aranha gigante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Floresta | 2 | 6 |
+| **Rato gigante** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Planície | 1 | 1 |
+| **Bandido** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Planície | 2 | 3 |
+| **Harpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Planície | 3 | 6 |
+| **Piqueiro** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montanha | 3 | 5 |
+| **Porta-escudo** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montanha | 4 | 5 |
+| **Sapador** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Floresta | 4 | 4 |
+| **Besta de cerco** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montanha | 5 | 13 |
+| **Xamã goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Floresta | 2 | 4 |
+| **Sabotador bandido** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Floresta | 3 | 4 |
+| **Escorpião venenoso** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 | 6 |
+| **Guardião de arenito** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 | 10 |
+| **Transportador goblin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Necromante inimigo** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montanha | 4 | 11 |
+| **Caçador espectral** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montanha | 4 | 11 |
+| **Cuspidor de veneno** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Pântano | 4 | 7 |
+| **Vinculador de maldições** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Floresta | 4 | 9 |
+| **Morcego vampiro** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montanha | 3 | 5 |
+| **Limo físsil** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Pântano | 3 | 6 |
+| **Rastejador da caverna** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Musgo | 2 | 3 |
+| **Errante de esporos** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Musgo | 3 | 6 |
+| **Xamã micélido** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Musgo | 3 | 5 |
+| **Golem de cristal** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Chão de cristal | 5 | 9 |
+| **Espreitador profundo** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Chão de cristal | 5 | 8 |
+| **Fogo-fátuo de estilhaços** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Chão de cristal | 4 | 7 |
+| **Caçador cego** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalto | 6 | 11 |
+| **Filhote de magma** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalto | 7 | 13 |
+| **Horror abissal** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
+| **Guardião das profundezas** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
 
 **A hoste**: quatro inimigos lutam como linha e como tropa de cerco. O golpe de um Piqueiro segura por um momento o herói atingido. Um Porta-escudo ergue de vez em quando um escudo sobre si e os monstros ao lado. Um Sapador planta uma carga que é marcada no chão antes de explodir (nunca explode se ele cair antes) e atinge construções três vezes mais forte. Uma Besta de cerco é lenta, difícil de derrubar e atinge construções quatro vezes mais forte.
 
 Dragão, Arqueiro goblin, Cultista sombrio, Cuspidor de veneno, Vinculador de maldições — disparam projéteis próprios; os outros tipos comuns lutam a até 3 casas.
 
-Um inimigo tem a sua vez uma vez a cada 4 ticks. A velocidade lhe dá um passo a cada 3 ÷ velocidade turnos, arredondado para baixo (no mínimo 1), e todo inimigo anda ainda três décimos mais rápido: essa espera é dividida por 1.3, a fração passa para os passos seguintes e nunca fica abaixo de um turno. Assim, há um passo por turno com velocidade 1.6 ou mais, cerca de dois passos em 3 turnos com 1.1–1.4, cerca de três em 7 com 0.8–1.0, mais ou menos um a cada 3 turnos para o Troll e um a cada 4 ou 5 com 0.5–0.6.
+Um inimigo tem a sua vez a cada 0,8 segundo. A velocidade lhe dá um passo a cada 3 ÷ velocidade turnos, arredondado para baixo (no mínimo 1), e todo inimigo anda ainda três décimos mais rápido: essa espera é dividida por 1.3, a fração passa para os passos seguintes e nunca fica abaixo de um turno. Assim, há um passo por turno com velocidade 1.6 ou mais, cerca de dois passos em 3 turnos com 1.1–1.4, cerca de três em 7 com 0.8–1.0, mais ou menos um a cada 3 turnos para o Troll e um a cada 4 ou 5 com 0.5–0.6.
 
 ### Patentes
 
@@ -65,7 +75,7 @@ Conforme sua guilda cresce (aventureiros mais Mercados), alguns monstros surgem 
 
 - Os inimigos vagam perto de seu ponto de surgimento
 - Eles têm um alcance de visão e perseguirão ativamente aventureiros que detectarem
-- A cada tick, um quarto dos inimigos (em grupos que se alternam) executa sua lógica de perambulação, então cada um se atualiza no máximo a cada 4 ticks
+- Cada inimigo decide de novo para onde perambular a cada 0,8 segundo, aproximadamente
 
 ### Prioridade de Alvos
 
@@ -88,7 +98,7 @@ Quando um evento de invasão é acionado, os inimigos seguem direto para o caste
 | Configuração | Valor |
 |--------------|-------|
 | Intervalo de surgimento | 35 segundos de tempo de jogo, 1 segundo a menos por aventureiro ou Mercado, no mínimo 5 segundos (pela metade nos níveis de campanha de Defesa) |
-| Quantidade máxima | `(adventurers + Markets) × 2` (ajustável nas configurações de dificuldade), diminuindo conforme Fortalezas Inimigas são destruídas, até apenas 25% |
+| Quantidade máxima | O dobro do número de aventureiros e Mercados (ajustável nas configurações de dificuldade), diminuindo conforme Fortalezas Inimigas são destruídas, até apenas 25% |
 | Mínimo base | Pelo menos 6 inimigos |
 
 Os inimigos surgem com base no **tipo de terreno**:
@@ -98,6 +108,9 @@ Os inimigos surgem com base no **tipo de terreno**:
 - **Planície** — Rato gigante, Bandido, Harpia
 - **Deserto** — Espectro da areia, Escorpião venenoso, Guardião de arenito
 - **Pântano** — Cuspidor de veneno, Limo físsil
+- **Basalto** — Caçador cego, Filhote de magma, Horror abissal, Guardião das profundezas
+- **Chão de cristal** — Golem de cristal, Espreitador profundo, Fogo-fátuo de estilhaços
+- **Musgo** — Rastejador da caverna, Errante de esporos, Xamã micélido
 
 :::note[Dragões]
 Os dragões e os trolls são os inimigos mais perigosos (nível de perigo 5). Com alcance de ataque de 16, 550 HP e jatos de chamas como projéteis, a melhor forma de enfrentar os dragões é com aventureiros de longo alcance e torres de flechas; o Troll tem mais HP e ataque, mas precisa se aproximar.
@@ -128,7 +141,7 @@ Os dragões e os trolls são os inimigos mais perigosos (nível de perigo 5). Co
 
 **Reforços táticos em ataques**: Fortaleza Goblin → Xamã goblin; Acampamento de Bandidos → Sabotador bandido; Tumba de Areia → Escorpião venenoso, Guardião de arenito; Castelo dos Mortos-Vivos → Necromante inimigo, Caçador espectral.
 
-Ataques de campanha respeitam sua lista de inimigos; reinos livres usam todas as tropas do covil.
+Ataques de campanha respeitam sua lista de inimigos; o Modo Sandbox usa todas as tropas do covil.
 
 **Cuspidor de veneno** — Avisa por 3s antes de envenenar raio de 2 casas a até 8 casas: 4 PV/s por 5s, a cada 18s. Mate o frágil cuspidor antes do impacto, saia do aviso ou prepare antídotos e purificação.
 

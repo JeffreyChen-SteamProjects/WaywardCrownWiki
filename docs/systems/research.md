@@ -18,64 +18,68 @@ Research is bought at the building it belongs to: a class's at its guild, faith'
 | Ranger Lodge | 1 | **Keen Eyes** | Ranger | 150 | Rangers see 2 tiles farther through the fog of war. |
 | Ranger Lodge | 2 | **Swift Boots** | Ranger | 350 | Rangers move faster. |
 | Ranger Lodge | 3 | **Bounty Hunter** | Ranger | 700 | Rangers gain 50% more bounty XP. |
-| Guard Post | 1 | **Vigilant Guard** | Guard | 200 | Guards gain +4 defence. |
+| Guard Post | 1 | **Vigilant Guard** | Guard | 200 | Guards gain +4 DEF. |
 | Guard Post | 3 | **Guardian Angel** | Guard | 800 | Guards gain +25% max HP. |
 | Builder's Guild | 2 | **Sturdy Tools** | Builder | 300 | Builders repair 50% faster. |
-| Thieves' Guild | 2 | **Poisoned Blades** | Thief | 300 | Thieves' hits poison enemies, which lose 1% of their max HP every second for 5 seconds. Poison doesn't stack: a new hit starts it over. |
+| Thieves' Guild | 2 | **Poisoned Blades** | Thief | 300 | Thieves' strikes poison foes for 1% max HP per second over 5s. Non-stacking; fresh hits refresh the timer. |
 | Library | 1 | **Fortified Walls** | All Classes | 250 | All buildings and the castle gain +25% max HP (applies retroactively). |
 | Library | 2 | **Treasure Sense** | All Classes | 350 | Chests drop 50% more gold. |
 | Library | 3 | **Siege Tactics** | All Classes | 850 | +50% damage against enemy strongholds. |
-| Library | 3 | **Hero Training** | All Classes | 900 | Every adventurer gains +15% experience. |
-| Temple | 2 | **Field Medic** | All Classes | 400 | Adventurers resting in buildings heal 50% faster. |
-| Bastion | 1 | **Tower Shields** | Shield Knight | 300 | Shield Knight: +4 defence. |
-| Bastion | 1 | **Shield Impact** | Shield Knight | 350 | Shield Knight: +3 attack. |
-| Bastion | 1 | **Shield Weaving** | Shield Knight | 450 | Shield Knight: Oath Shield +20%, capped at 50% of caster HP; unchanged duration, no stacking. |
-| Wild Camp | 1 | **True Flight** | Pathfinder | 300 | Pathfinder: +4 attack. |
-| Ossuary | 1 | **Deathless Plate** | Grave Knight | 300 | Grave Knight: +4 defence. |
-| Sanctuary | 1 | **Bulwark Drill** | All Classes | 350 | The Bastion shields defenders 5 tiles further out. |
+| Library | 3 | **Hero Training** | All Classes | 900 | All heroes gain +15% XP. |
+| Temple | 2 | **Field Medic** | All Classes | 400 | Heroes resting in buildings heal 50% faster. |
+| Bastion | 1 | **Tower Shields** | Shield Knight | 300 | Shield Knight: +4 DEF. |
+| Bastion | 1 | **Shield Impact** | Shield Knight | 350 | Shield Knight: +3 ATK. |
+| Bastion | 1 | **Shield Weaving** | Shield Knight | 450 | Shield Knight: Oath Shield +20% (capped at 50% of caster HP); same duration, non-stacking. |
+| Wild Camp | 1 | **True Flight** | Pathfinder | 300 | Pathfinder: +4 ATK. |
+| Ossuary | 1 | **Deathless Plate** | Grave Knight | 300 | Grave Knight: +4 DEF. |
+| Sanctuary | 1 | **Bulwark Drill** | All Classes | 350 | The Bastion's shield aura reaches 5 tiles farther. |
 | Sanctuary | 1 | **Field Surgery** | All Classes | 400 | The Sanctuary and Mending Prayer heal 50% more. |
-| Sanctuary | 1 | **Healer's Oath** | Hospitaller | 300 | Hospitaller: +3 defence. |
-| Sanctuary | 1 | **Mending Discipline** | Hospitaller | 400 | Hospitaller: own healing +20%; communal healing unchanged. |
-| Sanctuary | 1 | **Healer Mail** | Hospitaller | 300 | Hospitaller: +2 defence. |
-| Beast Lodge | 1 | **Trail Lore** | All Classes | 300 | Heroes explore 15% further from the castle. |
-| Beast Lodge | 1 | **Herbal Remedies** | All Classes | 350 | The town's inns and temple heal at their full rate again. |
-| Beast Lodge | 1 | **Beast Hides** | Beast Warden | 300 | Beast Warden: +3 defence. |
-| Beast Lodge | 1 | **Pack Training** | Beast Warden | 450 | Living hounds, bears and hawks of a living Beast Warden: +2 attack. No additional summons or upkeep change. |
-| Beast Lodge | 1 | **Warden Guard** | Beast Warden | 300 | Beast Warden: +3 defence. |
-| Crypt | 1 | **Grave Pact** | All Classes | 350 | A summoned guard's upkeep is halved. |
-| Crypt | 1 | **Marrow Binding** | All Classes | 400 | Each Ossuary keeps one more guard. |
-| Crypt | 1 | **Forbidden Tomes** | Necromancer | 300 | Necromancer: +5 attack. |
-| Constabulary | 1 | **Tax Rolls** | All Classes | 300 | A building's till holds 50% more. |
-| Constabulary | 1 | **Road Patrols** | All Classes | 350 | A tax collector carries 50% more. |
-| Constabulary | 1 | **Standing Orders** | Marshal | 300 | Marshal: +3 attack. |
-| Toll Post | 1 | **Crossbow Drill** | Roadwarden | 300 | Roadwarden: +4 attack. |
-| War Hall | 1 | **War Drills** | All Classes | 350 | A kill gives its hero 20% more experience. |
-| War Hall | 1 | **Trophy Hall** | All Classes | 400 | A kill pays 15% more gold. |
-| War Hall | 1 | **Blood Oath** | Oathsworn | 300 | Oathsworn: +5 attack. |
-| Quartermaster | 1 | **Banner Guard** | Bannerman | 300 | Bannerman: +3 defence. |
-| Quartermaster | 1 | **Siege Provisioning** | Bannerman | 500 | Supplied Bannermen: +25% wall damage; each blow still consumes one assault supply. |
-| Academy | 1 | **Ley Attunement** | All Classes | 350 | Royal spells cost 20% less. |
-| Academy | 1 | **Runic Binding** | All Classes | 400 | Heroes' active skills are ready again 15% sooner. |
-| Academy | 1 | **Runed Edge** | Spellblade | 300 | Spellblade: +4 attack. |
-| Spire | 1 | **Focus Crystal** | Adept | 300 | Adept: +5 attack. |
-| Trade Guild | 1 | **Trade Charters** | All Classes | 350 | A caravan's round trip pays 20% more. |
-| Trade Guild | 1 | **Bulk Buying** | All Classes | 400 | Buildings cost 10% less. |
-| Trade Guild | 1 | **Hired Steel** | Escort | 300 | Escort: +3 defence. |
-| Depot | 1 | **Road-Hardened** | Caravaneer | 300 | Caravaneer: +3 defence. |
-| Depot | 1 | **Freight Contracts** | All Classes | 350 | A caravan's round trip pays 20% more again. |
-| Tribunal | 1 | **Iron Levy** | All Classes | 350 | The Levy Office loses none of what it seizes. |
-| Tribunal | 1 | **Reign of Fear** | All Classes | 400 | The castle and the arrow towers take 15% less from every hit. |
-| Tribunal | 1 | **Writ of Zeal** | Inquisitor | 300 | Inquisitor: +4 attack. |
-| Levy Office | 1 | **Heavy Mail** | Enforcer | 300 | Enforcer: +4 defence. |
-| Spell Institute | 1 | **Haste** | All Classes | 300 | Heroes of any class may learn Haste at the Spell Institute. |
-| Spell Institute | 1 | **Mending** | All Classes | 350 | Heroes of any class may learn Mending at the Spell Institute. |
-| Spell Institute | 2 | **Warding** | All Classes | 350 | Heroes of any class may learn Warding at the Spell Institute. |
-| Spell Institute | 3 | **Spark** | All Classes | 400 | Heroes of any class may learn Spark at the Spell Institute. |
-| Frost Tower | 1 | **Frost Lattice** | All Classes | 400 | Frost towers: slow lasts 10s instead of 8s; boss control resistance still applies, no additional damage. |
-| Beacon | 1 | **Beacon Lenses** | All Classes | 250 | Beacons: +6 sight tiles; no attack or stacking. |
-| Cleansing Altar | 1 | **Cleansing Reach** | All Classes | 350 | Cleansing altars: radius 9 instead of 7; no healing, shields or control-resistance reset. |
-| Alchemy Guild | 1 | **Sealed Vials** | Alchemist | 300 | Alchemist: +3 defence; reagent cost and stock unchanged. |
-| Alchemy Guild | 2 | **Caustic Reagents** | Alchemist | 450 | Alchemist: poison bottles +1 damage per dose; still five doses and one paid vial, six-vial limit. |
+| Sanctuary | 1 | **Healer's Oath** | Hospitaller | 300 | Hospitaller: +3 DEF. |
+| Sanctuary | 1 | **Mending Discipline** | Hospitaller | 400 | Hospitaller: personal healing skills +20%; communal healing unchanged. |
+| Sanctuary | 1 | **Healer Mail** | Hospitaller | 300 | Hospitaller: +2 DEF. |
+| Beast Lodge | 1 | **Trail Lore** | All Classes | 300 | Heroes explore 15% farther from the castle. |
+| Beast Lodge | 1 | **Herbal Remedies** | All Classes | 350 | Inns and the temple heal at full speed again. |
+| Beast Lodge | 1 | **Beast Hides** | Beast Warden | 300 | Beast Warden: +3 DEF. |
+| Beast Lodge | 1 | **Pack Training** | Beast Warden | 450 | Beast Warden's living hounds, bears, and hawks gain +2 ATK while their master lives. No extra summons or upkeep change. |
+| Beast Lodge | 1 | **Warden Guard** | Beast Warden | 300 | Beast Warden: +3 DEF. |
+| Crypt | 1 | **Grave Pact** | All Classes | 350 | Summoned guard upkeep is cut in half. |
+| Crypt | 1 | **Marrow Binding** | All Classes | 400 | Each Ossuary supports 1 additional guard. |
+| Crypt | 1 | **Forbidden Tomes** | Necromancer | 300 | Necromancer: +5 ATK. |
+| Constabulary | 1 | **Tax Rolls** | All Classes | 300 | Building tills hold 50% more gold. |
+| Constabulary | 1 | **Road Patrols** | All Classes | 350 | Tax collectors carry 50% more gold per trip. |
+| Constabulary | 1 | **Standing Orders** | Marshal | 300 | Marshal: +3 ATK. |
+| Toll Post | 1 | **Crossbow Drill** | Roadwarden | 300 | Roadwarden: +4 ATK. |
+| War Hall | 1 | **War Drills** | All Classes | 350 | Heroes gain 20% more XP from kills. |
+| War Hall | 1 | **Trophy Hall** | All Classes | 400 | Kills drop 15% more gold. |
+| War Hall | 1 | **Blood Oath** | Oathsworn | 300 | Oathsworn: +5 ATK. |
+| Quartermaster | 1 | **Banner Guard** | Bannerman | 300 | Bannerman: +3 DEF. |
+| Quartermaster | 1 | **Siege Provisioning** | Bannerman | 500 | Supplied Bannermen: +25% damage to stronghold walls; each blow still spends 1 assault supply. |
+| Academy | 1 | **Ley Attunement** | All Classes | 350 | Royal spells cost 20% less gold. |
+| Academy | 1 | **Runic Binding** | All Classes | 400 | Heroes' active skills are ready again 15% faster. |
+| Academy | 1 | **Runed Edge** | Spellblade | 300 | Spellblade: +4 ATK. |
+| Spire | 1 | **Focus Crystal** | Adept | 300 | Adept: +5 ATK. |
+| Trade Guild | 1 | **Trade Charters** | All Classes | 350 | Caravan round trips pay 20% more gold. |
+| Trade Guild | 1 | **Bulk Buying** | All Classes | 400 | Buildings cost 10% less gold. |
+| Trade Guild | 1 | **Hired Steel** | Escort | 300 | Escort: +3 DEF. |
+| Depot | 1 | **Road-Hardened** | Caravaneer | 300 | Caravaneer: +3 DEF. |
+| Depot | 1 | **Freight Contracts** | All Classes | 350 | Caravan round trips pay an additional 20% gold. |
+| Tribunal | 1 | **Iron Levy** | All Classes | 350 | The Levy Office keeps 100% of every coin it seizes. |
+| Tribunal | 1 | **Reign of Fear** | All Classes | 400 | The castle and arrow towers take 15% less damage. |
+| Tribunal | 1 | **Writ of Zeal** | Inquisitor | 300 | Inquisitor: +4 ATK. |
+| Levy Office | 1 | **Heavy Mail** | Enforcer | 300 | Enforcer: +4 DEF. |
+| Spell Institute | 1 | **Haste** | All Classes | 300 | Heroes of any class can learn Haste at the Spell Institute. |
+| Spell Institute | 1 | **Mending** | All Classes | 350 | Heroes of any class can learn Mending at the Spell Institute. |
+| Spell Institute | 2 | **Warding** | All Classes | 350 | Heroes of any class can learn Warding at the Spell Institute. |
+| Spell Institute | 3 | **Spark** | All Classes | 400 | Heroes of any class can learn Spark at the Spell Institute. |
+| Frost Tower | 1 | **Frost Lattice** | All Classes | 400 | Frost Towers: slow lasts 10s instead of 8s; boss control resistance still applies, no extra damage. |
+| Beacon | 1 | **Beacon Lenses** | All Classes | 250 | Beacons: +6 sight radius; no attack or stacking. |
+| Cleansing Altar | 1 | **Cleansing Reach** | All Classes | 350 | Cleansing Altars: radius increases from 7 to 9 tiles; no healing, shield removal, or control-resistance reset. |
+| Alchemy Guild | 1 | **Sealed Vials** | Alchemist | 300 | Alchemist: +3 DEF; reagent price and stock cap unchanged. |
+| Alchemy Guild | 2 | **Caustic Reagents** | Alchemist | 450 | Alchemist: poison vials deal +1 HP/s; still 5 ticks per dose, 1 paid vial per throw, 6-vial cap. |
+| Dwarf Hall | 1 | **Runesteel** | Dwarf | 300 | Dwarf: +4 DEF. |
+| Dwarf Hall | 1 | **Deep Forges** | All Classes | 400 | Underground dwarven forges craft gear in 60% of the usual time. |
+| Druid Grove | 1 | **Barkskin** | Druid | 300 | Druid: +3 DEF. |
+| Druid Grove | 1 | **Green Thumb** | All Classes | 350 | Druids plant twice as fast. |
 
 - **Field Medic**: Not sold to a kingdom on the Undead path
 

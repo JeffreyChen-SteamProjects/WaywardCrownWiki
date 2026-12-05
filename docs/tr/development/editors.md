@@ -20,7 +20,7 @@ Bağımsız haritalar ve seferler hedefleri, yenilgi kurallarını, tetikleyicil
 - **Rastgele Oluştur** — Başlangıç için rastgele bir harita oluşturun
 - **Geri Al / Yinele** — En fazla 30 adım (Ctrl+Z / Ctrl+Y)
 - **Harita Ayarları** — Boyut (kenar başına 100 – 1000 karo), ad, yazar ve diğer ayrıntılar, başlangıç altını ve bir zafer koşulu
-- **Kaydet/Yükle** — Haritaları `maps/` dizinine kaydedin; Kapat, Esc ve Yeni kaydedilmemiş değişiklikleri atmadan önce sorar (Kaydet / At / İptal) ve hiç kaydedilmemiş bir seferi atmak klasörünü de siler
+- **Kaydet/Yükle** — Haritayı kendi adıyla kaydedin; Kapat, Esc ve Yeni kaydedilmemiş değişiklikleri atmadan önce sorar (Kaydet / At / İptal) ve hiç kaydedilmemiş bir seferi atmak klasörünü de siler
 - **Nesneler…** — Kahraman sınıflarını, canavarları, binaları, kaleleri ve bossları nesne editöründe kendi içerik paketinizde düzenleyin. Düğme paketlerinizi ve **Yeni içerik paketi…** seçeneğini listeler; kaydedilmiş bir harita gerekmez. Paket kendi başına duran bir eklentidir; kaydetmek içeriği yeniden yükler, böylece tanımladıkları hemen yerleştirilebilir. Bir harita ya da kampanya bir paketi ancak üzerinde o paketten bir şeyle kaydedildiğinde gerekli kılar
 - **Deneme oyunu** — Kaydedilmiş haritayı ya da düzenlenen bölümdeki kampanyayı, gerekli kıldığı içerik paketleriyle ve başka hiçbir içeriğiniz olmadan ayrı bir oyunda başlatır
 - **Paneller** — Fırçalar ve haritanın kuralları (ya da kampanya), haritanın yanındaki sekmeli panellerdir: birini öbür tarafa ya da pencerenin dışına sürükleyin, kapatın ve **Paneller** ile geri getirin. Araziler, binalar, kaleler ve bosslar resimlerinden seçilir; editör ve açtığı pencereler (nesne editörü, tetikleyici editörü, harita ayrıntıları) ekranı kaplayacak şekilde büyütülebilir
@@ -31,12 +31,12 @@ Harita, yerleştirdiğiniz kahramanları ve canavarları saklar: oyun başladı�
 
 - Çayırlık, Orman, Dağ, Su, Çöl, Yol, Çamur, Bataklık, Kar, Tepeler, Çorak arazi, Çiçekli çayır
 
-### Kayıt Formatı
+### Bir Haritanın Sakladıkları
 
-Haritalar `maps/` dizininde JSON formatında saklanır ve şunları içerir:
+Kaydedilen bir harita şunları saklar:
 
-- Arazi verileri (sıkıştırılmış bir NumPy dizisi)
-- Yükseklik verileri
+- Arazisini
+- Yüksekliklerini
 - Binalar, Düşman Kaleleri, hazine sandıkları ve yerleştirilen kahramanlar ile canavarlar
 - Kale konumu
 - Harita ayrıntıları, başlangıç altını ve zafer koşulu
@@ -50,7 +50,7 @@ Kampanyalar, harita yöneticisinin **Kampanyalar** sekmesinde (ana menüdeki **K
 ### Özellikler
 
 - **Seviye Sıralama** — Seviyeleri ok düğmeleriyle yukarı ve aşağı taşıyın
-- **Zafer Koşulları** — Her seviye için zafer koşulları belirleyin; `destroy_building` için kale türü de buna dahildir
+- **Zafer Koşulları** — Her seviye için zafer koşulları belirleyin; *Bir türün her yapısını yok et* için kale türü de buna dahildir
 - **Hikaye Metni** — Giriş ve tamamlama metinlerini ayarlayın
 - **Başlangıç Kaynakları** — Her seviye için başlangıç altınını belirleyin
 - **Aktarma** — Önceki seviyeden altını, maceraperestleri ve araştırmayı koruyun
@@ -62,37 +62,32 @@ Kampanyalar, harita yöneticisinin **Kampanyalar** sekmesinde (ana menüdeki **K
 
 ### Zafer Koşulu Seçenekleri
 
-Düzenleyiciler bunları kendi dilinizde, adlarıyla listeler; tablodaki tür, bir harita ya da sefer dosyasının sakladığı değerdir.
+Düzenleyiciler bunları kendi dilinizde, adlarıyla listeler.
 
-| Tür | Açıklama |
+| Zafer koşulu | Açıklama |
 |-----|----------|
-| `free` | Serbest mod, zafer koşulu yok |
-| `destroy_enemy_buildings` | Tüm düşman ileri karakollarını yok edin |
-| `survive_ticks` | Belirli bir süre boyunca hayatta kalın |
-| `reach_gold` | Belirli miktarda altın biriktirin |
-| `destroy_building` | Belirli bir türdeki ileri karakolu yok edin |
-| `defend` | Kale'yi belirli bir süre savunun |
-| `collect_chests` | Tüm hazine sandıklarını toplayın |
-| `defeat_boss` | Haritaya yerleştirilen ya da bir tetikleyiciyle başlatılan adı olan bir boss'u yenin |
-| `secure_trade` | Belirli sayıda kervan turunu tamamlatın ve tüm düşman ileri karakollarını yok edin |
+| **Hedef yok** | Serbest mod, zafer koşulu yok |
+| **Her düşman yapıyı yok et** | Tüm düşman ileri karakollarını yok edin |
+| **Bir süre hayatta kal** | Belirli bir süre boyunca hayatta kalın |
+| **Altın biriktir** | Belirli miktarda altın biriktirin |
+| **Bir türün her yapısını yok et** | Belirli bir türdeki ileri karakolu yok edin |
+| **Şatoyu bir süre ayakta tut** | Kale'yi belirli bir süre savunun |
+| **Her sandığı aç** | Tüm hazine sandıklarını toplayın |
+| **Adı olan bir boss'u yen** | Haritaya yerleştirilen ya da bir tetikleyiciyle başlatılan adı olan bir boss'u yenin |
+| **Kervan gidiş dönüşleri ve ayakta düşman yapısı kalmaması** | Belirli sayıda kervan turunu tamamlatın ve tüm düşman ileri karakollarını yok edin |
+| **Zindandan ganimetle dön** | Bir ekibi belirli sayıda zindandan ganimetiyle geri getirin |
 
-### Kayıt Yapısı
+### Bir Kampanyanın Sakladıkları
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Campaign metadata
-├── level1.json           # Level 1 map
-├── level2.json           # Level 2 map
-└── level3.json           # Level 3 map
-```
+Bir kampanya adını, yazarını ve açıklamasını, her seviyenin ayarlarını ve her seviye için bir haritayı kendi klasöründe bir arada saklar; harita yöneticisi onu bütün olarak dışa ve içe aktarır.
 
 ---
 
 ## Özel İçerik Paylaşımı
 
-- Harita ve kampanya klasörleri basitçe kopyalanarak ya da harita yöneticisinin dışa ve içe aktarma özelliğiyle paylaşılabilir
-- Alınan haritaları ana menüden yüklemek için `maps/` dizinine yerleştirin
-- Alınan kampanyaları ana menüde görmek için `campaigns/` dizinine yerleştirin
+- Haritalar ve kampanyalar harita yöneticisinin dışa ve içe aktarma özelliğiyle paylaşılır
+- İçe aktardığınız bir harita **Haritalar** sekmesinde listelenir ve ana menüden oynanmaya hazırdır
+- İçe aktardığınız bir kampanya **Kampanyalar** sekmesinde ve ana menünün kampanyaları arasında listelenir
 - Oyun Steam üzerinden çalışırken harita yöneticisindeki **Atölyede yayınla** haritalarından veya kampanyalarından birini Steam Atölyesi'ne koyar; abone olduklarınız listelerinde [Atölye] işaretiyle görünür. Bunları Steam güncel tuttuğu için düzenlenemez, yeniden adlandırılamaz ve silinemezler; **Kopyala** kendi haritanı oluşturur
 - İçerik paketi kendi başına kurulur: paketi yayımlayın ya da ZIP dosyasını ayrıca paylaşın; onu kuran kişi, hiçbir harita olmadan sınıflarını, canavarlarını, binalarını ve kalelerini kendi oyunlarında bulur. Bir paketten bir şey yerleştiren harita ya da kampanya o eklentiyi gerektirir: önce paketi yayımlayın (yayımlama penceresi o zaman paketin Atölye öğesini gerekli öğe olarak önerir)
 

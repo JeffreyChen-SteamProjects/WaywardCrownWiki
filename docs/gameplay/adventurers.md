@@ -48,7 +48,9 @@ Every hero class in the game, written from its data: the six that any kingdom re
 | **Caravaneer** | Commerce | Depot | 55–115 | AGI | 3 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Route Mark |
 | **Inquisitor** | Tyranny | Tribunal | 65–130 | INT | 3 | Fire Bolt, Mana Shield, Taunt, Archmage, Dread Brand, Iron Oath |
 | **Enforcer** | Tyranny | Levy Office | 90–170 | STR | 3 | Power Strike, Shield Wall, Berserker, Warlord, Chain Verdict |
-| **Alchemist** | — | Alchemy Guild | 45–85 | INT | 8 | Measured darts, Field apron, Precise mixing, Master distiller, Field alchemy |
+| **Alchemist** | — | Alchemy Guild | 45–85 | INT | 8 | Measured Darts, Field Apron, Precise Mixing, Master Distiller, Field Alchemy |
+| **Dwarf** | — | Dwarf Hall | 90–150 | STR | 3 | Stoneborn, Iron Beard, Hammer Rhythm, Heart of the Mountain, Earth Shatter, Stone Skin |
+| **Druid** | — | Druid Grove | 55–95 | INT | 8 | Barkhide, Wild Vigor, Storm of Leaves, Heart of the Wood, Entangling Roots, Rejuvenation, Thorn Burst |
 <!-- hero-classes:end -->
 
 ---
@@ -191,26 +193,14 @@ Every hero class in the game, written from its data: the six that any kingdom re
 
 ## State System
 
-Adventurers transition between the following states:
-
-```
-IDLE
-  ├─→ MOVING_TO_BOUNTY
-  ├─→ EXPLORING
-  ├─→ PATROLLING
-  ├─→ REPAIRING — Builder only
-  └─→ FIGHTING
-        └─→ RETURNING
-              └─→ LODGING
-                    └─→ IDLE
-```
+A hero's details say what it is doing. From **Idle** it sets out **Moving to Bounty**, **Exploring**, **Patrolling** or **Repairing** (the Builder only), or starts **Fighting**; after a fight it is **Returning** home, then **Lodging** to rest, and then **Idle** again.
 
 ---
 
 ## Lodging System
 
 - Adventurers go to rest and heal when HP is low, at the nearest place with room: their own guild (the one that recruited them, or the one they moved into), an inn or a wild camp. The castle beds only a hero without a guild; a hero whose guild is full waits at it for a bed. Of places about as near, their own guild comes first (it counts 8 tiles nearer); one running for its life takes whatever is nearest
-- Lodging adventurers enter the **LODGING** state: they disappear from the map and become invulnerable
+- Lodging adventurers are shown as **Lodging**: they disappear from the map and become invulnerable
 - Each building can house up to **3** lodgers
 - If a building is destroyed, all lodgers inside are immediately released
 - Adventurers leave lodging automatically once their HP is fully restored
@@ -223,7 +213,7 @@ IDLE
 |------|-------------|
 | Max level | 20 |
 | Base XP | 40 XP (to reach Lv. 2) |
-| XP formula | `40 × 1.6^(level-1)` |
+| XP to the next level | 40, multiplied by 1.6 for each level past the first (40 at level 1, 64 at level 2, about 102 at level 3) |
 | Kill XP | Varies by enemy type (10 – 160 XP) |
 | Combat drip | Each hit grants 1/5 of the kill XP |
 | Shared kill | A kill's gold and XP are shared without anything being added: the hero that struck last keeps 60% when others share, and the rest goes in equal parts to up to 3 heroes fighting within 6 tiles of it or, within 10 tiles, that tended another hero in the last 30 seconds |
@@ -241,21 +231,19 @@ Each adventurer has four personality values (0.0 – 1.0) that influence whether
 
 | Trait | Effect |
 |-------|--------|
-| **Greed (gold)** | Higher values mean the adventurer cares more about the reward |
-| **Safety (safety)** | Higher values mean the adventurer avoids danger |
-| **Glory (glory)** | Higher values mean the adventurer prefers combat missions |
-| **Curiosity (curiosity)** | Higher values mean the adventurer prefers exploration |
+| **Greed** | Higher values mean the adventurer cares more about the reward |
+| **Safety** | Higher values mean the adventurer avoids danger |
+| **Glory** | Higher values mean the adventurer prefers combat missions |
+| **Curiosity** | Higher values mean the adventurer prefers exploration |
 
 A hero's details show each value as a word: **low** under 0.35, **moderate** up to 0.7, **high** from 0.7.
 
-**Bounty Attraction Formula**:
+**How a hero weighs a bounty**:
 
-```
-level_scale = max(1, level × 0.6)
-attraction  = reward / 100 / level_scale × greed + fame × glory - danger × safety
-            + 0.3 × curiosity (Explore only) + renown bonus
-            - distance × 0.02 / level_scale - danger × 2 (when HP < 40%)
-```
+- The reward counts by the hero's greed, a hundredth of it per gold, and counts for less the higher the hero's level (from level 2 the hero divides it by its level × 0.6)
+- The bounty's fame counts by the hero's glory, and its danger against the hero by its caution
+- An Explore bounty gets a little more from a curious hero (0.3 × curiosity), and renown adds a little
+- Distance takes away, again less for a higher level, and a hero below 40% of its health counts the danger twice more
 
 - A **Warn** marker is never taken
 - A reward below **level × 20** gold is refused outright
@@ -270,7 +258,7 @@ attraction  = reward / 100 / level_scale × greed + fame × glory - danger × sa
 A hero with nothing to do weighs everything open to it and takes the best: a bounty, an errand in town, or exploring.
 
 - **Errands**: buy better gear at a blacksmith, restock potions at a market, study at a library, take an evening off at an inn (15 gold; a fountain or garden is free), or go home when wounded or tired. Each needs the building, the gold and a real need, and the hero walks to that building to do it. While a monster is in sight or a known lair stands, a well hero takes no evening off: it goes after the nearest one it dares (a lair at any level, level 1 included, if its taste for glory beats its caution), or explores. A place where a monster was seen lately is hunted for three minutes after, until the crown sees it empty; a hero that will not march on a known lair hunts round it, beyond its own reach of the lair's wall.
-- **Commitment**: a hero finishes the trip it started. Only an exploring trip is given up, after 150 ticks, for something clearly better. Danger still comes first: a badly hurt hero heads for the nearest place to rest.
+- **Commitment**: a hero finishes the trip it started. Only an exploring trip is given up, after 30 seconds, for something clearly better. Danger still comes first: a badly hurt hero heads for the nearest place to rest.
 - **Strongholds**: at any level, level 1 included, bold heroes march on known enemy strongholds by themselves when they dare one alone; every hero may rob them, a thief the keenest.
 - **Support**: a hero whose class tends others (heals, shields, cheers or stands in) and that has no work of its own walks with a party: the nearest hero within 30 tiles on its way to a bounty's work or a march, or in a fight, whose work it dares with that party. It turns after the party as it moves, and leaves when the party dies, stops or goes home, when it is hurt itself, or after 2 minutes.
 - **Memory**: a hero keeps a few things that happened to it, each for some minutes. One whose guild was attacked values defend bounties 30% more; one that another hero helped when badly hurt, or that was paid a bounty's work beside another, values a bounty that hero holds more; one that turned for home badly hurt, or saw such a hero fall, wants better odds within 12 tiles of the place. The hero's panel lists what it remembers.
@@ -278,7 +266,7 @@ A hero with nothing to do weighs everything open to it and takes the best: a bou
 - **What a hero shows**: a hero flinches when it is hit, raises a hand when its skill goes off, cheers when it gains a level, and slumps where it falls before the dust takes it. With reduced motion (Settings) it does none of these.
 - **Class leanings**: every class has habits of its own. Warriors fight on until badly hurt and like storming strongholds; mages stay near town, retreat early and like studying; rangers travel far and favour explore bounties; thieves go for the best-paid bounty and rob strongholds; guards and builders stay in town. A hero's own caution and curiosity shift this a little, and its panel lists its leanings. How far a hero roams is its own as well: the bolder and more curious it is, the further from the castle it ranges, so two heroes of one class do not keep to the same ground. A hero makes for unknown land within its range first; when none is left it goes a little further out and walks across to the far side of its range rather than circling the town.
 - **Hitting back**: when a monster has struck a hero in the last two seconds or so (a bite, a blow, an arrow or a skill; a blow the hero dodges counts too), the hero answers: it goes for that very monster before anything else (its trip, a theft, an errand), wherever the monster stands; if it shoots from beyond the hero's sight, the hero walks over to it, and fights it once in reach. Every class does this, the Builder included: a Builder otherwise never fights, and fights only the monster that struck it. The answer lasts as long as that monster lives and can still be found: within the hero's sight, or still shown on the map for having struck a hero. It ends when the monster falls or is lost to sight, or when the hero's nerve gives and it decides to run; the hero then lets the chase go and decides afresh. A hero on its way home or to rest does not answer. The monster that struck a hero shows on the map for 10 seconds wherever it is, so the attacker is seen at once.
-- **Running from a fight**: below half its HP a fighting hero weighs running away at 50%, 40%, 30%, 20% and 10% of its HP, once at each step, and the lower it has sunk the likelier it runs. How readily it runs comes from its class's caution and its own wish for safety; the classes that fight to the death (Grave Knight, Oathsworn, Enforcer, Shield Knight) run a tenth as readily as the most cautious. The odds of having run by the time a fight has brought a hero down to 10% are about 92% for a Mage, 68% for a Ranger, 55% for a Warrior and 19% for an Oathsworn. A hero struck back by the monster it hit decides the same way. Once no monster is left about, a hero below its class's retreat point goes to heal.
+- **Running from a fight**: below half its HP a fighting hero weighs running away at 50%, 40%, 30%, 20% and 10% of its HP, once at each step, and the lower it has sunk the likelier it runs. Each time it weighs its fear against its courage. Its fear is the fiercest monster's about it (every kind of monster has a fear of its own: a giant rat 1, a goblin 3, a skeleton 6, a troll 14, a dragon 18, and an elite more), how deep its wound has gone, and how readily its class runs (the class's retreat point, 15% to 50% of health, moved a little by the hero's own wish for safety; the classes that fight to the death, Grave Knight, Oathsworn, Enforcer and Shield Knight, add nothing). Its courage is its level, what a bold trait adds (Brave and Zealot 4, Stoic and Chosen 3, Hardy 2) and the steadiness of what it wears. The further its fear stands above its courage, the likelier it runs. A first-level hero facing a monster of fear 5 has run by the time a fight has brought it down to 10% about 83% of the time as a Mage, 64% as a Ranger, 55% as a Warrior and 32% as an Oathsworn; at level 20 that is 62%, 27%, 12% and almost never, and against a troll at level 1 it is 89%, 76%, 69% and 51%. A hero struck back by the monster it hit decides the same way. Once no monster is left about, a hero below its class's retreat point goes to heal.
 - **Reading a hero**: a hero's panel says what it is doing and why, where it is going, what it needs, and where it stands on each open bounty: on the way, busy, or the reason it turned the bounty down, with the reward that would change its mind. A bounty's panel lists the heroes by those reasons, the cheapest to win over first. The panel ends with the hero's history, its last eight deeds with the game time of each: the gear it bought and what it studied, the bounties it took and what tipped it (the pay, others already on it, or what it remembers), what it was paid and beside whom, who came to its aid when it was badly hurt, and when it turned for home.
 
 ## Adventurers and factions
@@ -306,13 +294,11 @@ Hero details show up to three companions, why they matter and whether they are w
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Battle pairings
 
-Each independent trial starts with eight level-8 heroes. Total capital is 7000 gold, including buildings, required upgrades, research, one potion per hero, finite reagents or siege supplies, and 200 gold per hero. The unspent part remains in the treasury. Heroes decide their own movement and skills; use buildings and bounties to guide them. Every foe is a veteran or stronger and marches on the castle unseen from far off; a trial lasts up to 20 minutes.
-
-Both alternatives have won on seeds 17 and 73. Times describe this starting encounter, not a whole campaign. Living defenders remain after a lair falls.
+Each standalone trial starts with eight Lv.8 heroes and 7000 gold of total capital covering buildings, required upgrades, research, one potion per hero, finite reagents or siege supplies, and 200g per hero (the remainder sits in the treasury). Heroes move and cast on their own; guide them with buildings and bounties. Every foe is veteran-grade or stronger, marching unseen from afar; each trial runs up to 20 minutes.
 
 #### Shield sustain
 
-Shield and healing need damage dealers against armor.
+Shields and healing still need damage dealers to crack heavy armor.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -321,7 +307,7 @@ Shield and healing need damage dealers against armor.
 
 #### Poison control
 
-Poison needs paid vials and loses value against cleansing and dispersed targets.
+Poison consumes paid vials and falls off against cleansing or scattered foes.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -330,7 +316,7 @@ Poison needs paid vials and loses value against cleansing and dispersed targets.
 
 #### Ranged towers
 
-Towers cover fixed ground; hunters and sappers punish an exposed rear.
+Towers guard fixed ground; hunters and sappers punish an exposed rear.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -339,7 +325,7 @@ Towers cover fixed ground; hunters and sappers punish an exposed rear.
 
 #### Companion expedition
 
-Companions depend on living wardens; durable fronts delay their burst.
+Companions rely on living wardens; sturdy frontlines blunt their burst.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -348,7 +334,7 @@ Companions depend on living wardens; durable fronts delay their burst.
 
 #### Melee rush
 
-A fast melee advance is vulnerable to poison zones and crossfire.
+A fast melee push is vulnerable to poison clouds and crossfire.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -357,7 +343,7 @@ A fast melee advance is vulnerable to poison zones and crossfire.
 
 #### Siege breach
 
-Wall supplies are finite; defend the supply route and finish the lair before replacements arrive.
+Siege supplies are finite; guard the supply line and raze the lair before reinforcements arrive.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|

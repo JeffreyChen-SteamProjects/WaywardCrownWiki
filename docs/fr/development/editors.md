@@ -20,7 +20,7 @@ Cartes indépendantes et campagnes partagent objectifs, défaites, déclencheurs
 - **Génération aléatoire** — Générez une carte aléatoire comme point de départ
 - **Annuler / Rétablir** — Jusqu'à 30 étapes (Ctrl+Z / Ctrl+Y)
 - **Paramètres de la carte** — Taille (100 – 1000 cases de côté), nom, auteur et autres détails, or de départ et une condition de victoire
-- **Sauvegarder/Charger** — Sauvegardez les cartes dans le répertoire `maps/` ; Fermer, Échap et Nouveau demandent avant d'abandonner des modifications non enregistrées (Enregistrer / Abandonner / Annuler), et abandonner une campagne jamais enregistrée supprime son dossier
+- **Sauvegarder/Charger** — Sauvegardez la carte sous son nom ; Fermer, Échap et Nouveau demandent avant d'abandonner des modifications non enregistrées (Enregistrer / Abandonner / Annuler), et abandonner une campagne jamais enregistrée supprime son dossier
 - **Objets…** — Modifiez classes de héros, monstres, bâtiments, forteresses et boss dans un pack de contenu à vous, dans l'éditeur d'objets. Le bouton liste vos packs et **Nouveau pack de contenu…**, sans avoir besoin d'une carte enregistrée. Un pack est un plugin autonome ; l'enregistrer recharge le contenu, ce qu'il définit peut donc être placé aussitôt. Une carte ou une campagne n'exige un pack qu'une fois enregistrée avec quelque chose de ce pack dessus
 - **Tester** — Lance la carte enregistrée, ou la campagne au niveau en cours d'édition, dans une partie à part, avec les packs de contenu qu'elle exige et rien d'autre de vos contenus
 - **Panneaux** — Les pinceaux et les règles de la carte (ou la campagne) sont des panneaux à onglets à côté de la carte : faites-en glisser un de l'autre côté ou hors de la fenêtre, fermez-le, puis rappelez-le avec **Panneaux**. Terrains, bâtiments, forteresses et boss se choisissent par leur image, et l'éditeur et les fenêtres qu'il ouvre (l'éditeur d'objets, l'éditeur de déclencheurs, les détails de la carte) peuvent être agrandis au maximum
@@ -31,12 +31,12 @@ Une carte conserve les héros et les monstres que vous placez : ils s'y tiennent
 
 - Prairie, Forêt, Montagne, Eau, Désert, Route, Boue, Marécage, Neige, Collines, Terres arides, Pré fleuri
 
-### Format de sauvegarde
+### Ce que garde une carte
 
-Les cartes sont stockées au format JSON dans le répertoire `maps/` et incluent :
+Une carte enregistrée garde :
 
-- Données de terrain (un tableau NumPy compressé)
-- Données d'altitude
+- Son terrain
+- Ses altitudes
 - Bâtiments, forteresses ennemies, coffres au trésor, ainsi que les héros et les monstres placés
 - Position du Château
 - Détails de la carte, or de départ et condition de victoire
@@ -50,7 +50,7 @@ Les campagnes sont créées, ouvertes, importées et exportées dans l'onglet Ca
 ### Fonctionnalités
 
 - **Ordre des niveaux** — Montez ou descendez les niveaux avec les boutons fléchés
-- **Conditions de victoire** — Définissez les conditions de victoire pour chaque niveau, y compris le type de forteresse pour `destroy_building`
+- **Conditions de victoire** — Définissez les conditions de victoire pour chaque niveau, y compris le type de forteresse pour *Détruire chaque structure d'un type*
 - **Texte narratif** — Définissez le texte d'introduction et de fin
 - **Ressources de départ** — Définissez l'or initial pour chaque niveau
 - **Report** — Conservez l'or, les aventuriers et les recherches du niveau précédent
@@ -62,37 +62,32 @@ Les campagnes sont créées, ouvertes, importées et exportées dans l'onglet Ca
 
 ### Options de conditions de victoire
 
-Les éditeurs les listent par leur nom, dans votre langue ; le type du tableau est ce qu'enregistre le fichier d'une carte ou d'une campagne.
+Les éditeurs les listent par leur nom, dans votre langue.
 
-| Type | Description |
+| Condition de victoire | Description |
 |------|-------------|
-| `free` | Mode libre, aucune condition de victoire |
-| `destroy_enemy_buildings` | Détruire tous les avant-postes ennemis |
-| `survive_ticks` | Survivre pendant une durée spécifiée |
-| `reach_gold` | Accumuler une quantité d'or spécifiée |
-| `destroy_building` | Détruire un type spécifique d'avant-poste |
-| `defend` | Défendre le Château pendant une durée spécifiée |
-| `collect_chests` | Collecter tous les coffres au trésor |
-| `defeat_boss` | Vaincre un boss nommé, placé sur la carte ou lancé par un déclencheur |
-| `secure_trade` | Faire aboutir un nombre d'allers-retours de caravane et détruire tous les avant-postes ennemis |
+| **Aucun objectif** | Mode libre, aucune condition de victoire |
+| **Détruire chaque structure ennemie** | Détruire tous les avant-postes ennemis |
+| **Survivre un temps** | Survivre pendant une durée spécifiée |
+| **Accumuler de l'or** | Accumuler une quantité d'or spécifiée |
+| **Détruire chaque structure d'un type** | Détruire un type spécifique d'avant-poste |
+| **Garder le château en vie un temps** | Défendre le Château pendant une durée spécifiée |
+| **Ouvrir chaque coffre** | Collecter tous les coffres au trésor |
+| **Vaincre un boss nommé** | Vaincre un boss nommé, placé sur la carte ou lancé par un déclencheur |
+| **Allers-retours de caravanes et aucune structure ennemie restante** | Faire aboutir un nombre d'allers-retours de caravane et détruire tous les avant-postes ennemis |
+| **Revenir d'un souterrain avec du butin** | Faire revenir un groupe d'un souterrain avec son butin un certain nombre de fois |
 
-### Structure de sauvegarde
+### Ce que garde une campagne
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Campaign metadata
-├── level1.json           # Level 1 map
-├── level2.json           # Level 2 map
-└── level3.json           # Level 3 map
-```
+Une campagne garde ensemble, dans un dossier à elle, son nom, son auteur et sa description, les paramètres de chaque niveau et une carte pour chaque niveau ; le gestionnaire de cartes l'exporte et l'importe en entier.
 
 ---
 
 ## Partage de contenu personnalisé
 
-- Les dossiers de cartes et de campagnes peuvent être partagés par simple copie, ou avec l'export et l'import du gestionnaire de cartes
-- Placez les cartes reçues dans `maps/` pour les charger depuis le menu principal
-- Placez les campagnes reçues dans `campaigns/` pour les voir dans le menu principal
+- Les cartes et les campagnes se partagent avec l'export et l'import du gestionnaire de cartes
+- Une carte importée figure dans l'onglet Cartes, prête à être jouée depuis le menu principal
+- Une campagne importée figure dans l'onglet Campagnes et parmi les campagnes du menu principal
 - Quand le jeu tourne avec Steam, **Publier sur le Workshop** du gestionnaire de cartes met l'une de vos cartes ou campagnes sur le Workshop Steam, et celles auxquelles vous êtes abonné apparaissent dans ses listes marquées [Workshop]. Steam les tient à jour : elles ne peuvent être ni modifiées, ni renommées, ni supprimées ; **Dupliquer** crée votre propre carte
 - Un pack de contenu s'installe seul : publiez-le ou partagez son ZIP à part, et quiconque l'installe retrouve ses classes, monstres, bâtiments et forteresses dans ses propres parties, sans aucune carte. Une carte ou une campagne qui place quelque chose d'un pack exige ce plugin : publiez d'abord le pack (la fenêtre de publication propose alors l'élément Workshop du pack comme élément requis)
 

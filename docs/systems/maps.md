@@ -2,7 +2,7 @@
 title: "Maps and Terrain"
 ---
 
-The game map is rendered using an isometric 2:1 projection and supports multiple terrain types.
+The map is seen from above at an angle, in diamond-shaped tiles, and has many kinds of terrain.
 
 ---
 
@@ -12,28 +12,27 @@ The game map is rendered using an isometric 2:1 projection and supports multiple
 |----------|-------|
 | Default size | 1000 × 1000 tiles |
 | Adjustable range | 250 ~ 1000 tiles |
-| Tile size | 256 pixels |
-| Projection | Isometric 2:1 (diamond) |
 
 ---
 
 ## Terrain Types
 
-| Terrain | Passable | Movement Cost | Base Height | Enemy Spawns |
+| Terrain | Passable | Movement Cost | Lies | Enemy Spawns |
 |---------|----------|---------------|-------------|--------------|
-| **Grassland** | Yes | 1 | 0 | Giant Rat, Bandit, Harpy |
-| **Forest** | Yes | 2 | 0.5 | Slime, Zombie, Dire Wolf, Giant Spider, Dark Cultist |
-| **Mountain** | Yes | 3 | 5.0 | Goblin, Skeleton, Dragon, Orc Brute, Goblin Archer, Troll |
-| **Water** | No | — | -1.0 | — |
-| **Town** | Yes | 1 | 0 | — |
-| **Road** | Yes | 1 | 0 | — |
-| **Swamp** | Yes | 3 | -0.3 | — |
-| **Desert** | Yes | 2 | 0.2 | Sand Wraith |
-| **Mud** | Yes | 2 | -0.1 | — |
-| **Snow** | Yes | 1 | 0.2 | Giant Rat, Bandit, Harpy |
-| **Hills** | Yes | 1 | 1.6 | Giant Rat, Bandit, Harpy |
-| **Badlands** | Yes | 2 | 0.3 | Sand Wraith |
-| **Meadow** | Yes | 1 | 0 | Giant Rat, Bandit, Harpy |
+| **Grassland** | Yes | 1 | Level | Giant Rat, Bandit, Harpy |
+| **Forest** | Yes | 2 | A little raised | Slime, Zombie, Dire Wolf, Giant Spider, Dark Cultist |
+| **Mountain** | Yes | 3 | High | Goblin, Skeleton, Dragon, Orc Brute, Goblin Archer, Troll |
+| **Water** | No | — | Low | — |
+| **Town** | Yes | 1 | Level | — |
+| **Road** | Yes | 1 | Level | — |
+| **Swamp** | Yes | 3 | A little sunken | — |
+| **Desert** | Yes | 2 | A little raised | Sand Wraith |
+| **Mud** | Yes | 2 | A little sunken | — |
+| **Snow** | Yes | 1 | A little raised | Giant Rat, Bandit, Harpy |
+| **Hills** | Yes | 1 | Raised | Giant Rat, Bandit, Harpy |
+| **Badlands** | Yes | 2 | A little raised | Sand Wraith |
+| **Meadow** | Yes | 1 | Level | Giant Rat, Bandit, Harpy |
+| **Prairie** | Yes | 1 | Level | Giant Rat, Bandit, Harpy |
 
 :::tip[Movement Cost]
 Lower numbers mean faster movement. Road and Town have the lowest movement cost (1), while Mountain and Swamp have the highest (3). Making good use of roads can greatly improve adventurer travel efficiency.
@@ -45,11 +44,11 @@ Lower numbers mean faster movement. Road and Town have the lowest movement cost 
 
 The map has three visibility layers:
 
-| State | Brightness | Description |
+| State | Looks | Description |
 |-------|------------|-------------|
-| **Unexplored** | 0 (fully dark) | Never seen by any adventurer or building |
-| **Explored** | 115 (dark gray) | Previously seen but not currently in line of sight |
-| **Visible** | 255 (fully lit) | Currently within an adventurer's or building's line of sight |
+| **Unexplored** | Fully dark | Never seen by any adventurer or building |
+| **Explored** | Dimmed | Previously seen but not currently in line of sight |
+| **Visible** | Fully lit | Currently within an adventurer's or building's line of sight |
 
 **What is drawn where.** Your own side is always drawn: buildings, heroes, villagers, tax collectors, caravans and bounty flags, on ground nobody sees too. A lair or an ancient ruin is drawn once any part of it has been seen, and stays drawn. From then on the heroes know of the lair too, and may go for it on their own. Monsters are drawn only while a hero sees them. The portals of a dimensional rift are drawn as rings of violet light, once their ground has been seen.
 
@@ -73,13 +72,13 @@ Mages and Rangers see exactly as far as they can attack (12 and 11 tiles), so pl
 
 ## Map Generation
 
-Sandbox mode maps are randomly generated using the **Value Noise** algorithm:
+Sandbox maps are made at random each time:
 
-1. Generate terrain noise → determine terrain types
-2. Generate height noise → determine elevation variation
-3. Place Castle → establish a Town area at a random spot in the central half of the map
-4. Scatter treasure chests → max(10, 250 × W × H ÷ 1000²) chests distributed across the wilderness
-5. Generate enemy outposts → placed far from the Castle
+1. The terrain is laid out
+2. The land is given its heights: mountains rise from their foot toward the middle of their range, hills climb toward the mountains they ring, and the slopes are smoothed, so the high ground reads as slopes rather than steps. A level whose map comes without heights of its own (the tutorial, the Demo kingdom, the expeditions) gets them from its ground the same way. A building raised on a slope or a mountain stands on level ground at the mean height of its footprint.
+3. The Castle and its Town area are placed at a random spot in the central half of the map
+4. Treasure chests are scattered across the wilderness: 250 on a map of 1000 × 1000 tiles, fewer on a smaller map in proportion to its area, never fewer than 10
+5. Enemy outposts are placed far from the Castle
 
 ---
 
@@ -87,7 +86,7 @@ Sandbox mode maps are randomly generated using the **Value Noise** algorithm:
 
 | Property | Value |
 |----------|-------|
-| Initial count | max(10, 250 × W × H ÷ 1000²) |
+| Initial count | 250 on a 1000 × 1000 map, in proportion on a smaller one, at least 10 |
 | Gold range | 20 ~ 55g |
 | Location | Passable areas outside of Towns |
 

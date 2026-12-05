@@ -8,10 +8,10 @@ Le combat est entièrement automatique. Les aventuriers et les ennemis s'affront
 
 ## Déroulement du combat
 
-1. **Détection** — Un aventurier repère un ennemi dans son champ de vision (vérifié toutes les 2 ticks)
+1. **Détection** — Un aventurier repère un ennemi dans son champ de vision (il regarde autour de lui plusieurs fois par seconde)
 2. **Approche** — Si l'ennemi est visible mais hors de portée d'attaque, l'aventurier le poursuit
 3. **Attaque** — Une fois à portée d'attaque, les deux camps commencent à combattre
-4. **Résolution** — Les dégâts sont résolus toutes les 5 ticks
+4. **Résolution** — Les coups portent une fois par seconde
 
 ---
 
@@ -19,22 +19,18 @@ Le combat est entièrement automatique. Les aventuriers et les ennemis s'affront
 
 ### Aventurier attaquant un ennemi
 
-| Type | Formule de dégâts |
+| Type | Dégâts |
 |------|-------------------|
-| Mêlée | `ATK × 2` (multiplicateur de dégâts global) |
-| À distance | `ATK` (dégâts de projectile, aucun multiplicateur appliqué) |
+| Mêlée | Deux fois son attaque (ATK × 2) |
+| À distance | Son attaque (ATK), portée par le projectile |
 
 ### Ennemi attaquant un aventurier
 
-```
-Dégâts = (ATK ennemi + aléatoire(0~2)) × 2
-```
+Dégâts = (ATK de l'ennemi + 0 à 2 au hasard) × 2
 
 ### Défense
 
-```
-Dégâts réels = max(1, Dégâts - DEF)
-```
+Dégâts subis = les dégâts moins la DEF de la cible, mais toujours au moins 1
 
 ### Esquive
 
@@ -46,6 +42,7 @@ Dégâts réels = max(1, Dégâts - DEF)
 | Voleur : Évasion | +10 % |
 | Voleur : Danse de l'ombre | +18 % |
 | Rôdeur : Brise-vent | +25 % |
+| Aventurier en fuite | au moins 60 % (son propre taux s'il est plus élevé) |
 
 ---
 
@@ -55,16 +52,16 @@ Chaque unité qui combat à distance tire un projectile qui lui est propre : on 
 
 | Classe | Type de projectile |
 |--------|--------------------|
-| Rôdeur | Flèche (arrow) |
-| Éclaireur | Javelot (javelin) |
-| Garde des routes | Carreau d'arbalète (bolt) |
-| Mage | Boule de feu (fireball) |
-| Adepte | Éclat de lumière (light_shard) |
-| Archer gobelin (ennemi) | Flèche grossière (goblin_arrow) |
-| Cultiste sombre (ennemi) | Orbe sombre (dark_orb) |
-| Dragon (ennemi) | Jet de flammes (dragon_flame) |
+| Rôdeur | Flèche |
+| Éclaireur | Javelot |
+| Garde des routes | Carreau d'arbalète |
+| Mage | Boule de feu |
+| Adepte | Éclat de lumière |
+| Archer gobelin (ennemi) | Flèche grossière |
+| Cultiste sombre (ennemi) | Orbe sombre |
+| Dragon (ennemi) | Jet de flammes |
 
-Les projectiles se déplacent vers la cible à chaque tick après avoir été tirés et infligent des dégâts à l'impact. Chacun est dessiné selon le cap qu'il suit : celui qui remonte la carte est vu de dos, celui qui la traverse est vu de côté.
+Les projectiles volent vers la cible après avoir été tirés et infligent des dégâts à l'impact. Chacun est dessiné selon le cap qu'il suit : celui qui remonte la carte est vu de dos, celui qui la traverse est vu de côté.
 
 ---
 
@@ -103,8 +100,10 @@ Chaque fois qu'un aventurier frappe un ennemi -- que ce soit en mêlée ou par p
 
 ### Conditions de fuite des aventuriers
 
-- PV < 30 % (PV_CRITIQUE)
+- Sous 30 % de ses points de vie
 - La probabilité de fuite est influencée par le trait de personnalité Sécurité
+- Un voleur en route pour piller une place forte, ou en train de la piller, compare chaque monstre dans son champ de vision (et ceux autour de la place forte) à sa propre force ; s'il juge ne pas pouvoir gagner, il abandonne l'or et s'enfuit
+- Un héros en plein combat ne tente aucun vol : tant que le combat dure, il n'en commence pas et ne prend pas d'or. Un vol en cours est mis en pause, et une fois le combat fini il se demande à nouveau s'il ose continuer
 
 ### Utilisation des potions
 

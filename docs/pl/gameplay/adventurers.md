@@ -48,7 +48,9 @@ Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje
 | **Karawaniarz** | Handel | Skład | 55–115 | ZRC | 3 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Znak Szlaku |
 | **Inkwizytor** | Tyrania | Trybunał | 65–130 | INT | 3 | Ognisty pocisk, Tarcza many, Prowokacja, Arcymag, Piętno Grozy, Żelazna Przysięga |
 | **Egzekutor** | Tyrania | Urząd Poboru | 90–170 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Wyrok Łańcuchów |
-| **Alchemik** | — | Gildia alchemików | 45–85 | INT | 8 | Celne igły, Fartuch polowy, Precyzyjne mieszanie, Mistrz destylacji, Alchemia polowa |
+| **Alchemik** | — | Gildia alchemików | 45–85 | INT | 8 | Odmierzone strzałki, Fartuch polowy, Precyzyjne mieszanie, Mistrz destylacji, Alchemia polowa |
+| **Krasnolud** | — | Sala krasnoludów | 90–150 | SIŁ | 3 | Zrodzony z kamienia, Żelazna broda, Rytm młota, Serce góry, Kruszenie ziemi, Kamienna skóra |
+| **Druid** | — | Gaj druidów | 55–95 | INT | 8 | Skóra z kory, Dzika żywotność, Burza liści, Serce puszczy, Oplatające korzenie, Odnowa, Wybuch cierni |
 <!-- hero-classes:end -->
 
 ---
@@ -191,26 +193,14 @@ Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje
 
 ## System stanów
 
-Poszukiwacze przygód przechodzą między następującymi stanami:
-
-```
-IDLE
-  ├─→ MOVING_TO_BOUNTY
-  ├─→ EXPLORING
-  ├─→ PATROLLING
-  ├─→ REPAIRING — Tylko budowniczy
-  └─→ FIGHTING
-        └─→ RETURNING
-              └─→ LODGING
-                    └─→ IDLE
-```
+Szczegóły bohatera mówią, co właśnie robi. Ze stanu **Bezczynny** wyrusza: **W drodze do zlecenia**, **Eksploracja**, **Patroluje** albo **Naprawia** (tylko budowniczy), albo zaczyna walkę (**W walce**); po walce wraca do domu (**Powrót**), potem **Odpoczywa**, a następnie znów jest **Bezczynny**.
 
 ---
 
 ## System kwater
 
 - Przy niskim zdrowiu poszukiwacze przygód odpoczywają i leczą się w najbliższym miejscu z wolnym łóżkiem: we własnej gildii (tej, która ich zwerbowała, albo tej, do której się przenieśli), w gospodzie lub w dzikim obozie. Zamek przyjmuje tylko bohatera bez gildii; ten, czyja gildia jest pełna, czeka tam na łóżko. Spośród miejsc niemal równie bliskich najpierw jest własna gildia (liczy się jako 8 pól bliżej); uciekający, by ratować życie, bierze najbliższe
-- Poszukiwacze przygód w kwaterach wchodzą w stan **LODGING**: znikają z mapy i stają się nietykalni
+- Poszukiwacze przygód w kwaterach wchodzą w stan **Odpoczywa**: znikają z mapy i stają się nietykalni
 - Każdy budynek może pomieścić do **3** gości
 - Jeśli budynek zostanie zniszczony, wszyscy goście w środku są natychmiast uwalniani
 - Poszukiwacze przygód automatycznie opuszczają kwatery, gdy ich HP zostanie w pełni odzyskane
@@ -223,7 +213,7 @@ IDLE
 |---------|------|
 | Maksymalny poziom | 20 |
 | Bazowe XP | 40 XP (do osiągnięcia Lv. 2) |
-| Formuła XP | `40 × 1.6^(level-1)` |
+| XP do następnego poziomu | 40, mnożone przez 1,6 za każdy poziom powyżej pierwszego (40 na 1. poziomie, 64 na 2., około 102 na 3.) |
 | XP za zabójstwo | Zależy od typu wroga (10 – 160 XP) |
 | XP kroplowe | Każde trafienie daje 1/5 XP za zabójstwo |
 | Wspólne zabójstwo | Złoto i PD za zabójstwo są dzielone, bez żadnego dodatku: bohater, który zadał ostatni cios, zachowuje 60%, gdy inni mają udział, a reszta trafia w równych częściach do najwyżej 3 bohaterów walczących w promieniu 6 pól albo takich, którzy w promieniu 10 pól w ciągu ostatnich 30 sekund zadbali o innego bohatera |
@@ -241,21 +231,19 @@ Każdy poszukiwacz przygód ma cztery wartości osobowości (0,0 – 1,0), któr
 
 | Cecha | Efekt |
 |-------|-------|
-| **Chciwość (gold)** | Wyższe wartości oznaczają, że poszukiwacz przygód bardziej interesuje się nagrodą |
-| **Bezpieczeństwo (safety)** | Wyższe wartości oznaczają, że poszukiwacz przygód unika niebezpieczeństwa |
-| **Chwała (glory)** | Wyższe wartości oznaczają, że poszukiwacz przygód preferuje misje bojowe |
-| **Ciekawość (curiosity)** | Wyższe wartości oznaczają, że poszukiwacz przygód preferuje eksplorację |
+| **Chciwość** | Wyższe wartości oznaczają, że poszukiwacz przygód bardziej interesuje się nagrodą |
+| **Bezpieczeństwo** | Wyższe wartości oznaczają, że poszukiwacz przygód unika niebezpieczeństwa |
+| **Chwała** | Wyższe wartości oznaczają, że poszukiwacz przygód preferuje misje bojowe |
+| **Ciekawość** | Wyższe wartości oznaczają, że poszukiwacz przygód preferuje eksplorację |
 
 Szczegóły bohatera podają każdą wartość słowem: **niska** poniżej 0,35, **umiarkowana** do 0,7, **wysoka** od 0,7.
 
-**Formuła atrakcyjności zlecenia**:
+**Jak bohater waży zlecenie**:
 
-```
-level_scale = max(1, level × 0.6)
-attraction  = reward / 100 / level_scale × greed + fame × glory - danger × safety
-            + 0.3 × curiosity (Explore only) + renown bonus
-            - distance × 0.02 / level_scale - danger × 2 (when HP < 40%)
-```
+- Nagroda liczy się według chciwości bohatera, jedna setna za każdą sztukę złota, i tym mniej, im wyższy jego poziom (od 2. poziomu bohater dzieli ją przez swój poziom × 0,6)
+- Sława zlecenia liczy się według jego żądzy chwały, a niebezpieczeństwo przeciw niemu według jego ostrożności
+- Zlecenie eksploracji zyskuje trochę u ciekawskiego bohatera (0,3 × ciekawość), a renoma dodaje odrobinę
+- Odległość odejmuje, znów mniej przy wyższym poziomie, a bohater poniżej 40% zdrowia liczy niebezpieczeństwo jeszcze dwa razy
 
 - Znacznik **Ostrzeżenie** nigdy nie jest podejmowany
 - Nagroda poniżej **poziom × 20** złota jest od razu odrzucana
@@ -270,7 +258,7 @@ attraction  = reward / 100 / level_scale × greed + fame × glory - danger × sa
 Bohater, który nie ma nic do roboty, porównuje wszystko, co może zrobić, i wybiera najlepsze: zlecenie, sprawę w mieście albo eksplorację.
 
 - **Sprawy**: kupić lepszy ekwipunek w kuźni, uzupełnić mikstury na targu, pouczyć się w bibliotece, spędzić wieczór w karczmie (15 złota; fontanna lub ogród są darmowe) albo wrócić do domu, gdy jest ranny lub zmęczony. Każda wymaga budynku, złota i prawdziwej potrzeby, a bohater idzie do tego budynku, by ją załatwić. Dopóki widać potwora albo stoi znane legowisko, zdrowy bohater nie bierze wolnego wieczoru: rusza na najbliższy cel, na który się odważy (legowisko na każdym poziomie, także 1., jeśli żądza sławy przeważa nad ostrożnością), albo zwiedza. Tam, gdzie niedawno widziano potwora, poluje się jeszcze przez trzy minuty, aż korona zobaczy to miejsce puste; bohater, który nie ruszy na znane legowisko, poluje wokół niego, poza własnym zasięgiem do jego muru.
-- **Konsekwencja**: bohater kończy drogę, którą zaczął. Tylko eksplorację porzuci, po 150 tikach, dla czegoś wyraźnie lepszego. Niebezpieczeństwo nadal ma pierwszeństwo: ciężko ranny bohater udaje się do najbliższego miejsca odpoczynku.
+- **Konsekwencja**: bohater kończy drogę, którą zaczął. Tylko eksplorację porzuci, po 30 sekundach, dla czegoś wyraźnie lepszego. Niebezpieczeństwo nadal ma pierwszeństwo: ciężko ranny bohater udaje się do najbliższego miejsca odpoczynku.
 - **Twierdze**: na każdym poziomie, także 1., odważni bohaterowie sami ruszają na znane wrogie twierdze, gdy odważą się na nie w pojedynkę; każdy bohater może je okraść, złodziej najchętniej.
 - **Wsparcie**: bohater, którego klasa dba o innych (leczy, osłania, zagrzewa lub ich zastępuje) i który nie ma własnej pracy, idzie z drużyną: z najbliższym bohaterem w promieniu 30 pól, który zmierza do pracy z nagrody lub na wymarsz albo walczy, i którego pracy odważy się podjąć z tą drużyną. Podąża za nią, gdy się przemieszcza, a opuszcza ją, gdy drużyna zginie, zatrzyma się lub wróci do domu, gdy sam jest ranny albo po 2 minutach.
 - **Pamięć**: bohater zachowuje kilka rzeczy, które mu się przydarzyły, każdą przez kilka minut. Ten, którego gildię zaatakowano, ceni nagrody za obronę o 30% wyżej; ten, któremu inny bohater pomógł, gdy był ciężko ranny, albo który dostał zapłatę za nagrodę u boku innego, ceni wyżej nagrodę trzymaną przez tego bohatera; ten, który wrócił ciężko ranny albo widział upadek takiego bohatera, chce lepszych szans w promieniu 12 pól od tego miejsca. Panel bohatera pokazuje, co pamięta.
@@ -278,7 +266,7 @@ Bohater, który nie ma nic do roboty, porównuje wszystko, co może zrobić, i w
 - **Co pokazuje bohater**: bohater wzdryga się po trafieniu, unosi rękę, gdy zadziała jego umiejętność, wiwatuje po zdobyciu poziomu i osuwa się tam, gdzie pada, zanim zabierze go pył. Przy opcji „Ogranicz ruch” (Ustawienia) nie robi żadnej z tych rzeczy.
 - **Skłonności klas**: każda klasa ma swoje zwyczaje. Wojownicy walczą, aż zostaną ciężko ranni, i lubią szturmować twierdze; magowie trzymają się blisko miasta, wcześnie się wycofują i lubią się uczyć; łowcy podróżują daleko i wolą zlecenia eksploracji; złodzieje wybierają najlepiej płatne zlecenie i okradają twierdze; strażnicy i budowniczowie zostają w mieście. Własna ostrożność i ciekawość bohatera nieco to zmieniają, a jego panel pokazuje skłonności. Zasięg wypraw również jest u każdego bohatera inny: im śmielszy i ciekawszy, tym dalej oddala się od zamku, więc dwóch bohaterów tej samej klasy nie trzyma się tych samych okolic. Bohater najpierw idzie na nieznane ziemie w swoim zasięgu; gdy ich zabraknie, wypuszcza się nieco dalej i przechodzi na drugą stronę swojego zasięgu, zamiast krążyć wokół miasta.
 - **Oddawanie ciosów**: gdy potwór zaatakował bohatera w ciągu mniej więcej ostatnich dwóch sekund (ugryzieniem, ciosem, strzałą albo umiejętnością; liczy się też cios, którego bohater uniknął), bohater oddaje: najpierw rusza właśnie na tego potwora, przed wszystkim innym (swoją wyprawą, kradzieżą, sprawą do załatwienia), gdziekolwiek ten stoi; jeśli strzela spoza zasięgu wzroku bohatera, bohater do niego podchodzi, a gdy ma go w zasięgu, walczy. Robi tak każda klasa, także Budowniczy, który poza tym nigdy nie walczy i bije się tylko z potworem, który go zaatakował. Odpowiedź trwa, dopóki ten potwór żyje i da się go znaleźć: jest w zasięgu wzroku bohatera albo wciąż widać go na mapie, bo zaatakował bohatera. Kończy się, gdy potwór padnie albo zniknie z oczu, albo gdy bohaterowi puszczą nerwy i postanowi uciekać; wtedy bohater porzuca pościg i decyduje od nowa. Bohater wracający do domu albo idący odpocząć nie oddaje. Potwór, który zaatakował bohatera, przez 10 sekund jest widoczny na mapie, gdziekolwiek jest, żeby od razu było widać napastnika.
-- **Ucieczka z walki**: poniżej połowy HP walczący bohater rozważa ucieczkę przy 50%, 40%, 30%, 20% i 10% HP, raz na każdym progu, a im niżej spadł, tym chętniej ucieka. Jak chętnie ucieka, zależy od ostrożności jego klasy i jego własnej potrzeby bezpieczeństwa; klasy walczące do śmierci (Rycerz Grobów, Zaprzysiężony, Egzekutor, Rycerz Tarczy) uciekają dziesięć razy mniej chętnie niż najostrożniejsza. Szansa, że bohater już uciekł, gdy walka zbiła go do 10% HP: Mag około 92%, Łowca 68%, Wojownik 55%, Zaprzysiężony 19%. Bohater, któremu oddaje potwór, którego sam zaatakował, decyduje tak samo. Gdy w pobliżu nie ma już żadnego potwora, bohater poniżej progu odwrotu swojej klasy idzie się leczyć.
+- **Ucieczka z walki**: poniżej połowy HP walczący bohater rozważa ucieczkę przy 50%, 40%, 30%, 20% i 10% HP, raz na każdym progu, a im niżej spadł, tym chętniej ucieka. Za każdym razem zestawia swój strach ze swoją odwagą. Na jego strach składają się strach najgroźniejszego potwora w pobliżu (każdy rodzaj potwora ma własny: olbrzymi szczur 1, goblin 3, szkielet 6, troll 14, smok 18, a elitarny potwór więcej), głębokość jego rany i to, jak chętnie ucieka jego klasa (jej próg odwrotu, od 15% do 50% HP, który własna potrzeba bezpieczeństwa bohatera nieco przesuwa; klasy walczące do śmierci, Rycerz Grobów, Zaprzysiężony, Egzekutor i Rycerz Tarczy, nic nie dodają). Na jego odwagę składają się jego poziom, to, co dodaje śmiała cecha (Odważny i Fanatyk 4, Stoicki i Wybraniec 3, Wytrzymały 2), oraz hart ducha, jaki daje mu to, co nosi. Im bardziej jego strach przewyższa odwagę, tym chętniej ucieka. Bohater 1. poziomu walczący z potworem o strachu 5 ucieka, zanim walka zbije go do 10% HP, w około 83% przypadków jako Mag, w 64% jako Łowca, w 55% jako Wojownik i w 32% jako Zaprzysiężony; na 20. poziomie to 62%, 27%, 12% i prawie nigdy, a przeciw trollowi na 1. poziomie 89%, 76%, 69% i 51%. Bohater, któremu oddaje potwór, którego sam zaatakował, decyduje tak samo. Gdy w pobliżu nie ma już żadnego potwora, bohater poniżej progu odwrotu swojej klasy idzie się leczyć.
 - **Czytanie bohatera**: panel bohatera mówi, co robi i dlaczego, dokąd idzie, czego potrzebuje i jak odnosi się do każdego otwartego zlecenia: w drodze, zajęty albo powód odmowy wraz z nagrodą, która zmieniłaby jego zdanie. Panel zlecenia grupuje bohaterów według tych powodów, najłatwiejszych do przekonania na początku. Panel kończą dzieje bohatera, osiem ostatnich czynów z czasem gry każdego: kupiony ekwipunek i nauka, przyjęte zlecenia i to, co przeważyło (zapłata, inni, którzy już się go podjęli, albo to, co pamięta), ile dostał i u czyjego boku, kto przyszedł mu z pomocą, gdy był ciężko ranny, i kiedy zawrócił do domu.
 
 ## Poszukiwacze przygód i frakcje
@@ -306,13 +294,11 @@ Szczegóły bohatera pokazują do trzech towarzyszy, źródło więzi oraz wspó
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Zestawienia bojowe
 
-Każda niezależna próba zaczyna się od ośmiu bohaterów poziomu 8. Łączny kapitał 7000 złota obejmuje budynki, wymagane ulepszenia, badania, jedną miksturę na bohatera, ograniczone odczynniki lub zapasy i 200 złota na bohatera. Reszta zostaje w skarbcu. Bohaterowie sami wybierają ruch i umiejętności; kieruj ich budynkami i nagrodami. Każdy wróg jest co najmniej weteranem i niewidoczny maszeruje z daleka na zamek; próba trwa do 20 minut.
-
-Oba warianty wygrały przy ziarnach 17 i 73. Czasy dotyczą początkowego starcia, nie całej kampanii. Żywi strażnicy pozostają po upadku obozu.
+Każda samodzielna próba zaczyna się od ośmiu bohaterów na 8. poziomie i 7000 zł. łącznego kapitału obejmującego budynki, wymagane ulepszenia, badania, po jednej miksturze na bohatera, ograniczone odczynniki lub zapasy oblężnicze oraz po 200 zł. dla każdego bohatera (reszta leży w skarbcu). Bohaterowie poruszają się i rzucają zaklęcia samodzielnie; kieruj nimi za pomocą budynków i zleceń. Każdy wróg ma co najmniej rangę weterana i maszeruje z daleka spoza pola widzenia; każda próba trwa do 20 minut.
 
 #### Wytrzymałość tarcz
 
-Tarcze i leczenie potrzebują ataku przeciw pancerzom.
+Tarcze i leczenie wciąż potrzebują zadających obrażenia, by przełamać ciężki pancerz.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -321,7 +307,7 @@ Tarcze i leczenie potrzebują ataku przeciw pancerzom.
 
 #### Kontrola trucizną
 
-Trucizna wymaga płatnych odczynników; oczyszczenie i rozproszone cele ją osłabiają.
+Trucizna zużywa płatne fiolki i słabnie wobec oczyszczania lub rozproszonych wrogów.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -330,7 +316,7 @@ Trucizna wymaga płatnych odczynników; oczyszczenie i rozproszone cele ją osł
 
 #### Wieże dystansowe
 
-Wieże osłaniają stały teren; łowcy i saperzy zagrażają odsłoniętym tyłom.
+Wieże bronią stałego terenu; łowcy i saperzy karzą odsłonięte tyły.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -339,7 +325,7 @@ Wieże osłaniają stały teren; łowcy i saperzy zagrażają odsłoniętym tył
 
 #### Wyprawa ze zwierzętami
 
-Zwierzęta zależą od żywych strażników; mocne fronty opóźniają ich atak.
+Towarzysze zależą od żywych opiekunów; mocna pierwsza linia tępi ich natarcie.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -348,7 +334,7 @@ Zwierzęta zależą od żywych strażników; mocne fronty opóźniają ich atak.
 
 #### Szturm wręcz
 
-Szturm wręcz jest podatny na truciznę i ogień krzyżowy.
+Szybkie natarcie w zwarciu jest podatne na chmury trucizny i ogień krzyżowy.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -357,7 +343,7 @@ Szturm wręcz jest podatny na truciznę i ogień krzyżowy.
 
 #### Przełamanie oblężenia
 
-Zapasy oblężnicze są ograniczone. Chroń drogę zaopatrzenia i zburz obóz przed nowymi strażnikami.
+Zapasy oblężnicze są skończone; chroń linię zaopatrzenia i zrównaj legowisko z ziemią przed przybyciem posiłków.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|

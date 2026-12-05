@@ -8,7 +8,7 @@ Kampanya modu, her biri belirli zafer koşulları ve bir hikaye arka planına sa
 
 ## Yerleşik Kampanyalar
 
-Oyun, yeni oyuncuları çeşitli oyun mekanikleri hakkında yönlendiren yerleşik **Öğretici** kampanyasını (5 seviye) içerir. Ana menünün ilk düğmesi olan kendi düğmesi vardır.
+Oyun, yeni oyuncuları çeşitli oyun mekanikleri hakkında yönlendiren yerleşik **Öğretici** kampanyasını (6 seviye) içerir. Ana menünün ilk düğmesi olan kendi düğmesi vardır. Hedefleri olan her seviye bunları haritanın sağ üst köşesindeki «Hedefler» kutusunda gösterir: zafer koşulu ve ne kadar ilerlediğin, ardından diğer hedefler; her biri gerçekleştiği anda işaretlenir. Öğreticinin bir bölümünün senden istediği şey, yapılana kadar kutuya eklenir; basman gereken düğme parlar ve haritadaki bir ok nereye gideceğini gösterir (yer ekranın dışındaysa haritanın kenarında). Yan panellerin her sayfası ilk işe yaradığı yerde öğretilir: bölüm onu açmanı ister ve paneli katlıyken çerçeve, şeritteki simgesini gösterir.
 
 ---
 
@@ -55,25 +55,17 @@ Bir mührü seçince bölümü sağda görünür: hikâye ve hedefler, aşağı 
 
 ### Harita hazırlamak
 
-Bir seferin `map_route.json` dosyası bölümlerini bir haritaya yerleştirir. Sefer düzenleyicisinin **Harita** sekmesinde hazırlanır: her düğüm `x`, `y` koordinatlarında (sol üstten 0 ile 1 arası) bir bölümdür; beklediği düğümler (`after`) ve bunlardan kaçının kazanılması gerektiği (`need`, yazılmazsa hepsi) yazılır. `minutes` brifingdeki tahmin, `reward` tek seferlik bir ödüldür (`trade_subsidy`, `build_discount` ya da `escort_supply`, `amount` ile). `links` mürekkep çizgileri, `end` son düğüm, `art` ise resimdir: `demo_frontier` ya da sefer klasöründeki bir PNG veya JPG (kenar başına en çok 8192, toplamda 16 milyon piksel; yoksa düz parşömen). **Rotayı denetle** bir önizleme çizer. `after` içermeyen tek düğüm başlangıçtır; harita bir sırayla sonuna kadar oynanabilmelidir ve Atölye her düğümün aynı seferin ya da oyunla gelen bir seferin bölümü olmasını ister.
+Kendi kampanyanız bölümlerini böyle bir haritaya yerleştirebilir: harita, kampanya düzenleyicisinin **Harita** sekmesinde hazırlanır. Haritadaki her yer bir bölümdür ve paftada durduğu yere konur; beklediği yerler ve bunlardan kaçının kazanılması gerektiği (daha azını istemezseniz hepsi) yazılır. Brifingin tahmin ettiği dakikayı ve isterseniz sonraki bölüm için tek seferlik bir ödülü (bir ticaret desteği, bir inşaat indirimi ya da refakat erzakı, her biri bir miktarla) verin. Yerler arasına mürekkep çizgilerini çizin, sonuncuyu işaretleyin ve paftayı seçin: Demonun sınır bölgesi ya da kampanyada tutulan bir PNG veya JPG resim (kenar başına en çok 8192, toplamda 16 milyon piksel; yoksa düz parşömen). **Rotayı denetle** bir önizleme çizer. Hiçbir şeyi beklemeyen tek yer başlangıçtır; harita bir sırayla sonuna kadar oynanabilmelidir ve Atölye her yerin aynı kampanyanın ya da oyunla gelen bir kampanyanın bölümü olmasını ister.
 
 ### Bir seferin bölüm haritası
 
-Her sefer parşömen üzerinde seçilir. Seferin `level_map.json` dosyası bölümlerini yerleştirir; sefer düzenleyicisinin **Bölüm haritası** sekmesinde hazırlanır. `places` her bölüme sabit `id` değerine göre `x`, `y` koordinatlarını verir (sol üstten 0 ile 1 arası); `links` iki bölüm arasındaki mürekkep çizgileridir; `art` resimdir (oyunun bir resmi ya da sefer klasöründeki bir PNG veya JPG, sefer haritasıyla aynı sınırlar). Dosya yoksa ya da bir bölümü dışarıda bırakıyorsa bölümler düz parşömende bir yol boyunca dizilir ve `requires` değerlerine göre, ya da sırayla oynanan bir seferde birbiri ardına bağlanır. Bir bölümün açık olup olmadığını yine `requires` belirler. Bir sefer rotası (`expedition.json`) haritalarını aynı şekilde yerleştirir: bir `art` ve her düğümün `x` ve `y` değeri; bunlar olmayan bir rota adımlarına göre dizilir.
+Her sefer parşömen üzerinde seçilir. Bölümleri kampanya düzenleyicisinin **Bölüm haritası** sekmesinde yerleştirilir: *Bölümleri özel haritaya yerleştir* kutusunu işaretleyin, her bölümü paftada durduğu yere koyun, iki bölüm arasına mürekkep çizgilerini çizin ve paftayı seçin (oyunun bir paftası ya da kampanyada tutulan bir PNG veya JPG resim, sefer haritasıyla aynı sınırlar). Bölüm haritası yoksa ya da bir bölümü dışarıda bırakıyorsa bölümler düz parşömende bir yol boyunca dizilir ve her birinin beklediği bölümlere göre, ya da sırayla oynanan bir seferde birbiri ardına bağlanır. Bir bölümün açık olup olmadığını yine beklediği bölümler belirler. Bir sefer rotası haritalarını aynı şekilde yerleştirir: bir pafta ve her adım için bir yer; bunlar olmayan bir rota adımlarına göre dizilir.
 
 ### Rota hazırlamak
 
-Bir kampanya, `campaign.json` dosyasının yanına bir `expedition.json` dosyası konunca sefere dönüşür. Bunu kampanya düzenleyicisinin **Sefer rotası** sekmesinde hazırla: her düğüme kampanyadan bir seviye ve sonraki düğüme verdiği altını (0 ile 2000 arası) ata, ilerideki yolları listele, sonra başlangıcı ve sonu seç. **Rotayı denetle** bunun kaç rota oluşturduğunu söyler. Atölye denetimleri her düğümün aynı kampanyanın ya da oyunla gelen bir kampanyanın bir seviyesini göstermesini ister. Oyun testi rotayı başlangıcından oynayabilir.
+Bir kampanya, kampanya düzenleyicisinin **Sefer rotası** sekmesinde sefere dönüşür: *Bu seferin bölümlerini bir sefer rotası olarak çalıştır* kutusunu işaretle, her düğüme kampanyadan bir seviye ve sonraki düğüme verdiği altını (0 ile 2000 arası) ata, bir düğümden sonrakine giden yolları listele, sonra başlangıcı ve sonu seç. **Rotayı denetle** bunun kaç rota oluşturduğunu ve her birinde kaç düğüm olduğunu söyler. Atölye denetimleri her düğümün aynı kampanyanın ya da oyunla gelen bir kampanyanın bir seviyesini göstermesini ister. Oyun testi rotayı başlangıcından oynayabilir.
 
-```json
-{
-  "version": 1, "id": "frontier", "start": "camp", "end": "pass", "length": 4,
-  "nodes": [{"id": "trade", "campaign": "expedition.frontier", "level": "trade", "grants": {"gold": 300}}, "..."],
-  "edges": [["camp", "trade"], ["trade", "tomb"], "..."]
-}
-```
-
-Bir rota başlangıçtan sona ulaşmalı ve döngü içermemelidir; her düğüm bir rotanın üzerinde olmalı ve her rota `length` kadar uzun olmalıdır. `requires`, rotanın `expeditions` dışında ihtiyaç duyduğu yetenekleri listeler (örneğin `relics` ya da `lair_expansion`). Seviyesi kurulu olmayan ya da sürümünde gerektirdiği bir yetenek bulunmayan rota, sefer ekranında nedeniyle birlikte yine listelenir ama başlatılamaz. Bir seviye `expedition_won` ve `expedition_lacks` (`{"node": "<id>"}`) tetikleyici koşullarıyla turun gidişatına göre davranır; `complete_relic` (bir kalıntının işi tamamlandı) ve `intercept_supply` (N düşman ikmal kuryesi teslim etmeden öldürüldü ya da onları gönderen kampların hepsi yerle bir edildi) hedefleri ise bir düğüme amaç verir.
+Bir rota başlangıçtan sona ulaşmalı ve döngü içermemelidir; her düğüm bir rotanın üzerinde olmalı ve her rota aynı uzunlukta olmalıdır. Seviyesi kurulu olmayan ya da oyunun bu sürümünde bulunmayan bir şeye (kalıntılar ya da goblinlerin yuva genişlemesi) ihtiyaç duyan rota, sefer ekranında nedeniyle birlikte yine listelenir ama başlatılamaz. Bir seviyenin tetikleyicileri turun gidişatını bekleyebilir (her biri bir düğüm adlandıran `expedition_won` ve `expedition_lacks` koşulları); *Bir harabedeki işi bitir* ve *Düşman ikmalini kes* (belirli sayıda düşman ikmal kuryesi teslim etmeden öldürüldü ya da onları gönderen kampların hepsi yerle bir edildi) hedefleri ise bir düğüme amaç verir.
 
 ---
 
@@ -81,96 +73,59 @@ Bir rota başlangıçtan sona ulaşmalı ve döngü içermemelidir; her düğüm
 
 Her kampanya seviyesi aşağıdaki zafer koşullarından birine sahip olabilir:
 
-| `victory` | Koşul | Açıklama |
-|---|-------|----------|
-| `free` | **Serbest Oyun** | Belirli bir zafer koşulu yok; özgürce oynayın |
-| `destroy_enemy_buildings` | **Tüm Kaleleri Yok Et** | Haritadaki tüm Düşman Kalelerini yok edin |
-| `survive_ticks` | **Belirli Süre Hayatta Kal** | Kaleyi belirli sayıda tikten fazla ayakta tutun |
-| `reach_gold` | **Altın Biriktir** | Hazinenizdeki altın miktarını hedef tutara ulaştırın |
-| `destroy_building` | **Belirli Kaleyi Yok Et** | Belirli bir türdeki Düşman Kalesini yok edin |
-| `defend` | **Kaleyi Savun** | Kalenin belirli süre içinde yıkılmasını önleyin |
-| `collect_chests` | **Tüm Sandıkları Topla** | Haritadaki her hazine sandığını açın |
-| `secure_trade` | **Ticaret yolunu güvenceye al** | `victory_value` kervan turu ödenir ve haritadaki tüm düşman kaleleri yok edilir |
+| Koşul | Açıklama |
+|-------|----------|
+| **Serbest Oyun** | Belirli bir zafer koşulu yok; özgürce oynayın |
+| **Tüm Kaleleri Yok Et** | Haritadaki tüm Düşman Kalelerini yok edin |
+| **Belirli Süre Hayatta Kal** | Kaleyi belirli bir süre ayakta tutun |
+| **Altın Biriktir** | Hazinenizdeki altın miktarını hedef tutara ulaştırın |
+| **Belirli Kaleyi Yok Et** | Bir türdeki her Düşman Kalesini yok edin |
+| **Kaleyi Savun** | Kalenin belirli süre içinde yıkılmasını önleyin |
+| **Tüm Sandıkları Topla** | Haritadaki her hazine sandığını açın |
+| **Ticaret yolunu güvenceye al** | Belirli sayıda kervan turu ödenir ve haritadaki tüm düşman kaleleri yok edilir |
+| **Bir zindanı temizle** | Bir ekip zindandan ganimetiyle belirli sayıda (en az bir kez) döner |
 
 ---
 
 ## Kampanya Yapısı
 
-Kampanyalar `campaigns/` dizininde klasörler olarak saklanır:
-
-```
-campaigns/
-└── tutorial/
-    ├── campaign.json     # Kampanya meta verileri ve seviye listesi
-    ├── level1.json       # Seviye 1 haritası
-    ├── level2.json       # Seviye 2 haritası
-    └── ...
-```
-
-### campaign.json Formatı
-
-```json
-{
-  "name": "Eğitim Kampanyası",
-  "description": "Temel oyun mekaniklerini öğrenin",
-  "levels": [
-    {
-      "map": "level1.json",
-      "title": "Yeni Bir Başlangıç",
-      "intro": "Wayward Crown'a hoş geldiniz...",
-      "outro": "Bu seviyeyi tamamladığınız için tebrikler!",
-      "starting_gold": 500,
-      "victory": "destroy_enemy_buildings",
-      "victory_value": 0,
-      "victory_target": "",
-      "unlocked_buildings": [],
-      "carry_over": {"gold": true, "adventurers": true},
-      "triggers": [
-        {"id": "welcome", "condition": "tick_reached", "params": {"value": 2},
-         "action": "show_message", "action_params": {"text_key": "tut_welcome"}}
-      ]
-    }
-  ]
-}
-```
+Bir kampanya kendi başına bir projedir: adı, yazarı ve açıklaması, seviye listesi ve her seviye için bir harita. **Yaratıcı ve Steam Atölyesi** içinde **Yeni proje** ile ya da harita yöneticisinin Kampanyalar sekmesinde **Yeni Kampanya** ile başlatın ve kampanya düzenleyicisinde düzenleyin: haritanın yanındaki panel kampanyayı ve her seviyenin ayarlarını tutar, kaydetmek bunları kampanyaya yazar.
 
 ### Seviye Ayarları
 
-| Alan | Açıklama |
-|------|----------|
-| `map` | Harita dosya yolu (kampanya klasörüne göre) |
-| `title` | Seviye başlığı |
-| `intro` | Açılış metni |
-| `outro` | Tamamlama metni |
-| `starting_gold` | Başlangıç altını (0 – 10⁷) |
-| `victory` | Zafer koşulu türü |
-| `victory_value` | Zafer koşulu değeri (örn. hayatta kalma tik sayısı, hedef altın miktarı vb.) (0 – 10⁹) |
-| `unlocked_buildings` | Kullanılabilir binalar beyaz listesi (oyuncunun bina seçeneklerini kısıtlar). Boş liste tüm binalara izin verir; `unlock_building` boş olmayan listeye ekler. |
-| `victory_target` | `destroy_building` için kale türü (ör. `DRAGON_NEST`); diğer koşullarda yok sayılır |
-| `carry_over` | Önceki bölümden aktarılanlar: `gold`, `adventurers`, `research`, `path` (şato yolu ve uzmanlığı) (her biri true/false). Bir bölümün `carry_over` içinde saydıkları, oyuncu doğrudan devam ettiğinde aynı seferin başka bir bölümünden alınır ve o anda kaydedilir; bölümün her yeniden denemesi bu kayıttan başlar. Seferin haritasından başlatılan bir bölüm hiçbir şey taşımaz ve bölümün saymadıkları (araştırma ve kale yolu da) haritadan sonraya kalmaz. |
-| `triggers` | Betik olayları: `condition` + `params`, `action` + `action_params`, isteğe bağlı `id`, `after` (o tetikleyiciyi bekler) ve `once`. Koşullar: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`. Eylemler: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `reveal`. Nesne olmayan ya da bir alanında yanlış türde değer bulunan tetikleyici dışarıda bırakılır ve konsolda bildirilir. `chests_opened`, `enemy_killed_count` ve `bounties_completed` seviyenin başından itibaren sayar. Tekrarlayan bir tetikleyici (`once: false`) koşulunun geçerli olduğu her tick'te çalışır; bu yüzden doğrulama düşman çıkaran, para veren, ödül asan ya da olay başlatan birini reddeder; bir boss karşılaşması bir kez başlar ve asla yalnızca kendi yenilgisinden sonra başlamaz. Bir `spawn_enemies` dalgası `march` (`castle` veya `road`) taşıyabilir: o zaman indiği yerde dolaşmak yerine kaleye ya da en yakın ticaret karakoluna yürür. `reveal` (`x`, `y`, 1 ile 40 arası `radius`) oyuncuya bir yeri gösterir: o yarıçaptaki arazi keşfedilmiş olur. `ticks_after_step`, `value` değerini `after` ile adı verilen tetikleyicinin ateşlendiği tikten itibaren sayar. `i18n:<key>` biçiminde yazılan bir `show_message` parametresi metne girmeden önce çevrilir; böylece bir mesaj bir paneli ya da binayı oyunun kendi sözleriyle anabilir. |
-| `id` | İlerleme ve `requires` için seviyenin sabit adı (harf, rakam, `.`, `-`, `_`); verilmezse konuma göre `level<n>` |
-| `requires` | Önce bitirilmesi gereken seviyeler: bu kampanyanın bir seviye `id`'si veya `<kampanya id>/<seviye id>` |
-| `ruleset` | Yalnızca `kingdom` olabilir ve verilmeyebilir: her seviye krallık kurallarıyla oynanır. `classic` yazan ya da hiçbir ad vermeyen bir seviye veya harita krallık olarak oynanır; bilinmeyen bir ad reddedilir |
-| `castle_level` | Seviyenin başladığı şato seviyesi (1–3); belirtilmezse hisar |
-| `time_limit` | Seviyenin sürebileceği tick sayısı; dolduğunda kazanılmamışsa kaybedilir. 0 ya da belirtilmemişse sınır yok |
-| `advice` | Brifingin önerdiği şey; diğer metinler gibi bir `i18n:` anahtarı olabilir |
-| `side_quests` | Seviyede en çok iki isteğe bağlı buluntu; her biri `{"kind", "x", "y"}`, kind şunlardan biri: `supply_party`, `guarded_cache`, `lair_treasure`; `enemy` ya da `lair` orada kimin olduğunu belirtebilir |
-| `objectives` | En çok 8 ek zafer koşulu; her biri `{"victory", "value", "target", "required"}`, victory `free` dışında herhangi biri olabilir. Ana zafer (`free` değilse) ve tüm zorunlu koşullar sağlandığında seviye kazanılır; isteğe bağlı olanlar hedef satırında sayılır ve sonuçlarda listelenir |
-| `defeats` | En çok 4 ek kaybetme yolu; her biri `{"kind", "value"}`: seviye başından beri `heroes_lost`, `buildings_lost` ya da `caravans_lost` değere ulaşırsa kaybedilir |
-| `hero_bonds_disabled` | `true`: bu seviyede kahramanlar yeni bağ kurmaz ve yoldaş çağırmaz (önceki bağları kalır); belirtilmezse bağlar her zamanki gibi |
+Kampanya düzenleyicisi her ayarı aşağıdaki gibi adlandırır.
 
-Kampanyanın kendisi de bir `id` (ilerlemesinin kaydedildiği ad) ve `"linear": false` (bağımsız meydan okumalar: birini kazanmak bir sonrakine geçirmez) taşıyabilir. Ayrıca `blocked_events` listeleyebilir: seviyelerinde hiç çıkmayan rastgele olayların adları (örneğin `DRAGON_NEST`). Bir de `roster`: seviyelerinde dolaşan ve istila eden düşman türleri (`GOBLIN` gibi adlar); verilmezse hepsi.
+| Ayar | Açıklama |
+|------|----------|
+| **Başlık** | Seviye başlığı |
+| **Giriş** | Açılış metni |
+| **Kapanış** | Tamamlama metni |
+| **Başlangıç Altını** | Başlangıç altını (0 – 10 milyon) |
+| **Zafer Koşulu** | Seviyeyi neyin kazandırdığı |
+| **Hedef Değer** | Zaferin sayısı: hayatta kalınacak süre (tick olarak, dakikada 300), ulaşılacak altın, ödenmesi gereken kervan turları… (0 – 1 milyar) |
+| **Hedef Türü** | *Belirli Kaleyi Yok Et* için kale türü; oyunun mu yoksa bir eklentinin mi olduğu ve haritada kaç tane durduğu altında gösterilir |
+| **Açık Binalar (boş = hepsi)** | Oyuncunun bina seçeneklerini kısıtlar. Boş liste tüm binalara izin verir; bir tetikleyicinin `unlock_building` eylemi boş olmayan listeye ekler. |
+| **Önceki Seviyeden Aktar** | Önceki bölümden aktarılanlar: **Altın**, **Maceracılar**, **Araştırma** ve **Şato yolu** (uzmanlığıyla birlikte), her biri işaretli ya da değil. Bir bölümün aktardıkları, oyuncu doğrudan devam ettiğinde önceki bölümden alınır ve o anda kaydedilir; bölümün her yeniden denemesi bu kayıttan başlar. Seferin haritasından başlatılan bir bölüm hiçbir şey taşımaz ve bölümün işaretlemedikleri (araştırma ve şato yolu da) haritasından sonraya kalmaz. |
+| **Tetikleyiciler** | Tetikleyici düzenleyicisinde (**Tetikleyicileri Düzenle…**) yapılan betik olayları. Her tetikleyicinin bir **ID**'si, onu başka bir tetikleyiciyi beklemeye zorlayan isteğe bağlı bir **Sonra (tetikleyici kimliği)** alanı, **Yalnızca bir kez tetikle**, bir **Koşul** ve bir **Eylem** vardır; her birinin kendi alanları vardır. Düzenleyicinin listelediği hâliyle koşullar: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Eylemler: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` ve `bounties_completed` seviyenin başından itibaren sayar. Birden fazla kez tetiklenen bir tetikleyici, koşulu geçerli olduğu her an çalışır; bu yüzden doğrulama düşman çıkaran, para veren, ödül asan ya da olay başlatan birini reddeder; bir boss karşılaşması bir kez başlar ve asla yalnızca kendi yenilgisinden sonra başlamaz. Bir `spawn_enemies` dalgasına bir **Yürüyüş hedefi** (şato ya da yol) verilebilir: o zaman indiği yerde dolaşmak yerine şatoya ya da en yakın ticaret karakoluna yürür. `reveal` (bir kare ve 1 ile 40 arası bir yarıçap) oyuncuya bir yeri gösterir: o yarıçaptaki arazi keşfedilmiş olur. `ticks_after_step`, **Sonra** ile adı verilen tetikleyicinin ateşlendiği andan itibaren sayar. Bir `show_message` metni yerine bir dil anahtarı verebilir; böylece bir mesaj bir paneli ya da binayı oyunun kendi sözleriyle, oyuncunun dilinde anar. `hero_fallen` o kadar kahraman düştüğünde; `page_opened` oyuncu bir yan panelin o sayfasını (örneğin `tab_vault`, Ganimet Deposu) açtığında; `dungeon_found`, `dungeon_sent` ve `item_given` bir zindanın girişi görüldüğünde, bir ekip aşağı indiğinde ve bir kahraman bir buluntu taşıdığında gerçekleşir. `grant_item` Ganimet Deposu'na bir eşya koyar. |
+| **Başlangıç şato seviyesi** | Seviyenin başladığı şato seviyesi (1–3); belirtilmezse hisar |
+| **Süre sınırı (tick; 300 = 1 dk)** | Seviyenin ne kadar sürebileceği; süre dolduğunda kazanılmamışsa kaybedilir. *Yok*: sınır yok |
+| **Brifing önerisi** | Brifingin önerdiği şey |
+| **İsteğe bağlı hedef** | Seviyede en çok iki isteğe bağlı buluntu, her biri karesiyle: kuşatılmış bir ikmal kolu, korunan bir zula ya da bir inin hazinesi |
+| **Ek hedefler** | En çok 8 ek zafer koşulu; her biri kendi **Değer** ve **Hedef** alanlarıyla, **Zorunlu** ya da değil; *Serbest Oyun* dışında herhangi bir zafer. Ana zafer (*Serbest Oyun* değilse) ve tüm zorunlu koşullar sağlandığında seviye kazanılır; isteğe bağlı olanlar hedef satırında sayılır ve sonuçlarda listelenir |
+| **Yenilgi koşulları** | En çok 4 ek kaybetme yolu: seviye başından beri düşen kahramanlar, kaybedilen binalar ya da kaybedilen kervanlar belirlenen sayıya (**Yenilgi eşiği**) ulaşırsa |
+| **Kahraman bağlarını kapat** | Bu seviyede kahramanlar yeni bağ kurmaz ve yoldaş çağırmaz (önceki bağları kalır) |
+
+Bir kampanya, birini kazanmanın bir sonrakine geçirmediği bağımsız meydan okumalar olarak da oynanabilir; seviyelerinde hiç çıkmayan rastgele olayları ve seviyelerinde dolaşan ve istila eden düşman türlerini (bir şey belirtmezse hepsi) adlandırabilir.
 
 :::tip[Yerelleştirme Desteği]
-Kampanya metinleri `i18n:KEY` etiketlerini kullanabilir; bu etiketler oyuncunun diline göre otomatik olarak ilgili çeviriyi gösterir.
+Bir kampanyanın her metni bunun yerine bir dil anahtarı olarak verilebilir; o zaman oyuncunun dilinde gösterilir.
 :::
 
 ---
 
 ## Demo Kampanyası
 
-Demonun hikâye kampanyası (`campaigns/demo_kingdom/`) ana menüden açılır. Öğretici gibi onu da `game/systems/demo_campaign.py` yazar.
+Demonun hikâye kampanyası ana menüden açılır.
 
 | Görev | Hedef | Şu olursa kaybedersin | Başlangıç |
 |---|---|---|---|
@@ -178,9 +133,9 @@ Demonun hikâye kampanyası (`campaigns/demo_kingdom/`) ana menüden açılır. 
 | 2. Ticaret yolundaki gölgeler | Üç kervan turunu tamamlatmak ve haydut kampını yok etmek | Şato düşerse | 2400 altın, 2. seviye şato, küçük bir kasaba ve iki döşeli yol |
 | 3. Gıcırdiş'in gecesi | Reis Gıcırdiş'i yenmek | Şato düşerse | 3000 altın, 2. seviye şato ve altı binalı bir kasaba |
 
-Görev 1, bir demircinin ve bir pazarın yıkıntılarının yanında başlar: tacın ekibi onları bedelsiz yeniden kurar, önce demirciyi; yerleştirdiğin her şey, ilk loncan da, önce yapılsın diye işaretlemediğin sürece onların ardında sırasını bekler. 1. görevde mesajlar ilk loncadan ilk kahramana, pazara ve vergi tahsildarına götürür. Yaklaşık 48 saniye sonra taç, kendi kesesinden kampın yakınına bir «Keşfet» ödülü asar; bir kahraman bunu tamamlayınca kampa bir «Öldür» ödülü asman istenir. 2. görevde taç iki karakol yerini de keşfettirir, haydutlar güney yoluna bir kez pusu kurar (20 saniye önceden duyurulur) ve kaybedilen ilk bina 400 altın yardım getirir. 3. görevde ilk baskın 1000. tick'te doğu yolundan, ikincisi 2500. tick'te kuzey yolundan gelir, Reis Gıcırdiş ise 4300. tick'te; her biri 100 tick önceden duyurulur. Kalesini yıkmak ganimetine değen bir seferdir, ama zaferi yalnızca onun yenilmesi getirir. 1. ve 2. görevlerde onarım için İnşaatçılar Loncası kurulabilir; 3. görevde şato zaten 2. seviyede olduğundan yolunu hemen seçebilir, yıkılan kale de kendi baskınlarını göndermez. Görev 2 ve 3, doğrudan devam ettiğinde önceki görevin araştırmasını korur; her yeniden deneme ilk deneme gibi başlar ve haritada seçilen görev araştırma olmadan başlar.
+Görev 1, bir demircinin ve bir pazarın yıkıntılarının yanında başlar: tacın ekibi onları bedelsiz yeniden kurar, önce demirciyi; yerleştirdiğin her şey, ilk loncan da, önce yapılsın diye işaretlemediğin sürece onların ardında sırasını bekler. 1. görevde mesajlar ilk loncadan ilk kahramana, pazara ve vergi tahsildarına götürür. Yaklaşık 48 saniye sonra taç, kendi kesesinden kampın yakınına bir «Keşfet» ödülü asar; bir kahraman bunu tamamlayınca kampa bir «Öldür» ödülü asman istenir. 2. görevde taç iki karakol yerini de keşfettirir, haydutlar güney yoluna bir kez pusu kurar (20 saniye önceden duyurulur) ve kaybedilen ilk bina 400 altın yardım getirir. 3. görevde ilk baskın yaklaşık 3 dakika 20 saniye sonra doğu yolundan, ikincisi yaklaşık 8 dakika 20 saniye sonra kuzey yolundan gelir, Reis Gıcırdiş ise yaklaşık 14 dakika 20 saniye sonra; her biri 20 saniye önceden duyurulur. Kalesini yıkmak ganimetine değen bir seferdir, ama zaferi yalnızca onun yenilmesi getirir. 1. ve 2. görevlerde onarım için İnşaatçılar Loncası kurulabilir; 3. görevde şato zaten 2. seviyede olduğundan yolunu hemen seçebilir, yıkılan kale de kendi baskınlarını göndermez. Görev 2 ve 3, doğrudan devam ettiğinde önceki görevin araştırmasını korur; her yeniden deneme ilk deneme gibi başlar ve haritada seçilen görev araştırma olmadan başlar.
 
-Meydan okumalar (`campaigns/demo_challenges/`, `"linear": false`) aynı şekilde yazılır. *İnce altın* 2. görevden sonra açılır: 600 altın, 2. seviye bir şato, güney yolunda ticaret karakolu olan küçük bir kasaba ve bir goblin kampı ile yola baskın yapan bir haydut kampını yok etmek için 15 dakika (`time_limit`); kampın kendi baskınları başlamadan önce haydutlar yolu iki kez yoklar. *Yolu tut* 3. görevden sonra açılır: ticaret karakolu zaten açıktır, haydutlar her 500 tick'te güney yolundan, her seferinde biraz daha güçlü gelir ve 14 dakika 20 saniye içinde 9 kervan turunun tamamlanması gerekir. Serbest krallığın (Demonun Serbest Krallığı ya da tam oyunun Sandbox modu) bir hedefi yoktur; başlangıç penceresinde Reis Gıcırdiş'in başlangıçtan 20 dakika sonra bir kez gelmesi istenebilir (`game/systems/free_kingdom.py`). *Yolu tut* içinde her baskın ticaret karakoluna yürür: kimsenin savunmadığı karakol yıkılır ve kervanı da onunla birlikte yok olur; hiçbir şey yapmamak meydan okumayı kaybettirir.
+Meydan okumalar birbirinden bağımsızdır. *İnce altın* 2. görevden sonra açılır: 600 altın, 2. seviye bir şato, güney yolunda ticaret karakolu olan küçük bir kasaba ve bir goblin kampı ile yola baskın yapan bir haydut kampını yok etmek için 15 dakika; kampın kendi baskınları başlamadan önce haydutlar yolu iki kez yoklar. *Yolu tut* 3. görevden sonra açılır: ticaret karakolu zaten açıktır, haydutlar her 100 saniyede güney yolundan, her seferinde biraz daha güçlü gelir ve 14 dakika 20 saniye içinde 9 kervan turunun tamamlanması gerekir. Sandbox Modunun (demoda da tam oyunda da) bir hedefi yoktur; başlangıç penceresinde Reis Gıcırdiş'in başlangıçtan 20 dakika sonra bir kez gelmesi istenebilir. *Yolu tut* içinde her baskın ticaret karakoluna yürür: kimsenin savunmadığı karakol yıkılır ve kervanı da onunla birlikte yok olur; hiçbir şey yapmamak meydan okumayı kaybettirir.
 
 **Patron meydan okumaları** ana menüden, kendilerine ait bir parşömen haritada seçilir. Üç adlı patronun her biriyle — Reis Gıcırdiş, kum akrebi ve kül tiranı — ayrı savaşılır. Binalar ve araştırmalar 14000 altından ödenmiştir, kahramanlar loncalarının tuttuğu kişilerdir: patron on dakika sonra gelir, geri sayım hedef satırında görünür ve bir dakika önce bir mesaj uyarır. Patronu yenmek kazandırır. İleri karakolu tutmak ve tiranın muhafızlarını gönderen tarikat tapınağını yıkmak isteğe bağlı hedeflerdir: kaçırmak asla kaybettirmez. Zor'da her patron aynı can eşiklerinde güçlendirilmiş hamlelerini kullanır.
 
@@ -188,53 +143,17 @@ Meydan okumalar (`campaigns/demo_challenges/`, `"linear": false`) aynı şekilde
 
 1. Creator / Workshop'ta **Yeni proje**, ardından **Krallık görevi** ve yeni bir klasör seç. Oynanabilir bir seviye elde edersin: bir kasaba, doğuda bir goblin kampı, tacın «Keşfet», «Öldür» ve «Savun» ödülleri, duyurulan iki dalga ve adı olan boss olarak reis.
 2. Onu sefer düzenleyicisinde aç. Seviye formunda hikâye (giriş), brifingin gösterdiği öneri, başlangıç altını ve zafer vardır; altlarında başlangıç şato seviyesi, süre sınırı ve kareleriyle en çok iki isteğe bağlı buluntu bulunur.
-3. Haritayı boya: kasabayı, ini ve yolları taşı. Bir yer şatodan ulaşılabilir olmalıdır; yoksa seviye başlarken orada duran şey atlanır. Harita dosyasındaki bir bina `"ruin"` (1 ile 99 arası) taşıyabilir: işinin o yüzdesi yapılmış bir şantiye olarak başlar ve tacın ekibi onu bedelsiz bitirir.
+3. Haritayı boya: kasabayı, ini ve yolları taşı. Bir yer şatodan ulaşılabilir olmalıdır; yoksa seviye başlarken orada duran şey atlanır. Haritaya yerleştirilen bir bina, işinin bir kısmı yapılmış bir yıkıntı olarak başlayabilir; tacın ekibi onu bedelsiz bitirir.
 4. Mesajları, tacın verdiği ödülleri (`post_bounty`), dalgaları (`spawn_enemies`) ve boss'un geliş zamanını (`spawn_boss`) değiştirmek için tetikleyicileri aç. `enemy_building_seen` koşulu bir in görünene kadar bekler.
-5. `campaign.json` içinde `roster` haritada dolaşan canavarları, `blocked_events` hiç çekilmeyen rastgele olayları belirtir.
-6. Doğrula: denetimler yanlış şato seviyesini, süre sınırını, isteğe bağlı buluntuyu, kadro girdisini ya da olayı alanıyla gösterir. Sonra seviyeyi çalışma alanından oyna; orada seçilen zorluk baskınların, dalgaların ve başlangıç altınının büyüklüğünü belirler.
+5. Şablon, haritada dolaşan canavarları ve hiç çekilmeyen rastgele olayları zaten belirtir; onları koru ya da değiştir.
+6. Doğrula: denetimler yanlış şato seviyesini, süre sınırını, isteğe bağlı buluntuyu, canavarı ya da olayı ve bulunduğu ayarı söyler. Sonra seviyeyi çalışma alanından oyna; orada seçilen zorluk baskınların, dalgaların ve başlangıç altınının büyüklüğünü belirler.
 7. Önce özel olarak yayımla, istediğin gibi oynandığında herkese aç.
 
 <!-- gameplay-preparation:start -->
 
-Kahramanlar ulaşılabilir dükkânları, fiyatları ve gerçek konaklama kapasitesini karşılaştırır. Geri çekildikten sonra tehlikeli işe dönmeden önce toparlanırlar; sefer ayrıntıları hazırlığı ve ulaşılabilir dinlenme yerlerini gösterir. Özel bölümler, ortak gereksinimler korunarak en fazla üç tam zafer planı sunabilir. Tek zafer koşullu eski seviyeler son izin verilen tickte hedef tamamlanırsa kazanılır; alternatif zafer planlarında yenilgi önceliği korunur.
+Kahramanlar ulaşılabilir dükkânları, fiyatları ve gerçek konaklama kapasitesini karşılaştırır. Geri çekildikten sonra tehlikeli işe dönmeden önce toparlanırlar; sefer ayrıntıları hazırlığı ve ulaşılabilir dinlenme yerlerini gösterir. Özel bölümler, ortak gereksinimler korunarak en fazla üç tam zafer planı sunabilir. Tek zafer koşulu olan bir bölüm, hedefi süre sınırının en son anında tamamlansa da kazanılır; alternatif zafer planlarında yenilgi önceliği korunur.
 
-```json
-{
-  "victory": "free",
-  "objectives": [
-    {
-      "victory": "protect_building",
-      "target": "trade-post"
-    }
-  ],
-  "victory_plans": [
-    {
-      "id": "commerce",
-      "title": "i18n:victory_kind_caravan_rounds",
-      "objectives": [
-        {
-          "victory": "caravan_rounds",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "id": "assault",
-      "title": "i18n:victory_kind_destroy_building",
-      "objectives": [
-        {
-          "victory": "destroy_building",
-          "target": "GOBLIN_TENT"
-        }
-      ]
-    }
-  ]
-}
-```
-
-```json
-{"type": "TRADING_POST", "x": 100, "y": 80, "objective_id": "trade-post"}
-```
+Düzenleyicinin kurallarında *Herhangi bir tam planı tamamla*, bir seviyeye en çok üç zafer planı verir; her birinin bir **Plan kimliği**, bir başlığı ve kendine ait en çok dört hedefi vardır (örneğin bir plan iki ödenmiş kervan turu, öbürü goblin çadırını yerle bir etmek); seviyeyi ilk tamamlanan plan kazanır. Her planın paylaştığı hedefler, örneğin *Belirtilen binayı koru*, yine tutmalıdır. Haritaya yerleştirilen her binanın kendine ait bir hedef kimliği vardır; bir koruma hedefi bunu hedefi olarak adlandırır.
 
 Sefer ayrıntıları ulaşılabilir iksir dükkânlarını ve dinlenme yerlerini gösterir; öğrenilen iyileştirme ve müttefik kalkanlarını sayar. Dükkânlar toplam ziyaretleri, ortalama yolculuk süresini ve saldırıları kaydeder. Sonuçlar bir ana zafer planını ve eşzamanlı başarıları gösterir; temel hesaplaşma bir kez yapılır.
 
@@ -246,7 +165,7 @@ Antik işaret kulesi olan haritalarda keşfedilen alanı seçerek ayrıntılarda
 
 ## İsteğe bağlı goblin ikmali
 
-Harita ve bölümler `lair_expansion` yeteneğini ve aynı adlı en fazla dört planlık listeyi belirtebilir. Her plan `id` ve mevcut goblin çadırını benzersiz `objective_id` ile gösteren `target` gerektirir. Taşıyıcı gerçekten gelmeli ve yaşayan işçi yerinde inşa etmelidir. Konvoy, refakatçiler, savunucular ve baskınlar sonlu bütçeyi paylaşır: kaynak başına en fazla dört tur ve 64 yeni birim. Karakol kaybı çıkmamış baskını geciktirip zayıflatır; ana üs yıkılırsa yeni üretim durur ama yaşayan birimler ve isteğe bağlı karakollar kalır. Karakollar zafer için gereken ana üsleri artırmaz. Plansız eski takvim sürer. Taşıyıcılar özel sandıklar, animasyonlar ve sesler kullanır; yalnızca atanmış konvoylarda görünür. Keşiften sonra hareket eden taşıyıcıya ödül konabilir. Ölümü o yükü iptal eder ve üretimi geciktirir; sağ kalan muhafızlar savaşta kalır. Yük ve ödül birer kez sonuçlandırılır; iptalde normal iade kuralları uygulanır. Karakolların iskele, tamamlanmış ikmal sundurması ve yıkıntı görselleri ayrıdır. Yaşayan işçi saldırılabilir alanı inşa eder; tamamlanmadan yeni savunucu üretilmez. Karakolun yıkılması çıkmamış saldırıları geciktirir ve toplanmayı ana yuvaya taşır. Ana yuvanın yıkılması üretimi durdurur ama sağ kalan birlikler ve sahipsiz karakollar kalır. Her kaynak en fazla bir dekoratif yıkıntı tutar; savunucu veya zafer hedefi eklemez.
+Bir harita ya da kampanya bölümü, goblinlerin yuva genişlemesini Goblin Çadırlarından en fazla dördü için açabilir. Taşıyıcı gerçekten gelmeli ve yaşayan işçi yerinde inşa etmelidir. Konvoy, refakatçiler, savunucular ve baskınlar sonlu bütçeyi paylaşır: kaynak başına en fazla dört tur ve 64 yeni birim. Karakol kaybı çıkmamış baskını geciktirip zayıflatır; ana üs yıkılırsa yeni üretim durur ama yaşayan birimler ve isteğe bağlı karakollar kalır. Karakollar zafer için gereken ana üsleri artırmaz. Genişlemeye katılmayan bir çadır her zamanki baskınlarını sürdürür. Taşıyıcılar özel sandıklar, animasyonlar ve sesler kullanır; yalnızca atanmış konvoylarda görünür. Keşiften sonra hareket eden taşıyıcıya ödül konabilir. Ölümü o yükü iptal eder ve üretimi geciktirir; sağ kalan muhafızlar savaşta kalır. Yük ve ödül birer kez sonuçlandırılır; iptalde normal iade kuralları uygulanır. Karakolların iskele, tamamlanmış ikmal sundurması ve yıkıntı görselleri ayrıdır. Yaşayan işçi saldırılabilir alanı inşa eder; tamamlanmadan yeni savunucu üretilmez. Karakolun yıkılması çıkmamış saldırıları geciktirir ve toplanmayı ana yuvaya taşır. Ana yuvanın yıkılması üretimi durdurur ama sağ kalan birlikler ve sahipsiz karakollar kalır. Her kaynak en fazla bir dekoratif yıkıntı tutar; savunucu veya zafer hedefi eklemez.
 
 Yuva genişlemesi formu harita ve kampanyalarda ortaktır: dört Goblin Çadırına kadar kaynak, koruma, hazırlık, teslim, inşaat, toplanma ve bekleme süreleri, döngüler, ortak bütçe, muhafızlar ve kaynak başına sekiz yasak dikdörtgen. Süreler 0,2 adımlı oyun saniyesidir. Uygula taslağı günceller; iptal değerleri korur. Harita kaynaklarını boşaltmak genişlemeyi kapatır. Seviyedeki açık kapatma haritadan önceliklidir; aksi halde boş seviye listesi harita ayarlarını devralır. Yinelenen veya eksik kaynaklar ile harita dışı bölgeler kaydetmeden önce reddedilir.
 
@@ -266,7 +185,75 @@ Canavarlar bir kalıntının alanına dokunmaz, kalıntının kendi muhafızlar�
 
 Bir kalıntı tek seferlik bir seçim değildir. Kabul edilmiş bir çalışmadan istediğin zaman çekilebilirsin; harcanmamış olan geri gelir. Ardından, çalışma başarısız olduğunda olduğu gibi, alan ayakta kaldığı sürece sıfırdan yeniden sunulur; böylece biri tamamlanana kadar aynı dalı ya da başka birini seçebilirsin. *Dokunma* yalnızca şu demektir: şimdi değil.
 
-**Zindanlar.** Her seviyenin haritasında (serbest oyunun, kampanyaların ve meydan okumaların, öğreticinin, özel bir haritanın) vahşi doğada bir ya da iki zindan girişi bulunur; yapımcısı kendi girişlerini yerleştirdiyse harita onları korur. Vahşi doğadaki her eski yer gibi, bir giriş ancak krallık onu gördükten sonra haritada belirir ve o zamana kadar oraya kimse gönderilemez. Hiçbir şey onlara saldırmaz ve kimseye hizmet etmezler. Birini seç, kahramanlarından bir ila dördünü işaretle; panel, onları göndermeden önce grubun ganimetle dönme şansını gösterir: her kahramanın gücü (seviye, silah ve zırh, can) ve gruptaki her farklı sınıf için biraz daha fazlası, her temizlendiğinde biraz daha zorlaşan bir zindana karşı. Kahramanlar girişe yürür ve yaklaşık bir dakika ortadan kaybolur. Kazanırlarsa hiçbir demircinin satmadığı bir teçhizat parçasıyla dönerler (*Kadim Kılıç* ya da *Mezar Bekçisi Zırhı*: demircinin en iyisinden iki kademe üstün; *Höyük Muskası*: 60 fazla can); yanlarında ayrıca bir *İçgörü Kitabı* (anında bir seviye) ya da bir *Yenilenme Özütü* (can yeniden tam, iksir kemeri dolu) olur ve zindan 10 dakika dinlenir. Başarısız olurlarsa bütün grup kaybedilir (ölüm koruyucu yüzük yine de takanı dışarı çıkarır). Ganimetler, sen bir kahramana verene kadar kayıtlardaki **Ganimet Deposu** sayfasında bekler; bir kahraman tek bir zindan teçhizatı kuşanır ve yenisi eskisini depoya geri gönderir.
+**Zindanlar.** Her seviyenin haritasında (serbest oyunun, kampanyaların ve meydan okumaların, öğreticinin, özel bir haritanın) vahşi doğada bir ya da iki zindan girişi bulunur; yapımcısı kendi girişlerini yerleştirdiyse harita onları korur. Vahşi doğadaki her eski yer gibi, bir giriş ancak krallık onu gördükten sonra haritada belirir ve o zamana kadar oraya kimse gönderilemez. Girişler kasabadan uzaktadır, hiçbir şey onlara zarar veremez ve bir giriş krallık onu bulana dek kimseye ait değildir; bulununca krallığın olur. Hiçbir şey onlara saldırmaz ve kimseye hizmet etmezler. Merdivenleri, bütün haritanın altına yayılan tek bir yeraltına iner: tünellerle birbirine bağlanan mağaralar, orada yaşayan canavarlar ve inleri, sandıklar ve en derin mağarada derinliklerin bekçisi. Bir giriş seç, kahramanlarından bir ila dördünü işaretle; panel, onları göndermeden önce grubun gücünü bekçinin canı ve darbelerinin yanında gösterir. Bir grup aşağıdayken başka bir grup da peşinden inebilir. Kahramanlar girişe yürür ve aşağı iner. Yeraltında, yukarıdakiyle aynı kurallarla (saldırıları, savunmaları, kaçınmaları ve iksirleri) mağara mağara bekçiye doğru savaşarak ilerleyip sandıklarda ne varsa alırlar; kaybedecekleri bir dövüşten önce ya da içlerinden biri ağır yaralanıp içecek hiçbir şeyi kalmadığında en yakın merdivene geri dönerler. Aşağıda düşen kaybolur (ölüm koruyucu yüzük yine de takanı bir kez kurtarır). Bir grubun öldürdüğü ölü kalır, açtığı açık kalır; böylece sonraki grup daha ileri gider ve daha derindeki sandıklarda daha iyi şeyler bulunur, ta bekçinin kendi hazinesine kadar. Grup ganimetleriyle yukarı çıkar: hiçbir demircinin satmadığı teçhizat (*Kadim Kılıç* ya da *Mezar Bekçisi Zırhı*: demircinin en iyisinden iki kademe üstün; *Höyük Muskası*: 60 fazla can) ve kullanılacak şeyler, örneğin bir *İçgörü Kitabı* (anında bir seviye) ya da bir *Yenilenme Özütü* (can yeniden tam, iksir kemeri dolu). Ganimetler, sen bir kahramana verene kadar raporlardaki **Ganimet Deposu** sayfasında bekler; bir kahraman tek bir zindan teçhizatı kuşanır ve yenisi eskisini depoya geri gönderir. Yer altındaki kahramanlar kahraman listesinde kalır; durumları "Yer altında" olarak, canları da aşağıdaki haliyle görünür. Listeden biri seçildiğinde harita onun indiği merdivene gider. Üst çubuktaki "Yer altı" düğmesi (Z) haritayı yer altının kendisine çevirir ve geri getirir: orada krallığın gördüğü mağaralar çizilir; kahramanların meşaleleri ve merdivenlerden gelen ışık dışında karanlıktır, canavarlar ve onlarla savaşan gruplar da oradadır. Yer altında bina yapılmaz. Sen izlerken oradaki kahramanlar işi kendileri görür: grubuyla mağaradan mağaraya yürür, karşılarına çıkanla savaşır, ganimet için sandıkları açar ve grup daha fazla dayanamayınca merdivene çekilirler. Yer altında, krallığın gördüğü mağaralara keşif ve avlanma bayrakları dikebilir, hemen etki eden kraliyet büyülerini yapabilirsin (süren büyüler ve keşif hariç): aşağıdaki gruplar derinliklerin bekçisinden önce bayraklara gider, yukarıdaki kahramanlar da kendi istekleriyle bir bayrak için inebilir. Her merdiven yer altında aynı zamanda bir çıkıştır: kaçan ya da eve dönmek isteyen kahraman en yakınına koşar ve tek başına yukarı çıkar, grup onsuz devam eder. Aşağı indikçe yeraltı değişir: merdivenlerin yakınında yosun kaplı mantar mağaraları, ortada açık renk taştan kristal mağaralar, en dipte de kara bazalttan uçurum vardır. Mantar mağaralarında sığ gölcükler, kristal mağaralarda yeraltı gölleri bulunur; sığ suda kahramanlar yavaşça yürür, derin sudan kimse geçemez, ama hiçbir göl ileriye giden yolu kapatmaz. Bir grup ancak bütün kahramanları mağaraya vardığında yola devam eder: önce gelen ötekileri bekler. Her merdiven aşağıda geniş tünellerle açılan ferah bir salona çıkar, bu yüzden çıkışı asla yolu kesmez. Bir grupla yürüyen hospitalier, kendisi de dahil bütün grubu metin tutar: sağlığının en az %30'u kaldıkça herkesin cesareti 50 artar, böylece şifacısı olan bir grup ilk yarada dağılmaz. Bir grup gönderirken keşfedeceği katmanı da seçersin: muhafızın beklediği en dibe kadar ya da tek bir katman (mantar mağaraları, kristal mağaralar veya uçurum); grup o katmanın bütün mağaralarını dolaştıktan sonra yukarı döner. İlk seferde o katmana yürüyerek iner; krallığın grupları orada bulunduysa sonrakiler doğrudan o katmanda başlar. Kahraman listesi güce, seviyeye, sınıfa, ada veya sağlığa göre sıralanabilir ve bir grup girişte toplanırken başka bir grup da gönderilebilir. Her katmanın mağaralarında kendine özgü bitkiler ve taşlar vardır (parlayan mantarlar ve yosun, kristal kümeleri ve sarkıtlar, obsidyen dikenler, ateş çatlakları ve eski kemikler); parlayanlar çevresindeki karanlığı aydınlatır. Aşağıdaki canavarlar yalnızca yeraltına aittir ve yukarıda görülmez: mantar mağaralarında mağara sürüngenleri, spor yürüyenleri ve miselyum şamanları; kristal mağaralarda kristal golemler, su kenarında bekleyen derin pusucular ve kıymık ışıltıları; uçurumda kör avcılar, magma yavruları ve uçurum dehşetleri; en derin mağarada ise yeri yaran ve avcıları çağıran derinliklerin muhafızı. Her katmanın kendi ini vardır: bir spor yatağı, bir kristal oyuğu ve bir uçurum yarığı.
+
+<!-- items:begin (written by tools/item_docs.py from the game's data; do not edit) -->
+Oyundaki her eşya, oyunun verilerinden yazılmıştır. Eşyalar bir kahramana verilene dek ganimet deposunda bekler: bir kahraman bir silah, bir zırh ve bir tılsım takar; kullanılan bir eşya verildiğinde tükenir. Gerekmeyeni altına sat; dolu bir depo yeni geleni kendisi satar.
+
+| Eşya | Seviye | Yuva | Bulunduğu yer | Etkiler |
+|---|---|---|---|---|
+| **Paslı Pala** | 1 | silah | canavarlar | +1 silah kademesi (Demirci yükseltmeleriyle birikir) |
+| **Kemik Topuz** | 1 | silah | canavarlar | +1 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%4 kritik vuruş şansı |
+| **Goblin Kaması** | 1 | silah | canavarlar | +1 silah kademesi (Demirci yükseltmeleriyle birikir)<br>%5 ihtimalle çift vuruş |
+| **Kapitone Cepken** | 1 | zırh | canavarlar | +1 zırh kademesi (Demirci yükseltmeleriyle birikir) |
+| **Post Yelek** | 1 | zırh | canavarlar | +1 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Kuşanılıyken +15 azami can |
+| **Tavşan Ayağı** | 1 | takı | canavarlar | Sandıklardan ve öldürülen canavarlardan +%15 altın |
+| **Kemik Nazarlık** | 1 | takı | canavarlar | Kuşanılıyken +20 azami can |
+| **Slime İncisi** | 1 | takı | canavarlar | Her 5 saniyede 2 can yeniler |
+| **Şifa Merhemi** | 1 | tüketilir (verilince harcanır) | canavarlar | Anında azami canın %50 kadarını yeniler |
+| **İksir Bohçası** | 1 | tüketilir (verilince harcanır) | canavarlar, inler | +2 taşınan iksir |
+| **Kurtboğan Bıçağı** | 2 | silah | canavarlar, inler | +1 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%8 kritik vuruş şansı |
+| **Haydut Kılıcı** | 2 | silah | canavarlar, inler | +2 silah kademesi (Demirci yükseltmeleriyle birikir) |
+| **Tırtıklı Mızrak** | 2 | silah | inler | +2 silah kademesi (Demirci yükseltmeleriyle birikir)<br>%6 ihtimalle çift vuruş |
+| **Perçinli Zincir Zırh** | 2 | zırh | canavarlar, inler | +2 zırh kademesi (Demirci yükseltmeleriyle birikir) |
+| **Dikenderi Göğüslük** | 2 | zırh | inler | +1 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Alınan yakın dövüş hasarının %15 kadarını saldırgana yansıtır |
+| **Rüzgârkoşan Çizmeleri** | 2 | takı | canavarlar, inler | Engebeli arazide daha hızlı ilerler (+1) |
+| **Şahin Gözü Kolyesi** | 2 | takı | inler | +%6 kritik vuruş şansı |
+| **Tüccar Mühür Yüzüğü** | 2 | takı | inler | Sandıklardan ve öldürülen canavarlardan +%30 altın |
+| **Gazi Güncesi** | 2 | tüketilir (verilince harcanır) | inler | Sonraki seviye için gereken XP'nin %50 kadarını verir |
+| **Kavgacının El Kitabı** | 2 | tüketilir (verilince harcanır) | canavarlar, inler | Ağır Darbeler yeteneğini kalıcı olarak öğretir<br>Saldırı +4 |
+| **Demir Deri Kılavuzu** | 2 | tüketilir (verilince harcanır) | inler | Demir Deri yeteneğini kalıcı olarak öğretir<br>Savunma +4 |
+| **Avcının Risalesi** | 2 | tüketilir (verilince harcanır) | canavarlar, inler | Keskin Göz yeteneğini kalıcı olarak öğretir<br>+%6 kritik vuruş şansı |
+| **Ork Savaş Çekici** | 3 | silah | inler | +3 silah kademesi (Demirci yükseltmeleriyle birikir)<br>-%5 kaçınma şansı (ağır) |
+| **Vampir Hançeri** | 3 | silah | inler, zindanlar | +1 silah kademesi (Demirci yükseltmeleriyle birikir)<br>Verilen hasarın %12 kadarı kadar can yeniler |
+| **Köz Kılıcı** | 3 | silah | inler, zindanlar | +2 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%10 kritik vuruş şansı |
+| **Cüce Rün Baltası** | 3 | silah | cüce ocakları | +3 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%4 kritik vuruş şansı |
+| **Cüce Savaş Çekici** | 3 | silah | cüce ocakları | +2 silah kademesi (Demirci yükseltmeleriyle birikir)<br>%8 ihtimalle çift vuruş |
+| **Gölge Deri Zırh** | 3 | zırh | inler, zindanlar | +1 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>+%10 kaçınma şansı |
+| **Dalgayürüten Zincir Zırhı** | 3 | zırh | inler | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Engebeli arazide daha hızlı ilerler (+1) |
+| **Sur Levha Zırhı** | 3 | zırh | inler | +3 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>-%5 kaçınma şansı (ağır) |
+| **Cüce Plaka Zırhı** | 3 | zırh | cüce ocakları | +3 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Kuşanılıyken +20 azami can |
+| **Cüce Zincir Zırhı** | 3 | zırh | cüce ocakları | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Alınan yakın dövüş hasarının %10 kadarını saldırgana yansıtır |
+| **Bilgin Monoklu** | 3 | takı | inler, zindanlar | +%25 kazanılan XP |
+| **Çevikayak Halhalı** | 3 | takı | inler | Engebeli arazide daha hızlı ilerler (+1)<br>+%6 kaçınma şansı |
+| **Yürektaşı** | 3 | takı | inler, zindanlar | Her 5 saniyede 6 can yeniler |
+| **Cüce Rün Yüzüğü** | 3 | takı | cüce ocakları | Panikleyip kaçma ihtimali %30 daha düşük<br>Kuşanılıyken +20 azami can |
+| **Yenilenme Özütü** | 3 | tüketilir (verilince harcanır) | inler, zindanlar | Anında azami canın %100 kadarını yeniler<br>+3 taşınan iksir |
+| **Ölüm Koruyucu Tılsım** | 3 | tüketilir (verilince harcanır) | inler, zindanlar | Anında bir ölüm koruyucusu verir |
+| **Sürat Özütü** | 3 | tüketilir (verilince harcanır) | zindanlar | +2 kalıcı çeviklik |
+| **Hiddet Kodeksi** | 3 | tüketilir (verilince harcanır) | inler, zindanlar | Savaş Hiddeti yeteneğini kalıcı olarak öğretir<br>Saldırı +%10 |
+| **Rüzgâr Adımı Parşömeni** | 3 | tüketilir (verilince harcanır) | inler, zindanlar | Rüzgâr Adımı yeteneğini kalıcı olarak öğretir<br>+%6 kaçınma şansı |
+| **Lonca Kodeksi** | 3 | tüketilir (verilince harcanır) | inler, zindanlar | Kahramanın sınıf ağacındaki sıradaki yeteneği seviye şartını beklemeden açar |
+| **Kadim Kılıç** | 4 | silah | zindanlar | +2 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%6 kritik vuruş şansı |
+| **İkiz Diş Kılıçları** | 4 | silah | zindanlar | +2 silah kademesi (Demirci yükseltmeleriyle birikir)<br>%18 ihtimalle çift vuruş |
+| **Mezar Bekçisi Zırhı** | 4 | zırh | zindanlar | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Kuşanılıyken +30 azami can |
+| **Trol Postu Kaftan** | 4 | zırh | inler, zindanlar | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Her 5 saniyede 5 can yeniler |
+| **Höyük Muskası** | 4 | takı | zindanlar | Kuşanılıyken +60 azami can |
+| **Aslanyürek Broşu** | 4 | takı | zindanlar | Panikleyip kaçma ihtimali %60 daha düşük<br>Kuşanılıyken +25 azami can |
+| **Ayna Siperi** | 4 | takı | zindanlar | Alınan yakın dövüş hasarının %25 kadarını saldırgana yansıtır<br>+%5 kaçınma şansı |
+| **Kudret İksiri** | 4 | tüketilir (verilince harcanır) | zindanlar | Kahramanın ana saldırı niteliğine kalıcı +3 |
+| **İçgörü Kitabı** | 4 | tüketilir (verilince harcanır) | zindanlar | Anında +1 seviye kazandırır |
+| **Gölge Sanatları Grimuarı** | 4 | tüketilir (verilince harcanır) | zindanlar | Gölge Sanatları yeteneğini kalıcı olarak öğretir<br>+%8 kaçınma şansı<br>+%6 kritik vuruş şansı |
+| **Dev Gücü Cildi** | 4 | tüketilir (verilince harcanır) | zindanlar | Dev Gücü yeteneğini kalıcı olarak öğretir<br>+%15 azami can |
+| **Ejderkemiği Büyük Kılıç** | 5 | silah | zindanlar, patronlar | +4 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%12 kritik vuruş şansı |
+| **Taçkıran** | 5 | silah | patronlar | +3 silah kademesi (Demirci yükseltmeleriyle birikir)<br>%15 ihtimalle çift vuruş<br>Verilen hasarın %8 kadarı kadar can yeniler |
+| **Ejder Pulu Zırh Gömleği** | 5 | zırh | zindanlar, patronlar | +4 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Kuşanılıyken +60 azami can |
+| **Hayalet Kefeni** | 5 | zırh | zindanlar, patronlar | +1 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>+%22 kaçınma şansı |
+| **Anka Tüyü** | 5 | takı | zindanlar, patronlar | Her 10 dakikada yeni bir ölüm koruyucusu verir |
+| **Yedi Fersah Çizmeleri** | 5 | takı | zindanlar, patronlar | Engebeli arazide daha hızlı ilerler (+2)<br>+%10 kaçınma şansı |
+| **Taç Ambrosyası** | 5 | tüketilir (verilince harcanır) | patronlar | Anında +2 seviye kazandırır |
+| **Savaş Ermişinin Kitabı** | 5 | tüketilir (verilince harcanır) | zindanlar, patronlar | Savaş Ermişinin Yolu yeteneğini kalıcı olarak öğretir<br>Saldırı +%8<br>Savunma +3 |
+<!-- items:end -->
 
 Aşağıdakiler mezar ve istasyonun varsayılan koşullarıdır. Keşfedilmiş yeri seçerek yazarın gerçek bedellerini, asıl süreye kalan zamanı ve sonuçları gör; seçim sırasında oyun devam eder.
 
@@ -274,7 +261,7 @@ Günlüğün isteğe bağlı bölümü keşfedilen kalıntıları, seçilen dal�
 
 İsteğe bağlı kalıntı sayısı: 0 üretimi kapatır. Kale güvenli alanı dışındaki ulaşılabilir açık zemine en çok iki farklı kalıntı yerleştirilir; yollar korunur. Seçim kabul edilmeden ödeme veya çalışma başlamaz. Konumlar kaleden 21–80 kare uzaktadır ve normal işçi rotası denetimini geçmelidir.
 
-Harita kuralları ve bölümler en çok iki ilk konumu, sabit seçenekleri ve sınırlı ücret, ödül, iş ve süreleri düzenleyen ortak bir kalıntı düzenleyicisi kullanır. İptal taslağı korur; Uygula kaynakları doğrular, oyunu çalıştırmaz. Boş bölüm listesi haritayı devralır; `relics_disabled: true` devralmayı kapatır. Bağımsız harita kalıntıları temizlendiğinde kayıt şablonları kaldırır.
+Harita kuralları ve bölümler en çok iki ilk konumu, sabit seçenekleri ve sınırlı ücret, ödül, iş ve süreleri düzenleyen ortak bir kalıntı düzenleyicisi kullanır. İptal taslağı korur; Uygula kaynakları doğrular, oyunu çalıştırmaz. Kendi kalıntısını belirlemeyen bir bölüm haritanınkileri alır; bir bölüm haritanın kalıntılarını kapatabilir de. Bir haritanın kalıntılarını temizlemek, harita kaydedildiğinde onları kaldırır.
 
 **Mühürlü mezar**
 
@@ -296,4 +283,4 @@ Demo da tam oyun da dördünü de içerir; her biri yalnızca bir harita, bölü
 - **Kalıntılar**: kadim fener, mühürlü mezar ve kayıp istasyon; her birinde iki ana seçim. Serbest oyunda *İsteğe bağlı kalıntı sayısı* (varsayılan 0).
 - **Seferler**: turlar, rotalar, haritadan haritaya geçen liste, yeniden denemeler ve altı harita dört rotalık *Sınır Seferi*; bir şey eksikse sefer neyin eksik olduğunu söyler ve yarım rota sunmaz.
 
-Bu sürümde yok: diğer düşman ırklarının genişlemesi, daha fazla kalıntı, daha uzun seferler ve rastgele rotalar, ve gerçek oyunla belirlenmiş kalıntı fiyatları ile çarpışmaları.
+Bu sürümde yok: diğer düşman ırklarının genişlemesi, daha fazla kalıntı, daha uzun seferler ve rastgele rotalar.

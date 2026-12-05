@@ -8,10 +8,10 @@ O combate é totalmente automático. Aventureiros e inimigos se enfrentam sempre
 
 ## Fluxo de Combate
 
-1. **Detecção** — Um aventureiro detecta um inimigo dentro de sua visão (verificado a cada 2 ticks)
+1. **Detecção** — Um aventureiro detecta um inimigo dentro de sua visão (ele olha em volta algumas vezes por segundo)
 2. **Aproximação** — Se o inimigo é visível mas está fora do alcance de ataque, o aventureiro o persegue
 3. **Ataque** — Uma vez dentro do alcance de ataque, ambos os lados começam a lutar
-4. **Resolução** — O dano é resolvido uma vez a cada 5 ticks
+4. **Resolução** — Os golpes acertam uma vez por segundo
 
 ---
 
@@ -19,22 +19,18 @@ O combate é totalmente automático. Aventureiros e inimigos se enfrentam sempre
 
 ### Aventureiro Atacando Inimigo
 
-| Tipo | Fórmula de Dano |
+| Tipo | Dano |
 |------|-----------------|
-| Corpo a corpo | `ATK × 2` (multiplicador de dano global) |
-| À distância | `ATK` (dano de projétil, sem multiplicador aplicado) |
+| Corpo a corpo | O dobro do seu ataque (ATK × 2) |
+| À distância | O seu ataque (ATK), levado pelo projétil |
 
 ### Inimigo Atacando Aventureiro
 
-```
-Dano = (ATK do Inimigo + aleatório(0~2)) × 2
-```
+Dano = (o ATK do inimigo + 0 a 2 ao acaso) × 2
 
 ### Defesa
 
-```
-Dano Real = max(1, Dano - DEF)
-```
+Dano sofrido = o dano menos a DEF do alvo, mas sempre pelo menos 1
 
 ### Evasão
 
@@ -46,6 +42,7 @@ Dano Real = max(1, Dano - DEF)
 | Ladrão: Evasão | +10% |
 | Ladrão: Dança das sombras | +18% |
 | Patrulheiro: Quebra-vento | +25% |
+| Aventureiro em fuga | pelo menos 60% (a própria taxa, se for maior) |
 
 ---
 
@@ -55,16 +52,16 @@ Cada unidade que luta à distância dispara um projétil próprio, de modo que u
 
 | Classe | Tipo de Projétil |
 |--------|------------------|
-| Patrulheiro | Flecha (arrow) |
-| Batedor | Azagaia (javelin) |
-| Guarda das Estradas | Virote de besta (bolt) |
-| Mago | Bola de fogo (fireball) |
-| Adepto | Estilhaço de luz (light_shard) |
-| Arqueiro goblin (inimigo) | Flecha tosca (goblin_arrow) |
-| Cultista sombrio (inimigo) | Orbe sombrio (dark_orb) |
-| Dragão (inimigo) | Jato de chamas (dragon_flame) |
+| Patrulheiro | Flecha |
+| Batedor | Azagaia |
+| Guarda das Estradas | Virote de besta |
+| Mago | Bola de fogo |
+| Adepto | Estilhaço de luz |
+| Arqueiro goblin (inimigo) | Flecha tosca |
+| Cultista sombrio (inimigo) | Orbe sombrio |
+| Dragão (inimigo) | Jato de chamas |
 
-Os projéteis viajam em direção ao alvo a cada tick após serem disparados e causam dano ao impactar. Cada um é desenhado conforme o rumo em que voa: o que sobe pelo mapa é visto por trás, e o que o cruza, de lado.
+Os projéteis voam em direção ao alvo após serem disparados e causam dano ao impactar. Cada um é desenhado conforme o rumo em que voa: o que sobe pelo mapa é visto por trás, e o que o cruza, de lado.
 
 ---
 
@@ -103,8 +100,10 @@ Cada vez que um aventureiro acerta um inimigo — seja corpo a corpo ou com proj
 
 ### Condições de Fuga do Aventureiro
 
-- HP < 30% (HP_CRITICAL)
+- Abaixo de 30% da vida
 - A probabilidade de fuga é influenciada pelo traço de personalidade Segurança
+- Um ladrão a caminho de roubar uma fortaleza, ou roubando-a, compara cada monstro que vê (e os que cercam a fortaleza) com a própria força; se julgar que não pode vencer, larga o ouro e foge
+- Um herói em combate não tenta roubar: enquanto a luta durar, não começa nenhum roubo nem pega ouro. O roubo que estava fazendo fica em pausa e, quando a luta acaba, ele avalia de novo se tem coragem de continuar
 
 ### Uso de Poções
 

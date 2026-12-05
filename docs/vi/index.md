@@ -13,7 +13,7 @@ title: "Wayward Crown"
 - **Kinh tế sâu sắc** — Cân bằng phần thưởng truy nã, đầu tư công trình, thuế chợ và chi tiêu của nhà phiêu lưu
 - **Trận chiến quy mô lớn** — Hỗ trợ hàng ngàn nhà phiêu lưu và hàng chục ngàn kẻ thù trên chiến trường cùng lúc
 - **Màn chơi tùy chỉnh** — Trình chỉnh sửa bản đồ và chiến dịch tích hợp để tạo và chia sẻ kịch bản của riêng bạn
-- **Hệ thống plugin** — Thay đổi lớp nhân vật, kẻ thù, công trình có sẵn và thêm gói ngôn ngữ mới mà không cần sửa mã nguồn
+- **Hệ thống plugin** — Thay đổi lớp nhân vật, kẻ thù, công trình có sẵn và thêm gói ngôn ngữ mới, bằng chính các công cụ sáng tạo của trò chơi
 - **15 ngôn ngữ** — Tiếng Anh, Trung phồn thể, Trung giản thể, Nhật, Hàn, Nga, Đức, Pháp và nhiều hơn nữa
 
 ---
@@ -22,10 +22,10 @@ title: "Wayward Crown"
 
 | Chế độ | Mô tả |
 |--------|-------|
-| **Hướng dẫn** | Nút đầu tiên của menu chính: năm chương dạy trò chơi từng bước một |
+| **Hướng dẫn** | Nút đầu tiên của menu chính: sáu chương dạy trò chơi từng bước một |
 | **Chế độ tự do** | Một vương quốc tự do bắt đầu từ đầu trên bản đồ lớn được tạo ngẫu nhiên, với độ khó và kích thước bản đồ có thể điều chỉnh cùng một trùm tùy chọn |
 | **Bản đồ tùy chỉnh** | Tải màn chơi được tạo bằng trình chỉnh sửa bản đồ |
-| **Chiến dịch** | Kịch bản nhiều màn, bao gồm chiến dịch hướng dẫn tích hợp (5 màn) |
+| **Chiến dịch** | Kịch bản nhiều màn, bao gồm chiến dịch hướng dẫn tích hợp (6 màn) |
 | **Tải trò chơi** | Tiếp tục trò chơi trước đó |
 
 ---

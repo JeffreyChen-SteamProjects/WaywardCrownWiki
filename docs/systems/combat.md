@@ -8,10 +8,10 @@ Combat is fully automatic. Adventurers and enemies engage whenever they are with
 
 ## Combat Flow
 
-1. **Detection** — An adventurer spots an enemy within their vision (checked every 2 ticks)
+1. **Detection** — An adventurer spots an enemy within their vision (it looks about it a few times a second)
 2. **Approach** — If the enemy is visible but out of attack range, the adventurer pursues
 3. **Attack** — Once within attack range, both sides begin fighting
-4. **Resolution** — Damage is resolved once every 5 ticks
+4. **Resolution** — Blows land once a second
 
 ---
 
@@ -19,22 +19,18 @@ Combat is fully automatic. Adventurers and enemies engage whenever they are with
 
 ### Adventurer Attacking Enemy
 
-| Type | Damage Formula |
+| Type | Damage |
 |------|---------------|
-| Melee | `ATK × 2` (global damage multiplier) |
-| Ranged | `ATK` (projectile damage, no multiplier applied) |
+| Melee | Twice its attack (ATK × 2) |
+| Ranged | Its attack (ATK), carried by the projectile |
 
 ### Enemy Attacking Adventurer
 
-```
-Damage = (Enemy ATK + random(0~2)) × 2
-```
+Damage = (the enemy's ATK + 0 to 2 at random) × 2
 
 ### Defense
 
-```
-Actual Damage = max(1, Damage - DEF)
-```
+Damage taken = the damage less the target's DEF, but always at least 1
 
 ### Evasion
 
@@ -46,6 +42,7 @@ Actual Damage = max(1, Damage - DEF)
 | Thief: Evasion | +10% |
 | Thief: Shadow Dance | +18% |
 | Ranger: Wind Break | +25% |
+| Adventurer fleeing | at least 60% (its own rate if higher) |
 
 ---
 
@@ -55,16 +52,16 @@ Every unit that fights from a distance shoots a projectile of its own, so a shot
 
 | Class | Projectile Type |
 |-------|----------------|
-| Ranger | Arrow (arrow) |
-| Pathfinder | Javelin (javelin) |
-| Roadwarden | Crossbow bolt (bolt) |
-| Mage | Fireball (fireball) |
-| Adept | Shard of light (light_shard) |
-| Goblin Archer (enemy) | Crude arrow (goblin_arrow) |
-| Dark Cultist (enemy) | Dark orb (dark_orb) |
-| Dragon (enemy) | Gout of flame (dragon_flame) |
+| Ranger | Arrow |
+| Pathfinder | Javelin |
+| Roadwarden | Crossbow bolt |
+| Mage | Fireball |
+| Adept | Shard of light |
+| Goblin Archer (enemy) | Crude arrow |
+| Dark Cultist (enemy) | Dark orb |
+| Dragon (enemy) | Gout of flame |
 
-Projectiles travel toward the target each tick after being fired and deal damage on hit. Each is drawn along the heading it flies: one that flies up the map is seen from behind, one that flies across from the side.
+Projectiles fly toward the target after being fired and deal damage on hit. Each is drawn along the heading it flies: one that flies up the map is seen from behind, one that flies across from the side.
 
 ---
 
@@ -103,8 +100,10 @@ Every time an adventurer hits an enemy — whether by melee or projectile — th
 
 ### Adventurer Flee Conditions
 
-- HP < 30% (HP_CRITICAL)
+- Below 30% of its health
 - Flee probability is influenced by the Safety personality trait
+- A thief on its way to rob a stronghold, or robbing it, weighs every monster in its sight (and those around the stronghold) against its own strength; when it judges it cannot win, it lets the gold go and flees
+- A hero in a fight does not try to steal: until the fight is over it starts no theft and takes no gold. A theft it was on waits, and once the fight ends the hero weighs again whether it dares go on
 
 ### Potion Usage
 

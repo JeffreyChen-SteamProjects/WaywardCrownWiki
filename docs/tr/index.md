@@ -13,7 +13,7 @@ title: "Wayward Crown"
 - **Derin Ekonomi** — Görev ödemeleri, bina yatırımları, pazar vergileri ve maceraperest harcamalarını dengeleyin
 - **Büyük Ölçekli Savaşlar** — Aynı anda binlerce maceraperest ve on binlerce düşmanı destekler
 - **Özel Seviyeler** — Kendi senaryolarınızı oluşturmak ve paylaşmak için yerleşik harita ve kampanya editörü
-- **Eklenti Sistemi** — Kaynak kodu değiştirmeden yerleşik sınıfları, düşmanları ve binaları değiştirin, dil paketleri ekleyin
+- **Eklenti Sistemi** — Oyunun kendi yaratıcı araçlarıyla yerleşik sınıfları, düşmanları ve binaları değiştirin, dil paketleri ekleyin
 - **15 Dil** — İngilizce, Geleneksel Çince, Basitleştirilmiş Çince, Japonca, Korece, Rusça, Almanca, Fransızca ve daha fazlası
 
 ---
@@ -22,10 +22,10 @@ title: "Wayward Crown"
 
 | Mod | Açıklama |
 |-----|----------|
-| **Öğretici** | Ana menünün ilk düğmesi: oyunu adım adım öğreten beş bölüm |
+| **Öğretici** | Ana menünün ilk düğmesi: oyunu adım adım öğreten altı bölüm |
 | **Sandbox Modu** | Rastgele oluşturulmuş büyük bir haritada sıfırdan başlanan serbest bir krallık; zorluk ve harita boyutu ayarlanabilir, boss isteğe bağlıdır |
 | **Özel Harita** | Harita editörüyle oluşturulmuş seviyeleri yükleyin |
-| **Kampanya** | Çok seviyeli senaryolar, yerleşik bir eğitim kampanyası (5 seviye) içerir |
+| **Kampanya** | Çok seviyeli senaryolar, yerleşik bir eğitim kampanyası (6 seviye) içerir |
 | **Oyunu Yükle** | Önceki bir oyuna devam edin |
 
 ---

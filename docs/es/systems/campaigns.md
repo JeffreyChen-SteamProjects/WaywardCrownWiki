@@ -8,7 +8,7 @@ El modo campaña ofrece escenarios de múltiples niveles, cada uno con condicion
 
 ## Campañas Integradas
 
-El juego incluye una **Campaña Tutorial** integrada (5 niveles) que guía a los nuevos jugadores a través de las distintas mecánicas del juego. Tiene su propio botón, el primero del menú principal.
+El juego incluye una **Campaña Tutorial** integrada (6 niveles) que guía a los nuevos jugadores a través de las distintas mecánicas del juego. Tiene su propio botón, el primero del menú principal. Cada nivel con objetivos los muestra en el cuadro «Objetivos», en la esquina superior derecha del mapa: la victoria con lo que llevas de ella y los demás objetivos, cada uno marcado en cuanto se cumple. Lo que te pide un capítulo del tutorial se suma al cuadro hasta que lo cumples, el botón que tienes que pulsar se ilumina y una flecha en el mapa te indica adónde ir (en el borde del mapa cuando el lugar queda fuera de la pantalla). Cada página de los paneles laterales se enseña donde se usa por primera vez: el capítulo te pide abrirla y, mientras su panel está plegado, el marco señala su icono en la barra.
 
 ---
 
@@ -55,25 +55,17 @@ Selecciona un sello para leer su nivel a la derecha: historia y objetivos, cuán
 
 ### Crear un mapa
 
-El `map_route.json` de una campaña coloca sus niveles en un mapa. Se hace en la pestaña **Mapa** del editor de campañas: cada nodo es un nivel en las coordenadas `x`, `y` (de 0 a 1 desde arriba a la izquierda), con los nodos que espera (`after`) y cuántos de ellos hay que ganar (`need`, todos si se omite); `minutes` es la estimación de la sesión informativa y `reward` una recompensa única (`trade_subsidy`, `build_discount` o `escort_supply`, con un `amount`). `links` son las líneas de tinta, `end` el último nodo y `art` la imagen: `demo_frontier`, o un PNG o JPG dentro de la carpeta de la campaña (8192 píxeles por lado y 16 millones en total como máximo; si no, pergamino liso). **Comprobar ruta** dibuja una vista previa. El único nodo sin `after` es el inicio; el mapa debe poder jugarse hasta el final en algún orden, y el Workshop exige que cada nodo sea un nivel de la misma campaña o de una que trae el juego.
+Una campaña tuya puede colocar sus niveles en un mapa como este: se hace en la pestaña **Mapa** del editor de campañas. Cada lugar del mapa es un nivel, puesto donde está en la imagen, con los lugares que espera y cuántos de ellos hay que ganar (todos, salvo que pidas menos). Dale los minutos que estima la sesión informativa y, si quieres, una recompensa única para el siguiente nivel (un subsidio comercial, un descuento de construcción o suministros de escolta, cada uno con una cantidad). Traza las líneas de tinta entre lugares, marca el último y elige la imagen: la frontera de la demo, o una imagen PNG o JPG guardada en la campaña (8192 píxeles por lado y 16 millones en total como máximo; si no, pergamino liso). **Comprobar ruta** dibuja una vista previa. El único lugar que no espera a ninguno es el inicio; el mapa debe poder jugarse hasta el final en algún orden, y el Workshop exige que cada lugar sea un nivel de la misma campaña o de una que trae el juego.
 
 ### El mapa de niveles de una campaña
 
-Cada campaña se elige sobre pergamino. Su `level_map.json` coloca sus niveles; se hace en la pestaña **Mapa de niveles** del editor de campañas. `places` da a cada nivel, por su `id` fijo, las coordenadas `x`, `y` (de 0 a 1 desde arriba a la izquierda); `links` son las líneas de tinta entre dos niveles; `art` es la imagen (una del juego, o un PNG o JPG dentro de la carpeta de la campaña, con los mismos límites que un mapa de expedición). Sin el archivo, o cuando deja fuera un nivel, los niveles quedan a lo largo de un camino en pergamino liso, unidos por sus `requires`, o uno tras otro en una campaña que se juega en orden. Que un nivel esté abierto sigue dependiendo de sus `requires`. Una ruta de expedición (`expedition.json`) coloca sus mapas igual: un `art` y la `x` y la `y` de cada nodo; una ruta sin ellas se ordena por sus pasos.
+Cada campaña se elige sobre pergamino. Sus niveles se colocan en la pestaña **Mapa de niveles** del editor de campañas: marca *Colocar niveles en un mapa personalizado*, pon cada nivel donde está en la imagen, traza las líneas de tinta entre dos niveles y elige la imagen (una del juego, o una imagen PNG o JPG guardada en la campaña, con los mismos límites que un mapa de expedición). Sin mapa de niveles, o para un nivel que deja fuera, los niveles quedan a lo largo de un camino en pergamino liso, unidos por los niveles a los que espera cada uno, o uno tras otro en una campaña que se juega en orden. Que un nivel esté abierto sigue dependiendo de los niveles a los que espera. Una ruta de expedición coloca sus mapas igual, con una imagen y un lugar para cada paso; una ruta sin ellos se ordena por sus pasos.
 
 ### Crear una ruta
 
-Una campaña se convierte en expedición con un archivo `expedition.json` junto a su `campaign.json`. Créala en la pestaña **Ruta de expedición** del editor de campañas: asigna a cada nodo un nivel de la campaña y el oro que da al nodo siguiente (de 0 a 2000), enumera los caminos que siguen y elige el inicio y el final. **Comprobar ruta** te dice cuántas rutas salen. Las comprobaciones del Workshop exigen que cada nodo apunte a un nivel de la misma campaña o de una que trae el juego. Una prueba de juego puede jugar la ruta desde su inicio.
+Una campaña se convierte en expedición en la pestaña **Ruta de expedición** del editor de campañas: marca *Jugar los niveles de esta campaña como ruta de expedición*, asigna a cada nodo un nivel de la campaña y el oro que da al nodo siguiente (de 0 a 2000), enumera los caminos de un nodo al siguiente y elige el inicio y el final. **Comprobar ruta** te dice cuántas rutas salen y cuántos nodos tiene cada una. Las comprobaciones del Workshop exigen que cada nodo apunte a un nivel de la misma campaña o de una que trae el juego. Una prueba de juego puede jugar la ruta desde su inicio.
 
-```json
-{
-  "version": 1, "id": "frontier", "start": "camp", "end": "pass", "length": 4,
-  "nodes": [{"id": "trade", "campaign": "expedition.frontier", "level": "trade", "grants": {"gold": 300}}, "..."],
-  "edges": [["camp", "trade"], ["trade", "tomb"], "..."]
-}
-```
-
-Una ruta debe llegar del inicio al final, sin bucles, con cada nodo en alguna ruta y con todas las rutas tan largas como `length`. `requires` enumera las capacidades que la ruta necesita además de `expeditions` (por ejemplo `relics` o `lair_expansion`). Una ruta cuyo nivel no está instalado, o cuya edición carece de una capacidad que requiere, sigue apareciendo en la pantalla de expedición con el motivo, pero no se puede empezar. Un nivel puede depender de lo que pasó en la partida con las condiciones de disparador `expedition_won` y `expedition_lacks` (`{"node": "<id>"}`), y los objetivos `complete_relic` (terminado el trabajo de una reliquia) e `intercept_supply` (N transportistas de suministros enemigos muertos antes de entregar, o arrasados todos los campamentos que los envían) dan una meta a un nodo.
+Una ruta debe llegar del inicio al final, sin bucles, con cada nodo en alguna ruta y con todas las rutas igual de largas. Una ruta cuyo nivel no está instalado, o que necesita algo que esta edición del juego no tiene (las ruinas o la expansión de guaridas goblin), sigue apareciendo en la pantalla de expedición con el motivo, pero no se puede empezar. Los disparadores de un nivel pueden depender de la partida (las condiciones `expedition_won` y `expedition_lacks`, cada una con un nodo), y los objetivos *Terminar una ruina* y *Cortar el suministro enemigo* (un número de transportistas de suministros enemigos muertos antes de entregar, o arrasados todos los campamentos que los envían) dan una meta a un nodo.
 
 ---
 
@@ -81,96 +73,59 @@ Una ruta debe llegar del inicio al final, sin bucles, con cada nodo en alguna ru
 
 Cada nivel de campaña puede tener una de las siguientes condiciones de victoria:
 
-| `victory` | Condición | Descripción |
-|---|-----------|-------------|
-| `free` | **Juego Libre** | Sin condición de victoria específica; juega libremente |
-| `destroy_enemy_buildings` | **Destruir Todas las Fortalezas** | Eliminar todas las Fortalezas Enemigas del mapa |
-| `survive_ticks` | **Sobrevivir un Tiempo Determinado** | Mantener el Castillo con vida más allá de un número determinado de ticks |
-| `reach_gold` | **Acumular Oro** | Alcanzar una cantidad objetivo de oro en tu tesoro |
-| `destroy_building` | **Destruir Fortaleza Específica** | Destruir un tipo específico de Fortaleza Enemiga |
-| `defend` | **Defender el Castillo** | Evitar que el Castillo sea destruido dentro de un tiempo establecido |
-| `collect_chests` | **Recoger Todos los Cofres** | Abrir todos los cofres del tesoro en el mapa |
-| `secure_trade` | **Asegurar la ruta comercial** | Se pagan `victory_value` viajes de caravana y todas las fortalezas enemigas del mapa quedan destruidas |
+| Condición | Descripción |
+|-----------|-------------|
+| **Juego Libre** | Sin condición de victoria específica; juega libremente |
+| **Destruir Todas las Fortalezas** | Eliminar todas las Fortalezas Enemigas del mapa |
+| **Sobrevivir un Tiempo Determinado** | Mantener el Castillo con vida durante un tiempo determinado |
+| **Acumular Oro** | Alcanzar una cantidad objetivo de oro en tu tesoro |
+| **Destruir Fortaleza Específica** | Destruir todas las Fortalezas Enemigas de un tipo |
+| **Defender el Castillo** | Evitar que el Castillo sea destruido dentro de un tiempo establecido |
+| **Recoger Todos los Cofres** | Abrir todos los cofres del tesoro en el mapa |
+| **Asegurar la ruta comercial** | Se paga un número fijado de viajes de caravana y todas las fortalezas enemigas del mapa quedan destruidas |
+| **Limpiar una mazmorra** | Un grupo vuelve de una mazmorra con su botín un número fijado de veces (al menos una) |
 
 ---
 
 ## Estructura de la Campaña
 
-Las campañas se almacenan como carpetas en el directorio `campaigns/`:
-
-```
-campaigns/
-└── tutorial/
-    ├── campaign.json     # Metadatos de la campaña y lista de niveles
-    ├── level1.json       # Mapa del nivel 1
-    ├── level2.json       # Mapa del nivel 2
-    └── ...
-```
-
-### Formato de campaign.json
-
-```json
-{
-  "name": "Campaña Tutorial",
-  "description": "Aprende las mecánicas básicas del juego",
-  "levels": [
-    {
-      "map": "level1.json",
-      "title": "Un Nuevo Comienzo",
-      "intro": "Bienvenido a Wayward Crown...",
-      "outro": "¡Felicidades por superar este nivel!",
-      "starting_gold": 500,
-      "victory": "destroy_enemy_buildings",
-      "victory_value": 0,
-      "victory_target": "",
-      "unlocked_buildings": [],
-      "carry_over": {"gold": true, "adventurers": true},
-      "triggers": [
-        {"id": "welcome", "condition": "tick_reached", "params": {"value": 2},
-         "action": "show_message", "action_params": {"text_key": "tut_welcome"}}
-      ]
-    }
-  ]
-}
-```
+Una campaña es un proyecto propio: su nombre, su autor y su descripción, su lista de niveles y un mapa para cada nivel. Empieza una con **Nuevo proyecto** en **Creador y Taller de Steam**, o con **Nueva campaña** en la pestaña **Campañas** del gestor de mapas, y edítala en el editor de campañas: el panel junto al mapa contiene la campaña y los ajustes de cada nivel, y al guardar se escriben en la campaña.
 
 ### Configuración de Niveles
 
-| Campo | Descripción |
-|-------|-------------|
-| `map` | Ruta del archivo de mapa (relativa a la carpeta de la campaña) |
-| `title` | Título del nivel |
-| `intro` | Texto de apertura |
-| `outro` | Texto de finalización |
-| `starting_gold` | Oro inicial (0 – 10⁷) |
-| `victory` | Tipo de condición de victoria |
-| `victory_value` | Valor de la condición de victoria (por ejemplo, cantidad de ticks de supervivencia, cantidad de oro objetivo, etc.) (0 – 10⁹) |
-| `unlocked_buildings` | Lista blanca de edificios disponibles (restringe las opciones de construcción del jugador). Una lista vacía permite todos los edificios; `unlock_building` amplía una lista no vacía. |
-| `victory_target` | Tipo de fortaleza para `destroy_building` (p. ej. `DRAGON_NEST`); se ignora en los demás casos |
-| `carry_over` | Lo que se conserva del nivel anterior: `gold`, `adventurers`, `research`, `path` (la senda del castillo y su especialidad) (cada uno true/false). Lo que un nivel indica en `carry_over` se toma de otro nivel de la misma campaña cuando el jugador pasa directamente y queda anotado en ese momento; cada reintento del nivel empieza desde esa anotación. Un nivel iniciado desde el mapa de la campaña no conserva nada, y lo que un nivel no indica (tampoco la investigación ni la senda del castillo) no sobrevive al mapa. |
-| `triggers` | Eventos programados: `condition` + `params`, `action` + `action_params`, y opcionalmente `id`, `after` (esperar a ese disparador) y `once`. Condiciones: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`. Acciones: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `reveal`. Un disparador que no es un objeto o tiene un campo con un tipo de valor incorrecto se omite y se informa en la consola. `chests_opened`, `enemy_killed_count` y `bounties_completed` cuentan desde el inicio del nivel. Un disparador que se repite (`once: false`) actúa en cada tick en que se cumple su condición, así que la validación rechaza el que genera enemigos, paga, publica una misión o inicia un evento; un encuentro con jefe empieza una vez y nunca solo después de su propia derrota. Una oleada `spawn_enemies` puede llevar `march` (`castle` o `road`): entonces marcha hacia el castillo o hacia el puesto comercial más cercano en lugar de vagar donde aparece. `reveal` (`x`, `y`, `radius` de 1 a 40) muestra un lugar al jugador: el terreno dentro de ese radio queda explorado. `ticks_after_step` cuenta su `value` desde el tick en que se disparó el disparador nombrado en `after`. Un parámetro de `show_message` escrito como `i18n:<key>` se traduce antes de entrar en el texto, de modo que un mensaje puede nombrar un panel o un edificio con las palabras del propio juego. |
-| `id` | Nombre estable del nivel para el progreso y `requires` (letras, dígitos, `.`, `-`, `_`); si se omite, `level<n>` según su posición |
-| `requires` | Niveles que hay que completar antes: un `id` de nivel de esta campaña, o `<id de campaña>/<id de nivel>` |
-| `ruleset` | Solo `kingdom`, y puede omitirse: todos los niveles se juegan con las reglas kingdom. Un nivel o mapa que indica `classic`, o ninguno, se juega como un reino; un nombre desconocido se rechaza |
-| `castle_level` | El nivel del castillo con el que empieza el nivel (1–3); si se omite, un torreón |
-| `time_limit` | Ticks que puede durar el nivel; si se agotan sin haber ganado, se pierde. 0 u omitido: sin límite |
-| `advice` | Lo que aconseja el informe; como los demás textos, puede ser una clave `i18n:` |
-| `side_quests` | Hasta dos hallazgos opcionales en el nivel, cada uno `{"kind", "x", "y"}` con un kind de `supply_party`, `guarded_cache`, `lair_treasure`; `enemy` o `lair` puede nombrar quién está allí |
-| `objectives` | Hasta 8 condiciones de victoria adicionales, cada una `{"victory", "value", "target", "required"}` con cualquier victoria salvo `free`. El nivel se gana cuando su victoria principal (salvo `free`) y todas las requeridas se cumplen; las opcionales se cuentan en la línea de objetivo y se listan en los resultados |
-| `defeats` | Hasta 4 formas más de perder, cada una `{"kind", "value"}`: `heroes_lost`, `buildings_lost` o `caravans_lost` alcanza el valor desde el inicio del nivel |
-| `hero_bonds_disabled` | `true`: en este nivel los héroes no forman vínculos nuevos ni invitan a compañeros (conservan los que ya tenían); si se omite: vínculos como de costumbre |
+El editor de campañas nombra cada ajuste como en esta tabla.
 
-La propia campaña puede llevar un `id` (el nombre con el que se guarda su progreso) y `"linear": false` (desafíos independientes: ganar uno no lleva al siguiente). También puede listar `blocked_events`: nombres de eventos aleatorios que sus niveles nunca sacan (por ejemplo `DRAGON_NEST`). Y un `roster`: los tipos de enemigo (nombres como `GOBLIN`) que vagan e invaden en sus niveles; si se omite, todos.
+| Ajuste | Descripción |
+|-------|-------------|
+| **Título** | Título del nivel |
+| **Introducción** | Texto de apertura |
+| **Cierre** | Texto de finalización |
+| **Oro inicial** | Oro inicial (0 – 10 millones) |
+| **Condición de victoria** | Lo que hace ganar el nivel |
+| **Valor objetivo** | El número de la victoria: el tiempo que hay que sobrevivir (en ticks, 300 por minuto), el oro que hay que reunir, los viajes de caravana que hay que conseguir… (0 – mil millones) |
+| **Tipo de objetivo** | El tipo de fortaleza para *Destruir Fortaleza Específica*; debajo se indica si es del juego o de un plugin y cuántas hay en el mapa |
+| **Edificios desbloqueados (vacío = todos)** | Restringe las opciones de construcción del jugador. Una lista vacía permite todos los edificios; la acción `unlock_building` de un disparador amplía una lista que no esté vacía. |
+| **Heredar del nivel anterior** | Lo que se conserva del nivel anterior: Oro, Héroes, Investigación y Senda del castillo (con su especialidad), cada uno marcado o no. Lo que un nivel hereda se toma del nivel anterior cuando el jugador pasa directamente y queda anotado en ese momento; cada reintento del nivel empieza desde esa anotación. Un nivel iniciado desde el mapa de la campaña no conserva nada, y lo que un nivel no marca (tampoco la investigación ni la senda del castillo) no sobrevive a su mapa. |
+| **Disparadores** | Eventos programados, creados en el editor de disparadores (**Editar disparadores…**). Cada disparador tiene un **ID**, un **Después de (ID del disparador)** opcional que lo hace esperar a otro disparador, **Activar solo una vez**, una **Condición** y una **Acción**, cada una con sus propios campos. Las condiciones, tal como las lista el editor: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Las acciones: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` y `bounties_completed` cuentan desde el inicio del nivel. Un disparador que se activa más de una vez actúa en cada momento en que se cumple su condición, así que la validación rechaza el que genera enemigos, paga, publica una misión o inicia un evento; un encuentro con jefe empieza una vez y nunca solo después de su propia derrota. A una oleada `spawn_enemies` se le puede dar un **Objetivo de marcha** (el castillo o el camino): entonces marcha hacia el castillo o hacia el puesto comercial más cercano en lugar de vagar donde aparece. `reveal` (una casilla y un radio de 1 a 40) muestra un lugar al jugador: el terreno dentro de ese radio queda explorado. `ticks_after_step` cuenta desde el momento en que se activó el disparador nombrado en **Después de**. Un `show_message` puede dar una clave de idioma en lugar de su texto, de modo que un mensaje nombra un panel o un edificio con las palabras del propio juego, en el idioma del jugador. `hero_fallen` se cumple cuando han caído tantos héroes; `page_opened`, cuando el jugador ha abierto esa página de un panel lateral (como `tab_vault`, la Cámara del botín); `dungeon_found`, `dungeon_sent` e `item_given`, cuando se ha visto la entrada de una mazmorra, un grupo ha bajado y un héroe lleva un hallazgo. `grant_item` pone un objeto en la Cámara del botín. |
+| **Nivel de castillo inicial** | El nivel del castillo con el que empieza el nivel (1–3); si se omite, un torreón |
+| **Límite de tiempo (ticks; 300 = 1 min)** | Cuánto puede durar el nivel; si se agota el tiempo sin haber ganado, se pierde. *Ninguno*: sin límite |
+| **Consejo del informe** | Lo que aconseja el informe |
+| **Objetivo opcional** | Hasta dos hallazgos opcionales en el nivel, cada uno con su casilla: un grupo de suministros asediado, un alijo custodiado o el tesoro de una guarida |
+| **Objetivos adicionales** | Hasta 8 condiciones de victoria más, cada una con su **Valor** y su **Objetivo**, y **Requerido** o no; cualquier victoria salvo *Juego Libre*. El nivel se gana cuando su victoria principal (salvo *Juego Libre*) y todas las requeridas se cumplen; las opcionales se cuentan en la línea de objetivo y se listan en los resultados |
+| **Condiciones de derrota** | Hasta 4 formas más de perder: héroes caídos, edificios perdidos o caravanas perdidas que alcanzan el número fijado (**Derrota al alcanzar**) desde el inicio del nivel |
+| **Desactivar vínculos de héroes** | En este nivel los héroes no forman vínculos nuevos ni invitan a compañeros (conservan los que ya tenían) |
+
+Una campaña también puede jugarse como desafíos independientes, en los que ganar uno no lleva al siguiente; puede nombrar eventos aleatorios que sus niveles nunca sacan, y los tipos de enemigo que vagan e invaden en sus niveles (todos, salvo que nombre algunos).
 
 :::tip[Soporte de Localización]
-El texto de la campaña puede usar etiquetas `i18n:CLAVE`, que mostrarán automáticamente la traducción correspondiente según el idioma del jugador.
+Cada texto de una campaña puede darse como una clave de idioma, y entonces se muestra en el idioma del jugador.
 :::
 
 ---
 
 ## La campaña de la demo
 
-La campaña de historia de la demo (`campaigns/demo_kingdom/`) se abre desde el menú principal. Igual que el tutorial, la escribe `game/systems/demo_campaign.py`.
+La campaña de historia de la demo se abre desde el menú principal.
 
 | Misión | Objetivo | Pierdes si | Inicio |
 |---|---|---|---|
@@ -178,9 +133,9 @@ La campaña de historia de la demo (`campaigns/demo_kingdom/`) se abre desde el 
 | 2. Sombras en la ruta comercial | Conseguir tres viajes de caravana completos y destruir el campamento de los bandidos | Cae el castillo | 2400 de oro, un castillo de nivel 2, un pueblo pequeño y dos caminos pavimentados |
 | 3. La noche de Colmillo Rechinante | Derrotar al Jefe Colmillo Rechinante | Cae el castillo | 3000 de oro, un castillo de nivel 2 y un pueblo de seis edificios |
 
-La misión 1 empieza junto a las ruinas de una herrería y de un mercado: la cuadrilla de la corona las reconstruye sin coste, primero la herrería, y lo que coloques, también tu primer gremio, espera su turno tras ellas salvo que lo marques como prioritario. En la misión 1, los mensajes llevan del primer gremio al primer héroe, al mercado y al recaudador. A los 48 segundos aproximadamente, la corona coloca a su costa una misión «Explorar» cerca del campamento; cuando un héroe la completa, se te pide colocar una misión «Matar» sobre el campamento. En la misión 2 la corona hace explorar los dos sitios para el puesto comercial, los bandidos emboscan el camino del sur una vez (anunciado 20 segundos antes) y el primer edificio perdido trae 400 de oro de ayuda. En la misión 3 llega una incursión por el camino del este en el tick 1000 y otra por el camino del norte en el 2500 y el Jefe Colmillo Rechinante en el tick 4300, cada uno anunciado 100 ticks antes; arrasar su fortaleza es una expedición que vale su botín, pero solo su derrota da la victoria. Las misiones 1 y 2 incluyen un Gremio de Constructores para las reparaciones; en la misión 3 el castillo, ya de nivel 2, puede tomar su senda de inmediato, y una fortaleza arrasada deja de enviar sus propias incursiones. Las misiones 2 y 3 conservan la investigación de la misión anterior cuando pasas directamente; cada reintento empieza como el primero, y una misión elegida en el mapa empieza sin ella.
+La misión 1 empieza junto a las ruinas de una herrería y de un mercado: la cuadrilla de la corona las reconstruye sin coste, primero la herrería, y lo que coloques, también tu primer gremio, espera su turno tras ellas salvo que lo marques como prioritario. En la misión 1, los mensajes llevan del primer gremio al primer héroe, al mercado y al recaudador. A los 48 segundos aproximadamente, la corona coloca a su costa una misión «Explorar» cerca del campamento; cuando un héroe la completa, se te pide colocar una misión «Matar» sobre el campamento. En la misión 2 la corona hace explorar los dos sitios para el puesto comercial, los bandidos emboscan el camino del sur una vez (anunciado 20 segundos antes) y el primer edificio perdido trae 400 de oro de ayuda. En la misión 3 llega una incursión por el camino del este hacia los 3 minutos y 20 segundos y otra por el camino del norte hacia los 8 minutos y 20 segundos, y el Jefe Colmillo Rechinante hacia los 14 minutos y 20 segundos, cada uno anunciado 20 segundos antes; arrasar su fortaleza es una expedición que vale su botín, pero solo su derrota da la victoria. Las misiones 1 y 2 incluyen un Gremio de Constructores para las reparaciones; en la misión 3 el castillo, ya de nivel 2, puede tomar su senda de inmediato, y una fortaleza arrasada deja de enviar sus propias incursiones. Las misiones 2 y 3 conservan la investigación de la misión anterior cuando pasas directamente; cada reintento empieza como el primero, y una misión elegida en el mapa empieza sin ella.
 
-Los desafíos (`campaigns/demo_challenges/`, `"linear": false`) se escriben del mismo modo. *Oro escaso* se abre tras la misión 2: 600 de oro, un castillo de nivel 2, un pueblo pequeño con un puesto comercial en el camino del sur y 15 minutos (`time_limit`) para arrasar un campamento goblin y un campamento de bandidos que asalta el camino; los bandidos prueban el camino dos veces antes de que empiecen las incursiones del campamento. *Defiende el camino* se abre tras la misión 3: el puesto comercial ya está abierto, los bandidos llegan por el camino del sur cada 500 ticks, cada vez un poco más fuertes, y hay que conseguir 9 viajes de caravana completos en 14 minutos y 20 segundos. Un reino libre (el Reino libre de la demo o el Modo libre del juego completo) no tiene objetivo; su diálogo de inicio permite pedir que el Jefe Colmillo Rechinante venga una vez, a los 20 minutos de empezar (`game/systems/free_kingdom.py`). En *Defiende el camino*, cada incursión marcha hacia el puesto comercial: un puesto que nadie defiende es arrasado y su caravana desaparece con él, así que no hacer nada pierde el desafío.
+Los desafíos son independientes entre sí. *Oro escaso* se abre tras la misión 2: 600 de oro, un castillo de nivel 2, un pueblo pequeño con un puesto comercial en el camino del sur y 15 minutos para arrasar un campamento goblin y un campamento de bandidos que asalta el camino; los bandidos prueban el camino dos veces antes de que empiecen las incursiones del campamento. *Defiende el camino* se abre tras la misión 3: el puesto comercial ya está abierto, los bandidos llegan por el camino del sur cada 100 segundos, cada vez un poco más fuertes, y hay que conseguir 9 viajes de caravana completos en 14 minutos y 20 segundos. El Modo libre (en la demo y en el juego completo) no tiene objetivo; su diálogo de inicio permite pedir que el Jefe Colmillo Rechinante venga una vez, a los 20 minutos de empezar. En *Defiende el camino*, cada incursión marcha hacia el puesto comercial: un puesto que nadie defiende es arrasado y su caravana desaparece con él, así que no hacer nada pierde el desafío.
 
 Los **desafíos de jefe** se eligen en el menú principal, sobre su propio mapa de pergamino. Cada uno de los tres jefes con nombre —el jefe Colmillo Rechinante, el escorpión de las dunas y el tirano de ceniza— se combate por separado. Los edificios y las investigaciones ya se pagaron con 14000 de oro, y los héroes son los que reclutan tus gremios: el jefe llega a los diez minutos, con la cuenta atrás en la línea del objetivo, y un aviso te lo anuncia un minuto antes. Derrotar al jefe da la victoria. Mantener el puesto avanzado y arrasar el santuario sectario que envía a los guardias del tirano son objetivos opcionales: no cumplirlos nunca hace perder. En Difícil cada jefe usa sus ataques reforzados con los mismos umbrales de salud.
 
@@ -188,53 +143,17 @@ Los **desafíos de jefe** se eligen en el menú principal, sobre su propio mapa 
 
 1. En Creator / Workshop elige **Nuevo proyecto**, luego **Misión de reino**, y una carpeta nueva. Obtienes un nivel jugable: un pueblo, un campamento goblin al este, las misiones «Explorar», «Matar» y «Defender» de la corona, dos oleadas anunciadas y el jefe como jefe con nombre.
 2. Ábrelo en el editor de campañas. El formulario del nivel tiene la historia (intro), el consejo del informe, el oro inicial y la victoria; debajo, el nivel de castillo inicial, el límite de tiempo y hasta dos hallazgos opcionales con sus casillas.
-3. Pinta el mapa: mueve el pueblo, la guarida y los caminos. Un lugar debe ser accesible desde el castillo; si no, lo que hay en él se omite al empezar el nivel. Un edificio del archivo de mapa puede llevar `"ruin"` (de 1 a 99): empieza como obra con ese porcentaje de trabajo hecho, y la cuadrilla de la corona lo termina sin coste.
+3. Pinta el mapa: mueve el pueblo, la guarida y los caminos. Un lugar debe ser accesible desde el castillo; si no, lo que hay en él se omite al empezar el nivel. Un edificio colocado en el mapa puede empezar como ruina con parte de su trabajo hecho, que la cuadrilla de la corona termina sin coste.
 4. Abre los disparadores para cambiar los mensajes, las misiones de la corona (`post_bounty`), las oleadas (`spawn_enemies`) y cuándo llega el jefe (`spawn_boss`). La condición `enemy_building_seen` espera a que una guarida esté a la vista.
-5. En `campaign.json`, `roster` nombra los monstruos que vagan por el mapa y `blocked_events` los eventos aleatorios que nunca se lanzan.
-6. Valida: las comprobaciones señalan por su campo un nivel de castillo, un límite de tiempo, un hallazgo opcional, una entrada del elenco o un evento incorrectos. Luego juega el nivel desde el espacio de trabajo; la dificultad elegida allí fija las incursiones, las oleadas y el oro inicial.
+5. La plantilla ya nombra los monstruos que vagan por el mapa y los eventos aleatorios que nunca se lanzan; consérvalos o cámbialos.
+6. Valida: las comprobaciones señalan un nivel de castillo, un límite de tiempo, un hallazgo opcional, un monstruo o un evento incorrectos y el ajuste en que está. Luego juega el nivel desde el espacio de trabajo; la dificultad elegida allí fija las incursiones, las oleadas y el oro inicial.
 7. Publícalo primero en privado y hazlo público cuando se juegue como quieres.
 
 <!-- gameplay-preparation:start -->
 
-Los héroes comparan tiendas accesibles, precios y plazas reales de alojamiento. Tras retirarse, se recuperan antes de volver a trabajos peligrosos; los detalles de expedición muestran la preparación y los descansos accesibles. Los niveles personalizados pueden ofrecer hasta tres planes completos de victoria y mantienen los requisitos comunes. Los niveles clásicos con una sola condición ganan si alcanzan la meta en el último tick permitido; los planes alternativos mantienen la prioridad de derrota.
+Los héroes comparan tiendas accesibles, precios y plazas reales de alojamiento. Tras retirarse, se recuperan antes de volver a trabajos peligrosos; los detalles de expedición muestran la preparación y los descansos accesibles. Los niveles personalizados pueden ofrecer hasta tres planes completos de victoria y mantienen los requisitos comunes. Un nivel con una sola condición de victoria se sigue ganando si su meta se cumple en el último instante de su límite de tiempo; los planes alternativos mantienen la prioridad de derrota.
 
-```json
-{
-  "victory": "free",
-  "objectives": [
-    {
-      "victory": "protect_building",
-      "target": "trade-post"
-    }
-  ],
-  "victory_plans": [
-    {
-      "id": "commerce",
-      "title": "i18n:victory_kind_caravan_rounds",
-      "objectives": [
-        {
-          "victory": "caravan_rounds",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "id": "assault",
-      "title": "i18n:victory_kind_destroy_building",
-      "objectives": [
-        {
-          "victory": "destroy_building",
-          "target": "GOBLIN_TENT"
-        }
-      ]
-    }
-  ]
-}
-```
-
-```json
-{"type": "TRADING_POST", "x": 100, "y": 80, "objective_id": "trade-post"}
-```
+En las reglas del editor, *Completa un plan entero* da a un nivel hasta tres planes de victoria, cada uno con un **ID del plan**, un título y hasta cuatro objetivos propios (por ejemplo, un plan de dos viajes de caravana pagados y otro que arrasa la tienda goblin); el nivel lo gana el plan que se complete primero. Los objetivos que comparten todos los planes, como *Proteger un edificio indicado*, tienen que seguir cumpliéndose. Cada edificio colocado en el mapa tiene un ID de objetivo propio, que un objetivo de protección nombra como su objetivo.
 
 Los detalles de expedición enlazan tiendas de pociones y descansos accesibles e indican la curación y los escudos aliados aprendidos. Las tiendas registran visitas totales, trayecto medio y ataques. Los resultados muestran un plan principal y hazañas simultáneas, con una sola liquidación básica.
 
@@ -246,7 +165,7 @@ En mapas con un faro antiguo, selecciona el lugar descubierto para ver costes, p
 
 ## Logística goblin opcional
 
-Mapas y niveles pueden declarar la capacidad `lair_expansion` y hasta cuatro planes en su lista homónima. Cada plan requiere `id` y `target`, que identifica una tienda goblin existente por su `objective_id` único. El transportista debe llegar y un trabajador vivo construir el puesto. Convoyes, escoltas, defensores e incursiones comparten presupuesto: cuatro ciclos y 64 unidades nuevas por origen como máximo. Perder el puesto retrasa y debilita ataques sin salir; destruir la base detiene nueva producción pero deja unidades vivas y puestos opcionales. Los puestos no añaden objetivos obligatorios de bases. Sin planes se conserva el calendario antiguo. Los transportistas llevan cajas distintivas, animaciones y sonidos propios, y solo aparecen en convoyes asignados. Tras explorarlos puedes ofrecer una recompensa por el transportista en movimiento. Matarlo pierde esa carga y retrasa la producción; los escoltas supervivientes permanecen en combate. Carga y recompensa se liquidan una sola vez; cancelar aplica las reglas habituales de reembolso. Los puestos muestran andamios, un cobertizo de suministros terminado y escombros propios. Un trabajador vivo construye el sitio atacable; sin terminar no genera defensores. Destruirlo retrasa ataques sin salir y devuelve la reunión a la base principal. Destruir la base detiene la producción pero conserva supervivientes y puestos aislados. Cada origen guarda un solo escombro decorativo, sin defensores ni objetivos de victoria adicionales.
+Un mapa o un nivel de campaña puede activar la expansión de guaridas goblin para hasta cuatro de sus tiendas goblin. El transportista debe llegar y un trabajador vivo construir el puesto. Convoyes, escoltas, defensores e incursiones comparten presupuesto: cuatro ciclos y 64 unidades nuevas por origen como máximo. Perder el puesto retrasa y debilita ataques sin salir; destruir la base detiene nueva producción pero deja unidades vivas y puestos opcionales. Los puestos no añaden objetivos obligatorios de bases. Una tienda que queda fuera mantiene sus incursiones habituales. Los transportistas llevan cajas distintivas, animaciones y sonidos propios, y solo aparecen en convoyes asignados. Tras explorarlos puedes ofrecer una recompensa por el transportista en movimiento. Matarlo pierde esa carga y retrasa la producción; los escoltas supervivientes permanecen en combate. Carga y recompensa se liquidan una sola vez; cancelar aplica las reglas habituales de reembolso. Los puestos muestran andamios, un cobertizo de suministros terminado y escombros propios. Un trabajador vivo construye el sitio atacable; sin terminar no genera defensores. Destruirlo retrasa ataques sin salir y devuelve la reunión a la base principal. Destruir la base detiene la producción pero conserva supervivientes y puestos aislados. Cada origen guarda un solo escombro decorativo, sin defensores ni objetivos de victoria adicionales.
 
 El formulario Expansión de guaridas sirve para mapas y campañas: elige hasta cuatro tiendas goblin, tiempos de protección, preparación, entrega, construcción, reunión y espera, ciclos, presupuesto compartido, escoltas y ocho rectángulos prohibidos por origen. Tiempos en segundos de juego, en pasos de 0,2. Aplicar actualiza el borrador; cancelar conserva los valores. Vaciar los orígenes del mapa desactiva la expansión. Desactivarla expresamente en el nivel prevalece sobre el mapa; en otro caso una lista vacía hereda sus ajustes. Orígenes duplicados o ausentes y zonas fuera del mapa se rechazan antes de guardar.
 
@@ -266,7 +185,75 @@ Los monstruos dejan en paz el lugar de una reliquia, incluidos sus propios guard
 
 Una reliquia no es una elección única. Puedes retirarte de un trabajo aceptado en cualquier momento y lo que no se haya gastado vuelve; después, igual que cuando el trabajo fracasa, el lugar se vuelve a ofrecer desde cero mientras siga en pie, así que puedes elegir la misma rama u otra hasta que una se complete. *Dejar intacto* solo quiere decir: ahora no.
 
-**Mazmorras.** El mapa de cada nivel (el de una partida libre, los de las campañas y los desafíos, el del tutorial, el de un mapa personalizado) tiene una o dos entradas de mazmorra en tierras salvajes; un mapa en el que su autor colocó las suyas las conserva. Como cualquier sitio antiguo en tierras salvajes, una entrada solo aparece en el mapa cuando el reino la ha visto, y hasta entonces no se puede enviar a nadie. Nada las ataca y no sirven a nadie. Selecciona una, marca de uno a cuatro de tus héroes y, antes de enviarlos, el panel te muestra la probabilidad de que el grupo vuelva con su botín: la fuerza de cada héroe (nivel, arma y armadura, salud), un poco más por cada clase distinta del grupo, frente a una mazmorra que se vuelve más difícil cada vez que alguien la supera. Los héroes caminan hasta la entrada y desaparecen alrededor de un minuto. Si ganan, vuelven con una pieza de equipo que ninguna herrería vende (la *Hoja ancestral* o la *Cota del Guardián*, dos niveles por encima de lo mejor de la herrería; el *Amuleto del Túmulo*, 60 de salud más) y con un *Tomo de la Revelación* (un nivel al instante) o un *Brebaje de Renovación* (salud completa y el cinturón de pociones lleno), y la mazmorra descansa 10 minutos. Si fracasan, se pierde todo el grupo (un anillo contra la muerte sigue sacando con vida a quien lo lleve). El botín espera en la página **Cámara del botín** de los registros hasta que se lo des a un héroe; cada héroe lleva una sola pieza de equipo de mazmorra, y si le das una nueva, la anterior vuelve a la cámara.
+**Mazmorras.** El mapa de cada nivel (el de una partida libre, los de las campañas y los desafíos, el del tutorial, el de un mapa personalizado) tiene una o dos entradas de mazmorra en tierras salvajes; un mapa en el que su autor colocó las suyas las conserva. Como cualquier sitio antiguo en tierras salvajes, una entrada solo aparece en el mapa cuando el reino la ha visto, y hasta entonces no se puede enviar a nadie. Las entradas quedan lejos del pueblo, nada puede dañarlas y no pertenecen a nadie hasta que el reino las encuentra; entonces pasan a ser del reino. Nada las ataca y no sirven a nadie. Sus escaleras bajan a un único subsuelo que se extiende bajo todo el mapa: cuevas unidas por túneles, los monstruos que viven allí y sus guaridas, cofres y, en la cueva más honda, el guardián de las profundidades. Selecciona una entrada, marca de uno a cuatro de tus héroes y, antes de enviarlos, el panel te muestra la fuerza del grupo junto a la salud y los golpes del guardián; otro grupo puede seguirlos mientras uno está abajo. Los héroes caminan hasta la entrada y bajan. Bajo tierra se abren paso hacia el guardián cueva a cueva, con las mismas reglas que en la superficie (su ataque, su defensa, su esquiva y sus pociones), y se llevan lo que guardan los cofres; dan media vuelta hacia la escalera más cercana antes de una pelea que perderían, o cuando uno de ellos está malherido y ya no le queda nada que beber. Quien cae allá abajo se pierde (un anillo contra la muerte sigue salvando una vez a quien lo lleve). Lo que un grupo mata sigue muerto y lo que abre sigue abierto, así que el siguiente grupo llega más lejos, y los cofres más profundos guardan cosas mejores, hasta el tesoro del propio guardián. El grupo vuelve a la superficie con su botín: equipo que ninguna herrería vende (la *Hoja ancestral* o la *Cota del Guardián*, dos niveles por encima de lo mejor de la herrería; el *Amuleto del Túmulo*, 60 de salud más) y cosas para usar, como un *Tomo de la Revelación* (un nivel al instante) o un *Brebaje de Renovación* (salud completa y el cinturón de pociones lleno). El botín espera en la página **Cámara del botín** de los informes hasta que se lo des a un héroe; cada héroe lleva una sola pieza de equipo de mazmorra, y si le das una nueva, la anterior vuelve a la cámara. Los héroes bajo tierra siguen en la lista de héroes, marcados como «Bajo tierra» y con la salud que tienen allí abajo; al elegir uno en la lista, el mapa va a la escalera por la que bajó. El botón «Bajo tierra» de la barra superior (Z) cambia el mapa al subsuelo y de vuelta: allí se dibujan las cuevas que el reino ha visto, a oscuras salvo por las antorchas de los héroes y la luz de las escaleras, con los monstruos y los grupos que luchan contra ellos; bajo tierra no se construye nada. Mientras miras, los héroes de allí lo resuelven por sí mismos: avanzan con su grupo de cueva en cueva, luchan contra lo que encuentran, abren los cofres para llevarse el botín y se retiran a la escalera cuando el grupo ya no puede más. Bajo tierra puedes poner banderas de explorar y de matar en las cuevas que el reino ha visto y lanzar los hechizos reales que actúan al momento (no los duraderos ni el de explorar): los grupos de abajo van a por las banderas antes que a por el guardián de las profundidades, y los héroes de arriba pueden bajar por una por su cuenta. Cada escalera es también una salida bajo tierra: un héroe que huye, o que quiere volver a casa, corre a la más cercana y sube solo, y el grupo sigue sin él. Cuanto más se baja, más cambia el subsuelo: cerca de las escaleras hay cuevas de hongos cubiertas de musgo, en medio grutas de cristal de piedra pálida y al fondo el abismo de basalto negro. Las cuevas de hongos tienen charcas y las grutas de cristal, lagos; el agua poco profunda se cruza a pie, aunque más despacio, y la profunda no la cruza nadie, pero ningún lago corta el camino. Un grupo solo sigue adelante cuando todos sus héroes han llegado a la cueva: el que llega primero espera al resto. Cada escalera da abajo a una sala amplia con túneles anchos de salida, así que su salida nunca estorba el paso. Un hospitalario que va con un grupo lo serena entero, él incluido: su valor sube 50 mientras le quede el 30% de su salud, así que un grupo con su sanador no se dispersa a la primera herida. Al enviar un grupo también eliges la capa que explora: hasta el fondo, donde está el guardián, o una sola capa (las cuevas de hongos, las grutas de cristal o el abismo), cuyas cuevas recorre todas antes de volver a subir. La primera vez baja andando hasta esa capa; cuando los grupos del reino ya han estado allí, los siguientes empiezan en ella. La lista de héroes se puede ordenar por fuerza, nivel, clase, nombre o salud, y se puede enviar otro grupo mientras uno aún se reúne en la entrada. Cada capa tiene en sus cuevas plantas y rocas propias (hongos y musgo luminosos, racimos de cristal y estalagmitas, púas de obsidiana, grietas de fuego y huesos viejos), y lo que brilla ilumina la oscuridad a su alrededor. Los monstruos de abajo son solo del subsuelo y no aparecen arriba: reptadores, errantes de esporas y chamanes micélidos en las cuevas de hongos; gólems de cristal, acechadores profundos junto al agua y fuegos fatuos en las grutas de cristal; acechadores ciegos, crías de magma y horrores abisales en el abismo; y en la cueva más honda, el guardián de las profundidades, que agrieta el suelo y llama a los acechadores. Cada capa tiene su guarida: un lecho de esporas, un hueco de cristal y una grieta abisal.
+
+<!-- items:begin (written by tools/item_docs.py from the game's data; do not edit) -->
+Todos los objetos del juego, escritos a partir de sus datos. Esperan en la cámara del botín hasta que se los das a un héroe: cada héroe lleva un arma, una armadura y un abalorio, y un consumible se gasta al darlo. Vende lo que no necesites por oro; si la cámara está llena, lo que llega se vende solo.
+
+| Objeto | Nivel | Ranura | Se encuentra en | Efectos |
+|---|---|---|---|---|
+| **Alfanje Oxidado** | 1 | arma | monstruos | +1 niveles de arma (se acumula con mejoras de Herrería) |
+| **Garrote de Hueso** | 1 | arma | monstruos | +1 niveles de arma (se acumula con mejoras de Herrería)<br>+4% de probabilidad de crítico |
+| **Punzón Goblin** | 1 | arma | monstruos | +1 niveles de arma (se acumula con mejoras de Herrería)<br>5% de probabilidad de golpear dos veces |
+| **Jubón Acolchado** | 1 | armadura | monstruos | +1 niveles de armadura (se acumula con mejoras de Herrería) |
+| **Chaleco de Pieles** | 1 | armadura | monstruos | +1 niveles de armadura (se acumula con mejoras de Herrería)<br>+15 PV máximos mientras está equipado |
+| **Pata de Conejo** | 1 | abalorio | monstruos | +15% de oro de cofres y presas |
+| **Fetiche de Hueso** | 1 | abalorio | monstruos | +20 PV máximos mientras está equipado |
+| **Perla de Limo** | 1 | abalorio | monstruos | Recupera 2 PV cada 5 segundos |
+| **Ungüento Curativo** | 1 | consumible (se usa al otorgarlo) | monstruos | Restaura al instante el 50% de los PV máximos |
+| **Hatillo de Pociones** | 1 | consumible (se usa al otorgarlo) | monstruos, guaridas | +2 pociones portadas |
+| **Cuchillo de Acónito** | 2 | arma | monstruos, guaridas | +1 niveles de arma (se acumula con mejoras de Herrería)<br>+8% de probabilidad de crítico |
+| **Sable de Bandido** | 2 | arma | monstruos, guaridas | +2 niveles de arma (se acumula con mejoras de Herrería) |
+| **Lanza Dentada** | 2 | arma | guaridas | +2 niveles de arma (se acumula con mejoras de Herrería)<br>6% de probabilidad de golpear dos veces |
+| **Malla Remachada** | 2 | armadura | monstruos, guaridas | +2 niveles de armadura (se acumula con mejoras de Herrería) |
+| **Coraza de Piel Espinosa** | 2 | armadura | guaridas | +1 niveles de armadura (se acumula con mejoras de Herrería)<br>Devuelve el 15% del daño cuerpo a cuerpo recibido al atacante |
+| **Botas Correvientos** | 2 | abalorio | monstruos, guaridas | Se mueve más rápido en terreno abrupto (+1) |
+| **Colgante Ojo de Halcón** | 2 | abalorio | guaridas | +6% de probabilidad de crítico |
+| **Sello del Mercader** | 2 | abalorio | guaridas | +30% de oro de cofres y presas |
+| **Diario del Veterano** | 2 | consumible (se usa al otorgarlo) | guaridas | Otorga el 50% de la EXP necesaria para el siguiente nivel |
+| **Cartilla del Púgil** | 2 | consumible (se usa al otorgarlo) | monstruos, guaridas | Enseña de forma permanente Golpes Brutales<br>+4 de ataque |
+| **Manual de la Piel de Hierro** | 2 | consumible (se usa al otorgarlo) | guaridas | Enseña de forma permanente Piel de Hierro<br>+4 de defensa |
+| **Tratado del Cazador** | 2 | consumible (se usa al otorgarlo) | monstruos, guaridas | Enseña de forma permanente Ojo Avizor<br>+6% de probabilidad de crítico |
+| **Martillo de Guerra Orco** | 3 | arma | guaridas | +3 niveles de arma (se acumula con mejoras de Herrería)<br>-5% de probabilidad de esquiva (pesado) |
+| **Daga Vampírica** | 3 | arma | guaridas, mazmorras | +1 niveles de arma (se acumula con mejoras de Herrería)<br>Recupera PV equivalentes al 12% del daño infligido |
+| **Espada de Ascuas** | 3 | arma | guaridas, mazmorras | +2 niveles de arma (se acumula con mejoras de Herrería)<br>+10% de probabilidad de crítico |
+| **Hacha rúnica enana** | 3 | arma | forjas enanas | +3 niveles de arma (se acumula con mejoras de Herrería)<br>+4% de probabilidad de crítico |
+| **Martillo de guerra enano** | 3 | arma | forjas enanas | +2 niveles de arma (se acumula con mejoras de Herrería)<br>8% de probabilidad de golpear dos veces |
+| **Cueros de Sombra** | 3 | armadura | guaridas, mazmorras | +1 niveles de armadura (se acumula con mejoras de Herrería)<br>+10% de probabilidad de esquiva |
+| **Malla del Caminante de Mareas** | 3 | armadura | guaridas | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>Se mueve más rápido en terreno abrupto (+1) |
+| **Armadura del Baluarte** | 3 | armadura | guaridas | +3 niveles de armadura (se acumula con mejoras de Herrería)<br>-5% de probabilidad de esquiva (pesado) |
+| **Placas enanas** | 3 | armadura | forjas enanas | +3 niveles de armadura (se acumula con mejoras de Herrería)<br>+20 PV máximos mientras está equipado |
+| **Malla enana** | 3 | armadura | forjas enanas | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>Devuelve el 10% del daño cuerpo a cuerpo recibido al atacante |
+| **Monóculo del Erudito** | 3 | abalorio | guaridas, mazmorras | +25% de EXP obtenida |
+| **Ajorca de Pies Ligeros** | 3 | abalorio | guaridas | Se mueve más rápido en terreno abrupto (+1)<br>+6% de probabilidad de esquiva |
+| **Piedracorazón** | 3 | abalorio | guaridas, mazmorras | Recupera 6 PV cada 5 segundos |
+| **Anillo rúnico enano** | 3 | abalorio | forjas enanas | 30% menos probable que entre en pánico y huya<br>+20 PV máximos mientras está equipado |
+| **Brebaje de Renovación** | 3 | consumible (se usa al otorgarlo) | guaridas, mazmorras | Restaura al instante el 100% de los PV máximos<br>+3 pociones portadas |
+| **Talismán contra la Muerte** | 3 | consumible (se usa al otorgarlo) | guaridas, mazmorras | Otorga una salvaguarda mortal al instante |
+| **Brebaje de Presteza** | 3 | consumible (se usa al otorgarlo) | mazmorras | +2 de agilidad permanente |
+| **Códice de la Furia** | 3 | consumible (se usa al otorgarlo) | guaridas, mazmorras | Enseña de forma permanente Furia Guerrera<br>+10% de ataque |
+| **Pergamino del Paso del Viento** | 3 | consumible (se usa al otorgarlo) | guaridas, mazmorras | Enseña de forma permanente Paso del Viento<br>+6% de probabilidad de esquiva |
+| **Códice del Gremio** | 3 | consumible (se usa al otorgarlo) | guaridas, mazmorras | Desbloquea la siguiente habilidad del árbol de clase del héroe sin esperar a su nivel |
+| **Hoja ancestral** | 4 | arma | mazmorras | +2 niveles de arma (se acumula con mejoras de Herrería)<br>+6% de probabilidad de crítico |
+| **Colmillos Gemelos** | 4 | arma | mazmorras | +2 niveles de arma (se acumula con mejoras de Herrería)<br>18% de probabilidad de golpear dos veces |
+| **Cota del Guardián** | 4 | armadura | mazmorras | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>+30 PV máximos mientras está equipado |
+| **Abrigo de Piel de Trol** | 4 | armadura | guaridas, mazmorras | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>Recupera 5 PV cada 5 segundos |
+| **Amuleto del Túmulo** | 4 | abalorio | mazmorras | +60 PV máximos mientras está equipado |
+| **Broche Corazón de León** | 4 | abalorio | mazmorras | 60% menos probable que entre en pánico y huya<br>+25 PV máximos mientras está equipado |
+| **Égida de Espejo** | 4 | abalorio | mazmorras | Devuelve el 25% del daño cuerpo a cuerpo recibido al atacante<br>+5% de probabilidad de esquiva |
+| **Elixir de Poderío** | 4 | consumible (se usa al otorgarlo) | mazmorras | +3 permanente al atributo principal de ataque del héroe |
+| **Tomo de la Revelación** | 4 | consumible (se usa al otorgarlo) | mazmorras | Otorga +1 nivel al instante |
+| **Grimorio de las Artes Sombrías** | 4 | consumible (se usa al otorgarlo) | mazmorras | Enseña de forma permanente Artes Sombrías<br>+8% de probabilidad de esquiva<br>+6% de probabilidad de crítico |
+| **Tomo del Vigor del Gigante** | 4 | consumible (se usa al otorgarlo) | mazmorras | Enseña de forma permanente Vigor del Gigante<br>+15% de PV máximos |
+| **Mandoble de Hueso de Dragón** | 5 | arma | mazmorras, jefes | +4 niveles de arma (se acumula con mejoras de Herrería)<br>+12% de probabilidad de crítico |
+| **Rompecoronas** | 5 | arma | jefes | +3 niveles de arma (se acumula con mejoras de Herrería)<br>15% de probabilidad de golpear dos veces<br>Recupera PV equivalentes al 8% del daño infligido |
+| **Loriga de Escamas de Sierpe** | 5 | armadura | mazmorras, jefes | +4 niveles de armadura (se acumula con mejoras de Herrería)<br>+60 PV máximos mientras está equipado |
+| **Mortaja Espectral** | 5 | armadura | mazmorras, jefes | +1 niveles de armadura (se acumula con mejoras de Herrería)<br>+22% de probabilidad de esquiva |
+| **Pluma de Fénix** | 5 | abalorio | mazmorras, jefes | Otorga una nueva salvaguarda mortal cada 10 minutos |
+| **Botas de Siete Leguas** | 5 | abalorio | mazmorras, jefes | Se mueve más rápido en terreno abrupto (+2)<br>+10% de probabilidad de esquiva |
+| **Ambrosía de la Corona** | 5 | consumible (se usa al otorgarlo) | jefes | Otorga +2 nivel al instante |
+| **Breviario del Santo Guerrero** | 5 | consumible (se usa al otorgarlo) | mazmorras, jefes | Enseña de forma permanente Senda del Santo Guerrero<br>+8% de ataque<br>+3 de defensa |
+<!-- items:end -->
 
 Estas son las condiciones predeterminadas de tumba y puesto. Selecciona un lugar descubierto para ver sus costes reales, el plazo original restante y resultados; el juego sigue durante los controles.
 
@@ -274,7 +261,7 @@ La sección opcional de la crónica sigue las reliquias descubiertas, la rama el
 
 Sitios de reliquias opcionales: 0 desactiva la generación. Hasta dos reliquias distintas en terreno abierto accesible fuera de la zona segura del castillo, conservando caminos y rutas. No se paga ni trabaja antes de aceptar. Los sitios están a 21–80 casillas del castillo y deben permitir una ruta normal de obreros.
 
-Las reglas de mapa y los niveles comparten un editor para hasta dos sitios originales, opciones fijas y costes, recompensas, trabajo y plazos limitados. Cancelar conserva el borrador; Aplicar valida fuentes sin ejecutar el juego. Una lista de nivel vacía hereda el mapa; `relics_disabled: true` desactiva esa herencia. Vaciar las reliquias de un mapa independiente elimina sus plantillas al guardar.
+Las reglas de mapa y los niveles comparten un editor para hasta dos sitios originales, opciones fijas y costes, recompensas, trabajo y plazos limitados. Cancelar conserva el borrador; Aplicar valida fuentes sin ejecutar el juego. Un nivel que no fija reliquias propias toma las del mapa, y un nivel también puede desactivar las reliquias del mapa. Vaciar las reliquias de un mapa las elimina al guardarlo.
 
 **Tumba sellada**
 
@@ -291,9 +278,9 @@ Las reglas de mapa y los niveles comparten un editor para hasta dos sitios origi
 
 La Demo y el juego completo tienen las cuatro, y cada una se activa solo donde un mapa, un nivel o un ajuste la pide; las partidas, mapas y plugins antiguos no la activan por sí solos.
 
-- **Expansión de guaridas**: los mensajeros de suministro, puestos avanzados y ofensivas limitadas de una tienda goblin. `lair_expansion` de un mapa o nivel (se desactiva con `lair_expansion_disabled`); en partida libre, *Expansión goblin de suministro finito* (activada por defecto).
-- **Vínculos de héroes**: relaciones, invitaciones, viajar juntos y separarse, la lista y el panel de motivos. Activos salvo que el nivel ponga `hero_bonds_disabled`; en partida libre, *Vínculos de héroes* (activados por defecto).
-- **Ruinas**: la baliza antigua, la tumba sellada y la estación perdida, cada una con dos decisiones principales. `relics` de un mapa o nivel (se desactiva con `relics_disabled`); en partida libre, *Sitios de reliquias opcionales* (0 por defecto).
-- **Expediciones**: rondas, rutas, una lista que pasa de mapa en mapa, reintentos y la *Expedición fronteriza* de seis mapas y cuatro rutas. Una plantilla indica las capacidades que `requires`; si le falta un nivel o una capacidad lo dice, y no ofrece rutas a medias.
+- **Expansión de guaridas**: los mensajeros de suministro, puestos avanzados y ofensivas limitadas de una tienda goblin. La activa un mapa o un nivel (y un nivel puede desactivar la del mapa); en partida libre, *Expansión goblin de suministro finito* (activada por defecto).
+- **Vínculos de héroes**: relaciones, invitaciones, viajar juntos y separarse, la lista y el panel de motivos. Activos salvo que el nivel marque *Desactivar vínculos de héroes*; en partida libre, *Vínculos de héroes* (activados por defecto).
+- **Ruinas**: la baliza antigua, la tumba sellada y la estación perdida, cada una con dos decisiones principales. Las coloca un mapa o un nivel (y un nivel puede desactivar las del mapa); en partida libre, *Sitios de reliquias opcionales* (0 por defecto).
+- **Expediciones**: rondas, rutas, una lista que pasa de mapa en mapa, reintentos y la *Expedición fronteriza* de seis mapas y cuatro rutas. Una ruta a la que le falta un nivel, o algo que esta edición del juego no tiene, dice qué es, y no se ofrece a medias.
 
-No forman parte de esta versión: la expansión de otras razas enemigas (solo se expande la tienda goblin), más plantillas de ruinas y edificios de ruina además de la baliza, expediciones más largas, más plantillas de expedición y rutas al azar, y los precios, plazos y combates de las cadenas de ruinas fijados jugando de verdad (por ahora son valores medidos).
+No forman parte de esta versión: la expansión de otras razas enemigas (solo se expande la tienda goblin), más plantillas de ruinas y edificios de ruina además de la baliza, expediciones más largas, más plantillas de expedición y rutas al azar.

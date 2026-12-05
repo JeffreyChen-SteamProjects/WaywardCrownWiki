@@ -8,10 +8,10 @@ Il combattimento è completamente automatico. Avventurieri e nemici si scontrano
 
 ## Flusso del combattimento
 
-1. **Rilevamento** — Un avventuriero avvista un nemico nel suo campo visivo (controllato ogni 2 tick)
+1. **Rilevamento** — Un avventuriero avvista un nemico nel suo campo visivo (si guarda intorno alcune volte al secondo)
 2. **Avvicinamento** — Se il nemico è visibile ma fuori dal raggio d'attacco, l'avventuriero lo insegue
 3. **Attacco** — Una volta nel raggio d'attacco, entrambe le parti iniziano a combattere
-4. **Risoluzione** — I danni vengono risolti ogni 5 tick
+4. **Risoluzione** — I colpi arrivano una volta al secondo
 
 ---
 
@@ -19,22 +19,18 @@ Il combattimento è completamente automatico. Avventurieri e nemici si scontrano
 
 ### Avventuriero che attacca il nemico
 
-| Tipo | Formula del danno |
+| Tipo | Danno |
 |------|-------------------|
-| Mischia | `ATK × 2` (moltiplicatore di danno globale) |
-| A distanza | `ATK` (danno da proiettile, nessun moltiplicatore applicato) |
+| Mischia | Il doppio del suo attacco (ATK × 2) |
+| A distanza | Il suo attacco (ATK), portato dal proiettile |
 
 ### Nemico che attacca l'avventuriero
 
-```
-Danno = (ATK nemico + random(0~2)) × 2
-```
+Danno = (l'ATK del nemico + da 0 a 2 a caso) × 2
 
 ### Difesa
 
-```
-Danno effettivo = max(1, Danno - DEF)
-```
+Danno subito = il danno meno la DEF del bersaglio, ma sempre almeno 1
 
 ### Evasione
 
@@ -46,6 +42,7 @@ Danno effettivo = max(1, Danno - DEF)
 | Ladro: Evasione | +10% |
 | Ladro: Danza delle ombre | +18% |
 | Ranger: Rompivento | +25% |
+| Avventuriero in fuga | almeno 60% (il proprio tasso se più alto) |
 
 ---
 
@@ -55,16 +52,16 @@ Ogni unità che combatte a distanza scaglia un proiettile tutto suo, così un co
 
 | Classe | Tipo di proiettile |
 |--------|-------------------|
-| Ranger | Freccia (arrow) |
-| Battistrada | Giavellotto (javelin) |
-| Guardia delle Strade | Dardo di balestra (bolt) |
-| Mago | Palla di fuoco (fireball) |
-| Adepto | Scheggia di luce (light_shard) |
-| Arciere goblin (nemico) | Freccia rozza (goblin_arrow) |
-| Cultista oscuro (nemico) | Globo oscuro (dark_orb) |
-| Drago (nemico) | Vampata di fuoco (dragon_flame) |
+| Ranger | Freccia |
+| Battistrada | Giavellotto |
+| Guardia delle Strade | Dardo di balestra |
+| Mago | Palla di fuoco |
+| Adepto | Scheggia di luce |
+| Arciere goblin (nemico) | Freccia rozza |
+| Cultista oscuro (nemico) | Globo oscuro |
+| Drago (nemico) | Vampata di fuoco |
 
-I proiettili viaggiano verso il bersaglio ogni tick dopo essere stati lanciati e infliggono danni all'impatto. Ognuno è disegnato secondo la direzione in cui vola: quello che risale la mappa si vede da dietro, quello che la attraversa si vede di lato.
+I proiettili volano verso il bersaglio dopo essere stati lanciati e infliggono danni all'impatto. Ognuno è disegnato secondo la direzione in cui vola: quello che risale la mappa si vede da dietro, quello che la attraversa si vede di lato.
 
 ---
 
@@ -103,8 +100,10 @@ Ogni volta che un avventuriero colpisce un nemico — sia in mischia che con un 
 
 ### Condizioni di fuga dell'avventuriero
 
-- HP < 30% (HP_CRITICAL)
+- Sotto il 30% della sua salute
 - La probabilità di fuga è influenzata dal tratto di personalità Sicurezza
+- Un ladro diretto a derubare una roccaforte, o che la sta derubando, confronta ogni mostro che vede (e quelli attorno alla roccaforte) con la propria forza; se giudica di non poter vincere, lascia l'oro e fugge
+- Un eroe che sta combattendo non prova a rubare: finché lo scontro non finisce non comincia nessun furto e non prende oro. Il furto già iniziato resta in sospeso e, finito il combattimento, l'eroe valuta di nuovo se ha il coraggio di continuare
 
 ### Uso delle pozioni
 

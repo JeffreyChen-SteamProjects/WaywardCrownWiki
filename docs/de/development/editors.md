@@ -20,7 +20,7 @@ Einzelkarten und Kampagnen teilen Ziele, Niederlagen, Auslöser und bis zu drei 
 - **Zufallskarte** — Erzeuge eine zufällige Karte als Ausgangspunkt
 - **Rückgängig / Wiederholen** — Bis zu 30 Schritte (Ctrl+Z / Ctrl+Y)
 - **Karteneinstellungen** — Größe (100 – 1000 Felder pro Seite), Name, Autor und weitere Angaben, Startgold und eine Siegbedingung
-- **Speichern/Laden** — Speichere Karten im Verzeichnis `maps/`; Schließen, Esc und Neu fragen vor dem Verwerfen ungespeicherter Änderungen (Speichern / Verwerfen / Abbrechen), und das Verwerfen einer nie gespeicherten Kampagne entfernt ihren Ordner wieder
+- **Speichern/Laden** — Speichere die Karte unter ihrem Namen; Schließen, Esc und Neu fragen vor dem Verwerfen ungespeicherter Änderungen (Speichern / Verwerfen / Abbrechen), und das Verwerfen einer nie gespeicherten Kampagne entfernt ihren Ordner wieder
 - **Objekte…** — Bearbeite im Objekteditor Heldenklassen, Monster, Gebäude, Festungen und Bosse in einem eigenen Inhaltspaket. Die Schaltfläche listet deine Pakete und **Neues Inhaltspaket…** auf und braucht keine gespeicherte Karte. Ein Paket ist ein eigenständiges Plugin; beim Speichern wird der Inhalt neu geladen, sodass sich das Definierte sofort platzieren lässt. Eine Karte oder Kampagne setzt ein Paket erst voraus, wenn sie mit etwas aus diesem Paket darauf gespeichert wird
 - **Testspiel** — Startet die gespeicherte Karte oder die Kampagne am gerade bearbeiteten Level in einem eigenen Spiel, mit den Inhaltspaketen, die sie voraussetzt, und sonst nichts von dir
 - **Bereiche** — Die Pinsel und die Regeln der Karte (oder die Kampagne) sind Bereiche mit Reitern neben der Karte: Ziehe einen auf die andere Seite oder aus dem Fenster, schließe ihn und hole ihn mit **Bereiche** zurück. Gelände, Gebäude, Festungen und Bosse wählst du nach ihrem Bild, und der Editor und die Fenster, die er öffnet (der Objekteditor, der Trigger-Editor, die Kartendetails), lassen sich maximieren
@@ -31,12 +31,12 @@ Eine Karte enthält die Helden und Monster, die du platzierst: Sie stehen dort, 
 
 - Grasland, Wald, Gebirge, Wasser, Wüste, Straße, Schlamm, Sumpf, Schnee, Hügel, Ödland, Blumenwiese
 
-### Speicherformat
+### Was eine Karte enthält
 
-Karten werden im JSON-Format im Verzeichnis `maps/` gespeichert und enthalten:
+Eine gespeicherte Karte enthält:
 
-- Geländedaten (ein komprimiertes NumPy-Array)
-- Höhendaten
+- Ihr Gelände
+- Ihre Höhen
 - Gebäude, feindliche Festungen, Schatztruhen sowie die platzierten Helden und Monster
 - Position der Burg
 - Kartenangaben, Startgold und Siegbedingung
@@ -50,7 +50,7 @@ Kampagnen werden im Tab „Kampagnen“ der Kartenverwaltung (Schaltfläche **Ka
 ### Funktionen
 
 - **Level-Reihenfolge** — Level mit den Pfeilschaltflächen nach oben und unten verschieben
-- **Siegbedingungen** — Siegbedingungen für jedes Level festlegen, einschließlich des Festungstyps für `destroy_building`
+- **Siegbedingungen** — Siegbedingungen für jedes Level festlegen, einschließlich des Festungstyps für *Jedes Bauwerk einer Art zerstören*
 - **Handlungstext** — Einleitungs- und Abschlusstext festlegen
 - **Startressourcen** — Das Anfangsgold für jedes Level festlegen
 - **Übernahme** — Gold, Abenteurer und Forschung aus dem vorherigen Level behalten
@@ -62,37 +62,32 @@ Kampagnen werden im Tab „Kampagnen“ der Kartenverwaltung (Schaltfläche **Ka
 
 ### Siegbedingungsoptionen
 
-Die Editoren führen sie mit ihrem Namen in deiner Sprache auf; der Typ in der Tabelle ist das, was die Datei einer Karte oder Kampagne speichert.
+Die Editoren führen sie mit ihrem Namen in deiner Sprache auf.
 
-| Typ | Beschreibung |
+| Siegbedingung | Beschreibung |
 |-----|-------------|
-| `free` | Freier Modus, keine Siegbedingung |
-| `destroy_enemy_buildings` | Alle feindlichen Festungen zerstören |
-| `survive_ticks` | Eine bestimmte Zeitspanne überleben |
-| `reach_gold` | Eine bestimmte Menge Gold ansammeln |
-| `destroy_building` | Einen bestimmten Festungstyp zerstören |
-| `defend` | Die Burg für eine bestimmte Zeitspanne verteidigen |
-| `collect_chests` | Alle Schatztruhen einsammeln |
-| `defeat_boss` | Einen benannten Boss besiegen, der auf der Karte steht oder von einem Auslöser gestartet wird |
-| `secure_trade` | Eine Anzahl Karawanenrunden gelingen lassen und alle feindlichen Festungen zerstören |
+| **Kein Ziel** | Freier Modus, keine Siegbedingung |
+| **Jedes feindliche Bauwerk zerstören** | Alle feindlichen Festungen zerstören |
+| **Eine Zeit lang überleben** | Eine bestimmte Zeitspanne überleben |
+| **Gold ansammeln** | Eine bestimmte Menge Gold ansammeln |
+| **Jedes Bauwerk einer Art zerstören** | Einen bestimmten Festungstyp zerstören |
+| **Die Burg eine Zeit lang halten** | Die Burg für eine bestimmte Zeitspanne verteidigen |
+| **Jede Truhe öffnen** | Alle Schatztruhen einsammeln |
+| **Einen benannten Boss besiegen** | Einen benannten Boss besiegen, der auf der Karte steht oder von einem Auslöser gestartet wird |
+| **Karawanen-Rundreisen abschließen und alle feindlichen Bauwerke zerstören** | Eine Anzahl Karawanenrunden gelingen lassen und alle feindlichen Festungen zerstören |
+| **Mit Beute aus einem Verlies zurückkehren** | Eine Gruppe eine Anzahl Male mit ihren Funden aus einem Verlies zurückbringen |
 
-### Speicherstruktur
+### Was eine Kampagne enthält
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Campaign metadata
-├── level1.json           # Level 1 map
-├── level2.json           # Level 2 map
-└── level3.json           # Level 3 map
-```
+Eine Kampagne hält ihren Namen, Autor und ihre Beschreibung, die Einstellungen jedes Levels und je eine Karte für jedes Level zusammen in einem eigenen Ordner; die Kartenverwaltung exportiert und importiert sie als Ganzes.
 
 ---
 
 ## Eigene Inhalte teilen
 
-- Karten- und Kampagnenordner können einfach durch Kopieren oder über Export und Import der Kartenverwaltung geteilt werden
-- Erhaltene Karten in `maps/` ablegen, um sie im Hauptmenü laden zu können
-- Erhaltene Kampagnen in `campaigns/` ablegen, um sie im Hauptmenü anzuzeigen
+- Karten und Kampagnen werden über Export und Import der Kartenverwaltung geteilt
+- Eine importierte Karte steht im Tab „Karten“ und lässt sich im Hauptmenü spielen
+- Eine importierte Kampagne steht im Tab „Kampagnen“ und unter den Kampagnen des Hauptmenüs
 - Läuft das Spiel über Steam, stellt **Im Workshop veröffentlichen** in der Kartenverwaltung eine eigene Karte oder Kampagne in den Steam Workshop, und abonnierte erscheinen in ihren Listen mit der Markierung [Workshop]. Steam hält sie aktuell, deshalb lassen sie sich nicht bearbeiten, umbenennen oder löschen; **Duplizieren** erstellt eine eigene Karte
 - Ein Inhaltspaket wird für sich allein installiert: Veröffentliche es oder gib sein ZIP einzeln weiter, und wer es installiert, findet seine Klassen, Monster, Gebäude und Festungen in den eigenen Spielen, ganz ohne Karte. Eine Karte oder Kampagne, die etwas aus einem Paket platziert, setzt dieses Plugin voraus: Veröffentliche das Paket zuerst (das Veröffentlichungsfenster schlägt dann das Workshop-Objekt des Pakets als erforderliches Objekt vor)
 

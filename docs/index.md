@@ -13,7 +13,7 @@ title: "Wayward Crown"
 - **Deep Economy** — Balance bounty payouts, building investments, market taxes, and adventurer spending
 - **Large-Scale Battles** — Supports thousands of adventurers and tens of thousands of enemies on the field simultaneously
 - **Custom Levels** — Built-in map editor and campaign editor to create and share your own scenarios
-- **Plugin System** — Change the built-in classes, enemies and buildings, and add language packs, without modifying the source code
+- **Plugin System** — Change the built-in classes, enemies and buildings, and add language packs, with the game's own creator tools
 - **15 Languages** — English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Russian, German, French, and more
 
 ---
@@ -22,10 +22,10 @@ title: "Wayward Crown"
 
 | Mode | Description |
 |------|-------------|
-| **Tutorial** | The first plaque of the main menu: five chapters that teach the game step by step |
+| **Tutorial** | The first plaque of the main menu: six chapters that teach the game step by step |
 | **Sandbox** | A free kingdom started from scratch on a randomly generated large map, with adjustable difficulty and map size and an optional boss |
 | **Custom Map** | Load levels created with the map editor |
-| **Campaign** | Multi-level scenarios, includes a built-in tutorial campaign (5 levels) |
+| **Campaign** | Multi-level scenarios, includes a built-in tutorial campaign (6 levels) |
 | **Load Save** | Continue a previous game |
 
 ---

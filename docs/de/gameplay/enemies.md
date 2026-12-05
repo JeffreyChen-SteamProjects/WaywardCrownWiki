@@ -8,44 +8,54 @@ Feinde erscheinen natürlich in Wildnisgebieten auf der gesamten Karte und bedro
 
 ## Feindtypen
 
-| Feind | HP | ATK | DEF | Geschwindigkeit | XP | Gold | Angriffsreichweite | Sicht | Erscheinungsgelände | Gefahrenstufe |
-|-------|-----|-----|-----|----------------|-----|------|-------------------|-------|-------------------|--------------|
-| **Schleim** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Wald | 1 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Gebirge | 2 |
-| **Skelett** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Gebirge | 3 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Wald | 4 |
-| **Drache** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Gebirge | 5 |
-| **Schattenwolf** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Wald | 2 |
-| **Ork-Schläger** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Gebirge | 4 |
-| **Goblin-Bogenschütze** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Gebirge | 3 |
-| **Sandgeist** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Wüste | 3 |
-| **Dunkler Kultist** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Wald | 3 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Gebirge | 5 |
-| **Riesenspinne** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Wald | 2 |
-| **Riesenratte** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grasland | 1 |
-| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Grasland | 2 |
-| **Harpyie** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Grasland | 3 |
-| **Pikenier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Gebirge | 3 |
-| **Schildträger** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Gebirge | 4 |
-| **Sprengmeister** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Wald | 4 |
-| **Belagerungsbestie** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Gebirge | 5 |
-| **Goblin-Schamane** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Wald | 2 |
-| **Banditensaboteur** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Wald | 3 |
-| **Giftskorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Wüste | 3 |
-| **Sandsteinwächter** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Wüste | 4 |
-| **Goblin-Versorgungsträger** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Feindlicher Nekromant** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Gebirge | 4 |
-| **Geisterjäger** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Gebirge | 4 |
-| **Giftspucker** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Sumpf | 4 |
-| **Fluchbinder** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Wald | 4 |
-| **Vampirfledermaus** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Gebirge | 3 |
-| **Spaltungsschleim** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Sumpf | 3 |
+| Feind | HP | ATK | DEF | Geschwindigkeit | XP | Gold | Angriffsreichweite | Sicht | Erscheinungsgelände | Gefahrenstufe | Furcht |
+|-------|-----|-----|-----|----------------|-----|------|-------------------|-------|-------------------|--------------|------|
+| **Schleim** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Wald | 1 | 2 |
+| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Gebirge | 2 | 3 |
+| **Skelett** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Gebirge | 3 | 6 |
+| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Wald | 4 | 7 |
+| **Drache** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Gebirge | 5 | 18 |
+| **Schattenwolf** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Wald | 2 | 5 |
+| **Ork-Schläger** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Gebirge | 4 | 9 |
+| **Goblin-Bogenschütze** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Gebirge | 3 | 4 |
+| **Sandgeist** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Wüste | 3 | 9 |
+| **Dunkler Kultist** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Wald | 3 | 8 |
+| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Gebirge | 5 | 14 |
+| **Riesenspinne** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Wald | 2 | 6 |
+| **Riesenratte** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grasland | 1 | 1 |
+| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Grasland | 2 | 3 |
+| **Harpyie** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Grasland | 3 | 6 |
+| **Pikenier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Gebirge | 3 | 5 |
+| **Schildträger** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Gebirge | 4 | 5 |
+| **Sprengmeister** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Wald | 4 | 4 |
+| **Belagerungsbestie** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Gebirge | 5 | 13 |
+| **Goblin-Schamane** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Wald | 2 | 4 |
+| **Banditensaboteur** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Wald | 3 | 4 |
+| **Giftskorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Wüste | 3 | 6 |
+| **Sandsteinwächter** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Wüste | 4 | 10 |
+| **Goblin-Versorgungsträger** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Feindlicher Nekromant** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Gebirge | 4 | 11 |
+| **Geisterjäger** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Gebirge | 4 | 11 |
+| **Giftspucker** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Sumpf | 4 | 7 |
+| **Fluchbinder** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Wald | 4 | 9 |
+| **Vampirfledermaus** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Gebirge | 3 | 5 |
+| **Spaltungsschleim** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Sumpf | 3 | 6 |
+| **Höhlenkriecher** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Moos | 2 | 3 |
+| **Sporenwanderer** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Moos | 3 | 6 |
+| **Myzel-Schamane** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Moos | 3 | 5 |
+| **Kristallgolem** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Kristallboden | 5 | 9 |
+| **Tiefenlauerer** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Kristallboden | 5 | 8 |
+| **Splitterirrlicht** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Kristallboden | 4 | 7 |
+| **Blinder Pirscher** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalt | 6 | 11 |
+| **Magmawürmling** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalt | 7 | 13 |
+| **Abgrundgrauen** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalt | 8 | 15 |
+| **Wächter der Tiefe** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalt | 9 | 20 |
 
 **Das Heer**: Vier Gegner kämpfen als Linie und Belagerungstrupp. Der Hieb eines Pikeniers hält den getroffenen Helden einen Moment lang auf. Ein Schildträger hebt hin und wieder einen Schild über sich und die Monster neben ihm. Ein Sprengmeister legt eine Ladung, die auf dem Boden markiert wird, bevor sie hochgeht (fällt er vorher, geht sie nie hoch), und trifft Gebäude dreimal so hart. Eine Belagerungsbestie ist langsam, schwer zu fällen und trifft Gebäude viermal so hart.
 
 Drache, Goblin-Bogenschütze, Dunkler Kultist, Giftspucker, Fluchbinder — schießen eigene Fernkampfgeschosse; alle anderen gewöhnlichen Arten kämpfen innerhalb von 3 Feldern.
 
-Ein Gegner ist alle 4 Ticks einmal am Zug. Seine Geschwindigkeit gibt ihm alle 3 ÷ Geschwindigkeit Züge einen Schritt, abgerundet (mindestens 1), und jeder Gegner läuft dann um drei Zehntel schneller: Die Wartezeit wird durch 1,3 geteilt, der Bruchteil auf die nächsten Schritte übertragen, und sie ist nie kürzer als ein Zug. So kommt ab Geschwindigkeit 1,6 in jedem Zug ein Schritt, bei 1,1–1,4 etwa zwei Schritte in 3 Zügen, bei 0,8–1,0 etwa drei in 7, beim Troll etwa einer in 3 und bei 0,5–0,6 einer in 4 bis 5.
+Ein Gegner ist alle 0,8 Sekunden einmal am Zug. Seine Geschwindigkeit gibt ihm alle 3 ÷ Geschwindigkeit Züge einen Schritt, abgerundet (mindestens 1), und jeder Gegner läuft dann um drei Zehntel schneller: Die Wartezeit wird durch 1,3 geteilt, der Bruchteil auf die nächsten Schritte übertragen, und sie ist nie kürzer als ein Zug. So kommt ab Geschwindigkeit 1,6 in jedem Zug ein Schritt, bei 1,1–1,4 etwa zwei Schritte in 3 Zügen, bei 0,8–1,0 etwa drei in 7, beim Troll etwa einer in 3 und bei 0,5–0,6 einer in 4 bis 5.
 
 ### Ränge
 
@@ -65,7 +75,7 @@ Wenn deine Gilde wächst (Abenteurer plus Märkte), erscheinen manche Monster mi
 
 - Feinde wandern in der Nähe ihres Erscheinungspunkts umher
 - Sie haben eine Sichtweite und verfolgen aktiv erkannte Abenteurer
-- In jedem tick führt ein Viertel der Feinde (in wechselnden Gruppen) seine Wanderlogik aus, sodass jeder Feind höchstens alle 4 ticks aktualisiert wird
+- Jeder Feind entscheidet etwa alle 0,8 Sekunden neu, wohin er streift
 
 ### Zielpriorität
 
@@ -88,7 +98,7 @@ Wenn ein Invasionsereignis ausgelöst wird, marschieren Feinde auf dem kürzeste
 | Einstellung | Wert |
 |-------------|------|
 | Erscheinungsintervall | 35 Sekunden Spielzeit, 1 Sekunde weniger pro Abenteurer oder Markt, mindestens 5 Sekunden (halbiert in Verteidigungs-Kampagnenleveln) |
-| Maximale Anzahl | `(adventurers + Markets) × 2` (in Schwierigkeitseinstellungen anpassbar), sinkt mit jeder zerstörten feindlichen Festung auf bis zu 25% |
+| Maximale Anzahl | Doppelt so viele wie Abenteurer und Märkte zusammen (in Schwierigkeitseinstellungen anpassbar), sinkt mit jeder zerstörten feindlichen Festung auf bis zu 25% |
 | Basisminimum | Mindestens 6 Feinde |
 
 Feinde erscheinen basierend auf dem **Geländetyp**:
@@ -98,6 +108,9 @@ Feinde erscheinen basierend auf dem **Geländetyp**:
 - **Grasland** — Riesenratte, Bandit, Harpyie
 - **Wüste** — Sandgeist, Giftskorpion, Sandsteinwächter
 - **Sumpf** — Giftspucker, Spaltungsschleim
+- **Basalt** — Blinder Pirscher, Magmawürmling, Abgrundgrauen, Wächter der Tiefe
+- **Kristallboden** — Kristallgolem, Tiefenlauerer, Splitterirrlicht
+- **Moos** — Höhlenkriecher, Sporenwanderer, Myzel-Schamane
 
 :::note[Drachen]
 Drachen und Trolle sind die gefährlichsten Feinde (Gefahrenstufe 5). Mit einer Angriffsreichweite von 16, 550 HP und Flammenstößen als Projektilen werden Drachen am besten mit Fernkampf-Abenteurern und Pfeiltürmen bekämpft; der Troll hat mehr HP und Angriff, muss aber nahe herankommen.
@@ -128,7 +141,7 @@ Drachen und Trolle sind die gefährlichsten Feinde (Gefahrenstufe 5). Mit einer 
 
 **Taktische Verstärkung bei Überfällen**: Goblinfestung → Goblin-Schamane; Banditenlager → Banditensaboteur; Sandgrab → Giftskorpion, Sandsteinwächter; Untotenborg → Feindlicher Nekromant, Geisterjäger.
 
-Kampagnenüberfälle beachten die Feindliste der Kampagne; freie Königreiche nutzen alle Truppen des Verstecks.
+Kampagnenüberfälle beachten die Feindliste der Kampagne; der Sandkasten-Modus nutzt alle Truppen des Verstecks.
 
 **Giftspucker** — Warnt 3s vor Gift in einer Zone mit Radius 2, aus bis zu 8 Feldern: 4 LP/s für 5s, alle 18s. Den schwachen Spucker vor dem Einschlag töten, die Warnung verlassen oder Gegenmittel und Reinigung bereitstellen.
 

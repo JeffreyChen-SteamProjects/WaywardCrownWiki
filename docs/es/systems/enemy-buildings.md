@@ -52,10 +52,10 @@ La Fortaleza Goblin y el Castillo No-muerto pueden aparecer como máximo una vez
 |-------------|-------|
 | PV | 2.500 |
 | Guardias Máximos | 3 |
-| Reposición de guardias | Uno cada 150 ticks (~30 segundos) hasta el máximo |
+| Reposición de guardias | Uno cada 30 segundos hasta el máximo |
 | Robo de Oro | 5g × (1 + luck ÷ 10) |
 | Daño de Ataque | 8 + ATK/4 |
-| Enfriamiento de Robo | 45 ticks |
+| Enfriamiento de Robo | 9 segundos |
 
 ---
 
@@ -90,7 +90,7 @@ Un mapa nunca recupera más fortalezas de las que tenía al principio, y uno que
 
 1. Los aventureros llegan a las cercanías de la fortaleza
 2. Primero enfrentan a los **enemigos guardianes** (hasta 3)
-3. Mientras están cerca de la fortaleza, pueden **robar oro**
+3. Mientras están cerca de la fortaleza, pueden **robar oro**, pero no en mitad de un combate: el robo espera a que termine la pelea
 4. Una vez que el oro se agota, pueden **atacar las murallas**
 5. Cuando los PV de las murallas llegan a cero, la fortaleza es destruida
 

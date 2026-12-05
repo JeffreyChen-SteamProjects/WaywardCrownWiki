@@ -8,44 +8,54 @@ Kẻ thù xuất hiện tự nhiên trong các vùng hoang dã trên bản đồ
 
 ## Các loại kẻ thù
 
-| Kẻ thù | HP | ATK | DEF | Tốc độ | XP | Vàng | Tầm tấn công | Tầm nhìn | Địa hình sinh | Mức nguy hiểm |
-|---------|-----|-----|-----|--------|-----|------|-------------|---------|--------------|--------------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Rừng | 1 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Núi | 2 |
-| **Bộ xương** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Núi | 3 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Rừng | 4 |
-| **Rồng** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Núi | 5 |
-| **Sói dữ** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Rừng | 2 |
-| **Orc lực lưỡng** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Núi | 4 |
-| **Cung thủ Goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Núi | 3 |
-| **Oan hồn cát** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Sa mạc | 3 |
-| **Giáo đồ bóng tối** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Rừng | 3 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Núi | 5 |
-| **Nhện khổng lồ** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Rừng | 2 |
-| **Chuột khổng lồ** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Đồng cỏ | 1 |
-| **Thổ phỉ** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Đồng cỏ | 2 |
-| **Harpy** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Đồng cỏ | 3 |
-| **Lính giáo dài** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Núi | 3 |
-| **Lính khiên** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Núi | 4 |
-| **Lính phá hoại** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Rừng | 4 |
-| **Quái thú công thành** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Núi | 5 |
-| **Pháp sư goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Rừng | 2 |
-| **Kẻ phá hoại cướp** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Rừng | 3 |
-| **Bọ cạp độc** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Sa mạc | 3 |
-| **Vệ binh sa thạch** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Sa mạc | 4 |
-| **Goblin vận chuyển tiếp tế** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Thuật sĩ gọi hồn địch** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Núi | 4 |
-| **Thợ săn vong hồn** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Núi | 4 |
-| **Kẻ phun nọc** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Đầm lầy | 4 |
-| **Kẻ trói nguyền** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Rừng | 4 |
-| **Dơi hút máu** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Núi | 3 |
-| **Chất nhầy phân đôi** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Đầm lầy | 3 |
+| Kẻ thù | HP | ATK | DEF | Tốc độ | XP | Vàng | Tầm tấn công | Tầm nhìn | Địa hình sinh | Mức nguy hiểm | Nỗi sợ |
+|---------|-----|-----|-----|--------|-----|------|-------------|---------|--------------|--------------|------|
+| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Rừng | 1 | 2 |
+| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Núi | 2 | 3 |
+| **Bộ xương** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Núi | 3 | 6 |
+| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Rừng | 4 | 7 |
+| **Rồng** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Núi | 5 | 18 |
+| **Sói dữ** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Rừng | 2 | 5 |
+| **Orc lực lưỡng** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Núi | 4 | 9 |
+| **Cung thủ Goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Núi | 3 | 4 |
+| **Oan hồn cát** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Sa mạc | 3 | 9 |
+| **Giáo đồ bóng tối** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Rừng | 3 | 8 |
+| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Núi | 5 | 14 |
+| **Nhện khổng lồ** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Rừng | 2 | 6 |
+| **Chuột khổng lồ** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Đồng cỏ | 1 | 1 |
+| **Thổ phỉ** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Đồng cỏ | 2 | 3 |
+| **Harpy** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Đồng cỏ | 3 | 6 |
+| **Lính giáo dài** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Núi | 3 | 5 |
+| **Lính khiên** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Núi | 4 | 5 |
+| **Lính phá hoại** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Rừng | 4 | 4 |
+| **Quái thú công thành** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Núi | 5 | 13 |
+| **Pháp sư goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Rừng | 2 | 4 |
+| **Kẻ phá hoại cướp** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Rừng | 3 | 4 |
+| **Bọ cạp độc** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Sa mạc | 3 | 6 |
+| **Vệ binh sa thạch** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Sa mạc | 4 | 10 |
+| **Goblin vận chuyển tiếp tế** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Thuật sĩ gọi hồn địch** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Núi | 4 | 11 |
+| **Thợ săn vong hồn** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Núi | 4 | 11 |
+| **Kẻ phun nọc** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Đầm lầy | 4 | 7 |
+| **Kẻ trói nguyền** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Rừng | 4 | 9 |
+| **Dơi hút máu** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Núi | 3 | 5 |
+| **Chất nhầy phân đôi** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Đầm lầy | 3 | 6 |
+| **Rết hang** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Đất rêu | 2 | 3 |
+| **Xác bào tử** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Đất rêu | 3 | 6 |
+| **Pháp sư sợi nấm** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Đất rêu | 3 | 5 |
+| **Người đá pha lê** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Nền pha lê | 5 | 9 |
+| **Kẻ rình vực sâu** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Nền pha lê | 5 | 8 |
+| **Ma trơi mảnh vỡ** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Nền pha lê | 4 | 7 |
+| **Thợ săn mù** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Đá bazan | 6 | 11 |
+| **Rồng non dung nham** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Đá bazan | 7 | 13 |
+| **Quái vực thẳm** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Đá bazan | 8 | 15 |
+| **Vệ binh lòng đất** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Đá bazan | 9 | 20 |
 
 **Đạo quân**: bốn loại kẻ địch chiến đấu thành hàng ngũ và đội công thành. Đòn đánh của Lính giáo dài làm anh hùng trúng đòn chậm lại trong chốc lát. Lính khiên thỉnh thoảng dựng khiên cho mình và quái vật bên cạnh. Lính phá hoại đặt thuốc nổ, được đánh dấu trên mặt đất trước khi nổ (không bao giờ nổ nếu Lính phá hoại gục trước) và đánh công trình mạnh gấp ba. Quái thú công thành chậm, khó hạ và đánh công trình mạnh gấp bốn.
 
 Rồng, Cung thủ Goblin, Giáo đồ bóng tối, Kẻ phun nọc, Kẻ trói nguyền — bắn đạn tầm xa riêng; các loại thường khác đánh cận chiến trong 3 ô.
 
-Kẻ địch đến lượt một lần sau mỗi 4 tick. Tốc độ cho nó một bước sau mỗi 3 ÷ tốc độ lượt, làm tròn xuống (ít nhất 1), rồi mọi kẻ địch còn đi nhanh thêm ba phần mười: số lượt chờ được chia cho 1.3, phần lẻ dồn sang các bước sau và không bao giờ ít hơn một lượt. Vì vậy tốc độ từ 1.6 trở lên đi một bước mỗi lượt, ở 1.1–1.4 khoảng hai bước trong 3 lượt, ở 0.8–1.0 khoảng ba bước trong 7 lượt, Troll khoảng 3 lượt một bước và ở 0.5–0.6 cứ 4 đến 5 lượt một bước.
+Kẻ địch đến lượt một lần mỗi 0,8 giây. Tốc độ cho nó một bước sau mỗi 3 ÷ tốc độ lượt, làm tròn xuống (ít nhất 1), rồi mọi kẻ địch còn đi nhanh thêm ba phần mười: số lượt chờ được chia cho 1.3, phần lẻ dồn sang các bước sau và không bao giờ ít hơn một lượt. Vì vậy tốc độ từ 1.6 trở lên đi một bước mỗi lượt, ở 1.1–1.4 khoảng hai bước trong 3 lượt, ở 0.8–1.0 khoảng ba bước trong 7 lượt, Troll khoảng 3 lượt một bước và ở 0.5–0.6 cứ 4 đến 5 lượt một bước.
 
 ### Cấp bậc
 
@@ -65,7 +75,7 @@ Khi phường hội của bạn lớn lên (số nhà phiêu lưu cộng số Ch
 
 - Kẻ thù đi lang thang gần điểm sinh của chúng
 - Chúng có tầm nhìn và sẽ chủ động đuổi theo nhà phiêu lưu khi phát hiện
-- Mỗi tick, một phần tư số kẻ thù (theo nhóm luân phiên) chạy logic lang thang, nên mỗi con cập nhật tối đa mỗi 4 tick một lần
+- Mỗi kẻ thù quyết định lại nơi sẽ lang thang khoảng mỗi 0,8 giây
 
 ### Ưu tiên mục tiêu
 
@@ -88,7 +98,7 @@ Khi sự kiện xâm lăng kích hoạt, kẻ thù đi thẳng đến lâu đài
 | Cài đặt | Giá trị |
 |---------|---------|
 | Khoảng cách sinh | 35 giây thời gian trong game, bớt 1 giây cho mỗi nhà phiêu lưu hoặc Chợ, tối thiểu 5 giây (giảm một nửa ở các màn chiến dịch Phòng thủ) |
-| Số lượng tối đa | `(adventurers + Markets) × 2` (điều chỉnh trong cài đặt độ khó), giảm dần khi các Căn cứ kẻ thù bị san bằng, xuống thấp nhất 25% |
+| Số lượng tối đa | Gấp đôi tổng số nhà phiêu lưu và Chợ (điều chỉnh trong cài đặt độ khó), giảm dần khi các Căn cứ kẻ thù bị san bằng, xuống thấp nhất 25% |
 | Tối thiểu cơ bản | Ít nhất 6 con |
 
 Kẻ thù sinh dựa trên **loại địa hình**:
@@ -98,6 +108,9 @@ Kẻ thù sinh dựa trên **loại địa hình**:
 - **Đồng cỏ** — Chuột khổng lồ, Thổ phỉ, Harpy
 - **Sa mạc** — Oan hồn cát, Bọ cạp độc, Vệ binh sa thạch
 - **Đầm lầy** — Kẻ phun nọc, Chất nhầy phân đôi
+- **Đá bazan** — Thợ săn mù, Rồng non dung nham, Quái vực thẳm, Vệ binh lòng đất
+- **Nền pha lê** — Người đá pha lê, Kẻ rình vực sâu, Ma trơi mảnh vỡ
+- **Đất rêu** — Rết hang, Xác bào tử, Pháp sư sợi nấm
 
 :::note[Rồng]
 Rồng và Troll là những kẻ thù nguy hiểm nhất (mức nguy hiểm 5). Với tầm tấn công 16, 550 HP và luồng lửa làm đạn, cách tốt nhất để đối phó với Rồng là dùng nhà phiêu lưu tầm xa và tháp bắn tên; Troll có nhiều HP và sức tấn công hơn nhưng phải áp sát mới đánh được.
@@ -128,7 +141,7 @@ Rồng và Troll là những kẻ thù nguy hiểm nhất (mức nguy hiểm 5).
 
 **Viện binh chiến thuật khi đột kích**: Pháo đài Goblin → Pháp sư goblin; Trại Thổ phỉ → Kẻ phá hoại cướp; Lăng mộ Cát → Bọ cạp độc, Vệ binh sa thạch; Lâu đài Bất tử → Thuật sĩ gọi hồn địch, Thợ săn vong hồn.
 
-Đột kích chiến dịch tuân theo danh sách địch của chiến dịch; vương quốc tự do dùng toàn bộ quân của ổ.
+Đột kích chiến dịch tuân theo danh sách địch của chiến dịch; chế độ tự do dùng toàn bộ quân của ổ.
 
 **Kẻ phun nọc** — Đánh dấu bán kính 2 ô từ xa tối đa 8 ô, cảnh báo 3 giây rồi gây độc 4 HP/giây trong 5 giây, mỗi 18 giây. Hạ kẻ phun yếu trước khi trúng, rời cảnh báo hoặc chuẩn bị giải độc và thanh tẩy.
 

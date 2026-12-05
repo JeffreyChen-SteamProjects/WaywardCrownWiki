@@ -8,10 +8,10 @@ El combate es completamente automático. Los aventureros y enemigos se enfrentan
 
 ## Flujo de Combate
 
-1. **Detección** — Un aventurero detecta un enemigo dentro de su visión (se comprueba cada 2 ticks)
+1. **Detección** — Un aventurero detecta un enemigo dentro de su visión (mira a su alrededor varias veces por segundo)
 2. **Aproximación** — Si el enemigo es visible pero está fuera del rango de ataque, el aventurero lo persigue
 3. **Ataque** — Una vez dentro del rango de ataque, ambos lados comienzan a luchar
-4. **Resolución** — El daño se resuelve una vez cada 5 ticks
+4. **Resolución** — Los golpes caen una vez por segundo
 
 ---
 
@@ -19,22 +19,18 @@ El combate es completamente automático. Los aventureros y enemigos se enfrentan
 
 ### Aventurero Atacando Enemigo
 
-| Tipo | Fórmula de Daño |
+| Tipo | Daño |
 |------|-----------------|
-| Cuerpo a cuerpo | `ATK × 2` (multiplicador de daño global) |
-| A distancia | `ATK` (daño de proyectil, sin multiplicador aplicado) |
+| Cuerpo a cuerpo | El doble de su ataque (ATK × 2) |
+| A distancia | Su ataque (ATK), que lleva el proyectil |
 
 ### Enemigo Atacando Aventurero
 
-```
-Daño = (ATK del Enemigo + aleatorio(0~2)) × 2
-```
+Daño = (el ATK del enemigo + de 0 a 2 al azar) × 2
 
 ### Defensa
 
-```
-Daño Real = max(1, Daño - DEF)
-```
+Daño recibido = el daño menos la DEF del objetivo, pero siempre al menos 1
 
 ### Evasión
 
@@ -46,6 +42,7 @@ Daño Real = max(1, Daño - DEF)
 | Ladrón: Evasión | +10% |
 | Ladrón: Danza de sombras | +18% |
 | Explorador: Ruptura de viento | +25% |
+| Aventurero huyendo | al menos 60% (su propia tasa si es mayor) |
 
 ---
 
@@ -55,16 +52,16 @@ Cada unidad que combate a distancia dispara un proyectil propio, de modo que un 
 
 | Clase | Tipo de Proyectil |
 |-------|-------------------|
-| Explorador | Flecha (arrow) |
-| Batidor | Jabalina (javelin) |
-| Guardacaminos | Virote de ballesta (bolt) |
-| Mago | Bola de fuego (fireball) |
-| Adepto | Esquirla de luz (light_shard) |
-| Arquero goblin (enemigo) | Flecha tosca (goblin_arrow) |
-| Cultista oscuro (enemigo) | Orbe oscuro (dark_orb) |
-| Dragón (enemigo) | Llamarada (dragon_flame) |
+| Explorador | Flecha |
+| Batidor | Jabalina |
+| Guardacaminos | Virote de ballesta |
+| Mago | Bola de fuego |
+| Adepto | Esquirla de luz |
+| Arquero goblin (enemigo) | Flecha tosca |
+| Cultista oscuro (enemigo) | Orbe oscuro |
+| Dragón (enemigo) | Llamarada |
 
-Los proyectiles viajan hacia el objetivo cada tick después de ser disparados y causan daño al impactar. Cada uno se dibuja según el rumbo en que vuela: el que sube por el mapa se ve por detrás y el que lo cruza, de lado.
+Los proyectiles vuelan hacia el objetivo después de ser disparados y causan daño al impactar. Cada uno se dibuja según el rumbo en que vuela: el que sube por el mapa se ve por detrás y el que lo cruza, de lado.
 
 ---
 
@@ -103,8 +100,10 @@ Cada vez que un aventurero golpea a un enemigo — ya sea cuerpo a cuerpo o con 
 
 ### Condiciones de Huida del Aventurero
 
-- HP < 30% (HP_CRITICAL)
+- Por debajo del 30 % de su salud
 - La probabilidad de huida está influenciada por el rasgo de personalidad Seguridad
+- Un ladrón que va a robar una fortaleza, o que la está robando, compara cada monstruo que ve (y los que rodean la fortaleza) con su propia fuerza; si cree que no puede ganar, deja el oro y huye
+- Un héroe en combate no intenta robar: hasta que termina la pelea no empieza ningún robo ni se lleva oro. El robo que tenía a medias queda en pausa y, acabado el combate, vuelve a pensar si se atreve a seguir
 
 ### Uso de Pociones
 

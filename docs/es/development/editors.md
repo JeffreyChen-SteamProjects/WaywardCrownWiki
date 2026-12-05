@@ -20,7 +20,7 @@ Los mapas independientes y las campañas comparten objetivos, derrotas, disparad
 - **Aleatorizar** — Genera un mapa aleatorio como punto de partida
 - **Deshacer / Rehacer** — Hasta 30 pasos (Ctrl+Z / Ctrl+Y)
 - **Ajustes del Mapa** — Tamaño (100 – 1000 casillas por lado), nombre, autor y otros detalles, oro inicial y una condición de victoria
-- **Guardar/Cargar** — Guarda mapas en el directorio `maps/`; Cerrar, Esc y Nuevo preguntan antes de descartar cambios sin guardar (Guardar / Descartar / Cancelar), y descartar una campaña nunca guardada elimina de nuevo su carpeta
+- **Guardar/Cargar** — Guarda el mapa con su nombre; Cerrar, Esc y Nuevo preguntan antes de descartar cambios sin guardar (Guardar / Descartar / Cancelar), y descartar una campaña nunca guardada elimina de nuevo su carpeta
 - **Objetos…** — Edita clases de héroe, monstruos, edificios, fortalezas y jefes en un paquete de contenido tuyo, en el editor de objetos. El botón lista tus paquetes y **Nuevo paquete de contenido…**, y no necesita un mapa guardado. Un paquete es un plugin independiente; al guardarlo se vuelve a cargar el contenido, así que lo que define se puede colocar enseguida. Un mapa o una campaña solo pasa a requerir un paquete cuando se guarda con algo de ese paquete colocado
 - **Probar** — Inicia el mapa guardado, o la campaña en el nivel que se está editando, en una partida propia, con los paquetes de contenido que requiere y nada más de lo tuyo
 - **Paneles** — Los pinceles y las reglas del mapa (o la campaña) son paneles con pestañas junto al mapa: arrastra uno al otro lado o fuera de la ventana, ciérralo y recupéralo con **Paneles**. Los terrenos, edificios, fortalezas y jefes se eligen por su imagen, y el editor y las ventanas que abre (el editor de objetos, el editor de disparadores, los datos del mapa) se pueden maximizar
@@ -31,12 +31,12 @@ Un mapa guarda los héroes y los monstruos que colocas: están ahí cuando empie
 
 - Pradera, Bosque, Montaña, Agua, Desierto, Camino, Barro, Pantano, Nieve, Colinas, Tierras baldías, Prado florido
 
-### Formato de Guardado
+### Lo que Guarda un Mapa
 
-Los mapas se almacenan en formato JSON en el directorio `maps/` e incluyen:
+Un mapa guardado conserva:
 
-- Datos de terreno (un array NumPy comprimido)
-- Datos de altura
+- Su terreno
+- Sus alturas
 - Edificios, Fortalezas Enemigas, cofres del tesoro y los héroes y monstruos colocados
 - Posición del Castillo
 - Detalles del mapa, oro inicial y condición de victoria
@@ -50,7 +50,7 @@ Las campañas se crean, abren, importan y exportan en la pestaña **Campañas** 
 ### Funciones
 
 - **Orden de Niveles** — Sube y baja los niveles con los botones de flecha
-- **Condiciones de Victoria** — Establece condiciones de victoria para cada nivel, incluido el tipo de fortaleza para `destroy_building`
+- **Condiciones de Victoria** — Establece condiciones de victoria para cada nivel, incluido el tipo de fortaleza para *Destruir toda estructura de un tipo*
 - **Texto Narrativo** — Establece texto de introducción y finalización
 - **Recursos Iniciales** — Establece el oro inicial para cada nivel
 - **Arrastre** — Conserva el oro, los aventureros y la investigación del nivel anterior
@@ -62,37 +62,32 @@ Las campañas se crean, abren, importan y exportan en la pestaña **Campañas** 
 
 ### Opciones de Condiciones de Victoria
 
-Los editores las listan por su nombre, en tu idioma; el tipo de la tabla es lo que guarda el archivo de un mapa o de una campaña.
+Los editores las listan por su nombre, en tu idioma.
 
-| Tipo | Descripción |
+| Condición de victoria | Descripción |
 |------|-------------|
-| `free` | Modo libre, sin condición de victoria |
-| `destroy_enemy_buildings` | Destruir todas las fortalezas enemigas |
-| `survive_ticks` | Sobrevivir durante un tiempo determinado |
-| `reach_gold` | Acumular una cantidad específica de oro |
-| `destroy_building` | Destruir un tipo específico de fortaleza |
-| `defend` | Defender el Castillo durante un tiempo determinado |
-| `collect_chests` | Recoger todos los cofres del tesoro |
-| `defeat_boss` | Derrotar a un jefe con nombre, colocado en el mapa o iniciado por un disparador |
-| `secure_trade` | Conseguir un número de viajes de caravana completos y destruir todas las fortalezas enemigas |
+| **Sin objetivo** | Modo libre, sin condición de victoria |
+| **Destruir toda estructura enemiga** | Destruir todas las fortalezas enemigas |
+| **Sobrevivir un tiempo** | Sobrevivir durante un tiempo determinado |
+| **Acumular oro** | Acumular una cantidad específica de oro |
+| **Destruir toda estructura de un tipo** | Destruir un tipo específico de fortaleza |
+| **Mantener el castillo en pie un tiempo** | Defender el Castillo durante un tiempo determinado |
+| **Abrir todos los cofres** | Recoger todos los cofres del tesoro |
+| **Derrotar a un jefe con nombre** | Derrotar a un jefe con nombre, colocado en el mapa o iniciado por un disparador |
+| **Viajes de caravana y ninguna estructura enemiga en pie** | Conseguir un número de viajes de caravana completos y destruir todas las fortalezas enemigas |
+| **Volver de una mazmorra con botín** | Hacer que un grupo vuelva de una mazmorra con su botín un número de veces |
 
-### Estructura de Guardado
+### Lo que Guarda una Campaña
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Metadatos de la campaña
-├── level1.json           # Mapa del nivel 1
-├── level2.json           # Mapa del nivel 2
-└── level3.json           # Mapa del nivel 3
-```
+Una campaña guarda su nombre, su autor y su descripción, los ajustes de cada nivel y un mapa para cada nivel, todo junto en una carpeta propia; el gestor de mapas la exporta y la importa entera.
 
 ---
 
 ## Compartir Contenido Personalizado
 
-- Las carpetas de mapas y campañas se pueden compartir simplemente copiándolas, o con la exportación e importación del gestor de mapas
-- Coloca los mapas recibidos en `maps/` para cargarlos desde el menú principal
-- Coloca las campañas recibidas en `campaigns/` para verlas en el menú principal
+- Los mapas y las campañas se comparten con la exportación e importación del gestor de mapas
+- Un mapa que importas aparece en la pestaña **Mapas**, listo para jugarlo desde el menú principal
+- Una campaña que importas aparece en la pestaña **Campañas** y entre las campañas del menú principal
 - Si el juego se ejecuta desde Steam, **Publicar en Workshop** del gestor de mapas sube uno de tus mapas o campañas a Steam Workshop, y los que suscribas aparecen en sus listas marcados con [Workshop]. Steam los mantiene actualizados, así que no se pueden editar, renombrar ni eliminar; **Duplicar** crea un mapa propio
 - Un paquete de contenido se instala por sí solo: publícalo o comparte su ZIP aparte, y quien lo instale tendrá sus clases, monstruos, edificios y fortalezas en sus propias partidas, sin necesidad de ningún mapa. Un mapa o una campaña que coloca algo de un paquete requiere ese plugin: publica primero el paquete (la ventana de publicación sugiere entonces el elemento de Workshop del paquete como elemento requerido)
 

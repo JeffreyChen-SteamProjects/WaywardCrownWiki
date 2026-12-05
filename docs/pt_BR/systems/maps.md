@@ -2,7 +2,7 @@
 title: "Mapas e Terreno"
 ---
 
-O mapa do jogo é renderizado usando uma projeção isométrica 2:1 e suporta múltiplos tipos de terreno.
+O mapa é visto de cima, em ângulo, em casas em forma de losango, e tem muitos tipos de terreno.
 
 ---
 
@@ -12,28 +12,27 @@ O mapa do jogo é renderizado usando uma projeção isométrica 2:1 e suporta m�
 |-------------|-------|
 | Tamanho padrão | 1000 x 1000 tiles |
 | Faixa ajustável | 250 ~ 1000 tiles |
-| Tamanho do tile | 256 pixels |
-| Projeção | Isométrica 2:1 (diamante) |
 
 ---
 
 ## Tipos de Terreno
 
-| Terreno | Transitável | Custo de Movimento | Altura Base | Geração de Inimigos |
+| Terreno | Transitável | Custo de Movimento | Relevo | Geração de Inimigos |
 |---------|-------------|-------------------|-------------|---------------------|
-| **Planície** | Sim | 1 | 0 | Rato gigante, Bandido, Harpia |
-| **Floresta** | Sim | 2 | 0,5 | Slime, Zumbi, Lobo atroz, Aranha gigante, Cultista sombrio |
-| **Montanha** | Sim | 3 | 5,0 | Goblin, Esqueleto, Dragão, Bruto orc, Arqueiro goblin, Troll |
-| **Água** | Não | -- | -1,0 | -- |
-| **Cidade** | Sim | 1 | 0 | -- |
-| **Estrada** | Sim | 1 | 0 | -- |
-| **Pântano** | Sim | 3 | -0,3 | -- |
-| **Deserto** | Sim | 2 | 0,2 | Espectro da areia |
-| **Lama** | Sim | 2 | -0,1 | -- |
-| **Neve** | Sim | 1 | 0,2 | Rato gigante, Bandido, Harpia |
-| **Colinas** | Sim | 1 | 1,6 | Rato gigante, Bandido, Harpia |
-| **Terras áridas** | Sim | 2 | 0,3 | Espectro da areia |
-| **Prado florido** | Sim | 1 | 0 | Rato gigante, Bandido, Harpia |
+| **Planície** | Sim | 1 | Plano | Rato gigante, Bandido, Harpia |
+| **Floresta** | Sim | 2 | Um pouco elevado | Slime, Zumbi, Lobo atroz, Aranha gigante, Cultista sombrio |
+| **Montanha** | Sim | 3 | Alto | Goblin, Esqueleto, Dragão, Bruto orc, Arqueiro goblin, Troll |
+| **Água** | Não | -- | Baixo | -- |
+| **Cidade** | Sim | 1 | Plano | -- |
+| **Estrada** | Sim | 1 | Plano | -- |
+| **Pântano** | Sim | 3 | Um pouco afundado | -- |
+| **Deserto** | Sim | 2 | Um pouco elevado | Espectro da areia |
+| **Lama** | Sim | 2 | Um pouco afundado | -- |
+| **Neve** | Sim | 1 | Um pouco elevado | Rato gigante, Bandido, Harpia |
+| **Colinas** | Sim | 1 | Elevado | Rato gigante, Bandido, Harpia |
+| **Terras áridas** | Sim | 2 | Um pouco elevado | Espectro da areia |
+| **Prado florido** | Sim | 1 | Plano | Rato gigante, Bandido, Harpia |
+| **Pradaria** | Sim | 1 | Plano | Rato gigante, Bandido, Harpia |
 
 :::tip[Custo de Movimento]
 Números menores significam movimento mais rápido. Estrada e Cidade têm o menor custo de movimento (1), enquanto Montanha e Pântano têm o maior (3). Fazer bom uso das estradas pode melhorar significativamente a eficiência de deslocamento dos aventureiros.
@@ -45,11 +44,11 @@ Números menores significam movimento mais rápido. Estrada e Cidade têm o meno
 
 O mapa possui três camadas de visibilidade:
 
-| Estado | Brilho | Descrição |
+| Estado | Aparência | Descrição |
 |--------|--------|-----------|
-| **Inexplorado** | 0 (totalmente escuro) | Nunca visto por nenhum aventureiro ou construção |
-| **Explorado** | 115 (cinza escuro) | Visto anteriormente, mas não está atualmente na linha de visão |
-| **Visível** | 255 (totalmente iluminado) | Atualmente dentro da linha de visão de um aventureiro ou construção |
+| **Inexplorado** | Totalmente escuro | Nunca visto por nenhum aventureiro ou construção |
+| **Explorado** | Escurecido | Visto anteriormente, mas não está atualmente na linha de visão |
+| **Visível** | Totalmente iluminado | Atualmente dentro da linha de visão de um aventureiro ou construção |
 
 **O que é desenhado, e onde.** O que é seu é sempre desenhado: construções, heróis, aldeões, coletores, caravanas e bandeiras de recompensa, também em terreno que ninguém vê. Um covil ou uma ruína antiga é desenhado assim que qualquer parte dele foi vista, e continua desenhado. A partir daí os heróis também conhecem o covil e podem atacá-lo por conta própria. Monstros só são desenhados enquanto um herói os vê. Os portais de uma fenda dimensional são desenhados como anéis de luz violeta assim que seu terreno foi visto.
 
@@ -73,13 +72,13 @@ Magos e Patrulheiros enxergam exatamente até onde alcançam seus ataques (12 e 
 
 ## Geração de Mapas
 
-Os mapas do modo sandbox são gerados aleatoriamente usando o algoritmo **Value Noise**:
+Os mapas do modo sandbox são feitos ao acaso a cada vez:
 
-1. Gerar ruído de terreno - determinar tipos de terreno
-2. Gerar ruído de elevação - determinar variação de altitude
-3. Posicionar o Castelo - estabelecer uma área de Cidade em um ponto aleatório da metade central do mapa
-4. Espalhar baús de tesouro - max(10, 250 × W × H ÷ 1000²) baús distribuídos pela região selvagem
-5. Gerar Fortalezas Inimigas - posicionados longe do Castelo
+1. O terreno é distribuído
+2. A terra recebe suas alturas: as montanhas sobem do sopé para o meio da cordilheira, as colinas sobem em direção às montanhas que cercam e as encostas são suavizadas, então as terras altas aparecem como encostas e não como degraus. Uma fase cujo mapa não traz alturas próprias (o tutorial, o reino da Demo, as expedições) as recebe do terreno do mesmo jeito. Um prédio erguido numa encosta ou numa montanha fica sobre chão nivelado na altura média da sua área.
+3. O Castelo e a sua área de Cidade são postos em um ponto aleatório da metade central do mapa
+4. Baús de tesouro são espalhados pela região selvagem: 250 num mapa de 1000 × 1000 tiles, menos num mapa menor, na proporção da sua área, nunca menos de 10
+5. As Fortalezas Inimigas são postas longe do Castelo
 
 ---
 
@@ -87,7 +86,7 @@ Os mapas do modo sandbox são gerados aleatoriamente usando o algoritmo **Value 
 
 | Propriedade | Valor |
 |-------------|-------|
-| Quantidade inicial | max(10, 250 × W × H ÷ 1000²) |
+| Quantidade inicial | 250 num mapa de 1000 × 1000, proporcionalmente num menor, no mínimo 10 |
 | Faixa de ouro | 20 ~ 55g |
 | Localização | Áreas transitáveis fora das Cidades |
 

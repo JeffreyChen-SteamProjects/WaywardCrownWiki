@@ -8,7 +8,7 @@ Campaign mode offers multi-level scenarios, each with specific victory condition
 
 ## Built-in Campaigns
 
-The game includes a built-in **Tutorial Campaign** (5 levels) that guides new players through the various game mechanics. It has a plaque of its own, the first on the main menu.
+The game includes a built-in **Tutorial Campaign** (6 levels) that guides new players through the various game mechanics. It has a plaque of its own, the first on the main menu. Every level with goals shows them in a goal box in the map's top-right corner: the victory with how far along it is, the further objectives, each ticked off as it is met. What a tutorial chapter asks you to do joins the box until it is done, the button to press glows, and an arrow on the map shows where to go (at the map's edge when the place is off the screen). Every page of the side panels is taught where it is first of use: the chapter asks you to open it, and while its panel is folded the frame shows the page's icon on the rail.
 
 ---
 
@@ -55,25 +55,17 @@ Select a seal to read its level on the right: its story and goals, about how lon
 
 ### Making a map
 
-A campaign's `map_route.json` places its levels on a map. Make it in the campaign editor's **Map** tab: each node is a level at map coordinates `x`, `y` (0 to 1 from the top left), with the nodes it waits on (`after`) and how many of them must be won (`need`, all when left out); `minutes` is the briefing's estimate and `reward` a one-time reward (`trade_subsidy`, `build_discount` or `escort_supply`, with an `amount`). `links` are the ink lines, `end` the last node, and `art` the sheet: `demo_frontier`, or a PNG or JPG inside the campaign folder (8192 pixels a side and 16 million in all at most; plain parchment otherwise). **Check route** draws a preview. The one node with no `after` is the start; the map must be playable to its end in some order, and the Workshop holds every node to a level of the same campaign or of one the game ships.
+A campaign of your own can place its levels on a map like this one: make it in the campaign editor's **Map** tab. Each place on the map is one level, set where it lies on the sheet, with the places it waits on and how many of them must be won (all of them unless you ask for fewer). Give it the minutes the briefing estimates and, if you like, a one-time reward for the next level (a trade subsidy, a building discount or escort supplies, each with an amount). Draw the ink lines between places, mark the last one, and choose the sheet: the Demo's frontier, or a PNG or JPG picture kept in the campaign (at most 8192 pixels a side and 16 million in all; plain parchment otherwise). **Check route** draws a preview. The one place that waits on nothing is the start; the map must be playable to its end in some order, and the Workshop holds every place to a level of the same campaign or of one the game ships.
 
 ### A campaign's level map
 
-Every campaign is chosen on parchment. Its `level_map.json` places its levels; make it in the campaign editor's **Level map** tab. `places` gives each level, by its stable `id`, map coordinates `x`, `y` (0 to 1 from the top left); `links` are the ink lines between two levels; `art` is the sheet (a sheet of the game's, or a PNG or JPG inside the campaign folder, with the same limits as an expedition map's). Without the file, or when it leaves a level out, the levels stand along a road on plain parchment, joined by what each `requires`, or one after another in a campaign played in order. Whether a level is open is still what it `requires`. An expedition route (`expedition.json`) places its maps the same way: an `art`, and each node's `x` and `y`; a route without them is laid out by its steps.
+Every campaign is chosen on parchment. Its levels are placed in the campaign editor's **Level map** tab: tick *Place levels on a custom map*, put each level where it lies on the sheet, draw the ink lines between two levels, and choose the sheet (one of the game's, or a PNG or JPG picture kept in the campaign, with the same limits as an expedition map's). Without a level map, or for a level it leaves out, the levels stand along a road on plain parchment, joined by the levels each one waits for, or one after another in a campaign played in order. Whether a level is open is still decided by the levels it waits for. An expedition route places its maps the same way, with a sheet and a place for each step; a route without them is laid out by its steps.
 
 ### Making a route
 
-A campaign becomes an expedition with an `expedition.json` file beside its `campaign.json`. Build it in the campaign editor's **Expedition route** tab: give each node a level of the campaign and the gold it grants the next node (0 to 2000), list the ways on, then choose the start and the end. **Check route** says how many routes it makes. The Workshop's checks hold every node to a level of the same campaign or of one the game ships. A playtest can play the route from its start.
+A campaign becomes an expedition in the campaign editor's **Expedition route** tab: tick *Run this campaign's levels as an expedition route*, give each node a level of the campaign and the gold it grants the next node (0 to 2000), list the paths from one node to the next, then choose the start and the end. **Check route** says how many routes it makes and how many nodes each has. The Workshop's checks hold every node to a level of the same campaign or of one the game ships. A playtest can play the route from its start.
 
-```json
-{
-  "version": 1, "id": "frontier", "start": "camp", "end": "pass", "length": 4,
-  "nodes": [{"id": "trade", "campaign": "expedition.frontier", "level": "trade", "grants": {"gold": 300}}, "..."],
-  "edges": [["camp", "trade"], ["trade", "tomb"], "..."]
-}
-```
-
-A route must reach the end from the start, with no loop, every node on some route, and every route as long as `length`. `requires` lists the capabilities the route needs besides `expeditions` (for example `relics` or `lair_expansion`). A route whose level is not installed, or whose edition lacks a capability it requires, is still listed on the expedition screen, with the reason, but cannot be started. A level waits on the run with the trigger conditions `expedition_won` and `expedition_lacks` (`{"node": "<id>"}`), and the objectives `complete_relic` (a relic's work finished) and `intercept_supply` (N enemy supply couriers killed before they deliver, or every camp that sends them razed) give a node a goal.
+A route must reach the end from the start, with no loop, every node on some route, and every route of the same length. A route whose level is not installed, or that needs something this edition of the game does not have (relics, or the goblins' lair expansion), is still listed on the expedition screen, with the reason, but cannot be started. A level's triggers can wait on the run (the conditions `expedition_won` and `expedition_lacks`, each naming a node), and the objectives *Finish a ruin's work* and *Cut the enemy supply line* (a number of enemy supply couriers killed before they deliver, or every camp that sends them razed) give a node a goal.
 
 ---
 
@@ -81,96 +73,59 @@ A route must reach the end from the start, with no loop, every node on some rout
 
 Each campaign level can have one of the following victory conditions:
 
-| `victory` | Condition | Description |
-|---|-----------|-------------|
-| `free` | **Free Play** | No specific victory condition; play freely |
-| `destroy_enemy_buildings` | **Destroy All Strongholds** | Eliminate all Enemy Strongholds on the map |
-| `survive_ticks` | **Survive for a Set Time** | Keep the Castle alive beyond a specified number of ticks |
-| `reach_gold` | **Accumulate Gold** | Reach a target amount of gold in your treasury |
-| `destroy_building` | **Destroy Specific Stronghold** | Destroy a specific type of Enemy Stronghold |
-| `defend` | **Defend the Castle** | Prevent the Castle from being destroyed within a set time |
-| `collect_chests` | **Collect All Chests** | Open every treasure chest on the map |
-| `secure_trade` | **Secure the Trade Road** | `victory_value` caravan round trips are paid and every Enemy Stronghold on the map is destroyed |
+| Condition | Description |
+|-----------|-------------|
+| **Free Play** | No specific victory condition; play freely |
+| **Destroy All Strongholds** | Eliminate all Enemy Strongholds on the map |
+| **Survive for a Set Time** | Keep the Castle alive for a set time |
+| **Accumulate Gold** | Reach a target amount of gold in your treasury |
+| **Destroy Specific Stronghold** | Destroy every Enemy Stronghold of one kind |
+| **Defend the Castle** | Prevent the Castle from being destroyed within a set time |
+| **Collect All Chests** | Open every treasure chest on the map |
+| **Secure the Trade Road** | A set number of caravan round trips are paid and every Enemy Stronghold on the map is destroyed |
+| **Clear a Dungeon** | A party comes back from a dungeon with its finds a set number of times (at least once) |
 
 ---
 
 ## Campaign Structure
 
-Campaigns are stored as folders in the `campaigns/` directory:
-
-```
-campaigns/
-└── tutorial/
-    ├── campaign.json     # Campaign metadata and level list
-    ├── level1.json       # Level 1 map
-    ├── level2.json       # Level 2 map
-    └── ...
-```
-
-### campaign.json Format
-
-```json
-{
-  "name": "Tutorial Campaign",
-  "description": "Learn the basic game mechanics",
-  "levels": [
-    {
-      "map": "level1.json",
-      "title": "A New Beginning",
-      "intro": "Welcome to Wayward Crown...",
-      "outro": "Congratulations on clearing this level!",
-      "starting_gold": 500,
-      "victory": "destroy_enemy_buildings",
-      "victory_value": 0,
-      "victory_target": "",
-      "unlocked_buildings": [],
-      "carry_over": {"gold": true, "adventurers": true},
-      "triggers": [
-        {"id": "welcome", "condition": "tick_reached", "params": {"value": 2},
-         "action": "show_message", "action_params": {"text_key": "tut_welcome"}}
-      ]
-    }
-  ]
-}
-```
+A campaign is a project of its own: its name, author and description, its list of levels, and a map for each level. Start one with **New project** in Creator & Steam Workshop, or **New Campaign** on the Campaigns tab of the map manager, and edit it in the campaign editor: the panel beside the map holds the campaign and each level's settings, and saving writes them into the campaign.
 
 ### Level Settings
 
-| Field | Description |
-|-------|-------------|
-| `map` | Map file path (relative to the campaign folder) |
-| `title` | Level title |
-| `intro` | Opening text |
-| `outro` | Completion text |
-| `starting_gold` | Starting gold (0 – 10⁷) |
-| `victory` | Victory condition type |
-| `victory_value` | Victory condition value (e.g., survival tick count, target gold amount, etc.) (0 – 10⁹) |
-| `unlocked_buildings` | Available buildings whitelist (restricts the player's building options). An empty list allows every building; `unlock_building` adds to a non-empty list. |
-| `victory_target` | Stronghold type for `destroy_building` (e.g. `DRAGON_NEST`); ignored otherwise |
-| `carry_over` | What survives from the previous level: `gold`, `adventurers`, `research`, `path` (the castle path and its speciality) (each true/false). What a level lists in `carry_over` is taken from another level of the same campaign as the player goes straight on and written down then; every retry of the level starts from that record. A level started from the campaign's map carries nothing, and what a level does not list (research and the castle path too) does not outlast the map. |
-| `triggers` | Scripted events: `condition` + `params`, `action` + `action_params`, optional `id`, `after` (wait for that trigger) and `once`. Conditions: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`. Actions: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `reveal`. A trigger that is not an object or has a field of the wrong kind is left out and reported on the console. `chests_opened`, `enemy_killed_count` and `bounties_completed` count from the start of the level. A repeating trigger (`once: false`) acts on every tick its condition holds, so the checks refuse one that spawns, pays, posts a flag or starts an event; a boss encounter starts once and never only after its own defeat. A `spawn_enemies` wave may carry `march` (`castle` or `road`): it then marches on the castle, or on the nearest trading post, instead of wandering where it lands. `reveal` (`x`, `y`, `radius` of 1 to 40) shows the player a place: the ground within that many tiles is explored. `ticks_after_step` counts its `value` from the tick the trigger named in `after` fired. A `show_message` param written as `i18n:<key>` is translated before it goes into the text, so a message can name a panel or a building in the game's own words. |
-| `id` | Stable name of the level for progress and `requires` (letters, digits, `.`, `-`, `_`); `level<n>` by position when left out |
-| `requires` | Levels that must be finished first: a level `id` of this campaign, or `<campaign id>/<level id>` |
-| `ruleset` | Only `kingdom`, and it may be left out: every level plays the kingdom rules. A level or map that names `classic`, or none, plays as a kingdom; an unknown name is refused |
-| `castle_level` | The castle level the level starts at (1–3); when left out, a keep |
-| `time_limit` | Ticks the level may take; when they are up and it is not won, it is lost. 0 or left out: no limit |
-| `advice` | What the briefing suggests; like the other texts it may be an `i18n:` key |
-| `side_quests` | Up to two optional finds on the level, each `{"kind", "x", "y"}` with a kind of `supply_party`, `guarded_cache`, `lair_treasure`; `enemy` or `lair` may name who is there |
-| `objectives` | Up to 8 further victory conditions, each `{"victory", "value", "target", "required"}` with any victory but `free`. The level is won when its main victory (unless `free`) and every required one are met; optional ones are counted on the objective line and listed in the results |
-| `defeats` | Up to 4 more ways to lose, each `{"kind", "value"}`: `heroes_lost`, `buildings_lost` or `caravans_lost` reaching the value since the level began |
-| `hero_bonds_disabled` | `true`: heroes form no new bonds and invite no companions on this level (their earlier bonds stay); left out: bonds as usual |
+The campaign editor names each setting as below.
 
-The campaign itself may carry an `id` (the name its progress is recorded under) and `"linear": false` (independent challenges: winning one does not lead into the next). It may also list `blocked_events`: names of random events its levels never roll (for example `DRAGON_NEST`). And a `roster`: the enemy types (names such as `GOBLIN`) that wander and invade on its levels; left out, every type does.
+| Setting | Description |
+|-------|-------------|
+| **Title** | Level title |
+| **Intro** | Opening text |
+| **Outro** | Completion text |
+| **Starting Gold** | Starting gold (0 – 10 million) |
+| **Victory Condition** | What wins the level |
+| **Target Value** | The victory's number: the time to survive (in ticks, 300 to a minute), the gold to reach, the round trips to see paid… (0 – 1 billion) |
+| **Target Type** | The stronghold kind for *Destroy Specific Stronghold*; whether it is the game's or a plugin's, and how many stand on the map, is shown under it |
+| **Unlocked Buildings (empty = all)** | Restricts the player's building options. An empty list allows every building; a trigger's `unlock_building` adds to a list that is not empty. |
+| **Carry Over From Previous Level** | What survives from the previous level: Gold, Adventurers, Research and the Castle path (with its speciality), each ticked or not. What a level carries over is taken from the level before it as the player goes straight on, and written down then; every retry of the level starts from that record. A level started from the campaign's map carries nothing, and what a level does not tick (research and the castle path too) does not outlast its map. |
+| **Triggers** | Scripted events, made in the trigger editor (**Edit Triggers…**). Each trigger has an **ID**, an optional **After (trigger ID)** that makes it wait for another trigger, **Fire once only**, a **Condition** and an **Action**, each with its own fields. The conditions, as the editor lists them: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. The actions: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` and `bounties_completed` count from the start of the level. A trigger that fires more than once acts every moment its condition holds, so the checks refuse one that spawns, pays, posts a flag or starts an event; a boss encounter starts once and never only after its own defeat. A `spawn_enemies` wave may be given a **March target** (the castle, or the road): it then marches on the castle, or on the nearest trading post, instead of wandering where it lands. `reveal` (a tile and a radius of 1 to 40) shows the player a place: the ground within that many tiles is explored. `ticks_after_step` counts from the moment the trigger named in **After** fired. A `show_message` can give a language key instead of its text, so a message names a panel or a building in the game's own words, in the player's language. `hero_fallen` holds once that many heroes have fallen; `page_opened` once the player has opened that page of a side panel (such as `tab_vault`, the Vault); `dungeon_found`, `dungeon_sent` and `item_given` once a dungeon's entrance has been seen, a party has gone down, and a hero wears a find. `grant_item` puts one item into the vault. |
+| **Starting castle level** | The castle level the level starts at (1–3); when left out, a keep |
+| **Time limit (ticks; 300 = 1 min)** | How long the level may take; when the time is up and it is not won, it is lost. *None*: no limit |
+| **Briefing advice** | What the briefing suggests |
+| **Optional objective** | Up to two optional finds on the level, each with its tile: a besieged supply party, a guarded cache or a lair's treasure |
+| **Extra objectives** | Up to 8 further victory conditions, each with its **Value** and **Target**, and **Required** or not; any victory but *Free Play*. The level is won when its main victory (unless *Free Play*) and every required one are met; optional ones are counted on the objective line and listed in the results |
+| **Defeat conditions** | Up to 4 more ways to lose: heroes fallen, buildings lost or caravans lost reaching the number set (**Fail at**) since the level began |
+| **Disable hero bonds** | Heroes form no new bonds and invite no companions on this level (their earlier bonds stay) |
+
+A campaign can also be played as independent challenges, where winning one does not lead into the next; it can name random events its levels never roll, and the enemy kinds that wander and invade on its levels (every kind, unless it names some).
 
 :::tip[Localization Support]
-Campaign text can use `i18n:KEY` tags, which will automatically display the corresponding translation based on the player's language.
+Every text of a campaign can be given as a language key instead, and is then shown in the player's language.
 :::
 
 ---
 
 ## The Demo Campaign
 
-The Demo's story campaign (`campaigns/demo_kingdom/`) is opened from the main menu. `game/systems/demo_campaign.py` writes it, as `game/systems/tutorial_campaign.py` writes the tutorial.
+The Demo's story campaign is opened from the main menu.
 
 | Mission | Goal | You lose when | Start |
 |---|---|---|---|
@@ -178,9 +133,9 @@ The Demo's story campaign (`campaigns/demo_kingdom/`) is opened from the main me
 | 2. Shadows on the Trade Road | See three caravan round trips paid and destroy the raiders' camp | The castle falls | 2400 gold, a castle of level 2, a small town and two paved roads |
 | 3. Night of Gnashfang | Defeat Chief Gnashfang | The castle falls | 3000 gold, a castle of level 2 and a town of six buildings |
 
-Mission 1 starts beside a ruined blacksmith and a ruined market: the crown's crew rebuilds them at no cost, the blacksmith first, and whatever you place, your first guild too, waits its turn behind them unless you mark it to be built first. In mission 1, messages lead from the first guild to the first hero, the market and the tax collector. About 48 seconds in, the crown posts an Explore bounty near the camp at its own cost; once a hero has done it you are asked to post a Kill bounty on the camp. In mission 2 the crown has both trading post sites explored, raiders ambush the south road once (announced 20 seconds ahead), and the first building lost brings 400 gold of relief. In mission 3 one raid comes down the east road at tick 1000 and one down the north road at tick 2500 and Chief Gnashfang at tick 4300, each announced 100 ticks ahead; razing his fortress is an expedition worth its plunder, but only his defeat wins. Missions 1 and 2 add a Builder's Guild to the build list for repairs; in mission 3 the castle, already level 2, can take its path at once, and a razed fortress stops the raids it sends itself. Missions 2 and 3 keep the research of the mission before when you go straight on; every retry starts as the first try did, and a mission picked on the map starts without it.
+Mission 1 starts beside a ruined blacksmith and a ruined market: the crown's crew rebuilds them at no cost, the blacksmith first, and whatever you place, your first guild too, waits its turn behind them unless you mark it to be built first. In mission 1, messages lead from the first guild to the first hero, the market and the tax collector. About 48 seconds in, the crown posts an Explore bounty near the camp at its own cost; once a hero has done it you are asked to post a Kill bounty on the camp. In mission 2 the crown has both trading post sites explored, raiders ambush the south road once (announced 20 seconds ahead), and the first building lost brings 400 gold of relief. In mission 3 one raid comes down the east road about 3 minutes 20 seconds in and one down the north road about 8 minutes 20 seconds in, and Chief Gnashfang about 14 minutes 20 seconds in, each announced 20 seconds ahead; razing his fortress is an expedition worth its plunder, but only his defeat wins. Missions 1 and 2 add a Builder's Guild to the build list for repairs; in mission 3 the castle, already level 2, can take its path at once, and a razed fortress stops the raids it sends itself. Missions 2 and 3 keep the research of the mission before when you go straight on; every retry starts as the first try did, and a mission picked on the map starts without it.
 
-The challenges (`campaigns/demo_challenges/`, `"linear": false`) are written the same way. *Thin Gold* opens after mission 2: 600 gold, a castle of level 2, a small town with a trading post on the south road, and 15 minutes (`time_limit`) to raze a goblin tent and a bandit camp that raids the road; bandits try the road twice before the camp's own raids begin. *Hold the Road* opens after mission 3: the trading post is already open, raiders come down the south road every 500 ticks, each raid a little stronger, and 9 caravan round trips must be paid within 14 minutes 20 seconds. A free kingdom (the Demo's Free Kingdom or the full game's Sandbox) has no objective; its start dialog can ask for Chief Gnashfang to come once, 20 minutes in (`game/systems/free_kingdom.py`). In *Hold the Road* every raid marches on the trading post: a post nobody defends is razed and its caravan is gone with it, so doing nothing loses the challenge.
+The challenges are independent of one another. *Thin Gold* opens after mission 2: 600 gold, a castle of level 2, a small town with a trading post on the south road, and 15 minutes to raze a goblin tent and a bandit camp that raids the road; bandits try the road twice before the camp's own raids begin. *Hold the Road* opens after mission 3: the trading post is already open, raiders come down the south road every 100 seconds, each raid a little stronger, and 9 caravan round trips must be paid within 14 minutes 20 seconds. Sandbox Mode (in the Demo and the full game alike) has no objective; its start dialog can ask for Chief Gnashfang to come once, 20 minutes in. In *Hold the Road* every raid marches on the trading post: a post nobody defends is razed and its caravan is gone with it, so doing nothing loses the challenge.
 
 **Boss challenges** are chosen from the main menu on a parchment map of their own. Each of the three named bosses — Chief Gnashfang, the Dune Scorpion and the Ash Tyrant — is fought on its own. The buildings and studies are already paid for out of 14000 gold, and the heroes are the ones your guilds take on: the boss comes after ten minutes, counted down on the objective line, and a message warns of it a minute before. Defeating the boss wins. Holding the outpost, and razing the cultist shrine that sends the Ash Tyrant's guards, are optional goals: missing them never loses the challenge. On Hard each boss uses its enhanced moves, at the same health thresholds.
 
@@ -188,53 +143,17 @@ The challenges (`campaigns/demo_challenges/`, `"linear": false`) are written the
 
 1. In Creator / Workshop choose **New project**, then **Kingdom mission**, and a new folder. You get one playable level: a town, a goblin tent to the east, the crown's Explore, Kill and Defend flags, two announced waves and the chief as a named boss.
 2. Open it in the campaign editor. The level form has the story (intro), the advice the briefing shows, the starting gold and the victory; below them the starting castle level, the time limit and up to two optional finds with their tiles.
-3. Paint the map: move the town, the lair and the roads. A site has to be reachable from the castle, or what stands on it is left out when the level starts. A building in the map file may carry `"ruin"` (1 to 99): it starts as a site with that percent of its work done, and the crown's crew finishes it at no cost.
+3. Paint the map: move the town, the lair and the roads. A site has to be reachable from the castle, or what stands on it is left out when the level starts. A building placed on the map can start as a ruin with part of its work done, which the crown's crew finishes at no cost.
 4. Open the triggers to change the messages, the flags the crown grants (`post_bounty`), the waves (`spawn_enemies`) and when the boss comes (`spawn_boss`). The condition `enemy_building_seen` waits until a lair is in sight.
-5. In `campaign.json`, the campaign's `roster` names the monsters that wander the map and `blocked_events` the random events it never rolls.
-6. Validate: the checks name a wrong castle level, time limit, optional find, roster entry or event by its field. Then play the level from the workspace; the difficulty chosen there sizes the raids, the waves and the starting gold.
+5. The template already names the monsters that wander the map and the random events it never rolls; keep them or change them.
+6. Validate: the checks name a wrong castle level, time limit, optional find, monster or event and the setting it is in. Then play the level from the workspace; the difficulty chosen there sizes the raids, the waves and the starting gold.
 7. Publish it privately first, and make it public when it plays the way you mean it to.
 
 <!-- gameplay-preparation:start -->
 
-Heroes compare reachable shops, prices and genuine lodging capacity. Retreating heroes recover before returning to dangerous work; expedition details show preparation and reachable rest. Custom levels may offer up to three complete victory plans, with common requirements still enforced. Legacy levels with a single victory condition still win when the goal is achieved on the final allowed tick; alternative victory plans retain defeat priority.
+Heroes compare reachable shops, prices and genuine lodging capacity. Retreating heroes recover before returning to dangerous work; expedition details show preparation and reachable rest. Custom levels may offer up to three complete victory plans, with common requirements still enforced. A level with a single victory condition is still won when its goal is met at the very last moment of its time limit; alternative victory plans retain defeat priority.
 
-```json
-{
-  "victory": "free",
-  "objectives": [
-    {
-      "victory": "protect_building",
-      "target": "trade-post"
-    }
-  ],
-  "victory_plans": [
-    {
-      "id": "commerce",
-      "title": "i18n:victory_kind_caravan_rounds",
-      "objectives": [
-        {
-          "victory": "caravan_rounds",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "id": "assault",
-      "title": "i18n:victory_kind_destroy_building",
-      "objectives": [
-        {
-          "victory": "destroy_building",
-          "target": "GOBLIN_TENT"
-        }
-      ]
-    }
-  ]
-}
-```
-
-```json
-{"type": "TRADING_POST", "x": 100, "y": 80, "objective_id": "trade-post"}
-```
+In the editor's rules, *Complete any one plan* gives a level up to three victory plans, each with a **Plan ID**, a title and up to four objectives of its own (for example one plan of two paid caravan round trips, another that razes the goblin tent); the level is won by whichever plan is complete first. Objectives every plan shares, such as *Protect a placed building*, still have to hold. Every building placed on the map has an objective ID of its own, which a protection objective names as its target.
 
 Expedition details link to reachable potion shops and rest, and count learnt healing and ally shields. Shops record total arrivals, average journey time and attacks. Results name one primary victory plan and any simultaneous feats, with one basic settlement.
 
@@ -246,7 +165,7 @@ On maps with an ancient beacon, select its discovered site to see costs, the dea
 
 ## Optional Goblin logistics
 
-Authored maps and campaign levels may enable `lair_expansion` with that capability and up to four plans. Each plan names an existing Goblin Tent by its unique `objective_id`; `id` and `target` are required. Supply couriers physically travel before funding an outpost, and a living worker must build it. Convoys, escorts, defenders and raids share a finite unit budget: at most four cycles and 64 new units per source. A lost outpost delays and weakens an unissued raid; destroying the main lair stops new production but leaves living units and optional outposts. Outposts do not add mandatory main-lair victory targets. No plans preserves the old schedule. Supply couriers now carry distinctive crates and have their own animations and sounds; they appear only in assigned convoys. After scouting, post a kill bounty on the moving courier. Killing it cancels that cargo and delays production, while surviving escorts remain in combat. Cargo and bounty rewards settle once; cancellation uses the usual refund rules. Outposts have distinct open scaffolding, completed supply-canopy and destroyed-debris appearances. A living worker must build the attackable site; unfinished sites have no new defenders. Destroying an outpost delays unissued attacks and moves their muster back to the main lair. Destroying the main stops production but preserves living units and orphaned outposts. Each source retains at most one decorative ruin, which adds no guards or victory targets.
+A map or a campaign level can switch on the goblins' lair expansion for up to four of its Goblin Tents. Supply couriers physically travel before funding an outpost, and a living worker must build it. Convoys, escorts, defenders and raids share a finite unit budget: at most four cycles and 64 new units per source. A lost outpost delays and weakens an unissued raid; destroying the main lair stops new production but leaves living units and optional outposts. Outposts do not add mandatory main-lair victory targets. A tent left out keeps its usual raids. Supply couriers now carry distinctive crates and have their own animations and sounds; they appear only in assigned convoys. After scouting, post a kill bounty on the moving courier. Killing it cancels that cargo and delays production, while surviving escorts remain in combat. Cargo and bounty rewards settle once; cancellation uses the usual refund rules. Outposts have distinct open scaffolding, completed supply-canopy and destroyed-debris appearances. A living worker must build the attackable site; unfinished sites have no new defenders. Destroying an outpost delays unissued attacks and moves their muster back to the main lair. Destroying the main stops production but preserves living units and orphaned outposts. Each source retains at most one decorative ruin, which adds no guards or victory targets.
 
 The map and campaign editors share a Lair expansion form: choose up to four existing Goblin Tents, set protection, preparation, delivery, construction, muster and cooldown times, cycle and shared unit budgets, escorts, and up to eight forbidden rectangles per source. Times use game seconds in 0.2-second increments. Applying changes keeps an author draft; cancellation preserves it and clearing map sources disables expansion. A campaign can explicitly disable expansion on that level, taking priority over its map. Without that override, an empty level list inherits the map. Duplicate or missing sources and rectangles outside the map are rejected before saving.
 
@@ -266,7 +185,75 @@ Monsters leave a relic's site alone, its own guards included: they neither attac
 
 A relic is not a single choice. Withdraw accepted work at any time and what is unspent comes back; then, as when the work fails, the site is offered again, fresh, while it stands, so you can choose the same branch or another until one is done. *Leave* only means not now.
 
-**Dungeons.** Every level's map (a free game's, the campaigns' and challenges', the tutorial's, a custom map's) has one or two dungeon entrances out in the wild; a map whose author placed its own keeps those. Like any old site in the wild, an entrance shows on the map only once the kingdom has seen it, and no party can be sent before then. Nothing attacks them and they serve nobody. Select one, tick one to four of your heroes and the panel shows the party's chance to come back with its finds before you send them: each hero's strength (level, weapon and armour, health), a little more for every different class in the party, against a dungeon that grows harder each time it is cleared. The heroes walk to the entrance and are gone about a minute. If they win, they come back with a piece of gear no smithy sells (the *Ancient Blade* or *Warden's Mail*, two tiers past the smithy's best; the *Barrow Amulet*, 60 more health) and a *Tome of Insight* (a level at once) or a *Draught of Renewal* (whole again, a full potion belt), and the dungeon rests 10 minutes. If they fail, the whole party is lost (a death ward still brings its wearer out). The finds wait in the **Vault** page of the records until you give one to a hero; a hero wears one piece of dungeon gear, and a new one sends the old back to the vault.
+**Dungeons.** Every level's map (a free game's, the campaigns' and challenges', the tutorial's, a custom map's) has one or two dungeon entrances out in the wild; a map whose author placed its own keeps those. Like any old site in the wild, an entrance shows on the map only once the kingdom has seen it, and no party can be sent before then. Entrances lie far from the town, nothing can damage them, and one belongs to no one until the kingdom finds it, when it becomes the kingdom's. Nothing attacks them and they serve nobody. Their stairs lead down into one underground under the whole map: caves joined by tunnels, the monsters and lairs that live there, chests, and the warden of the depths in the deepest cave. Select an entrance, tick one to four of your heroes and the panel shows the party's strength beside the warden's health and blows before you send them; another party can follow while one is below. The heroes walk to the entrance and go down. Below ground they fight their way toward the warden cave by cave, by the same rules as above (their attack, defence, dodge and potions), and take what the chests hold; they turn back for the nearest stairs before a fight they would lose, or once one of them is badly hurt with nothing left to drink. Whoever falls below is lost (a death ward still saves its wearer once). What a party kills stays dead and what it opens stays open, so the next party gets further, and the deeper chests hold finer things, up to the warden's own. The party comes back up with its finds: gear no smithy sells (the *Ancient Blade* or *Warden's Mail*, two tiers past the smithy's best; the *Barrow Amulet*, 60 more health) and things to use, such as a *Tome of Insight* (a level at once) or a *Draught of Renewal* (whole again, a full potion belt). The finds wait in the **Vault** page of the records until you give one to a hero; a hero wears one piece of dungeon gear, and a new one sends the old back to the vault. Heroes below ground stay on the heroes' roster, marked as below ground with the health they have down there; picking one there takes the map to the stairs it went down. The top bar's Below ground button (Z) turns the map to the underground itself and back: the caves the kingdom has seen are drawn there, dark but for the heroes' torches and the light at the stairs, with the monsters and the parties fighting them; nothing is built below ground. While you watch, the heroes there play it out themselves: they walk with their party from cave to cave, fight what they meet, open the chests for its finds and pull back to the stairs when the party can take no more. Below ground you can post explore and kill flags in the caves the kingdom has seen, and cast the royal spells that work at once (not those that last, nor scouting): parties below go for the flags before the warden, and heroes above may go down for one of their own will. Each stairs is an exit below ground too: a hero who flees, or would go home, runs to the nearest one and climbs back up alone, the party going on without it. The underground gets wilder the deeper it goes: moss-covered fungal caves near the stairs, pale crystal grottos in the middle and black basalt in the abyss at the bottom. The fungal caves have shallow pools and the crystal grottos have lakes; heroes wade slowly through shallow water, and nobody can cross deep water, but no lake ever blocks the way on. A party only moves on once all of its heroes have reached the cave: whoever gets there first waits for the rest. Each stairs opens into a broad hall below, with wide tunnels leading out, so its exit never stands in the way. A hospitaller walking with a party steadies all of it, itself included: their courage rises by 50 while it still has 30% of its health, so a party with its healer does not scatter at the first wound. When sending a party you also pick the layer it explores: all the way down to the warden, or one layer (the fungal caves, the crystal grottos or the abyss), whose every cave it goes through before coming back up. The first time it walks down to that layer; once the kingdom's parties have been there, later parties start in it. The heroes to choose from can be sorted by strength, level, class, name or health, and another party can be sent while one is still gathering at the entrance. Each layer has growth and stone of its own lying about its caves (glowing fungi and moss, crystal clusters and stalagmites, obsidian spikes, cracks of fire and old bones), and what glows lights the dark around it. The monsters below are the underground's own, found nowhere above: cave crawlers, spore shamblers and mycelid shamans in the fungal caves; crystal golems, deep lurkers by the water and shard wisps in the crystal grottos; blind stalkers, magma wyrmlings and abyssal horrors in the abyss; and in the deepest cave the warden of the depths, which cracks the ground and calls stalkers to it. Each layer has a lair of its own: a spore bed, a crystal hollow and an abyssal rift.
+
+<!-- items:begin (written by tools/item_docs.py from the game's data; do not edit) -->
+Every item in the game, written from its data. Items wait in the vault until you give one to a hero: a hero wears one weapon, one armour and one trinket, and an item to use is used up when given. Sell what you do not need for gold; a full vault sells what comes in.
+
+| Item | Tier | Slot | Found in | Effects |
+|---|---|---|---|---|
+| **Rusted Falchion** | 1 | weapon | monsters | +1 weapon tiers (stacks with Blacksmith upgrades) |
+| **Bone Cudgel** | 1 | weapon | monsters | +1 weapon tiers (stacks with Blacksmith upgrades)<br>+4% critical hit chance |
+| **Goblin Shiv** | 1 | weapon | monsters | +1 weapon tiers (stacks with Blacksmith upgrades)<br>5% chance to strike twice |
+| **Padded Jerkin** | 1 | armor | monsters | +1 armor tiers (stacks with Blacksmith upgrades) |
+| **Hide Vest** | 1 | armor | monsters | +1 armor tiers (stacks with Blacksmith upgrades)<br>+15 max HP while equipped |
+| **Rabbit's Foot** | 1 | trinket | monsters | +15% gold from chests and kills |
+| **Bone Charm** | 1 | trinket | monsters | +20 max HP while equipped |
+| **Slime Pearl** | 1 | trinket | monsters | Restores 2 HP every 5 seconds |
+| **Healing Salve** | 1 | consumable (used on bestowal) | monsters | Instantly restores 50% max HP |
+| **Bundle of Potions** | 1 | consumable (used on bestowal) | monsters, lairs | +2 potions carried |
+| **Wolfsbane Knife** | 2 | weapon | monsters, lairs | +1 weapon tiers (stacks with Blacksmith upgrades)<br>+8% critical hit chance |
+| **Bandit Saber** | 2 | weapon | monsters, lairs | +2 weapon tiers (stacks with Blacksmith upgrades) |
+| **Serrated Spear** | 2 | weapon | lairs | +2 weapon tiers (stacks with Blacksmith upgrades)<br>6% chance to strike twice |
+| **Riveted Mail** | 2 | armor | monsters, lairs | +2 armor tiers (stacks with Blacksmith upgrades) |
+| **Thornhide Cuirass** | 2 | armor | lairs | +1 armor tiers (stacks with Blacksmith upgrades)<br>Reflects 15% of incoming melee damage back at attackers |
+| **Windrunner Boots** | 2 | trinket | monsters, lairs | Moves faster over rough terrain (+1) |
+| **Hawkeye Pendant** | 2 | trinket | lairs | +6% critical hit chance |
+| **Merchant's Signet** | 2 | trinket | lairs | +30% gold from chests and kills |
+| **Veteran's Journal** | 2 | consumable (used on bestowal) | lairs | Grants 50% of the XP needed for the next level |
+| **Brawler's Primer** | 2 | consumable (used on bestowal) | monsters, lairs | Permanently teaches Heavy Blows<br>+4 attack |
+| **Manual of Iron Skin** | 2 | consumable (used on bestowal) | lairs | Permanently teaches Iron Skin<br>+4 defense |
+| **Hunter's Treatise** | 2 | consumable (used on bestowal) | monsters, lairs | Permanently teaches Keen Eye<br>+6% critical hit chance |
+| **Orc Warhammer** | 3 | weapon | lairs | +3 weapon tiers (stacks with Blacksmith upgrades)<br>-5% dodge chance (heavy) |
+| **Vampiric Dagger** | 3 | weapon | lairs, dungeons | +1 weapon tiers (stacks with Blacksmith upgrades)<br>Restores HP equal to 12% of damage dealt |
+| **Ember Brand** | 3 | weapon | lairs, dungeons | +2 weapon tiers (stacks with Blacksmith upgrades)<br>+10% critical hit chance |
+| **Dwarf Runeaxe** | 3 | weapon | the dwarves' forges | +3 weapon tiers (stacks with Blacksmith upgrades)<br>+4% critical hit chance |
+| **Dwarf Warhammer** | 3 | weapon | the dwarves' forges | +2 weapon tiers (stacks with Blacksmith upgrades)<br>8% chance to strike twice |
+| **Shadow Leathers** | 3 | armor | lairs, dungeons | +1 armor tiers (stacks with Blacksmith upgrades)<br>+10% dodge chance |
+| **Tidewalker Mail** | 3 | armor | lairs | +2 armor tiers (stacks with Blacksmith upgrades)<br>Moves faster over rough terrain (+1) |
+| **Bulwark Plate** | 3 | armor | lairs | +3 armor tiers (stacks with Blacksmith upgrades)<br>-5% dodge chance (heavy) |
+| **Dwarf Plate** | 3 | armor | the dwarves' forges | +3 armor tiers (stacks with Blacksmith upgrades)<br>+20 max HP while equipped |
+| **Dwarf Mail** | 3 | armor | the dwarves' forges | +2 armor tiers (stacks with Blacksmith upgrades)<br>Reflects 10% of incoming melee damage back at attackers |
+| **Scholar's Monocle** | 3 | trinket | lairs, dungeons | +25% XP gained |
+| **Fleetfoot Anklet** | 3 | trinket | lairs | Moves faster over rough terrain (+1)<br>+6% dodge chance |
+| **Heartstone** | 3 | trinket | lairs, dungeons | Restores 6 HP every 5 seconds |
+| **Dwarf Rune Ring** | 3 | trinket | the dwarves' forges | 30% less likely to panic and flee<br>+20 max HP while equipped |
+| **Draught of Renewal** | 3 | consumable (used on bestowal) | lairs, dungeons | Instantly restores 100% max HP<br>+3 potions carried |
+| **Warding Talisman** | 3 | consumable (used on bestowal) | lairs, dungeons | Grants a death ward immediately |
+| **Draught of Swiftness** | 3 | consumable (used on bestowal) | dungeons | +2 permanent agility |
+| **Codex of Fury** | 3 | consumable (used on bestowal) | lairs, dungeons | Permanently teaches Battle Fury<br>+10% attack |
+| **Scroll of the Wind Step** | 3 | consumable (used on bestowal) | lairs, dungeons | Permanently teaches Wind Step<br>+6% dodge chance |
+| **Guild Codex** | 3 | consumable (used on bestowal) | lairs, dungeons | Unlocks the next skill in the hero's class tree ahead of its level requirement |
+| **Ancient Blade** | 4 | weapon | dungeons | +2 weapon tiers (stacks with Blacksmith upgrades)<br>+6% critical hit chance |
+| **Twin Fang Blades** | 4 | weapon | dungeons | +2 weapon tiers (stacks with Blacksmith upgrades)<br>18% chance to strike twice |
+| **Warden's Mail** | 4 | armor | dungeons | +2 armor tiers (stacks with Blacksmith upgrades)<br>+30 max HP while equipped |
+| **Troll-Hide Coat** | 4 | armor | lairs, dungeons | +2 armor tiers (stacks with Blacksmith upgrades)<br>Restores 5 HP every 5 seconds |
+| **Barrow Amulet** | 4 | trinket | dungeons | +60 max HP while equipped |
+| **Lionheart Brooch** | 4 | trinket | dungeons | 60% less likely to panic and flee<br>+25 max HP while equipped |
+| **Mirror Ward** | 4 | trinket | dungeons | Reflects 25% of incoming melee damage back at attackers<br>+5% dodge chance |
+| **Elixir of Might** | 4 | consumable (used on bestowal) | dungeons | +3 permanently to the hero's primary attack stat |
+| **Tome of Insight** | 4 | consumable (used on bestowal) | dungeons | Immediately grants +1 level |
+| **Grimoire of Shadow Arts** | 4 | consumable (used on bestowal) | dungeons | Permanently teaches Shadow Arts<br>+8% dodge chance<br>+6% critical hit chance |
+| **Tome of the Giant's Vigor** | 4 | consumable (used on bestowal) | dungeons | Permanently teaches Giant's Vigor<br>+15% max HP |
+| **Dragonbone Greatsword** | 5 | weapon | dungeons, bosses | +4 weapon tiers (stacks with Blacksmith upgrades)<br>+12% critical hit chance |
+| **Crownbreaker** | 5 | weapon | bosses | +3 weapon tiers (stacks with Blacksmith upgrades)<br>15% chance to strike twice<br>Restores HP equal to 8% of damage dealt |
+| **Wyrmscale Hauberk** | 5 | armor | dungeons, bosses | +4 armor tiers (stacks with Blacksmith upgrades)<br>+60 max HP while equipped |
+| **Phantom Shroud** | 5 | armor | dungeons, bosses | +1 armor tiers (stacks with Blacksmith upgrades)<br>+22% dodge chance |
+| **Phoenix Feather** | 5 | trinket | dungeons, bosses | Grants a fresh death ward every 10 minutes |
+| **Seven-League Boots** | 5 | trinket | dungeons, bosses | Moves faster over rough terrain (+2)<br>+10% dodge chance |
+| **Crown Ambrosia** | 5 | consumable (used on bestowal) | bosses | Immediately grants +2 level |
+| **Liber of the War-Saint** | 5 | consumable (used on bestowal) | dungeons, bosses | Permanently teaches Way of the War-Saint<br>+8% attack<br>+3 defense |
+<!-- items:end -->
 
 Default tomb and station terms are below. Select a discovered site to see its actual authored costs, remaining original deadline and results; the controls keep the game running.
 
@@ -274,7 +261,7 @@ The chronicle’s Optional section tracks discovered relics, their chosen branch
 
 Optional relic sites: 0 disables generation. Place up to two different relics on reachable open ground outside the castle safe zone, preserving roads and routes. Choices remain unfunded until accepted. Sites are 21–80 tiles from the castle and must pass an ordinary crew route check.
 
-Map rules and campaign levels share a relic editor for up to two original sites, fixed option subsets and bounded fees, rewards, work and deadlines. Cancel retains the draft; Apply validates sources before accepting it and runs no gameplay. Empty level overrides inherit the map; `relics_disabled: true` explicitly disables that inheritance. Clearing standalone map relics removes their templates on save.
+Map rules and campaign levels share a relic editor for up to two original sites, fixed option subsets and bounded fees, rewards, work and deadlines. Cancel retains the draft; Apply validates sources before accepting it and runs no gameplay. A level that sets no relics of its own takes the map's, and a level can also turn the map's relics off. Clearing a map's relics removes them when it is saved.
 
 **Sealed tomb**
 
@@ -291,9 +278,9 @@ Map rules and campaign levels share a relic editor for up to two original sites,
 
 Both the Demo and the full game have these four, each switched on only where a map, a level or a setting asks for it; old saves, maps and plugins are not switched on by themselves.
 
-- **Lair expansion**: a Goblin Tent's supply couriers, outposts and limited offensives. A map or level's `lair_expansion` (off with `lair_expansion_disabled`); in free play, *Finite Goblin supply expansion* (on by default).
-- **Hero bonds**: relationships, invitations, travelling together and parting, the roster and the reasons panel. On unless a level sets `hero_bonds_disabled`; in free play, *Hero bonds* (on by default).
-- **Relics**: the ancient beacon, the sealed tomb and the lost station, each with two main choices. A map or level's `relics` (off with `relics_disabled`); in free play, *Optional relic sites* (0 by default).
-- **Expeditions**: rounds, routes, a roster carried from map to map, retries, and the six-map, four-route *Frontier Expedition*. A template lists the capabilities it `requires`; one missing a level or a capability says which, and its route is not offered half made.
+- **Lair expansion**: a Goblin Tent's supply couriers, outposts and limited offensives. Switched on by a map or a level (and a level can switch the map's off); in free play, *Finite Goblin supply expansion* (on by default).
+- **Hero bonds**: relationships, invitations, travelling together and parting, the roster and the reasons panel. On unless a level ticks *Disable hero bonds*; in free play, *Hero bonds* (on by default).
+- **Relics**: the ancient beacon, the sealed tomb and the lost station, each with two main choices. Placed by a map or a level (and a level can turn the map's off); in free play, *Optional relic sites* (0 by default).
+- **Expeditions**: rounds, routes, a roster carried from map to map, retries, and the six-map, four-route *Frontier Expedition*. A route that misses a level, or something this edition of the game does not have, says which, and is not offered half made.
 
-Not part of this release: other enemy races' expansion (only the Goblin Tent expands), more relic templates and relic buildings beyond the beacon, longer expeditions, more expedition templates and random routes, and the relic chains' prices, durations and fights set by real play (they are the measured values for now).
+Not part of this release: other enemy races' expansion (only the Goblin Tent expands), more relic templates and relic buildings beyond the beacon, longer expeditions, more expedition templates and random routes.

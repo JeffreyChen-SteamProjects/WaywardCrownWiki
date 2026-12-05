@@ -8,44 +8,54 @@ I nemici appaiono naturalmente nelle aree selvagge della mappa, minacciando i tu
 
 ## Tipi di nemici
 
-| Nemico | HP | ATK | DEF | Velocità | XP | Oro | Gittata d'attacco | Visione | Terreno di comparsa | Livello di pericolo |
-|--------|-----|-----|-----|----------|-----|------|-------------------|---------|---------------------|---------------------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Foresta | 1 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montagna | 2 |
-| **Scheletro** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montagna | 3 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Foresta | 4 |
-| **Drago** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montagna | 5 |
-| **Lupo crudele** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Foresta | 2 |
-| **Bruto orchesco** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montagna | 4 |
-| **Arciere goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montagna | 3 |
-| **Spettro delle sabbie** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 |
-| **Cultista oscuro** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Foresta | 3 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montagna | 5 |
-| **Ragno gigante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Foresta | 2 |
-| **Ratto gigante** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Prateria | 1 |
-| **Bandito** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Prateria | 2 |
-| **Arpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Prateria | 3 |
-| **Picchiere** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montagna | 3 |
-| **Portascudo** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montagna | 4 |
-| **Guastatore** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Foresta | 4 |
-| **Bestia d'assedio** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montagna | 5 |
-| **Sciamano goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Foresta | 2 |
-| **Sabotatore bandito** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Foresta | 3 |
-| **Scorpione velenoso** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 |
-| **Guardiano di arenaria** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 |
-| **Trasportatore goblin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Necromante nemico** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montagna | 4 |
-| **Cacciatore spettrale** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montagna | 4 |
-| **Sputatore di veleno** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Palude | 4 |
-| **Vincolatore di malefici** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Foresta | 4 |
-| **Pipistrello vampiro** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montagna | 3 |
-| **Melma fissile** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Palude | 3 |
+| Nemico | HP | ATK | DEF | Velocità | XP | Oro | Gittata d'attacco | Visione | Terreno di comparsa | Livello di pericolo | Paura |
+|--------|-----|-----|-----|----------|-----|------|-------------------|---------|---------------------|---------------------|------|
+| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Foresta | 1 | 2 |
+| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montagna | 2 | 3 |
+| **Scheletro** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montagna | 3 | 6 |
+| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Foresta | 4 | 7 |
+| **Drago** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montagna | 5 | 18 |
+| **Lupo crudele** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Foresta | 2 | 5 |
+| **Bruto orchesco** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montagna | 4 | 9 |
+| **Arciere goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montagna | 3 | 4 |
+| **Spettro delle sabbie** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 | 9 |
+| **Cultista oscuro** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Foresta | 3 | 8 |
+| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montagna | 5 | 14 |
+| **Ragno gigante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Foresta | 2 | 6 |
+| **Ratto gigante** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Prateria | 1 | 1 |
+| **Bandito** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Prateria | 2 | 3 |
+| **Arpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Prateria | 3 | 6 |
+| **Picchiere** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montagna | 3 | 5 |
+| **Portascudo** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montagna | 4 | 5 |
+| **Guastatore** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Foresta | 4 | 4 |
+| **Bestia d'assedio** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montagna | 5 | 13 |
+| **Sciamano goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Foresta | 2 | 4 |
+| **Sabotatore bandito** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Foresta | 3 | 4 |
+| **Scorpione velenoso** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 | 6 |
+| **Guardiano di arenaria** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 | 10 |
+| **Trasportatore goblin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Necromante nemico** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montagna | 4 | 11 |
+| **Cacciatore spettrale** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montagna | 4 | 11 |
+| **Sputatore di veleno** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Palude | 4 | 7 |
+| **Vincolatore di malefici** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Foresta | 4 | 9 |
+| **Pipistrello vampiro** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montagna | 3 | 5 |
+| **Melma fissile** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Palude | 3 | 6 |
+| **Strisciante delle grotte** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Muschio | 2 | 3 |
+| **Errante delle spore** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Muschio | 3 | 6 |
+| **Sciamano micelide** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Muschio | 3 | 5 |
+| **Golem di cristallo** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Fondo di cristallo | 5 | 9 |
+| **Agguato degli abissi** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Fondo di cristallo | 5 | 8 |
+| **Fuoco fatuo di schegge** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Fondo di cristallo | 4 | 7 |
+| **Predatore cieco** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalto | 6 | 11 |
+| **Cucciolo di magma** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalto | 7 | 13 |
+| **Orrore abissale** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
+| **Guardiano degli abissi** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
 
 **L'armata**: quattro nemici combattono come linea e come truppa d'assedio. Il colpo di un Picchiere trattiene per un momento l'eroe che lo riceve. Un Portascudo alza ogni tanto uno scudo su di sé e sui mostri accanto. Un Guastatore piazza una carica segnata sul terreno prima di esplodere (non esplode mai se cade prima) e colpisce gli edifici tre volte più forte. Una Bestia d'assedio è lenta, dura da abbattere e colpisce gli edifici quattro volte più forte.
 
 Drago, Arciere goblin, Cultista oscuro, Sputatore di veleno, Vincolatore di malefici — sparano proiettili propri; gli altri tipi ordinari colpiscono entro 3 caselle.
 
-Un nemico ha il suo turno una volta ogni 4 tick. La sua velocità gli dà un passo ogni 3 ÷ velocità turni, arrotondato per difetto (almeno 1), e ogni nemico cammina poi tre decimi più in fretta: quell'attesa è divisa per 1,3, la frazione passa ai passi successivi e non scende mai sotto un turno. Così c'è un passo a ogni turno da velocità 1,6 in su, circa due passi in 3 turni tra 1,1 e 1,4, circa tre in 7 tra 0,8 e 1,0, circa uno ogni 3 turni per il Troll e uno ogni 4 o 5 tra 0,5 e 0,6.
+Un nemico ha un turno ogni 0,8 secondi. La sua velocità gli dà un passo ogni 3 ÷ velocità turni, arrotondato per difetto (almeno 1), e ogni nemico cammina poi tre decimi più in fretta: quell'attesa è divisa per 1,3, la frazione passa ai passi successivi e non scende mai sotto un turno. Così c'è un passo a ogni turno da velocità 1,6 in su, circa due passi in 3 turni tra 1,1 e 1,4, circa tre in 7 tra 0,8 e 1,0, circa uno ogni 3 turni per il Troll e uno ogni 4 o 5 tra 0,5 e 0,6.
 
 ### Gradi
 
@@ -65,7 +75,7 @@ Man mano che la tua gilda cresce (avventurieri più Mercati), alcuni mostri appa
 
 - I nemici vagano vicino al loro punto di comparsa
 - Hanno un raggio visivo e inseguono attivamente gli avventurieri che rilevano
-- A ogni tick un quarto dei nemici (a gruppi a rotazione) esegue la logica di vagabondaggio, quindi ognuno si aggiorna al massimo ogni 4 tick
+- Ogni nemico decide di nuovo dove vagare all'incirca ogni 0,8 secondi
 
 ### Priorità dei bersagli
 
@@ -88,7 +98,7 @@ Quando si attiva un evento di invasione, i nemici si dirigono direttamente verso
 | Impostazione | Valore |
 |-------------|--------|
 | Intervallo di comparsa | 35 secondi di tempo di gioco, 1 secondo in meno per ogni avventuriero o Mercato, almeno 5 secondi (dimezzato nei livelli di campagna Difendi il Castello) |
-| Conteggio massimo | `(adventurers + Markets) × 2` (regolabile nelle impostazioni di difficoltà), che si riduce fino al 25% man mano che le Roccaforti nemiche vengono rase al suolo |
+| Conteggio massimo | Il doppio del numero di avventurieri e Mercati (regolabile nelle impostazioni di difficoltà), che si riduce fino al 25% man mano che le Roccaforti nemiche vengono rase al suolo |
 | Minimo base | Almeno 6 nemici |
 
 I nemici appaiono in base al **tipo di terreno**:
@@ -98,6 +108,9 @@ I nemici appaiono in base al **tipo di terreno**:
 - **Prateria** — Ratto gigante, Bandito, Arpia
 - **Deserto** — Spettro delle sabbie, Scorpione velenoso, Guardiano di arenaria
 - **Palude** — Sputatore di veleno, Melma fissile
+- **Basalto** — Predatore cieco, Cucciolo di magma, Orrore abissale, Guardiano degli abissi
+- **Fondo di cristallo** — Golem di cristallo, Agguato degli abissi, Fuoco fatuo di schegge
+- **Muschio** — Strisciante delle grotte, Errante delle spore, Sciamano micelide
 
 :::note[Draghi]
 Draghi e Troll sono i nemici più pericolosi (livello di pericolo 5). Con una gittata d'attacco di 16, 550 HP e vampate di fuoco come proiettili, è meglio affrontare i Draghi con avventurieri a distanza e torri di frecce; il Troll ha più HP e attacco, ma deve avvicinarsi.
@@ -128,7 +141,7 @@ Draghi e Troll sono i nemici più pericolosi (livello di pericolo 5). Con una gi
 
 **Rinforzi tattici nelle incursioni**: Fortezza goblin → Sciamano goblin; Accampamento dei banditi → Sabotatore bandito; Tomba delle sabbie → Scorpione velenoso, Guardiano di arenaria; Castello dei non-morti → Necromante nemico, Cacciatore spettrale.
 
-Le incursioni della campagna seguono il suo elenco di nemici; i regni liberi usano tutte le truppe del covo.
+Le incursioni della campagna seguono il suo elenco di nemici; la modalità Sandbox usa tutte le truppe del covo.
 
 **Sputatore di veleno** — Avvisa per 3s prima di avvelenare raggio 2 da massimo 8 caselle: 4 PV/s per 5s, ogni 18s. Uccidi il fragile sputatore prima dell’impatto, esci dall’avviso o prepara antidoti e purificazione.
 

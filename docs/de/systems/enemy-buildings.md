@@ -52,10 +52,10 @@ Die Goblinfestung und die Untotenborg können jeweils höchstens einmal auf der 
 |------|--------|
 | LP | 2.500 |
 | Maximale Wachen | 3 |
-| Wachen-Nachschub | Eine alle 150 Ticks (~30 Sekunden) bis zum Maximum |
+| Wachen-Nachschub | Eine alle 30 Sekunden bis zum Maximum |
 | Golddiebstahl | 5g × (1 + luck ÷ 10) |
 | Angriffsschaden | 8 + ATK/4 |
-| Diebstahl-Abklingzeit | 45 Ticks |
+| Diebstahl-Abklingzeit | 9 Sekunden |
 
 ---
 
@@ -90,7 +90,7 @@ Eine Karte bekommt nie mehr Festungen zurück, als sie zu Beginn hatte, und eine
 
 1. Abenteurer erreichen die Umgebung der Festung
 2. Zuerst bekämpfen sie die **Wächterfeinde** (bis zu 3)
-3. In der Nähe der Festung können sie **Gold stehlen**
+3. In der Nähe der Festung können sie **Gold stehlen**, aber nicht mitten im Kampf: Der Diebstahl wartet, bis der Kampf vorbei ist
 4. Sobald das Gold aufgebraucht ist, können sie die **Mauern angreifen**
 5. Wenn die LP der Mauern null erreichen, wird die Festung zerstört
 

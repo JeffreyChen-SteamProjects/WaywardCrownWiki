@@ -20,7 +20,7 @@ Bản đồ độc lập và chiến dịch dùng chung mục tiêu, điều ki�
 - **Ngẫu nhiên** — Tạo một bản đồ ngẫu nhiên để bắt đầu
 - **Hoàn tác / Làm lại** — Tối đa 30 bước (Ctrl+Z / Ctrl+Y)
 - **Cài đặt bản đồ** — Kích thước (100 – 1000 ô mỗi cạnh), tên, tác giả và các thông tin khác, số vàng khởi đầu và một điều kiện chiến thắng
-- **Lưu/Tải** — Lưu bản đồ vào thư mục `maps/`; Đóng, Esc và Mới sẽ hỏi trước khi bỏ các thay đổi chưa lưu (Lưu / Bỏ / Hủy), và bỏ một chiến dịch chưa từng lưu sẽ xóa luôn thư mục của nó
+- **Lưu/Tải** — Lưu bản đồ dưới tên của nó; Đóng, Esc và Mới sẽ hỏi trước khi bỏ các thay đổi chưa lưu (Lưu / Bỏ / Hủy), và bỏ một chiến dịch chưa từng lưu sẽ xóa luôn thư mục của nó
 - **Đối tượng…** — Chỉnh sửa lớp anh hùng, quái vật, công trình, căn cứ và trùm trong một gói nội dung của riêng bạn, bằng trình biên tập đối tượng. Nút này liệt kê các gói của bạn và **Gói nội dung mới…**, không cần bản đồ đã lưu. Gói là một plugin độc lập; lưu gói sẽ nạp lại nội dung, nên những gì gói định nghĩa có thể đặt ngay. Bản đồ hoặc chiến dịch chỉ yêu cầu một gói khi được lưu với thứ gì đó của gói ấy đặt trên đó
 - **Chơi thử** — Bắt đầu bản đồ đã lưu, hoặc chiến dịch ở màn đang chỉnh sửa, trong một ván riêng, với các gói nội dung mà nó yêu cầu và không kèm nội dung nào khác của bạn
 - **Bảng** — Cọ vẽ và luật của bản đồ (hoặc chiến dịch) là các bảng có thẻ nằm cạnh bản đồ: kéo một bảng sang bên kia hoặc ra ngoài cửa sổ, đóng nó lại, rồi gọi lại bằng **Bảng**. Địa hình, công trình, căn cứ và trùm được chọn bằng hình ảnh; trình biên tập và các cửa sổ nó mở (trình biên tập đối tượng, trình biên tập trình kích hoạt, chi tiết bản đồ) đều có thể phóng to tối đa
@@ -31,12 +31,12 @@ Bản đồ lưu các anh hùng và quái vật bạn đặt: họ đứng ở �
 
 - Đồng cỏ, Rừng, Núi, Nước, Sa mạc, Đường, Bùn, Đầm lầy, Tuyết, Đồi, Đất cằn, Đồng hoa
 
-### Định dạng lưu
+### Những gì một bản đồ lưu giữ
 
-Bản đồ được lưu ở định dạng JSON trong thư mục `maps/` và bao gồm:
+Một bản đồ đã lưu giữ lại:
 
-- Dữ liệu địa hình (một mảng NumPy được nén)
-- Dữ liệu độ cao
+- Địa hình của nó
+- Độ cao của nó
 - Công trình, Căn cứ kẻ thù, rương kho báu, cùng các anh hùng và quái vật đã đặt
 - Vị trí Lâu đài
 - Thông tin bản đồ, số vàng khởi đầu và điều kiện chiến thắng
@@ -50,7 +50,7 @@ Chiến dịch được tạo, mở, nhập và xuất ở thẻ **Chiến dịc
 ### Tính năng
 
 - **Sắp xếp màn chơi** — Di chuyển màn lên hoặc xuống bằng các nút mũi tên
-- **Điều kiện chiến thắng** — Đặt điều kiện chiến thắng cho từng màn, bao gồm loại căn cứ cho `destroy_building`
+- **Điều kiện chiến thắng** — Đặt điều kiện chiến thắng cho từng màn, bao gồm loại căn cứ cho *Phá hủy mọi công trình thuộc một loại*
 - **Văn bản câu chuyện** — Đặt văn bản mở đầu và kết thúc
 - **Tài nguyên khởi đầu** — Đặt số vàng ban đầu cho từng màn
 - **Chuyển tiếp** — Giữ lại vàng, nhà phiêu lưu và nghiên cứu từ màn trước
@@ -58,41 +58,36 @@ Chiến dịch được tạo, mở, nhập và xuất ở thẻ **Chiến dịc
 - **Kích hoạt** — Tin nhắn kịch bản và mở khóa công trình cho một màn
 - **Trường vương quốc** — Cấp lâu đài khởi đầu của màn, giới hạn thời gian, lời khuyên trong tóm tắt và tối đa hai phát hiện tùy chọn
 - **Mục tiêu bổ sung và điều kiện thua** — Thêm điều kiện thắng, bắt buộc hoặc tùy chọn, và thêm cách thua (anh hùng ngã xuống, công trình hoặc đoàn buôn bị mất), trong hai bảng có Thêm và Gỡ
-- **Nguồn của mục tiêu** — Dưới mục tiêu chiến thắng: trùm được đặt trên bản đồ hay do trigger khởi động, loại thành trì là của trò chơi hay của plugin và có bao nhiêu trên bản đồ; mục tiêu của mục tiêu bổ sung cho biết điều tương tự trong chú thích
+- **Nguồn của mục tiêu** — Dưới mục tiêu chiến thắng: trùm được đặt trên bản đồ hay do một trình kích hoạt khởi động, loại thành trì là của trò chơi hay của plugin và có bao nhiêu trên bản đồ; mục tiêu của mục tiêu bổ sung cho biết điều tương tự trong chú thích
 
 ### Tùy chọn điều kiện chiến thắng
 
-Các trình chỉnh sửa liệt kê chúng theo tên, bằng ngôn ngữ của bạn; loại trong bảng là giá trị mà tệp bản đồ hoặc chiến dịch lưu lại.
+Các trình chỉnh sửa liệt kê chúng theo tên, bằng ngôn ngữ của bạn.
 
-| Loại | Mô tả |
+| Điều kiện chiến thắng | Mô tả |
 |------|-------|
-| `free` | Chế độ tự do, không có điều kiện chiến thắng |
-| `destroy_enemy_buildings` | Phá hủy tất cả tiền đồn kẻ thù |
-| `survive_ticks` | Sống sót trong khoảng thời gian quy định |
-| `reach_gold` | Tích lũy đủ số vàng quy định |
-| `destroy_building` | Phá hủy một loại tiền đồn cụ thể |
-| `defend` | Bảo vệ Lâu đài trong khoảng thời gian quy định |
-| `collect_chests` | Thu thập tất cả rương kho báu |
-| `defeat_boss` | Đánh bại một trùm có tên, đặt trên bản đồ hoặc được kích hoạt bởi trigger |
-| `secure_trade` | Để đoàn buôn hoàn thành một số chuyến khứ hồi và phá hủy tất cả tiền đồn kẻ thù |
+| **Không mục tiêu** | Chế độ tự do, không có điều kiện chiến thắng |
+| **Phá hủy mọi công trình kẻ thù** | Phá hủy tất cả tiền đồn kẻ thù |
+| **Sống sót một thời gian** | Sống sót trong khoảng thời gian quy định |
+| **Tích lũy vàng** | Tích lũy đủ số vàng quy định |
+| **Phá hủy mọi công trình thuộc một loại** | Phá hủy một loại tiền đồn cụ thể |
+| **Giữ lâu đài sống sót một thời gian** | Bảo vệ Lâu đài trong khoảng thời gian quy định |
+| **Mở mọi rương** | Thu thập tất cả rương kho báu |
+| **Đánh bại một trùm có tên** | Đánh bại một trùm có tên, đặt trên bản đồ hoặc được khởi động bởi một trình kích hoạt |
+| **Số chuyến đoàn buôn và quét sạch công trình địch** | Để đoàn buôn hoàn thành một số chuyến khứ hồi và phá hủy tất cả tiền đồn kẻ thù |
+| **Trở về từ hầm ngục cùng chiến lợi phẩm** | Đưa một nhóm trở về từ hầm ngục cùng chiến lợi phẩm một số lần |
 
-### Cấu trúc lưu trữ
+### Những gì một chiến dịch lưu giữ
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Campaign metadata
-├── level1.json           # Level 1 map
-├── level2.json           # Level 2 map
-└── level3.json           # Level 3 map
-```
+Một chiến dịch giữ tên, tác giả và mô tả của nó, thiết lập của mọi màn và một bản đồ cho mỗi màn, tất cả trong một thư mục riêng; trình quản lý bản đồ xuất và nhập trọn vẹn chiến dịch đó.
 
 ---
 
 ## Chia sẻ nội dung tùy chỉnh
 
-- Thư mục bản đồ và chiến dịch có thể được chia sẻ bằng cách sao chép đơn giản, hoặc bằng chức năng xuất và nhập của trình quản lý bản đồ
-- Đặt bản đồ nhận được vào `maps/` để tải từ menu chính
-- Đặt chiến dịch nhận được vào `campaigns/` để thấy trong menu chính
+- Bản đồ và chiến dịch được chia sẻ bằng chức năng xuất và nhập của trình quản lý bản đồ
+- Bản đồ bạn nhập sẽ được liệt kê ở thẻ **Bản đồ**, sẵn sàng để chơi từ menu chính
+- Chiến dịch bạn nhập sẽ được liệt kê ở thẻ **Chiến dịch** và trong danh sách chiến dịch ở menu chính
 - Khi chạy trò chơi qua Steam, nút **Đăng lên Workshop** của trình quản lý bản đồ đưa bản đồ hoặc chiến dịch của bạn lên Steam Workshop, còn những mục bạn đăng ký sẽ hiện trong danh sách với dấu [Workshop]. Steam tự cập nhật chúng nên không thể sửa, đổi tên hay xóa; **Nhân bản** để có bản đồ của riêng bạn
 - Gói nội dung được cài riêng: hãy phát hành gói hoặc chia sẻ riêng tệp ZIP của nó, và ai cài gói sẽ có các lớp, quái vật, công trình và căn cứ của gói trong các ván chơi của mình mà không cần bản đồ nào. Bản đồ hoặc chiến dịch đặt thứ gì đó từ một gói sẽ yêu cầu plugin đó: hãy phát hành gói trước (cửa sổ phát hành khi đó sẽ gợi ý vật phẩm Workshop của gói làm vật phẩm bắt buộc)
 

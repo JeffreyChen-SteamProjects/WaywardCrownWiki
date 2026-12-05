@@ -8,10 +8,10 @@ Chiến đấu hoàn toàn tự động. Nhà phiêu lưu và kẻ thù giao chi
 
 ## Luồng chiến đấu
 
-1. **Phát hiện** — Nhà phiêu lưu phát hiện kẻ thù trong tầm nhìn (kiểm tra mỗi 2 tick)
+1. **Phát hiện** — Nhà phiêu lưu phát hiện kẻ thù trong tầm nhìn (nó quan sát xung quanh vài lần mỗi giây)
 2. **Tiếp cận** — Nếu kẻ thù trong tầm nhìn nhưng ngoài tầm tấn công, nhà phiêu lưu truy đuổi
 3. **Tấn công** — Khi ở trong tầm tấn công, cả hai bên bắt đầu chiến đấu
-4. **Giải quyết** — Sát thương được tính mỗi 5 tick
+4. **Giải quyết** — Đòn đánh trúng mỗi giây một lần
 
 ---
 
@@ -19,22 +19,18 @@ Chiến đấu hoàn toàn tự động. Nhà phiêu lưu và kẻ thù giao chi
 
 ### Nhà phiêu lưu tấn công kẻ thù
 
-| Loại | Công thức sát thương |
+| Loại | Sát thương |
 |------|---------------------|
-| Cận chiến | `TẤN CÔNG x 2` (hệ số sát thương toàn cục) |
-| Tầm xa | `TẤN CÔNG` (sát thương đạn, không áp dụng hệ số) |
+| Cận chiến | Gấp đôi tấn công của nó (ATK × 2) |
+| Tầm xa | Tấn công của nó (ATK), do đạn mang đi |
 
 ### Kẻ thù tấn công nhà phiêu lưu
 
-```
-Sát thương = (TẤN CÔNG kẻ thù + ngẫu nhiên(0~2)) x 2
-```
+Sát thương = (ATK của kẻ thù + ngẫu nhiên từ 0 đến 2) × 2
 
 ### Phòng thủ
 
-```
-Sát thương thực tế = max(1, Sát thương - PHÒNG THỦ)
-```
+Sát thương nhận vào = sát thương trừ đi DEF của mục tiêu, nhưng luôn ít nhất là 1
 
 ### Né tránh
 
@@ -46,6 +42,7 @@ Sát thương thực tế = max(1, Sát thương - PHÒNG THỦ)
 | Kẻ trộm: Né tránh | +10% |
 | Kẻ trộm: Vũ điệu bóng tối | +18% |
 | Xạ thủ: Phá Phong | +25% |
+| Nhà thám hiểm đang bỏ chạy | ít nhất 60% (dùng tỉ lệ của chính họ nếu cao hơn) |
 
 ---
 
@@ -55,16 +52,16 @@ Mỗi đơn vị chiến đấu từ xa bắn một loại đạn riêng, nên n
 
 | Lớp | Loại đạn |
 |-----|---------|
-| Xạ thủ | Mũi tên (arrow) |
-| Người dẫn đường | Lao (javelin) |
-| Người gác đường | Tên nỏ (bolt) |
-| Pháp sư | Cầu lửa (fireball) |
-| Thuật sĩ Cộng hưởng | Mảnh ánh sáng (light_shard) |
-| Cung thủ Goblin (kẻ thù) | Mũi tên thô (goblin_arrow) |
-| Giáo đồ bóng tối (kẻ thù) | Cầu bóng tối (dark_orb) |
-| Rồng (kẻ thù) | Luồng lửa (dragon_flame) |
+| Xạ thủ | Mũi tên |
+| Người dẫn đường | Lao |
+| Người gác đường | Tên nỏ |
+| Pháp sư | Cầu lửa |
+| Thuật sĩ Cộng hưởng | Mảnh ánh sáng |
+| Cung thủ Goblin (kẻ thù) | Mũi tên thô |
+| Giáo đồ bóng tối (kẻ thù) | Cầu bóng tối |
+| Rồng (kẻ thù) | Luồng lửa |
 
-Đạn bay về phía mục tiêu mỗi tick sau khi được bắn ra và gây sát thương khi trúng. Mỗi loại được vẽ theo hướng nó bay: viên bay lên phía trên bản đồ được nhìn từ phía sau, viên bay ngang được nhìn từ bên cạnh.
+Đạn bay về phía mục tiêu sau khi được bắn ra và gây sát thương khi trúng. Mỗi loại được vẽ theo hướng nó bay: viên bay lên phía trên bản đồ được nhìn từ phía sau, viên bay ngang được nhìn từ bên cạnh.
 
 ---
 
@@ -103,8 +100,10 @@ Mỗi lần nhà phiêu lưu đánh trúng kẻ thù — dù bằng cận chiế
 
 ### Điều kiện bỏ chạy của nhà phiêu lưu
 
-- HP < 30% (HP_CRITICAL)
+- Dưới 30% máu
 - Xác suất bỏ chạy bị ảnh hưởng bởi đặc điểm tính cách An toàn
+- Tên trộm đang đi cướp hoặc đang cướp một thành trì sẽ so sánh mọi quái vật trong tầm nhìn (và quanh thành trì) với sức mạnh của mình; nếu thấy không thắng được, nó bỏ vàng và bỏ chạy
+- Anh hùng đang giao chiến sẽ không tìm cách trộm: chừng nào trận đánh chưa xong, nó không bắt đầu vụ trộm nào và không lấy vàng. Vụ trộm đang làm dở được tạm gác, đánh xong nó mới cân nhắc lại xem có dám làm tiếp không
 
 ### Sử dụng thuốc
 

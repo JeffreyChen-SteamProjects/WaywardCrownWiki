@@ -2,7 +2,7 @@
 title: "Mappe e terreno"
 ---
 
-La mappa di gioco è renderizzata utilizzando una proiezione isometrica 2:1 e supporta diversi tipi di terreno.
+La mappa si vede dall'alto e di sbieco, a caselle a forma di rombo, e ha molti tipi di terreno.
 
 ---
 
@@ -12,28 +12,27 @@ La mappa di gioco è renderizzata utilizzando una proiezione isometrica 2:1 e su
 |-----------|--------|
 | Dimensione predefinita | 1000 × 1000 caselle |
 | Intervallo regolabile | 250 ~ 1000 caselle |
-| Dimensione casella | 256 pixel |
-| Proiezione | Isometrica 2:1 (diamante) |
 
 ---
 
 ## Tipi di terreno
 
-| Terreno | Percorribile | Costo di movimento | Altezza base | Generazione nemici |
+| Terreno | Percorribile | Costo di movimento | Rilievo | Generazione nemici |
 |---------|--------------|--------------------|--------------|--------------------|
-| **Prateria** | Sì | 1 | 0 | Ratto gigante, Bandito, Arpia |
-| **Foresta** | Sì | 2 | 0,5 | Slime, Zombie, Lupo crudele, Ragno gigante, Cultista oscuro |
-| **Montagna** | Sì | 3 | 5,0 | Goblin, Scheletro, Drago, Bruto orchesco, Arciere goblin, Troll |
-| **Acqua** | No | — | -1,0 | — |
-| **Città** | Sì | 1 | 0 | — |
-| **Strada** | Sì | 1 | 0 | — |
-| **Palude** | Sì | 3 | -0,3 | — |
-| **Deserto** | Sì | 2 | 0,2 | Spettro delle sabbie |
-| **Fango** | Sì | 2 | -0,1 | — |
-| **Neve** | Sì | 1 | 0,2 | Ratto gigante, Bandito, Arpia |
-| **Colline** | Sì | 1 | 1,6 | Ratto gigante, Bandito, Arpia |
-| **Calanchi** | Sì | 2 | 0,3 | Spettro delle sabbie |
-| **Prato fiorito** | Sì | 1 | 0 | Ratto gigante, Bandito, Arpia |
+| **Prateria** | Sì | 1 | In piano | Ratto gigante, Bandito, Arpia |
+| **Foresta** | Sì | 2 | Un po' rialzato | Slime, Zombie, Lupo crudele, Ragno gigante, Cultista oscuro |
+| **Montagna** | Sì | 3 | Alto | Goblin, Scheletro, Drago, Bruto orchesco, Arciere goblin, Troll |
+| **Acqua** | No | — | Basso | — |
+| **Città** | Sì | 1 | In piano | — |
+| **Strada** | Sì | 1 | In piano | — |
+| **Palude** | Sì | 3 | Un po' infossato | — |
+| **Deserto** | Sì | 2 | Un po' rialzato | Spettro delle sabbie |
+| **Fango** | Sì | 2 | Un po' infossato | — |
+| **Neve** | Sì | 1 | Un po' rialzato | Ratto gigante, Bandito, Arpia |
+| **Colline** | Sì | 1 | Rialzato | Ratto gigante, Bandito, Arpia |
+| **Calanchi** | Sì | 2 | Un po' rialzato | Spettro delle sabbie |
+| **Prato fiorito** | Sì | 1 | In piano | Ratto gigante, Bandito, Arpia |
+| **Steppa erbosa** | Sì | 1 | In piano | Ratto gigante, Bandito, Arpia |
 
 :::tip[Costo di movimento]
 Numeri più bassi significano movimento più rapido. Strada e Città hanno il costo di movimento più basso (1), mentre Montagna e Palude hanno il più alto (3). Sfruttare bene le strade può migliorare notevolmente l'efficienza degli spostamenti degli avventurieri.
@@ -45,11 +44,11 @@ Numeri più bassi significano movimento più rapido. Strada e Città hanno il co
 
 La mappa ha tre livelli di visibilità:
 
-| Stato | Luminosità | Descrizione |
+| Stato | Aspetto | Descrizione |
 |-------|------------|-------------|
-| **Inesplorato** | 0 (completamente scuro) | Mai visto da nessun avventuriero o edificio |
-| **Esplorato** | 115 (grigio scuro) | Visto in precedenza ma non attualmente nel campo visivo |
-| **Visibile** | 255 (completamente illuminato) | Attualmente nel campo visivo di un avventuriero o edificio |
+| **Inesplorato** | Completamente scuro | Mai visto da nessun avventuriero o edificio |
+| **Esplorato** | Attenuato | Visto in precedenza ma non attualmente nel campo visivo |
+| **Visibile** | Completamente illuminato | Attualmente nel campo visivo di un avventuriero o edificio |
 
 **Che cosa viene disegnato, e dove.** Ciò che è tuo viene sempre disegnato: edifici, eroi, abitanti, esattori, carovane e bandiere delle taglie, anche su terreno che nessuno vede. Una tana o delle rovine antiche vengono disegnate non appena se ne è vista una parte, e restano disegnate. Da quel momento anche gli eroi conoscono la tana e possono attaccarla di loro iniziativa. I mostri vengono disegnati solo finché un eroe li vede. I portali di uno squarcio dimensionale vengono disegnati come anelli di luce viola non appena il loro terreno è stato visto.
 
@@ -73,13 +72,13 @@ I Maghi e i Ranger vedono esattamente fin dove arriva il loro attacco (12 e 11 c
 
 ## Generazione della mappa
 
-Le mappe della modalità sandbox sono generate casualmente utilizzando l'algoritmo **Value Noise**:
+Le mappe della modalità sandbox vengono create a caso ogni volta:
 
-1. Generazione del rumore del terreno → determinazione dei tipi di terreno
-2. Generazione del rumore dell'altitudine → determinazione della variazione di elevazione
-3. Posizionamento del Castello → creazione di un'area Città in un punto casuale della metà centrale della mappa
-4. Distribuzione dei forzieri → max(10, 250 × W × H ÷ 1000²) forzieri sparsi per la natura selvaggia
-5. Generazione delle roccaforti nemiche → posizionate lontano dal Castello
+1. Viene disposto il terreno
+2. Il terreno riceve le sue altezze: le montagne salgono dai piedi verso il centro della catena, le colline si alzano verso le montagne che circondano e i pendii vengono ammorbiditi, così le alture sembrano pendii e non gradini. Un livello la cui mappa non ha altezze proprie (il tutorial, il regno della demo, le spedizioni) le ricava dal terreno allo stesso modo. Un edificio costruito su un pendio o su una montagna poggia su un terreno livellato all'altezza media della sua area.
+3. Il Castello e la sua area Città vengono posti in un punto casuale della metà centrale della mappa
+4. I forzieri vengono sparsi per la natura selvaggia: 250 su una mappa di 1000 × 1000 caselle, meno su una mappa più piccola in proporzione alla sua area, mai meno di 10
+5. Le roccaforti nemiche vengono poste lontano dal Castello
 
 ---
 
@@ -87,7 +86,7 @@ Le mappe della modalità sandbox sono generate casualmente utilizzando l'algorit
 
 | Proprietà | Valore |
 |-----------|--------|
-| Quantità iniziale | max(10, 250 × W × H ÷ 1000²) |
+| Quantità iniziale | 250 su una mappa 1000 × 1000, in proporzione su una più piccola, almeno 10 |
 | Intervallo d'oro | 20 ~ 55o |
 | Posizione | Aree percorribili al di fuori delle Città |
 

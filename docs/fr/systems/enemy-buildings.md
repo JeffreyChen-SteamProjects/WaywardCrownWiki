@@ -52,10 +52,10 @@ La Forteresse gobeline et le Château mort-vivant ne peuvent apparaître qu'une 
 |-------------|--------|
 | PV | 2 500 |
 | Gardes max. | 3 |
-| Renfort de gardes | Un toutes les 150 ticks (~30 secondes) jusqu'au maximum |
+| Renfort de gardes | Un toutes les 30 secondes jusqu'au maximum |
 | Vol d'or | 5g × (1 + luck ÷ 10) |
 | Dégâts d'attaque | 8 + ATK/4 |
-| Temps de recharge du vol | 45 ticks |
+| Temps de recharge du vol | 9 secondes |
 
 ---
 
@@ -90,7 +90,7 @@ Une carte ne récupère jamais plus de forteresses qu'elle n'en avait au départ
 
 1. Les aventuriers atteignent les environs de la forteresse
 2. Ils affrontent d'abord les **ennemis gardes** (jusqu'à 3)
-3. À proximité de la forteresse, ils peuvent **voler de l'or**
+3. À proximité de la forteresse, ils peuvent **voler de l'or**, mais pas en plein combat : le vol attend la fin du combat
 4. Une fois l'or épuisé, ils peuvent **attaquer les murs**
 5. Lorsque les PV des murs atteignent zéro, la forteresse est détruite
 

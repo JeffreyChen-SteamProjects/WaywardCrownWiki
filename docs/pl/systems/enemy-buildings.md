@@ -52,10 +52,10 @@ Forteca goblinów i Zamek nieumarłych mogą pojawić się najwyżej raz na cał
 |------------|---------|
 | PŻ | 2 500 |
 | Maks. strażników | 3 |
-| Uzupełnianie strażników | Jeden co 150 ticków (~30 sekund) aż do maksimum |
+| Uzupełnianie strażników | Jeden co 30 sekund aż do maksimum |
 | Kradzież złota | 5g × (1 + luck ÷ 10) |
 | Obrażenia ataku | 8 + ATK/4 |
-| Czas odnowienia kradzieży | 45 taktów |
+| Czas odnowienia kradzieży | 9 sekund |
 
 ---
 
@@ -90,7 +90,7 @@ Mapa nigdy nie odzyskuje więcej twierdz, niż miała na początku, a mapa, któ
 
 1. Poszukiwacze przygód docierają w pobliże twierdzy
 2. Najpierw walczą ze **strażnikami** (do 3)
-3. Przebywając w pobliżu twierdzy, mogą **kraść złoto**
+3. Przebywając w pobliżu twierdzy, mogą **kraść złoto**, ale nie w trakcie walki: kradzież czeka, aż walka się skończy
 4. Gdy złoto się wyczerpie, mogą **atakować mury**
 5. Gdy PŻ murów spadną do zera, twierdza zostaje zniszczona
 

@@ -8,44 +8,54 @@ Les ennemis apparaissent naturellement dans les zones sauvages à travers la car
 
 ## Types d'ennemis
 
-| Ennemi | HP | ATK | DEF | Vitesse | XP | Or | Portée d'attaque | Vision | Terrain d'apparition | Niveau de danger |
-|--------|-----|-----|-----|---------|-----|------|-----------------|--------|---------------------|-----------------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Forêt | 1 |
-| **Gobelin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montagne | 2 |
-| **Squelette** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montagne | 3 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Forêt | 4 |
-| **Dragon** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montagne | 5 |
-| **Loup sinistre** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Forêt | 2 |
-| **Brute orque** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montagne | 4 |
-| **Archer gobelin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montagne | 3 |
-| **Spectre des sables** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Désert | 3 |
-| **Cultiste sombre** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Forêt | 3 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montagne | 5 |
-| **Araignée géante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Forêt | 2 |
-| **Rat géant** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Prairie | 1 |
-| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Prairie | 2 |
-| **Harpie** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Prairie | 3 |
-| **Piquier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montagne | 3 |
-| **Porte-bouclier** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montagne | 4 |
-| **Sapeur** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Forêt | 4 |
-| **Bête de siège** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montagne | 5 |
-| **Chaman gobelin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Forêt | 2 |
-| **Saboteur bandit** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Forêt | 3 |
-| **Scorpion venimeux** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Désert | 3 |
-| **Gardien de grès** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Désert | 4 |
-| **Transporteur gobelin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 |
-| **Nécromancien ennemi** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montagne | 4 |
-| **Chasseur spectral** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montagne | 4 |
-| **Cracheur de venin** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Marécage | 4 |
-| **Lie-sorts** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Forêt | 4 |
-| **Chauve-souris vampire** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montagne | 3 |
-| **Gelée fissile** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Marécage | 3 |
+| Ennemi | HP | ATK | DEF | Vitesse | XP | Or | Portée d'attaque | Vision | Terrain d'apparition | Niveau de danger | Peur |
+|--------|-----|-----|-----|---------|-----|------|-----------------|--------|---------------------|-----------------|------|
+| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Forêt | 1 | 2 |
+| **Gobelin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montagne | 2 | 3 |
+| **Squelette** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montagne | 3 | 6 |
+| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Forêt | 4 | 7 |
+| **Dragon** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montagne | 5 | 18 |
+| **Loup sinistre** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Forêt | 2 | 5 |
+| **Brute orque** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montagne | 4 | 9 |
+| **Archer gobelin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montagne | 3 | 4 |
+| **Spectre des sables** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Désert | 3 | 9 |
+| **Cultiste sombre** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Forêt | 3 | 8 |
+| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montagne | 5 | 14 |
+| **Araignée géante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Forêt | 2 | 6 |
+| **Rat géant** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Prairie | 1 | 1 |
+| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Prairie | 2 | 3 |
+| **Harpie** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Prairie | 3 | 6 |
+| **Piquier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montagne | 3 | 5 |
+| **Porte-bouclier** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montagne | 4 | 5 |
+| **Sapeur** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Forêt | 4 | 4 |
+| **Bête de siège** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montagne | 5 | 13 |
+| **Chaman gobelin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Forêt | 2 | 4 |
+| **Saboteur bandit** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Forêt | 3 | 4 |
+| **Scorpion venimeux** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Désert | 3 | 6 |
+| **Gardien de grès** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Désert | 4 | 10 |
+| **Transporteur gobelin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Nécromancien ennemi** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montagne | 4 | 11 |
+| **Chasseur spectral** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montagne | 4 | 11 |
+| **Cracheur de venin** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Marécage | 4 | 7 |
+| **Lie-sorts** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Forêt | 4 | 9 |
+| **Chauve-souris vampire** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montagne | 3 | 5 |
+| **Gelée fissile** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Marécage | 3 | 6 |
+| **Rampeur des cavernes** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Mousse | 2 | 3 |
+| **Errant sporifère** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Mousse | 3 | 6 |
+| **Chaman mycélien** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Mousse | 3 | 5 |
+| **Golem de cristal** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Sol de cristal | 5 | 9 |
+| **Rôdeur des profondeurs** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Sol de cristal | 5 | 8 |
+| **Feu follet d'éclats** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Sol de cristal | 4 | 7 |
+| **Traqueur aveugle** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalte | 6 | 11 |
+| **Wyrmelin de magma** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalte | 7 | 13 |
+| **Horreur abyssale** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalte | 8 | 15 |
+| **Gardien des profondeurs** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalte | 9 | 20 |
 
 **L'ost** : quatre ennemis combattent en ligne et en troupe de siège. Le coup d'un Piquier retient un instant le héros qu'il touche. Un Porte-bouclier lève de temps à autre un bouclier sur lui-même et les monstres à ses côtés. Un Sapeur pose une charge marquée au sol avant d'exploser (elle n'explose jamais s'il tombe avant) et frappe les bâtiments trois fois plus fort. Une Bête de siège est lente, difficile à abattre et frappe les bâtiments quatre fois plus fort.
 
 Dragon, Archer gobelin, Cultiste sombre, Cracheur de venin, Lie-sorts — tirent leurs propres projectiles ; les autres espèces ordinaires frappent à 3 cases au plus.
 
-Un ennemi joue son tour une fois tous les 4 ticks. Sa vitesse lui donne un pas tous les 3 ÷ vitesse tours, arrondi à l'inférieur (au moins 1), et chaque ennemi marche ensuite trois dixièmes plus vite : cette attente est divisée par 1,3, la fraction est reportée sur les pas suivants, et elle ne descend jamais sous un tour. Il y a donc un pas à chaque tour à partir d'une vitesse de 1,6, environ deux pas en 3 tours entre 1,1 et 1,4, environ trois en 7 entre 0,8 et 1,0, environ un tous les 3 tours pour le Troll et un tous les 4 ou 5 entre 0,5 et 0,6.
+Un ennemi joue un tour toutes les 0,8 secondes. Sa vitesse lui donne un pas tous les 3 ÷ vitesse tours, arrondi à l'inférieur (au moins 1), et chaque ennemi marche ensuite trois dixièmes plus vite : cette attente est divisée par 1,3, la fraction est reportée sur les pas suivants, et elle ne descend jamais sous un tour. Il y a donc un pas à chaque tour à partir d'une vitesse de 1,6, environ deux pas en 3 tours entre 1,1 et 1,4, environ trois en 7 entre 0,8 et 1,0, environ un tous les 3 tours pour le Troll et un tous les 4 ou 5 entre 0,5 et 0,6.
 
 ### Rangs
 
@@ -65,7 +75,7 @@ Un ennemi joue son tour une fois tous les 4 ticks. Sa vitesse lui donne un pas t
 
 - Les ennemis errent près de leur point d'apparition
 - Ils ont une portée de vision et poursuivent activement les aventuriers qu'ils détectent
-- À chaque tick, un quart des ennemis (par groupes en rotation) exécutent leur logique d'errance, si bien que chacun se met à jour au plus tous les 4 ticks
+- Chaque ennemi redécide où errer environ toutes les 0,8 secondes
 
 ### Priorité de cible
 
@@ -88,7 +98,7 @@ Lorsqu'un événement d'invasion se déclenche, les ennemis se dirigent droit ve
 | Paramètre | Valeur |
 |-----------|--------|
 | Intervalle d'apparition | 35 secondes de temps de jeu, 1 seconde de moins par aventurier ou Marché, 5 secondes au minimum (divisé par deux dans les niveaux de campagne Défendre) |
-| Nombre maximum | `(adventurers + Markets) × 2` (ajustable dans les paramètres de difficulté), réduit à mesure que les forteresses ennemies sont rasées, jusqu'à 25 % au minimum |
+| Nombre maximum | Le double du nombre d'aventuriers et de Marchés (ajustable dans les paramètres de difficulté), réduit à mesure que les forteresses ennemies sont rasées, jusqu'à 25 % au minimum |
 | Minimum de base | Au moins 6 ennemis |
 
 Les ennemis apparaissent en fonction du **type de terrain** :
@@ -98,6 +108,9 @@ Les ennemis apparaissent en fonction du **type de terrain** :
 - **Prairie** — Rat géant, Bandit, Harpie
 - **Désert** — Spectre des sables, Scorpion venimeux, Gardien de grès
 - **Marécage** — Cracheur de venin, Gelée fissile
+- **Basalte** — Traqueur aveugle, Wyrmelin de magma, Horreur abyssale, Gardien des profondeurs
+- **Sol de cristal** — Golem de cristal, Rôdeur des profondeurs, Feu follet d'éclats
+- **Mousse** — Rampeur des cavernes, Errant sporifère, Chaman mycélien
 
 :::note[Dragons]
 Les Dragons et les Trolls sont les ennemis les plus dangereux (niveau de danger 5). Avec une portée d'attaque de 16, 550 HP et des jets de flammes pour projectiles, les Dragons sont mieux gérés avec des aventuriers à distance et des tours à flèches ; le Troll a plus de HP et d'attaque, mais doit s'approcher.
@@ -128,7 +141,7 @@ Les Dragons et les Trolls sont les ennemis les plus dangereux (niveau de danger 
 
 **Renforts tactiques des raids**: Forteresse gobeline → Chaman gobelin; Camp de bandits → Saboteur bandit; Tombeau des sables → Scorpion venimeux, Gardien de grès; Château mort-vivant → Nécromancien ennemi, Chasseur spectral.
 
-Les raids de campagne respectent sa liste d’ennemis ; les royaumes libres utilisent toutes les troupes du repaire.
+Les raids de campagne respectent sa liste d’ennemis ; le mode bac à sable utilise toutes les troupes du repaire.
 
 **Cracheur de venin** — Prévient 3s avant d’empoisonner un rayon de 2 cases depuis 8 cases au plus : 4 PV/s pour 5s, toutes les 18s. Tuez le fragile cracheur avant l’impact, quittez l’avertissement ou préparez antidotes et purification.
 

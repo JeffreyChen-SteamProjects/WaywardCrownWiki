@@ -52,10 +52,10 @@ Pháo đài Goblin và Lâu đài Bất tử chỉ có thể xuất hiện tối
 |--------|---------|
 | HP | 2.500 |
 | Lính canh tối đa | 3 |
-| Bổ sung lính canh | Một lính mỗi 150 tick (~30 giây) cho đến tối đa |
+| Bổ sung lính canh | Một lính mỗi 30 giây cho đến tối đa |
 | Cướp vàng | 5g × (1 + luck ÷ 10) |
 | Sát thương tấn công | 8 + ATK/4 |
-| Thời gian hồi cướp | 45 tick |
+| Thời gian hồi cướp | 9 giây |
 
 ---
 
@@ -90,7 +90,7 @@ Một bản đồ không bao giờ nhận lại nhiều căn cứ hơn số nó 
 
 1. Nhà phiêu lưu đến gần căn cứ
 2. Họ đầu tiên giao chiến với **lính canh** (tối đa 3)
-3. Khi ở gần căn cứ, họ có thể **cướp vàng**
+3. Khi ở gần căn cứ, họ có thể **cướp vàng**, nhưng không phải lúc đang đánh nhau: vụ cướp đợi đến khi trận đánh kết thúc
 4. Khi vàng cạn kiệt, họ có thể **tấn công tường thành**
 5. Khi HP tường thành về không, căn cứ bị phá hủy
 

@@ -48,7 +48,9 @@ Mọi lớp anh hùng trong trò chơi, viết từ dữ liệu của nó: sáu 
 | **Trưởng đoàn buôn** | Thương mại | Kho hàng | 55–115 | NHẸ | 3 | Bắn chính xác, Né tránh, Bắn loạt, Mắt đại bàng, Dấu Thương lộ |
 | **Thẩm phán Hắc thệ** | Bạo chúa | Tòa Hắc thệ | 65–130 | TRÍ | 3 | Tia lửa, Khiên mana, Khiêu khích, Đại pháp sư, Ấn Kinh hãi, Thiết thệ Hộ vệ |
 | **Người cưỡng chế** | Bạo chúa | Sở Trưng thu | 90–170 | SỨC | 3 | Đánh mạnh, Tường khiên, Cuồng chiến, Lãnh chúa, Phán quyết Xiềng xích |
-| **Nhà giả kim** | — | Hội giả kim | 45–85 | TRÍ | 8 | Kim phóng chính xác, Tạp dề chiến trường, Pha chế chính xác, Bậc thầy chưng cất, Giả kim chiến trường |
+| **Nhà giả kim** | — | Hội giả kim | 45–85 | TRÍ | 8 | Phi tiêu chuẩn xác, Tạp dề thực chiến, Pha chế chuẩn xác, Bậc thầy chưng cất, Giả kim thực chiến |
+| **Người lùn** | — | Sảnh người lùn | 90–150 | SỨC | 3 | Sinh từ đá, Râu sắt, Nhịp búa, Trái tim núi, Phá địa, Da đá |
+| **Tu sĩ rừng** | — | Lùm cây thiêng | 55–95 | TRÍ | 8 | Thân vỏ cây, Sức sống hoang dã, Bão lá, Trái tim rừng, Rễ quấn, Hồi xuân, Gai bùng nổ |
 <!-- hero-classes:end -->
 
 ---
@@ -191,26 +193,14 @@ Mọi lớp anh hùng trong trò chơi, viết từ dữ liệu của nó: sáu 
 
 ## Hệ thống trạng thái
 
-Nhà phiêu lưu chuyển đổi giữa các trạng thái sau:
-
-```
-IDLE
-  ├─→ MOVING_TO_BOUNTY
-  ├─→ EXPLORING
-  ├─→ PATROLLING
-  ├─→ REPAIRING — Builder only
-  └─→ FIGHTING
-        └─→ RETURNING
-              └─→ LODGING
-                    └─→ IDLE
-```
+Phần chi tiết của anh hùng cho biết nó đang làm gì. Từ **Rảnh rỗi**, nó lên đường **Đi đến truy nã**, **Đang khám phá**, **Đang tuần tra** hoặc **Đang sửa chữa** (chỉ Thợ xây), hoặc bắt đầu **Đang chiến đấu**; sau trận đánh nó **Đang trở về** nhà, rồi **Đang nghỉ** để hồi sức, và sau đó lại **Rảnh rỗi**.
 
 ---
 
 ## Hệ thống trọ
 
 - Khi máu thấp, nhà thám hiểm đi nghỉ và hồi phục ở nơi gần nhất còn chỗ: hội của chính mình (hội đã chiêu mộ họ, hoặc hội họ chuyển đến), quán trọ hoặc trại hoang. Lâu đài chỉ cho anh hùng không có hội ngủ lại; ai có hội đã đầy thì chờ giường ở đó. Giữa những nơi gần ngang nhau, hội của mình được chọn trước (tính như gần hơn 8 ô); kẻ chạy thoát thân thì đến nơi gần nhất
-- Nhà phiêu lưu đang nghỉ vào trạng thái **LODGING**: biến mất khỏi bản đồ và trở nên bất tử
+- Nhà phiêu lưu đang nghỉ vào trạng thái **Đang nghỉ**: biến mất khỏi bản đồ và trở nên bất tử
 - Mỗi công trình có thể chứa tối đa **3** người trọ
 - Nếu công trình bị phá hủy, tất cả người trọ bên trong lập tức được thả ra
 - Nhà phiêu lưu tự động rời trọ khi HP hồi đầy
@@ -223,7 +213,7 @@ IDLE
 |-----|-------|
 | Cấp tối đa | 20 |
 | XP cơ bản | 40 XP (để đạt Lv. 2) |
-| Công thức XP | `40 × 1.6^(level-1)` |
+| XP để lên cấp tiếp theo | 40, nhân 1,6 cho mỗi cấp sau cấp đầu tiên (40 ở cấp 1, 64 ở cấp 2, khoảng 102 ở cấp 3) |
 | XP tiêu diệt | Khác nhau theo loại kẻ thù (10 – 160 XP) |
 | XP nhỏ giọt | Mỗi đòn đánh nhận 1/5 XP tiêu diệt |
 | Chia phần hạ gục | Vàng và XP của một lần hạ gục được chia mà không thêm gì: anh hùng ra đòn cuối giữ 60% khi có người cùng chia, phần còn lại chia đều cho tối đa 3 anh hùng đang chiến đấu trong vòng 6 ô hoặc, trong vòng 10 ô, đã chăm sóc một anh hùng khác trong 30 giây vừa qua |
@@ -241,21 +231,19 @@ Mỗi nhà phiêu lưu có bốn giá trị tính cách (0.0 – 1.0) ảnh hư�
 
 | Đặc điểm | Hiệu ứng |
 |-----------|----------|
-| **Tham lam (gold)** | Giá trị cao nghĩa là nhà phiêu lưu quan tâm nhiều hơn đến phần thưởng |
-| **An toàn (safety)** | Giá trị cao nghĩa là nhà phiêu lưu tránh nguy hiểm |
-| **Vinh quang (glory)** | Giá trị cao nghĩa là nhà phiêu lưu thích nhiệm vụ chiến đấu |
-| **Ham khám phá (curiosity)** | Giá trị cao nghĩa là nhà phiêu lưu thích khám phá |
+| **Tham lam** | Giá trị cao nghĩa là nhà phiêu lưu quan tâm nhiều hơn đến phần thưởng |
+| **An toàn** | Giá trị cao nghĩa là nhà phiêu lưu tránh nguy hiểm |
+| **Vinh quang** | Giá trị cao nghĩa là nhà phiêu lưu thích nhiệm vụ chiến đấu |
+| **Ham khám phá** | Giá trị cao nghĩa là nhà phiêu lưu thích khám phá |
 
 Phần chi tiết của anh hùng ghi mỗi giá trị bằng một từ: dưới 0,35 là **thấp**, dưới 0,7 là **vừa**, từ 0,7 trở lên là **cao**.
 
-**Công thức sức hút lệnh truy nã**:
+**Cách anh hùng cân nhắc một lệnh truy nã**:
 
-```
-level_scale = max(1, level × 0.6)
-attraction  = reward / 100 / level_scale × greed + fame × glory - danger × safety
-            + 0.3 × curiosity (Explore only) + renown bonus
-            - distance × 0.02 / level_scale - danger × 2 (when HP < 40%)
-```
+- Phần thưởng được tính theo lòng tham của anh hùng, một phần trăm cho mỗi vàng, và càng ít giá trị khi cấp của anh hùng càng cao (từ cấp 2, anh hùng chia nó cho cấp × 0,6)
+- Danh tiếng của lệnh truy nã được tính theo khát khao vinh quang của anh hùng, còn mức nguy hiểm thì trừ đi theo sự thận trọng của nó
+- Lệnh Khám phá được cộng thêm một chút từ anh hùng ham khám phá (0,3 × ham khám phá), và danh vọng cũng cộng thêm một chút
+- Khoảng cách trừ đi, cũng ít hơn với cấp cao hơn, và anh hùng còn dưới 40% máu tính mức nguy hiểm thêm hai lần nữa
 
 - Dấu **Cảnh báo** không bao giờ được nhận
 - Phần thưởng dưới **cấp × 20** vàng bị từ chối ngay
@@ -270,7 +258,7 @@ attraction  = reward / 100 / level_scale × greed + fame × glory - danger × sa
 Một anh hùng không có việc gì làm sẽ cân nhắc mọi lựa chọn và chọn điều tốt nhất: một lệnh truy nã, một việc trong thị trấn, hoặc đi khám phá.
 
 - **Việc vặt**: mua trang bị tốt hơn ở lò rèn, bổ sung thuốc ở chợ, học ở thư viện, nghỉ một buổi tối ở quán trọ (15 vàng; đài phun nước hoặc vườn thì miễn phí), hoặc về nhà khi bị thương hay mệt. Mỗi việc cần có công trình, vàng và nhu cầu thật sự, và anh hùng sẽ đi bộ đến công trình đó để làm. Khi còn thấy quái vật hoặc một hang ổ đã biết còn đứng, anh hùng khỏe mạnh không nghỉ buổi tối: họ đi đánh mục tiêu gần nhất mà họ dám (hang ổ ở mọi cấp, kể cả cấp 1, khi ham danh vọng hơn thận trọng), hoặc đi thám hiểm. Nơi vừa thấy quái vật vẫn được săn thêm ba phút, cho đến khi vương miện thấy chỗ đó trống; anh hùng không tiến đánh một hang ổ đã biết thì săn quanh nó, ngoài tầm đánh của mình tới tường hang.
-- **Cam kết**: anh hùng đi hết chuyến đã bắt đầu. Chỉ chuyến khám phá mới bị bỏ dở, sau 150 tick, khi có lựa chọn rõ ràng tốt hơn. Nguy hiểm vẫn được ưu tiên: anh hùng bị thương nặng sẽ tới nơi nghỉ gần nhất.
+- **Cam kết**: anh hùng đi hết chuyến đã bắt đầu. Chỉ chuyến khám phá mới bị bỏ dở, sau 30 giây, khi có lựa chọn rõ ràng tốt hơn. Nguy hiểm vẫn được ưu tiên: anh hùng bị thương nặng sẽ tới nơi nghỉ gần nhất.
 - **Cứ điểm**: ở mọi cấp, kể cả cấp 1, những anh hùng gan dạ tự tiến đánh các cứ điểm địch đã biết khi dám một mình đối đầu; anh hùng nào cũng có thể lẻn vào lấy cắp, kẻ trộm hăng nhất.
 - **Hỗ trợ**: một anh hùng thuộc lớp chăm sóc người khác (chữa trị, che chắn, cổ vũ hoặc đỡ đòn thay) và không có việc riêng sẽ đi cùng một nhóm: anh hùng gần nhất trong vòng 30 ô đang trên đường tới việc treo thưởng hay một cuộc hành quân, hoặc đang chiến đấu, mà nó dám cùng nhóm đó đảm nhận. Nó đi theo khi nhóm di chuyển và rời đi khi nhóm chết, dừng lại hoặc về nhà, khi chính nó bị thương, hoặc sau 2 phút.
 - **Ký ức**: một anh hùng giữ lại vài điều đã xảy ra với mình, mỗi điều trong vài phút. Người có bang hội bị tấn công coi treo thưởng phòng thủ đáng giá hơn 30%; người được anh hùng khác giúp khi bị thương nặng, hoặc được trả thưởng bên cạnh người khác, coi trọng hơn treo thưởng mà anh hùng đó đang nhận; người phải quay về vì bị thương nặng, hoặc thấy một anh hùng như thế ngã xuống, muốn cơ hội tốt hơn trong vòng 12 ô quanh nơi đó. Bảng anh hùng liệt kê những gì nó nhớ.
@@ -278,7 +266,7 @@ Một anh hùng không có việc gì làm sẽ cân nhắc mọi lựa chọn v
 - **Những gì anh hùng thể hiện**: anh hùng giật mình khi bị đánh trúng, giơ tay khi kỹ năng kích hoạt, reo mừng khi lên cấp và khuỵu xuống nơi mình ngã trước khi bụi phủ lấy. Khi bật “Giảm chuyển động” (Cài đặt), anh hùng không làm những điều này.
 - **Thiên hướng theo lớp**: mỗi lớp có thói quen riêng. Chiến binh đánh đến khi bị thương nặng và thích tấn công cứ điểm; pháp sư ở gần thị trấn, rút lui sớm và thích học tập; xạ thủ đi xa và ưa lệnh truy nã khám phá; kẻ trộm chọn lệnh truy nã trả cao nhất và trộm ở cứ điểm; vệ binh và thợ xây ở lại thị trấn. Sự thận trọng và tò mò của từng anh hùng làm thay đổi đôi chút, và bảng thông tin anh hùng liệt kê thiên hướng của họ. Tầm hoạt động của mỗi anh hùng cũng khác nhau: càng gan dạ và tò mò thì càng đi xa lâu đài, nên hai anh hùng cùng lớp không ở mãi cùng một vùng. Anh hùng trước hết tìm đến vùng đất chưa biết trong tầm của mình; khi không còn nữa, anh ta đi xa hơn một chút và băng sang phía bên kia tầm của mình thay vì quanh quẩn quanh thị trấn.
 - **Đánh trả**: khi quái vật tấn công một anh hùng trong khoảng hai giây vừa qua (cắn, đánh, bắn tên hay dùng kỹ năng; cả đòn bị né cũng tính), anh hùng đánh trả: lao vào đúng con quái vật đó trước mọi việc khác (chuyến đi, một vụ trộm, việc vặt), dù nó đứng ở đâu; nếu nó bắn từ ngoài tầm nhìn của anh hùng, anh hùng sẽ đi bộ tới chỗ nó và đánh khi đã trong tầm. Lớp nào cũng vậy, kể cả Thợ xây, vốn bình thường không bao giờ chiến đấu và chỉ đánh con quái vật đã tấn công mình. Việc đánh trả kéo dài chừng nào con quái vật đó còn sống và còn tìm thấy được: nằm trong tầm nhìn của anh hùng, hoặc vẫn hiện trên bản đồ vì đã tấn công anh hùng. Nó kết thúc khi quái vật ngã xuống hoặc khuất tầm mắt, hoặc khi anh hùng nhụt chí và quyết định bỏ chạy; lúc đó anh hùng bỏ cuộc truy đuổi và quyết định lại từ đầu. Anh hùng đang trên đường về nhà hay đi nghỉ thì không đánh trả. Con quái vật đã tấn công anh hùng hiện trên bản đồ trong 10 giây dù nó ở đâu, để thấy ngay kẻ tấn công.
-- **Bỏ chạy khỏi trận đánh**: khi HP xuống dưới một nửa, anh hùng đang chiến đấu cân nhắc bỏ chạy ở mức 50%, 40%, 30%, 20% và 10% HP, mỗi mức một lần, và HP càng thấp thì càng dễ bỏ chạy. Mức sẵn sàng bỏ chạy tùy vào sự thận trọng của lớp và mong muốn an toàn của chính anh hùng; các lớp chiến đấu đến chết (Kỵ sĩ Mộ phần, Chiến binh Thệ nguyện, Người cưỡng chế, Kỵ sĩ Khiên) chỉ sẵn sàng bỏ chạy bằng một phần mười lớp thận trọng nhất. Khả năng anh hùng đã bỏ chạy khi trận đánh dồn họ xuống 10% HP: Pháp sư khoảng 92%, Xạ thủ 68%, Chiến binh 55%, Chiến binh Thệ nguyện 19%. Anh hùng bị chính con quái vật mình đánh phản đòn cũng quyết định như vậy. Khi xung quanh không còn quái vật nào, anh hùng có HP dưới điểm rút lui của lớp sẽ đi chữa trị.
+- **Bỏ chạy khỏi trận đánh**: khi HP xuống dưới một nửa, anh hùng đang chiến đấu cân nhắc bỏ chạy ở mức 50%, 40%, 30%, 20% và 10% HP, mỗi mức một lần, và HP càng thấp thì càng dễ bỏ chạy. Mỗi lần như vậy, anh hùng đặt nỗi sợ lên bàn cân với lòng can đảm. Nỗi sợ gồm nỗi sợ của con quái vật hung tợn nhất quanh đó (mỗi loại quái vật có nỗi sợ riêng: chuột khổng lồ 1, goblin 3, bộ xương 6, troll 14, rồng 18, quái vật tinh nhuệ còn cao hơn), độ sâu của vết thương và mức sẵn sàng bỏ chạy của lớp (điểm rút lui của lớp, từ 15% đến 50% HP, xê dịch một chút theo mong muốn an toàn của chính anh hùng; các lớp chiến đấu đến chết, Kỵ sĩ Mộ phần, Chiến binh Thệ nguyện, Người cưỡng chế và Kỵ sĩ Khiên, không cộng thêm gì). Lòng can đảm gồm cấp của anh hùng, phần cộng thêm từ một đặc tính gan dạ (Dũng cảm và Cuồng tín 4, Kiên định và Kẻ được chọn 3, Cường tráng 2) và sự vững vàng mà đồ trang bị mang lại. Nỗi sợ càng vượt xa lòng can đảm thì càng dễ bỏ chạy. Khi trận đánh dồn một anh hùng cấp 1 đối đầu quái vật có nỗi sợ 5 xuống 10% HP, khả năng anh hùng đã bỏ chạy là khoảng 83% với Pháp sư, 64% với Xạ thủ, 55% với Chiến binh và 32% với Chiến binh Thệ nguyện; ở cấp 20 con số là 62%, 27%, 12% và gần như không bao giờ, còn khi đối đầu troll ở cấp 1 là 89%, 76%, 69% và 51%. Anh hùng bị chính con quái vật mình đánh phản đòn cũng quyết định như vậy. Khi xung quanh không còn quái vật nào, anh hùng có HP dưới điểm rút lui của lớp sẽ đi chữa trị.
 - **Đọc hiểu anh hùng**: bảng thông tin anh hùng cho biết họ đang làm gì và vì sao, đang đi đâu, cần gì, và thái độ với từng lệnh truy nã đang mở: đang trên đường, đang bận, hoặc lý do từ chối cùng mức thưởng sẽ khiến họ đổi ý. Bảng thông tin lệnh truy nã nhóm các anh hùng theo những lý do đó, người dễ thuyết phục nhất xếp trước. Cuối bảng là lịch sử của anh hùng, tám việc gần nhất kèm giờ trong trò chơi: trang bị đã mua và những gì đã học, các lệnh truy nã đã nhận và điều khiến nó quyết định (tiền công, đã có người khác nhận, hoặc những gì nó nhớ), được trả bao nhiêu và cùng với ai, ai đã tới giúp khi nó bị thương nặng, và khi nào nó quay về nhà.
 
 ## Nhà thám hiểm và các phe
@@ -306,13 +294,11 @@ Chi tiết anh hùng hiển thị tối đa ba đồng đội, nguồn gốc qua
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Phối hợp chiến đấu
 
-Mỗi thử thách độc lập bắt đầu với tám anh hùng cấp 8. Tổng vốn 7000 vàng gồm công trình, nâng cấp cần thiết, nghiên cứu, mỗi người một bình thuốc, thuốc độc hoặc tiếp tế công thành có hạn và mỗi anh hùng 200 vàng. Phần dư nằm trong kho. Anh hùng tự chọn di chuyển và kỹ năng; dẫn dắt bằng công trình và tiền thưởng. Mọi kẻ địch đều từ cấp kỳ cựu trở lên và hành quân về lâu đài từ xa mà không ai thấy; mỗi thử thách kéo dài tối đa 20 phút.
-
-Cả hai cách đã thắng với hạt giống 17 và 73. Thời gian chỉ mô tả cuộc chạm trán đầu, không phải cả chiến dịch. Lính còn sống vẫn ở lại khi trại bị phá.
+Mỗi thử thách độc lập bắt đầu với 8 anh hùng cấp 8 và 7000 vàng tổng vốn bao gồm công trình, nâng cấp cần thiết, nghiên cứu, một bình thuốc mỗi người, thuốc độc hoặc tiếp tế công thành hữu hạn, và 200 vàng mỗi anh hùng (phần dư nằm trong ngân khố). Anh hùng tự di chuyển và dùng kỹ năng; hãy dẫn dắt họ bằng công trình và lệnh treo thưởng. Mọi kẻ địch đều từ cấp kỳ cựu trở lên, tiến quân từ xa ngoài tầm nhìn; mỗi thử thách kéo dài tối đa 20 phút.
 
 #### Duy trì bằng khiên
 
-Khiên và chữa trị vẫn cần người gây sát thương chống giáp.
+Khiên và chữa trị vẫn cần người gây sát thương để phá giáp nặng.
 
 | # | Anh hùng | Công trình | Nghiên cứu | Vốn | Thời gian (giây) | Sống | Sát thương/giây | Chữa trị / khiên hấp thụ |
 |---|---|---|---|---|---|---|---|---|
@@ -321,7 +307,7 @@ Khiên và chữa trị vẫn cần người gây sát thương chống giáp.
 
 #### Khống chế bằng độc
 
-Độc cần thuốc trả tiền và yếu trước thanh tẩy hay mục tiêu phân tán.
+Độc tốn lọ phải mua bằng tiền và giảm hiệu quả trước thanh tẩy hoặc địch đứng tản mát.
 
 | # | Anh hùng | Công trình | Nghiên cứu | Vốn | Thời gian (giây) | Sống | Sát thương/giây | Chữa trị / khiên hấp thụ |
 |---|---|---|---|---|---|---|---|---|
@@ -330,7 +316,7 @@ Khiên và chữa trị vẫn cần người gây sát thương chống giáp.
 
 #### Tháp tầm xa
 
-Tháp chỉ che vùng cố định; thợ săn và công binh đe dọa hậu tuyến hở.
+Tháp canh chỉ giữ được vùng cố định; thợ săn và công binh phá nổ sẽ trừng phạt hậu tuyến sơ hở.
 
 | # | Anh hùng | Công trình | Nghiên cứu | Vốn | Thời gian (giây) | Sống | Sát thương/giây | Chữa trị / khiên hấp thụ |
 |---|---|---|---|---|---|---|---|---|
@@ -339,7 +325,7 @@ Tháp chỉ che vùng cố định; thợ săn và công binh đe dọa hậu tu
 
 #### Viễn chinh cùng thú
 
-Thú cần hộ vệ còn sống; tiền tuyến bền bỉ trì hoãn sức bùng nổ.
+Thú đồng hành phụ thuộc vào Người giữ thú còn sống; tiền tuyến vững chắc sẽ làm cùn sức bùng nổ của chúng.
 
 | # | Anh hùng | Công trình | Nghiên cứu | Vốn | Thời gian (giây) | Sống | Sát thương/giây | Chữa trị / khiên hấp thụ |
 |---|---|---|---|---|---|---|---|---|
@@ -348,7 +334,7 @@ Thú cần hộ vệ còn sống; tiền tuyến bền bỉ trì hoãn sức bù
 
 #### Xung kích cận chiến
 
-Xung kích cận chiến yếu trước vùng độc và hỏa lực chéo.
+Đợt xung kích cận chiến tốc độ cao dễ vỡ trước vùng độc và hỏa lực chéo.
 
 | # | Anh hùng | Công trình | Nghiên cứu | Vốn | Thời gian (giây) | Sống | Sát thương/giây | Chữa trị / khiên hấp thụ |
 |---|---|---|---|---|---|---|---|---|
@@ -357,7 +343,7 @@ Xung kích cận chiến yếu trước vùng độc và hỏa lực chéo.
 
 #### Phá vây công thành
 
-Tiếp tế công thành có hạn. Giữ đường tiếp tế và phá trại trước khi lính thay thế đến.
+Tiếp tế công thành có hạn; hãy bảo vệ tuyến tiếp tế và san phẳng hang ổ trước khi viện binh kéo tới.
 
 | # | Anh hùng | Công trình | Nghiên cứu | Vốn | Thời gian (giây) | Sống | Sát thương/giây | Chữa trị / khiên hấp thụ |
 |---|---|---|---|---|---|---|---|---|

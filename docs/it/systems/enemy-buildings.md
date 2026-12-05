@@ -52,10 +52,10 @@ La Fortezza goblin e il Castello dei non-morti possono apparire al massimo una v
 |------------|--------|
 | PV | 2.500 |
 | Guardie massime | 3 |
-| Rinforzo guardie | Una ogni 150 tick (~30 secondi) fino al massimo |
+| Rinforzo guardie | Una ogni 30 secondi fino al massimo |
 | Furto d'oro | 5g × (1 + luck ÷ 10) |
 | Danno d'attacco | 8 + ATK/4 |
-| Cooldown del furto | 45 tick |
+| Cooldown del furto | 9 secondi |
 
 ---
 
@@ -90,7 +90,7 @@ Una mappa non riottiene mai più roccaforti di quante ne avesse all'inizio, e un
 
 1. Gli avventurieri raggiungono le vicinanze della roccaforte
 2. Prima affrontano le **guardie nemiche** (fino a 3)
-3. Mentre si trovano vicino alla roccaforte, possono **rubare oro**
+3. Mentre si trovano vicino alla roccaforte, possono **rubare oro**, ma non nel mezzo di un combattimento: il furto aspetta che lo scontro finisca
 4. Una volta esaurito l'oro, possono **attaccare le mura**
 5. Quando i PV delle mura raggiungono zero, la roccaforte viene distrutta
 

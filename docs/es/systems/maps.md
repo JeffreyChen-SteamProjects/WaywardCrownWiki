@@ -2,7 +2,7 @@
 title: "Mapas y Terreno"
 ---
 
-El mapa del juego se renderiza usando una proyección isométrica 2:1 y soporta múltiples tipos de terreno.
+El mapa se ve desde arriba y en ángulo, en casillas con forma de rombo, y tiene muchos tipos de terreno.
 
 ---
 
@@ -12,28 +12,27 @@ El mapa del juego se renderiza usando una proyección isométrica 2:1 y soporta 
 |-----------|-------|
 | Tamaño predeterminado | 1000 x 1000 casillas |
 | Rango ajustable | 250 ~ 1000 casillas |
-| Tamaño de casilla | 256 píxeles |
-| Proyección | Isométrica 2:1 (diamante) |
 
 ---
 
 ## Tipos de Terreno
 
-| Terreno | Transitable | Coste de Movimiento | Altura Base | Generación de Enemigos |
+| Terreno | Transitable | Coste de Movimiento | Relieve | Generación de Enemigos |
 |---------|-------------|---------------------|-------------|------------------------|
-| **Pradera** | Sí | 1 | 0 | Rata gigante, Bandido, Arpía |
-| **Bosque** | Sí | 2 | 0,5 | Limo, Zombi, Lobo huargo, Araña gigante, Cultista oscuro |
-| **Montaña** | Sí | 3 | 5,0 | Goblin, Esqueleto, Dragón, Bruto orco, Arquero goblin, Trol |
-| **Agua** | No | -- | -1,0 | -- |
-| **Pueblo** | Sí | 1 | 0 | -- |
-| **Camino** | Sí | 1 | 0 | -- |
-| **Pantano** | Sí | 3 | -0,3 | -- |
-| **Desierto** | Sí | 2 | 0,2 | Espectro de arena |
-| **Barro** | Sí | 2 | -0,1 | -- |
-| **Nieve** | Sí | 1 | 0,2 | Rata gigante, Bandido, Arpía |
-| **Colinas** | Sí | 1 | 1,6 | Rata gigante, Bandido, Arpía |
-| **Tierras baldías** | Sí | 2 | 0,3 | Espectro de arena |
-| **Prado florido** | Sí | 1 | 0 | Rata gigante, Bandido, Arpía |
+| **Pradera** | Sí | 1 | A nivel | Rata gigante, Bandido, Arpía |
+| **Bosque** | Sí | 2 | Algo elevado | Limo, Zombi, Lobo huargo, Araña gigante, Cultista oscuro |
+| **Montaña** | Sí | 3 | Alto | Goblin, Esqueleto, Dragón, Bruto orco, Arquero goblin, Trol |
+| **Agua** | No | -- | Bajo | -- |
+| **Pueblo** | Sí | 1 | A nivel | -- |
+| **Camino** | Sí | 1 | A nivel | -- |
+| **Pantano** | Sí | 3 | Algo hundido | -- |
+| **Desierto** | Sí | 2 | Algo elevado | Espectro de arena |
+| **Barro** | Sí | 2 | Algo hundido | -- |
+| **Nieve** | Sí | 1 | Algo elevado | Rata gigante, Bandido, Arpía |
+| **Colinas** | Sí | 1 | Elevado | Rata gigante, Bandido, Arpía |
+| **Tierras baldías** | Sí | 2 | Algo elevado | Espectro de arena |
+| **Prado florido** | Sí | 1 | A nivel | Rata gigante, Bandido, Arpía |
+| **Pastizal** | Sí | 1 | A nivel | Rata gigante, Bandido, Arpía |
 
 :::tip[Coste de Movimiento]
 Los números más bajos significan movimiento más rápido. Camino y Pueblo tienen el menor coste de movimiento (1), mientras que Montaña y Pantano tienen el mayor (3). Hacer buen uso de los caminos puede mejorar enormemente la eficiencia de desplazamiento de los aventureros.
@@ -45,11 +44,11 @@ Los números más bajos significan movimiento más rápido. Camino y Pueblo tien
 
 El mapa tiene tres capas de visibilidad:
 
-| Estado | Brillo | Descripción |
+| Estado | Aspecto | Descripción |
 |--------|--------|-------------|
-| **Inexplorado** | 0 (totalmente oscuro) | Nunca visto por ningún aventurero o edificio |
-| **Explorado** | 115 (gris oscuro) | Visto anteriormente pero no actualmente en línea de visión |
-| **Visible** | 255 (totalmente iluminado) | Actualmente dentro de la línea de visión de un aventurero o edificio |
+| **Inexplorado** | Totalmente oscuro | Nunca visto por ningún aventurero o edificio |
+| **Explorado** | Atenuado | Visto anteriormente pero no actualmente en línea de visión |
+| **Visible** | Totalmente iluminado | Actualmente dentro de la línea de visión de un aventurero o edificio |
 
 **Qué se dibuja y dónde.** Lo tuyo se dibuja siempre: edificios, héroes, aldeanos, recaudadores, caravanas y banderas de recompensa, también en terreno que nadie ve. Una guarida o unas ruinas antiguas se dibujan en cuanto se ha visto cualquier parte de ellas, y se quedan dibujadas. Desde entonces los héroes también conocen la guarida y pueden ir a por ella por su cuenta. Los monstruos solo se dibujan mientras un héroe los ve. Los portales de una grieta dimensional se dibujan como anillos de luz violeta en cuanto se ha visto su terreno.
 
@@ -73,13 +72,13 @@ Los Magos y Exploradores ven exactamente hasta donde alcanzan sus ataques (12 y 
 
 ## Generación de Mapas
 
-Los mapas del modo libre se generan aleatoriamente usando el algoritmo **Value Noise**:
+Los mapas del modo libre se crean al azar cada vez:
 
-1. Generar ruido de terreno -> determinar tipos de terreno
-2. Generar ruido de altura -> determinar variación de elevación
-3. Colocar el Castillo -> establecer un área de Pueblo en un punto aleatorio de la mitad central del mapa
-4. Dispersar cofres del tesoro -> max(10, 250 × W × H ÷ 1000²) cofres distribuidos por la naturaleza
-5. Generar fortalezas enemigas -> colocadas lejos del Castillo
+1. Se distribuye el terreno
+2. Se dan alturas al terreno: las montañas se elevan desde su base hacia el centro de la cordillera, las colinas suben hacia las montañas que rodean y las laderas se suavizan, así que las tierras altas se ven como pendientes y no como escalones. Un nivel cuyo mapa no trae alturas propias (el tutorial, el reino de la Demo, las expediciones) las obtiene de su terreno de la misma manera. Un edificio levantado en una ladera o en una montaña queda sobre suelo nivelado a la altura media de su planta.
+3. El Castillo y su área de Pueblo se colocan en un punto aleatorio de la mitad central del mapa
+4. Se dispersan cofres del tesoro por la naturaleza: 250 en un mapa de 1000 × 1000 casillas, menos en un mapa más pequeño en proporción a su superficie, nunca menos de 10
+5. Las fortalezas enemigas se colocan lejos del Castillo
 
 ---
 
@@ -87,7 +86,7 @@ Los mapas del modo libre se generan aleatoriamente usando el algoritmo **Value N
 
 | Propiedad | Valor |
 |-----------|-------|
-| Cantidad inicial | max(10, 250 × W × H ÷ 1000²) |
+| Cantidad inicial | 250 en un mapa de 1000 × 1000, en proporción en uno más pequeño, al menos 10 |
 | Rango de oro | 20 ~ 55o |
 | Ubicación | Áreas transitables fuera de los Pueblos |
 

@@ -52,10 +52,10 @@ A Fortaleza Goblin e o Castelo dos Mortos-Vivos podem aparecer no máximo uma ve
 |----------|-------|
 | HP | 2.500 |
 | Guardas Máximos | 3 |
-| Reposição de guardas | Um a cada 150 ticks (~30 segundos) até o máximo |
+| Reposição de guardas | Um a cada 30 segundos até o máximo |
 | Roubo de Ouro | 5g × (1 + luck ÷ 10) |
 | Dano de Ataque | 8 + ATK/4 |
-| Intervalo de Roubo | 45 ticks |
+| Intervalo de Roubo | 9 segundos |
 
 ---
 
@@ -90,7 +90,7 @@ Um mapa nunca recupera mais fortalezas do que tinha no começo, e um mapa que co
 
 1. Os aventureiros chegam às proximidades da fortaleza
 2. Primeiro enfrentam os **inimigos guardiões** (até 3)
-3. Enquanto estão perto da fortaleza, podem **roubar ouro**
+3. Enquanto estão perto da fortaleza, podem **roubar ouro**, mas não no meio de uma luta: o roubo espera a luta acabar
 4. Quando o ouro se esgota, podem **atacar as muralhas**
 5. Quando o HP das muralhas chega a zero, a fortaleza é destruída
 

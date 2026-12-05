@@ -13,7 +13,7 @@ title: "Wayward Crown"
 - **Economia Profunda** — Equilibre pagamentos de recompensas, investimentos em construções, impostos do mercado e gastos dos aventureiros
 - **Batalhas em Grande Escala** — Suporta milhares de aventureiros e dezenas de milhares de inimigos no campo simultaneamente
 - **Níveis Personalizados** — Editor de mapas e editor de campanhas integrados para criar e compartilhar seus próprios cenários
-- **Sistema de Plugins** — Altere as classes, inimigos e construções embutidas e adicione pacotes de idioma sem modificar o código-fonte
+- **Sistema de Plugins** — Altere as classes, inimigos e construções embutidas e adicione pacotes de idioma com as próprias ferramentas de criação do jogo
 - **15 Idiomas** — Inglês, chinês tradicional, chinês simplificado, japonês, coreano, russo, alemão, francês e mais
 
 ---
@@ -22,10 +22,10 @@ title: "Wayward Crown"
 
 | Modo | Descrição |
 |------|-----------|
-| **Tutorial** | O primeiro botão do menu principal: cinco capítulos que ensinam o jogo passo a passo |
+| **Tutorial** | O primeiro botão do menu principal: seis capítulos que ensinam o jogo passo a passo |
 | **Modo Sandbox** | Um reino livre iniciado do zero em um mapa grande gerado aleatoriamente, com dificuldade e tamanho de mapa ajustáveis e um chefe opcional |
 | **Mapa Personalizado** | Carregue níveis criados com o editor de mapas |
-| **Campanha** | Cenários de múltiplos níveis, inclui uma campanha tutorial integrada (5 níveis) |
+| **Campanha** | Cenários de múltiplos níveis, inclui uma campanha tutorial integrada (6 níveis) |
 | **Carregar Jogo** | Continue uma partida anterior |
 
 ---

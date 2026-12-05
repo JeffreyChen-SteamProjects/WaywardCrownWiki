@@ -20,7 +20,7 @@ Mappe indipendenti e campagne condividono obiettivi, sconfitte, attivatori e fin
 - **Casualizza** — Genera una mappa casuale da cui partire
 - **Annulla / Ripeti** — Fino a 30 passi (Ctrl+Z / Ctrl+Y)
 - **Impostazioni mappa** — Dimensione (100 – 1000 caselle per lato), nome, autore e altri dettagli, oro iniziale e una condizione di vittoria
-- **Salva/Carica** — Salva le mappe nella directory `maps/`; Chiudi, Esc e Nuovo chiedono prima di scartare le modifiche non salvate (Salva / Scarta / Annulla), e scartare una campagna mai salvata ne rimuove la cartella
+- **Salva/Carica** — Salva la mappa con il suo nome; Chiudi, Esc e Nuovo chiedono prima di scartare le modifiche non salvate (Salva / Scarta / Annulla), e scartare una campagna mai salvata ne rimuove la cartella
 - **Oggetti…** — Modifica nell'editor di oggetti classi di eroe, mostri, edifici, roccaforti e boss in un tuo pacchetto di contenuti. Il pulsante elenca i tuoi pacchetti e **Nuovo pacchetto di contenuti…**, e non serve una mappa salvata. Un pacchetto è un plugin a sé; salvandolo i contenuti vengono ricaricati, così ciò che definisce si può piazzare subito. Una mappa o una campagna richiede un pacchetto solo quando viene salvata con qualcosa di quel pacchetto sopra
 - **Prova** — Avvia la mappa salvata, o la campagna al livello che stai modificando, in una partita a sé, con i pacchetti di contenuti che richiede e nient'altro di tuo
 - **Pannelli** — I pennelli e le regole della mappa (o la campagna) sono pannelli a schede accanto alla mappa: trascinane uno dall'altra parte o fuori dalla finestra, chiudilo e richiamalo con **Pannelli**. Terreni, edifici, roccaforti e boss si scelgono dalla loro immagine, e l'editor e le finestre che apre (l'editor di oggetti, l'editor dei trigger, i dettagli della mappa) si possono ingrandire a tutto schermo
@@ -31,12 +31,12 @@ Una mappa conserva gli eroi e i mostri che piazzi: sono lì quando la partita co
 
 - Prateria, Foresta, Montagna, Acqua, Deserto, Strada, Fango, Palude, Neve, Colline, Calanchi, Prato fiorito
 
-### Formato di salvataggio
+### Cosa conserva una mappa
 
-Le mappe sono salvate in formato JSON nella directory `maps/` e includono:
+Una mappa salvata conserva:
 
-- Dati del terreno (un array NumPy compresso)
-- Dati di altitudine
+- Il suo terreno
+- Le sue altitudini
 - Edifici, Roccaforti nemiche, forzieri del tesoro e gli eroi e i mostri piazzati
 - Posizione del Castello
 - Dettagli della mappa, oro iniziale e condizione di vittoria
@@ -50,7 +50,7 @@ Le campagne si creano, aprono, importano ed esportano nella scheda Campagne del 
 ### Funzionalità
 
 - **Ordine dei livelli** — Sposta i livelli su e giù con i pulsanti freccia
-- **Condizioni di vittoria** — Imposta le condizioni di vittoria per ogni livello, incluso il tipo di roccaforte per `destroy_building`
+- **Condizioni di vittoria** — Imposta le condizioni di vittoria per ogni livello, incluso il tipo di roccaforte per *Distruggere ogni struttura di un tipo*
 - **Testo narrativo** — Imposta il testo introduttivo e di completamento
 - **Risorse iniziali** — Imposta l'oro iniziale per ogni livello
 - **Continuità** — Mantieni oro, avventurieri e ricerche del livello precedente
@@ -62,37 +62,32 @@ Le campagne si creano, aprono, importano ed esportano nella scheda Campagne del 
 
 ### Opzioni per le condizioni di vittoria
 
-Gli editor le elencano per nome, nella tua lingua; il tipo in tabella è ciò che salva il file di una mappa o di una campagna.
+Gli editor le elencano per nome, nella tua lingua.
 
-| Tipo | Descrizione |
+| Condizione di vittoria | Descrizione |
 |------|-------------|
-| `free` | Modalità libera, nessuna condizione di vittoria |
-| `destroy_enemy_buildings` | Distruggi tutte le roccaforti nemiche |
-| `survive_ticks` | Sopravvivi per una durata specificata |
-| `reach_gold` | Accumula una quantità specificata di oro |
-| `destroy_building` | Distruggi un tipo specifico di roccaforte |
-| `defend` | Difendi il Castello per una durata specificata |
-| `collect_chests` | Raccogli tutti i forzieri del tesoro |
-| `defeat_boss` | Sconfiggi un boss con nome, piazzato sulla mappa o avviato da un trigger |
-| `secure_trade` | Porta a termine un numero di giri di carovana e distruggi tutte le roccaforti nemiche |
+| **Nessun obiettivo** | Modalità libera, nessuna condizione di vittoria |
+| **Distruggere ogni struttura nemica** | Distruggi tutte le roccaforti nemiche |
+| **Sopravvivere per un certo tempo** | Sopravvivi per una durata specificata |
+| **Accumulare oro** | Accumula una quantità specificata di oro |
+| **Distruggere ogni struttura di un tipo** | Distruggi un tipo specifico di roccaforte |
+| **Mantenere in vita il castello per un certo tempo** | Difendi il Castello per una durata specificata |
+| **Aprire ogni forziere** | Raccogli tutti i forzieri del tesoro |
+| **Sconfiggere un boss con nome** | Sconfiggi un boss con nome, piazzato sulla mappa o avviato da un trigger |
+| **Giri di carovana e nessuna struttura nemica rimasta** | Porta a termine un numero di giri di carovana e distruggi tutte le roccaforti nemiche |
+| **Tornare da un sotterraneo con il bottino** | Riporta una squadra da un sotterraneo con il suo bottino un certo numero di volte |
 
-### Struttura di salvataggio
+### Cosa conserva una campagna
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Metadati della campagna
-├── level1.json           # Mappa del livello 1
-├── level2.json           # Mappa del livello 2
-└── level3.json           # Mappa del livello 3
-```
+Una campagna conserva il suo nome, l'autore e la descrizione, le impostazioni di ogni livello e una mappa per ogni livello, tutto insieme in una cartella sua; il gestore mappe la esporta e la importa per intero.
 
 ---
 
 ## Condivisione dei contenuti personalizzati
 
-- Le cartelle di mappe e campagne possono essere condivise semplicemente copiandole, oppure con le funzioni di esportazione e importazione del gestore mappe
-- Posiziona le mappe ricevute in `maps/` per caricarle dal menu principale
-- Posiziona le campagne ricevute in `campaigns/` per visualizzarle nel menu principale
+- Mappe e campagne si condividono con le funzioni di esportazione e importazione del gestore mappe
+- Una mappa che importi compare nella scheda Mappe, pronta da giocare dal menu principale
+- Una campagna che importi compare nella scheda Campagne e tra le campagne del menu principale
 - Se il gioco è avviato da Steam, **Pubblica nel Workshop** del gestore mappe mette una tua mappa o campagna nello Steam Workshop, e quelle a cui sei iscritto compaiono nei suoi elenchi contrassegnate con [Workshop]. Steam le mantiene aggiornate, quindi non si possono modificare, rinominare né eliminare; **Duplica** crea una mappa tua
 - Un pacchetto di contenuti si installa da solo: pubblicalo o condividi il suo ZIP a parte, e chi lo installa trova le sue classi, i suoi mostri, edifici e roccaforti nelle proprie partite, senza bisogno di alcuna mappa. Una mappa o una campagna che colloca qualcosa di un pacchetto richiede quel plugin: pubblica prima il pacchetto (la finestra di pubblicazione propone poi l'elemento Workshop del pacchetto come elemento richiesto)
 

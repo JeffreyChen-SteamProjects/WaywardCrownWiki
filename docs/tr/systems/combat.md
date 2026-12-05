@@ -8,10 +8,10 @@ Savaş tamamen otomatiktir. Maceraperestler ve düşmanlar birbirlerinin saldır
 
 ## Savaş Akışı
 
-1. **Tespit** — Bir maceraperest görüş alanındaki bir düşmanı fark eder (her 2 tick'te kontrol edilir)
+1. **Tespit** — Bir maceraperest görüş alanındaki bir düşmanı fark eder (saniyede birkaç kez çevresine bakar)
 2. **Yaklaşma** — Düşman görünürde ama saldırı menzili dışındaysa, maceraperest takip eder
 3. **Saldırı** — Saldırı menzili içine girildiğinde her iki taraf da savaşmaya başlar
-4. **Çözüm** — Hasar her 5 tick'te bir hesaplanır
+4. **Çözüm** — Darbeler saniyede bir iner
 
 ---
 
@@ -19,22 +19,18 @@ Savaş tamamen otomatiktir. Maceraperestler ve düşmanlar birbirlerinin saldır
 
 ### Maceraperest Düşmana Saldırıyor
 
-| Tür | Hasar Formülü |
+| Tür | Hasar |
 |-----|---------------|
-| Yakın dövüş | `ATK × 2` (genel hasar çarpanı) |
-| Uzun menzil | `ATK` (mermi hasarı, çarpan uygulanmaz) |
+| Yakın dövüş | Saldırısının iki katı (ATK × 2) |
+| Uzun menzil | Merminin taşıdığı saldırısı (ATK) |
 
 ### Düşman Macerapereste Saldırıyor
 
-```
-Hasar = (Düşman ATK + random(0~2)) × 2
-```
+Hasar = (düşmanın ATK değeri + rastgele 0 ile 2 arası) × 2
 
 ### Savunma
 
-```
-Gerçek Hasar = max(1, Hasar - DEF)
-```
+Alınan hasar = hasardan hedefin DEF değeri düşülür, ama her zaman en az 1'dir
 
 ### Kaçınma
 
@@ -46,6 +42,7 @@ Gerçek Hasar = max(1, Hasar - DEF)
 | Hırsız: Kaçınma | +%10 |
 | Hırsız: Gölge Dansı | +%18 |
 | Kolcu: Rüzgar Kıran | +%25 |
+| Kaçan maceraperest | en az %60 (kendi oranı daha yüksekse o) |
 
 ---
 
@@ -55,16 +52,16 @@ Uzaktan savaşan her birim kendine özgü bir mermi fırlatır; böylece bir at�
 
 | Sınıf | Mermi Türü |
 |-------|------------|
-| Kolcu | Ok (arrow) |
-| İz Sürücü | Cirit (javelin) |
-| Yol Bekçisi | Arbalet oku (bolt) |
-| Büyücü | Ateş topu (fireball) |
-| Tılsım Ustası | Işık kıymığı (light_shard) |
-| Goblin Okçu (düşman) | Kaba ok (goblin_arrow) |
-| Karanlık Tarikatçı (düşman) | Karanlık küre (dark_orb) |
-| Ejderha (düşman) | Alev püskürtüsü (dragon_flame) |
+| Kolcu | Ok |
+| İz Sürücü | Cirit |
+| Yol Bekçisi | Arbalet oku |
+| Büyücü | Ateş topu |
+| Tılsım Ustası | Işık kıymığı |
+| Goblin Okçu (düşman) | Kaba ok |
+| Karanlık Tarikatçı (düşman) | Karanlık küre |
+| Ejderha (düşman) | Alev püskürtüsü |
 
-Mermiler ateşlendikten sonra her tick'te hedefe doğru ilerler ve isabet ettiğinde hasar verirler. Her biri uçtuğu yöne göre çizilir: haritada yukarı doğru uçan arkadan, enine uçan yandan görünür.
+Mermiler ateşlendikten sonra hedefe doğru uçar ve isabet ettiğinde hasar verirler. Her biri uçtuğu yöne göre çizilir: haritada yukarı doğru uçan arkadan, enine uçan yandan görünür.
 
 ---
 
@@ -103,8 +100,10 @@ Bir maceraperest her düşmana vurduğunda — yakın dövüş veya mermiyle —
 
 ### Maceraperest Kaçış Koşulları
 
-- HP < %30 (HP_CRITICAL)
+- Canının %30'unun altında
 - Kaçış olasılığı Güvenlik kişilik özelliğinden etkilenir
+- Bir kaleyi soymaya giden ya da soyan hırsız, görüş alanındaki her canavarı (ve kalenin çevresindekileri) kendi gücüyle karşılaştırır; kazanamayacağına karar verirse altını bırakıp kaçar
+- Savaşan bir kahraman hırsızlık denemez: dövüş bitene kadar yeni bir soyguna başlamaz ve altın almaz. Yarım kalan soygun bekletilir; dövüş bitince kahraman devam etmeye cesaret edip edemeyeceğini yeniden tartar
 
 ### İksir Kullanımı
 

@@ -20,7 +20,7 @@ Mapas independentes e campanhas compartilham objetivos, derrotas, gatilhos e at�
 - **Aleatorizar** — Gere um mapa aleatório como ponto de partida
 - **Desfazer / Refazer** — Até 30 passos (Ctrl+Z / Ctrl+Y)
 - **Configurações do Mapa** — Tamanho (100 – 1000 tiles por lado), nome, autor e outros detalhes, ouro inicial e uma condição de vitória
-- **Salvar/Carregar** — Salve mapas no diretório `maps/`; Fechar, Esc e Novo perguntam antes de descartar alterações não salvas (Salvar / Descartar / Cancelar), e descartar uma campanha nunca salva remove a pasta dela
+- **Salvar/Carregar** — Salve o mapa com o nome dele; Fechar, Esc e Novo perguntam antes de descartar alterações não salvas (Salvar / Descartar / Cancelar), e descartar uma campanha nunca salva remove a pasta dela
 - **Objetos…** — Edite classes de herói, monstros, construções, fortalezas e chefes em um pacote de conteúdo seu, no editor de objetos. O botão lista seus pacotes e **Novo pacote de conteúdo…**, e não precisa de um mapa salvo. Um pacote é um plugin independente; salvá-lo recarrega o conteúdo, então o que ele define já pode ser colocado. Um mapa ou uma campanha só passa a exigir um pacote quando é salvo com algo desse pacote colocado
 - **Testar** — Inicia o mapa salvo, ou a campanha na fase que está sendo editada, em um jogo próprio, com os pacotes de conteúdo que ele exige e nada mais seu
 - **Painéis** — Os pincéis e as regras do mapa (ou a campanha) são painéis com abas ao lado do mapa: arraste um para o outro lado ou para fora da janela, feche-o e traga-o de volta com **Painéis**. Terrenos, construções, fortalezas e chefes são escolhidos pela imagem, e o editor e as janelas que ele abre (o editor de objetos, o editor de gatilhos, os detalhes do mapa) podem ser maximizados
@@ -31,12 +31,12 @@ Um mapa guarda os heróis e os monstros que você coloca: eles estão lá quando
 
 - Planície, Floresta, Montanha, Água, Deserto, Estrada, Lama, Pântano, Neve, Colinas, Terras áridas, Prado florido
 
-### Formato de Salvamento
+### O que um Mapa Guarda
 
-Os mapas são armazenados em formato JSON no diretório `maps/` e incluem:
+Um mapa salvo guarda:
 
-- Dados de terreno (um array NumPy comprimido)
-- Dados de elevação
+- O terreno
+- As elevações
 - Construções, Fortalezas Inimigas, baús de tesouro e os heróis e monstros colocados
 - Posição do Castelo
 - Detalhes do mapa, ouro inicial e condição de vitória
@@ -50,7 +50,7 @@ As campanhas são criadas, abertas, importadas e exportadas na aba **Campanhas**
 ### Funcionalidades
 
 - **Ordenação de Níveis** — Mova os níveis para cima e para baixo com os botões de seta
-- **Condições de Vitória** — Defina condições de vitória para cada nível, incluindo o tipo de fortaleza para `destroy_building`
+- **Condições de Vitória** — Defina condições de vitória para cada nível, incluindo o tipo de fortaleza para *Destruir todas as estruturas de um tipo*
 - **Texto da História** — Defina textos de introdução e conclusão
 - **Recursos Iniciais** — Defina o ouro inicial para cada nível
 - **Transferência** — Mantenha ouro, aventureiros e pesquisas do nível anterior
@@ -62,37 +62,32 @@ As campanhas são criadas, abertas, importadas e exportadas na aba **Campanhas**
 
 ### Opções de Condições de Vitória
 
-Os editores as listam pelo nome, no seu idioma; o tipo da tabela é o que o arquivo de um mapa ou de uma campanha guarda.
+Os editores as listam pelo nome, no seu idioma.
 
-| Tipo | Descrição |
+| Condição de vitória | Descrição |
 |------|-----------|
-| `free` | Modo livre, sem condição de vitória |
-| `destroy_enemy_buildings` | Destruir todas as fortalezas inimigas |
-| `survive_ticks` | Sobreviver por uma duração especificada |
-| `reach_gold` | Acumular uma quantidade especificada de ouro |
-| `destroy_building` | Destruir um tipo específico de fortaleza |
-| `defend` | Defender o Castelo por uma duração especificada |
-| `collect_chests` | Coletar todos os baús de tesouro |
-| `defeat_boss` | Derrotar um chefe nomeado, colocado no mapa ou iniciado por um gatilho |
-| `secure_trade` | Concluir um número de viagens de caravana e destruir todas as fortalezas inimigas |
+| **Sem objetivo** | Modo livre, sem condição de vitória |
+| **Destruir todas as estruturas inimigas** | Destruir todas as fortalezas inimigas |
+| **Sobreviver por um tempo** | Sobreviver por uma duração especificada |
+| **Acumular ouro** | Acumular uma quantidade especificada de ouro |
+| **Destruir todas as estruturas de um tipo** | Destruir um tipo específico de fortaleza |
+| **Manter o castelo vivo por um tempo** | Defender o Castelo por uma duração especificada |
+| **Abrir todos os baús** | Coletar todos os baús de tesouro |
+| **Derrotar um chefe nomeado** | Derrotar um chefe nomeado, colocado no mapa ou iniciado por um gatilho |
+| **Viagens de caravana e nenhuma estrutura inimiga restante** | Concluir um número de viagens de caravana e destruir todas as fortalezas inimigas |
+| **Voltar de uma masmorra com espólio** | Trazer um grupo de volta de uma masmorra com o espólio um número de vezes |
 
-### Estrutura de Salvamento
+### O que uma Campanha Guarda
 
-```
-campaigns/my_campaign/
-├── campaign.json         # Metadados da campanha
-├── level1.json           # Mapa do Nível 1
-├── level2.json           # Mapa do Nível 2
-└── level3.json           # Mapa do Nível 3
-```
+Uma campanha guarda o nome, o autor e a descrição, as configurações de cada nível e um mapa para cada nível, tudo junto numa pasta própria; o gerenciador de mapas a exporta e importa inteira.
 
 ---
 
 ## Compartilhando Conteúdo Personalizado
 
-- Pastas de mapas e campanhas podem ser compartilhadas simplesmente copiando-as, ou com a exportação e importação do gerenciador de mapas
-- Coloque os mapas recebidos em `maps/` para carregá-los pelo menu principal
-- Coloque as campanhas recebidas em `campaigns/` para vê-las no menu principal
+- Mapas e campanhas são compartilhados com a exportação e importação do gerenciador de mapas
+- Um mapa importado aparece na aba Mapas, pronto para jogar pelo menu principal
+- Uma campanha importada aparece na aba Campanhas e nas campanhas do menu principal
 - Com o jogo rodando pelo Steam, **Publicar na Oficina** no gerenciador de mapas envia um mapa ou campanha seu para a Oficina Steam, e os que você assina aparecem nas listas marcados com [Oficina]. O Steam os mantém atualizados, então não podem ser editados, renomeados nem excluídos; **Duplicar** cria um mapa seu
 - Um pacote de conteúdo é instalado por si só: publique-o ou compartilhe o ZIP dele separadamente, e quem o instalar terá suas classes, monstros, construções e fortalezas nos próprios jogos, sem precisar de mapa nenhum. Um mapa ou uma campanha que coloca algo de um pacote exige esse plugin: publique o pacote primeiro (a janela de publicação então sugere o item da Oficina do pacote como item necessário)
 
