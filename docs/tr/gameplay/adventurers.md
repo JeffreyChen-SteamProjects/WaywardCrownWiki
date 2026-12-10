@@ -221,7 +221,7 @@ Bir kahramanın ayrıntıları ne yaptığını söyler. **Boşta** iken yola ç
 
 Seviye atlandığında ana ve yan özellikler ile HP artar.
 
-**Yetenek ağacı**: bir sınıfın yetenekleri sabit sayıda yuva değil, bir ağaçtır: her yeteneğin öğrenildiği bir seviye vardır ve önce başka yetenekler gerektirebilir; ağaç, sınıfının yeteneği olduğu kadar büyüktür. Bir kahraman, seviyesinin ve öğrendiklerinin izin verdiği her yeteneği öğrenir. Paneli ağacı gösterir: sahip olduğu kalın, henüz gelecek olan geleceği seviyeyle birlikte gri, her biri gerektirdiği yeteneğin altında. (etkin) işaretli yeteneği kahraman kendisi kullanır; diğerleri sayılarını kalıcı olarak değiştirir.
+**Yetenek ağacı**: bir sınıfın yetenekleri sabit sayıda yuva değil, bir ağaçtır: her yeteneğin öğrenildiği bir seviye vardır ve önce başka yetenekler gerektirebilir; ağaç, sınıfının yeteneği olduğu kadar büyüktür. Bir kahraman, seviyesinin ve öğrendiklerinin izin verdiği her yeteneği öğrenir. Paneli ağacı gösterir: sahip olduğu kalın, henüz gelecek olan geleceği seviyeyle birlikte gri, her biri gerektirdiği yeteneğin altında. (etkin) işaretli yeteneği kahraman kendisi kullanır; diğerleri sayılarını kalıcı olarak değiştirir. Bir kale yolunun kahramanı (yolların binalarının topladığı on altı sınıf) ilk aktif yeteneğini 1. seviyeden kullanabilir ama daha zayıf: 3. seviyeye kadar yarı gücüyle, 4. seviyeden dörtte üçüyle, 7. seviyeden tam gücüyle; paneli şu anki gücünü gösterir. Toplanma çağrısı ve yavaşlatma süre olarak, diğer yetenekler etki olarak güçlenir.
 
 ---
 

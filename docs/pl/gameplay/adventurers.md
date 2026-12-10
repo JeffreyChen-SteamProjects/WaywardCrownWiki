@@ -221,7 +221,7 @@ Szczegóły bohatera mówią, co właśnie robi. Ze stanu **Bezczynny** wyrusza:
 
 Przy awansie na wyższy poziom rosną statystyki główne i poboczne oraz HP.
 
-**Drzewko umiejętności**: umiejętności klasy tworzą drzewko, a nie stałą liczbę miejsc: każda umiejętność ma poziom, na którym się jej uczy, i może wymagać wcześniej innych, a drzewko jest tak duże, ile umiejętności ma jego klasa. Bohater uczy się każdej umiejętności, na którą pozwalają jego poziom i to, czego już się nauczył. Jego panel pokazuje drzewko: pogrubione to, co ma, szare to, co dopiero przyjdzie, z poziomem, na którym przyjdzie, każda pod umiejętnością, której wymaga. Umiejętności oznaczonej (aktywna) bohater używa sam; pozostałe zmieniają jego liczby na stałe.
+**Drzewko umiejętności**: umiejętności klasy tworzą drzewko, a nie stałą liczbę miejsc: każda umiejętność ma poziom, na którym się jej uczy, i może wymagać wcześniej innych, a drzewko jest tak duże, ile umiejętności ma jego klasa. Bohater uczy się każdej umiejętności, na którą pozwalają jego poziom i to, czego już się nauczył. Jego panel pokazuje drzewko: pogrubione to, co ma, szare to, co dopiero przyjdzie, z poziomem, na którym przyjdzie, każda pod umiejętnością, której wymaga. Umiejętności oznaczonej (aktywna) bohater używa sam; pozostałe zmieniają jego liczby na stałe. Bohater ścieżki zamku (szesnaście klas, które rekrutują budynki ścieżek) może rzucać swoją pierwszą umiejętność aktywną już od poziomu 1, ale słabszą: do poziomu 3 z połową siły, od poziomu 4 z trzema czwartymi, a od poziomu 7 z pełną siłą; jego panel pokazuje, jak silna jest teraz. Okrzyk bojowy i spowolnienie rosną w czasie trwania, każda inna umiejętność w działaniu.
 
 ---
 

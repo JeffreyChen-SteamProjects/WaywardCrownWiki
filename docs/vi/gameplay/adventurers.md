@@ -221,7 +221,7 @@ Phần chi tiết của anh hùng cho biết nó đang làm gì. Từ **Rảnh r
 
 Khi lên cấp, chỉ số chính và phụ tăng cùng với HP.
 
-**Cây kỹ năng**: kỹ năng của một lớp là một cái cây, không phải một số ô cố định: mỗi kỹ năng có cấp độ để học và có thể đòi các kỹ năng khác trước, và cây lớn đúng bằng số kỹ năng lớp đó có. Anh hùng học mọi kỹ năng mà cấp độ và những gì đã học cho phép. Bảng của anh hùng hiển thị cái cây: kỹ năng đã có in đậm, kỹ năng sắp tới màu xám kèm cấp độ sẽ có, mỗi kỹ năng nằm dưới kỹ năng nó đòi. Kỹ năng ghi (chủ động) là kỹ năng anh hùng tự dùng; các kỹ năng khác thay đổi chỉ số của anh hùng vĩnh viễn.
+**Cây kỹ năng**: kỹ năng của một lớp là một cái cây, không phải một số ô cố định: mỗi kỹ năng có cấp độ để học và có thể đòi các kỹ năng khác trước, và cây lớn đúng bằng số kỹ năng lớp đó có. Anh hùng học mọi kỹ năng mà cấp độ và những gì đã học cho phép. Bảng của anh hùng hiển thị cái cây: kỹ năng đã có in đậm, kỹ năng sắp tới màu xám kèm cấp độ sẽ có, mỗi kỹ năng nằm dưới kỹ năng nó đòi. Kỹ năng ghi (chủ động) là kỹ năng anh hùng tự dùng; các kỹ năng khác thay đổi chỉ số của anh hùng vĩnh viễn. Anh hùng của một con đường lâu đài (mười sáu lớp mà các công trình của con đường chiêu mộ) dùng được kỹ năng chủ động đầu tiên ngay từ cấp 1 nhưng yếu hơn: đến cấp 3 là một nửa sức mạnh, từ cấp 4 là ba phần tư, từ cấp 7 là đủ sức; bảng của anh hùng cho thấy kỹ năng đang mạnh tới đâu. Hiệu triệu và làm chậm tăng ở thời gian, các kỹ năng khác tăng ở hiệu quả.
 
 ---
 

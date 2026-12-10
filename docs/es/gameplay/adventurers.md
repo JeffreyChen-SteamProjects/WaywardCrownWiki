@@ -221,7 +221,7 @@ Los detalles de un héroe dicen qué está haciendo. Desde **Inactivo** sale **Y
 
 Al subir de nivel, las estadísticas primarias y secundarias aumentan junto con el HP.
 
-**Árbol de habilidades**: las habilidades de una clase son un árbol, no un número fijo de huecos: cada habilidad tiene el nivel en que se aprende y puede requerir otras antes, y un árbol es tan grande como habilidades tenga su clase. Un héroe aprende toda habilidad que su nivel y lo ya aprendido permitan. Su panel muestra el árbol: en negrita lo que tiene, en gris lo que está por venir con el nivel en que llega, cada una bajo la habilidad que requiere. Una habilidad marcada (activa) la lanza el héroe por sí mismo; las demás cambian sus números para siempre.
+**Árbol de habilidades**: las habilidades de una clase son un árbol, no un número fijo de huecos: cada habilidad tiene el nivel en que se aprende y puede requerir otras antes, y un árbol es tan grande como habilidades tenga su clase. Un héroe aprende toda habilidad que su nivel y lo ya aprendido permitan. Su panel muestra el árbol: en negrita lo que tiene, en gris lo que está por venir con el nivel en que llega, cada una bajo la habilidad que requiere. Una habilidad marcada (activa) la lanza el héroe por sí mismo; las demás cambian sus números para siempre. Un héroe de una ruta del castillo (las dieciséis clases que reclutan los edificios de las rutas) puede lanzar su primera habilidad activa desde el nivel 1, pero más débil: a la mitad de su fuerza hasta el nivel 3, a tres cuartos desde el nivel 4 y con toda su fuerza desde el nivel 7; su panel muestra cuán fuerte es ahora. Una arenga o una ralentización crecen en duración; cualquier otra habilidad, en su efecto.
 
 ---
 

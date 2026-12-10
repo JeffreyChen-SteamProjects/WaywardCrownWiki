@@ -221,7 +221,7 @@ A hero's details say what it is doing. From **Idle** it sets out **Moving to Bou
 
 On level up, primary and secondary stats increase along with HP.
 
-**Skill tree**: a class's skills are a tree, not a fixed number of slots: each skill has the level it is learnt at and may require other skills first, and a tree is as large as its class has skills for. A hero learns every skill its level and what it has already learnt allow. Its panel shows the tree: a skill it has in bold, one still to come greyed with the level it comes at, each under the skill it requires. A skill marked (active) is one the hero casts by itself; the others change its numbers for good.
+**Skill tree**: a class's skills are a tree, not a fixed number of slots: each skill has the level it is learnt at and may require other skills first, and a tree is as large as its class has skills for. A hero learns every skill its level and what it has already learnt allow. Its panel shows the tree: a skill it has in bold, one still to come greyed with the level it comes at, each under the skill it requires. A skill marked (active) is one the hero casts by itself; the others change its numbers for good. A castle path's hero (the sixteen classes the paths' buildings recruit) can cast its first active skill from level 1, but weaker: at half its strength up to level 3, three quarters from level 4, and its full strength from level 7 on; its panel shows how strong it is now. A rally or a slow grows in how long it lasts, every other skill in what it does.
 
 ---
 

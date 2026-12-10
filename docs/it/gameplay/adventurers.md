@@ -221,7 +221,7 @@ I dettagli di un eroe dicono che cosa sta facendo. Da **Inattivo** parte **In vi
 
 Al passaggio di livello, le statistiche primarie e secondarie aumentano insieme agli HP.
 
-**Albero delle abilità**: le abilità di una classe sono un albero, non un numero fisso di caselle: ogni abilità ha il livello a cui si impara e può richiederne altre prima, e un albero è grande quanto le abilità della sua classe. Un eroe impara ogni abilità che il suo livello e ciò che ha già imparato permettono. Il suo pannello mostra l'albero: in grassetto ciò che ha, in grigio ciò che deve ancora venire con il livello a cui arriva, ognuna sotto l'abilità che richiede. Un'abilità segnata (attiva) è lanciata dall'eroe da sé; le altre cambiano i suoi numeri per sempre.
+**Albero delle abilità**: le abilità di una classe sono un albero, non un numero fisso di caselle: ogni abilità ha il livello a cui si impara e può richiederne altre prima, e un albero è grande quanto le abilità della sua classe. Un eroe impara ogni abilità che il suo livello e ciò che ha già imparato permettono. Il suo pannello mostra l'albero: in grassetto ciò che ha, in grigio ciò che deve ancora venire con il livello a cui arriva, ognuna sotto l'abilità che richiede. Un'abilità segnata (attiva) è lanciata dall'eroe da sé; le altre cambiano i suoi numeri per sempre. Un eroe di un percorso del castello (le sedici classi che reclutano gli edifici dei percorsi) può lanciare la sua prima abilità attiva già dal livello 1, ma più debole: a metà della forza fino al livello 3, a tre quarti dal livello 4 e a piena forza dal livello 7; il suo pannello mostra quanto è forte ora. Un raduno o un rallentamento crescono in durata, ogni altra abilità nell'effetto.
 
 ---
 

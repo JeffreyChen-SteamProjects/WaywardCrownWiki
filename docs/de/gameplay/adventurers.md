@@ -221,7 +221,7 @@ Die Details eines Helden sagen, was er gerade tut. Aus **Untätig** bricht er au
 
 Beim Stufenaufstieg steigen primäre und sekundäre Werte zusammen mit HP.
 
-**Fähigkeitenbaum**: Die Fähigkeiten einer Klasse sind ein Baum, keine feste Zahl von Plätzen: Jede Fähigkeit hat die Stufe, auf der sie erlernt wird, und kann andere Fähigkeiten voraussetzen, und ein Baum ist so groß, wie seine Klasse Fähigkeiten hat. Ein Held erlernt jede Fähigkeit, die seine Stufe und das bereits Erlernte erlauben. Sein Panel zeigt den Baum: Erlerntes fett, Kommendes grau mit der Stufe, auf der es kommt, jeweils unter der Fähigkeit, die es voraussetzt. Eine mit (aktiv) markierte Fähigkeit setzt der Held selbst ein; die anderen ändern seine Werte dauerhaft.
+**Fähigkeitenbaum**: Die Fähigkeiten einer Klasse sind ein Baum, keine feste Zahl von Plätzen: Jede Fähigkeit hat die Stufe, auf der sie erlernt wird, und kann andere Fähigkeiten voraussetzen, und ein Baum ist so groß, wie seine Klasse Fähigkeiten hat. Ein Held erlernt jede Fähigkeit, die seine Stufe und das bereits Erlernte erlauben. Sein Panel zeigt den Baum: Erlerntes fett, Kommendes grau mit der Stufe, auf der es kommt, jeweils unter der Fähigkeit, die es voraussetzt. Eine mit (aktiv) markierte Fähigkeit setzt der Held selbst ein; die anderen ändern seine Werte dauerhaft. Ein Held eines Burgpfads (die sechzehn Klassen, die die Gebäude der Pfade anwerben) kann seine erste aktive Fähigkeit schon ab Stufe 1 wirken, aber schwächer: bis Stufe 3 mit halber Stärke, ab Stufe 4 mit drei Vierteln und ab Stufe 7 mit voller Stärke; sein Panel zeigt, wie stark sie gerade ist. Ein Sammelruf oder eine Verlangsamung wächst in ihrer Dauer, jede andere Fähigkeit in ihrer Wirkung.
 
 ---
 

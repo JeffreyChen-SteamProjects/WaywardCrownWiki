@@ -221,7 +221,7 @@ Os detalhes de um herói dizem o que ele está fazendo. De **Ocioso** ele parte 
 
 Ao subir de nível, as estatísticas primárias e secundárias aumentam junto com o HP.
 
-**Árvore de habilidades**: as habilidades de uma classe são uma árvore, não um número fixo de espaços: cada habilidade tem o nível em que é aprendida e pode exigir outras antes, e uma árvore é tão grande quanto as habilidades que sua classe tem. Um herói aprende toda habilidade que seu nível e o que já aprendeu permitem. Seu painel mostra a árvore: em negrito o que ele tem, em cinza o que ainda vem, com o nível em que chega, cada uma sob a habilidade que exige. Uma habilidade marcada (ativa) é lançada pelo próprio herói; as outras mudam seus números para sempre.
+**Árvore de habilidades**: as habilidades de uma classe são uma árvore, não um número fixo de espaços: cada habilidade tem o nível em que é aprendida e pode exigir outras antes, e uma árvore é tão grande quanto as habilidades que sua classe tem. Um herói aprende toda habilidade que seu nível e o que já aprendeu permitem. Seu painel mostra a árvore: em negrito o que ele tem, em cinza o que ainda vem, com o nível em que chega, cada uma sob a habilidade que exige. Uma habilidade marcada (ativa) é lançada pelo próprio herói; as outras mudam seus números para sempre. Um herói de um caminho do castelo (as dezesseis classes que os prédios dos caminhos recrutam) pode lançar sua primeira habilidade ativa desde o nível 1, porém mais fraca: com metade da força até o nível 3, três quartos a partir do nível 4 e força total a partir do nível 7; o painel mostra a força atual. Uma convocação ou uma lentidão crescem em duração; qualquer outra habilidade, em efeito.
 
 ---
 
