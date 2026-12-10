@@ -89,7 +89,7 @@ Una mappa non riottiene mai più roccaforti di quante ne avesse all'inizio, e un
 ### Sequenza d'attacco
 
 1. Gli avventurieri raggiungono le vicinanze della roccaforte
-2. Prima affrontano le **guardie nemiche** (fino a 3)
+2. Prima affrontano le **guardie nemiche** (fino a 3); le guardie vanno anche contro chiunque saccheggi il tesoro o colpisca le mura, anche da lontano
 3. Mentre si trovano vicino alla roccaforte, possono **rubare oro**, ma non nel mezzo di un combattimento: il furto aspetta che lo scontro finisca
 4. Una volta esaurito l'oro, possono **attaccare le mura**
 5. Quando i PV delle mura raggiungono zero, la roccaforte viene distrutta

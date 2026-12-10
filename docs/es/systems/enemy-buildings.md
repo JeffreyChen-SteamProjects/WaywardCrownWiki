@@ -89,7 +89,7 @@ Un mapa nunca recupera más fortalezas de las que tenía al principio, y uno que
 ### Secuencia de Ataque
 
 1. Los aventureros llegan a las cercanías de la fortaleza
-2. Primero enfrentan a los **enemigos guardianes** (hasta 3)
+2. Primero enfrentan a los **enemigos guardianes** (hasta 3); los guardianes también van a por quien robe el tesoro o golpee los muros, aunque sea desde lejos
 3. Mientras están cerca de la fortaleza, pueden **robar oro**, pero no en mitad de un combate: el robo espera a que termine la pelea
 4. Una vez que el oro se agota, pueden **atacar las murallas**
 5. Cuando los PV de las murallas llegan a cero, la fortaleza es destruida

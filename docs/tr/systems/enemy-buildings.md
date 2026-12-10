@@ -89,7 +89,7 @@ Bir harita başladığından fazla kaleyi asla geri almaz; hiç kaleyle başlama
 ### Saldırı Sırası
 
 1. Maceraperestler kalenin yakınına ulaşır
-2. Önce **muhafız düşmanlarla** (en fazla 3) savaşırlar
+2. Önce **muhafız düşmanlarla** (en fazla 3) savaşırlar; hazineyi soyan ya da duvarlara vuran herkese, uzaktan bile olsa, muhafızlar saldırır
 3. Kalenin yakınındayken **altın çalabilirler**, ama dövüşün ortasında değil: soygun dövüş bitene kadar bekler
 4. Altın tükendiğinde **surlara saldırabilirler**
 5. Sur HP'si sıfıra düştüğünde kale yıkılır

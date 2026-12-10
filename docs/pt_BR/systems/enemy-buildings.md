@@ -89,7 +89,7 @@ Um mapa nunca recupera mais fortalezas do que tinha no começo, e um mapa que co
 ### Sequência de Ataque
 
 1. Os aventureiros chegam às proximidades da fortaleza
-2. Primeiro enfrentam os **inimigos guardiões** (até 3)
+2. Primeiro enfrentam os **inimigos guardiões** (até 3); os guardiões também vão atrás de quem rouba o cofre ou ataca as muralhas, mesmo de longe
 3. Enquanto estão perto da fortaleza, podem **roubar ouro**, mas não no meio de uma luta: o roubo espera a luta acabar
 4. Quando o ouro se esgota, podem **atacar as muralhas**
 5. Quando o HP das muralhas chega a zero, a fortaleza é destruída

@@ -89,7 +89,7 @@ Một bản đồ không bao giờ nhận lại nhiều căn cứ hơn số nó 
 ### Trình tự tấn công
 
 1. Nhà phiêu lưu đến gần căn cứ
-2. Họ đầu tiên giao chiến với **lính canh** (tối đa 3)
+2. Họ đầu tiên giao chiến với **lính canh** (tối đa 3); ai cướp kho hay đánh vào tường, dù đứng xa, lính canh cũng lao tới
 3. Khi ở gần căn cứ, họ có thể **cướp vàng**, nhưng không phải lúc đang đánh nhau: vụ cướp đợi đến khi trận đánh kết thúc
 4. Khi vàng cạn kiệt, họ có thể **tấn công tường thành**
 5. Khi HP tường thành về không, căn cứ bị phá hủy

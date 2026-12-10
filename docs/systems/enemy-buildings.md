@@ -89,7 +89,7 @@ A map never gets more strongholds back than it began with, and one that began wi
 ### Attack Sequence
 
 1. Adventurers reach the vicinity of the stronghold
-2. They first engage the **guard enemies** (up to 3)
+2. They first engage the **guard enemies** (up to 3); the guards also come for anyone who robs the vault or strikes the walls, even from a distance
 3. While near the stronghold, they can **steal gold**, but not in the middle of a fight: the theft waits until the fight is over
 4. Once the gold is depleted, they can **attack the walls**
 5. When wall HP reaches zero, the stronghold is destroyed

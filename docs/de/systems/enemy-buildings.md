@@ -89,7 +89,7 @@ Eine Karte bekommt nie mehr Festungen zurück, als sie zu Beginn hatte, und eine
 ### Angriffsablauf
 
 1. Abenteurer erreichen die Umgebung der Festung
-2. Zuerst bekämpfen sie die **Wächterfeinde** (bis zu 3)
+2. Zuerst bekämpfen sie die **Wächterfeinde** (bis zu 3); die Wächter gehen auch auf jeden los, der den Schatz plündert oder die Mauern angreift, selbst aus der Ferne
 3. In der Nähe der Festung können sie **Gold stehlen**, aber nicht mitten im Kampf: Der Diebstahl wartet, bis der Kampf vorbei ist
 4. Sobald das Gold aufgebraucht ist, können sie die **Mauern angreifen**
 5. Wenn die LP der Mauern null erreichen, wird die Festung zerstört

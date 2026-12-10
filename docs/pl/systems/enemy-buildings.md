@@ -89,7 +89,7 @@ Mapa nigdy nie odzyskuje więcej twierdz, niż miała na początku, a mapa, któ
 ### Sekwencja ataku
 
 1. Poszukiwacze przygód docierają w pobliże twierdzy
-2. Najpierw walczą ze **strażnikami** (do 3)
+2. Najpierw walczą ze **strażnikami** (do 3); strażnicy ruszają też na każdego, kto okrada skarbiec lub atakuje mury, nawet z daleka
 3. Przebywając w pobliżu twierdzy, mogą **kraść złoto**, ale nie w trakcie walki: kradzież czeka, aż walka się skończy
 4. Gdy złoto się wyczerpie, mogą **atakować mury**
 5. Gdy PŻ murów spadną do zera, twierdza zostaje zniszczona
