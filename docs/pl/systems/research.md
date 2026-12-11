@@ -67,10 +67,10 @@ Badania kupuje się w budynku, do którego należą: badania klasy w jej gildii,
 | Trybunał | 1 | **Rządy Strachu** | Wszystkie klasy | 400 | Zamek i wieże strzelnicze otrzymują o 15% mniej obrażeń. |
 | Trybunał | 1 | **Edykt gorliwości** | Inkwizytor | 300 | Inkwizytor: +4 ATK. |
 | Urząd Poboru | 1 | **Ciężka kolczuga** | Egzekutor | 300 | Egzekutor: +4 OBR. |
-| Instytut Zaklęć | 1 | **Pośpiech** | Wszystkie klasy | 300 | Bohaterowie dowolnej klasy mogą nauczyć się Pośpiechu w Instytucie Zaklęć. |
-| Instytut Zaklęć | 1 | **Samoleczenie** | Wszystkie klasy | 350 | Bohaterowie dowolnej klasy mogą nauczyć się Samoleczenia w Instytucie Zaklęć. |
-| Instytut Zaklęć | 2 | **Osłona** | Wszystkie klasy | 350 | Bohaterowie dowolnej klasy mogą nauczyć się Osłony w Instytucie Zaklęć. |
-| Instytut Zaklęć | 3 | **Iskra** | Wszystkie klasy | 400 | Bohaterowie dowolnej klasy mogą nauczyć się Iskry w Instytucie Zaklęć. |
+| Instytut Zaklęć | 1 | **Pośpiech** | Wszystkie klasy | 300 | Bohaterowie dowolnej klasy mogą nauczyć się zaklęcia „Pośpiech” w Instytucie Zaklęć. |
+| Instytut Zaklęć | 1 | **Samoleczenie** | Wszystkie klasy | 350 | Bohaterowie dowolnej klasy mogą nauczyć się zaklęcia „Samoleczenie” w Instytucie Zaklęć. |
+| Instytut Zaklęć | 2 | **Osłona** | Wszystkie klasy | 350 | Bohaterowie dowolnej klasy mogą nauczyć się zaklęcia „Osłona” w Instytucie Zaklęć. |
+| Instytut Zaklęć | 3 | **Iskra** | Wszystkie klasy | 400 | Bohaterowie dowolnej klasy mogą nauczyć się zaklęcia „Iskra” w Instytucie Zaklęć. |
 | Wieża mrozu | 1 | **Siatka mrozu** | Wszystkie klasy | 400 | Wieże mrozu: spowolnienie trwa 10 s zamiast 8 s; odporność bossów na kontrolę nadal działa, bez dodatkowych obrażeń. |
 | Stos sygnałowy | 1 | **Soczewki sygnałowe** | Wszystkie klasy | 250 | Stosy sygnałowe: +6 zasięgu widzenia; nie atakują i nie kumulują się. |
 | Ołtarz oczyszczenia | 1 | **Zasięg oczyszczenia** | Wszystkie klasy | 350 | Ołtarze oczyszczenia: promień rośnie z 7 do 9 pól; bez leczenia, zdejmowania tarcz ani resetu odporności na kontrolę. |
