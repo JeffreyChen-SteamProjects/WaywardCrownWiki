@@ -1,6 +1,25 @@
 ---
 title: "Research and Skills"
+description: "Where do I buy a particular upgrade?"
 ---
+
+## Where do I buy a particular upgrade?
+
+Find the building in the first column and open its research list. Check the building level and your castle path if an option is missing. Start with an effect that benefits the classes already in the field.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Buildings](../gameplay/buildings.md)  ·  [Adventurers](../gameplay/adventurers.md)  ·  [Equipment and Shops](../gameplay/equipment.md)
+
+</nav>
+
+1. Castles can be upgraded. Each level requires a larger town, living heroes, and taxes brought home; select the castle to see what is still missing. Higher levels add tax collectors, and Level 2 unlocks the Trading Post, your Castle Path, and royal scouting.
+
+2. Your castle can choose a path now. Select it to compare every path before making a permanent choice.
+
+3. Your kingdom's path can choose a speciality now. Select the castle: each comes with a gain, a price, and no turning back.
+
+## Passive Skill Research
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 Research is bought at the building it belongs to: a class's at its guild, faith's at the temple, trade's at the market, knowledge at the library and a castle path's at the path's own buildings. The level is that of the best such building standing. It is paid for once and kept for the whole game, also when the building falls.
@@ -98,8 +117,6 @@ Research is bought at the building it belongs to: a class's at its guild, faith'
 | Alchemy Guild | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Research Tips
 
 :::tip[Priority Order]
@@ -112,3 +129,10 @@ Research is bought at the building it belongs to: a class's at its guild, faith'
 :::note[All-Class Skills]
 Skills marked as "All Classes" apply to **every** adventurer and typically offer the best value for their cost.
 :::
+
+## Read next
+
+- [Why is construction stalled?](../gameplay/buildings.md)
+- [Why did a hero leave the group?](../gameplay/adventurers.md)
+- [Why is the shop earning money but the treasury empty?](../gameplay/equipment.md)
+- [Wayward Crown Player Guide](../index.md)

@@ -1,6 +1,23 @@
 ---
 title: "Badania i umiejętności"
+description: "Gdzie kupić badania?"
 ---
+
+## Gdzie kupić badania?
+
+1. Zamki można ulepszać. Każdy poziom wymaga większego miasta, żywych bohaterów i podatków przyniesionych do skarbca; zaznacz zamek, aby zobaczyć, czego brakuje. Wyższe poziomy dodają poborców, a 2. poziom odblokowuje Faktorię, Drogę zamku i królewski zwiad.
+
+2. Twój zamek może teraz wybrać drogę. Zaznacz go, aby porównać wszystkie drogi przed podjęciem nieodwołalnej decyzji.
+
+3. Droga twojego królestwa może teraz wybrać specjalizację. Zaznacz zamek: każda niesie zysk, cenę i brak odwrotu.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Budynki](../gameplay/buildings.md)  ·  [Poszukiwacze przygód](../gameplay/adventurers.md)  ·  [Wyposażenie i sklepy](../gameplay/equipment.md)
+
+</nav>
+
+## Badania pasywnych umiejętności
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 Badania kupuje się w budynku, do którego należą: badania klasy w jej gildii, wiary w świątyni, handlu na targu, wiedzę w bibliotece, a badania drogi zamku we własnych budynkach tej drogi. Liczy się poziom najlepszego stojącego budynku danego rodzaju. Płaci się raz i zostają na całą grę, także gdy budynek upadnie.
@@ -98,8 +115,6 @@ Badania kupuje się w budynku, do którego należą: badania klasy w jej gildii,
 | Gildia alchemików | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Wskazówki dotyczące badań
 
 :::tip[Priorytetowa kolejność]
@@ -112,3 +127,10 @@ Badania kupuje się w budynku, do którego należą: badania klasy w jej gildii,
 :::note[Umiejętności ogólnoklasowe]
 Umiejętności oznaczone jako „Wszystkie klasy” dotyczą **każdego** poszukiwacza przygód i zazwyczaj oferują najlepszy stosunek wartości do kosztu.
 :::
+
+## Czytaj dalej
+
+- [Dlaczego budowa stoi?](../gameplay/buildings.md)
+- [Dlaczego bohater opuszcza grupę?](../gameplay/adventurers.md)
+- [Kiedy dochód trafi do skarbca?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

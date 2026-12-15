@@ -1,19 +1,40 @@
 ---
 title: "Haritalar ve Arazi"
+description: "Hedefe neden ulaşılamıyor?"
 ---
 
-Harita yukarıdan eğik bir açıyla, baklava biçimli karolar hâlinde görünür ve birçok arazi türü içerir.
+## Hedefe neden ulaşılamıyor?
 
----
+1. Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaştırmak için fare tekerleğini çevir.
 
-## Harita Özellikleri
+2. Karanlık arazi keşfedilmemiştir. Kahramanlar yürüdükçe sisi kaldırır; en uzağa kolcular gider. Açılan arazi haritada kalır, ama canavarlar yalnızca bir kahramanın o an görebildiği yerde görünür.
 
-| Özellik | Değer |
-|---------|-------|
-| Varsayılan boyut | 1000 x 1000 karo |
-| Ayarlanabilir aralık | 250 ~ 1000 karo |
+3. Krallığınız bir in tespit etti. Harita katmanlarını açıp kapatmak için Katmanlar'a (M) tıklayın: bilinen tehditler, ikmal, yoldaki altın, ekip işleri ve büyü menzili.
 
----
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Binalar](../gameplay/buildings.md)  ·  [Düşman Kaleleri](enemy-buildings.md)  ·  [Harita ve Kampanya Editörleri](../development/editors.md)
+
+</nav>
+
+## arazi işleri
+
+Haritada kareleri işaretle, gerisini doğru işçiler halletsin. Altın işaretlerken ödenir; iş başlamadan iptal edilirse tamamı iade edilir.
+
+Bir iş seç, sonra bir kareye tıkla ya da harita üzerinde sürükle.
+
+| Ad | İşlev |
+| --- | --- |
+| Yol | Köylüler açık, yapı bulunmayan zemine taş yol döşer. |
+| Çimen | Druidler kumu, karı, çamuru, çayırı veya ormanı açık çayırlığa dönüştürür. |
+| Ağaç | Druidler ağaç yetiştirir; kare, hareketi yavaşlatan ve görüşü kesen ormana dönüşür. |
+| Bitki | Druidler açık araziye kır çiçekleri ve çalılar eker. |
+| Dağ | Cüceler açık araziyi yavaş geçilen dağlara yükseltir. Bitişik dağ kareleri birlikte daha da yükselir. |
+| Kazı | Cüceler bir tünelin veya işaretli başka bir karenin bitişiğindeki kayayı kazar. İşaretlemek için yer altına geç. |
+| Maden | Dağdan altı mevsim boyunca mevsim başına 20 altın çıkar. |
+| Tünel | Bir dağ karesinden yol geçir. |
+| Geçit savunması | Geçidi döşe. Karakol ve kuleler düşmanı yavaşlatır. İşaret kuleleri menzili, burçlar etkiyi artırır. |
+| Asma köprü | 1–4 su karesi için kıyıyı seç. Genel bakıştan yönet, dört mevsim sonra aynı kıyıda onar. |
 
 ## Arazi Türleri
 
@@ -38,37 +59,22 @@ Harita yukarıdan eğik bir açıyla, baklava biçimli karolar hâlinde görün�
 Düşük sayılar daha hızlı hareket anlamına gelir. Yol ve Kasaba en düşük hareket maliyetine (1) sahipken, Dağ ve Bataklık en yüksek maliyete (3) sahiptir. Yolları iyi kullanmak maceraperest seyahat verimliliğini büyük ölçüde artırabilir.
 :::
 
----
+## Hazine Sandıkları
 
-## Savaş Sisi
+| Özellik | Değer |
+|---------|-------|
+| Başlangıç sayısı | 1000 × 1000 haritada 250, daha küçük haritada orantılı olarak daha az, en az 10 |
+| Altın aralığı | 20 ~ 55 altın |
+| Konum | Kasaba dışındaki geçilebilir alanlar |
 
-Harita üç görünürlük katmanına sahiptir:
+Maceraperestler hazine sandıklarının üzerinden geçtiklerinde otomatik olarak toplarlar. "Hazine Duyusu" araştırma yeteneği ile altın miktarı +%50 artar. Açılmış bir sandık, kapağı arkaya devrik hâlde oyun zamanıyla iki dakika yerinde kalır, sonra kaybolur. İnşaata engel olmaz ve üzerine konan bina onu kaldırır.
 
-| Durum | Görünüş | Açıklama |
-|-------|-----------|----------|
-| **Keşfedilmemiş** | Tamamen karanlık | Hiçbir maceraperest veya bina tarafından görülmemiş |
-| **Keşfedilmiş** | Loş | Daha önce görülmüş ama şu anda görüş alanında değil |
-| **Görünür** | Tamamen aydınlık | Şu anda bir maceraperestin veya binanın görüş alanında |
+## Harita Özellikleri
 
-**Ne, nerede çizilir.** Sizin olan her zaman çizilir: binalar, kahramanlar, köylüler, vergi tahsildarları, kervanlar ve ödül bayrakları, kimsenin görmediği yerde de. Bir in ya da antik kalıntı, herhangi bir parçası görüldüğü anda çizilir ve çizili kalır. O andan sonra kahramanlar da ini bilir ve kendiliklerinden üzerine gidebilir. Canavarlar yalnızca bir kahraman onları görürken çizilir. Bir boyutsal yarığın portalları, zeminleri görüldüğü anda mor ışık halkaları olarak çizilir.
-
-### Görüş Kaynakları
-
-| Kaynak | Görüş Menzili |
-|--------|---------------|
-| Kale | 30 karo |
-| Maceraperest (temel) | 8 karo |
-| Büyücü (menzilli) | 12 karo |
-| Kolcu (menzilli) | 11 karo |
-| Savunma binası (Ok Kulesi) | 16 karo |
-| Normal bina | 7 karo |
-| Düşman kalesi yapısı | 10 karo |
-
-:::note[Menzilli Maceraperest Görüşü]
-Büyücüler ve Kolcular tam olarak saldırı menzilleri kadar uzağı görür (12 ve 11 karo), böylece oyuncular saldırılan hedefleri görebilir.
-:::
-
----
+| Özellik | Değer |
+|---------|-------|
+| Varsayılan boyut | 1000 x 1000 karo |
+| Ayarlanabilir aralık | 250 ~ 1000 karo |
 
 ## Harita Oluşturma
 
@@ -80,14 +86,9 @@ Sandbox haritaları her seferinde rastgele yapılır:
 4. Hazine sandıkları vahşi doğaya dağıtılır: 1000 × 1000 karoluk bir haritada 250, daha küçük bir haritada alanıyla orantılı olarak daha az, ama asla 10'dan az
 5. Düşman kaleleri Kaleden uzağa yerleştirilir
 
----
+## Sırada ne var?
 
-## Hazine Sandıkları
-
-| Özellik | Değer |
-|---------|-------|
-| Başlangıç sayısı | 1000 × 1000 haritada 250, daha küçük haritada orantılı olarak daha az, en az 10 |
-| Altın aralığı | 20 ~ 55 altın |
-| Konum | Kasaba dışındaki geçilebilir alanlar |
-
-Maceraperestler hazine sandıklarının üzerinden geçtiklerinde otomatik olarak toplarlar. "Hazine Duyusu" araştırma yeteneği ile altın miktarı +%50 artar. Açılmış bir sandık, kapağı arkaya devrik hâlde oyun zamanıyla iki dakika yerinde kalır, sonra kaybolur. İnşaata engel olmaz ve üzerine konan bina onu kaldırır.
+- [İnşaat neden durdu?](../gameplay/buildings.md)
+- [Baskınları nasıl durdururum?](enemy-buildings.md)
+- [Oynanabilir bir harita nasıl yapılır?](../development/editors.md)
+- [Wayward Crown](../index.md)

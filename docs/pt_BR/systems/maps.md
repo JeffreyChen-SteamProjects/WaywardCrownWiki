@@ -1,19 +1,40 @@
 ---
 title: "Mapas e Terreno"
+description: "Por que ninguém chega ao destino?"
 ---
 
-O mapa é visto de cima, em ângulo, em casas em forma de losango, e tem muitos tipos de terreno.
+## Por que ninguém chega ao destino?
 
----
+1. Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a roda do mouse para dar zoom.
 
-## Especificações do Mapa
+2. Terreno escuro é inexplorado. Heróis afastam a névoa conforme caminham, e patrulheiros alcançam mais longe. Terrenos revelados permanecem no mapa, mas monstros só aparecem onde um herói consegue vê-los no momento.
 
-| Propriedade | Valor |
-|-------------|-------|
-| Tamanho padrão | 1000 x 1000 tiles |
-| Faixa ajustável | 250 ~ 1000 tiles |
+3. Seu reino avistou um covil. Clique em Camadas (M) para alternar sobreposições no mapa: ameaças conhecidas, abastecimento, ouro em trânsito, obras da equipe e alcance de feitiços.
 
----
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Construções](../gameplay/buildings.md)  ·  [Fortalezas Inimigas](enemy-buildings.md)  ·  [Editores de Mapas e Campanhas](../development/editors.md)
+
+</nav>
+
+## obras de terreno
+
+Marque casas no mapa e os trabalhadores certos cuidam do resto. O ouro é cobrado ao marcar e devolvido integralmente se você cancelar antes de a obra começar.
+
+Escolha uma obra e clique numa casa ou arraste pelo mapa.
+
+| Nome | Função |
+| --- | --- |
+| Estrada | Aldeões pavimentam estrada de pedra em terreno aberto e sem construções. |
+| Grama | Druidas convertem areia, neve, lama, prado florido ou floresta de volta em planície aberta. |
+| Árvore | Druidas erguem árvores, transformando a casa em floresta que reduz o movimento e bloqueia a visão. |
+| Plantas | Druidas semeiam flores silvestres e arbustos em terreno aberto. |
+| Montanha | Anões erguem terreno aberto em montanhas lentas de atravessar. Casas de montanha adjacentes sobem mais alto juntas. |
+| Escavar | Anões escavam rocha adjacente a um túnel ou a outra casa marcada. Alterne para o subterrâneo para marcar. |
+| Mina | Extraia 20 de ouro por estação durante seis estações. |
+| Túnel | Abra uma estrada por uma casa de montanha. |
+| Passo fortificado | Pavimente a passagem. Postos e torres atrasam inimigos. Faróis ampliam o alcance e bastiões reforçam o efeito. |
+| Ponte levadiça | Escolha a margem para cruzar 1–4 casas. Controle na visão geral e conserte na mesma margem após quatro estações. |
 
 ## Tipos de Terreno
 
@@ -38,37 +59,22 @@ O mapa é visto de cima, em ângulo, em casas em forma de losango, e tem muitos 
 Números menores significam movimento mais rápido. Estrada e Cidade têm o menor custo de movimento (1), enquanto Montanha e Pântano têm o maior (3). Fazer bom uso das estradas pode melhorar significativamente a eficiência de deslocamento dos aventureiros.
 :::
 
----
+## Baús de Tesouro
 
-## Névoa de Guerra
+| Propriedade | Valor |
+|-------------|-------|
+| Quantidade inicial | 250 num mapa de 1000 × 1000, proporcionalmente num menor, no mínimo 10 |
+| Faixa de ouro | 20 ~ 55g |
+| Localização | Áreas transitáveis fora das Cidades |
 
-O mapa possui três camadas de visibilidade:
+Os aventureiros coletam automaticamente os baús de tesouro ao passar por eles. Com a habilidade de pesquisa "Sentido para Tesouros", o ouro é aumentado em +50%. Um baú aberto fica onde estava, com a tampa jogada para trás, por dois minutos de jogo e depois some. Ele não impede a construção, e o edifício colocado sobre ele o remove.
 
-| Estado | Aparência | Descrição |
-|--------|--------|-----------|
-| **Inexplorado** | Totalmente escuro | Nunca visto por nenhum aventureiro ou construção |
-| **Explorado** | Escurecido | Visto anteriormente, mas não está atualmente na linha de visão |
-| **Visível** | Totalmente iluminado | Atualmente dentro da linha de visão de um aventureiro ou construção |
+## Especificações do Mapa
 
-**O que é desenhado, e onde.** O que é seu é sempre desenhado: construções, heróis, aldeões, coletores, caravanas e bandeiras de recompensa, também em terreno que ninguém vê. Um covil ou uma ruína antiga é desenhado assim que qualquer parte dele foi vista, e continua desenhado. A partir daí os heróis também conhecem o covil e podem atacá-lo por conta própria. Monstros só são desenhados enquanto um herói os vê. Os portais de uma fenda dimensional são desenhados como anéis de luz violeta assim que seu terreno foi visto.
-
-### Fontes de Visão
-
-| Fonte | Alcance de Visão |
-|-------|-----------------|
-| Castelo | 30 tiles |
-| Aventureiro (base) | 8 tiles |
-| Mago (à distância) | 12 tiles |
-| Patrulheiro (à distância) | 11 tiles |
-| Construção defensiva (Torre de Flechas) | 16 tiles |
-| Construção regular | 7 tiles |
-| Fortaleza Inimiga | 10 tiles |
-
-:::note[Visão de Aventureiros à Distância]
-Magos e Patrulheiros enxergam exatamente até onde alcançam seus ataques (12 e 11 tiles), para que os jogadores vejam os alvos que estão atacando.
-:::
-
----
+| Propriedade | Valor |
+|-------------|-------|
+| Tamanho padrão | 1000 x 1000 tiles |
+| Faixa ajustável | 250 ~ 1000 tiles |
 
 ## Geração de Mapas
 
@@ -80,14 +86,9 @@ Os mapas do modo sandbox são feitos ao acaso a cada vez:
 4. Baús de tesouro são espalhados pela região selvagem: 250 num mapa de 1000 × 1000 tiles, menos num mapa menor, na proporção da sua área, nunca menos de 10
 5. As Fortalezas Inimigas são postas longe do Castelo
 
----
+## Leia também
 
-## Baús de Tesouro
-
-| Propriedade | Valor |
-|-------------|-------|
-| Quantidade inicial | 250 num mapa de 1000 × 1000, proporcionalmente num menor, no mínimo 10 |
-| Faixa de ouro | 20 ~ 55g |
-| Localização | Áreas transitáveis fora das Cidades |
-
-Os aventureiros coletam automaticamente os baús de tesouro ao passar por eles. Com a habilidade de pesquisa "Sentido para Tesouros", o ouro é aumentado em +50%. Um baú aberto fica onde estava, com a tampa jogada para trás, por dois minutos de jogo e depois some. Ele não impede a construção, e o edifício colocado sobre ele o remove.
+- [Por que a obra parou?](../gameplay/buildings.md)
+- [Como impedir novos ataques?](enemy-buildings.md)
+- [Como criar um mapa jogável?](../development/editors.md)
+- [Wayward Crown](../index.md)

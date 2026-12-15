@@ -1,14 +1,50 @@
 ---
 title: "Sự kiện ngẫu nhiên"
+description: "Quyết định nào có thể chờ?"
 ---
 
-Trò chơi kích hoạt các sự kiện ngẫu nhiên theo khoảng thời gian đều đặn, tạo thêm tính bất ngờ cho lối chơi. Cường độ sự kiện tăng giảm linh hoạt dựa trên số lượng nhà phiêu lưu của bạn. Chiến dịch hướng dẫn có sẵn không bao giờ gieo ra động đất hay sự kiện đặt một công trình mới lên bản đồ.
+## Quyết định nào có thể chờ?
 
-Thẻ khoản vay có biểu tượng thư niêm phong; lời mời mới chỉ phát một âm báo nhẹ theo âm lượng hiệu ứng đã đặt. Lời mời và các khoản cho vay chưa hoàn trả nằm chờ ở đầu trang Biên niên sử, dưới con dấu tròn có dấu “?” (những việc đang chờ bạn quyết định), mà không tạm dừng trò chơi; phím N mở biên niên sử ở mục sự kiện vương quốc. Thẻ khoản vay nêu tiền gốc cần trả ngay, thời hạn, khoản hoàn trả và tổn thất tối đa; từ chối hoặc bỏ qua lời mời không mất phí. Trình sửa bản đồ và chiến dịch lưu nhóm sự kiện: thiết lập màn chơi ưu tiên hơn chiến dịch, rồi đến bản đồ; kế thừa khác với tắt tất cả nhóm. Mỗi nhóm thêm các sự kiện ngẫu nhiên của riêng mình (xem phần Nhóm sự kiện bên dưới); màn chơi không bật nhóm nào thì chỉ có các sự kiện thông thường. Thẻ khoản vay xuống dòng theo chiều rộng thanh bên và có thể cuộn dọc khi cần để đọc đầy đủ mọi điều kiện. Mỗi thẻ là một lá thư trên giấy da dưới dấu niêm sáp màu vàng của việc đang chờ bạn quyết định: thư còn niêm phong chỉ ghi tiêu đề và thời gian còn lại, bấm “Bóc dấu niêm” (hoặc Space trên nút đó) mới mở cả lá thư, các con số chính xếp thành một bảng nhỏ khi có (khoản vay và đơn hàng mỗi thứ ba dòng) và các lựa chọn đóng cùng dấu niêm; thư đã mở sẽ luôn mở.
+1. Trên cùng là việc chờ quyết định, bên dưới là biên niên sử vương quốc. Lọc theo chủ đề phía trên, hoặc nhấn N xem sự kiện vương quốc và J xem nhật ký. Hoàn thành mọi nhiệm vụ bắt buộc
 
-Khi còn khoản vay chưa tất toán, phần xem trước màn tiếp theo tách riêng ngân khố hiện tại, vốn gốc hoàn lại không lãi và vàng dự kiến chuyển sang. Áp dụng quy tắc ngân khố của màn đích; xem trước không trả tiền.
+2. Vương quốc vừa tự kích hoạt một sức ép. Mở thẻ Vương quốc (K) hoặc Biên niên sử để xem nguyên nhân, cách hóa giải và thời gian còn lại.
 
----
+3. Anh hùng của bạn vừa phát hiện một di tích cổ. Chọn nó (hoặc xem Biên niên sử) để biết các phương án và chi phí. Chưa tốn vàng trước khi quyết định, và bỏ mặc cũng không mất gì.
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Trang bị và cửa hàng](../gameplay/equipment.md)  ·  [Căn cứ kẻ thù](enemy-buildings.md)  ·  [Chế độ chiến dịch](campaigns.md)
+
+</nav>
+
+## Chiến lược đối phó
+
+:::tip[Sự kiện đe dọa]
+- Luôn duy trì lực lượng phòng thủ gồm Vệ binh và Tháp bắn tên
+- Trong các sự kiện xâm lăng, đảm bảo có đủ sức chiến đấu xung quanh Lâu đài
+- Gửi lệnh truy nã để phá hủy Hang Rồng và Phường hội nổi loạn càng sớm càng tốt
+- Cả hai đều được đánh dấu trên bản đồ ngay khi xuất hiện: nhấp vào để xem máu, và đặt lệnh «Tiêu diệt» lên nó để cử anh hùng đến san phẳng
+:::
+
+:::tip[Tận dụng sự kiện tăng cường]
+- Trong XP gấp đôi, cho nhà phiêu lưu chiến đấu nhiều nhất có thể để lên cấp
+- Trong Cơn sốt xây dựng, tận dụng cơ hội để mở rộng
+- Trong Làn sóng tuyển mộ, đảm bảo bạn có đủ công trình tuyển mộ
+:::
+
+## Ngày, đêm và thời tiết
+
+Một ván chơi tự do có thể bắt đầu với ngày đêm luân chuyển, với thời tiết, hoặc cả hai; mỗi thứ được chọn riêng, và không thứ nào là sự kiện: không có gì phải đáp lại.
+
+- **Một ngày** dài 8, 12 hoặc 16 phút trong game tùy chọn: bình minh, ban ngày, hoàng hôn và ban đêm. Thanh trên cùng cho biết ngày thứ mấy, buổi nào và thời tiết, còn chú thích cho biết điều gì đến tiếp theo và khi nào. Dự báo luôn đúng với điều sẽ đến.
+- **Mưa và giông bão** giữ chân bất kỳ ai đi ngoài đường, anh hùng hay quái vật, nhiều nhất một lượt trong mười lượt. Trên đường thì không bị ảnh hưởng.
+- **Tuyết** rơi thường xuyên ở vùng lạnh, nơi mặt đất phần lớn phủ tuyết, hiếm khi ở vùng ôn hòa, và không bao giờ ở sa mạc hay đầm lầy. Tuyết rơi từ bầu trời nhiều mây: không bao giờ ngay sau trời quang đãng hay giông bão, và giông bão cũng không đến ngay sau tuyết. Giống như mưa, tuyết giữ chân bất kỳ ai đi ngoài đường nhiều nhất một lượt trong mười lượt (đường đã được giẫm sạch), và trận tuyết dày nhất rút ngắn tầm nhìn của anh hùng và công trình 8%; sương mù lấy đi tới 15%. Bông tuyết lặng lẽ rơi xuống bản đồ trong ánh sáng nhạt và lạnh, và nhật ký ghi lại khi tuyết bắt đầu rơi.
+- **Tuyết đọng lại.** Khi tuyết rơi, tuyết dồn dần trên mặt đất: trận tuyết dày nhất phủ kín trong khoảng 4 phút, và khi ngừng rơi tuyết tan trong khoảng 8 phút, lâu gấp ba ở vùng lạnh. Lớp mỏng nằm thành từng mảng rồi lan ra phủ kín; mặt nước không bao giờ trắng, còn đường bị giẫm chỉ trắng một chút. Công trình, lâu đài, trại địch, vật trang trí và cây cối có một lớp tuyết trên đỉnh; người đi lại thì không. Đây chỉ là hình ảnh: không thay đổi gì trong lối chơi và được lưu cùng ván chơi.
+- **Sương mù và ban đêm** rút ngắn tầm nhìn của anh hùng và công trình nhiều nhất một phần tư, kể cả khi có tuyết rơi. Gần lâu đài và các công trình của vương quốc, cửa sổ sáng đèn và ban đêm không lấy đi gì; cung thủ không bao giờ nhìn gần hơn tầm bắn của mình.
+- **Gió** lấy đi một phần mười sát thương của tên, tên nỏ và lao. Phép thuật không bị gió thổi lệch.
+- **Bão cát hoặc sương mù dày đặc** thay chỗ thời tiết ở nơi nó chi phối cùng một thứ: hai thứ không bao giờ cộng dồn.
+- **Quái vật có giờ giấc riêng.** Bộ xương, thây ma, hồn ma, giáo đồ, nhện và chuột chậm chạp vào ban ngày; yêu tinh, orc, cướp, harpy và bộ binh quân đoàn chậm chạp vào ban đêm. Quỷ khổng lồ, sói và rồng thì không kể ngày đêm.
+- **Lần cuối nhìn thấy.** Quái vật đi khỏi tầm nhìn của vương quốc sẽ để lại một dấu hỏi mờ dần ở nơi nó được thấy lần cuối. Đó là dấu hiệu, không phải quái vật: nó biến mất khi quái vật được thấy lại hoặc khi nơi đó được quan sát.
 
 ## Quy tắc kích hoạt sự kiện
 
@@ -18,8 +54,6 @@ Khi còn khoản vay chưa tất toán, phần xem trước màn tiếp theo tá
 | Khoảng thời gian kiểm tra | Mỗi phút |
 | Xác suất kích hoạt | 60% |
 | Thời gian hồi sự kiện | Khoảng 2 phút |
-
----
 
 ## Sự kiện đe dọa
 
@@ -51,8 +85,6 @@ Gây áp lực lên người chơi trong thời gian diễn ra và yêu cầu ph
 | **Thách đấu quán quân** | Tức thì | 2 | Một quái vật quán quân lảng vảng trong lãnh địa. Nguy hiểm — nhưng đáng giá |
 | **Quái vật nổi dậy** | 70 giây | 2 | Mọi quái vật xuất hiện lúc này đều từ lão luyện trở lên |
 
----
-
 ## Sự kiện tăng cường
 
 Mang lại lợi ích hoặc sức mạnh cho người chơi.
@@ -76,8 +108,6 @@ Mang lại lợi ích hoặc sức mạnh cho người chơi.
 | **Trí tuệ chia sẻ** | 60 giây | 1 | 30% XP kiếm được chia sẻ cho tất cả nhà phiêu lưu |
 | **Bẻ cong thời gian** | 60 giây | 1 | Tất cả bộ đếm chạy gấp 2 lần — bao gồm cả sinh quái! |
 
----
-
 ## Sự kiện tức thì
 
 Có hiệu lực ngay lập tức, không có thời lượng.
@@ -100,8 +130,6 @@ Có hiệu lực ngay lập tức, không có thời lượng.
 | **Nhân bản** | 1 | Một nhà phiêu lưu ngẫu nhiên bị nhân đôi! |
 | **Nghênh đón anh hùng** | 1 | Các thi nhân lang thang ca ngợi hội của bạn — danh tiếng tăng vọt |
 
----
-
 ## Sự kiện cấu trúc
 
 Tạo ra các cấu trúc bản đồ lâu dài.
@@ -112,8 +140,6 @@ Tạo ra các cấu trúc bản đồ lâu dài.
 | **Phường hội nổi loạn** | 80 giây | Một phường hội thù địch xuất hiện và sinh ra kẻ thù. Phá hủy nó! |
 | **Tàn tích cổ đại** | 90 giây | Tàn tích xuất hiện trên bản đồ. Ai đến trước nhận thưởng! |
 | **Khe nứt chiều không** | 60 giây | Cổng dịch chuyển xuất hiện và dịch chuyển nhà phiêu lưu ngẫu nhiên |
-
----
 
 ## Nhóm sự kiện
 
@@ -229,33 +255,9 @@ Khi bật nhóm “Chuyện bang hội”, một hội có thể chia rẽ về 
 
 Khi bật nhóm “Chuyện bang hội”, một bậc thầy đã nghỉ hưu có thể đề nghị ghé thăm khi có anh hùng của bạn còn kỹ năng nghề chưa học. Thầy dựng chỗ dạy cạnh một ngôi nhà trong làng hoặc ngay bên ngoài lâu đài. Bạn có 30 giây để chọn: tài trợ ba buổi học với 150 vàng, hoặc để anh hùng tự trả, bạn không tốn gì. Thầy đi bộ vào từ biên giới, và các buổi học diễn ra tới 180 giây sau khi bạn chọn. Anh hùng cùng nghề với thầy và có cấp thấp hơn thầy tự nguyện đến, mỗi lần hai người, mỗi người một buổi cho mỗi lần đến. Một buổi học mất 20 giây và cho cố định 25 XP, không được các khoản thưởng XP tăng thêm. Học phí là 50 vàng từ túi anh hùng, trừ khi khoản tài trợ của bạn chi trả. Anh hùng bị thương giữa buổi được hoàn phần học phí chưa dùng và có thể quay lại học tiếp. Thầy không dạy kỹ năng nào: kỹ năng vẫn đến miễn phí ở cấp thường lệ. Sau đó các buổi học đang dở được thêm 20 giây, thầy rời đi và khoản tài trợ chưa dùng được hoàn lại. Từ chối thì miễn phí.
 
----
+## Đọc tiếp
 
-## Ngày, đêm và thời tiết
-
-Một ván chơi tự do có thể bắt đầu với ngày đêm luân chuyển, với thời tiết, hoặc cả hai; mỗi thứ được chọn riêng, và không thứ nào là sự kiện: không có gì phải đáp lại.
-
-- **Một ngày** dài 8, 12 hoặc 16 phút trong game tùy chọn: bình minh, ban ngày, hoàng hôn và ban đêm. Thanh trên cùng cho biết ngày thứ mấy, buổi nào và thời tiết, còn chú thích cho biết điều gì đến tiếp theo và khi nào. Dự báo luôn đúng với điều sẽ đến.
-- **Mưa và giông bão** giữ chân bất kỳ ai đi ngoài đường, anh hùng hay quái vật, nhiều nhất một lượt trong mười lượt. Trên đường thì không bị ảnh hưởng.
-- **Tuyết** rơi thường xuyên ở vùng lạnh, nơi mặt đất phần lớn phủ tuyết, hiếm khi ở vùng ôn hòa, và không bao giờ ở sa mạc hay đầm lầy. Tuyết rơi từ bầu trời nhiều mây: không bao giờ ngay sau trời quang đãng hay giông bão, và giông bão cũng không đến ngay sau tuyết. Giống như mưa, tuyết giữ chân bất kỳ ai đi ngoài đường nhiều nhất một lượt trong mười lượt (đường đã được giẫm sạch), và trận tuyết dày nhất rút ngắn tầm nhìn của anh hùng và công trình 8%; sương mù lấy đi tới 15%. Bông tuyết lặng lẽ rơi xuống bản đồ trong ánh sáng nhạt và lạnh, và nhật ký ghi lại khi tuyết bắt đầu rơi.
-- **Tuyết đọng lại.** Khi tuyết rơi, tuyết dồn dần trên mặt đất: trận tuyết dày nhất phủ kín trong khoảng 4 phút, và khi ngừng rơi tuyết tan trong khoảng 8 phút, lâu gấp ba ở vùng lạnh. Lớp mỏng nằm thành từng mảng rồi lan ra phủ kín; mặt nước không bao giờ trắng, còn đường bị giẫm chỉ trắng một chút. Công trình, lâu đài, trại địch, vật trang trí và cây cối có một lớp tuyết trên đỉnh; người đi lại thì không. Đây chỉ là hình ảnh: không thay đổi gì trong lối chơi và được lưu cùng ván chơi.
-- **Sương mù và ban đêm** rút ngắn tầm nhìn của anh hùng và công trình nhiều nhất một phần tư, kể cả khi có tuyết rơi. Gần lâu đài và các công trình của vương quốc, cửa sổ sáng đèn và ban đêm không lấy đi gì; cung thủ không bao giờ nhìn gần hơn tầm bắn của mình.
-- **Gió** lấy đi một phần mười sát thương của tên, tên nỏ và lao. Phép thuật không bị gió thổi lệch.
-- **Bão cát hoặc sương mù dày đặc** thay chỗ thời tiết ở nơi nó chi phối cùng một thứ: hai thứ không bao giờ cộng dồn.
-- **Quái vật có giờ giấc riêng.** Bộ xương, thây ma, hồn ma, giáo đồ, nhện và chuột chậm chạp vào ban ngày; yêu tinh, orc, cướp, harpy và bộ binh quân đoàn chậm chạp vào ban đêm. Quỷ khổng lồ, sói và rồng thì không kể ngày đêm.
-- **Lần cuối nhìn thấy.** Quái vật đi khỏi tầm nhìn của vương quốc sẽ để lại một dấu hỏi mờ dần ở nơi nó được thấy lần cuối. Đó là dấu hiệu, không phải quái vật: nó biến mất khi quái vật được thấy lại hoặc khi nơi đó được quan sát.
-
-## Chiến lược đối phó
-
-:::tip[Sự kiện đe dọa]
-- Luôn duy trì lực lượng phòng thủ gồm Vệ binh và Tháp bắn tên
-- Trong các sự kiện xâm lăng, đảm bảo có đủ sức chiến đấu xung quanh Lâu đài
-- Gửi lệnh truy nã để phá hủy Hang Rồng và Phường hội nổi loạn càng sớm càng tốt
-- Cả hai đều được đánh dấu trên bản đồ ngay khi xuất hiện: nhấp vào để xem máu, và đặt lệnh «Tiêu diệt» lên nó để cử anh hùng đến san phẳng
-:::
-
-:::tip[Tận dụng sự kiện tăng cường]
-- Trong XP gấp đôi, cho nhà phiêu lưu chiến đấu nhiều nhất có thể để lên cấp
-- Trong Cơn sốt xây dựng, tận dụng cơ hội để mở rộng
-- Trong Làn sóng tuyển mộ, đảm bảo bạn có đủ công trình tuyển mộ
-:::
+- [Khi nào tiền về kho bạc?](../gameplay/equipment.md)
+- [Làm sao để ngăn các đợt tập kích?](enemy-buildings.md)
+- [Nhiệm vụ tiếp theo yêu cầu gì?](campaigns.md)
+- [Wayward Crown](../index.md)

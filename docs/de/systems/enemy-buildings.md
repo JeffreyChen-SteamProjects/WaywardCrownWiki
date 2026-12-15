@@ -1,10 +1,45 @@
 ---
 title: "Feindliche Festungen"
+description: "Wie stoppe ich die Überfälle?"
 ---
 
-Feindliche Festungen sind über die Karte verstreute Feindbasen. Sie halten eigene Wachen, und die meisten überfallen deine Stadt (siehe *Raubzüge der Unterschlüpfe* unten).
+## Wie stoppe ich die Überfälle?
 
----
+1. Dein Königreich hat ein Nest gesichtet. Klicke auf „Ebenen“ (M), um Kartenüberlagerungen einzublenden: bekannte Bedrohungen, Versorgung, Gold unterwegs, Bauarbeiten und Zauberreichweite.
+
+2. Drücken, dann auf der Karte dorthin klicken, wo die Flagge stehen soll. Die Helden entscheiden selbst, ob die Belohnung den Weg lohnt. Alle Pflichtaufgaben erfüllen
+
+3. Rettungsflaggen locken Begleiter an. Prüfe die Chancen und erlasse einen Jagdbefehl.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Auftragssystem](../gameplay/bounties.md)  ·  [Feinde](../gameplay/enemies.md)  ·  [Karten und Gelände](maps.md)
+
+</nav>
+
+## Festungen angreifen
+
+### Angriffsablauf
+
+1. Abenteurer erreichen die Umgebung der Festung
+2. Zuerst bekämpfen sie die **Wächterfeinde** (bis zu 3); die Wächter gehen auch auf jeden los, der den Schatz plündert oder die Mauern angreift, selbst aus der Ferne
+3. In der Nähe der Festung können sie **Gold stehlen**, aber nicht mitten im Kampf: Der Diebstahl wartet, bis der Kampf vorbei ist
+4. Sobald das Gold aufgebraucht ist, können sie die **Mauern angreifen**
+5. Wenn die LP der Mauern null erreichen, wird die Festung zerstört
+
+### Strategietipps
+
+:::tip[Festungen effektiv zerstören]
+1. Platziere einen **Auftrag** (mit hoher Belohnung) in der Nähe der Festung
+2. Stelle sicher, dass du genug Fernkampf-Abenteurer hast (Magier / Waldläufer)
+3. Magier (Angriffsreichweite 12) und Waldläufer (Angriffsreichweite 11) können aus sicherer Entfernung angreifen
+4. Nimm Wachen mit, um deine Fernkämpfer zu schützen
+5. Halte Baumeister bereit, um beschädigte Gebäude zu reparieren
+:::
+
+:::caution[Hinweis]
+Das Angreifen von Festungsmauern **gewährt keine Erfahrung**. Nur das Besiegen der Wächterfeinde gibt Erfahrung. Das Schleifen einer Festung bringt +25 Ruhm und zahlt eine darauf ausgesetzte Belohnung aus; Beute fällt keine.
+:::
 
 ## Festungstypen
 
@@ -44,89 +79,6 @@ Feindliche Festungen sind über die Karte verstreute Feindbasen. Sie halten eige
 Die Goblinfestung und die Untotenborg können jeweils höchstens einmal auf der gesamten Karte vorkommen.
 :::
 
----
-
-## Festungswerte
-
-| Wert | Betrag |
-|------|--------|
-| LP | 2.500 |
-| Maximale Wachen | 3 |
-| Wachen-Nachschub | Eine alle 30 Sekunden bis zum Maximum |
-| Golddiebstahl | 5g × (1 + luck ÷ 10) |
-| Angriffsschaden | 8 + ATK/4 |
-| Diebstahl-Abklingzeit | 9 Sekunden |
-
----
-
-## Spawn-Regeln für Festungen
-
-| Regel | Wert |
-|-------|------|
-| Mindestabstand zur Burg | 60 Felder |
-| Mindestabstand zwischen Festungen | 30 Felder |
-| Standardanzahl | 3 (in den Schwierigkeitseinstellungen anpassbar) |
-
-## Die Monster kehren zurück
-
-Steht auf der Karte keine Festung mehr, kehren die Monster zurück, um eine wieder aufzubauen:
-
-| Schritt | Was passiert |
-|------|-------------|
-| Verzögerung | Etwa 3 Minuten nach dem Fall der letzten Festung |
-| Trupp | Fünf Monster einer der Festungsarten der Karte kommen vom nächsten Kartenrand herein |
-| Ort | Einer der alten Festungsplätze, weit weg von der Burg und abseits deiner Gebäude |
-| Baustelle | Sobald drei ihn erreichen: die Festung mit etwa einem Drittel ihrer Mauern; sie bringt nichts hervor und schickt keinen Raubzug |
-| Fertig | Nach 2 Minuten steht sie vollständig als gewöhnliche Festung |
-| Gestoppt | Töte den Trupp unterwegs oder schleife die Baustelle; der nächste Versuch folgt 5 Minuten später |
-
-Eine Karte bekommt nie mehr Festungen zurück, als sie zu Beginn hatte, und eine Karte, die ohne Festung begann, bekommt nie eine.
-
----
-
-## Festungen angreifen
-
-### Angriffsablauf
-
-1. Abenteurer erreichen die Umgebung der Festung
-2. Zuerst bekämpfen sie die **Wächterfeinde** (bis zu 3); die Wächter gehen auch auf jeden los, der den Schatz plündert oder die Mauern angreift, selbst aus der Ferne
-3. In der Nähe der Festung können sie **Gold stehlen**, aber nicht mitten im Kampf: Der Diebstahl wartet, bis der Kampf vorbei ist
-4. Sobald das Gold aufgebraucht ist, können sie die **Mauern angreifen**
-5. Wenn die LP der Mauern null erreichen, wird die Festung zerstört
-
-### Strategietipps
-
-:::tip[Festungen effektiv zerstören]
-1. Platziere einen **Auftrag** (mit hoher Belohnung) in der Nähe der Festung
-2. Stelle sicher, dass du genug Fernkampf-Abenteurer hast (Magier / Waldläufer)
-3. Magier (Angriffsreichweite 12) und Waldläufer (Angriffsreichweite 11) können aus sicherer Entfernung angreifen
-4. Nimm Wachen mit, um deine Fernkämpfer zu schützen
-5. Halte Baumeister bereit, um beschädigte Gebäude zu reparieren
-:::
-
-:::caution[Hinweis]
-Das Angreifen von Festungsmauern **gewährt keine Erfahrung**. Nur das Besiegen der Wächterfeinde gibt Erfahrung. Das Schleifen einer Festung bringt +25 Ruhm und zahlt eine darauf ausgesetzte Belohnung aus; Beute fällt keine.
-:::
-
----
-
-## Fraktionsgruppen
-
-Festungen sind nach Fraktionen gruppiert. Im Sandkasten-Modus kannst du bestimmte Fraktionen auswählen:
-
-| Fraktion | Enthaltene Festungen |
-|----------|---------------------|
-| **Schleim** | Schleimtümpel, Seuchenbrutstätte, Giftspuckersumpf |
-| **Goblin** | Goblinlager, Goblinfestung, Goblin-Wachturm, Ork-Kriegslager, Schamanenhütte |
-| **Untote** | Friedhof, Untotenborg, Dunkler Schrein, Nekromantengruft, Geisterhügelgrab, Fluchsteinkreis |
-| **Drache** | Drachennest |
-| **Bestien** | Spinnennest, Wolfsbau, Rattenbau, Trollhöhle, Harpyienhorst, Fledermaushöhle |
-| **Banditen** | Banditenlager, Saboteursversteck |
-| **Wüste** | Sandgrab, Skorpionbau, Versunkenes Heiligtum |
-| **Legion** | Panzerkaserne, Belagerungslager |
-
----
-
 ## Raubzüge der Unterschlüpfe
 
 Jede Festung überfällt nach ihrer Art:
@@ -161,3 +113,59 @@ Jede Festung überfällt nach ihrer Art:
 - Die Zerstörung beendet die Raubzüge und bringt der Krone die Hälfte des verbliebenen Horts; was Helden vorher geplündert haben, gehört ihnen.
 - Wer einen Unterschlupf auswählt, sieht, wer dort lebt und was dagegen hilft, wann der nächste Raubzug aufbricht und was die Zerstörung einbrächte.
 - Andere Unterschlüpfe überfallen die Stadt nach dem Standard (zuerst nach 10:00, dann alle 6:40, 3 bis 6 Angreifer); Spinnennest, Wolfsbau und Rattenbau schicken keine.
+
+## Die Monster kehren zurück
+
+Steht auf der Karte keine Festung mehr, kehren die Monster zurück, um eine wieder aufzubauen:
+
+| Schritt | Was passiert |
+|------|-------------|
+| Verzögerung | Etwa 3 Minuten nach dem Fall der letzten Festung |
+| Trupp | Fünf Monster einer der Festungsarten der Karte kommen vom nächsten Kartenrand herein |
+| Ort | Einer der alten Festungsplätze, weit weg von der Burg und abseits deiner Gebäude |
+| Baustelle | Sobald drei ihn erreichen: die Festung mit etwa einem Drittel ihrer Mauern; sie bringt nichts hervor und schickt keinen Raubzug |
+| Fertig | Nach 2 Minuten steht sie vollständig als gewöhnliche Festung |
+| Gestoppt | Töte den Trupp unterwegs oder schleife die Baustelle; der nächste Versuch folgt 5 Minuten später |
+
+Eine Karte bekommt nie mehr Festungen zurück, als sie zu Beginn hatte, und eine Karte, die ohne Festung begann, bekommt nie eine.
+
+## Festungswerte
+
+| Wert | Betrag |
+|------|--------|
+| LP | 2.500 |
+| Maximale Wachen | 3 |
+| Wachen-Nachschub | Eine alle 30 Sekunden bis zum Maximum |
+| Golddiebstahl | 5g × (1 + luck ÷ 10) |
+| Angriffsschaden | 8 + ATK/4 |
+| Diebstahl-Abklingzeit | 9 Sekunden |
+
+## Spawn-Regeln für Festungen
+
+| Regel | Wert |
+|-------|------|
+| Mindestabstand zur Burg | 60 Felder |
+| Mindestabstand zwischen Festungen | 30 Felder |
+| Standardanzahl | 3 (in den Schwierigkeitseinstellungen anpassbar) |
+
+## Fraktionsgruppen
+
+Festungen sind nach Fraktionen gruppiert. Im Sandkasten-Modus kannst du bestimmte Fraktionen auswählen:
+
+| Fraktion | Enthaltene Festungen |
+|----------|---------------------|
+| **Schleim** | Schleimtümpel, Seuchenbrutstätte, Giftspuckersumpf |
+| **Goblin** | Goblinlager, Goblinfestung, Goblin-Wachturm, Ork-Kriegslager, Schamanenhütte |
+| **Untote** | Friedhof, Untotenborg, Dunkler Schrein, Nekromantengruft, Geisterhügelgrab, Fluchsteinkreis |
+| **Drache** | Drachennest |
+| **Bestien** | Spinnennest, Wolfsbau, Rattenbau, Trollhöhle, Harpyienhorst, Fledermaushöhle |
+| **Banditen** | Banditenlager, Saboteursversteck |
+| **Wüste** | Sandgrab, Skorpionbau, Versunkenes Heiligtum |
+| **Legion** | Panzerkaserne, Belagerungslager |
+
+## Weiterlesen
+
+- [Warum nimmt niemand den Auftrag an?](../gameplay/bounties.md)
+- [Welcher Gegner ist gefährlich?](../gameplay/enemies.md)
+- [Warum ist das Ziel unerreichbar?](maps.md)
+- [Wayward Crown](../index.md)

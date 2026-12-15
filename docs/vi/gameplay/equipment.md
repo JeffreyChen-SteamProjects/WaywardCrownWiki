@@ -1,10 +1,40 @@
 ---
 title: "Trang bị và cửa hàng"
+description: "Khi nào tiền về kho bạc?"
 ---
 
-Nhà phiêu lưu tự động mua trang bị và vật phẩm tiêu hao tại các cửa hàng gần Lâu đài.
+## Khi nào tiền về kho bạc?
 
----
+1. Anh hùng có những nhu cầu riêng: nghỉ ở Quán trọ hoặc hội quán, mua vũ khí và giáp ở Lò rèn, mua thuốc ở Chợ. Một thị trấn phục vụ tốt sẽ giữ đồng tiền quay vòng, và vương triều thu phần trên mọi giao dịch.
+
+2. Cửa hàng giữ phần thuế của vương triều trong két cho đến khi Người thu thuế mang về. Chọn cửa hàng để ưu tiên thu két đó trước; rê chuột lên mục Vàng để xem lượng vàng còn chờ trong các két.
+
+3. Đang có vàng ứ đọng. Mở thẻ Vương quốc (K), mục Vàng bị ứ đọng, để nhảy thẳng tới từng điểm nghẽn.
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Công trình](buildings.md)  ·  [Nghiên cứu và kỹ năng](../systems/research.md)  ·  [Sự kiện ngẫu nhiên](../systems/events.md)
+
+</nav>
+
+## Hành vi mua sắm
+
+Nhà phiêu lưu tự động mua sắm khi dừng lại trong phạm vi 7 ô quanh **Chợ** hoặc **Lò rèn**.
+
+Tại Chợ, theo thứ tự:
+
+1. Uống ngay một lọ thuốc hồi máu nếu bị thương
+2. Mua Nhẫn Bùa hộ mệnh (Chợ Cấp 3)
+3. Bổ sung thuốc mang theo (tối đa 3)
+4. Mua Thuốc tăng tốc (Chợ Cấp 2, tối đa 2)
+
+Tại Lò rèn, họ mua bậc vũ khí **kế tiếp** và bậc giáp kế tiếp mà họ đủ tiền, mỗi lần ghé một bậc, tối đa bằng cấp của Lò rèn.
+
+**Chỉ cửa hàng mới bán.** Lâu đài, các hội và quán trọ không bán gì: anh hùng cần trang bị hay thuốc sẽ đi bộ tới Lò rèn hoặc Chợ (xem *Vàng của vương quốc* bên dưới).
+
+:::note[Thu nhập thuế]
+Mỗi khi nhà phiêu lưu tiêu vàng (trang bị, thuốc, học tập) hoặc kiếm vàng (tiêu diệt, rương), **20%** số tiền đó là thuế của ngân khố: 30% trong sự kiện Tăng thuế, không có gì trong sự kiện Chợ đen. Khoản thuế này chờ trong két của công trình nơi vàng được tiêu cho đến khi một người thu thuế mang nó về lâu đài.
+:::
 
 ## Hệ thống trang bị
 
@@ -26,8 +56,6 @@ Lò rèn Cấp 1 chỉ có thể bán trang bị Cấp 1. Để cung cấp trang
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Vật phẩm tiêu hao
 
@@ -67,29 +95,6 @@ Chỉ được bán khi có một Chợ đạt Cấp 2; mỗi nhà phiêu lưu m
 | **Nhẫn Bùa hộ mệnh** | 500g | Chặn một đòn gây tử vong |
 
 Chỉ được bán khi có một Chợ đạt Cấp 3.
-
----
-
-## Hành vi mua sắm
-
-Nhà phiêu lưu tự động mua sắm khi dừng lại trong phạm vi 7 ô quanh **Chợ** hoặc **Lò rèn**.
-
-Tại Chợ, theo thứ tự:
-
-1. Uống ngay một lọ thuốc hồi máu nếu bị thương
-2. Mua Nhẫn Bùa hộ mệnh (Chợ Cấp 3)
-3. Bổ sung thuốc mang theo (tối đa 3)
-4. Mua Thuốc tăng tốc (Chợ Cấp 2, tối đa 2)
-
-Tại Lò rèn, họ mua bậc vũ khí **kế tiếp** và bậc giáp kế tiếp mà họ đủ tiền, mỗi lần ghé một bậc, tối đa bằng cấp của Lò rèn.
-
-**Chỉ cửa hàng mới bán.** Lâu đài, các hội và quán trọ không bán gì: anh hùng cần trang bị hay thuốc sẽ đi bộ tới Lò rèn hoặc Chợ (xem *Vàng của vương quốc* bên dưới).
-
-:::note[Thu nhập thuế]
-Mỗi khi nhà phiêu lưu tiêu vàng (trang bị, thuốc, học tập) hoặc kiếm vàng (tiêu diệt, rương), **20%** số tiền đó là thuế của ngân khố: 30% trong sự kiện Tăng thuế, không có gì trong sự kiện Chợ đen. Khoản thuế này chờ trong két của công trình nơi vàng được tiêu cho đến khi một người thu thuế mang nó về lâu đài.
-:::
-
----
 
 ## Vàng của vương quốc
 
@@ -133,3 +138,10 @@ Trang bị ảnh hưởng đến sát thương mà nhà thám hiểm thù địc
 Vệ binh xương của pháp sư tử linh đi theo người triệu hồi khi họ di chuyển và quay lại bên cạnh sau giao tranh gần đó. Thông tin chi tiết cho biết đang đi theo ai. Vệ binh do công trình triệu hồi vẫn tuần tra công trình của mình.
 
 <!-- gameplay-preparation:end -->
+
+## Đọc tiếp
+
+- [Vì sao công trình bị đình trệ?](buildings.md)
+- [Mua nghiên cứu ở đâu?](../systems/research.md)
+- [Quyết định nào có thể chờ?](../systems/events.md)
+- [Wayward Crown](../index.md)

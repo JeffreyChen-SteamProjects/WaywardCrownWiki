@@ -1,55 +1,72 @@
 ---
 title: "Feinde"
+description: "Welcher Gegner ist gefährlich?"
 ---
 
-Feinde erscheinen natürlich in Wildnisgebieten auf der gesamten Karte und bedrohen deine Abenteurer und die Burg.
+## Welcher Gegner ist gefährlich?
 
----
+1. Dein Königreich hat ein Nest gesichtet. Klicke auf „Ebenen“ (M), um Kartenüberlagerungen einzublenden: bekannte Bedrohungen, Versorgung, Gold unterwegs, Bauarbeiten und Zauberreichweite.
+
+2. Charakter, Tempo und Fluchtwege beeinflussen die Wut. Wütende Helden fliehen nicht. Schütze Anfänger per Erlass.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Kampfsystem](../systems/combat.md)  ·  [Feindliche Festungen](../systems/enemy-buildings.md)  ·  [Kampagnenmodus](../systems/campaigns.md)
+
+</nav>
+
+## Bosskämpfe
+
+| № | Stufen | Rat |
+| --- | --- | --- |
+| 1 | **Häuptling Knirschzahns Kriegslager** | Er schickt Wachen voraus, holt zu einem angekündigten Rundumschlag aus und sammelt sich unter einem Drittel seiner Lebenspunkte zu einem verzweifelten Vorstoß. Dünnt sein Gefolge mit Türmen aus oder brecht seinen Ansturm an Schilden. |
+| 2 | **Die Senke des Dünenskorpions** | Bei voller Gesundheit prallen leichte Hiebe an seinem Panzer ab. Unter zwei Dritteln vergiftet er den Sand und gräbt sich neben Helden hervor (bis zu dreimal); unter einem Drittel stürmt er nach Vorwarnung los. Haltet Heiler nahebei und meidet das Gift. |
+| 3 | **Der Gipfel des Aschentyrannen** | Sein Atem versengt den Boden vor ihm. Unter zwei Dritteln sperrt er Wege mit Feuer und ruft Wachen vom nahen Kultistenschrein: Reißt den Schrein ein, um den Nachschub abzuschneiden. Unter einem Drittel bricht seine Rüstung. |
 
 ## Feindtypen
 
 | Feind | HP | ATK | DEF | Geschwindigkeit | XP | Gold | Angriffsreichweite | Sicht | Erscheinungsgelände | Gefahrenstufe | Furcht |
 |-------|-----|-----|-----|----------------|-----|------|-------------------|-------|-------------------|--------------|------|
-| **Schleim** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Wald | 1 | 2 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Gebirge | 2 | 3 |
-| **Skelett** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Gebirge | 3 | 6 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Wald | 4 | 7 |
-| **Drache** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Gebirge | 5 | 18 |
-| **Schattenwolf** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Wald | 2 | 5 |
-| **Ork-Schläger** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Gebirge | 4 | 9 |
-| **Goblin-Bogenschütze** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Gebirge | 3 | 4 |
-| **Sandgeist** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Wüste | 3 | 9 |
-| **Dunkler Kultist** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Wald | 3 | 8 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Gebirge | 5 | 14 |
-| **Riesenspinne** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Wald | 2 | 6 |
-| **Riesenratte** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grasland | 1 | 1 |
-| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Grasland | 2 | 3 |
-| **Harpyie** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Grasland | 3 | 6 |
-| **Pikenier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Gebirge | 3 | 5 |
-| **Schildträger** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Gebirge | 4 | 5 |
-| **Sprengmeister** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Wald | 4 | 4 |
-| **Belagerungsbestie** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Gebirge | 5 | 13 |
-| **Goblin-Schamane** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Wald | 2 | 4 |
-| **Banditensaboteur** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Wald | 3 | 4 |
-| **Giftskorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Wüste | 3 | 6 |
-| **Sandsteinwächter** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Wüste | 4 | 10 |
-| **Goblin-Versorgungsträger** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
-| **Feindlicher Nekromant** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Gebirge | 4 | 11 |
-| **Geisterjäger** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Gebirge | 4 | 11 |
-| **Giftspucker** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Sumpf | 4 | 7 |
-| **Fluchbinder** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Wald | 4 | 9 |
-| **Vampirfledermaus** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Gebirge | 3 | 5 |
-| **Spaltungsschleim** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Sumpf | 3 | 6 |
-| **Höhlenkriecher** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Moos | 2 | 3 |
-| **Sporenwanderer** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Moos | 3 | 6 |
-| **Myzel-Schamane** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Moos | 3 | 5 |
-| **Kristallgolem** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Kristallboden | 5 | 9 |
-| **Tiefenlauerer** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Kristallboden | 5 | 8 |
-| **Splitterirrlicht** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Kristallboden | 4 | 7 |
-| **Blinder Pirscher** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalt | 6 | 11 |
-| **Magmawürmling** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalt | 7 | 13 |
-| **Abgrundgrauen** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalt | 8 | 15 |
-| **Wächter der Tiefe** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalt | 9 | 20 |
+| **Schleim** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Wald | 1 | 2 |
+| **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Gebirge | 2 | 3 |
+| **Skelett** | 192 | 2 | 3 | 0.9 | 40 | 20 | 3 | 22 | Gebirge | 3 | 6 |
+| **Zombie** | 312 | 3 | 4 | 0.6 | 60 | 30 | 3 | 16 | Wald | 4 | 7 |
+| **Drache** | 660 | 5 | 6 | 1.4 | 150 | 80 | 16 | 32 | Gebirge | 5 | 18 |
+| **Schattenwolf** | 108 | 2 | 2 | 1.6 | 28 | 10 | 3 | 26 | Wald | 2 | 5 |
+| **Ork-Schläger** | 384 | 4 | 4 | 0.8 | 70 | 35 | 3 | 18 | Gebirge | 4 | 9 |
+| **Goblin-Bogenschütze** | 102 | 2 | 2 | 1.0 | 35 | 15 | 10 | 24 | Gebirge | 3 | 4 |
+| **Sandgeist** | 168 | 3 | 2 | 1.0 | 38 | 22 | 3 | 13 | Wüste | 3 | 9 |
+| **Dunkler Kultist** | 96 | 4 | 2 | 0.8 | 42 | 25 | 11 | 16 | Wald | 3 | 8 |
+| **Troll** | 744 | 6 | 4 | 0.7 | 160 | 90 | 3 | 12 | Gebirge | 5 | 14 |
+| **Riesenspinne** | 90 | 2 | 2 | 1.3 | 24 | 9 | 3 | 11 | Wald | 2 | 6 |
+| **Riesenratte** | 54 | 1 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grasland | 1 | 1 |
+| **Bandit** | 120 | 2 | 2 | 1.1 | 26 | 16 | 3 | 12 | Grasland | 2 | 3 |
+| **Harpyie** | 114 | 3 | 2 | 1.8 | 36 | 18 | 3 | 14 | Grasland | 3 | 6 |
+| **Pikenier** | 180 | 2 | 3 | 0.9 | 34 | 18 | 3 | 12 | Gebirge | 3 | 5 |
+| **Schildträger** | 264 | 2 | 4 | 0.8 | 40 | 20 | 3 | 12 | Gebirge | 4 | 5 |
+| **Sprengmeister** | 108 | 1 | 2 | 1.0 | 36 | 22 | 3 | 12 | Wald | 4 | 4 |
+| **Belagerungsbestie** | 624 | 4 | 3 | 0.5 | 110 | 55 | 3 | 12 | Gebirge | 5 | 13 |
+| **Goblin-Schamane** | 120 | 1 | 2 | 0.8 | 26 | 15 | 3 | 12 | Wald | 2 | 4 |
+| **Banditensaboteur** | 168 | 1 | 2 | 1.0 | 32 | 20 | 3 | 16 | Wald | 3 | 4 |
+| **Giftskorpion** | 156 | 2 | 2 | 0.9 | 34 | 18 | 3 | 14 | Wüste | 3 | 6 |
+| **Sandsteinwächter** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Wüste | 4 | 10 |
+| **Goblin-Versorgungsträger** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Feindlicher Nekromant** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Gebirge | 4 | 11 |
+| **Geisterjäger** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Gebirge | 4 | 11 |
+| **Giftspucker** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Sumpf | 4 | 7 |
+| **Fluchbinder** | 132 | 2 | 2 | 0.8 | 52 | 32 | 9 | 16 | Wald | 4 | 9 |
+| **Vampirfledermaus** | 96 | 3 | 2 | 1.8 | 30 | 16 | 3 | 16 | Gebirge | 3 | 5 |
+| **Spaltungsschleim** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Sumpf | 3 | 6 |
+| **Höhlenkriecher** | 84 | 2 | 2 | 1.2 | 14 | 6 | 3 | 12 | Moos | 2 | 3 |
+| **Sporenwanderer** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Moos | 3 | 6 |
+| **Myzel-Schamane** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Moos | 3 | 5 |
+| **Kristallgolem** | 528 | 3 | 5 | 0.4 | 92 | 40 | 3 | 12 | Kristallboden | 5 | 9 |
+| **Tiefenlauerer** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Kristallboden | 5 | 8 |
+| **Splitterirrlicht** | 144 | 3 | 2 | 0.95 | 62 | 30 | 9 | 16 | Kristallboden | 4 | 7 |
+| **Blinder Pirscher** | 468 | 4 | 3 | 1.25 | 122 | 50 | 3 | 22 | Basalt | 6 | 11 |
+| **Magmawürmling** | 516 | 4 | 3 | 0.7 | 142 | 60 | 9 | 18 | Basalt | 7 | 13 |
+| **Abgrundgrauen** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Basalt | 8 | 15 |
+| **Wächter der Tiefe** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Basalt | 9 | 20 |
 
 **Das Heer**: Vier Gegner kämpfen als Linie und Belagerungstrupp. Der Hieb eines Pikeniers hält den getroffenen Helden einen Moment lang auf. Ein Schildträger hebt hin und wieder einen Schild über sich und die Monster neben ihm. Ein Sprengmeister legt eine Ladung, die auf dem Boden markiert wird, bevor sie hochgeht (fällt er vorher, geht sie nie hoch), und trifft Gebäude dreimal so hart. Eine Belagerungsbestie ist langsam, schwer zu fällen und trifft Gebäude viermal so hart.
 
@@ -66,8 +83,6 @@ Wenn deine Gilde wächst (Abenteurer plus Märkte), erscheinen manche Monster mi
 | **Veteran** | 8 | 16% | ×1,5 | ×1,25 | ×1,2 | ×1,6 | ×1,8 | +2 |
 | **Elite** | 22 | 8% | ×2,5 | ×1,6 | ×1,5 | ×2,5 | ×3 | +4 |
 | **Champion** | 45 | 3% | ×4,5 | ×2,2 | ×2 | ×4 | ×6 | +6 |
-
----
 
 ## Feindverhalten
 
@@ -91,8 +106,6 @@ Feinde greifen Ziele in folgender Reihenfolge an:
 
 Wenn ein Invasionsereignis ausgelöst wird, marschieren Feinde auf dem kürzesten Weg direkt zur Burg des Spielers.
 
----
-
 ## Feinderscheinung
 
 | Einstellung | Wert |
@@ -115,8 +128,6 @@ Feinde erscheinen basierend auf dem **Geländetyp**:
 :::note[Drachen]
 Drachen und Trolle sind die gefährlichsten Feinde (Gefahrenstufe 5). Mit einer Angriffsreichweite von 16, 550 HP und Flammenstößen als Projektilen werden Drachen am besten mit Fernkampf-Abenteurern und Pfeiltürmen bekämpft; der Troll hat mehr HP und Angriff, muss aber nahe herankommen.
 :::
-
----
 
 ## Spezielle Drachenmechaniken
 
@@ -188,3 +199,10 @@ Der Dünenskorpion gräbt in jeder Phase seine Brut aus: vier Giftskorpione je R
 **Fluchsteinkreis** — Fluchbinder markieren Helden, die dann kurz mehr Schaden nehmen, und Kultisten ziehen mit ihnen. Eine Reinigung wäscht den Fluch ab; die Binder treffen, bevor er wirkt.
 
 **Fledermaushöhle** — Vampirfledermäuse schwärmen schnell aus und heilen sich an dem, was sie beißen. Schilde verwehren ihnen die Mahlzeit; Bogenschützen und Türme holen sie herunter.
+
+## Weiterlesen
+
+- [Gibt es einen sicheren Rückweg?](../systems/combat.md)
+- [Wie stoppe ich die Überfälle?](../systems/enemy-buildings.md)
+- [Was verlangt die nächste Mission?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

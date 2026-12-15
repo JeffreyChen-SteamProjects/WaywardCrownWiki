@@ -1,14 +1,52 @@
 ---
 title: "Random Events"
+description: "Which decision can wait?"
 ---
 
-The game triggers random events at regular intervals, adding unpredictability to gameplay. Event intensity scales dynamically based on your number of adventurers. The built-in tutorial never rolls an earthquake or an event that puts a new structure on the map.
+## Which decision can wait?
 
-Loan cards carry a sealed-letter icon; a new invitation sounds once, quietly, at the effects volume setting. Invitations and outstanding loans wait at the top of the Chronicle page, under a round seal marked "?" (what waits on your decision), without pausing the game; N opens the chronicle on the kingdom's events. Loan cards state the upfront principal, deadline, repayments and maximum loss; declining or ignoring an invitation is free. The map and campaign editors save event pool choices: level settings override campaign settings, then map settings, and inheriting differs from disabling every pool. Each pool adds its own random events (see Event Pools below); a level with no pool gets only the usual events. Loan cards wrap within a narrow sidebar and scroll vertically when needed, keeping every term readable. Every card is a letter on parchment under a wax seal in the gold of what waits on you: a sealed letter shows only its title and the time left, and Break the seal (Space on it) opens the whole letter, its key figures in a short table where it has them (a loan's or an order's three) and its choices stamped with the seal; an opened letter stays open.
+Pause and open the pending events. Compare deadlines and the consequences of ignoring each offer. Set aside the reward you need for town defense before spending gold on a deal.
 
-When a loan is outstanding, the next-level preview separates current treasury, principal returned without interest, and projected carried gold. The destination’s treasury rule applies; previewing makes no payment.
+<nav class="guide-links" data-search="Search" aria-label="Read next">
 
----
+[Equipment and Shops](../gameplay/equipment.md)  ·  [Enemy Strongholds](enemy-buildings.md)  ·  [Campaign Mode](campaigns.md)
+
+</nav>
+
+1. Open the Chronicle with C. Use N for pending events and J for the log. Pause during a crisis and check the deadline, cost, treasury and available heroes.
+
+2. The kingdom has triggered an active pressure. Open the Kingdom tab (K) or Chronicle to see its cause, counter, and time remaining.
+
+3. Your heroes discovered an ancient site. Select it (or check the Chronicle) to see your options and costs. Nothing is charged until you decide, and ignoring it costs nothing.
+
+## Coping Strategies
+
+:::tip[Threat Events]
+- Keep a standing defense of Guards and Arrow Towers at all times
+- During invasion events, make sure there is enough fighting power around the Castle
+- Send bounty expeditions to destroy Dragon Nests and Rebel Guilds as soon as possible
+- Both are marked on the map the moment they appear: click one to see its health, and put a Kill bounty on it to send heroes to raze it
+:::
+
+:::tip[Making Use of Buffs]
+- During Double EXP, have your adventurers fight as much as possible to level up
+- During Building Frenzy, take the opportunity to expand
+- During Recruitment Wave, make sure you have enough recruitment buildings in place
+:::
+
+## Day, Night and Weather
+
+A free game may be started with a turning day, with weather, or with both; each is ticked by itself, and neither is an event: nothing has to be answered.
+
+- **A day** lasts 8, 12 or 16 minutes of game time, as chosen: dawn, day, dusk and night. The top bar names the day, its part and the weather, and its tooltip says what comes next and when. The forecast is always what comes.
+- **Rain and thunderstorms** hold anyone walking off the roads, hero or monster, one turn in ten at the most. Roads are dry going.
+- **Snow** is common in a cold land, where the ground is mostly snow, and seldom falls in a temperate one; a desert or a fen never sees it. It comes out of a clouded sky, never straight after a clear sky or a thunderstorm, and no thunderstorm follows it straight away. Like rain, it holds anyone walking off the roads one turn in ten at the most (the roads are trodden clear), and the heaviest fall shortens what heroes and buildings see by 8%; mist takes up to 15%. Flakes drift silently over the map under a pale, cold light, and the log notes when it begins.
+- **Lying snow.** While snow falls it gathers on the ground: the heaviest fall covers it in about 4 minutes, and once it stops it melts in about 8, three times as long in a cold land. A thin cover lies in patches that spread into a blanket; water never whitens, and the trodden roads only a little. Buildings, the castle, enemy camps, decorations and trees carry a cap of snow along their tops; walkers don't. It is only a picture: it changes nothing in play, and it is kept in a save.
+- **Mist and night** shorten what heroes and buildings see by a quarter at the most, falling snow included. Near the castle and the kingdom's buildings the windows are lit and the night takes nothing; an archer never sees less than it can shoot.
+- **Wind** takes a tenth of the damage of arrows, bolts and javelins. Spells are not blown about.
+- **A sandstorm or a dense fog** takes the weather's place where it rules the same thing: the two are never added together.
+- **Monsters keep hours.** Skeletons, zombies, wraiths, cultists, spiders and rats are sluggish by day; goblins, orcs, bandits, harpies and the legion's foot by night. Trolls, wolves and the dragon keep none.
+- **Last seen.** A monster that walks out of your kingdom's sight leaves a fading question mark where it was last seen. It is a mark, not the monster: it goes when the monster is seen again or the place is looked at.
 
 ## Event Trigger Rules
 
@@ -18,8 +56,6 @@ When a loan is outstanding, the next-level preview separates current treasury, p
 | Check Interval | Every minute |
 | Trigger Chance | 60% |
 | Event Cooldown | About 2 minutes |
-
----
 
 ## Threat Events
 
@@ -51,8 +87,6 @@ These apply pressure on the player for their duration and require an active resp
 | **Champion's Challenge** | Instant | 2 | A champion monster stalks your lands. Dangerous — and worth a fortune |
 | **Monster Uprising** | 70 s | 2 | Every monster that appears now is a veteran or worse |
 
----
-
 ## Buff Events
 
 These grant the player benefits or power-ups.
@@ -76,8 +110,6 @@ These grant the player benefits or power-ups.
 | **Shared Wisdom** | 60 s | 1 | 30% of XP gained is shared with all adventurers |
 | **Time Warp** | 60 s | 1 | All timers run at 2x speed — including enemy spawns! |
 
----
-
 ## Instant Events
 
 Take effect immediately with no duration.
@@ -100,8 +132,6 @@ Take effect immediately with no duration.
 | **Clone** | 1 | A random adventurer is duplicated! |
 | **Heroes' Welcome** | 1 | Travelling bards sing of your guild — a windfall of renown |
 
----
-
 ## Structure Events
 
 Spawn persistent map structures.
@@ -112,8 +142,6 @@ Spawn persistent map structures.
 | **Rebel Guild** | 80 s | A hostile guild appears and spawns enemies. Destroy it! |
 | **Ancient Ruins** | 90 s | Ruins appear on the map. First to arrive gets rewards! |
 | **Dimensional Rift** | 60 s | Portals appear and randomly teleport adventurers |
-
----
 
 ## Event Pools
 
@@ -229,33 +257,9 @@ With the Guild stories pool on, a guild can split over what to do: up to three c
 
 With the Guild stories pool on, a retired master can offer to visit when one of your heroes still has a class skill to learn. The teacher sets up by a village house or just outside the castle. You have 30 seconds to choose: fund three lessons for 150 gold, or let heroes pay their own way, which costs you nothing. The teacher walks in from the border, and lessons run until 180 seconds after your choice. Heroes of the teacher's class and below the teacher's level come over by choice, two at a time, one lesson each per visit. A lesson takes 20 seconds and gives a fixed 25 XP that XP bonuses don't raise. It costs 50 gold from the hero's purse unless your funding covers it. A hero hurt mid-lesson gets back the unused part of the fee and can come back to finish. No skills are taught: those still come free at their usual level. Then lessons under way get 20 more seconds, the teacher leaves and unused funding comes back. Declining is free.
 
----
+## Read next
 
-## Day, Night and Weather
-
-A free game may be started with a turning day, with weather, or with both; each is ticked by itself, and neither is an event: nothing has to be answered.
-
-- **A day** lasts 8, 12 or 16 minutes of game time, as chosen: dawn, day, dusk and night. The top bar names the day, its part and the weather, and its tooltip says what comes next and when. The forecast is always what comes.
-- **Rain and thunderstorms** hold anyone walking off the roads, hero or monster, one turn in ten at the most. Roads are dry going.
-- **Snow** is common in a cold land, where the ground is mostly snow, and seldom falls in a temperate one; a desert or a fen never sees it. It comes out of a clouded sky, never straight after a clear sky or a thunderstorm, and no thunderstorm follows it straight away. Like rain, it holds anyone walking off the roads one turn in ten at the most (the roads are trodden clear), and the heaviest fall shortens what heroes and buildings see by 8%; mist takes up to 15%. Flakes drift silently over the map under a pale, cold light, and the log notes when it begins.
-- **Lying snow.** While snow falls it gathers on the ground: the heaviest fall covers it in about 4 minutes, and once it stops it melts in about 8, three times as long in a cold land. A thin cover lies in patches that spread into a blanket; water never whitens, and the trodden roads only a little. Buildings, the castle, enemy camps, decorations and trees carry a cap of snow along their tops; walkers don't. It is only a picture: it changes nothing in play, and it is kept in a save.
-- **Mist and night** shorten what heroes and buildings see by a quarter at the most, falling snow included. Near the castle and the kingdom's buildings the windows are lit and the night takes nothing; an archer never sees less than it can shoot.
-- **Wind** takes a tenth of the damage of arrows, bolts and javelins. Spells are not blown about.
-- **A sandstorm or a dense fog** takes the weather's place where it rules the same thing: the two are never added together.
-- **Monsters keep hours.** Skeletons, zombies, wraiths, cultists, spiders and rats are sluggish by day; goblins, orcs, bandits, harpies and the legion's foot by night. Trolls, wolves and the dragon keep none.
-- **Last seen.** A monster that walks out of your kingdom's sight leaves a fading question mark where it was last seen. It is a mark, not the monster: it goes when the monster is seen again or the place is looked at.
-
-## Coping Strategies
-
-:::tip[Threat Events]
-- Keep a standing defense of Guards and Arrow Towers at all times
-- During invasion events, make sure there is enough fighting power around the Castle
-- Send bounty expeditions to destroy Dragon Nests and Rebel Guilds as soon as possible
-- Both are marked on the map the moment they appear: click one to see its health, and put a Kill bounty on it to send heroes to raze it
-:::
-
-:::tip[Making Use of Buffs]
-- During Double EXP, have your adventurers fight as much as possible to level up
-- During Building Frenzy, take the opportunity to expand
-- During Recruitment Wave, make sure you have enough recruitment buildings in place
-:::
+- [Why is the shop earning money but the treasury empty?](../gameplay/equipment.md)
+- [Why do the raids keep coming?](enemy-buildings.md)
+- [What does the next mission require?](campaigns.md)
+- [Wayward Crown Player Guide](../index.md)

@@ -1,10 +1,104 @@
 ---
 title: "Construções"
+description: "Por que a obra parou?"
 ---
 
-As construções são seu principal meio de influenciar o comportamento dos aventureiros. Diferentes construções servem a diferentes propósitos: recrutar classes, vender equipamentos, fornecer descanso, defesa automatizada e mais.
+## Por que a obra parou?
 
----
+1. Construções posicionadas começam como canteiros de obras. A equipe da coroa termina uma por vez, com ajuda dos construtores. Selecione uma obra para priorizá-la ou cancelá-la.
+
+2. Há obras na fila. A equipe executa um serviço por vez: abra a aba Reino (K) para definir a prioridade entre novas construções, reparos e melhorias, ou marque qualquer canteiro para construir primeiro.
+
+3. Castelos podem ser melhorados. Cada nível exige uma cidade maior, heróis vivos e impostos trazidos para casa; selecione o castelo para ver o que ainda falta. Níveis mais altos adicionam coletores de impostos, e o Nível 2 desbloqueia o Entreposto comercial, o Caminho do Castelo e o reconhecimento real.
+
+4. Seu castelo já pode escolher um caminho. Selecione-o para comparar cada caminho antes de fazer uma escolha permanente.
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Equipamentos e Lojas](equipment.md)  ·  [Pesquisa e Habilidades](../systems/research.md)  ·  [Mapas e Terreno](../systems/maps.md)
+
+</nav>
+
+Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a roda do mouse para dar zoom.
+
+Escolha uma decoração para posicioná-la, ou arraste e solte para pintar estradas. Use Selecionar → Mover para reposicionar objetos colocados. R gira, Esc cancela, Delete remove a decoração selecionada e Ctrl+Z / Ctrl+Y desfazem ou refazem estilos de estrada sem apagar estradas novas. O editor de mapas compartilha essas ferramentas; decorações colocadas no editor não têm reembolso.
+
+## Regras de Posicionamento de Construções
+
+- Não podem ser colocadas sobre **água** nem em terreno inexplorado
+- Devem deixar pelo menos 3 tiles entre sua borda e qualquer outra construção
+- Não podem ser colocadas a menos de 14 tiles do **Castelo**
+- Não podem se sobrepor a **baús de tesouro**, aventureiros, inimigos ou Fortalezas Inimigas
+- Uma pré-visualização da planta é mostrada ao posicionar (azul = construível, vermelho = não construível)
+- Um lugar recusado é riscado com o motivo ao lado; se falta ouro, diz o preço e quanto falta, e enquanto o jogo está ocupado a pré-visualização mostra *Verificando…* em vez de parecer construível. Ao arrastar uma estrada você vê quantas casas ela põe e a primeira em que não pode, com o motivo (inexplorado, água, já é estrada, terreno do castelo); ao arrastar uma muralha, cada trecho que o ouro alcança em ordem, o total e o primeiro que não pode subir
+- *Ainda não liberado*, recolhido sob os botões de construção, lista cada construção que você ainda não pode posicionar, com para que serve e o que falta: mais tarde nesta fase, um caminho do castelo ainda possível, o de outro caminho, não nesta fase ou não nesta edição
+- Os botões de construção são linhas curtas: a imagem, o nome e o preço de cada construção. Pare o ponteiro em cima de um para ver para que serve e o que faz, ou ligue *Detalhes* ao lado da busca para ver a função embaixo de cada nome; o jogo lembra a escolha
+
+## Melhorias de Construções
+
+Algumas construções podem ser melhoradas até **Nv.3**:
+
+- **Mercado** — Aumenta a renda
+- **Ferraria** — Oferece equipamentos de nível superior
+- **Biblioteca** — Desbloqueia habilidades de pesquisa mais avançadas
+- **Quartel**, **Torre do Mago**, **Abrigo do Patrulheiro**, **Posto de Guarda** (Nível 3), **Guilda dos Construtores** (Nível 2) — Cada nível libera as pesquisas seguintes da guilda
+- **Estalagem** — Espaço para 3 / 4 / 5 hóspedes conforme o nível, que se curam ×1 / ×1,2 / ×1,5 mais rápido (o castelo e os edifícios de classe hospedam 3 no ritmo base)
+- **Torre de Flechas** — Aumenta o poder de ataque
+- **Templo**, **Armazém** — Efeito mais forte; **Guilda dos ladrões** — O Nv.2 desbloqueia a pesquisa Lâminas envenenadas (300g): o golpe de um ladrão envenena por 5 s, 1% do HP máximo por segundo, sem acumular; **Casa da vila** — Não pode ser melhorada; **Muralha** — até Nv.2
+
+Cada nível adiciona 50% do HP base da construção. A melhoria mantém a proporção de vida da construção (com metade do HP antes, com metade depois), então não a repara. Uma construção melhorada também aparece diferente no mapa: cada nível acrescenta mais do que a construção é (o mercado ganha barracas e bandeirolas, a ferraria uma segunda chaminé e armaduras nos suportes, a biblioteca um globo e depois um telescópio), uma muralha melhorada recebe um adarve coberto e o castelo ganha torres e, no último nível, um grande salão.
+
+:::note[Custo de construção]
+Cada construção de um tipo que você já possui acrescenta 50% do preço base (a segunda custa 1,5×, a terceira 2×; exceto decorações), e depois os Armazéns aplicam seu desconto.
+:::
+
+## Dano e Reparo de Construções
+
+- Construções recebem dano dos inimigos e são destruídas quando o HP chega a 0
+- Construções danificadas exibem uma barra de saúde; abaixo de metade da saúde soltam fumaça escura pelo telhado, e abaixo de um quarto pegam fogo
+- Os **Construtores** viajarão automaticamente até construções danificadas para repará-las
+- Construções não se regeneram sozinhas
+- **Obras**: um prédio que você coloca é uma obra até o trabalho terminar. Ele fica de pé desde que é pago e pode ser atacado, defendido e reparado, mas não atende ninguém, não recruta e não atira até ficar pronto. A equipe da coroa termina uma obra por vez (20 de vida por segundo para cada operário no local), a marcada *Construir isto primeiro* antes da mais antiga, e os construtores trabalham nas obras como em qualquer prédio danificado, indo primeiro a uma obra prioritária; ninguém trabalha com monstros por perto, e um construtor volta para casa quando um chega. Cancelar uma obra devolve 75% do preço; uma obra destruída antes de ficar pronta (por monstros ou por um evento) devolve metade do que você pagou. Estradas, decorações e prédios colocados por um mapa ficam prontos na hora, e os preços e a regra de um só entreposto contam as obras. A equipe é vista trabalhando: seus operários com o azul da coroa caminham do castelo até essa obra, martelam na sua frente e voltam para casa quando ela termina; a obra só avança depois que um deles chega, então uma obra distante espera a caminhada. Os operários descansam dentro do castelo enquanto não há trabalho. Um operário corre para casa diante de um monstro e nunca luta; um monstro ao lado dele pode matá-lo, e o castelo contrata outro um minuto depois, até a equipe voltar a estar completa. O painel do castelo tem uma linha para a equipe que diz onde cada operário está. O castelo mantém dois operários e mais um para cada nível seu acima do primeiro, e todos fazem um trabalho por vez, nesta ordem: a obra marcada primeiro; um prédio pronto abaixo de 30% de sua vida; a obra mais antiga; a melhoria em andamento mais antiga; qualquer prédio danificado, o pior primeiro. Uma melhoria também é trabalho: é paga na encomenda, o prédio continua servindo no nível atual e o nível sobe quando a equipe fez um trabalho igual à metade da vida base do prédio. Um operário repara 10 de vida por segundo e anda por uma estrada duas vezes mais rápido. A visão geral do reino define a ordem em que a equipe pega suas obras: novas construções primeiro (o usual), reparos primeiro ou melhorias primeiro; uma obra marcada como prioritária e uma construção muito danificada vêm antes de todo o resto. No mapa, uma obra traz uma barra âmbar que se enche conforme é construída, e uma construção em melhoria uma barra azul que se enche conforme os trabalhos avançam (acima da barra de vida quando também está danificada). Os construtores trabalham numa melhoria como num canteiro: ao lado da equipe, ou sem ela quando a equipe está ocupada em outro lugar. Construções e reparos exigem um trabalhador vivo que tenha chegado ao alcance de trabalho. Quem ainda caminha, foge, está no castelo ou não encontra caminho não gera progresso; uma obra inacessível espera. Construtores comuns reparam o castelo ao chegar ao alcance, e a equipe real também repara edifícios concluídos conforme sua política de obras. Os operários da equipe aparecem nos registros, na equipe (tecla U), depois dos construtores da guilda: clique duas vezes num deles para ver onde está e o que está fazendo.
+
+:::caution[Segurança dos Residentes]
+Quando uma construção é destruída, todos os aventureiros descansando em seu interior são imediatamente liberados no mapa. Certifique-se de ter Guardas e Torres de Flechas suficientes para proteger construções importantes.
+:::
+
+## Castelo
+
+O Castelo é o núcleo do seu assentamento:
+
+| Propriedade | Valor |
+|-------------|-------|
+| HP | 3000 |
+| Raio de ocupação | 10 tiles |
+| Alcance de visão | 30 tiles no início, depois 5 |
+| Capacidade de hospedagem | 3 |
+
+**Se o Castelo for destruído, o jogo acaba.**
+
+## Níveis do castelo
+
+O castelo tem nível. Ele define quantos coletores de impostos o castelo mantém e o que ele desbloqueia; não limita nem os heróis (cada guilda recruta até a sua própria capacidade) nem os níveis das construções (qualquer construção pode ser melhorada até o nível máximo do seu tipo):
+
+| Nível | Coletores | Desbloqueia | Para alcançar |
+|---|---|---|---|
+| 1 Torre de Menagem | 1 | — | Início |
+| 2 Castelo | 2 | O entreposto comercial, a escolha do caminho do castelo, o feitiço de reconhecimento | 1200 de ouro; 4 guildas e lojas de pé, 3 heróis vivos, 1500 de ouro em impostos trazidos para casa |
+| 3 Palácio Real | 3 | O próximo passo do caminho | 3000 de ouro; 8 guildas e lojas de pé, um herói que tenha chegado ao nível 8, 1 fortaleza arrasada |
+
+Selecione o castelo para ver os requisitos do próximo nível e quanto você já tem de cada um, e amplie-o com o botão quando forem cumpridos. Um nível nunca é perdido se construções caírem depois.
+
+## Feitiços reais
+
+A coroa tem dois feitiços próprios, pagos pelo tesouro, em um painel próprio de Feitiços reais (ele pode ser movido, destacado ou fechado como qualquer outro). Ative um e clique no mapa: um alvo que não serve é recusado com o motivo e não custa nada. Os heróis continuam decidindo por si; um feitiço não dá ordens a ninguém. Com o reconhecimento preparado, o mapa ilumina até onde ele alcança, e Q e W preparam os dois feitiços pelo teclado. Um reino que tomou um caminho do castelo tem também os feitiços próprios desse caminho, cada um liberado por um dos edifícios do caminho (a tabela dos caminhos os lista); E, R e T preparam do terceiro ao quinto do painel. Um feitiço lançado sobre todo o reino não precisa de alvo: seu botão, ou sua tecla, o lança na hora.
+
+| Feitiço | Desbloqueado por | Alvo | Efeito | Custo | Pronto de novo após |
+|---|---|---|---|---|---|
+| Cura de emergência | Um templo pronto | Um ponto ao alcance: todos os heróis feridos a até 3 casas dele que o castelo consegue ver (não os que descansam em um edifício) | Cada um recupera na hora 60% da vida | 250 de ouro | 3 minutos |
+| Reconhecimento | Um castelo de nível 2 | Terreno desconhecido a até 70 tiles do castelo ou 30 de uma torre de arqueiros | O terreno num raio de 8 tiles é revelado | 150 de ouro | 2 minutos |
+
+Estalagens, poções e o templo continuam o jeito mais barato de curar, e uma recompensa de exploração o mais barato de mapear terreno sem pressa. A espera corre com a velocidade do jogo, para na pausa e fica no salvamento. O feitiço lançado aparece no mapa onde cai: uma coroa de luz sobre o herói curado, um farol e anéis de luz que se espalham sobre o terreno explorado. Todo feitiço é lançado sobre um ponto e age na área ao redor dele, que o mapa mostra sob o ponteiro enquanto o feitiço espera. Um feitiço é lançado a até 60 casas do castelo, ou onde a sua própria regra disser, e a até 40 casas de cada Torre Mágica Real concluída, uma construção que qualquer reino pode erguer desde o início (240 de ouro): o mapa ilumina esse alcance, e a área sob o ponteiro fica vermelha fora dele.
 
 ## Visão Geral das Construções
 
@@ -65,93 +159,6 @@ Cada construção de recrutamento pode abrigar até **3** aventureiros. Construa
 | **Jardim** | 60g | 300 | Decoração |
 | **Campanário** | 70g | 300 | Decoração |
 | **Estrada** | 0g | — | Pintada no chão arrastando o mouse; custo de movimento 1, o mesmo da planície |
-
----
-
-## Melhorias de Construções
-
-Algumas construções podem ser melhoradas até **Nv.3**:
-
-- **Mercado** — Aumenta a renda
-- **Ferraria** — Oferece equipamentos de nível superior
-- **Biblioteca** — Desbloqueia habilidades de pesquisa mais avançadas
-- **Quartel**, **Torre do Mago**, **Abrigo do Patrulheiro**, **Posto de Guarda** (Nível 3), **Guilda dos Construtores** (Nível 2) — Cada nível libera as pesquisas seguintes da guilda
-- **Estalagem** — Espaço para 3 / 4 / 5 hóspedes conforme o nível, que se curam ×1 / ×1,2 / ×1,5 mais rápido (o castelo e os edifícios de classe hospedam 3 no ritmo base)
-- **Torre de Flechas** — Aumenta o poder de ataque
-- **Templo**, **Armazém** — Efeito mais forte; **Guilda dos ladrões** — O Nv.2 desbloqueia a pesquisa Lâminas envenenadas (300g): o golpe de um ladrão envenena por 5 s, 1% do HP máximo por segundo, sem acumular; **Casa da vila** — Não pode ser melhorada; **Muralha** — até Nv.2
-
-Cada nível adiciona 50% do HP base da construção. A melhoria mantém a proporção de vida da construção (com metade do HP antes, com metade depois), então não a repara. Uma construção melhorada também aparece diferente no mapa: cada nível acrescenta mais do que a construção é (o mercado ganha barracas e bandeirolas, a ferraria uma segunda chaminé e armaduras nos suportes, a biblioteca um globo e depois um telescópio), uma muralha melhorada recebe um adarve coberto e o castelo ganha torres e, no último nível, um grande salão.
-
-:::note[Custo de construção]
-Cada construção de um tipo que você já possui acrescenta 50% do preço base (a segunda custa 1,5×, a terceira 2×; exceto decorações), e depois os Armazéns aplicam seu desconto.
-:::
-
----
-
-## Regras de Posicionamento de Construções
-
-- Não podem ser colocadas sobre **água** nem em terreno inexplorado
-- Devem deixar pelo menos 3 tiles entre sua borda e qualquer outra construção
-- Não podem ser colocadas a menos de 14 tiles do **Castelo**
-- Não podem se sobrepor a **baús de tesouro**, aventureiros, inimigos ou Fortalezas Inimigas
-- Uma pré-visualização da planta é mostrada ao posicionar (azul = construível, vermelho = não construível)
-- Um lugar recusado é riscado com o motivo ao lado; se falta ouro, diz o preço e quanto falta, e enquanto o jogo está ocupado a pré-visualização mostra *Verificando…* em vez de parecer construível. Ao arrastar uma estrada você vê quantas casas ela põe e a primeira em que não pode, com o motivo (inexplorado, água, já é estrada, terreno do castelo); ao arrastar uma muralha, cada trecho que o ouro alcança em ordem, o total e o primeiro que não pode subir
-- *Ainda não liberado*, recolhido sob os botões de construção, lista cada construção que você ainda não pode posicionar, com para que serve e o que falta: mais tarde nesta fase, um caminho do castelo ainda possível, o de outro caminho, não nesta fase ou não nesta edição
-- Os botões de construção são linhas curtas: a imagem, o nome e o preço de cada construção. Pare o ponteiro em cima de um para ver para que serve e o que faz, ou ligue *Detalhes* ao lado da busca para ver a função embaixo de cada nome; o jogo lembra a escolha
-
----
-
-## Dano e Reparo de Construções
-
-- Construções recebem dano dos inimigos e são destruídas quando o HP chega a 0
-- Construções danificadas exibem uma barra de saúde; abaixo de metade da saúde soltam fumaça escura pelo telhado, e abaixo de um quarto pegam fogo
-- Os **Construtores** viajarão automaticamente até construções danificadas para repará-las
-- Construções não se regeneram sozinhas
-- **Obras**: um prédio que você coloca é uma obra até o trabalho terminar. Ele fica de pé desde que é pago e pode ser atacado, defendido e reparado, mas não atende ninguém, não recruta e não atira até ficar pronto. A equipe da coroa termina uma obra por vez (20 de vida por segundo para cada operário no local), a marcada *Construir isto primeiro* antes da mais antiga, e os construtores trabalham nas obras como em qualquer prédio danificado, indo primeiro a uma obra prioritária; ninguém trabalha com monstros por perto, e um construtor volta para casa quando um chega. Cancelar uma obra devolve 75% do preço; uma obra destruída antes de ficar pronta (por monstros ou por um evento) devolve metade do que você pagou. Estradas, decorações e prédios colocados por um mapa ficam prontos na hora, e os preços e a regra de um só entreposto contam as obras. A equipe é vista trabalhando: seus operários com o azul da coroa caminham do castelo até essa obra, martelam na sua frente e voltam para casa quando ela termina; a obra só avança depois que um deles chega, então uma obra distante espera a caminhada. Os operários descansam dentro do castelo enquanto não há trabalho. Um operário corre para casa diante de um monstro e nunca luta; um monstro ao lado dele pode matá-lo, e o castelo contrata outro um minuto depois, até a equipe voltar a estar completa. O painel do castelo tem uma linha para a equipe que diz onde cada operário está. O castelo mantém dois operários e mais um para cada nível seu acima do primeiro, e todos fazem um trabalho por vez, nesta ordem: a obra marcada primeiro; um prédio pronto abaixo de 30% de sua vida; a obra mais antiga; a melhoria em andamento mais antiga; qualquer prédio danificado, o pior primeiro. Uma melhoria também é trabalho: é paga na encomenda, o prédio continua servindo no nível atual e o nível sobe quando a equipe fez um trabalho igual à metade da vida base do prédio. Um operário repara 10 de vida por segundo e anda por uma estrada duas vezes mais rápido. A visão geral do reino define a ordem em que a equipe pega suas obras: novas construções primeiro (o usual), reparos primeiro ou melhorias primeiro; uma obra marcada como prioritária e uma construção muito danificada vêm antes de todo o resto. No mapa, uma obra traz uma barra âmbar que se enche conforme é construída, e uma construção em melhoria uma barra azul que se enche conforme os trabalhos avançam (acima da barra de vida quando também está danificada). Os construtores trabalham numa melhoria como num canteiro: ao lado da equipe, ou sem ela quando a equipe está ocupada em outro lugar. Construções e reparos exigem um trabalhador vivo que tenha chegado ao alcance de trabalho. Quem ainda caminha, foge, está no castelo ou não encontra caminho não gera progresso; uma obra inacessível espera. Construtores comuns reparam o castelo ao chegar ao alcance, e a equipe real também repara edifícios concluídos conforme sua política de obras. Os operários da equipe aparecem nos registros, na equipe (tecla U), depois dos construtores da guilda: clique duas vezes num deles para ver onde está e o que está fazendo.
-
-:::caution[Segurança dos Residentes]
-Quando uma construção é destruída, todos os aventureiros descansando em seu interior são imediatamente liberados no mapa. Certifique-se de ter Guardas e Torres de Flechas suficientes para proteger construções importantes.
-:::
-
----
-
-## Castelo
-
-O Castelo é o núcleo do seu assentamento:
-
-| Propriedade | Valor |
-|-------------|-------|
-| HP | 3000 |
-| Raio de ocupação | 10 tiles |
-| Alcance de visão | 30 tiles no início, depois 5 |
-| Capacidade de hospedagem | 3 |
-
-**Se o Castelo for destruído, o jogo acaba.**
-
----
-
-## Níveis do castelo
-
-O castelo tem nível. Ele define quantos coletores de impostos o castelo mantém e o que ele desbloqueia; não limita nem os heróis (cada guilda recruta até a sua própria capacidade) nem os níveis das construções (qualquer construção pode ser melhorada até o nível máximo do seu tipo):
-
-| Nível | Coletores | Desbloqueia | Para alcançar |
-|---|---|---|---|
-| 1 Torre de Menagem | 1 | — | Início |
-| 2 Castelo | 2 | O entreposto comercial, a escolha do caminho do castelo, o feitiço de reconhecimento | 1200 de ouro; 4 guildas e lojas de pé, 3 heróis vivos, 1500 de ouro em impostos trazidos para casa |
-| 3 Palácio Real | 3 | O próximo passo do caminho | 3000 de ouro; 8 guildas e lojas de pé, um herói que tenha chegado ao nível 8, 1 fortaleza arrasada |
-
-Selecione o castelo para ver os requisitos do próximo nível e quanto você já tem de cada um, e amplie-o com o botão quando forem cumpridos. Um nível nunca é perdido se construções caírem depois.
-
-## Feitiços reais
-
-A coroa tem dois feitiços próprios, pagos pelo tesouro, em um painel próprio de Feitiços reais (ele pode ser movido, destacado ou fechado como qualquer outro). Ative um e clique no mapa: um alvo que não serve é recusado com o motivo e não custa nada. Os heróis continuam decidindo por si; um feitiço não dá ordens a ninguém. Com o reconhecimento preparado, o mapa ilumina até onde ele alcança, e Q e W preparam os dois feitiços pelo teclado. Um reino que tomou um caminho do castelo tem também os feitiços próprios desse caminho, cada um liberado por um dos edifícios do caminho (a tabela dos caminhos os lista); E, R e T preparam do terceiro ao quinto do painel. Um feitiço lançado sobre todo o reino não precisa de alvo: seu botão, ou sua tecla, o lança na hora.
-
-| Feitiço | Desbloqueado por | Alvo | Efeito | Custo | Pronto de novo após |
-|---|---|---|---|---|---|
-| Cura de emergência | Um templo pronto | Um ponto ao alcance: todos os heróis feridos a até 3 casas dele que o castelo consegue ver (não os que descansam em um edifício) | Cada um recupera na hora 60% da vida | 250 de ouro | 3 minutos |
-| Reconhecimento | Um castelo de nível 2 | Terreno desconhecido a até 70 tiles do castelo ou 30 de uma torre de arqueiros | O terreno num raio de 8 tiles é revelado | 150 de ouro | 2 minutos |
-
-Estalagens, poções e o templo continuam o jeito mais barato de curar, e uma recompensa de exploração o mais barato de mapear terreno sem pressa. A espera corre com a velocidade do jogo, para na pausa e fica no salvamento. O feitiço lançado aparece no mapa onde cai: uma coroa de luz sobre o herói curado, um farol e anéis de luz que se espalham sobre o terreno explorado. Todo feitiço é lançado sobre um ponto e age na área ao redor dele, que o mapa mostra sob o ponteiro enquanto o feitiço espera. Um feitiço é lançado a até 60 casas do castelo, ou onde a sua própria regra disser, e a até 40 casas de cada Torre Mágica Real concluída, uma construção que qualquer reino pode erguer desde o início (240 de ouro): o mapa ilumina esse alcance, e a área sob o ponteiro fica vermelha fora dele.
 
 ## Caminhos do castelo
 
@@ -215,3 +222,10 @@ Estradas gratuitas: Terra batida, Cascalho, Pedras arredondadas, Lajes, Tijolos 
 <!-- town-beautification:end -->
 
 **Alquimista · Guilda de alquimia** — 230 Ouro, HP 750, Lv.2 → 320, Lv.3 → 480. Alcance de 8 casas. Prioriza remover somente veneno dos aliados. Veneno em raio 2, até 8 inimigos por 5s a 4 PV/s. Até 6 frascos, 30 de ouro cada no mercado ou guilda. Veneno em chefes tem limite; sem estoque ainda lança agulhas.
+
+## Leia também
+
+- [Quando a receita chega ao tesouro?](equipment.md)
+- [Onde comprar uma pesquisa?](../systems/research.md)
+- [Por que ninguém chega ao destino?](../systems/maps.md)
+- [Wayward Crown](../index.md)

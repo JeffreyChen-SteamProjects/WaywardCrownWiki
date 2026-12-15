@@ -1,10 +1,47 @@
 ---
 title: "Enemy Strongholds"
+description: "Why do the raids keep coming?"
 ---
 
-Enemy Strongholds are enemy bases scattered across the map. They keep guards of their own and most of them raid your town (see *Lair Raids* below).
+## Why do the raids keep coming?
 
----
+Scout back along the attackers’ route. Keep guards at home and put a Kill bounty on the source once you can see it. If the objective calls for destroying the stronghold, defeating a patrol leaves the job unfinished.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Bounty System](../gameplay/bounties.md)  ·  [Enemies](../gameplay/enemies.md)  ·  [Maps and Terrain](maps.md)
+
+</nav>
+
+1. Your kingdom has spotted a lair. Click Layers (M) to toggle map overlays: known threats, supply, gold in transit, crew works, and spell reach.
+
+2. Drag to inspect a group. Heroes decide where to go. Place a warning flag near danger and a defence flag where you need help. Select a flag to see who will answer.
+
+3. Rescue flags attract escorts. Before a hunt, check the party and its odds. Issue a hunting decree in Kingdom to attract volunteers.
+
+## Attacking Strongholds
+
+### Attack Sequence
+
+1. Adventurers reach the vicinity of the stronghold
+2. They first engage the **guard enemies** (up to 3); the guards also come for anyone who robs the vault or strikes the walls, even from a distance
+3. While near the stronghold, they can **steal gold**, but not in the middle of a fight: the theft waits until the fight is over
+4. Once the gold is depleted, they can **attack the walls**
+5. When wall HP reaches zero, the stronghold is destroyed
+
+### Strategy Tips
+
+:::tip[How to Destroy Strongholds Effectively]
+1. Place a **bounty quest** (with a high reward) near the stronghold
+2. Make sure you have enough ranged adventurers (Mages / Rangers)
+3. Mages (attack range 12) and Rangers (attack range 11) can fire from a safe distance
+4. Bring Guards along to protect your ranged units
+5. Have Builders ready to repair any damaged buildings
+:::
+
+:::caution[Note]
+Attacking stronghold walls **does not grant experience**. Only killing guard enemies yields experience. Razing a stronghold gives +25 renown and pays any bounty on it; nothing drops.
+:::
 
 ## Stronghold Types
 
@@ -44,89 +81,6 @@ Enemy Strongholds are enemy bases scattered across the map. They keep guards of 
 The Goblin Fortress and Undead Castle can each appear at most once on the entire map.
 :::
 
----
-
-## Stronghold Stats
-
-| Stat | Value |
-|------|-------|
-| HP | 2,500 |
-| Max Guards | 3 |
-| Guard Refill | One every 30 seconds up to the maximum |
-| Gold Theft | 5g × (1 + luck ÷ 10) |
-| Attack Damage | 8 + ATK/4 |
-| Theft Cooldown | 9 seconds |
-
----
-
-## Stronghold Spawn Rules
-
-| Rule | Value |
-|------|-------|
-| Minimum Distance from Castle | 60 tiles |
-| Minimum Distance Between Strongholds | 30 tiles |
-| Default Count | 3 (adjustable in difficulty settings) |
-
-## Monsters Coming Back
-
-Once no stronghold of the map is left standing, the monsters come back to rebuild one:
-
-| Step | What happens |
-|------|-------------|
-| Delay | About 3 minutes after the last stronghold falls |
-| Party | Five monsters of one of the map's stronghold kinds walk in from the nearest map edge |
-| Site | One of the old stronghold sites, far from the castle and clear of your buildings |
-| Worksite | When three reach it: the stronghold at about a third of its walls; it spawns nothing and sends no raid |
-| Done | After 2 minutes it stands whole as an ordinary stronghold |
-| Stopped | Kill the party on the way or raze the worksite; the next attempt comes 5 minutes later |
-
-A map never gets more strongholds back than it began with, and one that began with none never gets any.
-
----
-
-## Attacking Strongholds
-
-### Attack Sequence
-
-1. Adventurers reach the vicinity of the stronghold
-2. They first engage the **guard enemies** (up to 3); the guards also come for anyone who robs the vault or strikes the walls, even from a distance
-3. While near the stronghold, they can **steal gold**, but not in the middle of a fight: the theft waits until the fight is over
-4. Once the gold is depleted, they can **attack the walls**
-5. When wall HP reaches zero, the stronghold is destroyed
-
-### Strategy Tips
-
-:::tip[How to Destroy Strongholds Effectively]
-1. Place a **bounty quest** (with a high reward) near the stronghold
-2. Make sure you have enough ranged adventurers (Mages / Rangers)
-3. Mages (attack range 12) and Rangers (attack range 11) can fire from a safe distance
-4. Bring Guards along to protect your ranged units
-5. Have Builders ready to repair any damaged buildings
-:::
-
-:::caution[Note]
-Attacking stronghold walls **does not grant experience**. Only killing guard enemies yields experience. Razing a stronghold gives +25 renown and pays any bounty on it; nothing drops.
-:::
-
----
-
-## Faction Groups
-
-Strongholds are grouped by faction. In sandbox mode, you can select specific factions:
-
-| Faction | Included Strongholds |
-|---------|---------------------|
-| **Slime** | Slime Pool, Plague Hatchery, Spitter Bog |
-| **Goblin** | Goblin Tent, Goblin Fortress, Goblin Watchtower, Orc War Camp, Shaman Hut |
-| **Undead** | Graveyard, Undead Castle, Dark Shrine, Necromancer's Crypt, Wraith Barrow, Hex Circle |
-| **Dragon** | Dragon Nest |
-| **Beast** | Spider Nest, Wolf Den, Rat Warren, Troll Cave, Harpy Roost, Bat Cave |
-| **Bandit** | Bandit Camp, Saboteur Hideout |
-| **Desert** | Sand Tomb, Scorpion Burrow, Sunken Sanctum |
-| **Legion** | Armored Barracks, Siege Camp |
-
----
-
 ## Lair Raids
 
 Each stronghold raids by its kind:
@@ -161,3 +115,59 @@ Each stronghold raids by its kind:
 - Razing a lair ends its raids and brings the crown half of what is left of its hoard; what heroes plundered before is theirs.
 - Selecting a lair shows who lives there and what answers them, when the next raid sets out and what razing it would recover.
 - Other lairs raid the town like the default (first after 10:00, then every 6:40, 3 to 6 raiders); a Spider Nest, a Wolf Den and a Rat Warren send none.
+
+## Monsters Coming Back
+
+Once no stronghold of the map is left standing, the monsters come back to rebuild one:
+
+| Step | What happens |
+|------|-------------|
+| Delay | About 3 minutes after the last stronghold falls |
+| Party | Five monsters of one of the map's stronghold kinds walk in from the nearest map edge |
+| Site | One of the old stronghold sites, far from the castle and clear of your buildings |
+| Worksite | When three reach it: the stronghold at about a third of its walls; it spawns nothing and sends no raid |
+| Done | After 2 minutes it stands whole as an ordinary stronghold |
+| Stopped | Kill the party on the way or raze the worksite; the next attempt comes 5 minutes later |
+
+A map never gets more strongholds back than it began with, and one that began with none never gets any.
+
+## Stronghold Stats
+
+| Stat | Value |
+|------|-------|
+| HP | 2,500 |
+| Max Guards | 3 |
+| Guard Refill | One every 30 seconds up to the maximum |
+| Gold Theft | 5g × (1 + luck ÷ 10) |
+| Attack Damage | 8 + ATK/4 |
+| Theft Cooldown | 9 seconds |
+
+## Stronghold Spawn Rules
+
+| Rule | Value |
+|------|-------|
+| Minimum Distance from Castle | 60 tiles |
+| Minimum Distance Between Strongholds | 30 tiles |
+| Default Count | 3 (adjustable in difficulty settings) |
+
+## Faction Groups
+
+Strongholds are grouped by faction. In sandbox mode, you can select specific factions:
+
+| Faction | Included Strongholds |
+|---------|---------------------|
+| **Slime** | Slime Pool, Plague Hatchery, Spitter Bog |
+| **Goblin** | Goblin Tent, Goblin Fortress, Goblin Watchtower, Orc War Camp, Shaman Hut |
+| **Undead** | Graveyard, Undead Castle, Dark Shrine, Necromancer's Crypt, Wraith Barrow, Hex Circle |
+| **Dragon** | Dragon Nest |
+| **Beast** | Spider Nest, Wolf Den, Rat Warren, Troll Cave, Harpy Roost, Bat Cave |
+| **Bandit** | Bandit Camp, Saboteur Hideout |
+| **Desert** | Sand Tomb, Scorpion Burrow, Sunken Sanctum |
+| **Legion** | Armored Barracks, Siege Camp |
+
+## Read next
+
+- [Why is nobody taking my bounty?](../gameplay/bounties.md)
+- [Which enemy stats matter first?](../gameplay/enemies.md)
+- [Why can I see the goal but nobody can reach it?](maps.md)
+- [Wayward Crown Player Guide](../index.md)

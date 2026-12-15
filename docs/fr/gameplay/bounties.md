@@ -1,10 +1,23 @@
 ---
 title: "Système de primes"
+description: "Pourquoi personne ne prend la prime ?"
 ---
 
-Les primes sont votre principal moyen de diriger les actions des aventuriers. Placez des drapeaux de prime sur la carte et définissez une récompense pour attirer les aventuriers vers un emplacement spécifique.
+## Pourquoi personne ne prend la prime ?
 
----
+1. Placez un drapeau de prime pour afficher votre prix. Ouvrez le panneau Primes, cliquez sur Placer une prime, puis sur une case, un ennemi ou un camp sur la carte. Les héros jugent seuls si l'or vaut le risque ; sélectionnez le drapeau pour voir qui l'accepte et pourquoi les autres refusent.
+
+2. Personne n'a encore pris votre prime. Sélectionnez le drapeau pour voir ce que chaque héros exige et quelle récompense le déciderait.
+
+3. Les drapeaux de secours attirent des escortes. Vérifie les chances et décrète la chasse.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Aventuriers](adventurers.md)  ·  [Forteresses ennemies](../systems/enemy-buildings.md)  ·  [Système de combat](../systems/combat.md)
+
+</nav>
+
+**Explorer** → **Tuer** · Défendre · Avertissement · Secourir
 
 ## Types de primes
 
@@ -14,6 +27,7 @@ Les primes sont votre principal moyen de diriger les actions des aventuriers. Pl
 | **Tuer** | 200g | 0,8 | 0,9 | Éliminer une cible désignée (ennemi ou forteresse ennemie) |
 | **Défendre** | 200g | 0,5 | 0,6 | Patrouiller autour du bâtiment cible jusqu'à expiration du délai |
 | **Avertissement** | 50g de frais | — | — | Marque un endroit comme interdit : jamais pris ni payé ; les héros de niveau inférieur à 8 se tiennent à l'écart de tout ce qui se trouve à moins de 25 cases |
+| **Secourir** | — | — | — | Les drapeaux de secours attirent des escortes. Vérifie les chances et décrète la chasse. |
 
 ### Placer, augmenter et annuler
 
@@ -21,7 +35,12 @@ Les primes sont votre principal moyen de diriger les actions des aventuriers. Pl
 - La récompense d'une prime publiée peut être augmentée de +100g ou +500g
 - L'annulation rembourse la récompense, sauf pour une prime Défendre dont la garde a commencé
 
----
+## Conseils stratégiques
+
+1. **Commencez tôt avec les primes d'exploration** — vous devez dissiper le brouillard de guerre pour localiser ennemis et ressources
+2. **Placez des primes d'élimination près des forteresses ennemies** — guidez les aventuriers pour détruire les menaces
+3. **Placez des primes de défense près des bâtiments importants** — d'autres aventuriers les prennent ; les Gardes y patrouillent déjà sans prime
+4. **Ajustez les récompenses selon la personnalité des aventuriers** — vous n'avez pas besoin de surpayer chaque prime
 
 ## Comment les aventuriers choisissent les primes
 
@@ -43,8 +62,6 @@ La récompense et la distance sont pondérées par le niveau de l'aventurier, et
 - Augmenter la récompense peut persuader les aventuriers réticents d'accepter une prime
 :::
 
----
-
 ## Mécaniques de la prime de défense
 
 Les primes de défense exigent que les aventuriers **patrouillent en continu** près de la cible :
@@ -54,8 +71,6 @@ Les primes de défense exigent que les aventuriers **patrouillent en continu** p
 | Temps de patrouille requis | 12 secondes |
 
 Après avoir accepté une prime de défense, l'aventurier patrouille autour de la cible. Une fois suffisamment de temps de patrouille accumulé, la prime est complétée : les héros à leur poste se partagent la récompense, et chacun gagne 25 XP si un ennemi est arrivé en vue pendant la garde.
-
----
 
 ## Mécaniques de la prime d'élimination
 
@@ -68,17 +83,6 @@ Une fois la cible éliminée, la prime est automatiquement complétée. Les aven
 
 - La récompense est partagée à parts égales entre les héros qui tiennent la prime à moins de 20 cases de la cible, et chacun d'eux gagne 30 XP ; aucun trait ne l'augmente
 - Contre une forteresse ennemie, les aventuriers se rassemblent d'abord à environ 22 cases, du côté du Château, puis attaquent ensemble dès que 2 à 5 d'entre eux (selon la taille de la forteresse) sont arrivés, ou 24 secondes après que le premier aventurier a pris la prime
-
----
-
-## Conseils stratégiques
-
-1. **Commencez tôt avec les primes d'exploration** — vous devez dissiper le brouillard de guerre pour localiser ennemis et ressources
-2. **Placez des primes d'élimination près des forteresses ennemies** — guidez les aventuriers pour détruire les menaces
-3. **Placez des primes de défense près des bâtiments importants** — d'autres aventuriers les prennent ; les Gardes y patrouillent déjà sans prime
-4. **Ajustez les récompenses selon la personnalité des aventuriers** — vous n'avez pas besoin de surpayer chaque prime
-
----
 
 ## Règles des primes
 
@@ -94,3 +98,10 @@ La récompense est placée dans la prime dès son affichage :
 - **Secours** : une prime de secours se pose sur un percepteur ou une caravane et le suit. Les héros qui la prennent le rejoignent et restent à ses côtés ; escorté, il cesse de fuir les monstres et poursuit sa tâche pendant qu'ils combattent. Une fois escorté 4 secondes sur la route et arrivé au château (une caravane : ou à son comptoir) sans monstre à moins de 8 cases, la prime est partagée à parts égales entre les preneurs à ses côtés ; attendre près d'un porteur qui n'est pas parti ne compte pas. Elle ne rapporte renommée et expérience que si le porteur était blessé ou si un monstre est venu en vue, et elle est remboursée si le porteur est perdu. Un double-clic sur un percepteur ou une caravane en pose une.
 - **Panneau d'affichage** : indique ce que le trésor paie maintenant et, quand vous pointez la carte, ce que la prime viserait. Quand un clic pourrait désigner plusieurs choses (des monstres serrés pour une prime de mise à mort, des porteurs pour une prime de sauvetage, plusieurs héros blessés sous le pointeur pour un sort visant un héros), une liste apparaît et la prime ou le sort va à celui qui est choisi.
 - **Primes accordées** : une carte ou un niveau de campagne peut afficher de lui-même une prime pour la couronne ; elle ne coûte rien au trésor et ne lui rend rien.
+
+## À lire ensuite
+
+- [Pourquoi un héros quitte-t-il le groupe ?](adventurers.md)
+- [Comment arrêter les raids ?](../systems/enemy-buildings.md)
+- [La retraite est-elle possible ?](../systems/combat.md)
+- [Wayward Crown](../index.md)

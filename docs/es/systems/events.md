@@ -1,14 +1,50 @@
 ---
 title: "Eventos Aleatorios"
+description: "¿Qué decisión puede esperar?"
 ---
 
-El juego activa eventos aleatorios a intervalos regulares, añadiendo imprevisibilidad a la partida. La intensidad de los eventos escala dinámicamente según el número de aventureros. El tutorial integrado nunca lanza un terremoto ni un evento que ponga una estructura nueva en el mapa.
+## ¿Qué decisión puede esperar?
 
-Las tarjetas de préstamo muestran una carta sellada; cada invitación nueva emite una sola señal suave, según el volumen de efectos. Las invitaciones y los préstamos pendientes te esperan en lo alto de la página de la Crónica, bajo un sello redondo con un «?» (lo que espera tu decisión), sin pausar el juego; N abre la crónica en los sucesos del reino. Las tarjetas de préstamo indican el capital que se paga de inmediato, el plazo, los reembolsos y la pérdida máxima; rechazar o ignorar una invitación es gratis. Los editores de mapas y campañas guardan los grupos de sucesos: los ajustes del nivel tienen prioridad sobre los de la campaña y después los del mapa, y heredar no equivale a desactivar todos los grupos. Cada grupo añade sus propios sucesos aleatorios (consulta Grupos de sucesos más abajo); un nivel sin ningún grupo solo tiene los sucesos de siempre. Las tarjetas de préstamo se ajustan al ancho de la barra lateral y permiten desplazarse verticalmente para leer todas las condiciones. Cada tarjeta es una carta en pergamino bajo un sello de lacre del dorado de lo que espera tu decisión: una carta sellada solo muestra su título y el tiempo que queda, y «Romper el sello» (Espacio sobre él) abre la carta entera, sus cifras clave en una tablita cuando las tiene (tres en un préstamo o un encargo) y sus opciones selladas con el lacre; una carta abierta sigue abierta.
+1. Primero las decisiones pendientes; debajo, la historia del reino. Filtra por tema arriba o pulsa N para sucesos del reino y J para el registro. Completa las tareas obligatorias
 
-Si hay un préstamo pendiente, la vista previa del siguiente nivel separa el tesoro actual, el capital devuelto sin intereses y el oro previsto para transferir. Se aplica la regla del nivel de destino; la vista previa no realiza pagos.
+2. El reino ha desencadenado una presión activa. Abre la pestaña Reino (K) o la Crónica para ver su causa, cómo contrarrestarla y el tiempo restante.
 
----
+3. Tus héroes han descubierto un lugar antiguo. Selecciónalo (o consulta la Crónica) para ver tus opciones y costes. No se cobra nada hasta que decidas, e ignorarlo no cuesta nada.
+
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Equipamiento y Tiendas](../gameplay/equipment.md)  ·  [Fortalezas Enemigas](enemy-buildings.md)  ·  [Modo Campaña](campaigns.md)
+
+</nav>
+
+## Estrategias de Afrontamiento
+
+:::tip[Eventos de Amenaza]
+- Mantén una defensa permanente de Guardias y Torres de arqueros en todo momento
+- Durante eventos de invasión, asegúrate de tener suficiente poder de combate alrededor del Castillo
+- Envía expediciones de recompensa para destruir Nidos de Dragones y Gremios rebeldes lo antes posible
+- Ambos aparecen marcados en el mapa en cuanto surgen: haz clic en uno para ver su vida y ponle una misión «Matar» para enviar héroes a arrasarlo
+:::
+
+:::tip[Aprovechamiento de Beneficios]
+- Durante EXP doble, haz que tus aventureros luchen tanto como sea posible para subir de nivel
+- Durante Frenesí constructor, aprovecha la oportunidad para expandirte
+- Durante Oleada de Reclutamiento, asegúrate de tener suficientes edificios de reclutamiento disponibles
+:::
+
+## Día, noche y clima
+
+Una partida libre puede empezar con el día en marcha, con clima o con ambos; cada uno se marca por separado y ninguno es un evento: no hay nada que responder.
+
+- **Un día** dura 8, 12 o 16 minutos de juego, a elegir: amanecer, día, atardecer y noche. La barra superior indica el día, su parte y el clima, y su descripción dice qué viene después y cuándo. El pronóstico siempre se cumple.
+- **La lluvia y las tormentas** detienen a quien camina fuera de los caminos, héroe o monstruo, un turno de cada diez como mucho. En los caminos se anda en seco.
+- **La nieve** es frecuente en tierras frías, donde el suelo es casi todo nieve, y rara en las templadas; en un desierto o una ciénaga no cae nunca. Cae de un cielo nublado, nunca justo después de un cielo despejado o de una tormenta, y tras ella no llega enseguida una tormenta. Como la lluvia, detiene a quien camina fuera de los caminos un turno de cada diez como mucho (los caminos están pisados y despejados), y la nevada más fuerte acorta lo que ven héroes y edificios en un 8%; la neblina quita hasta un 15%. Los copos bajan en silencio sobre el mapa bajo una luz pálida y fría, y el registro anota cuándo empieza.
+- **La nieve cuaja.** Mientras nieva, la nieve se acumula en el suelo: la nevada más fuerte lo cubre en unos 4 minutos y, cuando para, se derrite en unos 8, el triple en tierras frías. Una capa fina se queda en manchas que se extienden hasta formar un manto; el agua nunca se blanquea, y los caminos pisados apenas. Los edificios, el castillo, los campamentos enemigos, las decoraciones y los árboles llevan nieve en lo alto; quienes caminan, no. Es solo imagen: no cambia nada en la partida y se guarda con ella.
+- **La neblina y la noche** acortan lo que ven héroes y edificios en una cuarta parte como mucho, contando la nieve que cae. Cerca del castillo y de los edificios del reino las ventanas están encendidas y la noche no quita nada; un arquero nunca ve menos de lo que alcanza a disparar.
+- **El viento** quita una décima parte del daño de flechas, virotes y jabalinas. A los hechizos no los mueve el viento.
+- **Una tormenta de arena o una niebla densa** ocupan el lugar del clima donde mandan sobre lo mismo: nunca se suman.
+- **Los monstruos tienen sus horas.** Esqueletos, zombis, espectros, cultistas, arañas y ratas van lentos de día; goblins, orcos, bandidos, arpías y la infantería de la legión, de noche. Trolls, lobos y el dragón no tienen horas.
+- **Visto por última vez.** Un monstruo que sale de la vista de tu reino deja un signo de interrogación que se desvanece donde se le vio por última vez. Es una marca, no el monstruo: desaparece cuando se le vuelve a ver o se mira el lugar.
 
 ## Reglas de Activación de Eventos
 
@@ -18,8 +54,6 @@ Si hay un préstamo pendiente, la vista previa del siguiente nivel separa el tes
 | Intervalo de comprobación | Cada minuto |
 | Probabilidad de activación | 60% |
 | Tiempo de espera entre eventos | Unos 2 minutos |
-
----
 
 ## Eventos de Amenaza
 
@@ -51,8 +85,6 @@ Estos ejercen presión sobre el jugador durante su duración y requieren una res
 | **Desafío del campeón** | Instantáneo | 2 | Un monstruo campeón acecha tus tierras. Peligroso, y muy lucrativo |
 | **Alzamiento monstruoso** | 70 s | 2 | Todo monstruo que aparezca ahora es veterano o peor |
 
----
-
 ## Eventos de Beneficio
 
 Estos otorgan al jugador beneficios o mejoras.
@@ -76,8 +108,6 @@ Estos otorgan al jugador beneficios o mejoras.
 | **Sabiduría compartida** | 60 s | 1 | El 30% de la EXP ganada se comparte con todos los héroes |
 | **Distorsión del tiempo** | 60 s | 1 | ¡Todos los temporizadores corren al doble de velocidad, incluidos los enemigos! |
 
----
-
 ## Eventos Instantáneos
 
 Surten efecto inmediatamente sin duración.
@@ -100,8 +130,6 @@ Surten efecto inmediatamente sin duración.
 | **Clonación** | 1 | ¡Un héroe aleatorio se duplica! |
 | **Bienvenida de héroes** | 1 | Los bardos cantan sobre tu gremio: un golpe de renombre |
 
----
-
 ## Eventos de Estructura
 
 Generan estructuras persistentes en el mapa.
@@ -112,8 +140,6 @@ Generan estructuras persistentes en el mapa.
 | **Gremio rebelde** | 80 s | Aparece un gremio hostil que engendra enemigos. ¡Destrúyelo! |
 | **Ruinas antiguas** | 90 s | ¡Aparecen ruinas en el mapa. El primero en llegar se lleva la recompensa! |
 | **Grieta dimensional** | 60 s | Aparecen portales que teletransportan a los héroes al azar |
-
----
 
 ## Grupos de sucesos
 
@@ -229,33 +255,9 @@ Con el grupo «Historias de gremios» activado, un gremio puede dividirse sobre 
 
 Con el grupo «Historias de gremios» activado, un maestro retirado puede ofrecerse a venir cuando a uno de tus héroes aún le queda una habilidad de clase por aprender. El maestro se instala junto a una casa de aldea o justo fuera del castillo. Tienes 30 segundos para elegir: financiar tres lecciones por 150 de oro o dejar que los héroes paguen lo suyo, que no te cuesta nada. El maestro llega caminando desde la frontera, y las lecciones siguen hasta 180 segundos después de tu elección. Los héroes de la clase del maestro y de nivel inferior al suyo acuden si quieren, de dos en dos, una lección cada uno por visita. Una lección dura 20 segundos y da 25 XP fijos que las bonificaciones de XP no aumentan. Cuesta 50 de oro de la bolsa del héroe, salvo que tu financiación la cubra. El héroe herido a mitad de lección recupera la parte no usada de lo que pagó y puede volver a terminarla. No se enseñan habilidades: siguen llegando gratis a su nivel de siempre. Después, las lecciones en curso tienen 20 segundos más, el maestro se va y la financiación sin usar vuelve. Rechazar es gratis.
 
----
+## Sigue leyendo
 
-## Día, noche y clima
-
-Una partida libre puede empezar con el día en marcha, con clima o con ambos; cada uno se marca por separado y ninguno es un evento: no hay nada que responder.
-
-- **Un día** dura 8, 12 o 16 minutos de juego, a elegir: amanecer, día, atardecer y noche. La barra superior indica el día, su parte y el clima, y su descripción dice qué viene después y cuándo. El pronóstico siempre se cumple.
-- **La lluvia y las tormentas** detienen a quien camina fuera de los caminos, héroe o monstruo, un turno de cada diez como mucho. En los caminos se anda en seco.
-- **La nieve** es frecuente en tierras frías, donde el suelo es casi todo nieve, y rara en las templadas; en un desierto o una ciénaga no cae nunca. Cae de un cielo nublado, nunca justo después de un cielo despejado o de una tormenta, y tras ella no llega enseguida una tormenta. Como la lluvia, detiene a quien camina fuera de los caminos un turno de cada diez como mucho (los caminos están pisados y despejados), y la nevada más fuerte acorta lo que ven héroes y edificios en un 8%; la neblina quita hasta un 15%. Los copos bajan en silencio sobre el mapa bajo una luz pálida y fría, y el registro anota cuándo empieza.
-- **La nieve cuaja.** Mientras nieva, la nieve se acumula en el suelo: la nevada más fuerte lo cubre en unos 4 minutos y, cuando para, se derrite en unos 8, el triple en tierras frías. Una capa fina se queda en manchas que se extienden hasta formar un manto; el agua nunca se blanquea, y los caminos pisados apenas. Los edificios, el castillo, los campamentos enemigos, las decoraciones y los árboles llevan nieve en lo alto; quienes caminan, no. Es solo imagen: no cambia nada en la partida y se guarda con ella.
-- **La neblina y la noche** acortan lo que ven héroes y edificios en una cuarta parte como mucho, contando la nieve que cae. Cerca del castillo y de los edificios del reino las ventanas están encendidas y la noche no quita nada; un arquero nunca ve menos de lo que alcanza a disparar.
-- **El viento** quita una décima parte del daño de flechas, virotes y jabalinas. A los hechizos no los mueve el viento.
-- **Una tormenta de arena o una niebla densa** ocupan el lugar del clima donde mandan sobre lo mismo: nunca se suman.
-- **Los monstruos tienen sus horas.** Esqueletos, zombis, espectros, cultistas, arañas y ratas van lentos de día; goblins, orcos, bandidos, arpías y la infantería de la legión, de noche. Trolls, lobos y el dragón no tienen horas.
-- **Visto por última vez.** Un monstruo que sale de la vista de tu reino deja un signo de interrogación que se desvanece donde se le vio por última vez. Es una marca, no el monstruo: desaparece cuando se le vuelve a ver o se mira el lugar.
-
-## Estrategias de Afrontamiento
-
-:::tip[Eventos de Amenaza]
-- Mantén una defensa permanente de Guardias y Torres de arqueros en todo momento
-- Durante eventos de invasión, asegúrate de tener suficiente poder de combate alrededor del Castillo
-- Envía expediciones de recompensa para destruir Nidos de Dragones y Gremios rebeldes lo antes posible
-- Ambos aparecen marcados en el mapa en cuanto surgen: haz clic en uno para ver su vida y ponle una misión «Matar» para enviar héroes a arrasarlo
-:::
-
-:::tip[Aprovechamiento de Beneficios]
-- Durante EXP doble, haz que tus aventureros luchen tanto como sea posible para subir de nivel
-- Durante Frenesí constructor, aprovecha la oportunidad para expandirte
-- Durante Oleada de Reclutamiento, asegúrate de tener suficientes edificios de reclutamiento disponibles
-:::
+- [¿Cuándo llega el dinero al tesoro?](../gameplay/equipment.md)
+- [¿Cómo detengo los asaltos?](enemy-buildings.md)
+- [¿Qué pide la siguiente misión?](campaigns.md)
+- [Wayward Crown](../index.md)

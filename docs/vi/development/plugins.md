@@ -1,6 +1,21 @@
 ---
 title: "Phát triển Plugin"
+description: "Vì sao chưa thấy thay đổi?"
 ---
+
+## Vì sao chưa thấy thay đổi?
+
+**Dự án địa phương** → **Xác thực nội dung** → **Chơi thử**
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Hướng dẫn cho người sáng tạo](creator-tutorial.md)  ·  [Quốc tế hóa](i18n.md)  ·  [Trình chỉnh sửa bản đồ và chiến dịch](editors.md)
+
+</nav>
+
+Thay đổi có hiệu lực từ ván chơi tiếp theo. Phiên hiện tại vẫn giữ nguyên nội dung đã nạp.
+
+Các định nghĩa mới sử dụng ID được đặt tên và mẫu hành vi tích hợp. Phần ghi đè giữ ID tích hợp và ảnh hưởng đến nội dung hiện có.
 
 ## Tạo và chơi thử
 
@@ -9,12 +24,6 @@ Mở Creator / Workshop từ menu chính hoặc trình quản lý bản đồ/pl
 Nhập một thư mục hoặc tệp ZIP, hay tạo một bản sao có thể chỉnh sửa, sẽ cho bản sao một ID dự án riêng, đổi tên các tham chiếu của chính nó cho khớp, giữ tác giả, nguồn và giấy phép, và không nhận cập nhật từ vật phẩm Workshop của bản gốc. Bản gốc Steam chỉ đọc. Đường dẫn tệp, giới hạn tệp, danh sách và vòng lặp kích hoạt đều được kiểm tra. Giấy phép trống không cho phép phân phối lại. Khi xuất bản một bản sao, phần xem lại cho thấy nguồn gốc (dự án, phiên bản, tác giả và trang vật phẩm của bản gốc) cùng điều kiện của tác giả gốc, và chỉ gửi được sau khi bạn xác nhận giữ ghi công và tuân theo điều kiện, hoặc khi bản gốc không có giấy phép, rằng bạn đã được tác giả cho phép; giấy phép không được nêu luôn được hiểu là không cho phép chia sẻ. Bản sao ghi rõ bản gốc trong phần chi tiết và báo khi bản gốc đã đăng ký được cập nhật, còn chú thích của Tạo bản sao có thể chỉnh sửa cục bộ, Xuất… và Hủy đăng ký cho biết mỗi nút làm gì.
 
 Đăng tải cần Steam: chuẩn bị trang và ảnh, xem lại ảnh chụp cố định của các tệp rồi xác nhận gửi. Tác vụ tiếp tục khi đóng cửa sổ; có thể hủy bước chuẩn bị. Kết quả đã gửi/không rõ cần kiểm tra hoặc đồng bộ lại trước khi thử lại. Một bản xuất bản thuộc về một tài khoản Steam, một ứng dụng và một dự án. Ảnh nhỏ hơn 1 MiB. Đăng plugin cần thiết trước rồi xác nhận ID tác phẩm cùng ứng dụng khi xem lại bản đồ/chiến dịch. Trình đăng lưu nội dung trang theo từng ngôn ngữ và thông tin chi tiết của vật phẩm, cắt ảnh chính thành hình vuông, sắp xếp/xóa tối đa tám ảnh bổ sung. Tác phẩm đã đăng có thể chỉ cập nhật trang và phụ thuộc mà không gửi lại nội dung; ảnh cũng nằm trong ảnh chụp được duyệt. Trình hướng dẫn có thể tạo ảnh xem trước chính từ chính dự án (địa hình bản đồ cùng lâu đài, thành lũy và rương, các màn đầu của chiến dịch, hình ảnh riêng của plugin, kèm tiêu đề), cho thấy ảnh xem trước đúng như khi tải lên cùng kích thước, vẽ chú thích tùy chọn ở cuối mỗi ảnh chụp và báo những hình bản nháp nhắc tới đã mất. Ba bước (trang, phụ thuộc và phiên bản, duyệt) được đi qua bằng Quay lại và Tiếp (Alt+Trái, Alt+Phải); khi có vấn đề, trình hướng dẫn đưa tới bước đó và viền ô cho tới khi được sửa, còn phần duyệt đếm số tệp thêm, đổi và gỡ kể từ lần đăng trước. Một tác vụ thất bại cho biết loại sự cố (quyền, thỏa thuận Workshop, dung lượng, Steam bận, hết thời gian, Steam ngoại tuyến, kiểm tra, không rõ kết quả, gián đoạn), bước tiếp theo và một mã như WS-PERM-R15 không chứa tài khoản, mục hay tên tệp. Chọn một mục của bạn trong Bài đăng của tôi sẽ hiện chế độ hiển thị, phiên bản, thời điểm tạo và cập nhật, kích thước, dự án cục bộ được liên kết và một danh sách những gì bản cập nhật từ dự án đó sẽ thay đổi: trường của trang, tệp và mục bắt buộc. Chọn một mục trong trình duyệt sẽ hiện mô tả của nó (hoặc cho biết Steam không cung cấp) và hai phần tách riêng: những gì Steam cho biết (loại, mục bắt buộc, các nhánh game tác giả cho phép, phiên bản được ghi lúc xuất bản, thời điểm cập nhật, kích thước, lượt bình chọn) và, sau khi Steam cài đặt, những gì thông tin dự án của chính mục đó cho biết (dự án và phiên bản, bản dựng này có chạy được các phiên bản game được yêu cầu không, các dự án cần có, những gì nó có thể thay đổi). Thông tin Steam không cung cấp sẽ không được tự điền. Một mục đã đăng ký chỉ được dùng sau khi Steam cài đặt xong và nó vượt qua kiểm tra: game này đọc được thông tin dự án của nó và mọi dự án nó cần đều được cài ở phiên bản được chấp nhận, không có vòng phụ thuộc (nếu hai mục cùng cung cấp một dự án thì plugin của bạn được giữ, nếu không thì mục cũ nhất). Mục Steam đang cập nhật vẫn được dùng ở phiên bản đã cài. Thẻ Đăng ký liệt kê trạng thái của mọi mục đã đăng ký (chờ Steam, đang tải kèm số byte, chờ kiểm tra, dùng được, thiếu thứ nó cần, hoặc thất bại và lý do), và trình duyệt cũng hiện như vậy cho mục đang chọn; lần tải Steam không hoàn tất được, chẳng hạn khi đĩa đầy, sẽ không được yêu cầu lại cho đến khi bạn bấm Thử tải lại. Trước khi tải một bản lưu, game kiểm tra nội dung lúc lưu: nếu một dự án đã dùng được cập nhật, bị tắt, bị hủy đăng ký hoặc không dùng được, hay có nội dung khác đang bật, game nêu từng cái và sau khi hỏi sẽ tải bản lưu từ bản sao được giữ lại, hoặc cho biết vì sao không tải được (không có bản sao dùng được, bản cập nhật game, tài khoản hoặc ứng dụng Steam khác, Steam không chạy) và cách khắc phục; tệp lưu và ván đang chơi giữ nguyên. Nút Nội dung được giữ lại… trong thẻ Đăng ký liệt kê các bản sao đó cùng các bản lưu dựa vào chúng, kiểm tra và xóa các bản không dùng; bản sao có bản lưu dựa vào chỉ bị xóa sau khi xác nhận có nêu tên các bản lưu, còn bản ván đang chơi dùng thì không bao giờ bị xóa. Phần chi tiết của vật phẩm và dự án cũng nêu phiên bản của game này và nhánh Steam của nó, còn nút Mở trang vật phẩm trong thẻ Đăng ký cho xem vật phẩm không dùng được; khi Steam chuyển game sang nhánh khác lúc đang chạy, một thông báo cho biết và không có gì tự khởi động lại. Thẻ của một trang là loại của nó cộng bất kỳ thẻ nào trong Story, Challenge, Bosses, Classes, Enemies, Buildings, Research, Events, Languages, Art; bước trang liệt kê các ngôn ngữ đã viết trang (ngôn ngữ Steam khác sẽ thấy trang mặc định), và với vật phẩm đã xuất bản, Nhập trang từ Steam… so sánh trang trên Steam với bản nháp từng ô và chỉ lấy các ô bạn đánh dấu. Khi không có Steam, các mục đã đăng ký không được tải và bản sao được giữ lại không được dùng, vì cả hai thuộc về một tài khoản và ứng dụng Steam (bản Demo và bản đầy đủ là hai ứng dụng, mỗi bên có mục, bản nháp và hồ sơ nội dung riêng); bản lưu cần chúng sẽ cho biết, còn việc tạo, kiểm tra, chơi thử, xuất và nhập dự án của bạn đều làm được ngoại tuyến. Khi chạy thử, game đo thời gian tick, bộ nhớ và atlas sprite, rồi không gian làm việc thêm chúng vào báo cáo chạy thử với mức ổn, nên theo dõi hoặc quá nặng kèm cách cải thiện; khi tải lên thất bại vì nội dung hoặc hạn mức, phần giải thích nêu giới hạn của Steam, còn khi hoàn tất sẽ nhắc bạn đăng ký và kiểm tra nó tải được, vì xuất bản không kiểm tra điều đó. Một lượt tải lên chỉ bị bỏ khi năm phút không có tiến triển, còn tác vụ đã xong hoặc đã hủy sẽ rời danh sách sau một tuần; các phiên chơi thử không trò chơi nào đang dùng sẽ bị xóa khi phiên mới bắt đầu, nhấn Enter trên một dự án cục bộ sẽ mở trình chỉnh sửa, và các cửa sổ này vừa màn hình 1280 × 720 ở mọi ngôn ngữ.
-
-## Định nghĩa và phụ thuộc
-
-Plugin có phiên bản thêm lớp, kẻ địch, công trình và cứ điểm độc lập theo không gian tên bằng mẫu hành vi tích hợp, cùng kỹ năng, nghiên cứu, sự kiện, boss có tên, tài nguyên và ngôn ngữ. ID mới có dạng `namespace:name`; giữ một ID có sẵn sẽ ghi đè nội dung của chính trò chơi. Các tệp của trò chơi không bao giờ bị thay đổi. Gói ngoại hình thay hình nhân vật hoặc địa hình mà không đổi giá trị trò chơi. Công trình của người chơi có thể mang một hiệu ứng: một kỹ năng tấn công, hồi máu, khiên hoặc trạng thái mà nó dùng theo chu kỳ cố định lên kẻ địch hoặc anh hùng trong tầm khi đạt một cấp nhất định. Gói chỉ khai báo năng lực assets và languages chỉ được chứa skin và ngôn ngữ, còn hình ảnh hay âm thanh mà trò chơi không dùng được sẽ giữ nguyên bản có sẵn.
-
-Mỗi dự án ghi ID dự án, tác giả, phiên bản, các phiên bản trò chơi được hỗ trợ, tài nguyên và phụ thuộc. Nội dung được tải theo một thứ tự cố định đi theo các phụ thuộc; một phụ thuộc thiếu hoặc xung đột, hay một vòng lặp phụ thuộc, sẽ chặn việc tải. Dự án cũ giữ định dạng và thứ tự cũ. Hồ sơ cho xem trước ghi đè và áp dụng ở trò chơi tiếp theo. Hồ sơ nội dung liệt kê các plugin đã chọn theo thứ tự tải, mỗi plugin kèm nguồn và phiên bản đã cài, phiên bản ván đang chơi dùng và phiên bản chọn cho lần tới; Lên và Xuống chỉ đổi thứ tự khi phụ thuộc cho phép, và thứ tự áp dụng cho lần tải tới trong cùng tài khoản và ứng dụng Steam. Trước khi thay đổi bất cứ gì, hồ sơ liệt kê những gì áp dụng sẽ bật hoặc tắt, cùng các bản đồ, chiến dịch, plugin và bản lưu dùng plugin bị tắt; nhấp đúp vào một vấn đề sẽ tìm plugin của nó, bản đồ hoặc chiến dịch có thể gợi ý plugin cần thiết, và mục đã đăng ký không có ở đây (như bản sao plugin của bạn) cho biết lý do.
 
 ## Ví dụ
 
@@ -38,6 +47,12 @@ và một trùm có tên dựa trên slime đó, bắt đầu dùng kỹ năng k
 ```
 
 Một bản đồ đặt trùm đó làm một cuộc chạm trán có tên và thắng bằng *Đánh bại một trùm có tên*; ở mục **Phụ thuộc**, bản đồ yêu cầu plugin theo ID dự án của nó và một khoảng phiên bản như `>=1.0.0, <2.0.0`.
+
+## Định nghĩa và phụ thuộc
+
+Plugin có phiên bản thêm lớp, kẻ địch, công trình và cứ điểm độc lập theo không gian tên bằng mẫu hành vi tích hợp, cùng kỹ năng, nghiên cứu, sự kiện, boss có tên, tài nguyên và ngôn ngữ. ID mới có dạng `namespace:name`; giữ một ID có sẵn sẽ ghi đè nội dung của chính trò chơi. Các tệp của trò chơi không bao giờ bị thay đổi. Gói ngoại hình thay hình nhân vật hoặc địa hình mà không đổi giá trị trò chơi. Công trình của người chơi có thể mang một hiệu ứng: một kỹ năng tấn công, hồi máu, khiên hoặc trạng thái mà nó dùng theo chu kỳ cố định lên kẻ địch hoặc anh hùng trong tầm khi đạt một cấp nhất định. Gói chỉ khai báo năng lực assets và languages chỉ được chứa skin và ngôn ngữ, còn hình ảnh hay âm thanh mà trò chơi không dùng được sẽ giữ nguyên bản có sẵn.
+
+Mỗi dự án ghi ID dự án, tác giả, phiên bản, các phiên bản trò chơi được hỗ trợ, tài nguyên và phụ thuộc. Nội dung được tải theo một thứ tự cố định đi theo các phụ thuộc; một phụ thuộc thiếu hoặc xung đột, hay một vòng lặp phụ thuộc, sẽ chặn việc tải. Dự án cũ giữ định dạng và thứ tự cũ. Hồ sơ cho xem trước ghi đè và áp dụng ở trò chơi tiếp theo. Hồ sơ nội dung liệt kê các plugin đã chọn theo thứ tự tải, mỗi plugin kèm nguồn và phiên bản đã cài, phiên bản ván đang chơi dùng và phiên bản chọn cho lần tới; Lên và Xuống chỉ đổi thứ tự khi phụ thuộc cho phép, và thứ tự áp dụng cho lần tải tới trong cùng tài khoản và ứng dụng Steam. Trước khi thay đổi bất cứ gì, hồ sơ liệt kê những gì áp dụng sẽ bật hoặc tắt, cùng các bản đồ, chiến dịch, plugin và bản lưu dùng plugin bị tắt; nhấp đúp vào một vấn đề sẽ tìm plugin của nó, bản đồ hoặc chiến dịch có thể gợi ý plugin cần thiết, và mục đã đăng ký không có ở đây (như bản sao plugin của bạn) cho biết lý do.
 
 ## Tài nguyên và giới hạn
 
@@ -75,3 +90,10 @@ Một bản đồ đặt trùm đó làm một cuộc chạm trán có tên và 
 ## Tương thích với phiên bản trò chơi
 
 **Phiên bản trò chơi được hỗ trợ** giới hạn những bản phát hành của trò chơi mà một dự án chấp nhận. `*` chấp nhận mọi bản, kể cả dự án cũ. Một khoảng cụ thể chỉ được chấp nhận bởi một bản phát hành của trò chơi có nêu phiên bản của nó và khớp với khoảng đó; nếu không, việc kiểm tra, tải và xuất bản sẽ bị từ chối. Hiện tại hãy dùng `*`: trò chơi chưa nêu phiên bản phát hành nào để một khoảng có thể khớp. Phiên bản riêng của một dự án và tên nhánh Steam không phải là phiên bản của trò chơi.
+
+## Đọc tiếp
+
+- [Làm sao để thử nhiệm vụ đầu tiên?](creator-tutorial.md)
+- [Làm sao để đổi ngôn ngữ?](i18n.md)
+- [Làm sao để tạo bản đồ chơi được?](editors.md)
+- [Wayward Crown](../index.md)

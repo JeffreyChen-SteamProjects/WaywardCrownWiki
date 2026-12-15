@@ -1,10 +1,40 @@
 ---
 title: "Équipement et boutiques"
+description: "Quand les recettes arrivent-elles au trésor ?"
 ---
 
-Les aventuriers achètent automatiquement de l'équipement et des consommables dans les boutiques près du Château.
+## Quand les recettes arrivent-elles au trésor ?
 
----
+1. Les héros ont leurs propres besoins : se reposer dans une auberge ou une guilde, acheter armes et armures à la forge, prendre des potions au marché. Une ville qui les sert fait circuler leur or, et la couronne prélève sa part sur chaque achat.
+
+2. Les boutiques retiennent la part de la couronne dans leur caisse jusqu'à ce qu'un percepteur la rapporte. Sélectionnez une boutique pour vider sa caisse en premier ; survolez l'Or pour voir ce qui dort encore en caisse.
+
+3. De l'or dort sans rentrer. Ouvrez l'onglet Royaume (K), section Or retenu, pour sauter directement à chaque goulet d'étranglement.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Bâtiments](buildings.md)  ·  [Recherche et compétences](../systems/research.md)  ·  [Événements aléatoires](../systems/events.md)
+
+</nav>
+
+## Comportement d'achat
+
+Les aventuriers font automatiquement leurs achats lorsqu'ils s'arrêtent à moins de 7 cases d'un **Marché** ou d'une **Forge**.
+
+Au Marché, dans cet ordre :
+
+1. Boire une potion de soin sur place s'ils sont blessés
+2. Acheter un Anneau anti-mort (Marché Nv. 3)
+3. Réapprovisionner les potions transportées (jusqu'à 3)
+4. Acheter des Potions de vitesse (Marché Nv. 2, jusqu'à 2)
+
+À la Forge, ils achètent le palier d'arme **suivant** et le palier d'armure suivant qu'ils peuvent se permettre, un palier par visite, jusqu'au niveau de la Forge.
+
+**Seules les boutiques vendent.** Le château, les guildes et les auberges ne vendent rien : un héros qui a besoin d'équipement ou de potions se rend à une Forge ou à un Marché (voir *L'or du royaume* ci-dessous).
+
+:::note[Revenus fiscaux]
+Chaque fois que les aventuriers dépensent de l'or (équipement, potions, études) ou en gagnent (éliminations, coffres), **20%** du montant est la taxe du trésor : 30% pendant une Hausse d'impôts, rien pendant un Marché noir. Elle attend dans la caisse du bâtiment où l'or a été dépensé jusqu'à ce qu'un percepteur la porte au château.
+:::
 
 ## Système d'équipement
 
@@ -26,8 +56,6 @@ Une Forge Nv. 1 ne peut vendre que de l'équipement Nv. 1. Pour donner de meille
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Consommables
 
@@ -67,29 +95,6 @@ Vendue uniquement lorsqu'un Marché atteint le Nv. 2 ; un aventurier en porte 2 
 | **Anneau anti-mort** | 500g | Bloque un coup fatal |
 
 Vendu uniquement lorsqu'un Marché atteint le Nv. 3.
-
----
-
-## Comportement d'achat
-
-Les aventuriers font automatiquement leurs achats lorsqu'ils s'arrêtent à moins de 7 cases d'un **Marché** ou d'une **Forge**.
-
-Au Marché, dans cet ordre :
-
-1. Boire une potion de soin sur place s'ils sont blessés
-2. Acheter un Anneau anti-mort (Marché Nv. 3)
-3. Réapprovisionner les potions transportées (jusqu'à 3)
-4. Acheter des Potions de vitesse (Marché Nv. 2, jusqu'à 2)
-
-À la Forge, ils achètent le palier d'arme **suivant** et le palier d'armure suivant qu'ils peuvent se permettre, un palier par visite, jusqu'au niveau de la Forge.
-
-**Seules les boutiques vendent.** Le château, les guildes et les auberges ne vendent rien : un héros qui a besoin d'équipement ou de potions se rend à une Forge ou à un Marché (voir *L'or du royaume* ci-dessous).
-
-:::note[Revenus fiscaux]
-Chaque fois que les aventuriers dépensent de l'or (équipement, potions, études) ou en gagnent (éliminations, coffres), **20%** du montant est la taxe du trésor : 30% pendant une Hausse d'impôts, rien pendant un Marché noir. Elle attend dans la caisse du bâtiment où l'or a été dépensé jusqu'à ce qu'un percepteur la porte au château.
-:::
-
----
 
 ## L'or du royaume
 
@@ -133,3 +138,10 @@ L’équipement influe sur les dégâts que les aventuriers hostiles infligent a
 Le garde d’os du Nécromancien suit les déplacements de son invocateur et revient à ses côtés après un combat proche. Ses détails indiquent qui il suit. Les gardes invoqués par des bâtiments continuent de patrouiller autour de leur bâtiment.
 
 <!-- gameplay-preparation:end -->
+
+## À lire ensuite
+
+- [Pourquoi ce chantier est-il à l’arrêt ?](buildings.md)
+- [Où acheter une recherche ?](../systems/research.md)
+- [Quelle décision peut attendre ?](../systems/events.md)
+- [Wayward Crown](../index.md)

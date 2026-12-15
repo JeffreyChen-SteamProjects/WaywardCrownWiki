@@ -1,10 +1,21 @@
 ---
 title: "Trình chỉnh sửa bản đồ và chiến dịch"
+description: "Làm sao để tạo bản đồ chơi được?"
 ---
 
-Wayward Crown tích hợp sẵn trình chỉnh sửa bản đồ và chiến dịch, cho phép bạn tạo các màn chơi và kịch bản tùy chỉnh.
+## Làm sao để tạo bản đồ chơi được?
 
----
+1. Chọn hạng mục, rồi nhấp vào một ô hoặc kéo qua bản đồ.
+
+2. Chọn đồ trang trí để đặt, hoặc kéo thả để tô kiểu đường. Dùng Chọn → Di chuyển để đổi vị trí món đã đặt. R để xoay, Esc để hủy, Delete để xóa món đang chọn, còn Ctrl+Z / Ctrl+Y hoàn tác hoặc làm lại kiểu đường mà không xóa đường mới lát. Trình biên tập bản đồ dùng chung bộ công cụ này; đồ trang trí đặt sẵn từ trình biên tập không có giá trị hoàn tiền.
+
+3. Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chuột để phóng to, thu nhỏ.
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Bản đồ và địa hình](../systems/maps.md)  ·  [Hướng dẫn cho người sáng tạo](creator-tutorial.md)  ·  [Phát triển Plugin](plugins.md)
+
+</nav>
 
 ## Trình chỉnh sửa bản đồ
 
@@ -40,8 +51,6 @@ Một bản đồ đã lưu giữ lại:
 - Công trình, Căn cứ kẻ thù, rương kho báu, cùng các anh hùng và quái vật đã đặt
 - Vị trí Lâu đài
 - Thông tin bản đồ, số vàng khởi đầu và điều kiện chiến thắng
-
----
 
 ## Trình chỉnh sửa chiến dịch
 
@@ -81,8 +90,6 @@ Các trình chỉnh sửa liệt kê chúng theo tên, bằng ngôn ngữ của 
 
 Một chiến dịch giữ tên, tác giả và mô tả của nó, thiết lập của mọi màn và một bản đồ cho mỗi màn, tất cả trong một thư mục riêng; trình quản lý bản đồ xuất và nhập trọn vẹn chiến dịch đó.
 
----
-
 ## Chia sẻ nội dung tùy chỉnh
 
 - Bản đồ và chiến dịch được chia sẻ bằng chức năng xuất và nhập của trình quản lý bản đồ
@@ -108,3 +115,10 @@ Kiểu đường miễn phí dùng tốc độ đường thường. Kéo rồi t
 <!-- town-beautification:end -->
 
 Cọ anh hùng cho phép chọn phe Vương triều, Thân thiện, Trung lập hoặc Thù địch riêng với lớp nhân vật; lưu bản đồ và hoàn tác/làm lại đều giữ danh tính này.
+
+## Đọc tiếp
+
+- [Vì sao không đến được mục tiêu?](../systems/maps.md)
+- [Làm sao để thử nhiệm vụ đầu tiên?](creator-tutorial.md)
+- [Vì sao chưa thấy thay đổi?](plugins.md)
+- [Wayward Crown](../index.md)

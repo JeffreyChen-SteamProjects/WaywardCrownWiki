@@ -1,229 +1,87 @@
 ---
 title: "Adventurers"
+description: "Why did a hero leave the group?"
 ---
 
-Adventurers are the heart of the game. They have free will and make decisions based on their personality, needs, and current state.
+## Why did a hero leave the group?
 
----
+Open the roster with L. Check the hero’s destination, wounds, home and companions. If a guild falls, its members take shelter at the castle. Give them a matching guild with a free place before they leave.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Equipment and Shops](equipment.md)  ·  [Combat System](../systems/combat.md)  ·  [Research and Skills](../systems/research.md)
+
+</nav>
+
+1. Heroes who fight side by side remember each other. Check a hero's panel to see their companions and status; companions watch each other's backs.
+
+2. A hero has lost their guild. The castle shelters them briefly; give them a guild of their class with an open slot, or they will leave. Check the Rolls (L) to see homeless heroes.
+
+3. A hero is considering leaving. Their panel shows why and how long they will wait; check the Rolls (L) to list everyone giving notice.
 
 ## Class Overview
-
-| Class | Primary Stat | Attack Scales With | Attack Range | Recruitment Building | Traits |
-|-------|-------------|-------------------|-------------|---------------------|--------|
-| **Warrior** | STR | Strength | 3 | Barracks | High HP, high attack, fights up close |
-| **Mage** | INT | Intelligence | 12 | Mage Tower | Ranged magic attacks, low HP |
-| **Ranger** | AGI | Agility | 11 | Ranger Lodge | Ranged bow attacks, high curiosity |
-| **Guard** | STR | Strength | 3 | Guard Post | Patrols the town's buildings, never leaves the town |
-| **Builder** | AGI | — | 3 | Builder's Guild | Repairs buildings; fights only a monster that strikes it |
-| **Thief** | AGI | Agility | 3 | Thieves' Guild | Greedy and evasive, low HP |
-
-:::note[Attack range]
-The Ranger (arrows), the Mage (fireballs), the Pathfinder (javelins), the Roadwarden (crossbow bolts) and the Adept (shards of light) attack with projectiles, each with a kind of its own. The other classes that fight do so in melee: they strike from up to 3 tiles away and deal double damage.
-:::
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
 Every hero class in the game, written from its data: the six that any kingdom recruits, then the classes that a castle path's own buildings recruit.
 
 | Class | Castle path | Recruited at | Health | Attack | Attack range | Skills |
 |---|---|---|---|---|---|---|
-| **Warrior** | — | Barracks | 70–150 | STR | 3 | Power Strike, Shield Wall, Berserker, Warlord, War Cry |
-| **Mage** | — | Mage Tower | 25–65 | INT | 12 | Fire Bolt, Mana Shield, Chain Lightning, Archmage, Fire Tornado |
-| **Ranger** | — | Ranger Lodge | 45–100 | AGI | 11 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Wind Break |
-| **Guard** | — | Guard Post | 50–120 | STR | 3 | Vigilance, Fortify, Taunt, Bastion, Close Guard |
-| **Builder** | — | Builder's Guild | 30–70 | — | 3 | Quick Repair, Reinforce, Master Craft, Architect, Emergency Repair |
-| **Thief** | — | Thieves' Guild | 35–80 | AGI | 3 | Backstab, Evasion, Cutpurse, Shadow Dance, Slip Away |
-| **Shield Knight** | Guardian | Bastion | 90–170 | STR | 3 | Vigilance, Shield Wall, Taunt, Bastion, Oath Shield, Sworn Stand-in, To the Rescue |
-| **Hospitaller** | Guardian | Sanctuary | 50–100 | INT | 3 | Vigilance, Mana Shield, Fortify, Bastion, Mending Prayer |
-| **Pathfinder** | Wilds | Wild Camp | 50–105 | AGI | 11 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Hunter's Mark |
-| **Beast Warden** | Wilds | Beast Lodge | 65–135 | STR | 3 | Power Strike, Evasion, Berserker, Eagle Eye, Hawk Strike, Trail Tracking, Beast Companion, Companion Cover, Herbal First Aid |
-| **Grave Knight** | Undead | Ossuary | 95–175 | STR | 3 | Power Strike, Shield Wall, Berserker, Warlord, Bone Armor |
-| **Necromancer** | Undead | Crypt | 40–90 | INT | 3 | Fire Bolt, Mana Shield, Chain Lightning, Archmage, Withering Seal, Bone Guard, Soul Debt |
-| **Marshal** | Order | Constabulary | 80–155 | STR | 3 | Vigilance, Shield Wall, Taunt, Warlord, Lockdown, Muster Order, Alarm Round |
-| **Roadwarden** | Order | Toll Post | 55–115 | AGI | 10 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Convoy Guard |
-| **Oathsworn** | Valor | War Hall | 85–165 | STR | 3 | Power Strike, Evasion, Berserker, Warlord, Sundering Blow, Storm the Walls, Blood Frenzy |
-| **Bannerman** | Valor | Quartermaster | 70–140 | STR | 3 | Power Strike, Shield Wall, Taunt, Warlord, Unyielding Roar |
-| **Spellblade** | Arcane | Academy | 60–125 | INT | 3 | Fire Bolt, Evasion, Chain Lightning, Archmage, Rending Light, Phase Step, Rune Riposte |
-| **Adept** | Arcane | Spire | 40–88 | INT | 11 | Fire Bolt, Mana Shield, Chain Lightning, Archmage, Rune Ward |
-| **Escort** | Commerce | Trade Guild | 80–150 | STR | 3 | Vigilance, Shield Wall, Taunt, Bastion, Guard the Goods, Forced March, Convoy Duty |
-| **Caravaneer** | Commerce | Depot | 55–115 | AGI | 3 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Route Mark |
-| **Inquisitor** | Tyranny | Tribunal | 65–130 | INT | 3 | Fire Bolt, Mana Shield, Taunt, Archmage, Dread Brand, Iron Oath |
-| **Enforcer** | Tyranny | Levy Office | 90–170 | STR | 3 | Power Strike, Shield Wall, Berserker, Warlord, Chain Verdict |
-| **Alchemist** | — | Alchemy Guild | 45–85 | INT | 8 | Measured Darts, Field Apron, Precise Mixing, Master Distiller, Field Alchemy |
-| **Dwarf** | — | Dwarf Hall | 90–150 | STR | 3 | Stoneborn, Iron Beard, Hammer Rhythm, Heart of the Mountain, Earth Shatter, Stone Skin |
-| **Druid** | — | Druid Grove | 55–95 | INT | 8 | Barkhide, Wild Vigor, Storm of Leaves, Heart of the Wood, Entangling Roots, Rejuvenation, Thorn Burst |
+| **Warrior** | — | Barracks | 56–120 | STR | 3 | Power Strike, Shield Wall, Berserker, Warlord, War Cry |
+| **Mage** | — | Mage Tower | 20–52 | INT | 12 | Fire Bolt, Mana Shield, Chain Lightning, Archmage, Fire Tornado |
+| **Ranger** | — | Ranger Lodge | 36–80 | AGI | 11 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Wind Break |
+| **Guard** | — | Guard Post | 40–96 | STR | 3 | Vigilance, Fortify, Taunt, Bastion, Close Guard |
+| **Builder** | — | Builder's Guild | 24–56 | — | 3 | Quick Repair, Reinforce, Master Craft, Architect, Emergency Repair |
+| **Thief** | — | Thieves' Guild | 28–64 | AGI | 3 | Backstab, Evasion, Cutpurse, Shadow Dance, Slip Away |
+| **Shield Knight** | Guardian | Bastion | 72–136 | STR | 3 | Vigilance, Shield Wall, Taunt, Bastion, Oath Shield, Sworn Stand-in, To the Rescue |
+| **Hospitaller** | Guardian | Sanctuary | 40–80 | INT | 3 | Vigilance, Mana Shield, Fortify, Bastion, Mending Prayer |
+| **Pathfinder** | Wilds | Wild Camp | 40–84 | AGI | 11 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Hunter's Mark |
+| **Beast Warden** | Wilds | Beast Lodge | 52–108 | STR | 3 | Power Strike, Evasion, Berserker, Eagle Eye, Hawk Strike, Trail Tracking, Beast Companion, Companion Cover, Herbal First Aid |
+| **Grave Knight** | Undead | Ossuary | 76–140 | STR | 3 | Power Strike, Shield Wall, Berserker, Warlord, Bone Armor |
+| **Necromancer** | Undead | Crypt | 32–72 | INT | 3 | Fire Bolt, Mana Shield, Chain Lightning, Archmage, Withering Seal, Bone Guard, Soul Debt |
+| **Marshal** | Order | Constabulary | 64–124 | STR | 3 | Vigilance, Shield Wall, Taunt, Warlord, Lockdown, Muster Order, Alarm Round |
+| **Roadwarden** | Order | Toll Post | 44–92 | AGI | 10 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Convoy Guard |
+| **Oathsworn** | Valor | War Hall | 68–132 | STR | 3 | Power Strike, Evasion, Berserker, Warlord, Sundering Blow, Storm the Walls, Blood Frenzy |
+| **Bannerman** | Valor | Quartermaster | 56–112 | STR | 3 | Power Strike, Shield Wall, Taunt, Warlord, Unyielding Roar |
+| **Spellblade** | Arcane | Academy | 48–100 | INT | 3 | Fire Bolt, Evasion, Chain Lightning, Archmage, Rending Light, Phase Step, Rune Riposte |
+| **Adept** | Arcane | Spire | 32–70 | INT | 11 | Fire Bolt, Mana Shield, Chain Lightning, Archmage, Rune Ward |
+| **Escort** | Commerce | Trade Guild | 64–120 | STR | 3 | Vigilance, Shield Wall, Taunt, Bastion, Guard the Goods, Forced March, Convoy Duty |
+| **Caravaneer** | Commerce | Depot | 44–92 | AGI | 3 | Precise Shot, Evasion, Multi Shot, Eagle Eye, Route Mark |
+| **Inquisitor** | Tyranny | Tribunal | 52–104 | INT | 3 | Fire Bolt, Mana Shield, Taunt, Archmage, Dread Brand, Iron Oath |
+| **Enforcer** | Tyranny | Levy Office | 72–136 | STR | 3 | Power Strike, Shield Wall, Berserker, Warlord, Chain Verdict |
+| **Alchemist** | — | Alchemy Guild | 36–68 | INT | 8 | Measured Darts, Field Apron, Precise Mixing, Master Distiller, Field Alchemy |
+| **Dwarf** | — | Dwarf Hall | 72–120 | STR | 3 | Stoneborn, Iron Beard, Hammer Rhythm, Heart of the Mountain, Earth Shatter, Stone Skin |
+| **Druid** | — | Druid Grove | 44–76 | INT | 8 | Barkhide, Wild Vigor, Storm of Leaves, Heart of the Wood, Entangling Roots, Rejuvenation, Thorn Burst |
 <!-- hero-classes:end -->
-
----
 
 ## Detailed Stats
 
-### Warrior
-
-| Stat | Range |
-|------|-------|
-| HP | 70 – 150 |
-| STR | 8 – 22 |
-| AGI | 3 – 12 |
-| INT | 1 – 8 |
-| LCK | 1 – 10 |
-
-**Personality Tendencies**: High Glory (0.5–1.0), moderate Greed (0.2–0.8), low Curiosity (0.0–0.2)
-
-**Skill Tree**:
-
-| Level | Skill | Effect |
-|-------|-------|--------|
-| 3 | Power Strike | Attack ×1.15 |
-| 6 | Shield Wall | Defense +5 |
-| 10 | Berserker | Attack ×1.3, HP ×0.9 |
-| 15 | Warlord | Attack ×1.5, Defense +8 |
-
-### Mage
-
-| Stat | Range |
-|------|-------|
-| HP | 25 – 65 |
-| STR | 1 – 3 |
-| AGI | 1 – 8 |
-| INT | 12 – 28 |
-| LCK | 3 – 14 |
-
-**Personality Tendencies**: High Safety (0.3–0.9), moderate Curiosity (0.1–0.3)
-
-**Skill Tree**:
-
-| Level | Skill | Effect |
-|-------|-------|--------|
-| 3 | Fire Bolt | Attack +5 |
-| 6 | Mana Shield | Defense +4 |
-| 10 | Chain Lightning | Attack ×1.4 |
-| 15 | Archmage | Attack ×1.6, Attack +8 |
-
-### Ranger
-
-| Stat | Range |
-|------|-------|
-| HP | 45 – 100 |
-| STR | 4 – 14 |
-| AGI | 8 – 20 |
-| INT | 3 – 12 |
-| LCK | 3 – 14 |
-
-**Personality Tendencies**: Very high Curiosity (0.7–1.0), low Safety (0.0–0.4)
-
-**Skill Tree**:
-
-| Level | Skill | Effect |
-|-------|-------|--------|
-| 3 | Precise Shot | Attack +4 |
-| 6 | Evasion | Dodge rate +15% |
-| 10 | Multi Shot | Attack ×1.35 |
-| 15 | Eagle Eye | Attack ×1.5, Crit rate +20% |
-
-### Guard
-
-| Stat | Range |
-|------|-------|
-| HP | 50 – 120 |
-| STR | 3 – 10 |
-| AGI | 2 – 8 |
-| INT | 1 – 5 |
-| LCK | 1 – 6 |
-
-**Personality Tendencies**: Very high Safety (0.5–1.0), no Curiosity
-
-**Special Behavior**: Automatically assigned to patrol buildings; will not leave their post to chase distant enemies.
-
-**Skill Tree**:
-
-| Level | Skill | Effect |
-|-------|-------|--------|
-| 3 | Vigilance | Defense +3 |
-| 6 | Fortify | HP ×1.2 |
-| 10 | Taunt | Defense +6, Attack +3 |
-| 15 | Bastion | HP ×1.4, Defense +10 |
-
-### Builder
-
-| Stat | Range |
-|------|-------|
-| HP | 30 – 70 |
-| STR | 1 – 6 |
-| AGI | 4 – 14 |
-| INT | 2 – 8 |
-| LCK | 2 – 10 |
-
-**Personality Tendencies**: Very high Safety (0.8–1.0), no Curiosity, no Glory
-
-**Special Behavior**: Fights nothing of its own accord, only a monster that strikes it. Automatically travels to damaged buildings to repair them.
-
-**Skill Tree**:
-
-| Level | Skill | Effect |
-|-------|-------|--------|
-| 3 | Quick Repair | Repair speed ×1.3 |
-| 6 | Reinforce | Repair speed ×1.5 |
-| 10 | Master Craft | Repair speed ×2.0 |
-| 15 | Architect | Repair speed ×2.5, HP ×1.3 |
-
-### Thief
-
-| Stat | Range |
-|------|-------|
-| HP | 35 – 80 |
-| STR | 4 – 12 |
-| AGI | 12 – 30 |
-| INT | 3 – 12 |
-| LCK | 6 – 18 |
-
-**Personality Tendencies**: Very high Greed (0.75–1.0), high Safety (0.5–1.0), moderate Curiosity (0.3–0.7), low Glory (0.0–0.3)
-
-**Special Behavior**: Dodge (10% + 1% per AGI) is its defence rather than HP, and its greed pulls it toward the best-paid bounties.
-
-**Skill Tree**:
-
-| Level | Skill | Effect |
-|-------|-------|--------|
-| 3 | Backstab | Crit rate +12% |
-| 6 | Evasion | Dodge rate +10% |
-| 10 | Cutpurse | Crit rate +20%, Attack ×1.15 |
-| 15 | Shadow Dance | Dodge rate +18%, Attack ×1.35 |
-
----
-
-## State System
-
-A hero's details say what it is doing. From **Idle** it sets out **Moving to Bounty**, **Exploring**, **Patrolling** or **Repairing** (the Builder only), or starts **Fighting**; after a fight it is **Returning** home, then **Lodging** to rest, and then **Idle** again.
-
----
-
-## Lodging System
-
-- Adventurers go to rest and heal when HP is low, at the nearest place with room: their own guild (the one that recruited them, or the one they moved into), an inn or a wild camp. The castle beds only a hero without a guild; a hero whose guild is full waits at it for a bed. Of places about as near, their own guild comes first (it counts 8 tiles nearer); one running for its life takes whatever is nearest
-- Lodging adventurers are shown as **Lodging**: they disappear from the map and become invulnerable
-- Each building can house up to **3** lodgers
-- If a building is destroyed, all lodgers inside are immediately released
-- Adventurers leave lodging automatically once their HP is fully restored
-
----
-
-## Leveling System
-
-| Item | Description |
-|------|-------------|
-| Max level | 20 |
-| Base XP | 40 XP (to reach Lv. 2) |
-| XP to the next level | 40, multiplied by 1.6 for each level past the first (40 at level 1, 64 at level 2, about 102 at level 3) |
-| Kill XP | Varies by enemy type (10 – 160 XP) |
-| Combat drip | Each hit grants 1/5 of the kill XP |
-| Shared kill | A kill's gold and XP are shared without anything being added: the hero that struck last keeps 60% when others share, and the rest goes in equal parts to up to 3 heroes fighting within 6 tiles of it or, within 10 tiles, that tended another hero in the last 30 seconds |
-| Bounty XP | Explore 15 XP, Defend 25 XP, Kill 30 XP |
-
-On level up, primary and secondary stats increase along with HP.
-
-**Skill tree**: a class's skills are a tree, not a fixed number of slots: each skill has the level it is learnt at and may require other skills first, and a tree is as large as its class has skills for. A hero learns every skill its level and what it has already learnt allow. Its panel shows the tree: a skill it has in bold, one still to come greyed with the level it comes at, each under the skill it requires. A skill marked (active) is one the hero casts by itself; the others change its numbers for good. A castle path's hero (the sixteen classes the paths' buildings recruit) can cast its first active skill from level 1, but weaker: at half its strength up to level 3, three quarters from level 4, and its full strength from level 7 on; its panel shows how strong it is now. A rally or a slow grows in how long it lasts, every other skill in what it does.
-
----
+| Class | HP | STR | AGI | INT | LCK |
+| --- | --- | --- | --- | --- | --- |
+| Warrior | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
+| Mage | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
+| Ranger | 36–80 | 1–4 | 2–5 | 1–3 | 1–4 |
+| Guard | 40–96 | 1–3 | 1–2 | 1–2 | 1–2 |
+| Builder | 24–56 | 1–2 | 1–4 | 1–2 | 1–3 |
+| Thief | 28–64 | 1–3 | 2–6 | 1–3 | 2–5 |
+| Shield Knight | 72–136 | 2–5 | 1–2 | 1–2 | 1–2 |
+| Hospitaller | 40–80 | 1–3 | 1–3 | 2–5 | 1–3 |
+| Pathfinder | 40–84 | 1–4 | 3–6 | 1–3 | 1–4 |
+| Beast Warden | 52–108 | 2–5 | 2–4 | 1–2 | 1–3 |
+| Grave Knight | 76–140 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Necromancer | 32–72 | 1–2 | 1–3 | 3–6 | 1–3 |
+| Marshal | 64–124 | 2–5 | 1–3 | 1–3 | 1–3 |
+| Roadwarden | 44–92 | 2–4 | 2–5 | 1–3 | 1–3 |
+| Oathsworn | 68–132 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Bannerman | 56–112 | 2–5 | 2–4 | 1–3 | 1–3 |
+| Spellblade | 48–100 | 2–4 | 2–4 | 2–5 | 1–3 |
+| Adept | 32–70 | 1–2 | 1–3 | 3–6 | 1–4 |
+| Escort | 64–120 | 2–5 | 1–3 | 1–2 | 1–3 |
+| Caravaneer | 44–92 | 2–4 | 2–5 | 1–3 | 2–4 |
+| Inquisitor | 52–104 | 2–4 | 1–3 | 2–5 | 1–3 |
+| Enforcer | 72–136 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Alchemist | 36–68 | 1–2 | 2–4 | 3–5 | 1–3 |
+| Dwarf | 72–120 | 2–4 | 1–2 | 1–2 | 1–3 |
+| Druid | 44–76 | 1–2 | 2–3 | 2–5 | 1–3 |
 
 ## Personality System
 
@@ -251,7 +109,32 @@ A hero's details show each value as a word: **low** under 0.35, **moderate** up 
 - Heroes below level 8 refuse bounties inside a warning zone
 - An adventurer takes the highest-scoring bounty, if it scores above 0.1
 
----
+## State System
+
+A hero's details say what it is doing. From **Idle** it sets out **Moving to Bounty**, **Exploring**, **Patrolling** or **Repairing** (the Builder only), or starts **Fighting**; after a fight it is **Returning** home, then **Lodging** to rest, and then **Idle** again.
+
+## Lodging System
+
+- Adventurers go to rest and heal when HP is low, at the nearest place with room: their own guild (the one that recruited them, or the one they moved into), an inn or a wild camp. The castle beds only a hero without a guild; a hero whose guild is full waits at it for a bed. Of places about as near, their own guild comes first (it counts 8 tiles nearer); one running for its life takes whatever is nearest
+- Lodging adventurers are shown as **Lodging**: they disappear from the map and become invulnerable
+- Each building can house up to **3** lodgers
+- If a building is destroyed, all lodgers inside are immediately released
+- Adventurers leave lodging automatically once their HP is fully restored
+
+## Leveling System
+
+| Item | Description |
+|------|-------------|
+| Max level | 20 |
+| Base XP | 40 XP (to reach Lv. 2) |
+| XP to the next level | 40, multiplied by 1.6 for each level past the first (40 at level 1, 64 at level 2, about 102 at level 3) |
+| Combat drip | Each hit grants 1/5 of the kill XP |
+| Shared kill | A kill's gold and XP are shared without anything being added: the hero that struck last keeps 60% when others share, and the rest goes in equal parts to up to 3 heroes fighting within 6 tiles of it or, within 10 tiles, that tended another hero in the last 30 seconds |
+| Bounty XP | Explore 15 XP, Defend 25 XP, Kill 30 XP |
+
+On level up, primary and secondary stats increase along with HP.
+
+**Skill tree**: a class's skills are a tree, not a fixed number of slots: each skill has the level it is learnt at and may require other skills first, and a tree is as large as its class has skills for. A hero learns every skill its level and what it has already learnt allow. Its panel shows the tree: a skill it has in bold, one still to come greyed with the level it comes at, each under the skill it requires. A skill marked (active) is one the hero casts by itself; the others change its numbers for good. Every hero can use all of their class’s active skills from level 1. Effects start at 50%, rise to 75% at level 4 and reach full strength at level 7. Depending on the skill, this changes power, duration, teleport range or a companion’s strength. Cooldowns stay the same.
 
 ## Heroes' Own Lives
 
@@ -266,7 +149,7 @@ A hero with nothing to do weighs everything open to it and takes the best: a bou
 - **What a hero shows**: a hero flinches when it is hit, raises a hand when its skill goes off, cheers when it gains a level, and slumps where it falls before the dust takes it. With reduced motion (Settings) it does none of these.
 - **Class leanings**: every class has habits of its own. Warriors fight on until badly hurt and like storming strongholds; mages stay near town, retreat early and like studying; rangers travel far and favour explore bounties; thieves go for the best-paid bounty and rob strongholds; guards and builders stay in town. A hero's own caution and curiosity shift this a little, and its panel lists its leanings. How far a hero roams is its own as well: the bolder and more curious it is, the further from the castle it ranges, so two heroes of one class do not keep to the same ground. A hero makes for unknown land within its range first; when none is left it goes a little further out and walks across to the far side of its range rather than circling the town.
 - **Hitting back**: when a monster has struck a hero in the last two seconds or so (a bite, a blow, an arrow or a skill; a blow the hero dodges counts too), the hero answers: it goes for that very monster before anything else (its trip, a theft, an errand), wherever the monster stands; if it shoots from beyond the hero's sight, the hero walks over to it, and fights it once in reach. Every class does this, the Builder included: a Builder otherwise never fights, and fights only the monster that struck it. The answer lasts as long as that monster lives and can still be found: within the hero's sight, or still shown on the map for having struck a hero. It ends when the monster falls or is lost to sight, or when the hero's nerve gives and it decides to run; the hero then lets the chase go and decides afresh. A hero on its way home or to rest does not answer. The monster that struck a hero shows on the map for 10 seconds wherever it is, so the attacker is seen at once.
-- **Running from a fight**: below half its HP a fighting hero weighs running away at 50%, 40%, 30%, 20% and 10% of its HP, once at each step, and the lower it has sunk the likelier it runs. Each time it weighs its fear against its courage. Its fear is the fiercest monster's about it (every kind of monster has a fear of its own: a giant rat 1, a goblin 3, a skeleton 6, a troll 14, a dragon 18, and an elite more), how deep its wound has gone, and how readily its class runs (the class's retreat point, 15% to 50% of health, moved a little by the hero's own wish for safety; the classes that fight to the death, Grave Knight, Oathsworn, Enforcer and Shield Knight, add nothing). Its courage is its level, what a bold trait adds (Brave and Zealot 4, Stoic and Chosen 3, Hardy 2) and the steadiness of what it wears. The further its fear stands above its courage, the likelier it runs. A first-level hero facing a monster of fear 5 has run by the time a fight has brought it down to 10% about 83% of the time as a Mage, 64% as a Ranger, 55% as a Warrior and 32% as an Oathsworn; at level 20 that is 62%, 27%, 12% and almost never, and against a troll at level 1 it is 89%, 76%, 69% and 51%. A hero struck back by the monster it hit decides the same way. Once no monster is left about, a hero below its class's retreat point goes to heal.
+- Temperament, speed and escape routes affect fury. A furious hero drinks potions but will not retreat. Heroes also stand fast when their home is attacked. Protect novices by decree in Kingdom.
 - **Reading a hero**: a hero's panel says what it is doing and why, where it is going, what it needs, and where it stands on each open bounty: on the way, busy, or the reason it turned the bounty down, with the reward that would change its mind. A bounty's panel lists the heroes by those reasons, the cheapest to win over first. The panel ends with the hero's history, its last eight deeds with the game time of each: the gear it bought and what it studied, the bounties it took and what tipped it (the pay, others already on it, or what it remembers), what it was paid and beside whom, who came to its aid when it was badly hurt, and when it turned for home.
 
 ## Adventurers and factions
@@ -302,8 +185,8 @@ Shields and healing still need damage dealers to crack heavy armor.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Shield Knight ×2, Hospitaller ×2, Ranger ×2, Mage ×2 | Bastion, Sanctuary, Mage Tower | Shield Weaving, Mending Discipline | 7000 | 143.6–319 | 8 | 12.9–26.28 | 0 / 3, 222 / 140 |
-| 2 | Warrior ×2, Mage ×2, Ranger ×4 | Barracks, Mage Tower, Ranger Lodge | Battle Tactics, Arcane Affinity | 7000 | 124.6–198.6 | 8 | 19.5–28.37 | 0 / 0, 0 / 0 |
+| 1 | Shield Knight ×2, Hospitaller ×2, Ranger ×2, Mage ×2 | Bastion, Sanctuary, Mage Tower | Shield Weaving, Mending Discipline | 7000 | 80.6–122 | 8 | 33.42–46.49 | 77 / 66, 0 / 90 |
+| 2 | Warrior ×2, Mage ×2, Ranger ×4 | Barracks, Mage Tower, Ranger Lodge | Battle Tactics, Arcane Affinity | 7000 | 80–174.6 | 8 | 26.49–49.59 | 0 / 0, 0 / 0 |
 
 #### Poison control
 
@@ -311,8 +194,8 @@ Poison consumes paid vials and falls off against cleansing or scattered foes.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Alchemist ×2, Shield Knight ×2, Hospitaller ×2, Ranger ×2 | Alchemy Guild, Bastion, Sanctuary, Cleansing Altar | Caustic Reagents, Shield Weaving, Cleansing Reach | 7000 | 118.6–140.6 | 8 | 19.76–21.5 | 201 / 0, 30 / 0 |
-| 2 | Mage ×3, Ranger ×3, Warrior ×2 | Mage Tower, Ranger Lodge, Cleansing Altar | Arcane Affinity, Keen Eyes, Cleansing Reach | 7000 | 91.6–106.6 | 8 | 25.98–27.67 | 0 / 0, 0 / 0 |
+| 1 | Alchemist ×2, Shield Knight ×2, Hospitaller ×2, Ranger ×2 | Alchemy Guild, Bastion, Sanctuary, Cleansing Altar | Caustic Reagents, Shield Weaving, Cleansing Reach | 7000 | 84–134 | 8 | 25.01–35.1 | 0 / 67, 62 / 49 |
+| 2 | Mage ×3, Ranger ×3, Warrior ×2 | Mage Tower, Ranger Lodge, Cleansing Altar | Arcane Affinity, Keen Eyes, Cleansing Reach | 7000 | 92.6–104.6 | 8 | 29.16–31.97 | 0 / 0, 0 / 0 |
 
 #### Ranged towers
 
@@ -320,8 +203,8 @@ Towers guard fixed ground; hunters and sappers punish an exposed rear.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Guard ×2, Ranger ×4, Roadwarden ×2 | Guard Post, Ranger Lodge, Toll Post, Arrow Tower, Arrow Tower, Frost Tower, Beacon | Frost Lattice, Beacon Lenses, Keen Eyes | 7000 | 35.6–104.6 | 8 | 12.88–35.51 | 0 / 0, 0 / 0 |
-| 2 | Warrior ×3, Mage ×2, Ranger ×3 | Barracks, Mage Tower, Arrow Tower, Frost Tower | Battle Tactics, Frost Lattice | 7000 | 57.6–83.6 | 7 | 14.63–22.29 | 0 / 0, 0 / 0 |
+| 1 | Guard ×2, Ranger ×4, Roadwarden ×2 | Guard Post, Ranger Lodge, Toll Post, Arrow Tower, Arrow Tower, Frost Tower, Beacon | Frost Lattice, Beacon Lenses, Keen Eyes | 7000 | 60.6–74 | 8 | 18.57–22.28 | 0 / 19, 0 / 0 |
+| 2 | Warrior ×3, Mage ×2, Ranger ×3 | Barracks, Mage Tower, Arrow Tower, Frost Tower | Battle Tactics, Frost Lattice | 7000 | 72.6–86 | 8 | 17.79–23.28 | 0 / 0, 0 / 0 |
 
 #### Companion expedition
 
@@ -329,8 +212,8 @@ Companions rely on living wardens; sturdy frontlines blunt their burst.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Beast Warden ×3, Pathfinder ×3, Ranger ×2 | Beast Lodge, Wild Camp, Ranger Lodge | Pack Training, Warden Guard, True Flight | 7000 | 33.4–226.6 | 8 | 15.63–51.77 | 0 / 0, 0 / 0 |
-| 2 | Warrior ×2, Ranger ×3, Mage ×3 | Barracks, Ranger Lodge, Mage Tower | Keen Eyes, Battle Tactics | 7000 | 74.6–142.6 | 8 | 18.79–24.92 | 0 / 0, 0 / 0 |
+| 1 | Beast Warden ×3, Pathfinder ×3, Ranger ×2 | Beast Lodge, Wild Camp, Ranger Lodge | Pack Training, Warden Guard, True Flight | 7000 | 64–74 | 8 | 34.32–35.44 | 0 / 0, 0 / 0 |
+| 2 | Warrior ×2, Ranger ×3, Mage ×3 | Barracks, Ranger Lodge, Mage Tower | Keen Eyes, Battle Tactics | 7000 | 64–72.6 | 8 | 30.34–32.45 | 0 / 0, 0 / 0 |
 
 #### Melee rush
 
@@ -338,8 +221,8 @@ A fast melee push is vulnerable to poison clouds and crossfire.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Oathsworn ×4, Bannerman ×2, Ranger ×2 | War Hall, Quartermaster, Ranger Lodge | Blood Oath, Banner Guard | 7000 | 60.6–63.6 | 7 | 20.28–25.3 | 0 / 0, 0 / 0 |
-| 2 | Warrior ×4, Mage ×2, Ranger ×2 | Barracks, Mage Tower, Ranger Lodge | Battle Tactics, Iron Skin | 7000 | 43.6–108.6 | 8 | 18.49–24.38 | 0 / 0, 0 / 0 |
+| 1 | Oathsworn ×4, Bannerman ×2, Ranger ×2 | War Hall, Quartermaster, Ranger Lodge | Blood Oath, Banner Guard | 7000 | 58–66 | 8 | 18.27–22.66 | 0 / 0, 0 / 0 |
+| 2 | Warrior ×4, Mage ×2, Ranger ×2 | Barracks, Mage Tower, Ranger Lodge | Battle Tactics, Iron Skin | 7000 | 58.6–62 | 8 | 19.45–21.06 | 0 / 0, 0 / 0 |
 
 #### Siege breach
 
@@ -347,7 +230,14 @@ Siege supplies are finite; guard the supply line and raze the lair before reinfo
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Bannerman ×2, Oathsworn ×2, Ranger ×4 | Quartermaster, War Hall, Ranger Lodge | Siege Provisioning, Blood Oath | 7000 | 51.6–102 | 8 | 42.12–81.96 | 0 / 0, 0 / 0 |
-| 2 | Ranger ×4, Warrior ×2, Mage ×2 | Ranger Lodge, Barracks, Mage Tower | Keen Eyes, Battle Tactics | 7000 | 58.6–171 | 8 | 27.89–71.19 | 0 / 0, 0 / 0 |
+| 1 | Bannerman ×2, Oathsworn ×2, Ranger ×4 | Quartermaster, War Hall, Ranger Lodge | Siege Provisioning, Blood Oath | 7000 | 98–102 | 8 | 46.89–46.99 | 0 / 0, 0 / 0 |
+| 2 | Ranger ×4, Warrior ×2, Mage ×2 | Ranger Lodge, Barracks, Mage Tower | Keen Eyes, Battle Tactics | 7000 | 94–96.6 | 8 | 46.39–48.23 | 0 / 0, 0 / 0 |
 
 <!-- END COMBAT PAIRINGS -->
+
+## Read next
+
+- [Why is the shop earning money but the treasury empty?](equipment.md)
+- [Can my heroes survive this fight?](../systems/combat.md)
+- [Where do I buy a particular upgrade?](../systems/research.md)
+- [Wayward Crown Player Guide](../index.md)

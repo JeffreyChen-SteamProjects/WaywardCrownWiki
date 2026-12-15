@@ -1,10 +1,104 @@
 ---
 title: "Budynki"
+description: "Dlaczego budowa stoi?"
 ---
 
-Budynki to twój główny sposób wpływania na zachowanie poszukiwaczy przygód. Różne budynki służą różnym celom: rekrutacji klas, sprzedaży wyposażenia, zapewnieniu odpoczynku, automatycznej obronie i nie tylko.
+## Dlaczego budowa stoi?
 
----
+1. Postawione budynki zaczynają jako place budowy. Królewska ekipa kończy je po kolei, z pomocą budowniczych. Zaznacz plac, by nadać mu priorytet lub go anulować.
+
+2. Prace budowlane czekają w kolejce. Ekipa wykonuje jedno zadanie naraz: otwórz kartę Królestwo (K), by ustawić priorytet między nowymi budowami, naprawami i ulepszeniami, lub wskaż dowolny plac do budowy w pierwszej kolejności.
+
+3. Zamki można ulepszać. Każdy poziom wymaga większego miasta, żywych bohaterów i podatków przyniesionych do skarbca; zaznacz zamek, aby zobaczyć, czego brakuje. Wyższe poziomy dodają poborców, a 2. poziom odblokowuje Faktorię, Drogę zamku i królewski zwiad.
+
+4. Twój zamek może teraz wybrać drogę. Zaznacz go, aby porównać wszystkie drogi przed podjęciem nieodwołalnej decyzji.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Wyposażenie i sklepy](equipment.md)  ·  [Badania i umiejętności](../systems/research.md)  ·  [Mapy i teren](../systems/maps.md)
+
+</nav>
+
+Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. Kółko myszy przybliża i oddala.
+
+Wybierz dekorację, by ją postawić, albo przeciągnij i puść, by malować drogi. Użyj Zaznacz → Przenieś, by przestawić postawione obiekty. R obraca, Esc anuluje, Delete usuwa wybraną dekorację, a Ctrl+Z / Ctrl+Y cofa lub ponawia style dróg bez usuwania nowych dróg. Edytor map współdzieli te narzędzia; dekoracje z edytora nie podlegają zwrotowi.
+
+## Zasady umieszczania budynków
+
+- Nie można umieszczać na **wodzie** ani na niezbadanym terenie
+- Między krawędzią budynku a każdym innym budynkiem muszą zostać co najmniej 3 kafelki
+- Nie można umieszczać w promieniu 14 kafelków od **Zamku**
+- Nie mogą nakładać się na **skrzynie ze skarbami**, poszukiwaczy przygód, wrogów ani Twierdze wrogów
+- Podczas umieszczania wyświetlany jest podgląd planu (niebieski = można budować, czerwony = nie można budować)
+- Odrzucone miejsce jest przekreślone, a obok stoi powód; gdy brakuje złota, podaje cenę i brak, a gdy gra jest zajęta, podgląd pisze *Sprawdzanie…* zamiast wyglądać na możliwy do budowy. Przeciągając drogę widzisz, ile pól ułoży i pierwsze, na którym nie może, z powodem (niezbadane, woda, już droga, teren zamku); przeciągając mur – każdy odcinek, na który po kolei starcza złota, sumę i pierwszy, którego nie da się postawić
+- *Jeszcze nieodblokowane*, zwinięte pod przyciskami budowy, wymienia każdy budynek, którego jeszcze nie postawisz, z jego przeznaczeniem i brakującym warunkiem: później na tym poziomie, ścieżka zamku do wybrania, cudza ścieżka, nie na tym poziomie albo nie w tej edycji
+- Przyciski budowy to krótkie wiersze: obrazek, nazwa i cena każdego budynku. Najedź kursorem, by zobaczyć, do czego służy i co robi, albo włącz *Szczegóły* obok wyszukiwania, a przeznaczenie pojawi się pod każdą nazwą; gra zapamiętuje wybór
+
+## Ulepszanie budynków
+
+Niektóre budynki można ulepszyć do **Lv.3**:
+
+- **Targ** — Zwiększa dochód
+- **Kuźnia** — Oferuje wyposażenie wyższego poziomu
+- **Biblioteka** — Odblokowuje bardziej zaawansowane umiejętności badawcze
+- **Koszary**, **Wieża maga**, **Chata łowcy**, **Posterunek strażnika** (Poziom 3), **Gildia budowniczych** (Poziom 2) — Każdy poziom odblokowuje dalsze badania gildii
+- **Karczma** — Miejsce dla 3 / 4 / 5 lokatorów zależnie od poziomu, którzy leczą się ×1 / ×1,2 / ×1,5 szybciej (zamek i budynki klas mieszczą 3 w podstawowym tempie)
+- **Wieża strzelnicza** — Zwiększa siłę ataku
+- **Świątynia**, **Magazyn** — Silniejszy efekt; **Gildia złodziei** — Lv.2 odblokowuje badanie Zatrute ostrza (300g): cios złodzieja zatruwa na 5 s, 1% maks. HP na sekundę, bez kumulowania; **Dom wiejski** — Nie można ulepszyć; **Wał obronny** — do Lv.2
+
+Każdy poziom dodaje 50% bazowego HP budynku. Ulepszenie zachowuje udział zdrowia budynku (połowa HP przed, połowa HP po), więc go nie naprawia. Ulepszony budynek widać też na mapie: każdy poziom dodaje więcej tego, czym budynek jest (targ zyskuje stragany i chorągiewki, kuźnia drugi komin i zbroje na stojakach, biblioteka globus, a potem teleskop), ulepszony mur dostaje zadaszony chodnik, a zamek zyskuje wieże i na ostatnim poziomie wielką salę.
+
+:::note[Koszt budowy]
+Każdy kolejny budynek typu, który już posiadasz, dolicza 50% ceny bazowej (drugi kosztuje 1,5×, trzeci 2×; poza dekoracjami), a następnie Magazyny odliczają swoją zniżkę.
+:::
+
+## Uszkodzenia i naprawa budynków
+
+- Budynki otrzymują obrażenia od wrogów i są niszczone, gdy HP spadnie do 0
+- Uszkodzone budynki wyświetlają pasek zdrowia; poniżej połowy zdrowia z dachu unosi się ciemny dym, a poniżej jednej czwartej budynek płonie
+- **Budowniczowie** automatycznie udają się do uszkodzonych budynków, aby je naprawić
+- Budynki nie regenerują się samoczynnie
+- **Budowa**: postawiony budynek jest placem budowy, dopóki praca nie zostanie skończona. Stoi od chwili zapłaty i można go atakować, bronić i naprawiać, ale nikomu nie służy, nikogo nie rekrutuje i nie strzela, póki nie jest gotowy. Ekipa korony kończy jeden plac budowy naraz (20 punktów zdrowia na sekundę za każdego robotnika na miejscu), oznaczony *Buduj to najpierw* przed najstarszym, a budowniczowie pracują przy placach jak przy każdym uszkodzonym budynku, najpierw przy placu z pierwszeństwem; nikt nie pracuje, gdy w pobliżu są potwory, a budowniczy wraca do domu, gdy któryś nadejdzie. Anulowanie budowy zwraca 75% ceny; plac zniszczony przed ukończeniem (przez potwory lub wydarzenie) zwraca połowę tego, co zapłaciłeś. Drogi, ozdoby i budynki postawione przez mapę są gotowe od razu, a ceny i zasada jednej faktorii liczą też place budowy. Ekipę widać przy pracy: jej robotnicy w błękicie korony idą z zamku na tę budowę, stukają młotami przy jej froncie i wracają, gdy jest skończona; praca rusza dopiero, gdy jeden z nich dotrze, więc daleka budowa czeka na ich drogę. Robotnicy odpoczywają w zamku, dopóki nie ma pracy. Robotnik ucieka do domu przed potworem i nigdy nie walczy; potwór stojący obok może go zabić, a zamek przyjmuje następnego minutę później, aż ekipa znów jest w komplecie. Panel zamku ma wiersz dla ekipy, który mówi, gdzie jest każdy robotnik. Zamek utrzymuje dwóch robotników i jednego więcej za każdy swój poziom powyżej pierwszego, a wszyscy wykonują jedną pracę naraz, w tej kolejności: budowa oznaczona jako pierwsza; ukończony budynek poniżej 30% zdrowia; najstarsza budowa; najstarsze trwające ulepszenie; każdy uszkodzony budynek, najgorszy najpierw. Ulepszenie też jest pracą: płaci się przy zamówieniu, budynek służy w tym czasie na dotychczasowym poziomie, a poziom rośnie, gdy ekipa wykona pracę równą połowie bazowego zdrowia budynku. Robotnik naprawia 10 punktów zdrowia na sekundę, a po drodze chodzi dwa razy szybciej. Przegląd królestwa ustala kolejność, w jakiej ekipa bierze się za prace: najpierw nowe budynki (zwykle), najpierw naprawy albo najpierw rozbudowy; budowa oznaczona jako pierwsza i ciężko uszkodzony budynek idą przed wszystkim innym. Na mapie budowa ma bursztynowy pasek, który wypełnia się w miarę budowania, a rozbudowywany budynek niebieski, który wypełnia się w miarę postępu prac (nad paskiem zdrowia, jeśli budynek jest też uszkodzony). Budowniczowie pracują przy ulepszeniu tak jak na budowie: obok ekipy albo bez niej, gdy ekipa jest zajęta gdzie indziej. Budowa i naprawy wymagają żywego robotnika, który faktycznie dotarł w zasięg pracy. Robotnicy w drodze, uciekający, wewnątrz zamku lub bez dostępnej trasy nie zwiększają postępu; niedostępna budowa czeka. Zwykli budowniczowie naprawiają zamek po dotarciu w zasięg, a królewska ekipa naprawia też ukończone budynki zgodnie z kolejnością prac. Robotnicy ekipy są w rejestrach, na ekipie (klawisz U), po budowniczych z gildii: kliknij dwukrotnie jednego, by zobaczyć, gdzie jest i co robi.
+
+:::caution[Bezpieczeństwo mieszkańców]
+Gdy budynek zostanie zniszczony, wszyscy odpoczywający w nim poszukiwacze przygód są natychmiast wypuszczani na mapę. Upewnij się, że masz wystarczającą liczbę Strażników i Wież strzelniczych, aby chronić kluczowe budynki.
+:::
+
+## Zamek
+
+Zamek jest centrum twojego osiedla:
+
+| Właściwość | Wartość |
+|-----------|---------|
+| HP | 3000 |
+| Promień zabudowy | 10 kafelków |
+| Zasięg widzenia | 30 kafelków na początku, potem 5 |
+| Pojemność kwater | 3 |
+
+**Jeśli Zamek zostanie zniszczony, gra się kończy.**
+
+## Poziomy zamku
+
+Zamek ma poziom. Określa on, ilu poborców podatków utrzymuje zamek i co odblokowuje; nie ogranicza ani liczby bohaterów (każda gildia werbuje do własnej pojemności), ani poziomów budynków (każdy budynek można ulepszyć do najwyższego poziomu jego typu):
+
+| Poziom | Poborcy podatków | Odblokowuje | Aby go osiągnąć |
+|---|---|---|---|
+| 1 Stołp | 1 | — | Start |
+| 2 Zamek | 2 | Faktoria, wybór drogi zamku, zaklęcie zwiadu | 1200 złota; 4 stojące gildie i sklepy, 3 żyjących bohaterów, 1500 złota dostarczonych podatków |
+| 3 Pałac królewski | 3 | Następny krok drogi | 3000 złota; 8 stojących gildii i sklepów, bohater, który osiągnął poziom 8, 1 zburzona twierdza |
+
+Zaznacz zamek, aby zobaczyć wymagania następnego poziomu i to, ile z nich już masz, a gdy zostaną spełnione, rozbuduj go przyciskiem. Poziom nigdy nie przepada, gdy później upadną budynki.
+
+## Zaklęcia królewskie
+
+Korona ma dwa własne zaklęcia, opłacane ze skarbca, we własnym panelu „Zaklęcia królewskie” (można go przesuwać, odczepiać i zamykać jak każdy inny). Wybierz jedno i kliknij mapę: niepasujący cel zostaje odrzucony z podaniem powodu i nic nie kosztuje. Bohaterowie zachowują własną wolę; zaklęcie nikomu nie rozkazuje. Gdy zwiad jest przygotowany, mapa podświetla jego zasięg, a Q i W przygotowują oba zaklęcia z klawiatury. Królestwo, które obrało drogę zamku, ma też własne zaklęcia tej drogi, każde odblokowane przez jeden z jej budynków (wymienia je tabela dróg zamku); E, R i T przygotowują trzecie, czwarte i piąte zaklęcie z panelu. Zaklęcie rzucane na całe królestwo nie potrzebuje celu: jego przycisk lub klawisz rzuca je od razu.
+
+| Zaklęcie | Odblokowuje | Cel | Działanie | Koszt | Znów gotowe po |
+|---|---|---|---|---|---|
+| Pilne leczenie | Ukończona świątynia | Miejsce w zasięgu: każdy ranny bohater w promieniu 3 pól od niego, którego widzi zamek (nie ten, który odpoczywa pod dachem) | Każdy od razu odzyskuje 60% zdrowia | 250 złota | 3 minuty |
+| Zwiad | Zamek 2. poziomu | Nieznany teren do 70 pól od zamku lub 30 od wieży łuczniczej | Teren w promieniu 8 pól zostaje odkryty | 150 złota | 2 minuty |
+
+Karczmy, mikstury i świątynia pozostają tańszym sposobem leczenia, a zlecenie zwiadu tańszym sposobem poznania terenu, który nie jest pilny. Czekanie biegnie z prędkością gry, staje w pauzie i zapisuje się w stanie gry. Rzucone zaklęcie widać na mapie tam, gdzie trafia: korona światła nad uleczonym bohaterem, a nad zbadanym terenem słup światła i rozchodzące się świetliste kręgi. Każde zaklęcie rzuca się na miejsce i działa na obszar wokół niego, który mapa pokazuje pod wskaźnikiem, gdy zaklęcie czeka. Zaklęcie rzuca się w zasięgu 60 pól od zamku albo tam, gdzie mówi jego własna zasada, oraz w zasięgu 40 pól od każdej ukończonej Królewskiej Wieży Magii, budynku, który każde królestwo może wznieść od początku (240 złota): mapa podświetla ten zasięg, a obszar pod wskaźnikiem czerwienieje poza nim.
 
 ## Przegląd budynków
 
@@ -65,93 +159,6 @@ Każdy budynek rekrutacyjny może pomieścić do **3** poszukiwaczy przygód. Bu
 | **Ogród** | 60g | 300 | Dekoracja |
 | **Dzwonnica** | 70g | 300 | Dekoracja |
 | **Droga** | 0g | — | Malowana na ziemi przeciąganiem; koszt ruchu 1, taki sam jak na łące |
-
----
-
-## Ulepszanie budynków
-
-Niektóre budynki można ulepszyć do **Lv.3**:
-
-- **Targ** — Zwiększa dochód
-- **Kuźnia** — Oferuje wyposażenie wyższego poziomu
-- **Biblioteka** — Odblokowuje bardziej zaawansowane umiejętności badawcze
-- **Koszary**, **Wieża maga**, **Chata łowcy**, **Posterunek strażnika** (Poziom 3), **Gildia budowniczych** (Poziom 2) — Każdy poziom odblokowuje dalsze badania gildii
-- **Karczma** — Miejsce dla 3 / 4 / 5 lokatorów zależnie od poziomu, którzy leczą się ×1 / ×1,2 / ×1,5 szybciej (zamek i budynki klas mieszczą 3 w podstawowym tempie)
-- **Wieża strzelnicza** — Zwiększa siłę ataku
-- **Świątynia**, **Magazyn** — Silniejszy efekt; **Gildia złodziei** — Lv.2 odblokowuje badanie Zatrute ostrza (300g): cios złodzieja zatruwa na 5 s, 1% maks. HP na sekundę, bez kumulowania; **Dom wiejski** — Nie można ulepszyć; **Wał obronny** — do Lv.2
-
-Każdy poziom dodaje 50% bazowego HP budynku. Ulepszenie zachowuje udział zdrowia budynku (połowa HP przed, połowa HP po), więc go nie naprawia. Ulepszony budynek widać też na mapie: każdy poziom dodaje więcej tego, czym budynek jest (targ zyskuje stragany i chorągiewki, kuźnia drugi komin i zbroje na stojakach, biblioteka globus, a potem teleskop), ulepszony mur dostaje zadaszony chodnik, a zamek zyskuje wieże i na ostatnim poziomie wielką salę.
-
-:::note[Koszt budowy]
-Każdy kolejny budynek typu, który już posiadasz, dolicza 50% ceny bazowej (drugi kosztuje 1,5×, trzeci 2×; poza dekoracjami), a następnie Magazyny odliczają swoją zniżkę.
-:::
-
----
-
-## Zasady umieszczania budynków
-
-- Nie można umieszczać na **wodzie** ani na niezbadanym terenie
-- Między krawędzią budynku a każdym innym budynkiem muszą zostać co najmniej 3 kafelki
-- Nie można umieszczać w promieniu 14 kafelków od **Zamku**
-- Nie mogą nakładać się na **skrzynie ze skarbami**, poszukiwaczy przygód, wrogów ani Twierdze wrogów
-- Podczas umieszczania wyświetlany jest podgląd planu (niebieski = można budować, czerwony = nie można budować)
-- Odrzucone miejsce jest przekreślone, a obok stoi powód; gdy brakuje złota, podaje cenę i brak, a gdy gra jest zajęta, podgląd pisze *Sprawdzanie…* zamiast wyglądać na możliwy do budowy. Przeciągając drogę widzisz, ile pól ułoży i pierwsze, na którym nie może, z powodem (niezbadane, woda, już droga, teren zamku); przeciągając mur – każdy odcinek, na który po kolei starcza złota, sumę i pierwszy, którego nie da się postawić
-- *Jeszcze nieodblokowane*, zwinięte pod przyciskami budowy, wymienia każdy budynek, którego jeszcze nie postawisz, z jego przeznaczeniem i brakującym warunkiem: później na tym poziomie, ścieżka zamku do wybrania, cudza ścieżka, nie na tym poziomie albo nie w tej edycji
-- Przyciski budowy to krótkie wiersze: obrazek, nazwa i cena każdego budynku. Najedź kursorem, by zobaczyć, do czego służy i co robi, albo włącz *Szczegóły* obok wyszukiwania, a przeznaczenie pojawi się pod każdą nazwą; gra zapamiętuje wybór
-
----
-
-## Uszkodzenia i naprawa budynków
-
-- Budynki otrzymują obrażenia od wrogów i są niszczone, gdy HP spadnie do 0
-- Uszkodzone budynki wyświetlają pasek zdrowia; poniżej połowy zdrowia z dachu unosi się ciemny dym, a poniżej jednej czwartej budynek płonie
-- **Budowniczowie** automatycznie udają się do uszkodzonych budynków, aby je naprawić
-- Budynki nie regenerują się samoczynnie
-- **Budowa**: postawiony budynek jest placem budowy, dopóki praca nie zostanie skończona. Stoi od chwili zapłaty i można go atakować, bronić i naprawiać, ale nikomu nie służy, nikogo nie rekrutuje i nie strzela, póki nie jest gotowy. Ekipa korony kończy jeden plac budowy naraz (20 punktów zdrowia na sekundę za każdego robotnika na miejscu), oznaczony *Buduj to najpierw* przed najstarszym, a budowniczowie pracują przy placach jak przy każdym uszkodzonym budynku, najpierw przy placu z pierwszeństwem; nikt nie pracuje, gdy w pobliżu są potwory, a budowniczy wraca do domu, gdy któryś nadejdzie. Anulowanie budowy zwraca 75% ceny; plac zniszczony przed ukończeniem (przez potwory lub wydarzenie) zwraca połowę tego, co zapłaciłeś. Drogi, ozdoby i budynki postawione przez mapę są gotowe od razu, a ceny i zasada jednej faktorii liczą też place budowy. Ekipę widać przy pracy: jej robotnicy w błękicie korony idą z zamku na tę budowę, stukają młotami przy jej froncie i wracają, gdy jest skończona; praca rusza dopiero, gdy jeden z nich dotrze, więc daleka budowa czeka na ich drogę. Robotnicy odpoczywają w zamku, dopóki nie ma pracy. Robotnik ucieka do domu przed potworem i nigdy nie walczy; potwór stojący obok może go zabić, a zamek przyjmuje następnego minutę później, aż ekipa znów jest w komplecie. Panel zamku ma wiersz dla ekipy, który mówi, gdzie jest każdy robotnik. Zamek utrzymuje dwóch robotników i jednego więcej za każdy swój poziom powyżej pierwszego, a wszyscy wykonują jedną pracę naraz, w tej kolejności: budowa oznaczona jako pierwsza; ukończony budynek poniżej 30% zdrowia; najstarsza budowa; najstarsze trwające ulepszenie; każdy uszkodzony budynek, najgorszy najpierw. Ulepszenie też jest pracą: płaci się przy zamówieniu, budynek służy w tym czasie na dotychczasowym poziomie, a poziom rośnie, gdy ekipa wykona pracę równą połowie bazowego zdrowia budynku. Robotnik naprawia 10 punktów zdrowia na sekundę, a po drodze chodzi dwa razy szybciej. Przegląd królestwa ustala kolejność, w jakiej ekipa bierze się za prace: najpierw nowe budynki (zwykle), najpierw naprawy albo najpierw rozbudowy; budowa oznaczona jako pierwsza i ciężko uszkodzony budynek idą przed wszystkim innym. Na mapie budowa ma bursztynowy pasek, który wypełnia się w miarę budowania, a rozbudowywany budynek niebieski, który wypełnia się w miarę postępu prac (nad paskiem zdrowia, jeśli budynek jest też uszkodzony). Budowniczowie pracują przy ulepszeniu tak jak na budowie: obok ekipy albo bez niej, gdy ekipa jest zajęta gdzie indziej. Budowa i naprawy wymagają żywego robotnika, który faktycznie dotarł w zasięg pracy. Robotnicy w drodze, uciekający, wewnątrz zamku lub bez dostępnej trasy nie zwiększają postępu; niedostępna budowa czeka. Zwykli budowniczowie naprawiają zamek po dotarciu w zasięg, a królewska ekipa naprawia też ukończone budynki zgodnie z kolejnością prac. Robotnicy ekipy są w rejestrach, na ekipie (klawisz U), po budowniczych z gildii: kliknij dwukrotnie jednego, by zobaczyć, gdzie jest i co robi.
-
-:::caution[Bezpieczeństwo mieszkańców]
-Gdy budynek zostanie zniszczony, wszyscy odpoczywający w nim poszukiwacze przygód są natychmiast wypuszczani na mapę. Upewnij się, że masz wystarczającą liczbę Strażników i Wież strzelniczych, aby chronić kluczowe budynki.
-:::
-
----
-
-## Zamek
-
-Zamek jest centrum twojego osiedla:
-
-| Właściwość | Wartość |
-|-----------|---------|
-| HP | 3000 |
-| Promień zabudowy | 10 kafelków |
-| Zasięg widzenia | 30 kafelków na początku, potem 5 |
-| Pojemność kwater | 3 |
-
-**Jeśli Zamek zostanie zniszczony, gra się kończy.**
-
----
-
-## Poziomy zamku
-
-Zamek ma poziom. Określa on, ilu poborców podatków utrzymuje zamek i co odblokowuje; nie ogranicza ani liczby bohaterów (każda gildia werbuje do własnej pojemności), ani poziomów budynków (każdy budynek można ulepszyć do najwyższego poziomu jego typu):
-
-| Poziom | Poborcy podatków | Odblokowuje | Aby go osiągnąć |
-|---|---|---|---|
-| 1 Stołp | 1 | — | Start |
-| 2 Zamek | 2 | Faktoria, wybór drogi zamku, zaklęcie zwiadu | 1200 złota; 4 stojące gildie i sklepy, 3 żyjących bohaterów, 1500 złota dostarczonych podatków |
-| 3 Pałac królewski | 3 | Następny krok drogi | 3000 złota; 8 stojących gildii i sklepów, bohater, który osiągnął poziom 8, 1 zburzona twierdza |
-
-Zaznacz zamek, aby zobaczyć wymagania następnego poziomu i to, ile z nich już masz, a gdy zostaną spełnione, rozbuduj go przyciskiem. Poziom nigdy nie przepada, gdy później upadną budynki.
-
-## Zaklęcia królewskie
-
-Korona ma dwa własne zaklęcia, opłacane ze skarbca, we własnym panelu „Zaklęcia królewskie” (można go przesuwać, odczepiać i zamykać jak każdy inny). Wybierz jedno i kliknij mapę: niepasujący cel zostaje odrzucony z podaniem powodu i nic nie kosztuje. Bohaterowie zachowują własną wolę; zaklęcie nikomu nie rozkazuje. Gdy zwiad jest przygotowany, mapa podświetla jego zasięg, a Q i W przygotowują oba zaklęcia z klawiatury. Królestwo, które obrało drogę zamku, ma też własne zaklęcia tej drogi, każde odblokowane przez jeden z jej budynków (wymienia je tabela dróg zamku); E, R i T przygotowują trzecie, czwarte i piąte zaklęcie z panelu. Zaklęcie rzucane na całe królestwo nie potrzebuje celu: jego przycisk lub klawisz rzuca je od razu.
-
-| Zaklęcie | Odblokowuje | Cel | Działanie | Koszt | Znów gotowe po |
-|---|---|---|---|---|---|
-| Pilne leczenie | Ukończona świątynia | Miejsce w zasięgu: każdy ranny bohater w promieniu 3 pól od niego, którego widzi zamek (nie ten, który odpoczywa pod dachem) | Każdy od razu odzyskuje 60% zdrowia | 250 złota | 3 minuty |
-| Zwiad | Zamek 2. poziomu | Nieznany teren do 70 pól od zamku lub 30 od wieży łuczniczej | Teren w promieniu 8 pól zostaje odkryty | 150 złota | 2 minuty |
-
-Karczmy, mikstury i świątynia pozostają tańszym sposobem leczenia, a zlecenie zwiadu tańszym sposobem poznania terenu, który nie jest pilny. Czekanie biegnie z prędkością gry, staje w pauzie i zapisuje się w stanie gry. Rzucone zaklęcie widać na mapie tam, gdzie trafia: korona światła nad uleczonym bohaterem, a nad zbadanym terenem słup światła i rozchodzące się świetliste kręgi. Każde zaklęcie rzuca się na miejsce i działa na obszar wokół niego, który mapa pokazuje pod wskaźnikiem, gdy zaklęcie czeka. Zaklęcie rzuca się w zasięgu 60 pól od zamku albo tam, gdzie mówi jego własna zasada, oraz w zasięgu 40 pól od każdej ukończonej Królewskiej Wieży Magii, budynku, który każde królestwo może wznieść od początku (240 złota): mapa podświetla ten zasięg, a obszar pod wskaźnikiem czerwienieje poza nim.
 
 ## Drogi zamku
 
@@ -215,3 +222,10 @@ Darmowe drogi: Ubita ziemia, Żwir, Bruk, Płyty kamienne, Czerwona cegła, Jasn
 <!-- town-beautification:end -->
 
 **Alchemik · Gildia alchemików** — 230 Złoto, HP 750, Lv.2 → 320, Lv.3 → 480. Zasięg 8 pól. Najpierw usuwa tylko truciznę z sojuszników. Trucizna w promieniu 2 trafia do 8 wrogów przez 5s po 4 PŻ/s. Do 6 fiolek, każda za 30 złota na rynku lub w gildii. Trucizna na bossach ma limit; bez zapasu rzuca igłami.
+
+## Czytaj dalej
+
+- [Kiedy dochód trafi do skarbca?](equipment.md)
+- [Gdzie kupić badania?](../systems/research.md)
+- [Dlaczego cel jest poza zasięgiem?](../systems/maps.md)
+- [Wayward Crown](../index.md)

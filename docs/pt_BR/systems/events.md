@@ -1,14 +1,50 @@
 ---
 title: "Eventos Aleatórios"
+description: "Qual decisão pode esperar?"
 ---
 
-O jogo aciona eventos aleatórios em intervalos regulares, adicionando imprevisibilidade à jogabilidade. A intensidade dos eventos escala dinamicamente com base no número de aventureiros. O tutorial embutido nunca sorteia um terremoto nem um evento que coloque uma estrutura nova no mapa.
+## Qual decisão pode esperar?
 
-Os cartões de empréstimo mostram uma carta selada; cada novo convite emite um único som suave, conforme o volume dos efeitos. Convites e empréstimos pendentes ficam esperando no topo da página da Crônica, embaixo de um selo redondo com um “?” (o que espera a sua decisão), sem pausar o jogo; N abre a crônica nos eventos do reino. As cartas de empréstimo indicam o capital pago imediatamente, o prazo, as devoluções e a perda máxima; recusar ou ignorar um convite é gratuito. Os editores de mapas e campanhas salvam os grupos de eventos: as configurações do nível têm prioridade sobre as da campanha e depois as do mapa, e herdar é diferente de desativar todos os grupos. Cada grupo acrescenta seus próprios eventos aleatórios (veja Grupos de eventos abaixo); um nível sem nenhum grupo recebe só os eventos de sempre. Os cartões de empréstimo ajustam o texto à largura da barra lateral e permitem rolagem vertical para ler todas as condições. Cada cartão é uma carta em pergaminho sob um lacre de cera no dourado do que espera sua decisão: uma carta lacrada mostra só o título e o tempo que resta, e “Romper o lacre” (Espaço nele) abre a carta inteira, seus números principais numa tabelinha quando ela os tem (três num empréstimo ou numa encomenda) e suas escolhas carimbadas com o lacre; uma carta aberta continua aberta.
+1. Decisões pendentes no topo; abaixo, o registro do reino. Filtre por assunto acima, ou pressione N para eventos do reino e J para o registro. Conclua todas as tarefas obrigatórias
 
-Com um empréstimo pendente, a prévia do próximo nível separa o tesouro atual, o capital devolvido sem juros e o ouro previsto para transferência. Vale a regra do nível de destino; a prévia não faz pagamentos.
+2. O reino desencadeou uma pressão ativa. Abra a aba Reino (K) ou a Crônica para ver a causa, como contê-la e o tempo restante.
 
----
+3. Seus heróis descobriram um sítio antigo. Selecione-o (ou consulte a Crônica) para ver suas opções e custos. Nada é cobrado até você decidir, e ignorá-lo não custa nada.
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Equipamentos e Lojas](../gameplay/equipment.md)  ·  [Fortalezas Inimigas](enemy-buildings.md)  ·  [Modo Campanha](campaigns.md)
+
+</nav>
+
+## Estratégias de Enfrentamento
+
+:::tip[Eventos de Ameaça]
+- Mantenha uma defesa permanente de Guardas e Torres de Flechas em todos os momentos
+- Durante eventos de invasão, certifique-se de ter poder de combate suficiente ao redor do Castelo
+- Envie expedições de recompensa para destruir Ninhos de Dragão e Guildas Rebeldes o mais rápido possível
+- Ambos são marcados no mapa assim que aparecem: clique em um para ver sua vida e ponha uma recompensa «Matar» nele para enviar heróis para arrasá-lo
+:::
+
+:::tip[Aproveitamento de Benefícios]
+- Durante EXP em Dobro, faça seus aventureiros lutarem o máximo possível para subir de nível
+- Durante Frenesi de Construção, aproveite a oportunidade para expandir
+- Durante Onda de Recrutamento, certifique-se de ter construções de recrutamento suficientes disponíveis
+:::
+
+## Dia, noite e clima
+
+Um jogo livre pode começar com o dia girando, com clima, ou com os dois; cada um é marcado separadamente, e nenhum é um evento: não há nada a responder.
+
+- **Um dia** dura 8, 12 ou 16 minutos de jogo, à escolha: amanhecer, dia, entardecer e noite. A barra superior mostra o dia, a parte dele e o clima, e a dica diz o que vem depois e quando. A previsão é sempre o que acontece.
+- **Chuva e tempestade** seguram quem caminha fora das estradas, herói ou monstro, um turno em dez no máximo. Nas estradas anda-se no seco.
+- **A neve** é comum numa terra fria, onde o chão é quase todo neve, e rara numa temperada; num deserto ou num pântano nunca cai. Ela cai de um céu nublado, nunca logo depois de um céu limpo ou de uma tempestade, e nenhuma tempestade vem logo depois dela. Como a chuva, segura quem caminha fora das estradas um turno em dez no máximo (as estradas ficam pisadas e limpas), e a nevasca mais forte encurta em 8% o que heróis e construções veem; a névoa tira até 15%. Os flocos descem em silêncio sobre o mapa sob uma luz pálida e fria, e o registro anota quando ela começa.
+- **A neve se acumula.** Enquanto neva, a neve se junta no chão: a nevasca mais forte o cobre em cerca de 4 minutos e, quando para, derrete em cerca de 8, o triplo numa terra fria. Uma camada fina fica em manchas que se espalham até virar um manto; a água nunca fica branca, e as estradas pisadas só um pouco. Construções, o castelo, acampamentos inimigos, decorações e árvores ganham neve no topo; quem caminha, não. É só imagem: não muda nada na partida e é salva com o jogo.
+- **Névoa e noite** encurtam o que heróis e construções veem em um quarto no máximo, contando a neve que cai. Perto do castelo e das construções do reino as janelas ficam acesas e a noite não tira nada; um arqueiro nunca vê menos longe do que atira.
+- **O vento** tira um décimo do dano de flechas, virotes e dardos. Feitiços não são levados pelo vento.
+- **Uma tempestade de areia ou uma névoa densa** toma o lugar do clima onde manda na mesma coisa: os dois nunca se somam.
+- **Os monstros têm os seus horários.** Esqueletos, zumbis, espectros, cultistas, aranhas e ratos ficam lentos de dia; goblins, orcs, bandidos, harpias e a infantaria da legião, à noite. Trolls, lobos e o dragão não têm horário.
+- **Visto por último.** Um monstro que sai da vista do seu reino deixa um ponto de interrogação que some aos poucos onde foi visto pela última vez. É uma marca, não o monstro: some quando ele é visto de novo ou quando o lugar é observado.
 
 ## Regras de Acionamento de Eventos
 
@@ -18,8 +54,6 @@ Com um empréstimo pendente, a prévia do próximo nível separa o tesouro atual
 | Intervalo de verificação | A cada minuto |
 | Chance de acionamento | 60% |
 | Intervalo entre eventos | Cerca de 2 minutos |
-
----
 
 ## Eventos de Ameaça
 
@@ -51,8 +85,6 @@ Estes exercem pressão sobre o jogador durante sua duração e exigem uma respos
 | **Desafio do campeão** | Instantâneo | 2 | Um monstro campeão ronda suas terras. Perigoso — e muito lucrativo |
 | **Revolta dos monstros** | 70 s | 2 | Todo monstro que surgir agora é veterano ou pior |
 
----
-
 ## Eventos de Benefício
 
 Estes concedem ao jogador benefícios ou melhorias.
@@ -76,8 +108,6 @@ Estes concedem ao jogador benefícios ou melhorias.
 | **Sabedoria Compartilhada** | 60 s | 1 | 30% da EXP ganha é compartilhada com todos |
 | **Distorção Temporal** | 60 s | 1 | Todos os temporizadores rodam em 2x — inclusive spawns de inimigos! |
 
----
-
 ## Eventos Instantâneos
 
 Surtem efeito imediatamente sem duração.
@@ -100,8 +130,6 @@ Surtem efeito imediatamente sem duração.
 | **Clone** | 1 | Um aventureiro aleatório é duplicado! |
 | **Recepção de heróis** | 1 | Bardos cantam sobre sua guilda — uma onda de renome |
 
----
-
 ## Eventos de Estrutura
 
 Geram estruturas persistentes no mapa.
@@ -112,8 +140,6 @@ Geram estruturas persistentes no mapa.
 | **Guilda Rebelde** | 80 s | Uma guilda hostil aparece e gera inimigos. Destrua-a! |
 | **Ruínas Antigas** | 90 s | Ruínas aparecem no mapa. Quem chegar primeiro ganha recompensas! |
 | **Fenda Dimensional** | 60 s | Portais aparecem e teleportam aventureiros aleatoriamente |
-
----
 
 ## Grupos de eventos
 
@@ -229,33 +255,9 @@ Com o grupo “Histórias de guildas” ligado, uma guilda pode rachar sobre o q
 
 Com o grupo “Histórias de guildas” ligado, um mestre aposentado pode se oferecer para visitar quando um dos seus heróis ainda tem uma habilidade de classe para aprender. O mestre se instala ao lado de uma casa de vila ou logo do lado de fora do castelo. Você tem 30 segundos para escolher: financiar três aulas por 150 de ouro ou deixar os heróis pagarem do próprio bolso, o que não custa nada para você. O mestre chega a pé pela fronteira, e as aulas vão até 180 segundos depois da sua escolha. Heróis da classe do mestre e de nível abaixo do dele aparecem se quiserem, dois de cada vez, uma aula cada por visita. Uma aula leva 20 segundos e dá 25 XP fixos que bônus de XP não aumentam. Custa 50 de ouro da bolsa do herói, a não ser que o seu financiamento cubra. Herói ferido no meio da aula recebe de volta a parte não usada do pagamento e pode voltar para terminar. Nenhuma habilidade é ensinada: elas continuam vindo de graça no nível de sempre. Depois, as aulas em andamento ganham mais 20 segundos, o mestre vai embora e o financiamento não usado volta. Recusar é de graça.
 
----
+## Leia também
 
-## Dia, noite e clima
-
-Um jogo livre pode começar com o dia girando, com clima, ou com os dois; cada um é marcado separadamente, e nenhum é um evento: não há nada a responder.
-
-- **Um dia** dura 8, 12 ou 16 minutos de jogo, à escolha: amanhecer, dia, entardecer e noite. A barra superior mostra o dia, a parte dele e o clima, e a dica diz o que vem depois e quando. A previsão é sempre o que acontece.
-- **Chuva e tempestade** seguram quem caminha fora das estradas, herói ou monstro, um turno em dez no máximo. Nas estradas anda-se no seco.
-- **A neve** é comum numa terra fria, onde o chão é quase todo neve, e rara numa temperada; num deserto ou num pântano nunca cai. Ela cai de um céu nublado, nunca logo depois de um céu limpo ou de uma tempestade, e nenhuma tempestade vem logo depois dela. Como a chuva, segura quem caminha fora das estradas um turno em dez no máximo (as estradas ficam pisadas e limpas), e a nevasca mais forte encurta em 8% o que heróis e construções veem; a névoa tira até 15%. Os flocos descem em silêncio sobre o mapa sob uma luz pálida e fria, e o registro anota quando ela começa.
-- **A neve se acumula.** Enquanto neva, a neve se junta no chão: a nevasca mais forte o cobre em cerca de 4 minutos e, quando para, derrete em cerca de 8, o triplo numa terra fria. Uma camada fina fica em manchas que se espalham até virar um manto; a água nunca fica branca, e as estradas pisadas só um pouco. Construções, o castelo, acampamentos inimigos, decorações e árvores ganham neve no topo; quem caminha, não. É só imagem: não muda nada na partida e é salva com o jogo.
-- **Névoa e noite** encurtam o que heróis e construções veem em um quarto no máximo, contando a neve que cai. Perto do castelo e das construções do reino as janelas ficam acesas e a noite não tira nada; um arqueiro nunca vê menos longe do que atira.
-- **O vento** tira um décimo do dano de flechas, virotes e dardos. Feitiços não são levados pelo vento.
-- **Uma tempestade de areia ou uma névoa densa** toma o lugar do clima onde manda na mesma coisa: os dois nunca se somam.
-- **Os monstros têm os seus horários.** Esqueletos, zumbis, espectros, cultistas, aranhas e ratos ficam lentos de dia; goblins, orcs, bandidos, harpias e a infantaria da legião, à noite. Trolls, lobos e o dragão não têm horário.
-- **Visto por último.** Um monstro que sai da vista do seu reino deixa um ponto de interrogação que some aos poucos onde foi visto pela última vez. É uma marca, não o monstro: some quando ele é visto de novo ou quando o lugar é observado.
-
-## Estratégias de Enfrentamento
-
-:::tip[Eventos de Ameaça]
-- Mantenha uma defesa permanente de Guardas e Torres de Flechas em todos os momentos
-- Durante eventos de invasão, certifique-se de ter poder de combate suficiente ao redor do Castelo
-- Envie expedições de recompensa para destruir Ninhos de Dragão e Guildas Rebeldes o mais rápido possível
-- Ambos são marcados no mapa assim que aparecem: clique em um para ver sua vida e ponha uma recompensa «Matar» nele para enviar heróis para arrasá-lo
-:::
-
-:::tip[Aproveitamento de Benefícios]
-- Durante EXP em Dobro, faça seus aventureiros lutarem o máximo possível para subir de nível
-- Durante Frenesi de Construção, aproveite a oportunidade para expandir
-- Durante Onda de Recrutamento, certifique-se de ter construções de recrutamento suficientes disponíveis
-:::
+- [Quando a receita chega ao tesouro?](../gameplay/equipment.md)
+- [Como impedir novos ataques?](enemy-buildings.md)
+- [O que a próxima missão exige?](campaigns.md)
+- [Wayward Crown](../index.md)

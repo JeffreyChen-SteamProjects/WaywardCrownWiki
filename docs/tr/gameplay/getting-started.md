@@ -1,119 +1,23 @@
 ---
 title: "Başlangıç"
+description: "Önce ne inşa etmeliyim?"
 ---
 
-## Rolünüz
+## Önce ne inşa etmeliyim?
 
-Siz Wayward Crown'un yöneticisisiniz. Herhangi bir maceraperestin hareketini veya saldırılarını **doğrudan kontrol edemezsiniz** — kişiliklerine, ihtiyaçlarına ve mevcut durumlarına göre otonom hareket ederler.
+1. Kahramanlar başlarına bir çatı kurduğun sürece kendiliklerinden gelir. Soldaki Binalar panelini aç (F1) ve şatonun yakınına Kışla, Kolcu Kulübesi ya da Büyücü Kulesi gibi bir lonca yerleştir. Yeni gelenler kendiliğinden katılır.
 
-Yapabilecekleriniz:
+2. Fiyatını koymak için bir ödül bayrağı dik. Ödüller panelini aç, Ödül Koy'a tıkla, sonra haritada bir kareyi, düşmanı ya da kampı seç. Sikkenin riske değip değmeyeceğine kahramanlar kendileri karar verir; kimin kabul edeceğini ve kalanların neden yanaşmadığını görmek için bayrağı seç.
 
-- Maceraperestleri altın ödülle belirli konumlara çekmek için **görev bayrakları** yerleştirmek
-- Belirli sınıfları işe almak, teçhizat ve dinlenme yerleri sağlamak için **binalar** inşa etmek
-- Arazi sayfasından **arazi işlerini** kare kare emretmek: yollar, dağlar, yeraltında kazı, çimen, ağaç ve çiçekler; köylüler, cüceler ve druidler yapar
-- Tüm maceraperestleri güçlendirmek için **Kütüphane**'de yetenekler araştırmak
-- Loncanın işlevsel kalması için gelir ve gider dengesini sağlayarak **ekonomiyi** yönetmek
+3. Kahramanlar kendi altınlarını dükkânlarında harcar; tacın payı ise bir vergi tahsildarı yürüyerek şatoya götürene dek her dükkânın kasasında bekler. Şatonun yakınına bir Pazar kur: o da kendi kazandığı altını kasasına doldurur.
 
----
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
 
-## İlk Oyununuz
+[Binalar](buildings.md)  ·  [Görev Sistemi](bounties.md)  ·  [Kampanya Modu](../systems/campaigns.md)
 
-Ana menü iki sütundan oluşur. Her seçenek bir karo: bir resim ve altında kısa bir yazı. Fareyi üstüne getirince tam adını ve onu açan rakam tuşunu görürsün. Önce **Oyna** gelir, üç kart hâlinde: **Başlarken** (eğitim ve hikâye kampanyası), **Oyun modları** (meydan okumalar, savaş birleşimleri, patron meydan okumaları, sefer, Kampanyalar ve serbest oyun) ve **Devam et** (Yükle). **Araçlar**'ın kendi kartı var: düzenleyiciler, eklentiler, Atölye ve varlık görüntüleyici. Ayarlar, Lisanslar ve Çıkış en altta, daha küçük düğmelerden bir sırada durur. **Kampanyalar** elindeki tüm kampanyaları listeler; birini seç, parşömen haritasında açılsın. Klavyede ok tuşları düğmeler arasında gezer, Enter açar, 1–9 ilk dokuzu doğrudan açar, Esc de Çıkış düğmesi gibi çıkmadan önce sorar.
+</nav>
 
-### 1. İlk İnşaat
-
-Oyuna **1.500 altın** ve bir kale ile başlarsınız. Şu sırayla inşa edin:
-
-1. **Kışla** (150a) — En temel savaş gücünüz olan savaşçıları işe alır
-2. **Pazar** (300a) — Düzenli vergi geliri sağlar
-3. **Han** (120a) — Yaralı maceraperestlerin dinlenip HP yenilemesine olanak tanır
-4. **Muhafız Mevzisi** (120a) — Devriye gezen ve binaları koruyan muhafızları işe alır
-
-İnşa menüsünde (F1) her bina kısa bir satırdır: resmi, adı ve fiyatı. Ne işe yaradığını okumak için imleci üzerinde tut ya da her adın altında görmek için aramanın yanındaki **Ayrıntılar**'ı aç.
-
-:::tip[Bina Yerleştirme İpuçları]
-Bina yerleştirirken bir plan önizlemesi görünür: **mavi** konumun geçerli olduğunu, **kırmızı** olmadığını gösterir. Binalar keşfedilmiş, kuru bir zemine, Kale'den en az 14 karo ve diğer binalardan en az 3 karo uzağa yerleştirilmelidir.
-:::
-
-### 2. Görev Verin
-
-Haritaya bayrak yerleştirmek için soldaki Ödüller sayfasını aç (F2):
-
-- **Keşif Görevi** — Savaş sisini dağıtır ve yeni alanlar keşfeder
-- **Öldürme Görevi** — Maceraperestleri belirlenmiş bir hedefi yok etmeye gönderir
-- **Savunma Görevi** — Maceraperestleri binalarınızdan birini veya Kale'yi devriye gezip korumaya atar
-
-:::note[Görev Ödülleri]
-Ödül ne kadar yüksekse, o kadar çok maceraperest görevi kabul etmeye istekli olacaktır. Ama bütçenize dikkat edin!
-:::
-
-### 3. Gözlemleyin ve Uyum Sağlayın
-
-Maceraperestler otomatik olarak:
-
-- Kalenin yakınındaki dükkanlardan iksir ve teçhizat satın alır
-- Kişiliklerine uyan görevleri kabul eder
-- Karşılaştıkları düşmanlarla savaşır
-- HP düşük olduğunda dinlenmeye döner
-- Bilinmeyen alanları keşfeder ve hazine sandıklarını yağmalar
-
-### 4. Tehditlere Yanıt Verin
-
-Oyun ilerledikçe çeşitli rastgele olaylar meydana gelecektir:
-
-- **Canavar İstilası**: Büyük bir düşman dalgası kaleye saldırır
-- **Kan Ayı**: Düşman saldırı gücü artar
-- **Ejderha Yuvası**: Uzakta bir ejderha yuvası belirir ve yok edilmesi gerekir
-
-Savunma için yeterli savaşçınız ve ok kuleleriniz olduğundan emin olun!
-
----
-
-## Ekonomi Yönetimi
-
-### Gelir Kaynakları
-
-| Kaynak | Miktar | Sıklık |
-|--------|--------|--------|
-| Pazar geliri | 30a × Pazar seviyesi | Her 72 saniye oyun süresinde |
-| Vergi | Maceraperestlerin harcadığı veya kazandığı miktarın %20'si | Maceraperestler satın aldığında, eğitim aldığında, öldürdüğünde veya sandık açtığında |
-
-Vergiler ve pazar geliri, bir vergi tahsildarı şatoya taşıyana kadar binanın kasasında bekler.
-
-### Başlıca Giderler
-
-| Öğe | Maliyet |
-|-----|---------|
-| Bina inşaatı | 0 – 300a (bir türün her ek kopyası %50 daha pahalıdır) |
-| Bina yükseltmeleri | 140 – 600a |
-| Görev ödülleri | Özel (varsayılan 200a) |
-| Yetenek araştırması | 150 – 900a |
-| Arazi işleri | Kare başına 4 – 25 a (iş yapılmadan geri alırsan hepsi iade) |
-
-:::caution[Uyarı]
-Giderler geliri aşarsa lonca işleyemez. İstikrarlı bir gelir akışı sağlamak için Pazar inşasına öncelik verin.
-:::
-
----
-
-## Zorluk Ayarları
-
-Yeni bir oyun başlatırken aşağıdakileri ayarlayabilirsiniz:
-
-| Ayar | Açıklama | Varsayılan |
-|------|----------|------------|
-| Düşman oranı | Maceraperest başına düşman sayısı | 2 |
-| Düşman HP çarpanı | Düşman HP çarpanı | 1.0x |
-| Altın çarpanı | Altın kazanım çarpanı | 1.0x |
-| Düşman kaleleri | Haritadaki düşman kalesi sayısı | 3 |
-| Harita boyutu | Harita kenar uzunluğu (250 – 1000) | 1000 |
-| Sandbox kale ırkı | Oluşturulan kaleleri tek bir ırkla sınırlar | Herhangi |
-| Sandbox zorluğu | Kolay, normal veya zor: her in baskınında bir akıncı az veya iki fazla | Normal |
-| Boss mücadelesi | Reis Gıcırdiş 20 dakika sonra bir kez gelir | Kapalı |
-
-Kolay ve zor düşmanların canını asla değiştirmez: kolay her in baskınından bir akıncı çıkarır, zor iki ekler; zorluğu görev ekranında seçilen bir sefer seviyesinde ayrıca bir senaryo dalgası boyutunun %75'i ya da %125'i kadardır ve seviye altınının %125'i ya da %85'i ile başlar. Lonca kalmayıp yenisi için altın da yoksa taç farkı kapatır (en çok beş dakikada bir). Zorluk, krallığın kendi başına açtığı baskılara hazırlanmak için ne kadar süresi olduğunu da belirler; hem sakin başlangıcı hem de sürü gelmeden önceki uyarıyı: kolayda olağan sürenin %125'i, zorda %80'i. Uyarı her zaman gelir.
-
----
+Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaştırmak için fare tekerleğini çevir.
 
 ## Kontroller
 
@@ -170,3 +74,27 @@ Kolay ve zor düşmanların canını asla değiştirmez: kolay her in baskının
 Esc dışındaki her tuş Ayarlar > Tuşlar'dan değiştirilebilir; iki eyleme verilen tuş listedeki ilki için çalışır ve ayarlar bunu söyler; zaten kullanılan bir tuş reddedilir. Sayısal tuş takımındaki rakam rakam sayılır. Basılı tutulan tuş bir kez işler.
 
 İlk kez yeni bir şey yapılabildiğinde kısa bir ipucu gelir: bir şantiye, boşaltılacak bir kasa, kimsenin almadığı bir ödül, yükseltilmeye hazır bir şato, seçilecek bir yol, seçilecek bir uzmanlık, hazır bir büyü. Her biri bir kez gelir, yeniden okunmak üzere vakayinamede kalır; danışman ayarı onu bildirimlerin dışında tutar, Ayarlar > İpuçlarını yeniden göster hepsini geri getirir. Sonrakiler ait oldukları sistemlerle birlikte gelir: bir in bilindiğinde harita katmanları, işler birikince ekibin iş sırası, bekleyen altın, krallığın başına açtığı bir baskı, loncası giden bir kahraman, ayrılmayı düşünen bir kahraman.
+
+## Zorluk Ayarları
+
+Yeni bir oyun başlatırken aşağıdakileri ayarlayabilirsiniz:
+
+| Ayar | Açıklama | Varsayılan |
+|------|----------|------------|
+| Düşman oranı | Maceraperest başına düşman sayısı | 2 |
+| Düşman HP çarpanı | Düşman HP çarpanı | 1.0x |
+| Altın çarpanı | Altın kazanım çarpanı | 1.0x |
+| Düşman kaleleri | Haritadaki düşman kalesi sayısı | 3 |
+| Harita boyutu | Harita kenar uzunluğu (250 – 1000) | 1000 |
+| Sandbox kale ırkı | Oluşturulan kaleleri tek bir ırkla sınırlar | Herhangi |
+| Sandbox zorluğu | Kolay, normal veya zor: her in baskınında bir akıncı az veya iki fazla | Normal |
+| Boss mücadelesi | Reis Gıcırdiş 20 dakika sonra bir kez gelir | Kapalı |
+
+Kolay ve zor düşmanların canını asla değiştirmez: kolay her in baskınından bir akıncı çıkarır, zor iki ekler; zorluğu görev ekranında seçilen bir sefer seviyesinde ayrıca bir senaryo dalgası boyutunun %75'i ya da %125'i kadardır ve seviye altınının %125'i ya da %85'i ile başlar. Lonca kalmayıp yenisi için altın da yoksa taç farkı kapatır (en çok beş dakikada bir). Zorluk, krallığın kendi başına açtığı baskılara hazırlanmak için ne kadar süresi olduğunu da belirler; hem sakin başlangıcı hem de sürü gelmeden önceki uyarıyı: kolayda olağan sürenin %125'i, zorda %80'i. Uyarı her zaman gelir.
+
+## Sırada ne var?
+
+- [İnşaat neden durdu?](buildings.md)
+- [Görevi neden kimse almıyor?](bounties.md)
+- [Sıradaki görev ne istiyor?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

@@ -1,10 +1,106 @@
 ---
 title: "Buildings"
+description: "Why is construction stalled?"
 ---
 
-Buildings are your primary means of influencing adventurer behavior. Different buildings serve different purposes: recruiting classes, selling equipment, providing rest, automated defense, and more.
+## Why is construction stalled?
 
----
+Select the site. If the crew is repairing another building, move the urgent job up the queue. If you cannot place the site, read the reason beside the preview and try ground the crew can reach. While laying roads or placing decorations, hold the right mouse button and drag to pan. Release it to keep building.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Equipment and Shops](equipment.md)  ·  [Research and Skills](../systems/research.md)  ·  [Maps and Terrain](../systems/maps.md)
+
+</nav>
+
+1. Placed buildings start as construction sites. The crown's crew finishes one at a time, with builders helping. Select a site to prioritize or cancel it.
+
+2. Construction jobs are queued. The crew works one job at a time: open the Kingdom tab (K) to set priority between new builds, repairs, and upgrades, or mark any site to build first.
+
+3. Castles can be upgraded. Each level requires a larger town, living heroes, and taxes brought home; select the castle to see what is still missing. Higher levels add tax collectors, and Level 2 unlocks the Trading Post, your Castle Path, and royal scouting.
+
+4. Your castle can choose a path now. Select it to compare every path before making a permanent choice.
+
+Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to zoom.
+
+Pick a decoration to place it, or drag and release to paint roads. Use Select → Move to reposition placed objects. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road styles without deleting new roads. The map editor shares these tools; editor-placed decorations have no refund value.
+
+## Building Placement Rules
+
+- Cannot be placed on **water** or on unexplored ground
+- Must leave at least 3 tiles between its edge and any other building
+- Cannot be placed within 14 tiles of the **Castle**
+- Cannot overlap with **treasure chests**, adventurers, enemies or Enemy Strongholds
+- A blueprint preview is shown when placing (blue = buildable, red = not buildable)
+- A spot that is refused is crossed out with the reason beside it; a short treasury says the price and what is missing, and while the game is busy the preview says *Checking…* rather than look buildable. Dragging a road shows how many tiles it lays and the first it cannot, with why (unexplored, water, a road already, the castle's ground); dragging a wall shows each piece the gold reaches in order, the total, and the first piece that cannot go up
+- *Not yet unlocked*, folded under the build buttons, lists every building you cannot place yet with what it is for and what it needs: later on this level, a castle path not taken yet, another path's, not on this level, or not in this edition
+- The build buttons are short rows: each building's picture, name and price. Rest the pointer on one for what it is for and does, or turn on *Details* beside the search to show what each is for under its name; the game remembers the choice
+
+## Building Upgrades
+
+Some buildings can be upgraded up to **Lv.3**:
+
+- **Market** — Increases income
+- **Blacksmith** — Offers higher-tier equipment
+- **Library** — Unlocks more advanced research skills
+- **Barracks**, **Mage Tower**, **Ranger Lodge**, **Guard Post** (Level 3), **Builder's Guild** (Level 2) — Each level unlocks the guild's later research
+- **Inn** — Room for 3 / 4 / 5 lodgers by level, and they heal ×1 / ×1.2 / ×1.5 as fast (the castle and class buildings lodge 3 at the base rate)
+- **Arrow Tower** — Increases attack power
+- **Temple**, **Warehouse** — Stronger effect; **Thieves' Guild** — Lv.2 unlocks the Poisoned Blades research (300g): a thief's hit poisons for 5 s, 1% of max HP a second, without stacking; **Village House** — Cannot be upgraded; **Rampart** — up to Lv.2
+
+Each level adds 50% of the building's base HP. An upgrade keeps the building's share of health (at half HP before, at half HP after), so it is no repair. A raised building also looks it on the map: each level adds more of what the building is (a market gains stalls and bunting, a smithy a second chimney and armour on its stands, a library a globe and then a telescope), a raised wall gets a roofed walk, and the castle grows towers and, at its last level, a great hall.
+
+:::note[Construction cost]
+Each building of a type you already have adds 50% of the base price (the second costs 1.5×, the third 2×; decorations excepted), and Warehouses then take their discount.
+:::
+
+## Building Damage and Repair
+
+- Buildings take damage from enemies and are destroyed when HP reaches 0
+- Damaged buildings display a health bar; one under half its health smokes dark from the roof, and one under a quarter burns
+- **Builders** will automatically travel to damaged buildings to repair them
+- Buildings do not regenerate on their own
+- **Building work**: a building you place is a site until its work is done. It stands from the moment it is paid for and can be attacked, defended and repaired, but serves nobody, recruits nobody and does not shoot until it is finished. The crown's crew finishes one site at a time (20 health a second for each hand at it), the one marked *Build this first* before the oldest, and builders work on sites as on any damaged building, a priority site drawing them first; neither works with monsters near, and a builder turns for home when one comes. Cancelling a site returns 75% of its price; a site destroyed before it is finished (by monsters or an event) gives back half of what you paid. Roads, decorations and buildings a map places are finished at once, and prices and the one-trading-post rule count sites. The crew is seen at work: its hands in the crown's blue walk from the castle to that site, hammer at its front and walk home when it is done; the site is worked only once one of them has reached it, so a far site waits for the walk. The hands rest inside the castle while there is no work. A hand runs home from a monster and never fights; a monster beside it can kill it, and the castle takes on another a minute later, until the crew has its number again. The castle's panel has a row for the crew that says where each hand is. The castle keeps two hands and one more for each of its levels above the first, and all of them do one job at a time, in this order: the site marked first; a finished building under 30% of its health; the oldest site; the oldest upgrade under way; any damaged building, the worst first. An upgrade is work too: it is paid for when ordered, the building serves at its present level meanwhile, and the level rises once the crew has done half the building's base health in work. A hand repairs 10 health a second, and walks a road twice as fast. The kingdom overview sets the order the crew takes its works in: new buildings first (the usual), repairs first or upgrades first; a site marked to be built first and a building badly hurt come before any of them. On the map a site carries an amber bar that fills as it is built, and a building being upgraded a blue one that fills as the works go on (above its health bar when it is also damaged). Builders work on an upgrade as they do on a site: beside the crew, or without it when the crew is busy elsewhere. Construction and repairs require a living worker physically within working reach. Workers still walking, fleeing, inside the castle or unable to find a route do no work; an unreachable site waits. Ordinary builders repair the castle once in range, and the crown's crew also repairs completed buildings according to its work policy. The crew's hands are in the rolls' crew roll (key U) after the builders' guild's own: double-click one there to see where it is and what it is doing.
+
+:::caution[Resident Safety]
+When a building is destroyed, any adventurers resting inside are immediately released onto the map. Make sure you have enough Guards and Arrow Towers to protect key buildings.
+:::
+
+## Castle
+
+The Castle is the core of your settlement:
+
+| Property | Value |
+|----------|-------|
+| HP | 3000 |
+| Footprint radius | 10 tiles |
+| Vision range | 30 tiles at the start, then 5 |
+| Lodging capacity | 3 |
+
+**If the Castle is destroyed, the game is over.**
+
+## Castle Levels
+
+The castle has a level. It sets how many tax collectors the castle keeps and what it unlocks; it limits neither the heroes (each guild recruits up to its own capacity) nor building levels (any building can be upgraded to its type's top level):
+
+| Level | Tax collectors | Unlocks | To reach it |
+|---|---|---|---|
+| 1 Keep | 1 | — | Start |
+| 2 Castle | 2 | The trading post, the choice of the castle's path, the scouting spell | 1200 gold; 4 guilds and shops standing, 3 living heroes, 1500 gold of taxes brought home |
+| 3 Royal Palace | 3 | The path's next step | 3000 gold; 8 guilds and shops standing, a hero that has reached level 8, 1 stronghold razed |
+
+Select the castle to see the next level's requirements with what you have of each, and raise it with the button once they are met. A level is never lost when buildings fall afterwards.
+
+## Royal Spells
+
+The crown has two spells of its own, paid from the treasury, in a Royal spells panel of their own (it can be moved, floated or closed like any other). Arm one, then click the map: a target that does not fit is refused with the reason and costs nothing. Heroes keep their own minds; a spell never orders anybody. While scouting is armed the map lights up where it reaches, and Q and W arm the two spells from the keyboard. A kingdom that has taken a castle path has that path's own spells as well, each unlocked by one of the path's buildings (the castle paths table lists them); E, R and T arm the third to the fifth in the panel. A spell laid on the whole kingdom needs no target: its button, or its key, casts it at once.
+
+| Spell | Unlocked by | Target | Effect | Cost | Ready again after |
+|---|---|---|---|---|---|
+| Emergency healing | A finished temple | A spot in reach: every hurt hero within 3 tiles of it that the castle can see (not one resting indoors) | Each gets 60% of its health back at once | 250 gold | 3 minutes |
+| Scouting | A castle of level 2 | Unknown ground within 70 tiles of the castle or 30 of an arrow tower | The ground within 8 tiles is revealed | 150 gold | 2 minutes |
+
+Inns, potions and the temple stay the cheaper way to heal, and an Explore bounty the cheaper way to map ground nobody needs at once. The wait runs with the game's speed, stops while paused and is kept in a save. A cast shows on the map where it lands: a crown of light over the healed hero, a beacon and spreading rings of light over the scouted ground. Every spell is cast on a spot and works on the area round it, which the map shows under the pointer while the spell waits. A spell is cast within 60 tiles of the castle, or where its own rule says, and within 40 tiles of each finished Royal Magic Tower, a building any kingdom may raise from the start (240 gold): the map lights that reach, and the area under the pointer turns red outside it.
 
 ## Building Overview
 
@@ -65,93 +161,6 @@ Each recruitment building can house up to **3** adventurers. Build additional co
 | **Garden** | 60g | 300 | Decoration |
 | **Belfry** | 70g | 300 | Decoration |
 | **Road** | 0g | — | Painted onto the ground by dragging; movement cost 1, the same as grassland |
-
----
-
-## Building Upgrades
-
-Some buildings can be upgraded up to **Lv.3**:
-
-- **Market** — Increases income
-- **Blacksmith** — Offers higher-tier equipment
-- **Library** — Unlocks more advanced research skills
-- **Barracks**, **Mage Tower**, **Ranger Lodge**, **Guard Post** (Level 3), **Builder's Guild** (Level 2) — Each level unlocks the guild's later research
-- **Inn** — Room for 3 / 4 / 5 lodgers by level, and they heal ×1 / ×1.2 / ×1.5 as fast (the castle and class buildings lodge 3 at the base rate)
-- **Arrow Tower** — Increases attack power
-- **Temple**, **Warehouse** — Stronger effect; **Thieves' Guild** — Lv.2 unlocks the Poisoned Blades research (300g): a thief's hit poisons for 5 s, 1% of max HP a second, without stacking; **Village House** — Cannot be upgraded; **Rampart** — up to Lv.2
-
-Each level adds 50% of the building's base HP. An upgrade keeps the building's share of health (at half HP before, at half HP after), so it is no repair. A raised building also looks it on the map: each level adds more of what the building is (a market gains stalls and bunting, a smithy a second chimney and armour on its stands, a library a globe and then a telescope), a raised wall gets a roofed walk, and the castle grows towers and, at its last level, a great hall.
-
-:::note[Construction cost]
-Each building of a type you already have adds 50% of the base price (the second costs 1.5×, the third 2×; decorations excepted), and Warehouses then take their discount.
-:::
-
----
-
-## Building Placement Rules
-
-- Cannot be placed on **water** or on unexplored ground
-- Must leave at least 3 tiles between its edge and any other building
-- Cannot be placed within 14 tiles of the **Castle**
-- Cannot overlap with **treasure chests**, adventurers, enemies or Enemy Strongholds
-- A blueprint preview is shown when placing (blue = buildable, red = not buildable)
-- A spot that is refused is crossed out with the reason beside it; a short treasury says the price and what is missing, and while the game is busy the preview says *Checking…* rather than look buildable. Dragging a road shows how many tiles it lays and the first it cannot, with why (unexplored, water, a road already, the castle's ground); dragging a wall shows each piece the gold reaches in order, the total, and the first piece that cannot go up
-- *Not yet unlocked*, folded under the build buttons, lists every building you cannot place yet with what it is for and what it needs: later on this level, a castle path not taken yet, another path's, not on this level, or not in this edition
-- The build buttons are short rows: each building's picture, name and price. Rest the pointer on one for what it is for and does, or turn on *Details* beside the search to show what each is for under its name; the game remembers the choice
-
----
-
-## Building Damage and Repair
-
-- Buildings take damage from enemies and are destroyed when HP reaches 0
-- Damaged buildings display a health bar; one under half its health smokes dark from the roof, and one under a quarter burns
-- **Builders** will automatically travel to damaged buildings to repair them
-- Buildings do not regenerate on their own
-- **Building work**: a building you place is a site until its work is done. It stands from the moment it is paid for and can be attacked, defended and repaired, but serves nobody, recruits nobody and does not shoot until it is finished. The crown's crew finishes one site at a time (20 health a second for each hand at it), the one marked *Build this first* before the oldest, and builders work on sites as on any damaged building, a priority site drawing them first; neither works with monsters near, and a builder turns for home when one comes. Cancelling a site returns 75% of its price; a site destroyed before it is finished (by monsters or an event) gives back half of what you paid. Roads, decorations and buildings a map places are finished at once, and prices and the one-trading-post rule count sites. The crew is seen at work: its hands in the crown's blue walk from the castle to that site, hammer at its front and walk home when it is done; the site is worked only once one of them has reached it, so a far site waits for the walk. The hands rest inside the castle while there is no work. A hand runs home from a monster and never fights; a monster beside it can kill it, and the castle takes on another a minute later, until the crew has its number again. The castle's panel has a row for the crew that says where each hand is. The castle keeps two hands and one more for each of its levels above the first, and all of them do one job at a time, in this order: the site marked first; a finished building under 30% of its health; the oldest site; the oldest upgrade under way; any damaged building, the worst first. An upgrade is work too: it is paid for when ordered, the building serves at its present level meanwhile, and the level rises once the crew has done half the building's base health in work. A hand repairs 10 health a second, and walks a road twice as fast. The kingdom overview sets the order the crew takes its works in: new buildings first (the usual), repairs first or upgrades first; a site marked to be built first and a building badly hurt come before any of them. On the map a site carries an amber bar that fills as it is built, and a building being upgraded a blue one that fills as the works go on (above its health bar when it is also damaged). Builders work on an upgrade as they do on a site: beside the crew, or without it when the crew is busy elsewhere. Construction and repairs require a living worker physically within working reach. Workers still walking, fleeing, inside the castle or unable to find a route do no work; an unreachable site waits. Ordinary builders repair the castle once in range, and the crown's crew also repairs completed buildings according to its work policy. The crew's hands are in the rolls' crew roll (key U) after the builders' guild's own: double-click one there to see where it is and what it is doing.
-
-:::caution[Resident Safety]
-When a building is destroyed, any adventurers resting inside are immediately released onto the map. Make sure you have enough Guards and Arrow Towers to protect key buildings.
-:::
-
----
-
-## Castle
-
-The Castle is the core of your settlement:
-
-| Property | Value |
-|----------|-------|
-| HP | 3000 |
-| Footprint radius | 10 tiles |
-| Vision range | 30 tiles at the start, then 5 |
-| Lodging capacity | 3 |
-
-**If the Castle is destroyed, the game is over.**
-
----
-
-## Castle Levels
-
-The castle has a level. It sets how many tax collectors the castle keeps and what it unlocks; it limits neither the heroes (each guild recruits up to its own capacity) nor building levels (any building can be upgraded to its type's top level):
-
-| Level | Tax collectors | Unlocks | To reach it |
-|---|---|---|---|
-| 1 Keep | 1 | — | Start |
-| 2 Castle | 2 | The trading post, the choice of the castle's path, the scouting spell | 1200 gold; 4 guilds and shops standing, 3 living heroes, 1500 gold of taxes brought home |
-| 3 Royal Palace | 3 | The path's next step | 3000 gold; 8 guilds and shops standing, a hero that has reached level 8, 1 stronghold razed |
-
-Select the castle to see the next level's requirements with what you have of each, and raise it with the button once they are met. A level is never lost when buildings fall afterwards.
-
-## Royal Spells
-
-The crown has two spells of its own, paid from the treasury, in a Royal spells panel of their own (it can be moved, floated or closed like any other). Arm one, then click the map: a target that does not fit is refused with the reason and costs nothing. Heroes keep their own minds; a spell never orders anybody. While scouting is armed the map lights up where it reaches, and Q and W arm the two spells from the keyboard. A kingdom that has taken a castle path has that path's own spells as well, each unlocked by one of the path's buildings (the castle paths table lists them); E, R and T arm the third to the fifth in the panel. A spell laid on the whole kingdom needs no target: its button, or its key, casts it at once.
-
-| Spell | Unlocked by | Target | Effect | Cost | Ready again after |
-|---|---|---|---|---|---|
-| Emergency healing | A finished temple | A spot in reach: every hurt hero within 3 tiles of it that the castle can see (not one resting indoors) | Each gets 60% of its health back at once | 250 gold | 3 minutes |
-| Scouting | A castle of level 2 | Unknown ground within 70 tiles of the castle or 30 of an arrow tower | The ground within 8 tiles is revealed | 150 gold | 2 minutes |
-
-Inns, potions and the temple stay the cheaper way to heal, and an Explore bounty the cheaper way to map ground nobody needs at once. The wait runs with the game's speed, stops while paused and is kept in a save. A cast shows on the map where it lands: a crown of light over the healed hero, a beacon and spreading rings of light over the scouted ground. Every spell is cast on a spot and works on the area round it, which the map shows under the pointer while the spell waits. A spell is cast within 60 tiles of the castle, or where its own rule says, and within 40 tiles of each finished Royal Magic Tower, a building any kingdom may raise from the start (240 gold): the map lights that reach, and the area under the pointer turns red outside it.
 
 ## Castle Paths
 
@@ -215,3 +224,10 @@ Free roads: Packed earth, Gravel, Cobblestone, Flagstone, Red brick, Pale pavers
 <!-- town-beautification:end -->
 
 **Alchemist · Alchemy Guild** — 230 Gold, HP 750, Lv.2 → 320, Lv.3 → 480. Throws within 8 tiles: antidote first removes only poison from allies; poison covers a 2-tile radius, up to 8 enemies for 5s at 4 HP/s. Carries 6 vials, 30 gold each at a market or guild. Boss poison is capped; empty kits still throw darts.
+
+## Read next
+
+- [Why is the shop earning money but the treasury empty?](equipment.md)
+- [Where do I buy a particular upgrade?](../systems/research.md)
+- [Why can I see the goal but nobody can reach it?](../systems/maps.md)
+- [Wayward Crown Player Guide](../index.md)

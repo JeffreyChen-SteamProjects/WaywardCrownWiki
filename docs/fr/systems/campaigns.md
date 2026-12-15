@@ -1,16 +1,99 @@
 ---
 title: "Mode Campagne"
+description: "Quel est le prochain objectif ?"
 ---
 
-Le mode campagne propose des scénarios à plusieurs niveaux, chacun avec des conditions de victoire spécifiques et un contexte narratif.
+## Quel est le prochain objectif ?
 
----
+Vérifie les réserves, les haltes, les objectifs et les conditions de défaite. Sélectionne une unité.
 
-## Campagnes intégrées
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
-Le jeu inclut une **Campagne tutoriel** intégrée (6 niveaux) qui guide les nouveaux joueurs à travers les différentes mécaniques du jeu. Elle a son propre bouton, le premier du menu principal. Chaque niveau qui a des objectifs les affiche dans l'encadré « Objectifs », en haut à droite de la carte : la victoire et où vous en êtes, puis les autres objectifs, chacun coché dès qu'il est rempli. Ce qu'un chapitre du tutoriel vous demande s'ajoute à l'encadré jusqu'à ce que ce soit fait, le bouton sur lequel appuyer s'illumine et une flèche sur la carte vous montre où aller (au bord de la carte quand l'endroit est hors de l'écran). Chaque page des panneaux latéraux est expliquée là où elle sert pour la première fois : le chapitre vous demande de l'ouvrir et, tant que son panneau est replié, le cadre entoure son icône sur la barre.
+[Premiers pas](../gameplay/getting-started.md)  ·  [Système de combat](combat.md)  ·  [Tutoriel du créateur](../development/creator-tutorial.md)
 
----
+</nav>
+
+## Tutoriel
+
+| № | Niveaux | Conseil |
+| --- | --- | --- |
+| 1 | **Chapitre : Brûler les camps** | Des tentes gobelines pourrissent à vue des remparts, et les habitants disparaissent dès la nuit tombée. Élevez des guildes pour que les mercenaires affluent d'eux-mêmes, puis laissez le royaume incendier chaque structure ennemie de la carte. Conseil : posez un drapeau de prime sur un camp pour y rallier les héros inactifs. |
+| 2 | **Chapitre : L'or parmi les os** | Vos éclaireurs sont rentrés deux de moins et pâles comme le suif. De vieux coffres gisent dans les bois, chacun cerclé d'os sans héritiers. Ouvrez chaque coffre de la carte ; celui qui marche dessus empoche son or. Conseil : les rôdeurs s'enfoncent le plus loin dans le noir. Bâtissez une Cabane du rôdeur pour hâter les recherches. |
+| 3 | **Chapitre : Le registre et la route** | Le conseil royal se moque d'un courage qui ne sait pas tenir un registre. Votre ville est déjà debout : gardez ses héros en vie et son or en marche vers le donjon. Conseil : les Marchés produisent de l'or d'eux-mêmes, les héros paient l'impôt en achetant, et les percepteurs rapportent les caisses. Protégez les routes, et souvenez-vous que chaque pièce dépensée devra être regagnée. |
+| 4 | **Équipes royales** | Des chantiers sont en attente. L'équipe traite une tâche à la fois : ouvrez l'onglet Royaume (K) pour régler la priorité entre constructions, réparations et améliorations, ou marquez un chantier comme prioritaire. Accomplir les tâches obligatoires |
+| 5 | **Embellir la ville** | Pure décoration : aucun service, collision, revenu ou bonus de combat. Déplacement et rotation gratuits. Accomplir les tâches obligatoires |
+| 6 | **Choix des héros** | Les héros qui combattent côte à côte se souviennent les uns des autres. Consultez le panneau d'un héros pour voir ses compagnons et leur état ; les compagnons se couvrent mutuellement. Accomplir les tâches obligatoires |
+| 7 | **Primes et secours** | Appuyez, puis cliquez sur la carte à l'endroit où planter la bannière. Les héros décident eux-mêmes si la récompense vaut le déplacement. Accomplir les tâches obligatoires |
+| 8 | **Chapitre : Tenir la pierre** | Une armée ennemie marche sur le donjon, et ce n'est pas pour parlementer. Gardez le château debout jusqu'à la fin du compte à rebours. Conseil : bâtissez Postes de garde et Tours à flèches au pied du château pour couvrir ses murs ; les gardes tiennent leur poste au lieu de courir après les traînards. |
+| 9 | **Druides et nains** | Marquez des cases sur la carte et les ouvriers compétents se chargent du reste. L'or est versé au marquage et intégralement remboursé en cas d'annulation avant le début des travaux. Accomplir les tâches obligatoires |
+| 10 | **Cols et ponts** | Pavez un col. Postes et tours freinent les ennemis. Les balises étendent la portée et les bastions renforcent l’effet. Accomplir les tâches obligatoires |
+| 11 | **Commerce et décrets** | Les héros gardent de quoi acheter deux potions et déposent jusqu’au quart des primes. Les routes rentables financent les intérêts. Le fonds limite les indemnités. Accomplir les tâches obligatoires |
+| 12 | **Éclaireurs et marché noir** | Pose sur la carte ce que le royaume sait : où les héros se ravitaillent, l'or en chemin, les travaux de l'équipe dans l'ordre, les repaires qu'il a vus et la portée des sorts. Vert : tout va bien, ambre : à surveiller, rouge : des ennuis. Accomplir les tâches obligatoires |
+| 13 | **Crises et héritage** | Les décisions en attente en haut, puis les annales du royaume. Filtrez par sujet ci-dessus, ou appuyez sur N pour les événements du royaume et J pour le journal. Accomplir les tâches obligatoires |
+| 14 | **Voies et spécialités** | Votre château peut désormais choisir une voie. Sélectionnez-le pour comparer chaque voie avant un choix définitif. Accomplir les tâches obligatoires |
+| 15 | **Chapitre : Vers les profondeurs** | De vieilles marches de pierre s'enfoncent dans les montagnes au nord-est du château, et nul parmi ceux qui les ont descendues n'a jamais dit ce qui attendait en bas. Envoyez un groupe dans l'obscurité et remontez son butin au grand jour. Astuce : des héros mieux armés s'enfoncent plus loin, et les potions prolongent le souffle du groupe. |
+| 16 | **Chapitre : Tuer le dragon** | Un dragon s'est approprié les collines et niche sur les os calcinés de villages entiers. Abattez chaque Nid de dragons de la carte pour achever ce chapitre. Conseil : les dragons châtient l'imprévoyance. Remplissez chaque guilde, armez vos héros à la Forge et achetez les recherches passives à la Bibliothèque avant de les envoyer au feu. |
+
+## Campagne de la démo
+
+| № | Niveaux | Conseil |
+| --- | --- | --- |
+| 1 | **La première couronne** | Vos leviers : les guildes attirent des héros ; un Marché et une Forge les équipent ; une Auberge leur laisse ressouder leurs os ; les primes leur disent pour quoi vous payez le prix du sang. Les bâtisseurs réparent les dégâts des raids, et marquer un chantier prioritaire le place en tête de file. Les deux ruines se relèvent gratuitement au rythme de l'équipe. |
+| 2 | **Des ombres sur la route commerciale** | Vos leviers : on ne bâtit rien sur un sol inexploré, aussi la couronne a-t-elle posé des primes « Explorer » sur les deux sites. Des gardes, des Tours à flèches et des primes « Défendre » ou « Secourir » gardent les caravanes en vie ; une prime « Tuer » tranche le mal à la racine. |
+| 3 | **La nuit de Croc-Grinçant** | Vos leviers : vous débutez avec une ville debout et un Château de niveau 2. Servez-vous des primes pour enrichir et aguerrir vos héros avant son arrivée : une prime « Tuer » sur la forteresse lance une troupe la piller, et ce qu'ils empochent revient dans vos échoppes. Tours et gardes tiennent la route de l'est ; chaque assaut est annoncé. Sélectionnez le Château pour arrêter sa voie définitivement ; les sorts royaux attendent dans leur propre panneau. Raser la forteresse met fin aux raids, mais des héros en marche vers l'est ne seront pas là quand la route du nord saignera. |
+
+## Défis
+
+| № | Niveaux | Conseil |
+| --- | --- | --- |
+| 1 | **Or mince** | Les héros soupèsent un camp à l'aune de leur préparation : potions, équipement, compagnons et Auberge voisine affermissent leur courage, mais nul tas d'or ne rend un repaire moins mortel. Consultez le panneau de la prime pour voir ce que chaque héros attend. |
+| 2 | **Tenir la route** | Les pillards visent le Comptoir commercial, et sans lui aucune caravane ne roule. Des Tours à flèches et un Poste de garde à ses côtés, une prime « Défendre » dès qu'un raid s'annonce et des héros bien équipés sont votre réponse. Une caravane qui fuit perd un temps précieux ; une caravane escortée ne fait jamais demi-tour. |
+
+## Associations de combat
+
+| № | Niveaux | Conseil |
+| --- | --- | --- |
+| 1 | **Endurance des boucliers** | Boucliers et soins ont toujours besoin d'attaquants pour fendre les armures lourdes. |
+| 2 | **Tours à distance** | Les tours tiennent un terrain fixe ; chasseurs et sapeurs punissent des arrières exposés. |
+| 3 | **Contrôle par poison** | Le poison consomme des fioles payées et perd de son mordant face à la purification ou aux ennemis dispersés. |
+| 4 | **Assaut au contact** | Une poussée rapide en mêlée craint les nuages de poison et les tirs croisés. |
+| 5 | **Expédition animale** | Les compagnons dépendent de gardiens vivants ; une première ligne solide émousse leur assaut. |
+| 6 | **Percée de siège** | Le ravitaillement de siège est compté ; gardez la ligne d'approvisionnement et rasez le repaire avant l'arrivée des renforts. |
+
+## Défis de boss
+
+| № | Niveaux | Conseil |
+| --- | --- | --- |
+| 1 | **Camp de guerre du chef Croc-Grinçant** | Il jette ses gardes devant lui, prépare un grand coup fendeur annoncé à l'avance et se ressaisit pour un assaut désespéré sous un tiers de ses PV. Éclaircissez son escorte avec des tours ou brisez sa charge sur vos boucliers. |
+| 2 | **Creux du Scorpion des dunes** | À pleine santé, sa carapace encaisse sans broncher les coups légers. Sous deux tiers de PV, il empoisonne le sable et surgit de terre près des héros (trois fois au plus) ; sous un tiers, il charge après avertissement. Gardez vos soigneurs près du front et sortez du venin. |
+| 3 | **Pic du Tyran des cendres** | Son souffle embrase le sol devant lui. Sous deux tiers de PV, il ferme des passages par le feu et appelle des gardes depuis le sanctuaire sectaire voisin : rasez ce sanctuaire pour couper ses renforts. Sous un tiers, son armure cède. |
+
+## L'expédition de la frontière
+
+| № | Niveaux | Conseil |
+| --- | --- | --- |
+| 1 | **Camp frontalier** | Élevez quelques guildes avant d'accrocher de grosses sommes. Le fanal en ruine au sud-ouest est facultatif : réparez-le pour être averti tôt, ou pillez sa pierre pour de l'or. |
+| 2 | **Escorte sur la route commerciale** | Bâtissez le Comptoir commercial au bout de la route du sud et gardez du fer à ses côtés. Une prime « Défendre » sur le comptoir se rembourse d'elle-même. |
+| 3 | **Relais perdu** | Le rebâtir fournit des vivres sur le terrain ; ramener le survivant peut vous valoir un Rôdeur, pour peu que votre Cabane du rôdeur ait une place libre. |
+| 4 | **Tombe scellée** | Scellez-le si le cimetière vous saigne à blanc, étudiez-le si vous alignez des mages, ou forcez-le si vos héros ont les reins de tenir ses gardiens. |
+| 5 | **Frontière ennemie** | Les coursiers portent la cargaison : clouez une prime « Tuer » sur l'un d'eux à mi-chemin, puis rasez l'avant-poste avant qu'ils ne le rafistolent. |
+| 6 | **Col de la Couronne** | Tenez d'abord la route de l'est, puis jetez votre troupe la plus affûtée contre les murs de la forteresse. |
+
+## Conditions de victoire
+
+Chaque niveau de campagne peut avoir l'une des conditions de victoire suivantes :
+
+| Condition | Description |
+|-----------|-------------|
+| **Mode libre** | Aucune condition de victoire spécifique ; jouez librement |
+| **Détruire toutes les forteresses** | Éliminer toutes les forteresses ennemies sur la carte |
+| **Survivre un temps donné** | Maintenir le Château en vie pendant un temps donné |
+| **Accumuler de l'or** | Atteindre un montant cible d'or dans votre trésorerie |
+| **Détruire une forteresse spécifique** | Détruire toutes les forteresses ennemies d'un même type |
+| **Défendre le Château** | Empêcher la destruction du Château dans un temps imparti |
+| **Collecter tous les coffres** | Ouvrir tous les coffres au trésor sur la carte |
+| **Sécuriser la route commerciale** | Un nombre donné d'allers-retours de caravane sont payés et toutes les forteresses ennemies de la carte sont détruites |
+| **Vider un souterrain** | Un groupe revient d'un souterrain avec son butin un nombre donné de fois (au moins une) |
 
 ## Expéditions
 
@@ -66,98 +149,6 @@ Chaque campagne se choisit sur parchemin. Ses niveaux se placent dans l'onglet *
 Une campagne devient une expédition dans l'onglet **Itinéraire d’expédition** de l'éditeur de campagne : cochez *Jouer les niveaux de cette campagne comme itinéraire d'expédition*, donnez à chaque nœud un niveau de la campagne et l'or qu'il accorde au nœud suivant (de 0 à 2000), listez les chemins d'un nœud au suivant, puis choisissez le départ et l'arrivée. **Vérifier l’itinéraire** indique combien d'itinéraires cela donne et combien de nœuds compte chacun. Les vérifications du Workshop exigent que chaque nœud renvoie à un niveau de la même campagne ou d'une campagne fournie avec le jeu. Un test de jeu peut jouer l'itinéraire depuis son départ.
 
 Un itinéraire doit mener du départ à l'arrivée, sans boucle ; chaque nœud doit se trouver sur au moins un itinéraire, et tous les itinéraires doivent avoir la même longueur. Un itinéraire dont un niveau n'est pas installé, ou qui a besoin de quelque chose que cette édition du jeu n'a pas (les reliques, ou l'expansion des repaires gobelins), reste affiché sur l'écran d'expédition avec la raison, mais ne peut pas être lancé. Les déclencheurs d'un niveau peuvent tenir compte de la partie en cours (les conditions `expedition_won` et `expedition_lacks`, qui nomment chacune un nœud), et les objectifs *Terminer une ruine* et *Couper le ravitaillement ennemi* (un nombre de transporteurs ennemis tués avant de livrer, ou tous les camps qui les envoient rasés) donnent un but à un nœud.
-
----
-
-## Conditions de victoire
-
-Chaque niveau de campagne peut avoir l'une des conditions de victoire suivantes :
-
-| Condition | Description |
-|-----------|-------------|
-| **Mode libre** | Aucune condition de victoire spécifique ; jouez librement |
-| **Détruire toutes les forteresses** | Éliminer toutes les forteresses ennemies sur la carte |
-| **Survivre un temps donné** | Maintenir le Château en vie pendant un temps donné |
-| **Accumuler de l'or** | Atteindre un montant cible d'or dans votre trésorerie |
-| **Détruire une forteresse spécifique** | Détruire toutes les forteresses ennemies d'un même type |
-| **Défendre le Château** | Empêcher la destruction du Château dans un temps imparti |
-| **Collecter tous les coffres** | Ouvrir tous les coffres au trésor sur la carte |
-| **Sécuriser la route commerciale** | Un nombre donné d'allers-retours de caravane sont payés et toutes les forteresses ennemies de la carte sont détruites |
-| **Vider un souterrain** | Un groupe revient d'un souterrain avec son butin un nombre donné de fois (au moins une) |
-
----
-
-## Structure d'une campagne
-
-Une campagne est un projet à part entière : son nom, son auteur et sa description, sa liste de niveaux et une carte pour chaque niveau. Commencez-en une avec **Nouveau projet** dans **Créateur et Atelier Steam**, ou **Nouvelle campagne** dans l'onglet Campagnes du gestionnaire de cartes, et modifiez-la dans l'éditeur de campagne : le panneau à côté de la carte contient la campagne et les paramètres de chaque niveau, et l'enregistrement les écrit dans la campagne.
-
-### Paramètres de niveau
-
-L'éditeur de campagne nomme chaque paramètre comme ci-dessous.
-
-| Paramètre | Description |
-|-------|-------------|
-| **Titre** | Titre du niveau |
-| **Intro** | Texte d'introduction |
-| **Épilogue** | Texte de fin |
-| **Or de départ** | Or de départ (0 – 10 millions) |
-| **Condition de victoire** | Ce qui fait gagner le niveau |
-| **Valeur cible** | Le nombre de la victoire : le temps à survivre (en ticks, 300 par minute), l'or à atteindre, les allers-retours à voir payés… (0 – 1 milliard) |
-| **Type de cible** | Le type de forteresse pour *Détruire une forteresse spécifique* ; en dessous s'affiche s'il vient du jeu ou d'un plugin, et combien il en reste sur la carte |
-| **Bâtiments débloqués (vide = tous)** | Restreint les options de construction du joueur. Une liste vide autorise tous les bâtiments ; l'action de déclencheur `unlock_building` complète une liste non vide. |
-| **Reporter du niveau précédent** | Ce qui est conservé du niveau précédent : Or, Aventuriers, Recherche et la Voie du château (avec sa spécialité), chacun coché ou non. Ce qu'un niveau reporte est repris du niveau d'avant quand le joueur enchaîne, et noté à ce moment-là ; chaque nouvel essai du niveau repart de cette note. Un niveau lancé depuis la carte de la campagne ne reprend rien, et ce qu'un niveau ne coche pas (la recherche et la voie du château non plus) ne survit pas à sa carte. |
-| **Déclencheurs** | Événements scriptés, créés dans l'éditeur de déclencheurs (**Modifier les déclencheurs…**). Chaque déclencheur a un **ID**, un **Après (ID du déclencheur)** facultatif qui le fait attendre un autre déclencheur, **Déclencher une seule fois**, une **Condition** et une **Action**, chacune avec ses propres champs. Les conditions, telles que l'éditeur les liste : `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Les actions : `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` et `bounties_completed` comptent à partir du début du niveau. Un déclencheur qui se déclenche plus d'une fois agit à chaque instant où sa condition tient : la validation refuse donc celui qui fait apparaître des ennemis, paie, pose une prime ou lance un événement ; une rencontre de boss démarre une fois et jamais seulement après sa propre défaite. On peut donner à une vague `spawn_enemies` une **Cible de marche** (le château ou la route) : elle marche alors sur le château ou sur le comptoir le plus proche au lieu d'errer là où elle apparaît. `reveal` (une case et un rayon de 1 à 40) montre un lieu au joueur : le terrain dans ce rayon est exploré. `ticks_after_step` compte à partir du moment où le déclencheur nommé dans **Après** s'est déclenché. Un `show_message` peut donner une clé de langue au lieu de son texte : le message nomme ainsi un panneau ou un bâtiment avec les mots du jeu, dans la langue du joueur. `hero_fallen` est vrai dès que ce nombre de héros est tombé ; `page_opened` dès que le joueur a ouvert cette page d'un panneau latéral (par exemple `tab_vault`, la Salle du butin) ; `dungeon_found`, `dungeon_sent` et `item_given` dès que l'entrée d'un souterrain a été vue, qu'un groupe est descendu et qu'un héros porte une trouvaille. `grant_item` met un objet dans la Salle du butin. |
-| **Niveau de château au départ** | Le niveau du château au début du niveau (1–3) ; un donjon s'il est omis |
-| **Limite de temps (ticks ; 300 = 1 min)** | Le temps dont dispose le niveau ; s'il est écoulé sans victoire, le niveau est perdu. *Aucune* : pas de limite |
-| **Conseil de briefing** | Ce que conseille le briefing |
-| **Objectif facultatif** | Jusqu'à deux découvertes facultatives sur le niveau, chacune avec sa case : un convoi de ravitaillement assiégé, une cache gardée ou le trésor d'un repaire |
-| **Objectifs supplémentaires** | Jusqu'à 8 conditions de victoire supplémentaires, chacune avec sa **Valeur** et sa **Cible**, **Requis** ou non ; toute victoire sauf *Mode libre*. Le niveau est gagné quand sa victoire principale (sauf *Mode libre*) et toutes les requises sont remplies ; les facultatives sont comptées sur la ligne d'objectif et listées dans les résultats |
-| **Conditions de défaite** | Jusqu'à 4 autres façons de perdre : héros tombés, bâtiments perdus ou caravanes perdues atteignant le nombre fixé (**Défaite à**) depuis le début du niveau |
-| **Désactiver les liens entre héros** | Sur ce niveau, les héros ne nouent aucun nouveau lien et n'invitent aucun compagnon (leurs liens antérieurs restent) |
-
-Une campagne peut aussi se jouer comme une suite de défis indépendants, où une victoire ne mène pas au niveau suivant ; elle peut nommer des événements aléatoires que ses niveaux ne tirent jamais, et les types d'ennemis qui errent et envahissent dans ses niveaux (tous, sauf si elle en nomme).
-
-:::tip[Prise en charge de la localisation]
-Chaque texte d'une campagne peut être donné à la place sous forme de clé de langue, et s'affiche alors dans la langue du joueur.
-:::
-
----
-
-## La campagne de la démo
-
-La campagne scénarisée de la démo s'ouvre depuis le menu principal.
-
-| Mission | Objectif | Défaite si | Départ |
-|---|---|---|---|
-| 1. La première couronne | Trouver le camp gobelin à l'est du donjon et le faire détruire | Le donjon tombe | 1600 or et une courte liste de bâtiments, plus les ruines d'une forge et d'un marché |
-| 2. Des ombres sur la route commerciale | Faire aboutir trois allers-retours de caravane et détruire le camp des pillards | Le château tombe | 2400 or, un château de niveau 2, une petite ville et deux routes pavées |
-| 3. La nuit de Croc-Grinçant | Vaincre le Chef Croc-Grinçant | Le château tombe | 3000 or, un château de niveau 2 et une ville de six bâtiments |
-
-La mission 1 commence près des ruines d'une forge et d'un marché : l'équipe de la couronne les relève sans frais, la forge d'abord, et tout ce que vous placez, votre première guilde aussi, attend son tour derrière elles sauf si vous le marquez prioritaire. Dans la mission 1, des messages mènent de la première guilde au premier héros, au marché et au percepteur. Au bout d'environ 48 secondes, la couronne pose à ses frais une prime « Explorer » près du camp ; une fois qu'un héros l'a accomplie, on vous demande de poser une prime « Tuer » sur le camp. Dans la mission 2, la couronne fait explorer les deux sites de comptoir, des pillards tendent une embuscade sur la route du sud une fois (annoncée 20 secondes à l'avance), et le premier bâtiment perdu apporte 400 or d'aide. Dans la mission 3, un raid arrive par la route de l'est au bout d'environ 3 minutes 20 secondes, un autre par la route du nord au bout d'environ 8 minutes 20 secondes, et le Chef Croc-Grinçant au bout d'environ 14 minutes 20 secondes, chacun annoncé 20 secondes à l'avance ; raser sa forteresse est une expédition qui vaut son butin, mais seule sa défaite donne la victoire. Les missions 1 et 2 proposent une Guilde des bâtisseurs pour les réparations ; dans la mission 3, le château, déjà au niveau 2, peut prendre sa voie tout de suite, et une forteresse rasée n'envoie plus ses propres raids. Les missions 2 et 3 gardent la recherche de la mission précédente quand vous enchaînez ; chaque nouvel essai repart comme le premier, et une mission choisie sur la carte commence sans elle.
-
-Les défis sont indépendants les uns des autres. *Or mince* s'ouvre après la mission 2 : 600 or, un château de niveau 2, une petite ville avec un comptoir sur la route du sud, et 15 minutes pour raser un camp gobelin et un camp de bandits qui attaque la route ; des bandits tentent la route deux fois avant que les raids du camp ne commencent. *Tenir la route* s'ouvre après la mission 3 : le comptoir est déjà ouvert, des pillards arrivent par la route du sud toutes les 100 secondes, un peu plus forts à chaque fois, et 9 allers-retours de caravane doivent aboutir en 14 minutes 20 secondes. Le mode bac à sable (dans la démo comme dans le jeu complet) n'a pas d'objectif ; sa fenêtre de départ permet de demander que le Chef Croc-Grinçant vienne une fois, 20 minutes après le début. Dans *Tenir la route*, chaque raid marche sur le comptoir : un comptoir que personne ne défend est rasé et sa caravane disparaît avec lui ; ne rien faire, c'est perdre le défi.
-
-Les **défis de boss** se choisissent depuis le menu principal, sur leur propre carte en parchemin. Chacun des trois boss nommés — le chef Croc-Grinçant, le scorpion des dunes et le tyran des cendres — se combat seul. Les bâtiments et les recherches sont déjà payés sur 14000 or, et les héros sont ceux que tes guildes engagent : le boss arrive au bout de dix minutes, le compte à rebours sur la ligne d'objectif, et un message te prévient une minute avant. Vaincre le boss fait gagner. Tenir l'avant-poste et raser le sanctuaire sectaire qui envoie les gardes du tyran sont des objectifs facultatifs : les manquer ne fait jamais perdre. En Difficile, chaque boss utilise ses attaques renforcées aux mêmes seuils de santé.
-
-## Une mission de royaume, pas à pas
-
-1. Dans Creator / Workshop, choisissez **Nouveau projet**, puis **Mission de royaume**, et un nouveau dossier. Vous obtenez un niveau jouable : une ville, un camp gobelin à l'est, les primes « Explorer », « Tuer » et « Défendre » de la couronne, deux vagues annoncées et le chef comme boss nommé.
-2. Ouvrez-le dans l'éditeur de campagne. Le formulaire du niveau contient l'histoire (intro), le conseil du briefing, l'or de départ et la victoire ; en dessous, le niveau de château au départ, la limite de temps et jusqu'à deux découvertes facultatives avec leurs cases.
-3. Peignez la carte : déplacez la ville, le repaire et les routes. Un emplacement doit être accessible depuis le château, sinon ce qui s'y trouve est omis au début du niveau. Un bâtiment placé sur la carte peut commencer en ruine, une partie de son travail déjà faite ; l'équipe de la couronne le termine sans frais.
-4. Ouvrez les déclencheurs pour changer les messages, les primes de la couronne (`post_bounty`), les vagues (`spawn_enemies`) et le moment du boss (`spawn_boss`). La condition `enemy_building_seen` attend qu'un repaire soit en vue.
-5. Le modèle nomme déjà les monstres qui errent sur la carte et les événements aléatoires jamais tirés ; gardez-les ou changez-les.
-6. Validez : les contrôles désignent un niveau de château, une limite de temps, une découverte facultative, un monstre ou un événement erronés, et le paramètre où il se trouve. Jouez ensuite le niveau depuis l'espace de travail ; la difficulté choisie y règle les raids, les vagues et l'or de départ.
-7. Publiez-le d'abord en privé, puis rendez-le public quand il se joue comme vous l'entendez.
-
-<!-- gameplay-preparation:start -->
-
-Les héros comparent les boutiques accessibles, les prix et la capacité réelle des logements. Après une retraite, ils récupèrent avant de reprendre un travail dangereux ; les détails d’expédition montrent la préparation et les repos accessibles. Les niveaux personnalisés peuvent proposer jusqu’à trois plans de victoire complets, tout en conservant les conditions communes. Un niveau à condition de victoire unique est encore gagné si son but est atteint au tout dernier instant de sa limite de temps ; les plans alternatifs conservent la priorité de la défaite.
-
-Dans les règles de l'éditeur, *Achever un plan complet au choix* donne à un niveau jusqu'à trois plans de victoire, chacun avec un **ID du plan**, un titre et jusqu'à quatre objectifs propres (par exemple un plan de deux allers-retours de caravane payés, un autre qui rase la tente gobeline) ; le niveau est gagné par le premier plan accompli. Les objectifs que partagent tous les plans, comme *Protéger un bâtiment désigné*, doivent toujours tenir. Chaque bâtiment placé sur la carte a son propre ID d'objectif, qu'un objectif de protection nomme comme cible.
-
-Les détails des expéditions indiquent les boutiques de potions et les repos accessibles, ainsi que les soins et boucliers alliés appris. Les boutiques comptent les visites, la durée moyenne du trajet et les attaques. Le bilan nomme un plan de victoire principal et les exploits simultanés, avec un seul règlement de base.
-
-<!-- gameplay-preparation:end -->
 
 ## Phare ancien
 
@@ -284,3 +275,56 @@ La démo et le jeu complet ont les quatre ; chacune n'est active que là où une
 - **Expéditions** : manches, itinéraires, une liste transmise d'une carte à l'autre, nouvelles tentatives et l'*Expédition frontalière* à six cartes et quatre itinéraires. Un itinéraire auquel il manque un niveau, ou quelque chose que cette édition du jeu n'a pas, dit lequel, et n'est pas proposé à moitié fait.
 
 Pas dans cette version : l'expansion d'autres races ennemies (seule la tente gobeline s'étend), d'autres modèles de ruines et bâtiments de ruine que la balise, des expéditions plus longues, d'autres modèles d'expédition et des itinéraires aléatoires.
+
+## Structure d'une campagne
+
+Une campagne est un projet à part entière : son nom, son auteur et sa description, sa liste de niveaux et une carte pour chaque niveau. Commencez-en une avec **Nouveau projet** dans **Créateur et Atelier Steam**, ou **Nouvelle campagne** dans l'onglet Campagnes du gestionnaire de cartes, et modifiez-la dans l'éditeur de campagne : le panneau à côté de la carte contient la campagne et les paramètres de chaque niveau, et l'enregistrement les écrit dans la campagne.
+
+### Paramètres de niveau
+
+L'éditeur de campagne nomme chaque paramètre comme ci-dessous.
+
+| Paramètre | Description |
+|-------|-------------|
+| **Titre** | Titre du niveau |
+| **Intro** | Texte d'introduction |
+| **Épilogue** | Texte de fin |
+| **Or de départ** | Or de départ (0 – 10 millions) |
+| **Condition de victoire** | Ce qui fait gagner le niveau |
+| **Valeur cible** | Le nombre de la victoire : le temps à survivre (en ticks, 300 par minute), l'or à atteindre, les allers-retours à voir payés… (0 – 1 milliard) |
+| **Type de cible** | Le type de forteresse pour *Détruire une forteresse spécifique* ; en dessous s'affiche s'il vient du jeu ou d'un plugin, et combien il en reste sur la carte |
+| **Bâtiments débloqués (vide = tous)** | Restreint les options de construction du joueur. Une liste vide autorise tous les bâtiments ; l'action de déclencheur `unlock_building` complète une liste non vide. |
+| **Reporter du niveau précédent** | Ce qui est conservé du niveau précédent : Or, Aventuriers, Recherche et la Voie du château (avec sa spécialité), chacun coché ou non. Ce qu'un niveau reporte est repris du niveau d'avant quand le joueur enchaîne, et noté à ce moment-là ; chaque nouvel essai du niveau repart de cette note. Un niveau lancé depuis la carte de la campagne ne reprend rien, et ce qu'un niveau ne coche pas (la recherche et la voie du château non plus) ne survit pas à sa carte. |
+| **Déclencheurs** | Événements scriptés, créés dans l'éditeur de déclencheurs (**Modifier les déclencheurs…**). Chaque déclencheur a un **ID**, un **Après (ID du déclencheur)** facultatif qui le fait attendre un autre déclencheur, **Déclencher une seule fois**, une **Condition** et une **Action**, chacune avec ses propres champs. Les conditions, telles que l'éditeur les liste : `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Les actions : `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` et `bounties_completed` comptent à partir du début du niveau. Un déclencheur qui se déclenche plus d'une fois agit à chaque instant où sa condition tient : la validation refuse donc celui qui fait apparaître des ennemis, paie, pose une prime ou lance un événement ; une rencontre de boss démarre une fois et jamais seulement après sa propre défaite. On peut donner à une vague `spawn_enemies` une **Cible de marche** (le château ou la route) : elle marche alors sur le château ou sur le comptoir le plus proche au lieu d'errer là où elle apparaît. `reveal` (une case et un rayon de 1 à 40) montre un lieu au joueur : le terrain dans ce rayon est exploré. `ticks_after_step` compte à partir du moment où le déclencheur nommé dans **Après** s'est déclenché. Un `show_message` peut donner une clé de langue au lieu de son texte : le message nomme ainsi un panneau ou un bâtiment avec les mots du jeu, dans la langue du joueur. `hero_fallen` est vrai dès que ce nombre de héros est tombé ; `page_opened` dès que le joueur a ouvert cette page d'un panneau latéral (par exemple `tab_vault`, la Salle du butin) ; `dungeon_found`, `dungeon_sent` et `item_given` dès que l'entrée d'un souterrain a été vue, qu'un groupe est descendu et qu'un héros porte une trouvaille. `grant_item` met un objet dans la Salle du butin. |
+| **Niveau de château au départ** | Le niveau du château au début du niveau (1–3) ; un donjon s'il est omis |
+| **Limite de temps (ticks ; 300 = 1 min)** | Le temps dont dispose le niveau ; s'il est écoulé sans victoire, le niveau est perdu. *Aucune* : pas de limite |
+| **Conseil de briefing** | Ce que conseille le briefing |
+| **Objectif facultatif** | Jusqu'à deux découvertes facultatives sur le niveau, chacune avec sa case : un convoi de ravitaillement assiégé, une cache gardée ou le trésor d'un repaire |
+| **Objectifs supplémentaires** | Jusqu'à 8 conditions de victoire supplémentaires, chacune avec sa **Valeur** et sa **Cible**, **Requis** ou non ; toute victoire sauf *Mode libre*. Le niveau est gagné quand sa victoire principale (sauf *Mode libre*) et toutes les requises sont remplies ; les facultatives sont comptées sur la ligne d'objectif et listées dans les résultats |
+| **Conditions de défaite** | Jusqu'à 4 autres façons de perdre : héros tombés, bâtiments perdus ou caravanes perdues atteignant le nombre fixé (**Défaite à**) depuis le début du niveau |
+| **Désactiver les liens entre héros** | Sur ce niveau, les héros ne nouent aucun nouveau lien et n'invitent aucun compagnon (leurs liens antérieurs restent) |
+
+Une campagne peut aussi se jouer comme une suite de défis indépendants, où une victoire ne mène pas au niveau suivant ; elle peut nommer des événements aléatoires que ses niveaux ne tirent jamais, et les types d'ennemis qui errent et envahissent dans ses niveaux (tous, sauf si elle en nomme).
+
+:::tip[Prise en charge de la localisation]
+Chaque texte d'une campagne peut être donné à la place sous forme de clé de langue, et s'affiche alors dans la langue du joueur.
+:::
+
+## Objectifs
+
+<!-- gameplay-preparation:start -->
+
+Les héros comparent les boutiques accessibles, les prix et la capacité réelle des logements. Après une retraite, ils récupèrent avant de reprendre un travail dangereux ; les détails d’expédition montrent la préparation et les repos accessibles. Les niveaux personnalisés peuvent proposer jusqu’à trois plans de victoire complets, tout en conservant les conditions communes. Un niveau à condition de victoire unique est encore gagné si son but est atteint au tout dernier instant de sa limite de temps ; les plans alternatifs conservent la priorité de la défaite.
+
+Dans les règles de l'éditeur, *Achever un plan complet au choix* donne à un niveau jusqu'à trois plans de victoire, chacun avec un **ID du plan**, un titre et jusqu'à quatre objectifs propres (par exemple un plan de deux allers-retours de caravane payés, un autre qui rase la tente gobeline) ; le niveau est gagné par le premier plan accompli. Les objectifs que partagent tous les plans, comme *Protéger un bâtiment désigné*, doivent toujours tenir. Chaque bâtiment placé sur la carte a son propre ID d'objectif, qu'un objectif de protection nomme comme cible.
+
+Les détails des expéditions indiquent les boutiques de potions et les repos accessibles, ainsi que les soins et boucliers alliés appris. Les boutiques comptent les visites, la durée moyenne du trajet et les attaques. Le bilan nomme un plan de victoire principal et les exploits simultanés, avec un seul règlement de base.
+
+<!-- gameplay-preparation:end -->
+
+## À lire ensuite
+
+- [Que construire en premier ?](../gameplay/getting-started.md)
+- [La retraite est-elle possible ?](combat.md)
+- [Comment tester ma première mission ?](../development/creator-tutorial.md)
+- [Wayward Crown](../index.md)

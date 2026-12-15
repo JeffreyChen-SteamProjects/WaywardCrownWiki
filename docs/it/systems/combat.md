@@ -1,50 +1,27 @@
 ---
 title: "Sistema di combattimento"
+description: "C’è una via di fuga?"
 ---
 
-Il combattimento è completamente automatico. Avventurieri e nemici si scontrano ogni volta che si trovano nel raggio d'attacco reciproco.
+## C’è una via di fuga?
 
----
+1. Temperamento, velocità e vie di fuga influenzano la furia. Gli eroi furiosi non fuggono. Proteggi i novizi per decreto.
 
-## Flusso del combattimento
+2. Gli eroi che combattono fianco a fianco si ricordano l'uno dell'altro. Controlla il pannello di un eroe per vederne i compagni e lo stato; i compagni si guardano le spalle.
 
-1. **Rilevamento** — Un avventuriero avvista un nemico nel suo campo visivo (si guarda intorno alcune volte al secondo)
-2. **Avvicinamento** — Se il nemico è visibile ma fuori dal raggio d'attacco, l'avventuriero lo insegue
-3. **Attacco** — Una volta nel raggio d'attacco, entrambe le parti iniziano a combattere
-4. **Risoluzione** — I colpi arrivano una volta al secondo
+3. Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia.
 
----
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Avventurieri](../gameplay/adventurers.md)  ·  [Nemici](../gameplay/enemies.md)  ·  [Sistema di taglie](../gameplay/bounties.md)
+
+</nav>
 
 ## Calcolo dei danni
-
-### Avventuriero che attacca il nemico
-
-| Tipo | Danno |
-|------|-------------------|
-| Mischia | Il doppio del suo attacco (ATK × 2) |
-| A distanza | Il suo attacco (ATK), portato dal proiettile |
-
-### Nemico che attacca l'avventuriero
-
-Danno = (l'ATK del nemico + da 0 a 2 a caso) × 2
 
 ### Difesa
 
 Danno subito = il danno meno la DEF del bersaglio, ma sempre almeno 1
-
-### Evasione
-
-| Fonte | Tasso di evasione |
-|-------|-------------------|
-| Schivata base degli avventurieri | 10% + 1% × AGI (≤ 70%) |
-| Evasione base dei nemici | 5% |
-| Abilità "Evasione" del Ranger | +15% |
-| Ladro: Evasione | +10% |
-| Ladro: Danza delle ombre | +18% |
-| Ranger: Rompivento | +25% |
-| Avventuriero in fuga | almeno 60% (il proprio tasso se più alto) |
-
----
 
 ## Sistema di proiettili
 
@@ -63,8 +40,6 @@ Ogni unità che combatte a distanza scaglia un proiettile tutto suo, così un co
 
 I proiettili volano verso il bersaglio dopo essere stati lanciati e infliggono danni all'impatto. Ognuno è disegnato secondo la direzione in cui vola: quello che risale la mappa si vede da dietro, quello che la attraversa si vede di lato.
 
----
-
 ## Torre di frecce
 
 La Torre di frecce è un edificio difensivo automatizzato:
@@ -76,8 +51,6 @@ La Torre di frecce è un edificio difensivo automatizzato:
 | Scalatura del potenziamento | Aumenta con il livello |
 
 Le Torri di frecce attaccano automaticamente il nemico più vicino nel raggio d'azione.
-
----
 
 ## Ricompense in esperienza
 
@@ -94,23 +67,7 @@ Le Torri di frecce attaccano automaticamente il nemico più vicino nel raggio d'
 Ogni volta che un avventuriero colpisce un nemico — sia in mischia che con un proiettile — riceve 1/5 degli XP per uccisione di quel nemico. Questo garantisce che gli avventurieri guadagnino esperienza anche senza sferrare il colpo finale.
 :::
 
----
-
 ## IA di combattimento
-
-### Condizioni di fuga dell'avventuriero
-
-- Sotto il 30% della sua salute
-- La probabilità di fuga è influenzata dal tratto di personalità Sicurezza
-- Un ladro diretto a derubare una roccaforte, o che la sta derubando, confronta ogni mostro che vede (e quelli attorno alla roccaforte) con la propria forza; se giudica di non poter vincere, lascia l'oro e fugge
-- Un eroe che sta combattendo non prova a rubare: finché lo scontro non finisce non comincia nessun furto e non prende oro. Il furto già iniziato resta in sospeso e, finito il combattimento, l'eroe valuta di nuovo se ha il coraggio di continuare
-
-### Uso delle pozioni
-
-| Condizione | Comportamento |
-|-----------|---------------|
-| HP < 30% | Usa la pozione urgentemente |
-| HP < 50% | Usa la pozione |
 
 ### Priorità dei bersagli nemici
 
@@ -125,3 +82,10 @@ Il veleno conserva durata residua, prossimo danno e attribuzione della morte nei
 Le missioni consentono fino a otto fasi ordinate con obiettivi obbligatori e facoltativi. Fasi completate e risultati facoltativi si salvano; fallire un extra non impedisce la vittoria di base. Nemici e fortezze designati devono morire davvero: rimuovere un bersaglio vivo non completa nulla. La protezione segue l’unità o edificio alleato originale fino alla fine, senza sostituti. Gli autori possono usare fama, ondate finite e liste di bersagli; riferimenti mancanti sono rifiutati prima di giocare.
 
 **Alchimista · Gilda degli alchimisti** — 230 Oro, HP 750, Lv.2 → 320, Lv.3 → 480. Gittata 8 caselle. Prima rimuove solo il veleno dagli alleati. Veleno in raggio 2, fino a 8 nemici per 5s a 4 PV/s. Massimo 6 fiale, 30 monete ciascuna al mercato o in gilda. Veleno sui boss limitato; senza scorte usa aghi.
+
+## Continua a leggere
+
+- [Perché un eroe lascia il gruppo?](../gameplay/adventurers.md)
+- [Quale nemico è più pericoloso?](../gameplay/enemies.md)
+- [Perché nessuno accetta la taglia?](../gameplay/bounties.md)
+- [Wayward Crown](../index.md)

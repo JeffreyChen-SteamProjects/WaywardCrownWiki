@@ -1,10 +1,45 @@
 ---
 title: "Roccaforti nemiche"
+description: "Come fermo le incursioni?"
 ---
 
-Le roccaforti nemiche sono basi nemiche sparse per la mappa. Mantengono guardie proprie e la maggior parte di esse fa incursioni contro la tua città (vedi *Incursioni dei covi* più sotto).
+## Come fermo le incursioni?
 
----
+1. Il tuo regno ha individuato una tana. Clicca Livelli (M) per attivare le sovrapposizioni della mappa: minacce note, rifornimenti, oro in transito, lavori della squadra e portata degli incantesimi.
+
+2. Premi, poi clicca sulla mappa dove piantare la bandiera. Gli eroi decidono da sé se la ricompensa vale il viaggio. Completa tutti i compiti obbligatori
+
+3. Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Sistema di taglie](../gameplay/bounties.md)  ·  [Nemici](../gameplay/enemies.md)  ·  [Mappe e terreno](maps.md)
+
+</nav>
+
+## Attaccare le roccaforti
+
+### Sequenza d'attacco
+
+1. Gli avventurieri raggiungono le vicinanze della roccaforte
+2. Prima affrontano le **guardie nemiche** (fino a 3); le guardie vanno anche contro chiunque saccheggi il tesoro o colpisca le mura, anche da lontano
+3. Mentre si trovano vicino alla roccaforte, possono **rubare oro**, ma non nel mezzo di un combattimento: il furto aspetta che lo scontro finisca
+4. Una volta esaurito l'oro, possono **attaccare le mura**
+5. Quando i PV delle mura raggiungono zero, la roccaforte viene distrutta
+
+### Consigli strategici
+
+:::tip[Come distruggere le roccaforti efficacemente]
+1. Posiziona una **taglia** (con una ricompensa alta) vicino alla roccaforte
+2. Assicurati di avere abbastanza avventurieri a distanza (Maghi / Ranger)
+3. I Maghi (raggio d'attacco 12) e i Ranger (raggio d'attacco 11) possono colpire da distanza di sicurezza
+4. Porta delle Guardie per proteggere le tue unità a distanza
+5. Tieni pronti dei Costruttori per riparare gli edifici danneggiati
+:::
+
+:::caution[Nota]
+Attaccare le mura della roccaforte **non concede esperienza**. Solo uccidere le guardie nemiche fornisce esperienza. Radere al suolo una roccaforte dà +25 di fama e paga l'eventuale taglia; non rilascia bottino.
+:::
 
 ## Tipi di roccaforti
 
@@ -44,89 +79,6 @@ Le roccaforti nemiche sono basi nemiche sparse per la mappa. Mantengono guardie 
 La Fortezza goblin e il Castello dei non-morti possono apparire al massimo una volta sull'intera mappa.
 :::
 
----
-
-## Statistiche delle roccaforti
-
-| Statistica | Valore |
-|------------|--------|
-| PV | 2.500 |
-| Guardie massime | 3 |
-| Rinforzo guardie | Una ogni 30 secondi fino al massimo |
-| Furto d'oro | 5g × (1 + luck ÷ 10) |
-| Danno d'attacco | 8 + ATK/4 |
-| Cooldown del furto | 9 secondi |
-
----
-
-## Regole di generazione delle roccaforti
-
-| Regola | Valore |
-|--------|--------|
-| Distanza minima dal Castello | 60 caselle |
-| Distanza minima tra roccaforti | 30 caselle |
-| Quantità predefinita | 3 (regolabile nelle impostazioni di difficoltà) |
-
-## Il ritorno dei mostri
-
-Quando sulla mappa non resta in piedi nessuna roccaforte, i mostri tornano a ricostruirne una:
-
-| Fase | Cosa succede |
-|------|-------------|
-| Attesa | Circa 3 minuti dopo la caduta dell'ultima roccaforte |
-| Gruppo | Cinque mostri di uno dei tipi di roccaforte della mappa entrano dal bordo della mappa più vicino |
-| Luogo | Uno dei vecchi siti delle roccaforti, lontano dal castello e dai tuoi edifici |
-| Cantiere | Quando tre ci arrivano: la roccaforte con circa un terzo delle sue mura; non genera nulla e non manda incursioni |
-| Completata | Dopo 2 minuti si erge intera come una roccaforte normale |
-| Fermata | Uccidi il gruppo per strada o rada al suolo il cantiere; il tentativo successivo arriva 5 minuti dopo |
-
-Una mappa non riottiene mai più roccaforti di quante ne avesse all'inizio, e una che è partita senza non ne riceve mai.
-
----
-
-## Attaccare le roccaforti
-
-### Sequenza d'attacco
-
-1. Gli avventurieri raggiungono le vicinanze della roccaforte
-2. Prima affrontano le **guardie nemiche** (fino a 3); le guardie vanno anche contro chiunque saccheggi il tesoro o colpisca le mura, anche da lontano
-3. Mentre si trovano vicino alla roccaforte, possono **rubare oro**, ma non nel mezzo di un combattimento: il furto aspetta che lo scontro finisca
-4. Una volta esaurito l'oro, possono **attaccare le mura**
-5. Quando i PV delle mura raggiungono zero, la roccaforte viene distrutta
-
-### Consigli strategici
-
-:::tip[Come distruggere le roccaforti efficacemente]
-1. Posiziona una **taglia** (con una ricompensa alta) vicino alla roccaforte
-2. Assicurati di avere abbastanza avventurieri a distanza (Maghi / Ranger)
-3. I Maghi (raggio d'attacco 12) e i Ranger (raggio d'attacco 11) possono colpire da distanza di sicurezza
-4. Porta delle Guardie per proteggere le tue unità a distanza
-5. Tieni pronti dei Costruttori per riparare gli edifici danneggiati
-:::
-
-:::caution[Nota]
-Attaccare le mura della roccaforte **non concede esperienza**. Solo uccidere le guardie nemiche fornisce esperienza. Radere al suolo una roccaforte dà +25 di fama e paga l'eventuale taglia; non rilascia bottino.
-:::
-
----
-
-## Gruppi di fazione
-
-Le roccaforti sono raggruppate per fazione. Nella modalità sandbox puoi selezionare fazioni specifiche:
-
-| Fazione | Roccaforti incluse |
-|---------|-------------------|
-| **Slime** | Pozza di slime, Incubatrice pestilenziale, Palude degli sputatori |
-| **Goblin** | Accampamento goblin, Fortezza goblin, Torre di guardia goblin, Accampamento di guerra orchesco, Capanna dello sciamano |
-| **Non-morti** | Cimitero, Castello dei non-morti, Santuario oscuro, Cripta del necromante, Tumulo spettrale, Cerchio dei malefici |
-| **Drago** | Nido di draghi |
-| **Bestie** | Nido di ragni, Tana dei lupi, Tana dei ratti, Caverna del troll, Nido delle arpie, Grotta dei pipistrelli |
-| **Banditi** | Accampamento dei banditi, Covo dei sabotatori |
-| **Deserto** | Tomba delle sabbie, Tana degli scorpioni, Santuario sepolto |
-| **Legione** | Caserma corazzata, Campo d’assedio |
-
----
-
 ## Incursioni dei covi
 
 Ogni roccaforte fa incursioni secondo il suo tipo:
@@ -161,3 +113,59 @@ Ogni roccaforte fa incursioni secondo il suo tipo:
 - Radere al suolo un covo pone fine alle sue incursioni e dà alla corona metà di ciò che resta del suo tesoro; ciò che gli eroi hanno saccheggiato prima è loro.
 - Selezionare un covo mostra chi ci vive e cosa gli tiene testa, quando parte la prossima incursione e quanto si recupererebbe radendolo al suolo.
 - Gli altri covi attaccano la città con il profilo predefinito (la prima dopo 10:00, poi ogni 6:40, da 3 a 6 predoni); un Nido di ragni, una Tana dei lupi e una Tana dei ratti non ne mandano.
+
+## Il ritorno dei mostri
+
+Quando sulla mappa non resta in piedi nessuna roccaforte, i mostri tornano a ricostruirne una:
+
+| Fase | Cosa succede |
+|------|-------------|
+| Attesa | Circa 3 minuti dopo la caduta dell'ultima roccaforte |
+| Gruppo | Cinque mostri di uno dei tipi di roccaforte della mappa entrano dal bordo della mappa più vicino |
+| Luogo | Uno dei vecchi siti delle roccaforti, lontano dal castello e dai tuoi edifici |
+| Cantiere | Quando tre ci arrivano: la roccaforte con circa un terzo delle sue mura; non genera nulla e non manda incursioni |
+| Completata | Dopo 2 minuti si erge intera come una roccaforte normale |
+| Fermata | Uccidi il gruppo per strada o rada al suolo il cantiere; il tentativo successivo arriva 5 minuti dopo |
+
+Una mappa non riottiene mai più roccaforti di quante ne avesse all'inizio, e una che è partita senza non ne riceve mai.
+
+## Statistiche delle roccaforti
+
+| Statistica | Valore |
+|------------|--------|
+| PV | 2.500 |
+| Guardie massime | 3 |
+| Rinforzo guardie | Una ogni 30 secondi fino al massimo |
+| Furto d'oro | 5g × (1 + luck ÷ 10) |
+| Danno d'attacco | 8 + ATK/4 |
+| Cooldown del furto | 9 secondi |
+
+## Regole di generazione delle roccaforti
+
+| Regola | Valore |
+|--------|--------|
+| Distanza minima dal Castello | 60 caselle |
+| Distanza minima tra roccaforti | 30 caselle |
+| Quantità predefinita | 3 (regolabile nelle impostazioni di difficoltà) |
+
+## Gruppi di fazione
+
+Le roccaforti sono raggruppate per fazione. Nella modalità sandbox puoi selezionare fazioni specifiche:
+
+| Fazione | Roccaforti incluse |
+|---------|-------------------|
+| **Slime** | Pozza di slime, Incubatrice pestilenziale, Palude degli sputatori |
+| **Goblin** | Accampamento goblin, Fortezza goblin, Torre di guardia goblin, Accampamento di guerra orchesco, Capanna dello sciamano |
+| **Non-morti** | Cimitero, Castello dei non-morti, Santuario oscuro, Cripta del necromante, Tumulo spettrale, Cerchio dei malefici |
+| **Drago** | Nido di draghi |
+| **Bestie** | Nido di ragni, Tana dei lupi, Tana dei ratti, Caverna del troll, Nido delle arpie, Grotta dei pipistrelli |
+| **Banditi** | Accampamento dei banditi, Covo dei sabotatori |
+| **Deserto** | Tomba delle sabbie, Tana degli scorpioni, Santuario sepolto |
+| **Legione** | Caserma corazzata, Campo d’assedio |
+
+## Continua a leggere
+
+- [Perché nessuno accetta la taglia?](../gameplay/bounties.md)
+- [Quale nemico è più pericoloso?](../gameplay/enemies.md)
+- [Perché la meta è irraggiungibile?](maps.md)
+- [Wayward Crown](../index.md)

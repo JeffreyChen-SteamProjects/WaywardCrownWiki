@@ -1,10 +1,21 @@
 ---
 title: "Karten- und Kampagnen-Editor"
+description: "Wie baue ich eine spielbare Karte?"
 ---
 
-Wayward Crown enthält integrierte Karten- und Kampagnen-Editoren, mit denen du eigene Level und Szenarien erstellen kannst.
+## Wie baue ich eine spielbare Karte?
 
----
+1. Wähle ein Vorhaben, dann klicke ein Feld an oder ziehe über die Karte.
+
+2. Wähle eine Dekoration zum Platzieren oder ziehe und lasse los, um Straßen zu gestalten. Nutze Auswählen → Verschieben zum Umsetzen. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration, Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, ohne neue Straßen zu löschen. Der Karteneditor teilt diese Werkzeuge; dort gesetzte Dekorationen haben keinen Erstattungswert.
+
+3. Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad drehen zum Zoomen.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Karten und Gelände](../systems/maps.md)  ·  [Ersteller-Tutorial](creator-tutorial.md)  ·  [Plugin-Entwicklung](plugins.md)
+
+</nav>
 
 ## Karteneditor
 
@@ -40,8 +51,6 @@ Eine gespeicherte Karte enthält:
 - Gebäude, feindliche Festungen, Schatztruhen sowie die platzierten Helden und Monster
 - Position der Burg
 - Kartenangaben, Startgold und Siegbedingung
-
----
 
 ## Kampagnen-Editor
 
@@ -81,8 +90,6 @@ Die Editoren führen sie mit ihrem Namen in deiner Sprache auf.
 
 Eine Kampagne hält ihren Namen, Autor und ihre Beschreibung, die Einstellungen jedes Levels und je eine Karte für jedes Level zusammen in einem eigenen Ordner; die Kartenverwaltung exportiert und importiert sie als Ganzes.
 
----
-
 ## Eigene Inhalte teilen
 
 - Karten und Kampagnen werden über Export und Import der Kartenverwaltung geteilt
@@ -108,3 +115,10 @@ Kostenlose Wegdarstellungen mit normaler Geschwindigkeit. Ziehen und loslassen; 
 <!-- town-beautification:end -->
 
 Der Heldenpinsel wählt Krone, Freundlich, Neutral oder Feindlich getrennt von der Klasse; gespeicherte Karten und Rückgängig/Wiederholen behalten diese Zugehörigkeit.
+
+## Weiterlesen
+
+- [Warum ist das Ziel unerreichbar?](../systems/maps.md)
+- [Wie teste ich meine erste Mission?](creator-tutorial.md)
+- [Warum sehe ich keine Änderungen?](plugins.md)
+- [Wayward Crown](../index.md)

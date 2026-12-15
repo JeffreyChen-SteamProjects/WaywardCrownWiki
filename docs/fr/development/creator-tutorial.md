@@ -1,8 +1,19 @@
 ---
 title: "Tutoriel du créateur"
+description: "Comment tester ma première mission ?"
 ---
 
-Chaque modèle commence dans **Créateur et Atelier Steam** (menu principal, gestionnaire de cartes ou gestionnaire de plugins) et suit le même chemin de **Nouveau projet** jusqu'à un élément privé du Workshop. Seule la dernière étape demande Steam.
+## Comment tester ma première mission ?
+
+**Exemple Frostfang (pack de contenu + carte)** → **Valider le contenu** → **Test de jeu**
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Éditeurs de cartes et de campagnes](editors.md)  ·  [Développement de plugins](plugins.md)  ·  [Internationalisation](i18n.md)
+
+</nav>
+
+Vérifiez les fichiers et la destination. Rien n'est envoyé à Steam tant que vous ne cliquez pas sur « Envoyer la publication ».
 
 ## Les étapes communes
 
@@ -12,6 +23,14 @@ Chaque modèle commence dans **Créateur et Atelier Steam** (menu principal, ges
 4. **Test de jeu** : une partie séparée avec seulement ce projet et ce qu'il requiert. Son rapport liste ce qui s'est chargé et, pendant qu'elle tourne, le temps de tick, la mémoire et l'atlas de sprites, notés de correct à trop lourd.
 5. **Exporter…** : un ZIP ou un dossier avec le même ID de projet, à garder ou à partager.
 6. **Publier sur le Workshop** : avec Steam lancé, choisissez **Privé** pour un premier test, puis **Vérifier et relire** et **Soumettre la publication**. La publication ne teste pas le chargement : trouvez l'élément dans **Parcourir l'atelier**, utilisez **Abonnez-vous** et suivez-le dans **Abonnements** jusqu'à ce qu'il soit disponible.
+
+## Exemple Frostfang (un pack de contenu terminé et sa carte)
+
+Le modèle est un exemple terminé à démonter : un pack de contenu avec une classe de héros (le Gardien du givre), un monstre (le Yéti de givre), la halle qui recrute la classe, la tanière d'où vient le monstre, deux compétences, une recherche et un boss nommé, chacun avec son image et son son, et une carte qui exige le pack et se gagne en battant le boss. La même fenêtre propose aussi un exemple terminé pour d'autres catégories du Workshop, chacun sous le nom **Exemple : <catégorie>** (dont une carte, une campagne, une histoire, une série de défis et des packs de recherches, d'événements et d'une langue) : il est copié comme projet à vous, pour y jouer, le démonter et le modifier.
+
+1. Ouvrez la carte dans l'éditeur de terrain et appuyez sur **Objets…** pour voir comment chaque définition s'appuie sur un élément du jeu ; changez un nombre ou un nom, enregistrez, puis placez le résultat sur la carte.
+2. Appuyez sur **Tester** pour jouer la carte avec le pack et rien d'autre de vos contenus.
+3. Publiez d'abord le pack, puis la carte : la fenêtre de publication propose l'élément Workshop du pack comme élément requis.
 
 ## Carte
 
@@ -29,6 +48,10 @@ Le modèle compte deux niveaux, chacun avec sa propre carte au même château et
 2. **Test de jeu** peut commencer à n'importe quel niveau.
 3. Dépendances : quand un niveau utilise les unités d'un plugin, ajoutez le projet de ce plugin dans **Dépendances** avec une plage de versions comme `>=1.0.0, <2.0.0`.
 
+## Mission de royaume (un niveau : briefing, primes, vagues, boss)
+
+Le modèle est un niveau de royaume avec un briefing, une ville, un repaire, les drapeaux Explorer, Tuer et Défendre de la couronne, deux vagues annoncées, un boss nommé et une trouvaille facultative. Démontez-le niveau par niveau dans le panneau de campagne, puis suivez les étapes communes.
+
 ## Plugin
 
 Le modèle contient une classe de héros, un ennemi, un bâtiment qui recrute la classe, une place forte qui envoie l'ennemi, une compétence, une recherche, un événement, un boss nommé, un habillage de case et un fichier de langue anglais, le tout dans l'espace de noms propre au projet.
@@ -45,22 +68,6 @@ Le modèle est un dossier avec un plugin et une campagne de deux niveaux qui le 
 1. Les **Dépendances** de la campagne nomment le projet et la version du plugin, donc une partie test emporte le plugin.
 2. Publiez d'abord le plugin, puis la campagne : la fenêtre de publication propose l'élément du Workshop du plugin comme élément requis.
 3. Augmentez la **Version du projet** du plugin à chaque changement ; gardez la plage de la campagne assez large pour l'accepter.
-
-## Mission de royaume (un niveau : briefing, primes, vagues, boss)
-
-Le modèle est un niveau de royaume avec un briefing, une ville, un repaire, les drapeaux Explorer, Tuer et Défendre de la couronne, deux vagues annoncées, un boss nommé et une trouvaille facultative. Démontez-le niveau par niveau dans le panneau de campagne, puis suivez les étapes communes.
-
-## Exemple Frostfang (un pack de contenu terminé et sa carte)
-
-Le modèle est un exemple terminé à démonter : un pack de contenu avec une classe de héros (le Gardien du givre), un monstre (le Yéti de givre), la halle qui recrute la classe, la tanière d'où vient le monstre, deux compétences, une recherche et un boss nommé, chacun avec son image et son son, et une carte qui exige le pack et se gagne en battant le boss. La même fenêtre propose aussi un exemple terminé pour d'autres catégories du Workshop, chacun sous le nom **Exemple : <catégorie>** (dont une carte, une campagne, une histoire, une série de défis et des packs de recherches, d'événements et d'une langue) : il est copié comme projet à vous, pour y jouer, le démonter et le modifier.
-
-1. Ouvrez la carte dans l'éditeur de terrain et appuyez sur **Objets…** pour voir comment chaque définition s'appuie sur un élément du jeu ; changez un nombre ou un nom, enregistrez, puis placez le résultat sur la carte.
-2. Appuyez sur **Tester** pour jouer la carte avec le pack et rien d'autre de vos contenus.
-3. Publiez d'abord le pack, puis la carte : la fenêtre de publication propose l'élément Workshop du pack comme élément requis.
-
-## Ce qu'un modèle ne contient jamais
-
-Un modèle ne contient aucun vrai ID d'élément du Workshop, aucun compte Steam et aucun chemin absolu : les ID de projet sont créés à neuf sur votre ordinateur et chaque fichier est nommé relativement au projet.
 
 ## Données facultatives de ruines
 
@@ -81,3 +88,14 @@ La couche de renseignements sur le ravitaillement montre uniquement les points e
 Le jeu libre propose une expansion limitée des tentes gobelines, désactivée par défaut. Les parties mixtes ou gobelines réservent une des places de repaire choisies à une tente et relient au plus quatre tentes existantes, sans augmenter le total. Les autres races ne reçoivent aucune source ajoutée. Les campagnes utilisent les réglages de leur auteur.
 
 Échafaudage, dépôt et ruine ont des silhouettes distinctes et une étoffe animée, fixe en mouvement réduit. Le messager martèle seulement pendant le travail réel. Découverte de convoi et observation de chantier, achèvement ou ruine ont leurs icônes et sons ; changements cachés et chargement ne répètent pas les avis. Les formulaires compacts et les renseignements défilent, aussi au clavier dans le panneau.
+
+## Ce qu'un modèle ne contient jamais
+
+Un modèle ne contient aucun vrai ID d'élément du Workshop, aucun compte Steam et aucun chemin absolu : les ID de projet sont créés à neuf sur votre ordinateur et chaque fichier est nommé relativement au projet.
+
+## À lire ensuite
+
+- [Comment créer une carte jouable ?](editors.md)
+- [Pourquoi les changements restent-ils invisibles ?](plugins.md)
+- [Comment changer de langue ?](i18n.md)
+- [Wayward Crown](../index.md)

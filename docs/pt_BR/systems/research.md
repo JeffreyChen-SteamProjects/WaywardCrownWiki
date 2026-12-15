@@ -1,6 +1,23 @@
 ---
 title: "Pesquisa e Habilidades"
+description: "Onde comprar uma pesquisa?"
 ---
+
+## Onde comprar uma pesquisa?
+
+1. Castelos podem ser melhorados. Cada nível exige uma cidade maior, heróis vivos e impostos trazidos para casa; selecione o castelo para ver o que ainda falta. Níveis mais altos adicionam coletores de impostos, e o Nível 2 desbloqueia o Entreposto comercial, o Caminho do Castelo e o reconhecimento real.
+
+2. Seu castelo já pode escolher um caminho. Selecione-o para comparar cada caminho antes de fazer uma escolha permanente.
+
+3. O caminho do seu reino já pode escolher uma especialidade. Selecione o castelo: cada uma traz um ganho, um preço e nenhuma volta.
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Construções](../gameplay/buildings.md)  ·  [Aventureiros](../gameplay/adventurers.md)  ·  [Equipamentos e Lojas](../gameplay/equipment.md)
+
+</nav>
+
+## Pesquisa de Habilidades Passivas
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 A pesquisa é comprada no edifício a que pertence: a de uma classe em sua guilda, a da fé no templo, a do comércio no mercado, o saber na biblioteca e a de um caminho do castelo nos edifícios próprios desse caminho. Conta o nível do melhor edifício desse tipo em pé. Paga-se uma vez e ela dura a partida inteira, mesmo que o edifício caia.
@@ -98,8 +115,6 @@ A pesquisa é comprada no edifício a que pertence: a de uma classe em sua guild
 | Guilda de alquimia | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Dicas de Pesquisa
 
 :::tip[Ordem de Prioridade]
@@ -112,3 +127,10 @@ A pesquisa é comprada no edifício a que pertence: a de uma classe em sua guild
 :::note[Habilidades de Todas as Classes]
 Habilidades marcadas como "Todas as Classes" se aplicam a **todos** os aventureiros e geralmente oferecem o melhor custo-benefício.
 :::
+
+## Leia também
+
+- [Por que a obra parou?](../gameplay/buildings.md)
+- [Por que o herói saiu do grupo?](../gameplay/adventurers.md)
+- [Quando a receita chega ao tesouro?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

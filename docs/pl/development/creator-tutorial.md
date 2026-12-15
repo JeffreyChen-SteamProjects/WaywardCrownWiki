@@ -1,8 +1,19 @@
 ---
 title: "Samouczek twórcy"
+description: "Jak sprawdzić pierwszą misję?"
 ---
 
-Każdy szablon zaczyna się w **Twórca i warsztat Steam** (menu główne, menedżer map lub menedżer wtyczek) i przechodzi tę samą drogę od **Nowy projekt** do prywatnego elementu Warsztatu. Tylko ostatni krok wymaga Steam.
+## Jak sprawdzić pierwszą misję?
+
+**Przykład Frostfang (pakiet zawartości + mapa)** → **Zweryfikuj zawartość** → **Test gry**
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Edytor map i kampanii](editors.md)  ·  [Tworzenie pluginów](plugins.md)  ·  [Internacjonalizacja](i18n.md)
+
+</nav>
+
+Przejrzyj pliki i miejsce docelowe. Nic nie zostanie wysłane do Steam, dopóki nie klikniesz Wyślij publikację.
 
 ## Wspólne kroki
 
@@ -12,6 +23,14 @@ Każdy szablon zaczyna się w **Twórca i warsztat Steam** (menu główne, mened
 4. **Test gry**: osobna gra tylko z tym projektem i tym, czego wymaga. Jej raport wymienia, co się wczytało, a w trakcie czas ticka, pamięć i atlas sprite'ów z oceną od „w porządku” do „za ciężko”.
 5. **Eksportuj…**: ZIP lub folder z tym samym ID projektu, do zachowania lub udostępnienia.
 6. **Opublikuj w Warsztacie**: przy działającym Steam wybierz na pierwszy test **Prywatny**, potem **Sprawdź i przejrzyj** i **Prześlij publikację**. Publikacja nie sprawdza wczytywania: znajdź element w **Przeglądaj warsztaty**, użyj **Subskrybuj** i obserwuj go w **Subskrypcje**, aż będzie dostępny.
+
+## Przykład Frostfang (gotowy pakiet zawartości i jego mapa)
+
+Szablon to gotowy przykład do rozebrania na części: pakiet zawartości z klasą bohatera (Strażnik Mrozu), potworem (Szronowy Yeti), halą, która rekrutuje tę klasę, legowiskiem, z którego wychodzi potwór, dwiema umiejętnościami, badaniem i nazwanym bossem, każde z własnym obrazem i dźwiękiem, oraz mapa, która wymaga pakietu i którą wygrywa się, pokonując bossa. To samo okno oferuje też gotowy przykład dla innych kategorii Warsztatu, każdy jako **Przykład: <kategoria>** (wśród nich mapa, kampania, opowieść, zestaw wyzwań oraz pakiety badań, wydarzeń i języka): jest kopiowany jako twój projekt, do zagrania, rozebrania i zmiany.
+
+1. Otwórz mapę w edytorze terenu i naciśnij **Obiekty…**, aby zobaczyć, na czym z gry opiera się każda definicja; zmień liczbę lub nazwę, zapisz i postaw wynik na mapie.
+2. Naciśnij **Test**, aby zagrać na mapie z pakietem i niczym więcej z twoich rzeczy.
+3. Najpierw opublikuj pakiet, potem mapę: okno publikacji zaproponuje element Warsztatu pakietu jako wymagany.
 
 ## Mapa
 
@@ -29,6 +48,10 @@ Szablon to dwa poziomy, każdy z własną mapą z tym samym zamkiem i skrzynią;
 2. **Test gry** może zacząć się od dowolnego poziomu.
 3. Zależności: gdy poziom używa jednostek wtyczki, dodaj projekt tej wtyczki w **Zależności** z zakresem wersji, np. `>=1.0.0, <2.0.0`.
 
+## Misja królestwa (jeden poziom: odprawa, zlecenia, fale, boss)
+
+Szablon to jeden poziom królestwa z odprawą, miastem, legowiskiem, flagami korony Zwiad, Zabij i Broń, dwiema zapowiedzianymi falami, nazwanym bossem i opcjonalnym znaleziskiem. Rozbierz go poziom po poziomie w panelu kampanii, potem przejdź wspólne kroki.
+
 ## Wtyczka
 
 Szablon zawiera klasę bohatera, wroga, budynek rekrutujący tę klasę, twierdzę wysyłającą tego wroga, umiejętność, badanie, wydarzenie, nazwanego bossa, wygląd pola i angielski plik językowy, wszystko we własnej przestrzeni nazw projektu.
@@ -45,22 +68,6 @@ Szablon to folder z wtyczką i dwupoziomową kampanią, która jej wymaga; drugi
 1. **Zależności** kampanii podają projekt i wersję wtyczki, więc test zabiera wtyczkę ze sobą.
 2. Najpierw opublikuj wtyczkę, potem kampanię: okno publikacji zaproponuje element Warsztatu wtyczki jako wymagany.
 3. Podnoś **Wersja projektu** wtyczki przy każdej zmianie; zakres kampanii trzymaj na tyle szeroki, by ją przyjmował.
-
-## Misja królestwa (jeden poziom: odprawa, zlecenia, fale, boss)
-
-Szablon to jeden poziom królestwa z odprawą, miastem, legowiskiem, flagami korony Zwiad, Zabij i Broń, dwiema zapowiedzianymi falami, nazwanym bossem i opcjonalnym znaleziskiem. Rozbierz go poziom po poziomie w panelu kampanii, potem przejdź wspólne kroki.
-
-## Przykład Frostfang (gotowy pakiet zawartości i jego mapa)
-
-Szablon to gotowy przykład do rozebrania na części: pakiet zawartości z klasą bohatera (Strażnik Mrozu), potworem (Szronowy Yeti), halą, która rekrutuje tę klasę, legowiskiem, z którego wychodzi potwór, dwiema umiejętnościami, badaniem i nazwanym bossem, każde z własnym obrazem i dźwiękiem, oraz mapa, która wymaga pakietu i którą wygrywa się, pokonując bossa. To samo okno oferuje też gotowy przykład dla innych kategorii Warsztatu, każdy jako **Przykład: <kategoria>** (wśród nich mapa, kampania, opowieść, zestaw wyzwań oraz pakiety badań, wydarzeń i języka): jest kopiowany jako twój projekt, do zagrania, rozebrania i zmiany.
-
-1. Otwórz mapę w edytorze terenu i naciśnij **Obiekty…**, aby zobaczyć, na czym z gry opiera się każda definicja; zmień liczbę lub nazwę, zapisz i postaw wynik na mapie.
-2. Naciśnij **Test**, aby zagrać na mapie z pakietem i niczym więcej z twoich rzeczy.
-3. Najpierw opublikuj pakiet, potem mapę: okno publikacji zaproponuje element Warsztatu pakietu jako wymagany.
-
-## Czego szablony nigdy nie zawierają
-
-Szablon nie zawiera prawdziwego ID elementu Warsztatu, konta Steam ani ścieżki bezwzględnej: ID projektów powstają od nowa na twoim komputerze, a każdy plik jest nazwany względem projektu.
 
 ## Opcjonalne dane ruin
 
@@ -81,3 +88,14 @@ Warstwa wywiadu zaopatrzenia pokazuje tylko obserwowane punkty i miejsca. Produk
 Swobodna gra oferuje ograniczoną ekspansję namiotów goblinów, domyślnie wyłączoną. Gra mieszana lub z goblinami rezerwuje jeden z wybranych slotów kryjówek na namiot i wiąże do czterech istniejących namiotów, bez zwiększania liczby kryjówek. Inne rasy nie otrzymują dodatkowych źródeł. Kampanie używają ustawień autora.
 
 Rusztowanie, magazyn i ruina mają odrębne sylwetki i ruchomą tkaninę, nieruchomą przy ograniczeniu ruchu. Kurier używa młotka tylko podczas rzeczywistej pracy. Dostrzeganie konwoju, budowy, ukończenia i ruiny ma własne ikony i dźwięki. Ukryte zmiany i wczytanie nie powtarzają powiadomień. Małe formularze i wywiad można przewijać, panel również klawiaturą.
+
+## Czego szablony nigdy nie zawierają
+
+Szablon nie zawiera prawdziwego ID elementu Warsztatu, konta Steam ani ścieżki bezwzględnej: ID projektów powstają od nowa na twoim komputerze, a każdy plik jest nazwany względem projektu.
+
+## Czytaj dalej
+
+- [Jak stworzyć grywalną mapę?](editors.md)
+- [Dlaczego nie widać zmian?](plugins.md)
+- [Jak zmienić język?](i18n.md)
+- [Wayward Crown](../index.md)

@@ -1,8 +1,19 @@
 ---
 title: "Tutorial del creatore"
+description: "Come provo la prima missione?"
 ---
 
-Ogni modello parte da **Creatore e workshop su Steam** (menu principale, gestione mappe o gestione plugin) e segue lo stesso percorso da **Nuovo progetto** a un elemento privato del Workshop. Solo l'ultimo passo richiede Steam.
+## Come provo la prima missione?
+
+**Esempio Frostfang (pacchetto di contenuti + mappa)** → **Convalida contenuto** → **Prova di gioco**
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Editor di mappe e campagne](editors.md)  ·  [Sviluppo plugin](plugins.md)  ·  [Internazionalizzazione](i18n.md)
+
+</nav>
+
+Controlla i file e la destinazione. Nulla viene inviato a Steam finché non clicchi Invia pubblicazione.
 
 ## I passi comuni
 
@@ -12,6 +23,14 @@ Ogni modello parte da **Creatore e workshop su Steam** (menu principale, gestion
 4. **Prova di gioco**: una partita separata con solo questo progetto e ciò che richiede. Il suo rapporto elenca cosa si è caricato e, mentre è in corso, il tempo di tick, la memoria e l'atlante degli sprite, valutati da ok a troppo pesante.
 5. **Esporta…**: uno ZIP o una cartella con lo stesso ID di progetto, da conservare o condividere.
 6. **Pubblica nel Workshop**: con Steam avviato, scegli **Privato** per una prima prova, poi **Controlla e rivedi** e **Invia la pubblicazione**. La pubblicazione non verifica il caricamento: trova l'elemento in **Sfoglia Workshop**, usa **Iscriviti** e seguilo in **Abbonamenti** finché è disponibile.
+
+## Esempio Frostfang (un pacchetto di contenuti finito e la sua mappa)
+
+Il modello è un esempio finito da smontare: un pacchetto di contenuti con una classe di eroe (il Guardiano del gelo), un mostro (lo Yeti di brina), la sala che recluta la classe, la tana da cui viene il mostro, due abilità, una ricerca e un boss con nome, ciascuno con immagine e suono propri, e una mappa che richiede il pacchetto e si vince sconfiggendo il boss. La stessa finestra offre anche un esempio finito per altre categorie del Workshop, ciascuno come **Esempio: <categoria>** (tra cui una mappa, una campagna, una storia, una serie di sfide e pacchetti di ricerche, di eventi e di una lingua): viene copiato come tuo progetto, da giocare, smontare e modificare.
+
+1. Apri la mappa nell'editor del terreno e premi **Oggetti…** per vedere come ogni definizione si basa su una del gioco; cambia un numero o un nome, salva e piazza il risultato sulla mappa.
+2. Premi **Prova** per giocare la mappa con il pacchetto e nient'altro di tuo.
+3. Pubblica prima il pacchetto, poi la mappa: la finestra di pubblicazione propone l'elemento Workshop del pacchetto come elemento richiesto.
 
 ## Mappa
 
@@ -29,6 +48,10 @@ Il modello ha due livelli, ciascuno con una propria mappa con lo stesso castello
 2. **Prova di gioco** può partire da qualsiasi livello.
 3. Dipendenze: quando un livello usa le unità di un plugin, aggiungi il progetto di quel plugin in **Dipendenze** con un intervallo di versioni come `>=1.0.0, <2.0.0`.
 
+## Missione di regno (livello singolo: briefing, taglie, ondate, boss)
+
+Il modello è un livello del regno con un briefing, una città, una tana, le bandiere Esplora, Uccidi e Difendi della corona, due ondate annunciate, un boss con nome e un ritrovamento facoltativo. Smontalo livello per livello nel pannello della campagna, poi segui i passi comuni.
+
 ## Plugin
 
 Il modello contiene una classe di eroe, un nemico, un edificio che recluta la classe, una roccaforte che manda il nemico, un'abilità, una ricerca, un evento, un boss con nome, un aspetto di casella e un file di lingua inglese, tutto nello spazio dei nomi del progetto.
@@ -45,22 +68,6 @@ Il modello è una cartella con un plugin e una campagna di due livelli che lo ri
 1. Le **Dipendenze** della campagna nominano progetto e versione del plugin, quindi una prova porta con sé il plugin.
 2. Pubblica prima il plugin, poi la campagna: la finestra di pubblicazione suggerisce l'elemento del Workshop del plugin come elemento richiesto.
 3. Alza la **Versione del progetto** del plugin a ogni modifica; tieni l'intervallo della campagna abbastanza ampio da accettarla.
-
-## Missione di regno (livello singolo: briefing, taglie, ondate, boss)
-
-Il modello è un livello del regno con un briefing, una città, una tana, le bandiere Esplora, Uccidi e Difendi della corona, due ondate annunciate, un boss con nome e un ritrovamento facoltativo. Smontalo livello per livello nel pannello della campagna, poi segui i passi comuni.
-
-## Esempio Frostfang (un pacchetto di contenuti finito e la sua mappa)
-
-Il modello è un esempio finito da smontare: un pacchetto di contenuti con una classe di eroe (il Guardiano del gelo), un mostro (lo Yeti di brina), la sala che recluta la classe, la tana da cui viene il mostro, due abilità, una ricerca e un boss con nome, ciascuno con immagine e suono propri, e una mappa che richiede il pacchetto e si vince sconfiggendo il boss. La stessa finestra offre anche un esempio finito per altre categorie del Workshop, ciascuno come **Esempio: <categoria>** (tra cui una mappa, una campagna, una storia, una serie di sfide e pacchetti di ricerche, di eventi e di una lingua): viene copiato come tuo progetto, da giocare, smontare e modificare.
-
-1. Apri la mappa nell'editor del terreno e premi **Oggetti…** per vedere come ogni definizione si basa su una del gioco; cambia un numero o un nome, salva e piazza il risultato sulla mappa.
-2. Premi **Prova** per giocare la mappa con il pacchetto e nient'altro di tuo.
-3. Pubblica prima il pacchetto, poi la mappa: la finestra di pubblicazione propone l'elemento Workshop del pacchetto come elemento richiesto.
-
-## Cosa un modello non contiene mai
-
-Un modello non contiene nessun vero ID di elemento del Workshop, nessun account Steam e nessun percorso assoluto: gli ID di progetto nascono nuovi sul tuo computer e ogni file è indicato relativamente al progetto.
 
 ## Dati facoltativi delle rovine
 
@@ -81,3 +88,14 @@ Il livello dei rifornimenti nemici mostra solo punti e siti osservati. Produzion
 Il gioco libero offre un’espansione finita delle tende goblin, disattivata inizialmente. Le partite miste o goblin riservano uno dei posti scelti a una tenda e collegano fino a quattro tende esistenti, senza aumentare i covi totali. Altre razze non ricevono fonti aggiunte. Le campagne usano le impostazioni dell’autore.
 
 Impalcatura, deposito e rovina hanno sagome distinte e stoffa animata, ferma con movimento ridotto. Il corriere martella solo durante lavoro reale. Avvistamento di convoglio e osservazione di cantiere, completamento e rovina hanno icone e suoni propri; cambiamenti nascosti e caricamento non ripetono avvisi. Moduli compatti e informazioni scorrono, il pannello anche da tastiera.
+
+## Cosa un modello non contiene mai
+
+Un modello non contiene nessun vero ID di elemento del Workshop, nessun account Steam e nessun percorso assoluto: gli ID di progetto nascono nuovi sul tuo computer e ogni file è indicato relativamente al progetto.
+
+## Continua a leggere
+
+- [Come creo una mappa giocabile?](editors.md)
+- [Perché non vedo le modifiche?](plugins.md)
+- [Come cambio lingua?](i18n.md)
+- [Wayward Crown](../index.md)

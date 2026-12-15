@@ -1,55 +1,72 @@
 ---
 title: "Inimigos"
+description: "Qual inimigo é mais perigoso?"
 ---
 
-Os inimigos surgem naturalmente em áreas selvagens pelo mapa, ameaçando seus aventureiros e seu castelo.
+## Qual inimigo é mais perigoso?
 
----
+1. Seu reino avistou um covil. Clique em Camadas (M) para alternar sobreposições no mapa: ameaças conhecidas, abastecimento, ouro em trânsito, obras da equipe e alcance de feitiços.
+
+2. Personalidade, velocidade e rotas de fuga influenciam a fúria. Heróis furiosos não fogem. Proteja os novatos por decreto.
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Sistema de Combate](../systems/combat.md)  ·  [Fortalezas Inimigas](../systems/enemy-buildings.md)  ·  [Modo Campanha](../systems/campaigns.md)
+
+</nav>
+
+## Desafios de chefe
+
+| № | Níveis | Conselho |
+| --- | --- | --- |
+| 1 | **Acampamento de Guerra do Chefe Presa-Rangente** | Ele lança guardas à frente, prepara um golpe largo telegrafado e se reagrupa para uma investida desesperada abaixo de um terço da vida. Desbaste a escolta com torres ou quebre a carga dele contra escudos. |
+| 2 | **Depressão do Escorpião das Dunas** | Sua carapaça ignora golpes leves com a vida cheia. Abaixo de dois terços, envenena a areia e emerge do subsolo ao lado dos heróis (até três vezes); abaixo de um terço, investe após um aviso. Mantenha curandeiros por perto e saia do veneno. |
+| 3 | **Pico do Tirano das Cinzas** | Seu sopro calcina o chão à frente. Abaixo de dois terços, bloqueia passagens com fogo e convoca guardas do santuário sectário próximo: arrase o santuário para cortar o reforço. Abaixo de um terço, sua armadura racha. |
 
 ## Tipos de Inimigos
 
 | Inimigo | HP | ATK | DEF | Velocidade | XP | Ouro | Alcance de Ataque | Visão | Terreno de Surgimento | Nível de Perigo | Medo |
 |---------|-----|-----|-----|------------|-----|------|-------------------|-------|----------------------|-----------------|------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Floresta | 1 | 2 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montanha | 2 | 3 |
-| **Esqueleto** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montanha | 3 | 6 |
-| **Zumbi** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Floresta | 4 | 7 |
-| **Dragão** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montanha | 5 | 18 |
-| **Lobo atroz** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Floresta | 2 | 5 |
-| **Bruto orc** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montanha | 4 | 9 |
-| **Arqueiro goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montanha | 3 | 4 |
-| **Espectro da areia** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 | 9 |
-| **Cultista sombrio** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Floresta | 3 | 8 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montanha | 5 | 14 |
-| **Aranha gigante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Floresta | 2 | 6 |
-| **Rato gigante** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Planície | 1 | 1 |
-| **Bandido** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Planície | 2 | 3 |
-| **Harpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Planície | 3 | 6 |
-| **Piqueiro** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montanha | 3 | 5 |
-| **Porta-escudo** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montanha | 4 | 5 |
-| **Sapador** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Floresta | 4 | 4 |
-| **Besta de cerco** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montanha | 5 | 13 |
-| **Xamã goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Floresta | 2 | 4 |
-| **Sabotador bandido** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Floresta | 3 | 4 |
-| **Escorpião venenoso** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 | 6 |
-| **Guardião de arenito** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 | 10 |
-| **Transportador goblin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
-| **Necromante inimigo** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montanha | 4 | 11 |
-| **Caçador espectral** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montanha | 4 | 11 |
-| **Cuspidor de veneno** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Pântano | 4 | 7 |
-| **Vinculador de maldições** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Floresta | 4 | 9 |
-| **Morcego vampiro** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montanha | 3 | 5 |
-| **Limo físsil** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Pântano | 3 | 6 |
-| **Rastejador da caverna** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Musgo | 2 | 3 |
-| **Errante de esporos** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Musgo | 3 | 6 |
-| **Xamã micélido** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Musgo | 3 | 5 |
-| **Golem de cristal** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Chão de cristal | 5 | 9 |
-| **Espreitador profundo** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Chão de cristal | 5 | 8 |
-| **Fogo-fátuo de estilhaços** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Chão de cristal | 4 | 7 |
-| **Caçador cego** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalto | 6 | 11 |
-| **Filhote de magma** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalto | 7 | 13 |
-| **Horror abissal** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
-| **Guardião das profundezas** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
+| **Slime** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Floresta | 1 | 2 |
+| **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Montanha | 2 | 3 |
+| **Esqueleto** | 192 | 2 | 3 | 0.9 | 40 | 20 | 3 | 22 | Montanha | 3 | 6 |
+| **Zumbi** | 312 | 3 | 4 | 0.6 | 60 | 30 | 3 | 16 | Floresta | 4 | 7 |
+| **Dragão** | 660 | 5 | 6 | 1.4 | 150 | 80 | 16 | 32 | Montanha | 5 | 18 |
+| **Lobo atroz** | 108 | 2 | 2 | 1.6 | 28 | 10 | 3 | 26 | Floresta | 2 | 5 |
+| **Bruto orc** | 384 | 4 | 4 | 0.8 | 70 | 35 | 3 | 18 | Montanha | 4 | 9 |
+| **Arqueiro goblin** | 102 | 2 | 2 | 1.0 | 35 | 15 | 10 | 24 | Montanha | 3 | 4 |
+| **Espectro da areia** | 168 | 3 | 2 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 | 9 |
+| **Cultista sombrio** | 96 | 4 | 2 | 0.8 | 42 | 25 | 11 | 16 | Floresta | 3 | 8 |
+| **Troll** | 744 | 6 | 4 | 0.7 | 160 | 90 | 3 | 12 | Montanha | 5 | 14 |
+| **Aranha gigante** | 90 | 2 | 2 | 1.3 | 24 | 9 | 3 | 11 | Floresta | 2 | 6 |
+| **Rato gigante** | 54 | 1 | 1 | 1.4 | 12 | 4 | 3 | 10 | Planície | 1 | 1 |
+| **Bandido** | 120 | 2 | 2 | 1.1 | 26 | 16 | 3 | 12 | Planície | 2 | 3 |
+| **Harpia** | 114 | 3 | 2 | 1.8 | 36 | 18 | 3 | 14 | Planície | 3 | 6 |
+| **Piqueiro** | 180 | 2 | 3 | 0.9 | 34 | 18 | 3 | 12 | Montanha | 3 | 5 |
+| **Porta-escudo** | 264 | 2 | 4 | 0.8 | 40 | 20 | 3 | 12 | Montanha | 4 | 5 |
+| **Sapador** | 108 | 1 | 2 | 1.0 | 36 | 22 | 3 | 12 | Floresta | 4 | 4 |
+| **Besta de cerco** | 624 | 4 | 3 | 0.5 | 110 | 55 | 3 | 12 | Montanha | 5 | 13 |
+| **Xamã goblin** | 120 | 1 | 2 | 0.8 | 26 | 15 | 3 | 12 | Floresta | 2 | 4 |
+| **Sabotador bandido** | 168 | 1 | 2 | 1.0 | 32 | 20 | 3 | 16 | Floresta | 3 | 4 |
+| **Escorpião venenoso** | 156 | 2 | 2 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 | 6 |
+| **Guardião de arenito** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 | 10 |
+| **Transportador goblin** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Necromante inimigo** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Montanha | 4 | 11 |
+| **Caçador espectral** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Montanha | 4 | 11 |
+| **Cuspidor de veneno** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Pântano | 4 | 7 |
+| **Vinculador de maldições** | 132 | 2 | 2 | 0.8 | 52 | 32 | 9 | 16 | Floresta | 4 | 9 |
+| **Morcego vampiro** | 96 | 3 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montanha | 3 | 5 |
+| **Limo físsil** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Pântano | 3 | 6 |
+| **Rastejador da caverna** | 84 | 2 | 2 | 1.2 | 14 | 6 | 3 | 12 | Musgo | 2 | 3 |
+| **Errante de esporos** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Musgo | 3 | 6 |
+| **Xamã micélido** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Musgo | 3 | 5 |
+| **Golem de cristal** | 528 | 3 | 5 | 0.4 | 92 | 40 | 3 | 12 | Chão de cristal | 5 | 9 |
+| **Espreitador profundo** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Chão de cristal | 5 | 8 |
+| **Fogo-fátuo de estilhaços** | 144 | 3 | 2 | 0.95 | 62 | 30 | 9 | 16 | Chão de cristal | 4 | 7 |
+| **Caçador cego** | 468 | 4 | 3 | 1.25 | 122 | 50 | 3 | 22 | Basalto | 6 | 11 |
+| **Filhote de magma** | 516 | 4 | 3 | 0.7 | 142 | 60 | 9 | 18 | Basalto | 7 | 13 |
+| **Horror abissal** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
+| **Guardião das profundezas** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
 
 **A hoste**: quatro inimigos lutam como linha e como tropa de cerco. O golpe de um Piqueiro segura por um momento o herói atingido. Um Porta-escudo ergue de vez em quando um escudo sobre si e os monstros ao lado. Um Sapador planta uma carga que é marcada no chão antes de explodir (nunca explode se ele cair antes) e atinge construções três vezes mais forte. Uma Besta de cerco é lenta, difícil de derrubar e atinge construções quatro vezes mais forte.
 
@@ -66,8 +83,6 @@ Conforme sua guilda cresce (aventureiros mais Mercados), alguns monstros surgem 
 | **Veterano** | 8 | 16% | ×1.5 | ×1.25 | ×1.2 | ×1.6 | ×1.8 | +2 |
 | **Elite** | 22 | 8% | ×2.5 | ×1.6 | ×1.5 | ×2.5 | ×3 | +4 |
 | **Campeão** | 45 | 3% | ×4.5 | ×2.2 | ×2 | ×4 | ×6 | +6 |
-
----
 
 ## Comportamento Inimigo
 
@@ -91,8 +106,6 @@ Os inimigos atacam alvos na seguinte ordem:
 
 Quando um evento de invasão é acionado, os inimigos seguem direto para o castelo do jogador pelo caminho mais curto.
 
----
-
 ## Surgimento de Inimigos
 
 | Configuração | Valor |
@@ -115,8 +128,6 @@ Os inimigos surgem com base no **tipo de terreno**:
 :::note[Dragões]
 Os dragões e os trolls são os inimigos mais perigosos (nível de perigo 5). Com alcance de ataque de 16, 550 HP e jatos de chamas como projéteis, a melhor forma de enfrentar os dragões é com aventureiros de longo alcance e torres de flechas; o Troll tem mais HP e ataque, mas precisa se aproximar.
 :::
-
----
 
 ## Mecânicas Especiais do Dragão
 
@@ -188,3 +199,10 @@ O Escorpião das Dunas desenterra sua ninhada em todas as fases: quatro escorpi�
 **Círculo de Maldições** — Os vinculadores de maldições marcam heróis para receberem mais dano por um momento, e sectários marcham com eles. Uma purificação remove a maldição; ataque os vinculadores antes que ela caia.
 
 **Caverna de Morcegos** — Os morcegos vampiros saem rápido em bando e se curam com o que mordem. Escudos negam o banquete; arqueiros e torres os derrubam.
+
+## Leia também
+
+- [Há uma rota de fuga?](../systems/combat.md)
+- [Como impedir novos ataques?](../systems/enemy-buildings.md)
+- [O que a próxima missão exige?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

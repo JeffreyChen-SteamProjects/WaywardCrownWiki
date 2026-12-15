@@ -1,14 +1,50 @@
 ---
 title: "Eventi casuali"
+description: "Quale decisione può aspettare?"
 ---
 
-Il gioco attiva eventi casuali a intervalli regolari, aggiungendo imprevedibilità al gameplay. L'intensità degli eventi scala dinamicamente in base al numero di avventurieri. Il tutorial integrato non estrae mai un terremoto né un evento che metta una nuova struttura sulla mappa.
+## Quale decisione può aspettare?
 
-Le schede dei prestiti mostrano una lettera sigillata; ogni nuovo invito emette un solo suono discreto, al volume degli effetti. Inviti e prestiti in corso ti aspettano in cima alla pagina della Cronaca, sotto un sigillo rotondo con un «?» (ciò che aspetta la tua decisione), senza mettere in pausa il gioco; N apre la cronaca sugli eventi del regno. Le carte dei prestiti indicano il capitale da versare subito, la scadenza, i rimborsi e la perdita massima; rifiutare o ignorare un invito è gratuito. Gli editor di mappe e campagne salvano i gruppi di eventi: le impostazioni del livello hanno precedenza su quelle della campagna e poi della mappa, ed ereditare è diverso dal disattivare tutti i gruppi. Ogni gruppo aggiunge i propri eventi casuali (vedi Gruppi di eventi più sotto); un livello senza gruppi ha solo gli eventi di sempre. Le schede dei prestiti adattano il testo alla larghezza della barra laterale e scorrono verticalmente per rendere leggibili tutte le condizioni. Ogni scheda è una lettera su pergamena sotto un sigillo di ceralacca dell'oro di ciò che aspetta la tua decisione: una lettera sigillata mostra solo il titolo e il tempo rimasto, e «Rompi il sigillo» (Spazio su di esso) apre la lettera intera, le sue cifre chiave in una piccola tabella quando ne ha (tre per un prestito o un ordine) e le sue scelte timbrate col sigillo; una lettera aperta resta aperta.
+1. Prima le decisioni in sospeso, poi la memoria del regno. Filtra per argomento in alto, oppure premi N per gli eventi del regno e J per il registro. Completa tutti i compiti obbligatori
 
-Con un prestito in corso, l’anteprima del livello successivo distingue tesoro attuale, capitale restituito senza interessi e oro previsto da trasferire. Vale la regola del livello di destinazione; l’anteprima non effettua pagamenti.
+2. Il regno ha innescato una pressione attiva. Apri la scheda Regno (K) o la Cronaca per vederne causa, contromisura e tempo rimasto.
 
----
+3. I tuoi eroi hanno scoperto un sito antico. Selezionalo (o controlla la Cronaca) per vedere opzioni e costi. Nulla viene addebitato finché non decidi, e ignorarlo non costa niente.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Equipaggiamento e negozi](../gameplay/equipment.md)  ·  [Roccaforti nemiche](enemy-buildings.md)  ·  [Modalità campagna](campaigns.md)
+
+</nav>
+
+## Strategie di risposta
+
+:::tip[Eventi di minaccia]
+- Mantieni sempre una difesa permanente di Guardie e Torri di frecce
+- Durante gli eventi di invasione, assicurati che ci sia abbastanza potenza di combattimento attorno al Castello
+- Invia spedizioni con taglie per distruggere i Nidi di draghi e le Gilde ribelli il prima possibile
+- Entrambi sono segnati sulla mappa appena compaiono: fai clic su uno per vederne la salute e mettici una taglia «Uccidi» per mandare gli eroi a raderlo al suolo
+:::
+
+:::tip[Sfruttare i potenziamenti]
+- Durante XP doppia, fai combattere i tuoi avventurieri il più possibile per salire di livello
+- Durante Frenesia edilizia, cogli l'occasione per espanderti
+- Durante Ondata di reclutamento, assicurati di avere abbastanza edifici di reclutamento attivi
+:::
+
+## Giorno, notte e meteo
+
+Una partita libera può iniziare con il giorno che scorre, con il meteo o con entrambi; ciascuno si spunta a parte e nessuno è un evento: non c'è nulla a cui rispondere.
+
+- **Un giorno** dura 8, 12 o 16 minuti di gioco, a scelta: alba, giorno, tramonto e notte. La barra in alto indica il giorno, la sua parte e il meteo, e il suggerimento dice che cosa viene dopo e quando. La previsione è sempre ciò che arriva.
+- **Pioggia e temporali** fermano chi cammina fuori dalle strade, eroe o mostro, un turno su dieci al massimo. Sulle strade si cammina all'asciutto.
+- **La neve** è frequente nelle terre fredde, dove il suolo è quasi tutto innevato, e rara in quelle temperate; nel deserto e nella palude non cade mai. Scende da un cielo coperto, mai subito dopo un cielo sereno o un temporale, e un temporale non la segue mai subito. Come la pioggia, ferma chi cammina fuori dalle strade un turno su dieci al massimo (le strade sono battute e sgombre), e la nevicata più forte accorcia dell'8% ciò che vedono eroi ed edifici; la foschia toglie fino al 15%. I fiocchi scendono in silenzio sulla mappa in una luce pallida e fredda, e il registro annota quando comincia.
+- **La neve resta.** Mentre nevica, la neve si posa al suolo: la nevicata più forte lo copre in circa 4 minuti e, quando smette, si scioglie in circa 8, il triplo nelle terre fredde. Uno strato sottile resta a chiazze che si allargano fino a diventare un manto; l'acqua non imbianca mai, e le strade battute appena. Edifici, castello, accampamenti nemici, decorazioni e alberi portano un cappello di neve in cima; chi cammina no. È solo un'immagine: non cambia nulla nel gioco e viene salvata con la partita.
+- **Foschia e notte** accorciano di un quarto al massimo ciò che vedono eroi ed edifici, neve compresa. Vicino al castello e agli edifici del regno le finestre sono accese e la notte non toglie nulla; un arciere non vede mai meno lontano di quanto tiri.
+- **Il vento** toglie un decimo del danno di frecce, dardi e giavellotti. Gli incantesimi non vengono spostati.
+- **Una tempesta di sabbia o una nebbia fitta** prende il posto del meteo dove regola la stessa cosa: le due non si sommano mai.
+- **I mostri hanno i loro orari.** Scheletri, zombi, spettri, cultisti, ragni e ratti sono lenti di giorno; goblin, orchi, banditi, arpie e la fanteria della legione di notte. Troll, lupi e il drago non ne hanno.
+- **Visto l'ultima volta.** Un mostro che esce dalla vista del tuo regno lascia un punto interrogativo che svanisce dove è stato visto l'ultima volta. È un segno, non il mostro: sparisce quando lo si rivede o si guarda quel punto.
 
 ## Regole di attivazione degli eventi
 
@@ -18,8 +54,6 @@ Con un prestito in corso, l’anteprima del livello successivo distingue tesoro 
 | Intervallo di verifica | Ogni minuto |
 | Probabilità di attivazione | 60% |
 | Cooldown degli eventi | Circa 2 minuti |
-
----
 
 ## Eventi di minaccia
 
@@ -51,8 +85,6 @@ Esercitano pressione sul giocatore per la loro durata e richiedono una risposta 
 | **Sfida del campione** | Istantaneo | 2 | Un mostro campione si aggira nelle tue terre. Pericoloso e assai redditizio |
 | **Rivolta dei mostri** | 70 s | 2 | Ogni mostro che appare ora è veterano o peggio |
 
----
-
 ## Eventi positivi
 
 Concedono al giocatore benefici o potenziamenti.
@@ -76,8 +108,6 @@ Concedono al giocatore benefici o potenziamenti.
 | **Saggezza condivisa** | 60 s | 1 | Il 30% dell'XP guadagnata è condivisa con tutti |
 | **Distorsione temporale** | 60 s | 1 | Tutti i timer vanno a 2x — inclusi gli spawn nemici! |
 
----
-
 ## Eventi istantanei
 
 Hanno effetto immediato senza durata.
@@ -100,8 +130,6 @@ Hanno effetto immediato senza durata.
 | **Clone** | 1 | Un avventuriero casuale viene duplicato! |
 | **Accoglienza degli eroi** | 1 | I bardi cantano della tua gilda: un'ondata di fama |
 
----
-
 ## Eventi strutturali
 
 Generano strutture persistenti sulla mappa.
@@ -112,8 +140,6 @@ Generano strutture persistenti sulla mappa.
 | **Gilda ribelle** | 80 s | Appare una gilda ostile che genera nemici. Distruggila! |
 | **Rovine antiche** | 90 s | Appaiono rovine sulla mappa. Chi arriva per primo ottiene ricompense! |
 | **Squarcio dimensionale** | 60 s | Appaiono portali che teletrasportano gli avventurieri a caso |
-
----
 
 ## Gruppi di eventi
 
@@ -229,33 +255,9 @@ Con il gruppo «Storie di gilde» attivo, una gilda può dividersi sul da farsi:
 
 Con il gruppo «Storie di gilde» attivo, un maestro in pensione può offrirsi di venire in visita quando uno dei tuoi eroi ha ancora un'abilità di classe da imparare. Il maestro si sistema presso una casa del villaggio o appena fuori dal castello. Hai 30 secondi per scegliere: finanziare tre lezioni per 150 oro, oppure lasciare che gli eroi paghino da sé, il che non ti costa nulla. Il maestro arriva a piedi dal confine, e le lezioni continuano fino a 180 secondi dopo la tua scelta. Gli eroi della classe del maestro e di livello inferiore al suo vengono se vogliono, due alla volta, una lezione a testa per visita. Una lezione dura 20 secondi e dà 25 XP fissi, che i bonus agli XP non aumentano. Costa 50 oro dalla borsa dell'eroe, a meno che non la copra il tuo finanziamento. Un eroe ferito a metà lezione riavrà la parte non usata della quota e può tornare a finirla. Non si insegnano abilità: quelle arrivano sempre gratis al solito livello. Poi le lezioni in corso hanno altri 20 secondi, il maestro se ne va e il finanziamento non usato torna. Rifiutare è gratis.
 
----
+## Continua a leggere
 
-## Giorno, notte e meteo
-
-Una partita libera può iniziare con il giorno che scorre, con il meteo o con entrambi; ciascuno si spunta a parte e nessuno è un evento: non c'è nulla a cui rispondere.
-
-- **Un giorno** dura 8, 12 o 16 minuti di gioco, a scelta: alba, giorno, tramonto e notte. La barra in alto indica il giorno, la sua parte e il meteo, e il suggerimento dice che cosa viene dopo e quando. La previsione è sempre ciò che arriva.
-- **Pioggia e temporali** fermano chi cammina fuori dalle strade, eroe o mostro, un turno su dieci al massimo. Sulle strade si cammina all'asciutto.
-- **La neve** è frequente nelle terre fredde, dove il suolo è quasi tutto innevato, e rara in quelle temperate; nel deserto e nella palude non cade mai. Scende da un cielo coperto, mai subito dopo un cielo sereno o un temporale, e un temporale non la segue mai subito. Come la pioggia, ferma chi cammina fuori dalle strade un turno su dieci al massimo (le strade sono battute e sgombre), e la nevicata più forte accorcia dell'8% ciò che vedono eroi ed edifici; la foschia toglie fino al 15%. I fiocchi scendono in silenzio sulla mappa in una luce pallida e fredda, e il registro annota quando comincia.
-- **La neve resta.** Mentre nevica, la neve si posa al suolo: la nevicata più forte lo copre in circa 4 minuti e, quando smette, si scioglie in circa 8, il triplo nelle terre fredde. Uno strato sottile resta a chiazze che si allargano fino a diventare un manto; l'acqua non imbianca mai, e le strade battute appena. Edifici, castello, accampamenti nemici, decorazioni e alberi portano un cappello di neve in cima; chi cammina no. È solo un'immagine: non cambia nulla nel gioco e viene salvata con la partita.
-- **Foschia e notte** accorciano di un quarto al massimo ciò che vedono eroi ed edifici, neve compresa. Vicino al castello e agli edifici del regno le finestre sono accese e la notte non toglie nulla; un arciere non vede mai meno lontano di quanto tiri.
-- **Il vento** toglie un decimo del danno di frecce, dardi e giavellotti. Gli incantesimi non vengono spostati.
-- **Una tempesta di sabbia o una nebbia fitta** prende il posto del meteo dove regola la stessa cosa: le due non si sommano mai.
-- **I mostri hanno i loro orari.** Scheletri, zombi, spettri, cultisti, ragni e ratti sono lenti di giorno; goblin, orchi, banditi, arpie e la fanteria della legione di notte. Troll, lupi e il drago non ne hanno.
-- **Visto l'ultima volta.** Un mostro che esce dalla vista del tuo regno lascia un punto interrogativo che svanisce dove è stato visto l'ultima volta. È un segno, non il mostro: sparisce quando lo si rivede o si guarda quel punto.
-
-## Strategie di risposta
-
-:::tip[Eventi di minaccia]
-- Mantieni sempre una difesa permanente di Guardie e Torri di frecce
-- Durante gli eventi di invasione, assicurati che ci sia abbastanza potenza di combattimento attorno al Castello
-- Invia spedizioni con taglie per distruggere i Nidi di draghi e le Gilde ribelli il prima possibile
-- Entrambi sono segnati sulla mappa appena compaiono: fai clic su uno per vederne la salute e mettici una taglia «Uccidi» per mandare gli eroi a raderlo al suolo
-:::
-
-:::tip[Sfruttare i potenziamenti]
-- Durante XP doppia, fai combattere i tuoi avventurieri il più possibile per salire di livello
-- Durante Frenesia edilizia, cogli l'occasione per espanderti
-- Durante Ondata di reclutamento, assicurati di avere abbastanza edifici di reclutamento attivi
-:::
+- [Quando arrivano gli incassi al tesoro?](../gameplay/equipment.md)
+- [Come fermo le incursioni?](enemy-buildings.md)
+- [Cosa richiede la prossima missione?](campaigns.md)
+- [Wayward Crown](../index.md)

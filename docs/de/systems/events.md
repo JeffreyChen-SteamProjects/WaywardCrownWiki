@@ -1,14 +1,50 @@
 ---
 title: "Zufallsereignisse"
+description: "Welche Entscheidung hat Zeit?"
 ---
 
-Das Spiel löst in regelmäßigen Abständen Zufallsereignisse aus, die dem Spielverlauf Unvorhersehbarkeit verleihen. Die Intensität der Ereignisse skaliert dynamisch mit der Anzahl deiner Abenteurer. Das eingebaute Tutorial würfelt nie ein Erdbeben und kein Ereignis, das ein neues Bauwerk auf die Karte setzt.
+## Welche Entscheidung hat Zeit?
 
-Kreditkarten zeigen einen versiegelten Brief; eine neue Einladung erklingt einmal leise mit der eingestellten Effektlautstärke. Einladungen und offene Darlehen warten oben auf der Seite der Chronik unter einem runden Siegel mit „?“ (was auf deine Entscheidung wartet), und das Spiel läuft dabei weiter; N öffnet die Chronik bei den Ereignissen im Königreich. Darlehenskarten nennen den sofort zu zahlenden Betrag, die Frist, Rückzahlungen und den maximalen Verlust; Ablehnen oder Ignorieren ist kostenlos. Karten- und Kampagneneditoren speichern die Ereignisgruppen: Level-Einstellungen haben Vorrang vor der Kampagne und danach der Karte, und Übernehmen unterscheidet sich vom Abschalten aller Gruppen. Jede Gruppe bringt eigene Zufallsereignisse mit (siehe „Ereignisgruppen“ weiter unten); ein Level ohne Gruppe bekommt nur die üblichen Ereignisse. Kreditkarten brechen in schmalen Seitenleisten um und lassen sich bei Bedarf vertikal scrollen, sodass alle Bedingungen lesbar bleiben. Jede Karte ist ein Brief auf Pergament unter einem Wachssiegel im Gold dessen, was auf dich wartet: ein versiegelter Brief zeigt nur seinen Titel und die verbleibende Zeit, „Siegel brechen“ (Leertaste darauf) öffnet den ganzen Brief, seine wichtigsten Zahlen in einer kleinen Tabelle, wo er welche hat (bei Darlehen und Auftrag je drei), und seine Wahlmöglichkeiten mit dem Siegel gestempelt; ein geöffneter Brief bleibt offen.
+1. Zuerst offene Entscheidungen, darunter die Aufzeichnungen des Reiches. Oben nach Thema filtern, oder N für Reichsereignisse und J für das Protokoll drücken. Alle Pflichtaufgaben erfüllen
 
-Bei einem offenen Kredit trennt die Vorschau des nächsten Levels den aktuellen Staatsschatz, die zinsfrei zurückgezahlte Summe und das voraussichtlich übertragene Gold. Es gilt die Goldregel des Ziellevels; die Vorschau zahlt nichts aus.
+2. Das Königreich hat eine aktive Belastung ausgelöst. Öffne den Reiter „Königreich“ (K) oder die Chronik, um Ursache, Gegenmittel und Restzeit einzusehen.
 
----
+3. Deine Helden haben eine alte Stätte entdeckt. Wähle sie aus (oder öffne die Chronik), um Optionen und Kosten zu prüfen. Vor deiner Entscheidung wird nichts berechnet, und sie zu ignorieren kostet nichts.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Ausrüstung und Läden](../gameplay/equipment.md)  ·  [Feindliche Festungen](enemy-buildings.md)  ·  [Kampagnenmodus](campaigns.md)
+
+</nav>
+
+## Bewältigungsstrategien
+
+:::tip[Bedrohungsereignisse]
+- Halte stets eine stehende Verteidigung aus Wachen und Pfeiltürmen bereit
+- Während Invasionsereignissen sollte genügend Kampfkraft rund um die Burg vorhanden sein
+- Sende Auftragsexpeditionen, um Drachennester und Rebellengilden so schnell wie möglich zu zerstören
+- Beide werden sofort bei ihrem Erscheinen auf der Karte markiert: Klicke eines an, um seine Lebenspunkte zu sehen, und setze einen Auftrag „Töten“ darauf aus, damit Helden es schleifen
+:::
+
+:::tip[Buffs nutzen]
+- Während Doppelte EP sollten deine Abenteurer so viel wie möglich kämpfen, um aufzusteigen
+- Während Bau-Rausch die Gelegenheit nutzen und expandieren
+- Während Rekrutierungswelle sicherstellen, dass genügend Rekrutierungsgebäude vorhanden sind
+:::
+
+## Tag, Nacht und Wetter
+
+Ein freies Spiel kann mit laufendem Tag, mit Wetter oder mit beidem begonnen werden; jedes wird einzeln angehakt, und keines ist ein Ereignis: Es gibt nichts zu beantworten.
+
+- **Ein Tag** dauert nach Wahl 8, 12 oder 16 Spielminuten: Morgendämmerung, Tag, Abenddämmerung und Nacht. Die obere Leiste nennt den Tag, die Tageszeit und das Wetter, ihr Tooltip sagt, was als Nächstes kommt und wann. Die Vorhersage trifft immer ein.
+- **Regen und Gewitter** halten jeden, der abseits der Straßen geht, Held wie Monster, höchstens jede zehnte Runde auf. Auf Straßen geht es trocken voran.
+- **Schnee** fällt oft in kaltem Land, wo der Boden größtenteils verschneit ist, und selten in gemäßigtem; Wüste und Sumpf sehen ihn nie. Er fällt aus bedecktem Himmel, nie gleich nach klarem Himmel oder einem Gewitter, und auf ihn folgt nie gleich ein Gewitter. Wie Regen hält er jeden, der abseits der Straßen geht, höchstens jede zehnte Runde auf (die Straßen sind freigetreten), und der stärkste Schneefall verkürzt die Sicht von Helden und Gebäuden um 8%; Nebel nimmt bis zu 15%. Die Flocken rieseln lautlos in blassem, kaltem Licht über die Karte, und das Protokoll vermerkt, wenn er einsetzt.
+- **Liegender Schnee.** Solange Schnee fällt, bleibt er am Boden liegen: Der stärkste Schneefall deckt ihn in etwa 4 Minuten zu, und hört er auf, taut er in etwa 8 Minuten, in kaltem Land dreimal so lange. Eine dünne Decke liegt fleckig und wächst zu einer geschlossenen zusammen; Wasser wird nie weiß und die festgetretenen Straßen nur wenig. Gebäude, die Burg, feindliche Lager, Dekorationen und Bäume tragen oben eine Schneekappe, wer geht, trägt keine. Das ist nur ein Bild: Es ändert nichts am Spiel und wird mitgespeichert.
+- **Nebel und Nacht** verkürzen die Sicht von Helden und Gebäuden um höchstens ein Viertel, fallender Schnee eingerechnet. Nahe der Burg und den Gebäuden des Reichs leuchten die Fenster, und die Nacht nimmt nichts; ein Schütze sieht nie weniger weit, als er schießt.
+- **Wind** nimmt Pfeilen, Bolzen und Wurfspeeren ein Zehntel des Schadens. Zauber werden nicht verweht.
+- **Ein Sandsturm oder dichter Nebel** tritt an die Stelle des Wetters, wo er dasselbe bestimmt: Beides wird nie addiert.
+- **Monster haben ihre Zeiten.** Skelette, Zombies, Geister, Kultisten, Spinnen und Ratten sind am Tag träge; Goblins, Orks, Banditen, Harpyien und das Fußvolk der Legion in der Nacht. Trolle, Wölfe und der Drache kennen keine.
+- **Zuletzt gesehen.** Ein Monster, das aus der Sicht deines Reichs läuft, hinterlässt ein verblassendes Fragezeichen dort, wo es zuletzt gesehen wurde. Es ist eine Markierung, nicht das Monster: Sie verschwindet, wenn es wieder gesehen oder die Stelle angesehen wird.
 
 ## Auslöseregeln
 
@@ -18,8 +54,6 @@ Bei einem offenen Kredit trennt die Vorschau des nächsten Levels den aktuellen 
 | Prüfintervall | Jede Minute |
 | Auslösewahrscheinlichkeit | 60% |
 | Ereignis-Abklingzeit | Etwa 2 Minuten |
-
----
 
 ## Bedrohungsereignisse
 
@@ -51,8 +85,6 @@ Diese setzen den Spieler für ihre Dauer unter Druck und erfordern eine aktive R
 | **Herausforderung des Champions** | Sofort | 2 | Ein Champion-Monster streift durch Euer Land. Gefährlich – und lohnend |
 | **Monsteraufstand** | 70 s | 2 | Jedes erscheinende Monster ist mindestens ein Veteran |
 
----
-
 ## Buff-Ereignisse
 
 Diese gewähren dem Spieler Vorteile oder Verstärkungen.
@@ -76,8 +108,6 @@ Diese gewähren dem Spieler Vorteile oder Verstärkungen.
 | **Geteilte Weisheit** | 60 s | 1 | 30% der gewonnenen EP werden mit allen Helden geteilt |
 | **Zeitverzerrung** | 60 s | 1 | Alle Timer laufen doppelt so schnell — auch Feindspawns! |
 
----
-
 ## Sofortereignisse
 
 Treten sofort in Kraft, ohne Dauer.
@@ -100,8 +130,6 @@ Treten sofort in Kraft, ohne Dauer.
 | **Klon** | 1 | Ein zufälliger Held wird verdoppelt! |
 | **Heldenempfang** | 1 | Fahrende Barden besingen Eure Gilde – ein Ansehensschub |
 
----
-
 ## Strukturereignisse
 
 Erzeugen dauerhafte Kartenstrukturen.
@@ -112,8 +140,6 @@ Erzeugen dauerhafte Kartenstrukturen.
 | **Rebellengilde** | 80 s | Eine feindliche Gilde erscheint und gebiert Feinde. Zerstöre sie! |
 | **Antike Ruinen** | 90 s | Ruinen erscheinen auf der Karte. Wer zuerst da ist, kassiert Belohnungen! |
 | **Dimensionsriss** | 60 s | Portale erscheinen und teleportieren Helden zufällig |
-
----
 
 ## Ereignisgruppen
 
@@ -229,33 +255,9 @@ Ist die Gruppe „Gildengeschichten“ an, kann sich eine Gilde über den richti
 
 Ist die Gruppe „Gildengeschichten“ an, kann ein Meister im Ruhestand einen Besuch anbieten, wenn einer deiner Helden noch eine Klassenfähigkeit zu lernen hat. Der Lehrmeister lässt sich bei einem Dorfhaus oder direkt vor der Burg nieder. Du hast 30 Sekunden zum Wählen: drei Lektionen für 150 Gold fördern oder die Helden selbst zahlen lassen, was dich nichts kostet. Der Lehrmeister kommt von der Grenze herein, und der Unterricht läuft bis 180 Sekunden nach deiner Wahl. Helden seiner Klasse und unter seiner Stufe kommen freiwillig, zwei auf einmal, eine Lektion pro Besuch. Eine Lektion dauert 20 Sekunden und gibt feste 25 EP, die EP-Boni nicht erhöhen. Sie kostet 50 Gold aus dem Beutel des Helden, sofern deine Förderung sie nicht deckt. Ein Held, der während einer Lektion verletzt wird, bekommt den nicht genutzten Teil der Gebühr zurück und kann wiederkommen, um sie zu beenden. Fähigkeiten werden nicht gelehrt: Die bekommen Helden weiterhin kostenlos auf ihrer üblichen Stufe. Danach bekommen laufende Lektionen noch 20 Sekunden, der Lehrmeister reist ab, und nicht genutzte Förderung kommt zurück. Ablehnen ist kostenlos.
 
----
+## Weiterlesen
 
-## Tag, Nacht und Wetter
-
-Ein freies Spiel kann mit laufendem Tag, mit Wetter oder mit beidem begonnen werden; jedes wird einzeln angehakt, und keines ist ein Ereignis: Es gibt nichts zu beantworten.
-
-- **Ein Tag** dauert nach Wahl 8, 12 oder 16 Spielminuten: Morgendämmerung, Tag, Abenddämmerung und Nacht. Die obere Leiste nennt den Tag, die Tageszeit und das Wetter, ihr Tooltip sagt, was als Nächstes kommt und wann. Die Vorhersage trifft immer ein.
-- **Regen und Gewitter** halten jeden, der abseits der Straßen geht, Held wie Monster, höchstens jede zehnte Runde auf. Auf Straßen geht es trocken voran.
-- **Schnee** fällt oft in kaltem Land, wo der Boden größtenteils verschneit ist, und selten in gemäßigtem; Wüste und Sumpf sehen ihn nie. Er fällt aus bedecktem Himmel, nie gleich nach klarem Himmel oder einem Gewitter, und auf ihn folgt nie gleich ein Gewitter. Wie Regen hält er jeden, der abseits der Straßen geht, höchstens jede zehnte Runde auf (die Straßen sind freigetreten), und der stärkste Schneefall verkürzt die Sicht von Helden und Gebäuden um 8%; Nebel nimmt bis zu 15%. Die Flocken rieseln lautlos in blassem, kaltem Licht über die Karte, und das Protokoll vermerkt, wenn er einsetzt.
-- **Liegender Schnee.** Solange Schnee fällt, bleibt er am Boden liegen: Der stärkste Schneefall deckt ihn in etwa 4 Minuten zu, und hört er auf, taut er in etwa 8 Minuten, in kaltem Land dreimal so lange. Eine dünne Decke liegt fleckig und wächst zu einer geschlossenen zusammen; Wasser wird nie weiß und die festgetretenen Straßen nur wenig. Gebäude, die Burg, feindliche Lager, Dekorationen und Bäume tragen oben eine Schneekappe, wer geht, trägt keine. Das ist nur ein Bild: Es ändert nichts am Spiel und wird mitgespeichert.
-- **Nebel und Nacht** verkürzen die Sicht von Helden und Gebäuden um höchstens ein Viertel, fallender Schnee eingerechnet. Nahe der Burg und den Gebäuden des Reichs leuchten die Fenster, und die Nacht nimmt nichts; ein Schütze sieht nie weniger weit, als er schießt.
-- **Wind** nimmt Pfeilen, Bolzen und Wurfspeeren ein Zehntel des Schadens. Zauber werden nicht verweht.
-- **Ein Sandsturm oder dichter Nebel** tritt an die Stelle des Wetters, wo er dasselbe bestimmt: Beides wird nie addiert.
-- **Monster haben ihre Zeiten.** Skelette, Zombies, Geister, Kultisten, Spinnen und Ratten sind am Tag träge; Goblins, Orks, Banditen, Harpyien und das Fußvolk der Legion in der Nacht. Trolle, Wölfe und der Drache kennen keine.
-- **Zuletzt gesehen.** Ein Monster, das aus der Sicht deines Reichs läuft, hinterlässt ein verblassendes Fragezeichen dort, wo es zuletzt gesehen wurde. Es ist eine Markierung, nicht das Monster: Sie verschwindet, wenn es wieder gesehen oder die Stelle angesehen wird.
-
-## Bewältigungsstrategien
-
-:::tip[Bedrohungsereignisse]
-- Halte stets eine stehende Verteidigung aus Wachen und Pfeiltürmen bereit
-- Während Invasionsereignissen sollte genügend Kampfkraft rund um die Burg vorhanden sein
-- Sende Auftragsexpeditionen, um Drachennester und Rebellengilden so schnell wie möglich zu zerstören
-- Beide werden sofort bei ihrem Erscheinen auf der Karte markiert: Klicke eines an, um seine Lebenspunkte zu sehen, und setze einen Auftrag „Töten“ darauf aus, damit Helden es schleifen
-:::
-
-:::tip[Buffs nutzen]
-- Während Doppelte EP sollten deine Abenteurer so viel wie möglich kämpfen, um aufzusteigen
-- Während Bau-Rausch die Gelegenheit nutzen und expandieren
-- Während Rekrutierungswelle sicherstellen, dass genügend Rekrutierungsgebäude vorhanden sind
-:::
+- [Wann kommt das Geld aus den Läden an?](../gameplay/equipment.md)
+- [Wie stoppe ich die Überfälle?](enemy-buildings.md)
+- [Was verlangt die nächste Mission?](campaigns.md)
+- [Wayward Crown](../index.md)

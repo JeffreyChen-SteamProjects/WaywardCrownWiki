@@ -1,16 +1,99 @@
 ---
 title: "Modo Campanha"
+description: "O que a próxima missão exige?"
 ---
 
-O modo campanha oferece cenários de múltiplos níveis, cada um com condições de vitória específicas e um pano de fundo narrativo.
+## O que a próxima missão exige?
 
----
+Confira provisões, paradas, objetivos e condições de derrota. Selecione uma unidade.
 
-## Campanhas Integradas
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-O jogo inclui uma campanha **Tutorial** integrada (6 níveis) que guia novos jogadores pelas diversas mecânicas do jogo. Ela tem um botão próprio, o primeiro do menu principal. Todo nível com objetivos os mostra no quadro «Objetivos», no canto superior direito do mapa: a vitória com o seu progresso e os demais objetivos, cada um marcado assim que é cumprido. O que um capítulo do tutorial pede entra no quadro até ser feito, o botão que você precisa apertar brilha e uma seta no mapa mostra para onde ir (na borda do mapa quando o lugar está fora da tela). Cada página dos painéis laterais é ensinada quando é útil pela primeira vez: o capítulo pede que você a abra e, enquanto o painel dela estiver recolhido, a moldura mostra o ícone dela na barra.
+[Primeiros Passos](../gameplay/getting-started.md)  ·  [Sistema de Combate](combat.md)  ·  [Tutorial do criador](../development/creator-tutorial.md)
 
----
+</nav>
+
+## Tutorial
+
+| № | Níveis | Conselho |
+| --- | --- | --- |
+| 1 | **Capítulo: Queimar os Acampamentos** | Tendas goblins apodrecem à vista das muralhas, e moradores somem toda vez que escurece. Erga alojamentos de aventureiros para que mercenários cheguem por conta própria e deixe o reino incendiar todas as estruturas inimigas do mapa. Dica: coloque uma bandeira de recompensa em um acampamento para reunir heróis ociosos direto sobre ele. |
+| 2 | **Capítulo: Ouro Entre os Ossos** | Seus batedores voltaram com dois a menos e pálidos como cera. Velhos baús se espalham pela mata, cada um cercado de ossos sem dono. Abra todos os baús do mapa; quem pisa em um baú embolsa suas moedas. Dica: patrulheiros caminham mais fundo no escuro. Construa um Abrigo do Patrulheiro para acelerar a busca. |
+| 3 | **Capítulo: O Livro-Caixa e a Estrada** | O conselho real não dá valor à coragem incapaz de fechar um livro-caixa. Sua cidade já está de pé: mantenha seus heróis respirando e faça o ouro marchar até a fortaleza. Dica: Mercados geram ouro próprio, heróis pagam impostos ao comprar e coletores trazem esse ouro dos caixas para casa. Mantenha as estradas seguras e lembre-se de que cada moeda gasta precisa ser recuperada. |
+| 4 | **Equipes reais** | Há obras na fila. A equipe executa um serviço por vez: abra a aba Reino (K) para definir a prioridade entre novas construções, reparos e melhorias, ou marque qualquer canteiro para construir primeiro. Conclua todas as tarefas obrigatórias |
+| 5 | **Decoração urbana** | Apenas cosmético: sem serviços, colisão, renda ou bônus de combate. Mover e girar é grátis. Conclua todas as tarefas obrigatórias |
+| 6 | **Decisões dos heróis** | Heróis que lutam lado a lado lembram uns dos outros. Confira o painel de um herói para ver seus companheiros e situação; companheiros protegem as costas uns dos outros. Conclua todas as tarefas obrigatórias |
+| 7 | **Recompensas e resgates** | Pressione e clique no mapa onde a bandeira deve ficar. Os heróis decidem por si mesmos se a recompensa vale a caminhada. Conclua todas as tarefas obrigatórias |
+| 8 | **Capítulo: Segurar a Pedra** | Uma hoste inimiga marcha sobre a fortaleza, e não vem para negociar. Mantenha o castelo de pé até o relógio zerar. Dica: construa Postos de Guarda e Torres de Flechas colados ao castelo para cobrir suas muralhas; guardas seguram posição em vez de perseguir retardatários. |
+| 9 | **Druidas e anões** | Marque casas no mapa e os trabalhadores certos cuidam do resto. O ouro é cobrado ao marcar e devolvido integralmente se você cancelar antes de a obra começar. Conclua todas as tarefas obrigatórias |
+| 10 | **Passagens e pontes** | Pavimente a passagem. Postos e torres atrasam inimigos. Faróis ampliam o alcance e bastiões reforçam o efeito. Conclua todas as tarefas obrigatórias |
+| 11 | **Comércio e decretos** | Heróis reservam o valor de duas poções e depositam até um quarto da recompensa. Rotas lucrativas pagam juros. O seguro só paga até o saldo do fundo. Conclua todas as tarefas obrigatórias |
+| 12 | **Reconhecimento e mercado negro** | Põe sobre o mapa o que o reino sabe: onde os heróis se abastecem, o ouro a caminho, as obras da equipe em ordem, os covis que ele viu e até onde os feitiços alcançam. Verde vai bem, âmbar pede uma olhada, vermelho é problema. Conclua todas as tarefas obrigatórias |
+| 13 | **Crises e legados** | Decisões pendentes no topo; abaixo, o registro do reino. Filtre por assunto acima, ou pressione N para eventos do reino e J para o registro. Conclua todas as tarefas obrigatórias |
+| 14 | **Caminhos e especialidades** | Seu castelo já pode escolher um caminho. Selecione-o para comparar cada caminho antes de fazer uma escolha permanente. Conclua todas as tarefas obrigatórias |
+| 15 | **Capítulo: Rumo às profundezas** | Velhos degraus de pedra descem montanha adentro a nordeste do castelo, e ninguém que desceu jamais contou o que espera lá embaixo. Mande um grupo para o escuro e traga o espólio de volta à luz do dia. Dica: heróis melhor armados avançam mais fundo, e poções mantêm o grupo respirando por mais tempo. |
+| 16 | **Capítulo: Matar o Dragão** | Um dragão tomou as colinas e fez ninho sobre os ossos calcinados de aldeias inteiras. Derrube cada Ninho de Dragão no mapa para encerrar este capítulo. Dica: dragões punem quem improvisa. Encha todas as guildas, arme seus heróis na Ferraria e compre pesquisas passivas na Biblioteca antes de mandá-los ao ataque. |
+
+## Campanha da Demo
+
+| № | Níveis | Conselho |
+| --- | --- | --- |
+| 1 | **A primeira coroa** | Seus meios: guildas atraem heróis; Mercado e Ferraria os mantêm abastecidos; uma Estalagem deixa que remendem os ossos; recompensas dizem pelo que você aceita pagar preço de sangue. Construtores reparam o estrago dos ataques, e marcar uma obra como prioritária a joga para o topo da fila. As duas ruínas são reconstruídas sem custo, no ritmo da equipe. |
+| 2 | **Sombras na rota comercial** | Seus meios: nada se constrói em chão inexplorado, por isso a coroa pendurou recompensas “Explorar” nos dois locais. Guardas, Torres de Flechas e recompensas “Defender” ou “Resgatar” mantêm as caravanas vivas; uma recompensa “Matar” arranca a ameaça pela raiz. |
+| 3 | **A noite de Presa-Rangente** | Seus meios: você começa com uma cidade de pé e um Castelo de nível 2. Use recompensas para deixar seus heróis ricos e calejados antes que ele chegue: uma recompensa “Matar” na fortaleza envia um grupo para saqueá-la, e o que ganham volta pelas suas lojas. Torres e guardas seguram a estrada leste; todo ataque é anunciado. Selecione o castelo para selar seu caminho de vez; os feitiços reais aguardam num painel próprio. Uma fortaleza arrasada encerra os ataques, mas heróis marchando para o leste não estarão em casa quando a estrada norte sangrar. |
+
+## Desafios
+
+| № | Níveis | Conselho |
+| --- | --- | --- |
+| 1 | **Ouro escasso** | Os heróis pesam o risco de um acampamento contra o próprio preparo: poções, equipamento, companhia e uma estalagem por perto firmam o ânimo, embora pilha nenhuma de ouro torne um covil menos letal. Consulte o painel da recompensa para ver o que cada herói espera. |
+| 2 | **Segure a estrada** | Os saqueadores miram o Entreposto Comercial, e sem ele nenhuma caravana sai do lugar. Torres de Flechas e um Posto de Guarda ao lado, uma recompensa “Defender” quando o ataque for anunciado e heróis bem abastecidos são a sua resposta. Caravana em fuga desperdiça tempo precioso; caravana escoltada não dá meia-volta. |
+
+## Combinações de combate
+
+| № | Níveis | Conselho |
+| --- | --- | --- |
+| 1 | **Sustentação com escudos** | Escudos e cura ainda precisam de causadores de dano para quebrar armaduras pesadas. |
+| 2 | **Torres a distância** | Torres vigiam terreno fixo; caçadores e sapadores punem uma retaguarda exposta. |
+| 3 | **Controle venenoso** | Veneno consome frascos pagos e perde força contra purificação ou inimigos espalhados. |
+| 4 | **Avanço corpo a corpo** | Uma investida corpo a corpo rápida fica vulnerável a nuvens de veneno e fogo cruzado. |
+| 5 | **Expedição animal** | Companheiros dependem de guardiões vivos; linhas de frente resistentes amortecem sua explosão. |
+| 6 | **Ruptura de cerco** | Suprimentos de cerco são finitos; proteja a linha de suprimentos e arrase o covil antes dos reforços. |
+
+## Desafios de chefe
+
+| № | Níveis | Conselho |
+| --- | --- | --- |
+| 1 | **Acampamento de Guerra do Chefe Presa-Rangente** | Ele lança guardas à frente, prepara um golpe largo telegrafado e se reagrupa para uma investida desesperada abaixo de um terço da vida. Desbaste a escolta com torres ou quebre a carga dele contra escudos. |
+| 2 | **Depressão do Escorpião das Dunas** | Sua carapaça ignora golpes leves com a vida cheia. Abaixo de dois terços, envenena a areia e emerge do subsolo ao lado dos heróis (até três vezes); abaixo de um terço, investe após um aviso. Mantenha curandeiros por perto e saia do veneno. |
+| 3 | **Pico do Tirano das Cinzas** | Seu sopro calcina o chão à frente. Abaixo de dois terços, bloqueia passagens com fogo e convoca guardas do santuário sectário próximo: arrase o santuário para cortar o reforço. Abaixo de um terço, sua armadura racha. |
+
+## A expedição da fronteira
+
+| № | Níveis | Conselho |
+| --- | --- | --- |
+| 1 | **Acampamento da Fronteira** | Erga algumas guildas antes de pendurar ouro grosso. O farol em ruínas a sudoeste é opcional: conserte-o para receber avisos antecipados ou desmonte suas pedras por moeda. |
+| 2 | **Escolta na rota comercial** | Construa o Entreposto Comercial no fim da estrada sul e mantenha ferro ao lado dele. Uma recompensa “Defender” no entreposto se paga sozinha. |
+| 3 | **Estação perdida** | Reconstruir estoca suprimentos de campo; trazer o sobrevivente para casa pode render um Patrulheiro, desde que seu abrigo tenha vaga. |
+| 4 | **Tumba selada** | Sele-a se o cemitério estiver sangrando seu reino, estude-a se contar com magos, ou arrombe a tampa se seus heróis aguentarem os guardas. |
+| 5 | **Fronteira inimiga** | Mensageiros carregam a carga: pendure uma recompensa “Matar” em um deles no meio da estrada e depois arrase o posto antes que o remendem. |
+| 6 | **Passo da Coroa** | Segure a estrada leste primeiro e depois jogue seu grupo mais afiado contra as muralhas da fortaleza. |
+
+## Condições de Vitória
+
+Cada nível de campanha pode ter uma das seguintes condições de vitória:
+
+| Condição | Descrição |
+|----------|-----------|
+| **Modo Livre** | Sem condição de vitória específica; jogue livremente |
+| **Destruir Todas as Fortalezas** | Elimine todas as Fortalezas Inimigas no mapa |
+| **Sobreviver por um Tempo Determinado** | Mantenha o Castelo vivo por um tempo determinado |
+| **Acumular Ouro** | Alcance uma quantidade alvo de ouro no seu tesouro |
+| **Destruir Fortaleza Específica** | Destrua todas as Fortalezas Inimigas de um tipo |
+| **Defender o Castelo** | Impeça que o Castelo seja destruído dentro de um tempo determinado |
+| **Coletar Todos os Baús** | Abra todos os baús de tesouro no mapa |
+| **Garantir a rota comercial** | Um número definido de viagens de caravana é pago e todas as fortalezas inimigas do mapa são destruídas |
+| **Limpar uma masmorra** | Um grupo volta de uma masmorra com o espólio um número definido de vezes (ao menos uma) |
 
 ## Expedições
 
@@ -66,98 +149,6 @@ Toda campanha é escolhida num pergaminho. As fases dela são postas na aba **Ma
 Uma campanha vira expedição na aba **Rota da expedição** do editor de campanhas: marque *Executar as fases desta campanha como rota de expedição*, dê a cada nó uma fase da campanha e o ouro que ele concede ao nó seguinte (de 0 a 2000), liste os caminhos de um nó ao seguinte e depois escolha o início e o fim. **Verificar rota** diz quantas rotas isso forma e quantos nós cada uma tem. As verificações da Oficina exigem que cada nó aponte para uma fase da mesma campanha ou de uma que vem com o jogo. Um teste de jogo pode jogar a rota desde o início.
 
 Uma rota precisa chegar do início ao fim, sem laços; todo nó precisa estar em alguma rota, e todas as rotas precisam ter o mesmo comprimento. Uma rota cuja fase não está instalada, ou que precisa de algo que esta edição do jogo não tem (relíquias, ou a expansão de covis dos goblins), continua listada na tela da expedição, com o motivo, mas não pode ser iniciada. Os gatilhos de uma fase podem depender do que aconteceu na jornada (as condições `expedition_won` e `expedition_lacks`, cada uma nomeando um nó), e os objetivos *Concluir uma ruína* e *Cortar o suprimento inimigo* (um número de transportadores de suprimentos inimigos mortos antes de entregarem, ou todos os acampamentos que os enviam arrasados) dão uma meta a um nó.
-
----
-
-## Condições de Vitória
-
-Cada nível de campanha pode ter uma das seguintes condições de vitória:
-
-| Condição | Descrição |
-|----------|-----------|
-| **Modo Livre** | Sem condição de vitória específica; jogue livremente |
-| **Destruir Todas as Fortalezas** | Elimine todas as Fortalezas Inimigas no mapa |
-| **Sobreviver por um Tempo Determinado** | Mantenha o Castelo vivo por um tempo determinado |
-| **Acumular Ouro** | Alcance uma quantidade alvo de ouro no seu tesouro |
-| **Destruir Fortaleza Específica** | Destrua todas as Fortalezas Inimigas de um tipo |
-| **Defender o Castelo** | Impeça que o Castelo seja destruído dentro de um tempo determinado |
-| **Coletar Todos os Baús** | Abra todos os baús de tesouro no mapa |
-| **Garantir a rota comercial** | Um número definido de viagens de caravana é pago e todas as fortalezas inimigas do mapa são destruídas |
-| **Limpar uma masmorra** | Um grupo volta de uma masmorra com o espólio um número definido de vezes (ao menos uma) |
-
----
-
-## Estrutura da Campanha
-
-Uma campanha é um projeto próprio: o nome, o autor e a descrição, a lista de fases e um mapa para cada fase. Comece uma com **Novo projeto** em **Criador e Workshop Steam**, ou com **Nova Campanha** na aba Campanhas do gerenciador de mapas, e edite-a no editor de campanhas: o painel ao lado do mapa guarda a campanha e as configurações de cada fase, e salvar as grava na campanha.
-
-### Configurações de Nível
-
-O editor de campanhas nomeia cada configuração como abaixo.
-
-| Configuração | Descrição |
-|-------|-----------|
-| **Título** | Título do nível |
-| **Introdução** | Texto de abertura |
-| **Desfecho** | Texto de conclusão |
-| **Ouro Inicial** | Ouro inicial (0 – 10 milhões) |
-| **Condição de Vitória** | O que vence o nível |
-| **Valor Alvo** | O número da vitória: o tempo a sobreviver (em ticks, 300 por minuto), o ouro a alcançar, as viagens a ver pagas… (0 – 1 bilhão) |
-| **Tipo de Alvo** | O tipo de fortaleza para *Destruir Fortaleza Específica*; logo abaixo aparece se ele é do jogo ou de um plugin e quantas há no mapa |
-| **Construções Desbloqueadas (vazio = todas)** | Restringe as opções de construção do jogador. Uma lista vazia permite todas as construções; o `unlock_building` de um gatilho amplia uma lista que não está vazia. |
-| **Transferir do Nível Anterior** | O que é mantido do nível anterior: **Ouro**, **Aventureiros**, **Pesquisa** e o **Caminho do castelo** (com sua especialidade), cada um marcado ou não. O que um nível transfere é trazido do nível anterior quando o jogador segue direto, e anotado nesse momento; cada nova tentativa do nível começa dessa anotação. Um nível iniciado pelo mapa da campanha não traz nada, e o que um nível não marca (nem a pesquisa nem o caminho do castelo) não sobrevive ao seu mapa. |
-| **Gatilhos** | Eventos programados, feitos no editor de gatilhos (**Editar gatilhos…**). Cada gatilho tem um **ID**, um **Depois de (ID do gatilho)** opcional que o faz esperar outro gatilho, **Disparar apenas uma vez**, uma **Condição** e uma **Ação**, cada uma com seus próprios campos. As condições, como o editor as lista: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. As ações: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` e `bounties_completed` contam a partir do início do nível. Um gatilho que dispara mais de uma vez age a cada momento em que sua condição vale, então a validação recusa o que gera inimigos, paga, publica uma recompensa ou inicia um evento; um encontro com chefe começa uma vez e nunca só depois da própria derrota. Uma onda `spawn_enemies` pode receber um **Alvo de marcha** (o castelo, ou a estrada): ela então marcha sobre o castelo ou sobre o entreposto mais próximo em vez de vagar onde aparece. `reveal` (uma casa e um raio de 1 a 40) mostra um lugar ao jogador: o terreno dentro desse raio fica explorado. `ticks_after_step` conta a partir do momento em que o gatilho indicado em **Depois de** disparou. Um `show_message` pode dar uma chave de idioma em vez do texto, de modo que a mensagem nomeia um painel ou um edifício com as palavras do próprio jogo, no idioma do jogador. `hero_fallen` vale quando tantos heróis caíram; `page_opened`, quando o jogador abriu essa página de um painel lateral (como `tab_vault`, a Câmara do espólio); `dungeon_found`, `dungeon_sent` e `item_given`, quando a entrada de uma masmorra foi vista, um grupo desceu e um herói usa um achado. `grant_item` põe um item na Câmara do espólio. |
-| **Nível inicial do castelo** | O nível do castelo com que a fase começa (1–3); se omitido, uma torre de menagem |
-| **Limite de tempo (ticks; 300 = 1 min)** | Quanto a fase pode durar; se o tempo acabar sem vitória, ela é perdida. *Nenhum*: sem limite |
-| **Conselho das instruções** | O que as instruções aconselham |
-| **Objetivo opcional** | Até dois achados opcionais na fase, cada um com sua casa: um comboio de suprimentos sitiado, um esconderijo guardado ou o tesouro de um covil |
-| **Objetivos extras** | Até 8 condições de vitória adicionais, cada uma com seu **Valor** e seu **Alvo**, e **Obrigatório** ou não; qualquer vitória exceto *Modo Livre*. A fase é vencida quando a vitória principal (exceto *Modo Livre*) e todas as obrigatórias são cumpridas; as opcionais são contadas na linha de objetivo e listadas nos resultados |
-| **Condições de derrota** | Até 4 outras formas de perder: heróis caídos, construções perdidas ou caravanas perdidas atingindo o número definido (**Derrota em**) desde o início da fase |
-| **Desativar laços de heróis** | Nesta fase os heróis não criam laços novos nem convidam companheiros (os laços anteriores continuam) |
-
-Uma campanha também pode ser jogada como desafios independentes, em que vencer um não leva ao próximo; ela pode nomear eventos aleatórios que suas fases nunca sorteiam e os tipos de inimigo que vagam e invadem em suas fases (todos, a menos que nomeie alguns).
-
-:::tip[Suporte a Localização]
-Todo texto de uma campanha pode ser dado como uma chave de idioma, e então aparece no idioma do jogador.
-:::
-
----
-
-## A Campanha da Demo
-
-A campanha de história da Demo é aberta pelo menu principal.
-
-| Missão | Objetivo | Você perde se | Início |
-|---|---|---|---|
-| 1. A primeira coroa | Encontrar o acampamento goblin a leste da torre e fazer com que seja destruído | A torre cair | 1600 de ouro e uma lista curta de construções, mais as ruínas de uma ferraria e de um mercado |
-| 2. Sombras na rota comercial | Concluir três viagens de caravana e destruir o acampamento dos saqueadores | O castelo cair | 2400 de ouro, um castelo de nível 2, uma pequena cidade e duas estradas pavimentadas |
-| 3. A noite de Presa-Rangente | Derrotar o Chefe Presa-Rangente | O castelo cair | 3000 de ouro, um castelo de nível 2 e uma cidade de seis construções |
-
-A missão 1 começa ao lado das ruínas de uma ferraria e de um mercado: a equipe da coroa as reconstrói sem custo, a ferraria primeiro, e o que você colocar, sua primeira guilda também, espera a vez atrás delas, a menos que você marque como prioritário. Na missão 1, mensagens conduzem da primeira guilda ao primeiro herói, ao mercado e ao coletor de impostos. Com cerca de 48 segundos, a coroa coloca por conta própria uma recompensa «Explorar» perto do acampamento; quando um herói a conclui, você é convidado a colocar uma recompensa «Matar» no acampamento. Na missão 2 a coroa manda explorar os dois locais do entreposto, saqueadores emboscam a estrada sul uma vez (anunciado 20 segundos antes) e a primeira construção perdida traz 400 de ouro de ajuda. Na missão 3, um ataque chega pela estrada leste por volta de 3 minutos e 20 segundos, outro pela estrada norte por volta de 8 minutos e 20 segundos, e o Chefe Presa-Rangente por volta de 14 minutos e 20 segundos, cada um anunciado 20 segundos antes; arrasar a fortaleza dele é uma expedição que vale o saque, mas só a derrota dele dá a vitória. As missões 1 e 2 incluem uma Guilda dos Construtores para os consertos; na missão 3 o castelo, já no nível 2, pode seguir seu caminho de imediato, e uma fortaleza arrasada deixa de enviar seus próprios ataques. As missões 2 e 3 mantêm a pesquisa da missão anterior quando você segue direto; cada nova tentativa começa como a primeira, e uma missão escolhida no mapa começa sem ela.
-
-Os desafios são independentes uns dos outros. *Ouro escasso* abre após a missão 2: 600 de ouro, um castelo de nível 2, uma cidade pequena com um entreposto na estrada sul e 15 minutos para arrasar um acampamento goblin e um acampamento de bandidos que ataca a estrada; bandidos testam a estrada duas vezes antes de começarem os ataques do próprio acampamento. *Segure a estrada* abre após a missão 3: o entreposto já está aberto, saqueadores chegam pela estrada sul a cada 100 segundos, um pouco mais fortes a cada vez, e 9 viagens de caravana precisam ser concluídas em 14 minutos e 20 segundos. O Modo Sandbox (na Demo e no jogo completo) não tem objetivo; sua janela inicial permite pedir que o Chefe Presa-Rangente venha uma vez, 20 minutos após o início. Em *Segure a estrada*, cada ataque marcha sobre o entreposto: um entreposto que ninguém defende é arrasado e sua caravana some com ele; não fazer nada é perder o desafio.
-
-Os **desafios de chefe** são escolhidos no menu principal, num mapa de pergaminho próprio. Cada um dos três chefes nomeados — o chefe Presa-Rangente, o escorpião das dunas e o tirano das cinzas — é enfrentado sozinho. Os edifícios e as pesquisas já foram pagos com 14000 de ouro, e os heróis são os que suas guildas recrutam: o chefe chega depois de dez minutos, com a contagem regressiva na linha do objetivo, e uma mensagem avisa um minuto antes. Derrotar o chefe vence. Manter o posto avançado e arrasar o santuário sectário que envia os guardas do tirano são objetivos opcionais: falhar neles nunca faz perder. No Difícil, cada chefe usa seus golpes reforçados nos mesmos limiares de vida.
-
-## Uma missão de reino, passo a passo
-
-1. Em Creator / Workshop escolha **Novo projeto**, depois **Missão de reino**, e uma pasta nova. Você recebe uma fase jogável: uma cidade, um acampamento goblin a leste, as recompensas «Explorar», «Matar» e «Defender» da coroa, duas ondas anunciadas e o chefe como chefe com nome.
-2. Abra-a no editor de campanhas. O formulário da fase tem a história (intro), o conselho das instruções, o ouro inicial e a vitória; abaixo, o nível inicial do castelo, o limite de tempo e até dois achados opcionais com suas casas.
-3. Pinte o mapa: mova a cidade, o covil e as estradas. Um local precisa ser alcançável a partir do castelo; senão, o que está nele é deixado de fora quando a fase começa. Uma construção colocada no mapa pode começar como ruína, com parte do trabalho feita, que a equipe da coroa termina sem custo.
-4. Abra os gatilhos para mudar as mensagens, as recompensas da coroa (`post_bounty`), as ondas (`spawn_enemies`) e quando o chefe chega (`spawn_boss`). A condição `enemy_building_seen` espera até que um covil esteja à vista.
-5. O modelo já nomeia os monstros que vagam pelo mapa e os eventos aleatórios que ele nunca sorteia; mantenha-os ou mude-os.
-6. Valide: as verificações apontam um nível de castelo, um limite de tempo, um achado opcional, um monstro ou um evento errados e a configuração em que estão. Depois jogue a fase pela área de trabalho; a dificuldade escolhida ali define os ataques, as ondas e o ouro inicial.
-7. Publique primeiro em privado e torne público quando jogar do jeito que você quer.
-
-<!-- gameplay-preparation:start -->
-
-Os heróis comparam lojas acessíveis, preços e vagas reais de hospedagem. Após recuar, recuperam-se antes de voltar ao trabalho perigoso; os detalhes da expedição mostram a preparação e os descansos acessíveis. Fases personalizadas podem oferecer até três planos completos de vitória, mantendo os requisitos comuns. Uma fase com uma única condição de vitória ainda é vencida quando o objetivo é alcançado no último instante do seu limite de tempo; planos alternativos mantêm a prioridade da derrota.
-
-Nas regras do editor, *Conclua qualquer plano completo* dá a uma fase até três planos de vitória, cada um com um **ID do plano**, um título e até quatro objetivos próprios (por exemplo, um plano de duas viagens de caravana pagas, outro que arrasa o acampamento goblin); a fase é vencida pelo plano que se completar primeiro. Objetivos que todos os planos compartilham, como *Proteger um edifício indicado*, continuam tendo de ser cumpridos. Toda construção colocada no mapa tem um ID de objetivo próprio, que um objetivo de proteção nomeia como alvo.
-
-Os detalhes da expedição indicam lojas de poções e descansos acessíveis, além da cura e dos escudos aliados aprendidos. As lojas registram visitas totais, trajeto médio e ataques. Os resultados mostram um plano principal e feitos simultâneos, com uma única liquidação básica.
-
-<!-- gameplay-preparation:end -->
 
 ## Farol antigo
 
@@ -284,3 +275,56 @@ A Demo e o jogo completo têm as quatro, e cada uma só se liga onde um mapa, um
 - **Expedições**: rodadas, rotas, uma lista levada de mapa em mapa, novas tentativas e a *Expedição da fronteira* de seis mapas e quatro rotas. Uma rota à qual falte uma fase, ou algo que esta edição do jogo não tem, diz qual, e não é oferecida pela metade.
 
 Fora desta versão: a expansão de outras raças inimigas (só a tenda goblin se expande), mais modelos de ruínas e construções de ruína além do farol, expedições mais longas, mais modelos de expedição e rotas aleatórias.
+
+## Estrutura da Campanha
+
+Uma campanha é um projeto próprio: o nome, o autor e a descrição, a lista de fases e um mapa para cada fase. Comece uma com **Novo projeto** em **Criador e Workshop Steam**, ou com **Nova Campanha** na aba Campanhas do gerenciador de mapas, e edite-a no editor de campanhas: o painel ao lado do mapa guarda a campanha e as configurações de cada fase, e salvar as grava na campanha.
+
+### Configurações de Nível
+
+O editor de campanhas nomeia cada configuração como abaixo.
+
+| Configuração | Descrição |
+|-------|-----------|
+| **Título** | Título do nível |
+| **Introdução** | Texto de abertura |
+| **Desfecho** | Texto de conclusão |
+| **Ouro Inicial** | Ouro inicial (0 – 10 milhões) |
+| **Condição de Vitória** | O que vence o nível |
+| **Valor Alvo** | O número da vitória: o tempo a sobreviver (em ticks, 300 por minuto), o ouro a alcançar, as viagens a ver pagas… (0 – 1 bilhão) |
+| **Tipo de Alvo** | O tipo de fortaleza para *Destruir Fortaleza Específica*; logo abaixo aparece se ele é do jogo ou de um plugin e quantas há no mapa |
+| **Construções Desbloqueadas (vazio = todas)** | Restringe as opções de construção do jogador. Uma lista vazia permite todas as construções; o `unlock_building` de um gatilho amplia uma lista que não está vazia. |
+| **Transferir do Nível Anterior** | O que é mantido do nível anterior: **Ouro**, **Aventureiros**, **Pesquisa** e o **Caminho do castelo** (com sua especialidade), cada um marcado ou não. O que um nível transfere é trazido do nível anterior quando o jogador segue direto, e anotado nesse momento; cada nova tentativa do nível começa dessa anotação. Um nível iniciado pelo mapa da campanha não traz nada, e o que um nível não marca (nem a pesquisa nem o caminho do castelo) não sobrevive ao seu mapa. |
+| **Gatilhos** | Eventos programados, feitos no editor de gatilhos (**Editar gatilhos…**). Cada gatilho tem um **ID**, um **Depois de (ID do gatilho)** opcional que o faz esperar outro gatilho, **Disparar apenas uma vez**, uma **Condição** e uma **Ação**, cada uma com seus próprios campos. As condições, como o editor as lista: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. As ações: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` e `bounties_completed` contam a partir do início do nível. Um gatilho que dispara mais de uma vez age a cada momento em que sua condição vale, então a validação recusa o que gera inimigos, paga, publica uma recompensa ou inicia um evento; um encontro com chefe começa uma vez e nunca só depois da própria derrota. Uma onda `spawn_enemies` pode receber um **Alvo de marcha** (o castelo, ou a estrada): ela então marcha sobre o castelo ou sobre o entreposto mais próximo em vez de vagar onde aparece. `reveal` (uma casa e um raio de 1 a 40) mostra um lugar ao jogador: o terreno dentro desse raio fica explorado. `ticks_after_step` conta a partir do momento em que o gatilho indicado em **Depois de** disparou. Um `show_message` pode dar uma chave de idioma em vez do texto, de modo que a mensagem nomeia um painel ou um edifício com as palavras do próprio jogo, no idioma do jogador. `hero_fallen` vale quando tantos heróis caíram; `page_opened`, quando o jogador abriu essa página de um painel lateral (como `tab_vault`, a Câmara do espólio); `dungeon_found`, `dungeon_sent` e `item_given`, quando a entrada de uma masmorra foi vista, um grupo desceu e um herói usa um achado. `grant_item` põe um item na Câmara do espólio. |
+| **Nível inicial do castelo** | O nível do castelo com que a fase começa (1–3); se omitido, uma torre de menagem |
+| **Limite de tempo (ticks; 300 = 1 min)** | Quanto a fase pode durar; se o tempo acabar sem vitória, ela é perdida. *Nenhum*: sem limite |
+| **Conselho das instruções** | O que as instruções aconselham |
+| **Objetivo opcional** | Até dois achados opcionais na fase, cada um com sua casa: um comboio de suprimentos sitiado, um esconderijo guardado ou o tesouro de um covil |
+| **Objetivos extras** | Até 8 condições de vitória adicionais, cada uma com seu **Valor** e seu **Alvo**, e **Obrigatório** ou não; qualquer vitória exceto *Modo Livre*. A fase é vencida quando a vitória principal (exceto *Modo Livre*) e todas as obrigatórias são cumpridas; as opcionais são contadas na linha de objetivo e listadas nos resultados |
+| **Condições de derrota** | Até 4 outras formas de perder: heróis caídos, construções perdidas ou caravanas perdidas atingindo o número definido (**Derrota em**) desde o início da fase |
+| **Desativar laços de heróis** | Nesta fase os heróis não criam laços novos nem convidam companheiros (os laços anteriores continuam) |
+
+Uma campanha também pode ser jogada como desafios independentes, em que vencer um não leva ao próximo; ela pode nomear eventos aleatórios que suas fases nunca sorteiam e os tipos de inimigo que vagam e invadem em suas fases (todos, a menos que nomeie alguns).
+
+:::tip[Suporte a Localização]
+Todo texto de uma campanha pode ser dado como uma chave de idioma, e então aparece no idioma do jogador.
+:::
+
+## Objetivos
+
+<!-- gameplay-preparation:start -->
+
+Os heróis comparam lojas acessíveis, preços e vagas reais de hospedagem. Após recuar, recuperam-se antes de voltar ao trabalho perigoso; os detalhes da expedição mostram a preparação e os descansos acessíveis. Fases personalizadas podem oferecer até três planos completos de vitória, mantendo os requisitos comuns. Uma fase com uma única condição de vitória ainda é vencida quando o objetivo é alcançado no último instante do seu limite de tempo; planos alternativos mantêm a prioridade da derrota.
+
+Nas regras do editor, *Conclua qualquer plano completo* dá a uma fase até três planos de vitória, cada um com um **ID do plano**, um título e até quatro objetivos próprios (por exemplo, um plano de duas viagens de caravana pagas, outro que arrasa o acampamento goblin); a fase é vencida pelo plano que se completar primeiro. Objetivos que todos os planos compartilham, como *Proteger um edifício indicado*, continuam tendo de ser cumpridos. Toda construção colocada no mapa tem um ID de objetivo próprio, que um objetivo de proteção nomeia como alvo.
+
+Os detalhes da expedição indicam lojas de poções e descansos acessíveis, além da cura e dos escudos aliados aprendidos. As lojas registram visitas totais, trajeto médio e ataques. Os resultados mostram um plano principal e feitos simultâneos, com uma única liquidação básica.
+
+<!-- gameplay-preparation:end -->
+
+## Leia também
+
+- [O que construir primeiro?](../gameplay/getting-started.md)
+- [Há uma rota de fuga?](combat.md)
+- [Como testar a primeira missão?](../development/creator-tutorial.md)
+- [Wayward Crown](../index.md)

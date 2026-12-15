@@ -1,55 +1,72 @@
 ---
 title: "Nemici"
+description: "Quale nemico è più pericoloso?"
 ---
 
-I nemici appaiono naturalmente nelle aree selvagge della mappa, minacciando i tuoi avventurieri e il castello.
+## Quale nemico è più pericoloso?
 
----
+1. Il tuo regno ha individuato una tana. Clicca Livelli (M) per attivare le sovrapposizioni della mappa: minacce note, rifornimenti, oro in transito, lavori della squadra e portata degli incantesimi.
+
+2. Temperamento, velocità e vie di fuga influenzano la furia. Gli eroi furiosi non fuggono. Proteggi i novizi per decreto.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Sistema di combattimento](../systems/combat.md)  ·  [Roccaforti nemiche](../systems/enemy-buildings.md)  ·  [Modalità campagna](../systems/campaigns.md)
+
+</nav>
+
+## Sfide dei boss
+
+| № | Livelli | Consiglio |
+| --- | --- | --- |
+| 1 | **Campo di guerra di Capo Zannastridente** | Lancia avanti le sue guardie, carica un fendente annunciato e, sotto un terzo di salute, si raccoglie per un ultimo assalto disperato. Sfoltisci la scorta con le torri o spezza la sua carica sugli scudi. |
+| 2 | **La conca dello Scorpione delle Dune** | A salute piena il suo carapace respinge i colpi leggeri. Sotto i due terzi avvelena la sabbia e sbuca dal sottosuolo accanto agli eroi (fino a tre volte); sotto un terzo carica dopo un avviso. Tieni vicini i guaritori e stai fuori dal veleno. |
+| 3 | **La vetta del Tiranno di Cenere** | Il suo soffio incenerisce il terreno davanti a sé. Sotto i due terzi sbarra i passaggi col fuoco e richiama guardie dal vicino santuario dei cultisti: radi il santuario per tagliare i rinforzi. Sotto un terzo la sua armatura si incrina. |
 
 ## Tipi di nemici
 
 | Nemico | HP | ATK | DEF | Velocità | XP | Oro | Gittata d'attacco | Visione | Terreno di comparsa | Livello di pericolo | Paura |
 |--------|-----|-----|-----|----------|-----|------|-------------------|---------|---------------------|---------------------|------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Foresta | 1 | 2 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Montagna | 2 | 3 |
-| **Scheletro** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Montagna | 3 | 6 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Foresta | 4 | 7 |
-| **Drago** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Montagna | 5 | 18 |
-| **Lupo crudele** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Foresta | 2 | 5 |
-| **Bruto orchesco** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Montagna | 4 | 9 |
-| **Arciere goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Montagna | 3 | 4 |
-| **Spettro delle sabbie** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 | 9 |
-| **Cultista oscuro** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Foresta | 3 | 8 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Montagna | 5 | 14 |
-| **Ragno gigante** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Foresta | 2 | 6 |
-| **Ratto gigante** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Prateria | 1 | 1 |
-| **Bandito** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Prateria | 2 | 3 |
-| **Arpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Prateria | 3 | 6 |
-| **Picchiere** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Montagna | 3 | 5 |
-| **Portascudo** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Montagna | 4 | 5 |
-| **Guastatore** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Foresta | 4 | 4 |
-| **Bestia d'assedio** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Montagna | 5 | 13 |
-| **Sciamano goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Foresta | 2 | 4 |
-| **Sabotatore bandito** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Foresta | 3 | 4 |
-| **Scorpione velenoso** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 | 6 |
-| **Guardiano di arenaria** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 | 10 |
-| **Trasportatore goblin** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
-| **Necromante nemico** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Montagna | 4 | 11 |
-| **Cacciatore spettrale** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Montagna | 4 | 11 |
-| **Sputatore di veleno** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Palude | 4 | 7 |
-| **Vincolatore di malefici** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Foresta | 4 | 9 |
-| **Pipistrello vampiro** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montagna | 3 | 5 |
-| **Melma fissile** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Palude | 3 | 6 |
-| **Strisciante delle grotte** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Muschio | 2 | 3 |
-| **Errante delle spore** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Muschio | 3 | 6 |
-| **Sciamano micelide** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Muschio | 3 | 5 |
-| **Golem di cristallo** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Fondo di cristallo | 5 | 9 |
-| **Agguato degli abissi** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Fondo di cristallo | 5 | 8 |
-| **Fuoco fatuo di schegge** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Fondo di cristallo | 4 | 7 |
-| **Predatore cieco** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalto | 6 | 11 |
-| **Cucciolo di magma** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalto | 7 | 13 |
-| **Orrore abissale** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
-| **Guardiano degli abissi** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
+| **Slime** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Foresta | 1 | 2 |
+| **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Montagna | 2 | 3 |
+| **Scheletro** | 192 | 2 | 3 | 0.9 | 40 | 20 | 3 | 22 | Montagna | 3 | 6 |
+| **Zombie** | 312 | 3 | 4 | 0.6 | 60 | 30 | 3 | 16 | Foresta | 4 | 7 |
+| **Drago** | 660 | 5 | 6 | 1.4 | 150 | 80 | 16 | 32 | Montagna | 5 | 18 |
+| **Lupo crudele** | 108 | 2 | 2 | 1.6 | 28 | 10 | 3 | 26 | Foresta | 2 | 5 |
+| **Bruto orchesco** | 384 | 4 | 4 | 0.8 | 70 | 35 | 3 | 18 | Montagna | 4 | 9 |
+| **Arciere goblin** | 102 | 2 | 2 | 1.0 | 35 | 15 | 10 | 24 | Montagna | 3 | 4 |
+| **Spettro delle sabbie** | 168 | 3 | 2 | 1.0 | 38 | 22 | 3 | 13 | Deserto | 3 | 9 |
+| **Cultista oscuro** | 96 | 4 | 2 | 0.8 | 42 | 25 | 11 | 16 | Foresta | 3 | 8 |
+| **Troll** | 744 | 6 | 4 | 0.7 | 160 | 90 | 3 | 12 | Montagna | 5 | 14 |
+| **Ragno gigante** | 90 | 2 | 2 | 1.3 | 24 | 9 | 3 | 11 | Foresta | 2 | 6 |
+| **Ratto gigante** | 54 | 1 | 1 | 1.4 | 12 | 4 | 3 | 10 | Prateria | 1 | 1 |
+| **Bandito** | 120 | 2 | 2 | 1.1 | 26 | 16 | 3 | 12 | Prateria | 2 | 3 |
+| **Arpia** | 114 | 3 | 2 | 1.8 | 36 | 18 | 3 | 14 | Prateria | 3 | 6 |
+| **Picchiere** | 180 | 2 | 3 | 0.9 | 34 | 18 | 3 | 12 | Montagna | 3 | 5 |
+| **Portascudo** | 264 | 2 | 4 | 0.8 | 40 | 20 | 3 | 12 | Montagna | 4 | 5 |
+| **Guastatore** | 108 | 1 | 2 | 1.0 | 36 | 22 | 3 | 12 | Foresta | 4 | 4 |
+| **Bestia d'assedio** | 624 | 4 | 3 | 0.5 | 110 | 55 | 3 | 12 | Montagna | 5 | 13 |
+| **Sciamano goblin** | 120 | 1 | 2 | 0.8 | 26 | 15 | 3 | 12 | Foresta | 2 | 4 |
+| **Sabotatore bandito** | 168 | 1 | 2 | 1.0 | 32 | 20 | 3 | 16 | Foresta | 3 | 4 |
+| **Scorpione velenoso** | 156 | 2 | 2 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 | 6 |
+| **Guardiano di arenaria** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 | 10 |
+| **Trasportatore goblin** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Necromante nemico** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Montagna | 4 | 11 |
+| **Cacciatore spettrale** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Montagna | 4 | 11 |
+| **Sputatore di veleno** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Palude | 4 | 7 |
+| **Vincolatore di malefici** | 132 | 2 | 2 | 0.8 | 52 | 32 | 9 | 16 | Foresta | 4 | 9 |
+| **Pipistrello vampiro** | 96 | 3 | 2 | 1.8 | 30 | 16 | 3 | 16 | Montagna | 3 | 5 |
+| **Melma fissile** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Palude | 3 | 6 |
+| **Strisciante delle grotte** | 84 | 2 | 2 | 1.2 | 14 | 6 | 3 | 12 | Muschio | 2 | 3 |
+| **Errante delle spore** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Muschio | 3 | 6 |
+| **Sciamano micelide** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Muschio | 3 | 5 |
+| **Golem di cristallo** | 528 | 3 | 5 | 0.4 | 92 | 40 | 3 | 12 | Fondo di cristallo | 5 | 9 |
+| **Agguato degli abissi** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Fondo di cristallo | 5 | 8 |
+| **Fuoco fatuo di schegge** | 144 | 3 | 2 | 0.95 | 62 | 30 | 9 | 16 | Fondo di cristallo | 4 | 7 |
+| **Predatore cieco** | 468 | 4 | 3 | 1.25 | 122 | 50 | 3 | 22 | Basalto | 6 | 11 |
+| **Cucciolo di magma** | 516 | 4 | 3 | 0.7 | 142 | 60 | 9 | 18 | Basalto | 7 | 13 |
+| **Orrore abissale** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
+| **Guardiano degli abissi** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
 
 **L'armata**: quattro nemici combattono come linea e come truppa d'assedio. Il colpo di un Picchiere trattiene per un momento l'eroe che lo riceve. Un Portascudo alza ogni tanto uno scudo su di sé e sui mostri accanto. Un Guastatore piazza una carica segnata sul terreno prima di esplodere (non esplode mai se cade prima) e colpisce gli edifici tre volte più forte. Una Bestia d'assedio è lenta, dura da abbattere e colpisce gli edifici quattro volte più forte.
 
@@ -66,8 +83,6 @@ Man mano che la tua gilda cresce (avventurieri più Mercati), alcuni mostri appa
 | **Veterano** | 8 | 16% | ×1,5 | ×1,25 | ×1,2 | ×1,6 | ×1,8 | +2 |
 | **Élite** | 22 | 8% | ×2,5 | ×1,6 | ×1,5 | ×2,5 | ×3 | +4 |
 | **Campione** | 45 | 3% | ×4,5 | ×2,2 | ×2 | ×4 | ×6 | +6 |
-
----
 
 ## Comportamento dei nemici
 
@@ -91,8 +106,6 @@ I nemici attaccano i bersagli nel seguente ordine:
 
 Quando si attiva un evento di invasione, i nemici si dirigono direttamente verso il castello del giocatore lungo il percorso più breve.
 
----
-
 ## Comparsa dei nemici
 
 | Impostazione | Valore |
@@ -115,8 +128,6 @@ I nemici appaiono in base al **tipo di terreno**:
 :::note[Draghi]
 Draghi e Troll sono i nemici più pericolosi (livello di pericolo 5). Con una gittata d'attacco di 16, 550 HP e vampate di fuoco come proiettili, è meglio affrontare i Draghi con avventurieri a distanza e torri di frecce; il Troll ha più HP e attacco, ma deve avvicinarsi.
 :::
-
----
 
 ## Meccaniche speciali del drago
 
@@ -188,3 +199,10 @@ Lo Scorpione delle dune dissotterra la sua covata in ogni fase: quattro scorpion
 **Cerchio dei malefici** — I vincolatori di malefici marchiano gli eroi, che per un momento subiscono più danni, e i cultisti marciano con loro. Una purificazione toglie il maleficio; colpisci i vincolatori prima che cada.
 
 **Grotta dei pipistrelli** — I pipistrelli vampiro escono veloci in sciame e si curano con ciò che mordono. Gli scudi negano loro il pasto; arcieri e torri li abbattono.
+
+## Continua a leggere
+
+- [C’è una via di fuga?](../systems/combat.md)
+- [Come fermo le incursioni?](../systems/enemy-buildings.md)
+- [Cosa richiede la prossima missione?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

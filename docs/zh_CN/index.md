@@ -1,45 +1,42 @@
 ---
 title: "不驯之冠 Wayward Crown"
+description: "王国遇到麻烦，先查哪里？"
 ---
 
-**不驯之冠**是一款模拟经营游戏。你扮演不驯之冠的管理者，通过悬赏、建筑与经济手段**间接引导**一群拥有自主意志的冒险者。你无法直接控制任何角色——只能观察并操控整个冒险者生态系。
+## 王国遇到麻烦，先查哪里？
 
----
+先建兵营，再放一面探索旗。遇到问题时，从下面找出和你当前情况相符的提问。
 
-## 核心特色
+<nav class="guide-links" data-search="搜寻" aria-label="接着看">
 
-- **间接控制** — 冒险者依据自身性格与需求自主行动，你只能通过奖金、建筑与研究来影响他们
-- **丰富的随机事件** — 超过 50 种事件，从血月到宝箱雨，每场游戏都不同
-- **深度经济系统** — 平衡悬赏支出、建筑投资、市场税收与冒险者消费
-- **大规模战斗** — 支持数千名冒险者与上万敌人同时在场
-- **自制关卡** — 内建地图编辑器与战役编辑器，打造并分享你自己的剧本
-- **插件系统** — 修改内置的职业、敌人与建筑，新增语言包，用游戏自带的创作工具就能完成
-- **15 种语言** — 英文、繁中、简中、日文、韩文、俄文、德文、法文等
+[新手入门](gameplay/getting-started.md)  ·  [战役模式](systems/campaigns.md)  ·  [悬赏系统](gameplay/bounties.md)
 
----
+</nav>
 
-## 游戏模式
+## 新手入门
 
-| 模式 | 说明 |
-|------|------|
-| **教学** | 主菜单最上面的按钮：六个章节一步步教你怎么玩 |
-| **沙盒模式** | 在随机生成的大型地图上从零开始经营的王国，可调整难度与地图大小，并有可选的 BOSS |
-| **自定义地图** | 载入以地图编辑器制作的关卡 |
-| **战役** | 多关卡剧本，内建教学战役（6 关） |
-| **读取存档** | 继续先前的游戏进度 |
+- **[第一天先建什么？](gameplay/getting-started.md)** · 新手入门
+- **[下一关要做什么？](systems/campaigns.md)** · 战役模式
+- **[看得到目标却走不过去？](systems/maps.md)** · 地图与地形
+- **[工地一直没动静？](gameplay/buildings.md)** · 建筑
 
----
+## 悬赏系统
 
-## 快速导览
+- **[插了旗却没人接任务？](gameplay/bounties.md)** · 悬赏系统
+- **[英雄为什么离开队伍？](gameplay/adventurers.md)** · 冒险者
+- **[英雄能安全撤退吗？](systems/combat.md)** · 战斗系统
+- **[哪些敌人最危险？](gameplay/enemies.md)** · 敌人
+- **[怎么阻止连续袭击？](systems/enemy-buildings.md)** · 敌方据点
 
+## 装备与商店
 
-- ⚔️ **[新手入门](gameplay/getting-started.md)** — 第一场游戏该怎么玩
-- 👤 **[冒险者](gameplay/adventurers.md)** — 6 大职业详解
-- 👹 **[敌人](gameplay/enemies.md)** — 敌人种类与威胁等级
-- 🏠 **[建筑](gameplay/buildings.md)** — 所有建筑功能与升级
-- 🚩 **[悬赏系统](gameplay/bounties.md)** — 如何有效运用悬赏
-- ⚡ **[战斗系统](systems/combat.md)** — 战斗机制深入解析
-- 🎲 **[随机事件](systems/events.md)** — 50+ 种事件一览
-- 📚 **[研究与技能](systems/research.md)** — 图书馆技能树
-- 💀 **[敌方据点](systems/enemy-buildings.md)** — 据点攻略指南
-- 🧩 **[插件开发](development/plugins.md)** — 为游戏加入自定义内容
+- **[商店的收入什么时候进国库？](gameplay/equipment.md)** · 装备与商店
+- **[在哪里购买研究？](systems/research.md)** · 研究与技能
+- **[哪些事件可以晚点处理？](systems/events.md)** · 随机事件
+
+## 地图与战役编辑器
+
+- **[怎么做一张能玩的地图？](development/editors.md)** · 地图与战役编辑器
+- **[如何测试第一个任务？](development/creator-tutorial.md)** · 创作者教程
+- **[启用插件后没有变化？](development/plugins.md)** · 插件开发
+- **[怎么切换游戏语言？](development/i18n.md)** · 多语言

@@ -1,229 +1,85 @@
 ---
 title: "Aventuriers"
+description: "Pourquoi un héros quitte-t-il le groupe ?"
 ---
 
-Les aventuriers sont le cœur du jeu. Ils ont un libre arbitre et prennent des décisions basées sur leur personnalité, leurs besoins et leur état actuel.
+## Pourquoi un héros quitte-t-il le groupe ?
 
----
+1. Les héros qui combattent côte à côte se souviennent les uns des autres. Consultez le panneau d'un héros pour voir ses compagnons et leur état ; les compagnons se couvrent mutuellement.
+
+2. Un héros a perdu sa guilde. Le château l'abrite brièvement ; offrez-lui une guilde de sa classe avec une place libre, ou il partira. Consultez les Registres (L) pour voir les héros sans guilde.
+
+3. Un héros envisage de partir. Son panneau indique pourquoi et combien de temps il patientera ; consultez les Registres (L) pour lister tous ceux qui posent leur préavis.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Équipement et boutiques](equipment.md)  ·  [Système de combat](../systems/combat.md)  ·  [Recherche et compétences](../systems/research.md)
+
+</nav>
 
 ## Aperçu des classes
-
-| Classe | Stat principal | L'attaque évolue avec | Portée d'attaque | Bâtiment de recrutement | Traits |
-|--------|---------------|----------------------|-----------------|------------------------|--------|
-| **Guerrier** | STR | Force | 3 | Caserne | HP élevés, attaque élevée, combat au corps à corps |
-| **Mage** | INT | Intelligence | 12 | Tour de mage | Attaques magiques à distance, HP faibles |
-| **Rôdeur** | AGI | Agilité | 11 | Cabane du rôdeur | Attaques à l'arc à distance, grande curiosité |
-| **Garde** | STR | Force | 3 | Poste de garde | Patrouille les bâtiments de la ville, ne quitte jamais la ville |
-| **Bâtisseur** | AGI | — | 3 | Guilde des bâtisseurs | Répare les bâtiments ; ne combat que le monstre qui l'attaque |
-| **Voleur** | AGI | Agilité | 3 | Guilde des voleurs | Cupide et insaisissable, HP faibles |
-
-:::note[Portée d'attaque]
-Le Rôdeur (flèches), le Mage (boules de feu), l'Éclaireur (javelots), le Garde des routes (carreaux d'arbalète) et l'Adepte (éclats de lumière) attaquent avec des projectiles, chacun avec le sien. Les autres classes qui combattent se battent au corps à corps : elles frappent jusqu'à 3 cases de distance et infligent des dégâts doublés.
-:::
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
 Toutes les classes de héros du jeu, écrites à partir de ses données : les six que tout royaume recrute, puis celles que recrutent les bâtiments propres à une voie du château.
 
 | Classe | Voie du château | Recrutée à | Santé | Attaque | Portée d'attaque | Compétences |
 |---|---|---|---|---|---|---|
-| **Guerrier** | — | Caserne | 70–150 | FOR | 3 | Frappe puissante, Mur de boucliers, Berserker, Seigneur de guerre, Cri de guerre |
-| **Mage** | — | Tour de mage | 25–65 | INT | 12 | Trait de feu, Bouclier de mana, Éclair en chaîne, Archimage, Tornade de feu |
-| **Rôdeur** | — | Cabane du rôdeur | 45–100 | AGI | 11 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Brise-vent |
-| **Garde** | — | Poste de garde | 50–120 | FOR | 3 | Vigilance, Fortifier, Provocation, Bastion, Garde rapprochée |
-| **Bâtisseur** | — | Guilde des bâtisseurs | 30–70 | — | 3 | Réparation rapide, Renforcer, Maîtrise artisanale, Architecte, Réparation d'urgence |
-| **Voleur** | — | Guilde des voleurs | 35–80 | AGI | 3 | Coup dans le dos, Évasion, Coupe-bourse, Danse de l'ombre, S'éclipser |
-| **Chevalier au bouclier** | Gardien | Bastion | 90–170 | FOR | 3 | Vigilance, Mur de boucliers, Provocation, Bastion, Bouclier du serment, Serment du remplaçant, À la rescousse |
-| **Hospitalier** | Gardien | Sanctuaire | 50–100 | INT | 3 | Vigilance, Bouclier de mana, Fortifier, Bastion, Prière de guérison |
-| **Éclaireur** | Contrées sauvages | Camp sauvage | 50–105 | AGI | 11 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Marque du chasseur |
-| **Gardien des bêtes** | Contrées sauvages | Pavillon des bêtes | 65–135 | FOR | 3 | Frappe puissante, Évasion, Berserker, Œil de l'aigle, Frappe du faucon, Pistage, Compagnon animal, Couverture du compagnon, Soins aux herbes |
-| **Chevalier des tombes** | Mort-vivant | Ossuaire | 95–175 | FOR | 3 | Frappe puissante, Mur de boucliers, Berserker, Seigneur de guerre, Armure d'os |
-| **Nécromancien** | Mort-vivant | Crypte | 40–90 | INT | 3 | Trait de feu, Bouclier de mana, Éclair en chaîne, Archimage, Sceau de flétrissure, Garde d'os, Dette d'âme |
-| **Prévôt** | Ordre | Prévôté | 80–155 | FOR | 3 | Vigilance, Mur de boucliers, Provocation, Seigneur de guerre, Bouclage, Ordre de rassemblement, Ronde d'alarme |
-| **Garde des routes** | Ordre | Poste de péage | 55–115 | AGI | 10 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Garde du convoi |
-| **Juré de guerre** | Bravoure | Halle de guerre | 85–165 | FOR | 3 | Frappe puissante, Évasion, Berserker, Seigneur de guerre, Coup fendant, À l'assaut des murs, Frénésie sanglante |
-| **Porte-bannière** | Bravoure | Intendance | 70–140 | FOR | 3 | Frappe puissante, Mur de boucliers, Provocation, Seigneur de guerre, Rugissement inflexible |
-| **Lame-sort** | Arcanes | Académie | 60–125 | INT | 3 | Trait de feu, Évasion, Éclair en chaîne, Archimage, Lumière déchirante, Pas de phase, Riposte runique |
-| **Adepte** | Arcanes | Flèche | 40–88 | INT | 11 | Trait de feu, Bouclier de mana, Éclair en chaîne, Archimage, Garde runique |
-| **Escorteur** | Commerce | Guilde marchande | 80–150 | FOR | 3 | Vigilance, Mur de boucliers, Provocation, Bastion, Garde des marchandises, Marche forcée, Service d'escorte |
-| **Caravanier** | Commerce | Dépôt caravanier | 55–115 | AGI | 3 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Marque de route |
-| **Inquisiteur** | Tyrannie | Tribunal | 65–130 | INT | 3 | Trait de feu, Bouclier de mana, Provocation, Archimage, Marque d'effroi, Serment de fer |
-| **Exécuteur** | Tyrannie | Bureau des levées | 90–170 | FOR | 3 | Frappe puissante, Mur de boucliers, Berserker, Seigneur de guerre, Verdict des chaînes |
-| **Alchimiste** | — | Guilde des alchimistes | 45–85 | INT | 8 | Fléchettes mesurées, Tablier de terrain, Dosage précis, Maître distillateur, Alchimie de terrain |
-| **Nain** | — | Salle naine | 90–150 | FOR | 3 | Né de la pierre, Barbe de fer, Rythme du marteau, Cœur de la montagne, Brise-terre, Peau de pierre |
-| **Druide** | — | Bosquet druidique | 55–95 | INT | 8 | Peau d'écorce, Vigueur sauvage, Tempête de feuilles, Cœur du bois, Racines enlaçantes, Régénération, Éclat d'épines |
+| **Guerrier** | — | Caserne | 56–120 | FOR | 3 | Frappe puissante, Mur de boucliers, Berserker, Seigneur de guerre, Cri de guerre |
+| **Mage** | — | Tour de mage | 20–52 | INT | 12 | Trait de feu, Bouclier de mana, Éclair en chaîne, Archimage, Tornade de feu |
+| **Rôdeur** | — | Cabane du rôdeur | 36–80 | AGI | 11 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Brise-vent |
+| **Garde** | — | Poste de garde | 40–96 | FOR | 3 | Vigilance, Fortifier, Provocation, Bastion, Garde rapprochée |
+| **Bâtisseur** | — | Guilde des bâtisseurs | 24–56 | — | 3 | Réparation rapide, Renforcer, Maîtrise artisanale, Architecte, Réparation d'urgence |
+| **Voleur** | — | Guilde des voleurs | 28–64 | AGI | 3 | Coup dans le dos, Évasion, Coupe-bourse, Danse de l'ombre, S'éclipser |
+| **Chevalier au bouclier** | Gardien | Bastion | 72–136 | FOR | 3 | Vigilance, Mur de boucliers, Provocation, Bastion, Bouclier du serment, Serment du remplaçant, À la rescousse |
+| **Hospitalier** | Gardien | Sanctuaire | 40–80 | INT | 3 | Vigilance, Bouclier de mana, Fortifier, Bastion, Prière de guérison |
+| **Éclaireur** | Contrées sauvages | Camp sauvage | 40–84 | AGI | 11 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Marque du chasseur |
+| **Gardien des bêtes** | Contrées sauvages | Pavillon des bêtes | 52–108 | FOR | 3 | Frappe puissante, Évasion, Berserker, Œil de l'aigle, Frappe du faucon, Pistage, Compagnon animal, Couverture du compagnon, Soins aux herbes |
+| **Chevalier des tombes** | Mort-vivant | Ossuaire | 76–140 | FOR | 3 | Frappe puissante, Mur de boucliers, Berserker, Seigneur de guerre, Armure d'os |
+| **Nécromancien** | Mort-vivant | Crypte | 32–72 | INT | 3 | Trait de feu, Bouclier de mana, Éclair en chaîne, Archimage, Sceau de flétrissure, Garde d'os, Dette d'âme |
+| **Prévôt** | Ordre | Prévôté | 64–124 | FOR | 3 | Vigilance, Mur de boucliers, Provocation, Seigneur de guerre, Bouclage, Ordre de rassemblement, Ronde d'alarme |
+| **Garde des routes** | Ordre | Poste de péage | 44–92 | AGI | 10 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Garde du convoi |
+| **Juré de guerre** | Bravoure | Halle de guerre | 68–132 | FOR | 3 | Frappe puissante, Évasion, Berserker, Seigneur de guerre, Coup fendant, À l'assaut des murs, Frénésie sanglante |
+| **Porte-bannière** | Bravoure | Intendance | 56–112 | FOR | 3 | Frappe puissante, Mur de boucliers, Provocation, Seigneur de guerre, Rugissement inflexible |
+| **Lame-sort** | Arcanes | Académie | 48–100 | INT | 3 | Trait de feu, Évasion, Éclair en chaîne, Archimage, Lumière déchirante, Pas de phase, Riposte runique |
+| **Adepte** | Arcanes | Flèche | 32–70 | INT | 11 | Trait de feu, Bouclier de mana, Éclair en chaîne, Archimage, Garde runique |
+| **Escorteur** | Commerce | Guilde marchande | 64–120 | FOR | 3 | Vigilance, Mur de boucliers, Provocation, Bastion, Garde des marchandises, Marche forcée, Service d'escorte |
+| **Caravanier** | Commerce | Dépôt caravanier | 44–92 | AGI | 3 | Tir précis, Évasion, Tir multiple, Œil de l'aigle, Marque de route |
+| **Inquisiteur** | Tyrannie | Tribunal | 52–104 | INT | 3 | Trait de feu, Bouclier de mana, Provocation, Archimage, Marque d'effroi, Serment de fer |
+| **Exécuteur** | Tyrannie | Bureau des levées | 72–136 | FOR | 3 | Frappe puissante, Mur de boucliers, Berserker, Seigneur de guerre, Verdict des chaînes |
+| **Alchimiste** | — | Guilde des alchimistes | 36–68 | INT | 8 | Fléchettes mesurées, Tablier de terrain, Dosage précis, Maître distillateur, Alchimie de terrain |
+| **Nain** | — | Salle naine | 72–120 | FOR | 3 | Né de la pierre, Barbe de fer, Rythme du marteau, Cœur de la montagne, Brise-terre, Peau de pierre |
+| **Druide** | — | Bosquet druidique | 44–76 | INT | 8 | Peau d'écorce, Vigueur sauvage, Tempête de feuilles, Cœur du bois, Racines enlaçantes, Régénération, Éclat d'épines |
 <!-- hero-classes:end -->
-
----
 
 ## Statistiques détaillées
 
-### Guerrier
-
-| Stat | Plage |
-|------|-------|
-| HP | 70 – 150 |
-| STR | 8 – 22 |
-| AGI | 3 – 12 |
-| INT | 1 – 8 |
-| LCK | 1 – 10 |
-
-**Tendances de personnalité** : Gloire élevée (0,5–1,0), cupidité modérée (0,2–0,8), faible curiosité (0,0–0,2)
-
-**Arbre de compétences** :
-
-| Niveau | Compétence | Effet |
-|--------|-----------|--------|
-| 3 | Frappe puissante | Attaque ×1,15 |
-| 6 | Mur de boucliers | Défense +5 |
-| 10 | Berserker | Attaque ×1,3, HP ×0,9 |
-| 15 | Seigneur de guerre | Attaque ×1,5, Défense +8 |
-
-### Mage
-
-| Stat | Plage |
-|------|-------|
-| HP | 25 – 65 |
-| STR | 1 – 3 |
-| AGI | 1 – 8 |
-| INT | 12 – 28 |
-| LCK | 3 – 14 |
-
-**Tendances de personnalité** : Sécurité élevée (0,3–0,9), curiosité modérée (0,1–0,3)
-
-**Arbre de compétences** :
-
-| Niveau | Compétence | Effet |
-|--------|-----------|--------|
-| 3 | Trait de feu | Attaque +5 |
-| 6 | Bouclier de mana | Défense +4 |
-| 10 | Éclair en chaîne | Attaque ×1,4 |
-| 15 | Archimage | Attaque ×1,6, Attaque +8 |
-
-### Rôdeur
-
-| Stat | Plage |
-|------|-------|
-| HP | 45 – 100 |
-| STR | 4 – 14 |
-| AGI | 8 – 20 |
-| INT | 3 – 12 |
-| LCK | 3 – 14 |
-
-**Tendances de personnalité** : Curiosité très élevée (0,7–1,0), faible sécurité (0,0–0,4)
-
-**Arbre de compétences** :
-
-| Niveau | Compétence | Effet |
-|--------|-----------|--------|
-| 3 | Tir précis | Attaque +4 |
-| 6 | Évasion | Taux d'esquive +15% |
-| 10 | Tir multiple | Attaque ×1,35 |
-| 15 | Œil de l'aigle | Attaque ×1,5, Taux critique +20% |
-
-### Garde
-
-| Stat | Plage |
-|------|-------|
-| HP | 50 – 120 |
-| STR | 3 – 10 |
-| AGI | 2 – 8 |
-| INT | 1 – 5 |
-| LCK | 1 – 6 |
-
-**Tendances de personnalité** : Sécurité très élevée (0,5–1,0), aucune curiosité
-
-**Comportement spécial** : Automatiquement assigné à patrouiller les bâtiments ; ne quittera pas son poste pour poursuivre des ennemis éloignés.
-
-**Arbre de compétences** :
-
-| Niveau | Compétence | Effet |
-|--------|-----------|--------|
-| 3 | Vigilance | Défense +3 |
-| 6 | Fortifier | HP ×1,2 |
-| 10 | Provocation | Défense +6, Attaque +3 |
-| 15 | Bastion | HP ×1,4, Défense +10 |
-
-### Bâtisseur
-
-| Stat | Plage |
-|------|-------|
-| HP | 30 – 70 |
-| STR | 1 – 6 |
-| AGI | 4 – 14 |
-| INT | 2 – 8 |
-| LCK | 2 – 10 |
-
-**Tendances de personnalité** : Sécurité très élevée (0,8–1,0), aucune curiosité, aucune gloire
-
-**Comportement spécial** : Ne combat jamais de lui-même, seulement le monstre qui l'attaque. Se déplace automatiquement vers les bâtiments endommagés pour les réparer.
-
-**Arbre de compétences** :
-
-| Niveau | Compétence | Effet |
-|--------|-----------|--------|
-| 3 | Réparation rapide | Vitesse de réparation ×1,3 |
-| 6 | Renforcer | Vitesse de réparation ×1,5 |
-| 10 | Maîtrise artisanale | Vitesse de réparation ×2,0 |
-| 15 | Architecte | Vitesse de réparation ×2,5, HP ×1,3 |
-
-### Voleur
-
-| Stat | Plage |
-|------|-------|
-| HP | 35 – 80 |
-| STR | 4 – 12 |
-| AGI | 12 – 30 |
-| INT | 3 – 12 |
-| LCK | 6 – 18 |
-
-**Tendances de personnalité** : Cupidité très élevée (0,75–1,0), sécurité élevée (0,5–1,0), curiosité modérée (0,3–0,7), faible gloire (0,0–0,3)
-
-**Comportement spécial** : Sa défense repose sur l'esquive (10 % + 1 % par point d'AGI) plutôt que sur les HP, et sa cupidité l'attire vers les primes les mieux payées.
-
-**Arbre de compétences** :
-
-| Niveau | Compétence | Effet |
-|--------|-----------|--------|
-| 3 | Coup dans le dos | Taux critique +12% |
-| 6 | Évasion | Taux d'esquive +10% |
-| 10 | Coupe-bourse | Taux critique +20%, Attaque ×1,15 |
-| 15 | Danse de l'ombre | Taux d'esquive +18%, Attaque ×1,35 |
-
----
-
-## Système d'états
-
-Les détails d'un héros disent ce qu'il fait. Depuis **Inactif**, il part – **En route vers la prime**, **Exploration**, **En patrouille** ou **Réparation** (le Bâtisseur seulement) – ou passe **Au combat** ; après un combat vient le **Retour** chez lui, puis **Au repos**, et il redevient **Inactif**.
-
----
-
-## Système d'hébergement
-
-- Les aventuriers vont se reposer et se soigner quand leurs PV sont bas, au lieu le plus proche qui a de la place : leur propre guilde (celle qui les a recrutés, ou celle où ils ont emménagé), une auberge ou un camp sauvage. Le château n'héberge qu'un héros sans guilde ; celui dont la guilde est pleine y attend un lit. Entre lieux presque aussi proches, leur guilde passe en premier (elle compte 8 cases plus près) ; celui qui fuit pour sa vie prend le plus proche
-- Les aventuriers hébergés entrent dans l'état **Au repos** : ils disparaissent de la carte et deviennent invulnérables
-- Chaque bâtiment peut héberger jusqu'à **3** occupants
-- Si un bâtiment est détruit, tous les occupants à l'intérieur sont immédiatement libérés
-- Les aventuriers quittent l'hébergement automatiquement une fois leurs HP entièrement restaurés
-
----
-
-## Système de niveaux
-
-| Élément | Description |
-|---------|-------------|
-| Niveau maximum | 20 |
-| XP de base | 40 XP (pour atteindre le Nv. 2) |
-| XP jusqu'au niveau suivant | 40, multiplié par 1,6 pour chaque niveau après le premier (40 au niveau 1, 64 au niveau 2, environ 102 au niveau 3) |
-| XP d'élimination | Varie selon le type d'ennemi (10 – 160 XP) |
-| XP de combat | Chaque coup accorde 1/5 des XP d'élimination |
-| Victoire partagée | L'or et l'XP d'une victoire sont partagés sans rien ajouter : le héros qui a porté le dernier coup garde 60 % quand d'autres y ont part, et le reste va à parts égales à 3 héros au plus qui combattent à moins de 6 cases ou qui, à moins de 10 cases, ont pris soin d'un autre héros dans les 30 dernières secondes |
-| XP de prime | Exploration 15 XP, Défense 25 XP, Élimination 30 XP |
-
-Lors d'une montée de niveau, les statistiques principales et secondaires augmentent ainsi que les HP.
-
-**Arbre de compétences** : les compétences d'une classe forment un arbre, pas un nombre fixe d'emplacements : chaque compétence a le niveau auquel elle s'apprend et peut en exiger d'autres d'abord, et un arbre est aussi grand que sa classe a de compétences. Un héros apprend toute compétence que son niveau et ce qu'il a déjà appris permettent. Son panneau montre l'arbre : en gras ce qu'il possède, en gris ce qui reste à venir avec le niveau où cela arrive, chacune sous la compétence qu'elle exige. Une compétence marquée (active) est lancée par le héros lui-même ; les autres changent ses chiffres pour de bon. Un héros d'une voie du château (les seize classes que recrutent les bâtiments des voies) peut lancer sa première compétence active dès le niveau 1, mais affaiblie : à moitié de sa force jusqu'au niveau 3, aux trois quarts dès le niveau 4 et à pleine force dès le niveau 7 ; son panneau indique sa force actuelle. Un ralliement ou un ralentissement grandit en durée, toute autre compétence en effet.
-
----
+| Classe | HP | STR | AGI | INT | LCK |
+| --- | --- | --- | --- | --- | --- |
+| Guerrier | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
+| Mage | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
+| Rôdeur | 36–80 | 1–4 | 2–5 | 1–3 | 1–4 |
+| Garde | 40–96 | 1–3 | 1–2 | 1–2 | 1–2 |
+| Bâtisseur | 24–56 | 1–2 | 1–4 | 1–2 | 1–3 |
+| Voleur | 28–64 | 1–3 | 2–6 | 1–3 | 2–5 |
+| Chevalier au bouclier | 72–136 | 2–5 | 1–2 | 1–2 | 1–2 |
+| Hospitalier | 40–80 | 1–3 | 1–3 | 2–5 | 1–3 |
+| Éclaireur | 40–84 | 1–4 | 3–6 | 1–3 | 1–4 |
+| Gardien des bêtes | 52–108 | 2–5 | 2–4 | 1–2 | 1–3 |
+| Chevalier des tombes | 76–140 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Nécromancien | 32–72 | 1–2 | 1–3 | 3–6 | 1–3 |
+| Prévôt | 64–124 | 2–5 | 1–3 | 1–3 | 1–3 |
+| Garde des routes | 44–92 | 2–4 | 2–5 | 1–3 | 1–3 |
+| Juré de guerre | 68–132 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Porte-bannière | 56–112 | 2–5 | 2–4 | 1–3 | 1–3 |
+| Lame-sort | 48–100 | 2–4 | 2–4 | 2–5 | 1–3 |
+| Adepte | 32–70 | 1–2 | 1–3 | 3–6 | 1–4 |
+| Escorteur | 64–120 | 2–5 | 1–3 | 1–2 | 1–3 |
+| Caravanier | 44–92 | 2–4 | 2–5 | 1–3 | 2–4 |
+| Inquisiteur | 52–104 | 2–4 | 1–3 | 2–5 | 1–3 |
+| Exécuteur | 72–136 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Alchimiste | 36–68 | 1–2 | 2–4 | 3–5 | 1–3 |
+| Nain | 72–120 | 2–4 | 1–2 | 1–2 | 1–3 |
+| Druide | 44–76 | 1–2 | 2–3 | 2–5 | 1–3 |
 
 ## Système de personnalité
 
@@ -251,7 +107,32 @@ Les détails d'un héros donnent chaque valeur en un mot : **faible** sous 0,35,
 - Les héros de niveau inférieur à 8 refusent les primes situées dans une zone d'avertissement
 - Un aventurier prend la prime au score le plus élevé, si ce score dépasse 0,1
 
----
+## Système d'états
+
+Les détails d'un héros disent ce qu'il fait. Depuis **Inactif**, il part – **En route vers la prime**, **Exploration**, **En patrouille** ou **Réparation** (le Bâtisseur seulement) – ou passe **Au combat** ; après un combat vient le **Retour** chez lui, puis **Au repos**, et il redevient **Inactif**.
+
+## Système d'hébergement
+
+- Les aventuriers vont se reposer et se soigner quand leurs PV sont bas, au lieu le plus proche qui a de la place : leur propre guilde (celle qui les a recrutés, ou celle où ils ont emménagé), une auberge ou un camp sauvage. Le château n'héberge qu'un héros sans guilde ; celui dont la guilde est pleine y attend un lit. Entre lieux presque aussi proches, leur guilde passe en premier (elle compte 8 cases plus près) ; celui qui fuit pour sa vie prend le plus proche
+- Les aventuriers hébergés entrent dans l'état **Au repos** : ils disparaissent de la carte et deviennent invulnérables
+- Chaque bâtiment peut héberger jusqu'à **3** occupants
+- Si un bâtiment est détruit, tous les occupants à l'intérieur sont immédiatement libérés
+- Les aventuriers quittent l'hébergement automatiquement une fois leurs HP entièrement restaurés
+
+## Système de niveaux
+
+| Élément | Description |
+|---------|-------------|
+| Niveau maximum | 20 |
+| XP de base | 40 XP (pour atteindre le Nv. 2) |
+| XP jusqu'au niveau suivant | 40, multiplié par 1,6 pour chaque niveau après le premier (40 au niveau 1, 64 au niveau 2, environ 102 au niveau 3) |
+| XP de combat | Chaque coup accorde 1/5 des XP d'élimination |
+| Victoire partagée | L'or et l'XP d'une victoire sont partagés sans rien ajouter : le héros qui a porté le dernier coup garde 60 % quand d'autres y ont part, et le reste va à parts égales à 3 héros au plus qui combattent à moins de 6 cases ou qui, à moins de 10 cases, ont pris soin d'un autre héros dans les 30 dernières secondes |
+| XP de prime | Exploration 15 XP, Défense 25 XP, Élimination 30 XP |
+
+Lors d'une montée de niveau, les statistiques principales et secondaires augmentent ainsi que les HP.
+
+**Arbre de compétences** : les compétences d'une classe forment un arbre, pas un nombre fixe d'emplacements : chaque compétence a le niveau auquel elle s'apprend et peut en exiger d'autres d'abord, et un arbre est aussi grand que sa classe a de compétences. Un héros apprend toute compétence que son niveau et ce qu'il a déjà appris permettent. Son panneau montre l'arbre : en gras ce qu'il possède, en gris ce qui reste à venir avec le niveau où cela arrive, chacune sous la compétence qu'elle exige. Une compétence marquée (active) est lancée par le héros lui-même ; les autres changent ses chiffres pour de bon. Toutes les compétences actives de chaque classe sont disponibles dès le niveau 1. Leur efficacité passe de 50 % à 75 % au niveau 4 et à 100 % au niveau 7. Les temps de recharge restent inchangés.
 
 ## La vie propre des héros
 
@@ -266,7 +147,7 @@ Un héros désœuvré compare tout ce qui s'offre à lui et choisit le mieux : u
 - **Ce que montre un héros** : un héros tressaille quand il est touché, lève une main quand sa compétence se déclenche, jubile quand il gagne un niveau et s'affaisse là où il tombe avant que la poussière ne l'emporte. Avec « réduire les animations » (Paramètres), il ne fait rien de tout cela.
 - **Penchants des classes** : chaque classe a ses habitudes. Les guerriers se battent jusqu'à être gravement blessés et aiment attaquer les forteresses ; les mages restent près de la ville, se replient tôt et aiment étudier ; les rôdeurs voyagent loin et préfèrent les primes d'exploration ; les voleurs visent la prime la mieux payée et pillent les forteresses ; les gardes et les bâtisseurs restent en ville. La prudence et la curiosité propres à chaque héros nuancent cela, et son panneau indique ses penchants. Le rayon d'action est lui aussi propre à chaque héros : plus il est audacieux et curieux, plus il s'éloigne du château, si bien que deux héros d'une même classe ne restent pas sur le même terrain. Un héros va d'abord vers les terres inconnues de son rayon ; quand il n'en reste plus, il pousse un peu plus loin et traverse jusqu'à l'autre bout de son rayon au lieu de tourner autour de la ville.
 - **Riposter** : quand un monstre a attaqué un héros dans les deux dernières secondes environ (une morsure, un coup, une flèche ou une compétence ; un coup esquivé compte aussi), le héros riposte : il s'en prend d'abord à ce monstre-là, avant tout le reste (son trajet, un vol, une course), où qu'il se trouve ; s'il tire depuis hors de sa vue, le héros marche jusqu'à lui, et le combat une fois à portée. Toutes les classes le font, le Bâtisseur compris, qui sinon ne se bat jamais et ne combat que le monstre qui l'a frappé. La riposte dure tant que ce monstre vit et qu'on peut encore le trouver : en vue du héros, ou encore visible sur la carte pour avoir frappé un héros. Elle prend fin quand le monstre tombe ou est perdu de vue, ou quand le héros perd courage et décide de fuir ; le héros abandonne alors la poursuite et décide à nouveau. Un héros qui rentre chez lui ou va se reposer ne riposte pas. Le monstre qui a frappé un héros reste visible sur la carte pendant 10 secondes, où qu'il soit, pour qu'on voie tout de suite l'agresseur.
-- **Fuir un combat** : sous la moitié de ses HP, un héros au combat se demande s'il doit fuir à 50 %, 40 %, 30 %, 20 % et 10 % de ses HP, une fois à chaque palier, et plus il est bas, plus il a de chances de fuir. À chaque fois, il met sa peur en balance avec son courage. Sa peur additionne celle du monstre le plus féroce autour de lui (chaque sorte de monstre a sa propre peur : rat géant 1, gobelin 3, squelette 6, troll 14, dragon 18, et davantage pour un monstre d'élite), la profondeur de sa blessure et le penchant de sa classe à fuir (son seuil de retraite, de 15 % à 50 % des HP, que le goût du héros pour la sécurité déplace un peu ; les classes qui se battent jusqu'à la mort, Chevalier des tombes, Juré de guerre, Exécuteur et Chevalier au bouclier, n'ajoutent rien). Son courage, c'est son niveau, ce qu'ajoute un trait audacieux (Brave et Fanatique 4, Stoïque et Élu 3, Robuste 2) et l'aplomb que lui donne ce qu'il porte. Plus sa peur dépasse son courage, plus il a de chances de fuir. Un héros de niveau 1 face à un monstre de peur 5 a déjà fui, quand un combat l'a ramené à 10 %, environ 83 % du temps s'il est Mage, 64 % s'il est Rôdeur, 55 % s'il est Guerrier et 32 % s'il est Juré de guerre ; au niveau 20, c'est 62 %, 27 %, 12 % et presque jamais, et face à un troll au niveau 1, 89 %, 76 %, 69 % et 51 %. Un héros à qui le monstre qu'il a frappé rend les coups décide de la même façon. Une fois qu'aucun monstre ne rôde plus, un héros sous le seuil de retraite de sa classe va se soigner.
+- Tempérament, vitesse et issues influencent la fureur. Un héros furieux ne fuit pas. Protège les novices par décret.
 - **Lire un héros** : le panneau d'un héros indique ce qu'il fait et pourquoi, où il va, ce dont il a besoin et sa position sur chaque prime ouverte : en route, occupé, ou la raison de son refus avec la prime qui le ferait changer d'avis. Le panneau d'une prime classe les héros selon ces raisons, les plus faciles à convaincre en premier. Le panneau se termine par le parcours du héros, ses huit derniers faits avec l'heure de jeu de chacun : l'équipement acheté et ce qu'il a étudié, les primes qu'il a prises et ce qui l'a décidé (la paie, d'autres déjà dessus ou ses souvenirs), ce qu'il a touché et aux côtés de qui, qui est venu à son aide quand il était gravement blessé, et quand il est rentré.
 
 ## Aventuriers et factions
@@ -302,8 +183,8 @@ Boucliers et soins ont toujours besoin d'attaquants pour fendre les armures lour
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Chevalier au bouclier ×2, Hospitalier ×2, Rôdeur ×2, Mage ×2 | Bastion, Sanctuaire, Tour de mage | Tissage protecteur, Discipline curative | 7000 | 143.6–319 | 8 | 12.9–26.28 | 0 / 3, 222 / 140 |
-| 2 | Guerrier ×2, Mage ×2, Rôdeur ×4 | Caserne, Tour de mage, Cabane du rôdeur | Tactiques de combat, Affinité arcanique | 7000 | 124.6–198.6 | 8 | 19.5–28.37 | 0 / 0, 0 / 0 |
+| 1 | Chevalier au bouclier ×2, Hospitalier ×2, Rôdeur ×2, Mage ×2 | Bastion, Sanctuaire, Tour de mage | Tissage protecteur, Discipline curative | 7000 | 80.6–122 | 8 | 33.42–46.49 | 77 / 66, 0 / 90 |
+| 2 | Guerrier ×2, Mage ×2, Rôdeur ×4 | Caserne, Tour de mage, Cabane du rôdeur | Tactiques de combat, Affinité arcanique | 7000 | 80–174.6 | 8 | 26.49–49.59 | 0 / 0, 0 / 0 |
 
 #### Contrôle par poison
 
@@ -311,8 +192,8 @@ Le poison consomme des fioles payées et perd de son mordant face à la purifica
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Alchimiste ×2, Chevalier au bouclier ×2, Hospitalier ×2, Rôdeur ×2 | Guilde des alchimistes, Bastion, Sanctuaire, Autel de purification | Réactifs caustiques, Tissage protecteur, Portée purifiante | 7000 | 118.6–140.6 | 8 | 19.76–21.5 | 201 / 0, 30 / 0 |
-| 2 | Mage ×3, Rôdeur ×3, Guerrier ×2 | Tour de mage, Cabane du rôdeur, Autel de purification | Affinité arcanique, Yeux perçants, Portée purifiante | 7000 | 91.6–106.6 | 8 | 25.98–27.67 | 0 / 0, 0 / 0 |
+| 1 | Alchimiste ×2, Chevalier au bouclier ×2, Hospitalier ×2, Rôdeur ×2 | Guilde des alchimistes, Bastion, Sanctuaire, Autel de purification | Réactifs caustiques, Tissage protecteur, Portée purifiante | 7000 | 84–134 | 8 | 25.01–35.1 | 0 / 67, 62 / 49 |
+| 2 | Mage ×3, Rôdeur ×3, Guerrier ×2 | Tour de mage, Cabane du rôdeur, Autel de purification | Affinité arcanique, Yeux perçants, Portée purifiante | 7000 | 92.6–104.6 | 8 | 29.16–31.97 | 0 / 0, 0 / 0 |
 
 #### Tours à distance
 
@@ -320,8 +201,8 @@ Les tours tiennent un terrain fixe ; chasseurs et sapeurs punissent des arrière
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Garde ×2, Rôdeur ×4, Garde des routes ×2 | Poste de garde, Cabane du rôdeur, Poste de péage, Tour à flèches, Tour à flèches, Tour de givre, Fanal | Treillis de givre, Lentilles de balise, Yeux perçants | 7000 | 35.6–104.6 | 8 | 12.88–35.51 | 0 / 0, 0 / 0 |
-| 2 | Guerrier ×3, Mage ×2, Rôdeur ×3 | Caserne, Tour de mage, Tour à flèches, Tour de givre | Tactiques de combat, Treillis de givre | 7000 | 57.6–83.6 | 7 | 14.63–22.29 | 0 / 0, 0 / 0 |
+| 1 | Garde ×2, Rôdeur ×4, Garde des routes ×2 | Poste de garde, Cabane du rôdeur, Poste de péage, Tour à flèches, Tour à flèches, Tour de givre, Fanal | Treillis de givre, Lentilles de balise, Yeux perçants | 7000 | 60.6–74 | 8 | 18.57–22.28 | 0 / 19, 0 / 0 |
+| 2 | Guerrier ×3, Mage ×2, Rôdeur ×3 | Caserne, Tour de mage, Tour à flèches, Tour de givre | Tactiques de combat, Treillis de givre | 7000 | 72.6–86 | 8 | 17.79–23.28 | 0 / 0, 0 / 0 |
 
 #### Expédition animale
 
@@ -329,8 +210,8 @@ Les compagnons dépendent de gardiens vivants ; une première ligne solide émou
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Gardien des bêtes ×3, Éclaireur ×3, Rôdeur ×2 | Pavillon des bêtes, Camp sauvage, Cabane du rôdeur | Dressage de meute, Garde bestiale, Vol juste | 7000 | 33.4–226.6 | 8 | 15.63–51.77 | 0 / 0, 0 / 0 |
-| 2 | Guerrier ×2, Rôdeur ×3, Mage ×3 | Caserne, Cabane du rôdeur, Tour de mage | Yeux perçants, Tactiques de combat | 7000 | 74.6–142.6 | 8 | 18.79–24.92 | 0 / 0, 0 / 0 |
+| 1 | Gardien des bêtes ×3, Éclaireur ×3, Rôdeur ×2 | Pavillon des bêtes, Camp sauvage, Cabane du rôdeur | Dressage de meute, Garde bestiale, Vol juste | 7000 | 64–74 | 8 | 34.32–35.44 | 0 / 0, 0 / 0 |
+| 2 | Guerrier ×2, Rôdeur ×3, Mage ×3 | Caserne, Cabane du rôdeur, Tour de mage | Yeux perçants, Tactiques de combat | 7000 | 64–72.6 | 8 | 30.34–32.45 | 0 / 0, 0 / 0 |
 
 #### Assaut au contact
 
@@ -338,8 +219,8 @@ Une poussée rapide en mêlée craint les nuages de poison et les tirs croisés.
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Juré de guerre ×4, Porte-bannière ×2, Rôdeur ×2 | Halle de guerre, Intendance, Cabane du rôdeur | Serment de sang, Garde de la bannière | 7000 | 60.6–63.6 | 7 | 20.28–25.3 | 0 / 0, 0 / 0 |
-| 2 | Guerrier ×4, Mage ×2, Rôdeur ×2 | Caserne, Tour de mage, Cabane du rôdeur | Tactiques de combat, Peau de fer | 7000 | 43.6–108.6 | 8 | 18.49–24.38 | 0 / 0, 0 / 0 |
+| 1 | Juré de guerre ×4, Porte-bannière ×2, Rôdeur ×2 | Halle de guerre, Intendance, Cabane du rôdeur | Serment de sang, Garde de la bannière | 7000 | 58–66 | 8 | 18.27–22.66 | 0 / 0, 0 / 0 |
+| 2 | Guerrier ×4, Mage ×2, Rôdeur ×2 | Caserne, Tour de mage, Cabane du rôdeur | Tactiques de combat, Peau de fer | 7000 | 58.6–62 | 8 | 19.45–21.06 | 0 / 0, 0 / 0 |
 
 #### Percée de siège
 
@@ -347,7 +228,14 @@ Le ravitaillement de siège est compté ; gardez la ligne d'approvisionnement et
 
 | # | Héros | Bâtiments | Recherche | Capital | Temps (s) | Vivants | Dégâts/s | Soins / absorption des boucliers |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Porte-bannière ×2, Juré de guerre ×2, Rôdeur ×4 | Intendance, Halle de guerre, Cabane du rôdeur | Ravitaillement de siège, Serment de sang | 7000 | 51.6–102 | 8 | 42.12–81.96 | 0 / 0, 0 / 0 |
-| 2 | Rôdeur ×4, Guerrier ×2, Mage ×2 | Cabane du rôdeur, Caserne, Tour de mage | Yeux perçants, Tactiques de combat | 7000 | 58.6–171 | 8 | 27.89–71.19 | 0 / 0, 0 / 0 |
+| 1 | Porte-bannière ×2, Juré de guerre ×2, Rôdeur ×4 | Intendance, Halle de guerre, Cabane du rôdeur | Ravitaillement de siège, Serment de sang | 7000 | 98–102 | 8 | 46.89–46.99 | 0 / 0, 0 / 0 |
+| 2 | Rôdeur ×4, Guerrier ×2, Mage ×2 | Cabane du rôdeur, Caserne, Tour de mage | Yeux perçants, Tactiques de combat | 7000 | 94–96.6 | 8 | 46.39–48.23 | 0 / 0, 0 / 0 |
 
 <!-- END COMBAT PAIRINGS -->
+
+## À lire ensuite
+
+- [Quand les recettes arrivent-elles au trésor ?](equipment.md)
+- [La retraite est-elle possible ?](../systems/combat.md)
+- [Où acheter une recherche ?](../systems/research.md)
+- [Wayward Crown](../index.md)

@@ -1,10 +1,45 @@
 ---
 title: "Düşman Kaleleri"
+description: "Baskınları nasıl durdururum?"
 ---
 
-Düşman Kaleleri, harita boyunca dağılmış düşman üsleridir. Kendi muhafızlarını tutar ve çoğu kasabanıza baskın yapar (aşağıdaki *İn baskınları* bölümüne bakın).
+## Baskınları nasıl durdururum?
 
----
+1. Krallığınız bir in tespit etti. Harita katmanlarını açıp kapatmak için Katmanlar'a (M) tıklayın: bilinen tehditler, ikmal, yoldaki altın, ekip işleri ve büyü menzili.
+
+2. Basın, sonra haritada bayrağın dikileceği yere tıklayın. Ödülün yola değip değmeyeceğine kahramanlar kendileri karar verir. Tüm zorunlu görevleri tamamla
+
+3. Kurtarma bayrakları muhafız çeker. Şansı kontrol et ve av fermanı çıkar.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Görev Sistemi](../gameplay/bounties.md)  ·  [Düşmanlar](../gameplay/enemies.md)  ·  [Haritalar ve Arazi](maps.md)
+
+</nav>
+
+## Kalelere Saldırma
+
+### Saldırı Sırası
+
+1. Maceraperestler kalenin yakınına ulaşır
+2. Önce **muhafız düşmanlarla** (en fazla 3) savaşırlar; hazineyi soyan ya da duvarlara vuran herkese, uzaktan bile olsa, muhafızlar saldırır
+3. Kalenin yakınındayken **altın çalabilirler**, ama dövüşün ortasında değil: soygun dövüş bitene kadar bekler
+4. Altın tükendiğinde **surlara saldırabilirler**
+5. Sur HP'si sıfıra düştüğünde kale yıkılır
+
+### Strateji İpuçları
+
+:::tip[Kaleleri Etkili Şekilde Yok Etme]
+1. Kalenin yakınına (yüksek ödüllü) bir **görev** yerleştirin
+2. Yeterli menzilli maceraperestiniz olduğundan emin olun (Büyücüler / Kolcular)
+3. Büyücüler (saldırı menzili 12) ve Kolcular (saldırı menzili 11) güvenli mesafeden ateş edebilir
+4. Menzilli birimlerinizi korumak için Muhafızları da götürün
+5. Hasar görmüş binaları onarmak için İnşaatçıları hazır bulundurun
+:::
+
+:::caution[Not]
+Kale surlarına saldırmak **deneyim puanı kazandırmaz**. Yalnızca muhafız düşmanları öldürmek deneyim verir. Bir kaleyi yerle bir etmek +25 ün kazandırır ve üzerindeki ödülü öder; ganimet düşmez.
+:::
 
 ## Kale Türleri
 
@@ -44,89 +79,6 @@ Düşman Kaleleri, harita boyunca dağılmış düşman üsleridir. Kendi muhaf�
 Goblin Kalesi ve Ölümsüz Kalesi, tüm haritada en fazla birer kez görünebilir.
 :::
 
----
-
-## Kale İstatistikleri
-
-| İstatistik | Değer |
-|------------|-------|
-| HP | 2.500 |
-| Maksimum Muhafız | 3 |
-| Muhafız Takviyesi | Her 30 saniyede bir, azami sayıya kadar |
-| Altın Hırsızlığı | 5g × (1 + luck ÷ 10) |
-| Saldırı Hasarı | 8 + ATK/4 |
-| Hırsızlık Bekleme Süresi | 9 saniye |
-
----
-
-## Kale Oluşturma Kuralları
-
-| Kural | Değer |
-|-------|-------|
-| Kaleden Minimum Mesafe | 60 karo |
-| Kaleler Arası Minimum Mesafe | 30 karo |
-| Varsayılan Sayı | 3 (zorluk ayarlarından değiştirilebilir) |
-
-## Canavarların Dönüşü
-
-Haritada ayakta kale kalmadığında canavarlar birini yeniden kurmak için geri döner:
-
-| Adım | Ne olur |
-|------|-------------|
-| Bekleme | Son kale düştükten yaklaşık 3 dakika sonra |
-| Grup | Haritanın kale türlerinden birine ait beş canavar en yakın harita kenarından içeri yürür |
-| Yer | Eski kale yerlerinden biri; şatodan ve binalarınızdan uzakta |
-| Şantiye | Üçü vardığında: kale, surlarının yaklaşık üçte biriyle başlar; hiç düşman üretmez ve baskın göndermez |
-| Tamamlanma | 2 dakika sonra sıradan bir kale olarak eksiksiz ayakta durur |
-| Durdurma | Grubu yolda öldürün ya da şantiyeyi yerle bir edin; sonraki deneme 5 dakika sonra gelir |
-
-Bir harita başladığından fazla kaleyi asla geri almaz; hiç kaleyle başlamamış bir harita da hiçbir zaman kale almaz.
-
----
-
-## Kalelere Saldırma
-
-### Saldırı Sırası
-
-1. Maceraperestler kalenin yakınına ulaşır
-2. Önce **muhafız düşmanlarla** (en fazla 3) savaşırlar; hazineyi soyan ya da duvarlara vuran herkese, uzaktan bile olsa, muhafızlar saldırır
-3. Kalenin yakınındayken **altın çalabilirler**, ama dövüşün ortasında değil: soygun dövüş bitene kadar bekler
-4. Altın tükendiğinde **surlara saldırabilirler**
-5. Sur HP'si sıfıra düştüğünde kale yıkılır
-
-### Strateji İpuçları
-
-:::tip[Kaleleri Etkili Şekilde Yok Etme]
-1. Kalenin yakınına (yüksek ödüllü) bir **görev** yerleştirin
-2. Yeterli menzilli maceraperestiniz olduğundan emin olun (Büyücüler / Kolcular)
-3. Büyücüler (saldırı menzili 12) ve Kolcular (saldırı menzili 11) güvenli mesafeden ateş edebilir
-4. Menzilli birimlerinizi korumak için Muhafızları da götürün
-5. Hasar görmüş binaları onarmak için İnşaatçıları hazır bulundurun
-:::
-
-:::caution[Not]
-Kale surlarına saldırmak **deneyim puanı kazandırmaz**. Yalnızca muhafız düşmanları öldürmek deneyim verir. Bir kaleyi yerle bir etmek +25 ün kazandırır ve üzerindeki ödülü öder; ganimet düşmez.
-:::
-
----
-
-## Grup Hizipler
-
-Kaleler hizip bazında gruplandırılır. Sandbox modunda belirli hizipleri seçebilirsiniz:
-
-| Hizip | Dahil Olan Kaleler |
-|-------|-------------------|
-| **Balçık** | Balçık Gölü, Veba kuluçkası, Tükürücü Bataklığı |
-| **Goblin** | Goblin Kampı, Goblin Kalesi, Goblin Gözetleme Kulesi, Ork Savaş Kampı, Şaman Kulübesi |
-| **Ölümsüz** | Mezarlık, Ölümsüz Kalesi, Karanlık Tapınak, Nekromans Mahzeni, Hayalet Höyüğü, Lanet Çemberi |
-| **Ejderha** | Ejderha Yuvası |
-| **Canavar** | Örümcek Yuvası, Kurt İni, Sıçan Yuvası, Trol Mağarası, Harpi Yuvası, Yarasa Mağarası |
-| **Haydut** | Haydut Kampı, Sabotajcı Sığınağı |
-| **Çöl** | Kum Mezarı, Akrep Yuvası, Kuma Gömülü Tapınak |
-| **Lejyon** | Zırhlı kışla, Kuşatma kampı |
-
----
-
 ## İn baskınları
 
 Her kale türüne göre baskın yapar:
@@ -161,3 +113,59 @@ Her kale türüne göre baskın yapar:
 - Bir ini yıkmak baskınlarını bitirir ve istifinden kalanın yarısını taca kazandırır; kahramanların daha önce yağmaladığı onlarındır.
 - Bir ini seçmek orada kimin yaşadığını ve neyin karşı koyduğunu, sıradaki baskının ne zaman yola çıkacağını ve yıkmanın ne kazandıracağını gösterir.
 - Diğer inler kasabaya varsayılan düzenle baskın yapar (ilki 10:00 sonra, ardından her 6:40'ta, 3 ile 6 akıncı); Örümcek Yuvası, Kurt İni ve Sıçan Yuvası baskın göndermez.
+
+## Canavarların Dönüşü
+
+Haritada ayakta kale kalmadığında canavarlar birini yeniden kurmak için geri döner:
+
+| Adım | Ne olur |
+|------|-------------|
+| Bekleme | Son kale düştükten yaklaşık 3 dakika sonra |
+| Grup | Haritanın kale türlerinden birine ait beş canavar en yakın harita kenarından içeri yürür |
+| Yer | Eski kale yerlerinden biri; şatodan ve binalarınızdan uzakta |
+| Şantiye | Üçü vardığında: kale, surlarının yaklaşık üçte biriyle başlar; hiç düşman üretmez ve baskın göndermez |
+| Tamamlanma | 2 dakika sonra sıradan bir kale olarak eksiksiz ayakta durur |
+| Durdurma | Grubu yolda öldürün ya da şantiyeyi yerle bir edin; sonraki deneme 5 dakika sonra gelir |
+
+Bir harita başladığından fazla kaleyi asla geri almaz; hiç kaleyle başlamamış bir harita da hiçbir zaman kale almaz.
+
+## Kale İstatistikleri
+
+| İstatistik | Değer |
+|------------|-------|
+| HP | 2.500 |
+| Maksimum Muhafız | 3 |
+| Muhafız Takviyesi | Her 30 saniyede bir, azami sayıya kadar |
+| Altın Hırsızlığı | 5g × (1 + luck ÷ 10) |
+| Saldırı Hasarı | 8 + ATK/4 |
+| Hırsızlık Bekleme Süresi | 9 saniye |
+
+## Kale Oluşturma Kuralları
+
+| Kural | Değer |
+|-------|-------|
+| Kaleden Minimum Mesafe | 60 karo |
+| Kaleler Arası Minimum Mesafe | 30 karo |
+| Varsayılan Sayı | 3 (zorluk ayarlarından değiştirilebilir) |
+
+## Grup Hizipler
+
+Kaleler hizip bazında gruplandırılır. Sandbox modunda belirli hizipleri seçebilirsiniz:
+
+| Hizip | Dahil Olan Kaleler |
+|-------|-------------------|
+| **Balçık** | Balçık Gölü, Veba kuluçkası, Tükürücü Bataklığı |
+| **Goblin** | Goblin Kampı, Goblin Kalesi, Goblin Gözetleme Kulesi, Ork Savaş Kampı, Şaman Kulübesi |
+| **Ölümsüz** | Mezarlık, Ölümsüz Kalesi, Karanlık Tapınak, Nekromans Mahzeni, Hayalet Höyüğü, Lanet Çemberi |
+| **Ejderha** | Ejderha Yuvası |
+| **Canavar** | Örümcek Yuvası, Kurt İni, Sıçan Yuvası, Trol Mağarası, Harpi Yuvası, Yarasa Mağarası |
+| **Haydut** | Haydut Kampı, Sabotajcı Sığınağı |
+| **Çöl** | Kum Mezarı, Akrep Yuvası, Kuma Gömülü Tapınak |
+| **Lejyon** | Zırhlı kışla, Kuşatma kampı |
+
+## Sırada ne var?
+
+- [Görevi neden kimse almıyor?](../gameplay/bounties.md)
+- [Hangi düşman daha tehlikeli?](../gameplay/enemies.md)
+- [Hedefe neden ulaşılamıyor?](maps.md)
+- [Wayward Crown](../index.md)

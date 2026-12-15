@@ -1,10 +1,23 @@
 ---
 title: "Auftragssystem"
+description: "Warum nimmt niemand den Auftrag an?"
 ---
 
-Aufträge sind dein wichtigstes Mittel, um die Aktionen der Abenteurer zu lenken. Platziere Auftragsflaggen auf der Karte und setze eine Belohnung, um Abenteurer an einen bestimmten Ort zu locken.
+## Warum nimmt niemand den Auftrag an?
 
----
+1. Setze eine Auftragsfahne, um deinen Preis zu nennen. Öffne das Auftragsmenü, klicke auf „Auftrag setzen“ und dann auf ein Feld, einen Feind oder ein Lager auf der Karte. Helden entscheiden selbst, ob das Gold das Risiko lohnt; wähle die Fahne aus, um zu sehen, wer annimmt und warum der Rest ablehnt.
+
+2. Noch hat niemand deinen Auftrag angenommen. Wähle die Auftragsfahne aus, um zu sehen, was jedem Helden fehlt und welche Belohnung ihn umstimmt.
+
+3. Rettungsflaggen locken Begleiter an. Prüfe die Chancen und erlasse einen Jagdbefehl.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Abenteurer](adventurers.md)  ·  [Feindliche Festungen](../systems/enemy-buildings.md)  ·  [Kampfsystem](../systems/combat.md)
+
+</nav>
+
+**Erkunden** → **Töten** · Verteidigen · Warnung · Retten
 
 ## Auftragstypen
 
@@ -14,6 +27,7 @@ Aufträge sind dein wichtigstes Mittel, um die Aktionen der Abenteurer zu lenken
 | **Töten** | 200g | 0,8 | 0,9 | Eliminiere ein bestimmtes Ziel (Feind oder feindliche Festung) |
 | **Verteidigen** | 200g | 0,5 | 0,6 | Patrouilliere um das Zielgebäude, bis der Timer abläuft |
 | **Warnung** | 50g Gebühr | — | — | Markiert eine Stelle als Sperrgebiet: wird nie angenommen oder ausgezahlt; Helden unter Stufe 8 halten sich von allem im Umkreis von 25 Feldern fern |
+| **Retten** | — | — | — | Rettungsflaggen locken Begleiter an. Prüfe die Chancen und erlasse einen Jagdbefehl. |
 
 ### Platzieren, Erhöhen und Abbrechen
 
@@ -21,7 +35,12 @@ Aufträge sind dein wichtigstes Mittel, um die Aktionen der Abenteurer zu lenken
 - Die Belohnung eines ausgeschriebenen Auftrags kann um +100g oder +500g erhöht werden
 - Beim Abbrechen wird die Belohnung erstattet, außer bei einem Verteidigungsauftrag, dessen Wache begonnen hat
 
----
+## Strategietipps
+
+1. **Beginne früh mit Erkundungsaufträgen** — du musst den Nebel des Krieges lichten, um Feinde und Ressourcen zu finden
+2. **Platziere Tötungsaufträge nahe feindlicher Festungen** — leite Abenteurer zur Zerstörung von Bedrohungen
+3. **Platziere Verteidigungsaufträge nahe wichtiger Gebäude** — andere Abenteurer nehmen sie an; Wachen patrouillieren dort ohnehin
+4. **Passe Belohnungen an die Abenteurerpersönlichkeit an** — du musst nicht für jeden Auftrag zu viel bezahlen
 
 ## Wie Abenteurer Aufträge wählen
 
@@ -43,8 +62,6 @@ Belohnung und Entfernung werden mit der Stufe des Abenteurers skaliert, und manc
 - Das Erhöhen der Belohnung kann zögerliche Abenteurer überzeugen, einen Auftrag anzunehmen
 :::
 
----
-
 ## Verteidigungsauftrag-Mechanik
 
 Verteidigungsaufträge erfordern, dass Abenteurer **kontinuierlich** in der Nähe des Ziels patrouillieren:
@@ -54,8 +71,6 @@ Verteidigungsaufträge erfordern, dass Abenteurer **kontinuierlich** in der Näh
 | Erforderliche Patrouillenzeit | 12 Sekunden |
 
 Nach der Annahme eines Verteidigungsauftrags patrouilliert der Abenteurer in der Nähe des Ziels hin und her. Sobald genügend Patrouillenzeit angesammelt wurde, ist der Auftrag abgeschlossen: Die Helden auf Posten teilen sich die Belohnung, und jeder erhält 25 XP, wenn während der Wache ein Feind in Sicht kam.
-
----
 
 ## Tötungsauftrag-Mechanik
 
@@ -68,17 +83,6 @@ Sobald das Ziel eliminiert ist, wird der Auftrag automatisch abgeschlossen. Aben
 
 - Die Belohnung wird gleichmäßig unter den Helden aufgeteilt, die den Auftrag haben und im Umkreis von 20 Feldern um das Ziel stehen, und jeder von ihnen erhält 30 XP; keine Eigenschaft erhöht sie
 - Gegen eine feindliche Festung sammeln sich die Abenteurer zuerst etwa 22 Felder entfernt auf der Seite der Burg und greifen gemeinsam an, sobald 2–5 von ihnen (je nach Größe der Festung) eingetroffen sind, oder 24 Sekunden, nachdem der erste Abenteurer das Kopfgeld angenommen hat
-
----
-
-## Strategietipps
-
-1. **Beginne früh mit Erkundungsaufträgen** — du musst den Nebel des Krieges lichten, um Feinde und Ressourcen zu finden
-2. **Platziere Tötungsaufträge nahe feindlicher Festungen** — leite Abenteurer zur Zerstörung von Bedrohungen
-3. **Platziere Verteidigungsaufträge nahe wichtiger Gebäude** — andere Abenteurer nehmen sie an; Wachen patrouillieren dort ohnehin
-4. **Passe Belohnungen an die Abenteurerpersönlichkeit an** — du musst nicht für jeden Auftrag zu viel bezahlen
-
----
 
 ## Auftragsregeln
 
@@ -94,3 +98,10 @@ Die Belohnung liegt vom Aushang an im Auftrag:
 - **Rettung**: Ein Rettungsauftrag wird auf einen Steuereintreiber oder eine Karawane gesetzt und folgt ihm. Die Helden, die ihn annehmen, gehen zu ihm und bleiben an seiner Seite; mit Geleit flieht er nicht mehr vor Monstern, sondern setzt seinen Weg fort, während sie kämpfen. Wurde er 4 Sekunden lang unterwegs begleitet und steht er an der Burg (eine Karawane: oder an ihrem Handelsposten) ohne Monster im Umkreis von 8 Feldern, wird der Auftrag gleichmäßig an die Inhaber an seiner Seite ausgezahlt; Warten neben einem, der noch nicht aufgebrochen ist, zählt nicht. Ansehen und Erfahrung gibt es nur, wenn er verletzt war oder ein Monster in Sicht kam; geht er verloren, kehrt die Belohnung zurück. Ein Doppelklick auf einen Steuereintreiber oder eine Karawane setzt einen solchen Auftrag.
 - **Aushang-Panel**: zeigt, was die Schatzkammer jetzt zahlt, und beim Zeigen auf die Karte, worauf der Auftrag zielen würde. Wo ein Klick mehreres meinen könnte (dicht stehende Monster für einen Tötungsauftrag, Träger für einen Rettungsauftrag, mehrere verwundete Helden unter dem Zeiger für einen auf einen Helden gerichteten Zauber), erscheint eine Liste, und der Auftrag oder der Zauber gilt dem gewählten Ziel.
 - **Gewährte Aufträge**: Eine Karte oder ein Kampagnenlevel kann von sich aus einen Auftrag für die Krone aushängen; er kostet die Schatzkammer nichts und gibt nichts zurück.
+
+## Weiterlesen
+
+- [Warum verlässt ein Held die Gruppe?](adventurers.md)
+- [Wie stoppe ich die Überfälle?](../systems/enemy-buildings.md)
+- [Gibt es einen sicheren Rückweg?](../systems/combat.md)
+- [Wayward Crown](../index.md)

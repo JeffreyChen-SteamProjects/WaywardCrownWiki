@@ -1,19 +1,40 @@
 ---
 title: "Mappe e terreno"
+description: "Perché la meta è irraggiungibile?"
 ---
 
-La mappa si vede dall'alto e di sbieco, a caselle a forma di rombo, e ha molti tipi di terreno.
+## Perché la meta è irraggiungibile?
 
----
+1. Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorri la rotella per lo zoom.
 
-## Specifiche della mappa
+2. Il terreno scuro è inesplorato. Gli eroi dissipano la nebbia camminando, e i ranger arrivano più lontano. Il terreno rivelato resta visibile sulla mappa, ma i mostri compaiono solo dove un eroe li vede in quel momento.
 
-| Proprietà | Valore |
-|-----------|--------|
-| Dimensione predefinita | 1000 × 1000 caselle |
-| Intervallo regolabile | 250 ~ 1000 caselle |
+3. Il tuo regno ha individuato una tana. Clicca Livelli (M) per attivare le sovrapposizioni della mappa: minacce note, rifornimenti, oro in transito, lavori della squadra e portata degli incantesimi.
 
----
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Edifici](../gameplay/buildings.md)  ·  [Roccaforti nemiche](enemy-buildings.md)  ·  [Editor di mappe e campagne](../development/editors.md)
+
+</nav>
+
+## lavori sul terreno
+
+Segna le caselle sulla mappa e al resto penseranno gli operai adatti. L'oro si paga al momento del segno e viene rimborsato per intero se annulli prima dell'inizio dei lavori.
+
+Scegli un lavoro, poi clicca una casella o trascina sulla mappa.
+
+| Nome | Funzione |
+| --- | --- |
+| Strada | Gli abitanti posano strade di pietra su terreno libero e non edificato. |
+| Erba | I druidi riportano sabbia, neve, fango, prato o foresta a prateria aperta. |
+| Albero | I druidi fanno crescere alberi, trasformando la casella in foresta che rallenta il passo e blocca la visuale. |
+| Piante | I druidi seminano fiori selvatici e arbusti sul terreno aperto. |
+| Montagna | I nani innalzano terreno aperto in montagne lente da attraversare. Le caselle di montagna adiacenti salgono più in alto insieme. |
+| Scavare | I nani scavano la roccia adiacente a una galleria o a un'altra casella segnata. Passa al sottosuolo per segnare. |
+| Miniera | Ricava 20 monete a stagione per sei stagioni da una montagna. |
+| Galleria | Apri una strada attraverso una casella montuosa. |
+| Valico fortificato | Lastrica un valico. Torri e avamposti rallentano i nemici. I fari estendono la portata, i bastioni aumentano l’effetto. |
+| Ponte levatoio | Seleziona la riva per superare 1–4 caselle. Gestisci il ponte dal riepilogo e riparalo qui dopo quattro stagioni. |
 
 ## Tipi di terreno
 
@@ -38,37 +59,22 @@ La mappa si vede dall'alto e di sbieco, a caselle a forma di rombo, e ha molti t
 Numeri più bassi significano movimento più rapido. Strada e Città hanno il costo di movimento più basso (1), mentre Montagna e Palude hanno il più alto (3). Sfruttare bene le strade può migliorare notevolmente l'efficienza degli spostamenti degli avventurieri.
 :::
 
----
+## Forzieri del tesoro
 
-## Nebbia di guerra
+| Proprietà | Valore |
+|-----------|--------|
+| Quantità iniziale | 250 su una mappa 1000 × 1000, in proporzione su una più piccola, almeno 10 |
+| Intervallo d'oro | 20 ~ 55o |
+| Posizione | Aree percorribili al di fuori delle Città |
 
-La mappa ha tre livelli di visibilità:
+Gli avventurieri raccolgono automaticamente i forzieri del tesoro quando ci camminano sopra. Con l'abilità di ricerca "Senso del tesoro", l'oro è aumentato del +50%. Un forziere aperto resta dov'era, col coperchio rovesciato, per due minuti di gioco, poi scompare. Non impedisce di costruire, e l'edificio che vi viene posto sopra lo toglie.
 
-| Stato | Aspetto | Descrizione |
-|-------|------------|-------------|
-| **Inesplorato** | Completamente scuro | Mai visto da nessun avventuriero o edificio |
-| **Esplorato** | Attenuato | Visto in precedenza ma non attualmente nel campo visivo |
-| **Visibile** | Completamente illuminato | Attualmente nel campo visivo di un avventuriero o edificio |
+## Specifiche della mappa
 
-**Che cosa viene disegnato, e dove.** Ciò che è tuo viene sempre disegnato: edifici, eroi, abitanti, esattori, carovane e bandiere delle taglie, anche su terreno che nessuno vede. Una tana o delle rovine antiche vengono disegnate non appena se ne è vista una parte, e restano disegnate. Da quel momento anche gli eroi conoscono la tana e possono attaccarla di loro iniziativa. I mostri vengono disegnati solo finché un eroe li vede. I portali di uno squarcio dimensionale vengono disegnati come anelli di luce viola non appena il loro terreno è stato visto.
-
-### Fonti di visione
-
-| Fonte | Raggio visivo |
-|-------|---------------|
-| Castello | 30 caselle |
-| Avventuriero (base) | 8 caselle |
-| Mago (a distanza) | 12 caselle |
-| Ranger (a distanza) | 11 caselle |
-| Edificio difensivo (Torre di frecce) | 16 caselle |
-| Edificio normale | 7 caselle |
-| Struttura roccaforte nemica | 10 caselle |
-
-:::note[Visione degli avventurieri a distanza]
-I Maghi e i Ranger vedono esattamente fin dove arriva il loro attacco (12 e 11 caselle), così i giocatori vedono i bersagli che stanno attaccando.
-:::
-
----
+| Proprietà | Valore |
+|-----------|--------|
+| Dimensione predefinita | 1000 × 1000 caselle |
+| Intervallo regolabile | 250 ~ 1000 caselle |
 
 ## Generazione della mappa
 
@@ -80,14 +86,9 @@ Le mappe della modalità sandbox vengono create a caso ogni volta:
 4. I forzieri vengono sparsi per la natura selvaggia: 250 su una mappa di 1000 × 1000 caselle, meno su una mappa più piccola in proporzione alla sua area, mai meno di 10
 5. Le roccaforti nemiche vengono poste lontano dal Castello
 
----
+## Continua a leggere
 
-## Forzieri del tesoro
-
-| Proprietà | Valore |
-|-----------|--------|
-| Quantità iniziale | 250 su una mappa 1000 × 1000, in proporzione su una più piccola, almeno 10 |
-| Intervallo d'oro | 20 ~ 55o |
-| Posizione | Aree percorribili al di fuori delle Città |
-
-Gli avventurieri raccolgono automaticamente i forzieri del tesoro quando ci camminano sopra. Con l'abilità di ricerca "Senso del tesoro", l'oro è aumentato del +50%. Un forziere aperto resta dov'era, col coperchio rovesciato, per due minuti di gioco, poi scompare. Non impedisce di costruire, e l'edificio che vi viene posto sopra lo toglie.
+- [Perché il cantiere è fermo?](../gameplay/buildings.md)
+- [Come fermo le incursioni?](enemy-buildings.md)
+- [Come creo una mappa giocabile?](../development/editors.md)
+- [Wayward Crown](../index.md)

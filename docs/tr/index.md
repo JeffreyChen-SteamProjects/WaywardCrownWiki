@@ -1,45 +1,42 @@
 ---
 title: "Wayward Crown"
+description: "Krallığın nerede yardıma ihtiyacı var?"
 ---
 
-**Wayward Crown** bir yönetim simülasyonu oyunudur. Wayward Crown'un başı olarak, özgür iradeli maceraperestleri görevler, binalar ve ekonomik teşvikler aracılığıyla **dolaylı olarak** yönlendirirsiniz. Hiçbir karakteri doğrudan kontrol edemezsiniz — yalnızca maceraperest ekosistemini bir bütün olarak gözlemleyebilir ve etkileyebilirsiniz.
+## Krallığın nerede yardıma ihtiyacı var?
 
----
+Önce bir kışla kur ve keşif bayrağı dik. Haritadaki duruma uygun soruyu seç.
 
-## Temel Özellikler
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
 
-- **Dolaylı Kontrol** — Maceraperestler kişiliklerine ve ihtiyaçlarına göre kendi başlarına hareket eder; onları yalnızca görevler, binalar ve araştırmalar aracılığıyla etkileyebilirsiniz
-- **Zengin Rastgele Olaylar** — Kan Ayı istilalarından Hazine Yağmuru'na kadar 50'den fazla olay türü, her oyunu benzersiz kılar
-- **Derin Ekonomi** — Görev ödemeleri, bina yatırımları, pazar vergileri ve maceraperest harcamalarını dengeleyin
-- **Büyük Ölçekli Savaşlar** — Aynı anda binlerce maceraperest ve on binlerce düşmanı destekler
-- **Özel Seviyeler** — Kendi senaryolarınızı oluşturmak ve paylaşmak için yerleşik harita ve kampanya editörü
-- **Eklenti Sistemi** — Oyunun kendi yaratıcı araçlarıyla yerleşik sınıfları, düşmanları ve binaları değiştirin, dil paketleri ekleyin
-- **15 Dil** — İngilizce, Geleneksel Çince, Basitleştirilmiş Çince, Japonca, Korece, Rusça, Almanca, Fransızca ve daha fazlası
+[Başlangıç](gameplay/getting-started.md)  ·  [Kampanya Modu](systems/campaigns.md)  ·  [Görev Sistemi](gameplay/bounties.md)
 
----
+</nav>
 
-## Oyun Modları
+## Başlangıç
 
-| Mod | Açıklama |
-|-----|----------|
-| **Öğretici** | Ana menünün ilk düğmesi: oyunu adım adım öğreten altı bölüm |
-| **Sandbox Modu** | Rastgele oluşturulmuş büyük bir haritada sıfırdan başlanan serbest bir krallık; zorluk ve harita boyutu ayarlanabilir, boss isteğe bağlıdır |
-| **Özel Harita** | Harita editörüyle oluşturulmuş seviyeleri yükleyin |
-| **Kampanya** | Çok seviyeli senaryolar, yerleşik bir eğitim kampanyası (6 seviye) içerir |
-| **Oyunu Yükle** | Önceki bir oyuna devam edin |
+- **[Önce ne inşa etmeliyim?](gameplay/getting-started.md)** · Başlangıç
+- **[Sıradaki görev ne istiyor?](systems/campaigns.md)** · Kampanya Modu
+- **[Hedefe neden ulaşılamıyor?](systems/maps.md)** · Haritalar ve Arazi
+- **[İnşaat neden durdu?](gameplay/buildings.md)** · Binalar
 
----
+## Görev Sistemi
 
-## Hızlı Gezinme
+- **[Görevi neden kimse almıyor?](gameplay/bounties.md)** · Görev Sistemi
+- **[Kahraman gruptan neden ayrıldı?](gameplay/adventurers.md)** · Maceraperestler
+- **[Geri çekilmek mümkün mü?](systems/combat.md)** · Savaş Sistemi
+- **[Hangi düşman daha tehlikeli?](gameplay/enemies.md)** · Düşmanlar
+- **[Baskınları nasıl durdururum?](systems/enemy-buildings.md)** · Düşman Kaleleri
 
+## Teçhizat ve Dükkanlar
 
-- ⚔️ **[Başlangıç](gameplay/getting-started.md)** — İlk oyununuzu nasıl oynarsınız
-- 👤 **[Maceraperestler](gameplay/adventurers.md)** — Tüm 6 sınıf için ayrıntılı rehber
-- 👹 **[Düşmanlar](gameplay/enemies.md)** — Düşman türleri ve tehlike seviyeleri
-- 🏠 **[Binalar](gameplay/buildings.md)** — Tüm bina işlevleri ve yükseltmeler
-- 🚩 **[Görev Sistemi](gameplay/bounties.md)** — Görevleri etkili kullanma
-- ⚡ **[Savaş Sistemi](systems/combat.md)** — Derinlemesine savaş mekanikleri
-- 🎲 **[Rastgele Olaylar](systems/events.md)** — 50+ olay türüne genel bakış
-- 📚 **[Araştırma ve Yetenekler](systems/research.md)** — Kütüphane yetenek ağacı
-- 💀 **[Düşman Kaleleri](systems/enemy-buildings.md)** — Kale strateji rehberi
-- 🧩 **[Eklenti Geliştirme](development/plugins.md)** — Oyuna özel içerik ekleme
+- **[Gelir hazineye ne zaman ulaşır?](gameplay/equipment.md)** · Teçhizat ve Dükkanlar
+- **[Araştırmayı nereden satın alırım?](systems/research.md)** · Araştırma ve Yetenekler
+- **[Hangi karar bekleyebilir?](systems/events.md)** · Rastgele Olaylar
+
+## Harita ve Kampanya Editörleri
+
+- **[Oynanabilir bir harita nasıl yapılır?](development/editors.md)** · Harita ve Kampanya Editörleri
+- **[İlk görevimi nasıl denerim?](development/creator-tutorial.md)** · Yapımcı eğitimi
+- **[Değişiklikler neden görünmüyor?](development/plugins.md)** · Eklenti Geliştirme
+- **[Dili nasıl değiştiririm?](development/i18n.md)** · Uluslararasılaştırma

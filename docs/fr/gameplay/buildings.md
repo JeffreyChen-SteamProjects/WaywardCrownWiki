@@ -1,10 +1,104 @@
 ---
 title: "Bâtiments"
+description: "Pourquoi ce chantier est-il à l’arrêt ?"
 ---
 
-Les bâtiments sont votre principal moyen d'influencer le comportement des aventuriers. Différents bâtiments servent différents objectifs : recruter des classes, vendre de l'équipement, fournir du repos, défense automatisée, et plus encore.
+## Pourquoi ce chantier est-il à l’arrêt ?
 
----
+1. Les bâtiments placés commencent comme chantiers. L'équipe de la couronne les achève un par un, épaulée par les bâtisseurs. Sélectionnez un chantier pour le rendre prioritaire ou l'annuler.
+
+2. Des chantiers sont en attente. L'équipe traite une tâche à la fois : ouvrez l'onglet Royaume (K) pour régler la priorité entre constructions, réparations et améliorations, ou marquez un chantier comme prioritaire.
+
+3. Les châteaux peuvent être améliorés. Chaque niveau exige une ville plus vaste, des héros en vie et des impôts rentrés au trésor ; sélectionnez le château pour voir ce qui manque encore. Les niveaux supérieurs ajoutent des percepteurs, et le niveau 2 débloque le Comptoir commercial, la Voie du château et la reconnaissance royale.
+
+4. Votre château peut désormais choisir une voie. Sélectionnez-le pour comparer chaque voie avant un choix définitif.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Équipement et boutiques](equipment.md)  ·  [Recherche et compétences](../systems/research.md)  ·  [Cartes et terrain](../systems/maps.md)
+
+</nav>
+
+Caméra : maintenez le bouton droit de la souris et faites glisser pour déplacer la vue. Utilisez la molette pour zoomer.
+
+Choisissez une décoration pour la placer, ou glissez puis relâchez pour peindre des routes. Utilisez Sélectionner → Déplacer pour repositionner un objet. R pivote, Échap annule, Suppr retire la décoration sélectionnée, et Ctrl+Z / Ctrl+Y annulent ou rétablissent les styles de route sans effacer les nouvelles routes. L'éditeur de cartes partage ces outils ; les décorations placées dans l'éditeur ne sont pas remboursées.
+
+## Règles de placement des bâtiments
+
+- Ne peut pas être placé sur l'**eau** ni sur un terrain inexploré
+- Doit laisser au moins 3 cases entre son bord et tout autre bâtiment
+- Ne peut pas être placé à moins de 14 cases du **Château**
+- Ne peut pas chevaucher des **coffres au trésor**, des aventuriers, des ennemis ou des forteresses ennemies
+- Un aperçu du plan est affiché lors du placement (bleu = constructible, rouge = non constructible)
+- Un emplacement refusé est barré, la raison à côté ; s'il manque de l'or, elle donne le prix et ce qui manque, et tant que le jeu est occupé l'aperçu affiche *Vérification…* au lieu de paraître constructible. En traçant une route, tu vois combien de cases elle pose et la première qu'elle ne peut pas, avec la raison (inexploré, eau, déjà une route, terrain du château) ; en traçant un mur, chaque pièce que l'or atteint dans l'ordre, le total et la première qui ne peut pas être dressée
+- *Pas encore débloqué*, replié sous les boutons de construction, liste chaque bâtiment que tu ne peux pas encore placer, avec son usage et ce qui lui manque : plus tard sur ce niveau, une voie du château encore possible, celle d'une autre voie, pas sur ce niveau ou pas dans cette édition
+- Les boutons de construction sont des lignes courtes : l'image, le nom et le prix de chaque bâtiment. Laisse le pointeur dessus pour voir à quoi il sert et ce qu'il fait, ou active *Détails* à côté de la recherche pour afficher son rôle sous chaque nom ; le jeu retient ton choix
+
+## Améliorations de bâtiments
+
+Certains bâtiments peuvent être améliorés jusqu'au **Nv. 3** :
+
+- **Marché** — Augmente les revenus
+- **Forge** — Propose de l'équipement de niveau supérieur
+- **Bibliothèque** — Débloque des compétences de recherche plus avancées
+- **Caserne**, **Tour de mage**, **Cabane du rôdeur**, **Poste de garde** (Niveau 3), **Guilde des bâtisseurs** (Niveau 2) — Chaque niveau débloque les recherches suivantes de la guilde
+- **Auberge** — Place pour 3 / 4 / 5 occupants selon le niveau, qui guérissent ×1 / ×1,2 / ×1,5 plus vite (le château et les bâtiments de classe en logent 3 au rythme de base)
+- **Tour à flèches** — Augmente la puissance d'attaque
+- **Temple**, **Entrepôt** — Effet renforcé ; **Guilde des voleurs** — Le Nv. 2 débloque la recherche Lames empoisonnées (300g) : le coup d'un voleur empoisonne 5 s, 1 % des HP max par seconde, sans cumul ; **Maison de village** — Ne peut pas être améliorée ; **Rempart** — jusqu'au Nv. 2
+
+Chaque niveau ajoute 50 % des HP de base du bâtiment. Une amélioration conserve la part de santé du bâtiment (à moitié de ses PV avant, à moitié après) : ce n'est pas une réparation. Un bâtiment amélioré se voit aussi sur la carte : chaque niveau ajoute davantage de ce qu'est le bâtiment (le marché gagne des étals et des fanions, la forge une seconde cheminée et des armures sur leurs supports, la bibliothèque un globe puis un télescope), un rempart amélioré reçoit un chemin de ronde couvert et le château gagne des tours et, à son dernier niveau, une grande salle.
+
+:::note[Coût de construction]
+Chaque bâtiment d'un type que vous possédez déjà ajoute 50 % du prix de base (le deuxième coûte 1,5×, le troisième 2× ; sauf les décorations), puis les Entrepôts appliquent leur réduction.
+:::
+
+## Dégâts et réparation des bâtiments
+
+- Les bâtiments subissent des dégâts des ennemis et sont détruits lorsque les HP atteignent 0
+- Les bâtiments endommagés affichent une barre de vie ; sous la moitié de leur vie, une fumée noire s'élève du toit, et sous le quart ils brûlent
+- Les **Bâtisseurs** se déplacent automatiquement vers les bâtiments endommagés pour les réparer
+- Les bâtiments ne se régénèrent pas d'eux-mêmes
+- **Chantiers** : un bâtiment que vous placez est un chantier jusqu'à la fin des travaux. Il est debout dès qu'il est payé et peut être attaqué, défendu et réparé, mais il ne sert personne, ne recrute personne et ne tire pas avant d'être terminé. L'équipe de la couronne termine un chantier à la fois (20 points de vie par seconde pour chaque ouvrier sur place), celui marqué *Construire ceci d'abord* avant le plus ancien, et les bâtisseurs travaillent sur les chantiers comme sur tout bâtiment endommagé, attirés d'abord par un chantier prioritaire ; personne ne travaille avec des monstres à proximité, et un bâtisseur rentre quand l'un d'eux arrive. Annuler un chantier rend 75 % de son prix ; un chantier détruit avant d'être achevé (par des monstres ou un événement) vous rend la moitié de ce que vous avez payé. Les routes, les décorations et les bâtiments placés par une carte sont terminés aussitôt, et les prix comme la règle du comptoir unique comptent les chantiers. L’équipe se voit au travail : ses ouvriers au bleu de la couronne marchent du château jusqu’à ce chantier, martèlent sa façade et rentrent quand il est fini ; le chantier n’avance qu’une fois l’un d’eux arrivé, un chantier éloigné attend donc leur marche. Les ouvriers se reposent dans le château tant qu'il n'y a pas de travail. Un ouvrier rentre en courant devant un monstre et ne se bat jamais ; un monstre à côté de lui peut le tuer, et le château en engage un autre une minute plus tard, jusqu'à ce que l'équipe soit de nouveau au complet. Le panneau du château a une ligne pour l'équipe qui dit où se trouve chaque ouvrier. Le château garde deux ouvriers et un de plus pour chacun de ses niveaux au-dessus du premier, et tous font un travail à la fois, dans cet ordre : le chantier marqué en premier ; un bâtiment achevé sous 30 % de ses points de vie ; le chantier le plus ancien ; la plus ancienne amélioration en cours ; tout bâtiment endommagé, le plus atteint d'abord. Une amélioration est aussi un travail : elle se paie à la commande, le bâtiment sert entre-temps à son niveau actuel, et le niveau monte quand l'équipe a fourni un travail égal à la moitié des points de vie de base du bâtiment. Un ouvrier répare 10 points de vie par seconde et marche deux fois plus vite sur une route. La vue d'ensemble du royaume fixe l'ordre dans lequel l'équipe prend ses travaux : nouveaux bâtiments d'abord (l'habitude), réparations d'abord ou améliorations d'abord ; un chantier marqué prioritaire et un bâtiment gravement endommagé passent avant tout le reste. Sur la carte, un chantier porte une barre ambrée qui se remplit à mesure qu'il se construit, et un bâtiment en cours d'amélioration une barre bleue qui se remplit à mesure que les travaux avancent (au-dessus de sa barre de vie s'il est aussi endommagé). Les bâtisseurs travaillent à une amélioration comme à un chantier : aux côtés de l'équipe, ou sans elle quand elle est occupée ailleurs. La construction et les réparations exigent un ouvrier vivant réellement à portée de travail. Les ouvriers en marche, en fuite, dans le château ou sans chemin ne font pas avancer les travaux ; un chantier inaccessible attend. Les bâtisseurs ordinaires réparent le château une fois à portée, et les ouvriers royaux réparent aussi les bâtiments achevés selon la politique des travaux. Les ouvriers de l'équipe figurent dans les registres, sur l'équipe (touche U), après les bâtisseurs de la guilde : double-cliquez sur l'un d'eux pour voir où il est et ce qu'il fait.
+
+:::caution[Sécurité des résidents]
+Lorsqu'un bâtiment est détruit, tous les aventuriers qui s'y reposent sont immédiatement libérés sur la carte. Assurez-vous d'avoir suffisamment de Gardes et de Tours à flèches pour protéger les bâtiments clés.
+:::
+
+## Château
+
+Le Château est le cœur de votre colonie :
+
+| Propriété | Valeur |
+|-----------|--------|
+| HP | 3000 |
+| Rayon d'emprise | 10 cases |
+| Portée de vision | 30 cases au début, puis 5 |
+| Capacité d'hébergement | 3 |
+
+**Si le Château est détruit, la partie est terminée.**
+
+## Niveaux du château
+
+Le château a un niveau. Il fixe le nombre de percepteurs du château et ce qu'il débloque ; il ne limite ni les héros (chaque guilde recrute jusqu'à sa propre capacité) ni les niveaux des bâtiments (tout bâtiment peut être amélioré jusqu'au niveau maximal de son type) :
+
+| Niveau | Percepteurs | Débloque | Pour l'atteindre |
+|---|---|---|---|
+| 1 Donjon | 1 | — | Départ |
+| 2 Château | 2 | Le comptoir commercial, le choix de la voie du château, le sort de reconnaissance | 1200 or ; 4 guildes et boutiques debout, 3 héros en vie, 1500 or d'impôts rapportés |
+| 3 Palais royal | 3 | Le pas suivant de la voie | 3000 or ; 8 guildes et boutiques debout, un héros ayant atteint le niveau 8, 1 forteresse rasée |
+
+Sélectionnez le château pour voir les conditions du niveau suivant et où vous en êtes, puis agrandissez-le avec le bouton une fois qu'elles sont remplies. Un niveau n'est jamais perdu si des bâtiments tombent ensuite.
+
+## Sorts royaux
+
+La couronne a deux sorts à elle, payés par le trésor, dans un panneau Sorts royaux à eux (il se déplace, se détache ou se ferme comme les autres). Activez-en un puis cliquez sur la carte : une cible qui ne convient pas est refusée avec la raison et ne coûte rien. Les héros gardent leur libre arbitre ; un sort ne donne d'ordre à personne. Quand la reconnaissance est prête, la carte éclaire sa portée, et Q et W préparent les deux sorts au clavier. Un royaume qui a pris une voie du château possède aussi les sorts propres à cette voie, chacun débloqué par l'un de ses bâtiments (le tableau des voies les énumère) ; E, R et T préparent le troisième au cinquième du panneau. Un sort qui porte sur tout le royaume n'a pas besoin de cible : son bouton, ou sa touche, le lance aussitôt.
+
+| Sort | Débloqué par | Cible | Effet | Coût | De nouveau prêt après |
+|---|---|---|---|---|---|
+| Soins d'urgence | Un temple terminé | Un point à portée : tous les héros blessés à 3 cases de lui que le château peut voir (pas ceux qui se reposent à l'intérieur) | Chacun récupère aussitôt 60 % de sa vie | 250 or | 3 minutes |
+| Reconnaissance | Un château de niveau 2 | Un terrain inconnu à 70 cases du château ou à 30 d'une tour d'archers | Le terrain dans un rayon de 8 cases est révélé | 150 or | 2 minutes |
+
+Auberges, potions et temple restent la façon la moins chère de soigner, et une prime d'exploration la moins chère de cartographier un terrain sans urgence. L'attente suit la vitesse du jeu, s'arrête en pause et est sauvegardée. Un sort lancé se voit sur la carte là où il tombe : une couronne de lumière au-dessus du héros soigné, un fanal et des anneaux de lumière qui s'étendent sur le terrain reconnu. Chaque sort se lance sur un point et agit sur la zone qui l'entoure, que la carte montre sous le pointeur pendant que le sort attend. Un sort se lance à 60 cases du château, ou là où sa propre règle le dit, et à 40 cases de chaque Tour magique royale achevée, un bâtiment que tout royaume peut élever dès le début (240 or) : la carte éclaire cette portée, et la zone sous le pointeur devient rouge hors d'elle.
 
 ## Aperçu des bâtiments
 
@@ -65,93 +159,6 @@ Chaque bâtiment de recrutement peut héberger jusqu'à **3** aventuriers. Const
 | **Jardin** | 60g | 300 | Décoration |
 | **Beffroi** | 70g | 300 | Décoration |
 | **Route** | 0g | — | Se peint sur le sol par glisser-déposer ; coût de mouvement 1, identique à la prairie |
-
----
-
-## Améliorations de bâtiments
-
-Certains bâtiments peuvent être améliorés jusqu'au **Nv. 3** :
-
-- **Marché** — Augmente les revenus
-- **Forge** — Propose de l'équipement de niveau supérieur
-- **Bibliothèque** — Débloque des compétences de recherche plus avancées
-- **Caserne**, **Tour de mage**, **Cabane du rôdeur**, **Poste de garde** (Niveau 3), **Guilde des bâtisseurs** (Niveau 2) — Chaque niveau débloque les recherches suivantes de la guilde
-- **Auberge** — Place pour 3 / 4 / 5 occupants selon le niveau, qui guérissent ×1 / ×1,2 / ×1,5 plus vite (le château et les bâtiments de classe en logent 3 au rythme de base)
-- **Tour à flèches** — Augmente la puissance d'attaque
-- **Temple**, **Entrepôt** — Effet renforcé ; **Guilde des voleurs** — Le Nv. 2 débloque la recherche Lames empoisonnées (300g) : le coup d'un voleur empoisonne 5 s, 1 % des HP max par seconde, sans cumul ; **Maison de village** — Ne peut pas être améliorée ; **Rempart** — jusqu'au Nv. 2
-
-Chaque niveau ajoute 50 % des HP de base du bâtiment. Une amélioration conserve la part de santé du bâtiment (à moitié de ses PV avant, à moitié après) : ce n'est pas une réparation. Un bâtiment amélioré se voit aussi sur la carte : chaque niveau ajoute davantage de ce qu'est le bâtiment (le marché gagne des étals et des fanions, la forge une seconde cheminée et des armures sur leurs supports, la bibliothèque un globe puis un télescope), un rempart amélioré reçoit un chemin de ronde couvert et le château gagne des tours et, à son dernier niveau, une grande salle.
-
-:::note[Coût de construction]
-Chaque bâtiment d'un type que vous possédez déjà ajoute 50 % du prix de base (le deuxième coûte 1,5×, le troisième 2× ; sauf les décorations), puis les Entrepôts appliquent leur réduction.
-:::
-
----
-
-## Règles de placement des bâtiments
-
-- Ne peut pas être placé sur l'**eau** ni sur un terrain inexploré
-- Doit laisser au moins 3 cases entre son bord et tout autre bâtiment
-- Ne peut pas être placé à moins de 14 cases du **Château**
-- Ne peut pas chevaucher des **coffres au trésor**, des aventuriers, des ennemis ou des forteresses ennemies
-- Un aperçu du plan est affiché lors du placement (bleu = constructible, rouge = non constructible)
-- Un emplacement refusé est barré, la raison à côté ; s'il manque de l'or, elle donne le prix et ce qui manque, et tant que le jeu est occupé l'aperçu affiche *Vérification…* au lieu de paraître constructible. En traçant une route, tu vois combien de cases elle pose et la première qu'elle ne peut pas, avec la raison (inexploré, eau, déjà une route, terrain du château) ; en traçant un mur, chaque pièce que l'or atteint dans l'ordre, le total et la première qui ne peut pas être dressée
-- *Pas encore débloqué*, replié sous les boutons de construction, liste chaque bâtiment que tu ne peux pas encore placer, avec son usage et ce qui lui manque : plus tard sur ce niveau, une voie du château encore possible, celle d'une autre voie, pas sur ce niveau ou pas dans cette édition
-- Les boutons de construction sont des lignes courtes : l'image, le nom et le prix de chaque bâtiment. Laisse le pointeur dessus pour voir à quoi il sert et ce qu'il fait, ou active *Détails* à côté de la recherche pour afficher son rôle sous chaque nom ; le jeu retient ton choix
-
----
-
-## Dégâts et réparation des bâtiments
-
-- Les bâtiments subissent des dégâts des ennemis et sont détruits lorsque les HP atteignent 0
-- Les bâtiments endommagés affichent une barre de vie ; sous la moitié de leur vie, une fumée noire s'élève du toit, et sous le quart ils brûlent
-- Les **Bâtisseurs** se déplacent automatiquement vers les bâtiments endommagés pour les réparer
-- Les bâtiments ne se régénèrent pas d'eux-mêmes
-- **Chantiers** : un bâtiment que vous placez est un chantier jusqu'à la fin des travaux. Il est debout dès qu'il est payé et peut être attaqué, défendu et réparé, mais il ne sert personne, ne recrute personne et ne tire pas avant d'être terminé. L'équipe de la couronne termine un chantier à la fois (20 points de vie par seconde pour chaque ouvrier sur place), celui marqué *Construire ceci d'abord* avant le plus ancien, et les bâtisseurs travaillent sur les chantiers comme sur tout bâtiment endommagé, attirés d'abord par un chantier prioritaire ; personne ne travaille avec des monstres à proximité, et un bâtisseur rentre quand l'un d'eux arrive. Annuler un chantier rend 75 % de son prix ; un chantier détruit avant d'être achevé (par des monstres ou un événement) vous rend la moitié de ce que vous avez payé. Les routes, les décorations et les bâtiments placés par une carte sont terminés aussitôt, et les prix comme la règle du comptoir unique comptent les chantiers. L’équipe se voit au travail : ses ouvriers au bleu de la couronne marchent du château jusqu’à ce chantier, martèlent sa façade et rentrent quand il est fini ; le chantier n’avance qu’une fois l’un d’eux arrivé, un chantier éloigné attend donc leur marche. Les ouvriers se reposent dans le château tant qu'il n'y a pas de travail. Un ouvrier rentre en courant devant un monstre et ne se bat jamais ; un monstre à côté de lui peut le tuer, et le château en engage un autre une minute plus tard, jusqu'à ce que l'équipe soit de nouveau au complet. Le panneau du château a une ligne pour l'équipe qui dit où se trouve chaque ouvrier. Le château garde deux ouvriers et un de plus pour chacun de ses niveaux au-dessus du premier, et tous font un travail à la fois, dans cet ordre : le chantier marqué en premier ; un bâtiment achevé sous 30 % de ses points de vie ; le chantier le plus ancien ; la plus ancienne amélioration en cours ; tout bâtiment endommagé, le plus atteint d'abord. Une amélioration est aussi un travail : elle se paie à la commande, le bâtiment sert entre-temps à son niveau actuel, et le niveau monte quand l'équipe a fourni un travail égal à la moitié des points de vie de base du bâtiment. Un ouvrier répare 10 points de vie par seconde et marche deux fois plus vite sur une route. La vue d'ensemble du royaume fixe l'ordre dans lequel l'équipe prend ses travaux : nouveaux bâtiments d'abord (l'habitude), réparations d'abord ou améliorations d'abord ; un chantier marqué prioritaire et un bâtiment gravement endommagé passent avant tout le reste. Sur la carte, un chantier porte une barre ambrée qui se remplit à mesure qu'il se construit, et un bâtiment en cours d'amélioration une barre bleue qui se remplit à mesure que les travaux avancent (au-dessus de sa barre de vie s'il est aussi endommagé). Les bâtisseurs travaillent à une amélioration comme à un chantier : aux côtés de l'équipe, ou sans elle quand elle est occupée ailleurs. La construction et les réparations exigent un ouvrier vivant réellement à portée de travail. Les ouvriers en marche, en fuite, dans le château ou sans chemin ne font pas avancer les travaux ; un chantier inaccessible attend. Les bâtisseurs ordinaires réparent le château une fois à portée, et les ouvriers royaux réparent aussi les bâtiments achevés selon la politique des travaux. Les ouvriers de l'équipe figurent dans les registres, sur l'équipe (touche U), après les bâtisseurs de la guilde : double-cliquez sur l'un d'eux pour voir où il est et ce qu'il fait.
-
-:::caution[Sécurité des résidents]
-Lorsqu'un bâtiment est détruit, tous les aventuriers qui s'y reposent sont immédiatement libérés sur la carte. Assurez-vous d'avoir suffisamment de Gardes et de Tours à flèches pour protéger les bâtiments clés.
-:::
-
----
-
-## Château
-
-Le Château est le cœur de votre colonie :
-
-| Propriété | Valeur |
-|-----------|--------|
-| HP | 3000 |
-| Rayon d'emprise | 10 cases |
-| Portée de vision | 30 cases au début, puis 5 |
-| Capacité d'hébergement | 3 |
-
-**Si le Château est détruit, la partie est terminée.**
-
----
-
-## Niveaux du château
-
-Le château a un niveau. Il fixe le nombre de percepteurs du château et ce qu'il débloque ; il ne limite ni les héros (chaque guilde recrute jusqu'à sa propre capacité) ni les niveaux des bâtiments (tout bâtiment peut être amélioré jusqu'au niveau maximal de son type) :
-
-| Niveau | Percepteurs | Débloque | Pour l'atteindre |
-|---|---|---|---|
-| 1 Donjon | 1 | — | Départ |
-| 2 Château | 2 | Le comptoir commercial, le choix de la voie du château, le sort de reconnaissance | 1200 or ; 4 guildes et boutiques debout, 3 héros en vie, 1500 or d'impôts rapportés |
-| 3 Palais royal | 3 | Le pas suivant de la voie | 3000 or ; 8 guildes et boutiques debout, un héros ayant atteint le niveau 8, 1 forteresse rasée |
-
-Sélectionnez le château pour voir les conditions du niveau suivant et où vous en êtes, puis agrandissez-le avec le bouton une fois qu'elles sont remplies. Un niveau n'est jamais perdu si des bâtiments tombent ensuite.
-
-## Sorts royaux
-
-La couronne a deux sorts à elle, payés par le trésor, dans un panneau Sorts royaux à eux (il se déplace, se détache ou se ferme comme les autres). Activez-en un puis cliquez sur la carte : une cible qui ne convient pas est refusée avec la raison et ne coûte rien. Les héros gardent leur libre arbitre ; un sort ne donne d'ordre à personne. Quand la reconnaissance est prête, la carte éclaire sa portée, et Q et W préparent les deux sorts au clavier. Un royaume qui a pris une voie du château possède aussi les sorts propres à cette voie, chacun débloqué par l'un de ses bâtiments (le tableau des voies les énumère) ; E, R et T préparent le troisième au cinquième du panneau. Un sort qui porte sur tout le royaume n'a pas besoin de cible : son bouton, ou sa touche, le lance aussitôt.
-
-| Sort | Débloqué par | Cible | Effet | Coût | De nouveau prêt après |
-|---|---|---|---|---|---|
-| Soins d'urgence | Un temple terminé | Un point à portée : tous les héros blessés à 3 cases de lui que le château peut voir (pas ceux qui se reposent à l'intérieur) | Chacun récupère aussitôt 60 % de sa vie | 250 or | 3 minutes |
-| Reconnaissance | Un château de niveau 2 | Un terrain inconnu à 70 cases du château ou à 30 d'une tour d'archers | Le terrain dans un rayon de 8 cases est révélé | 150 or | 2 minutes |
-
-Auberges, potions et temple restent la façon la moins chère de soigner, et une prime d'exploration la moins chère de cartographier un terrain sans urgence. L'attente suit la vitesse du jeu, s'arrête en pause et est sauvegardée. Un sort lancé se voit sur la carte là où il tombe : une couronne de lumière au-dessus du héros soigné, un fanal et des anneaux de lumière qui s'étendent sur le terrain reconnu. Chaque sort se lance sur un point et agit sur la zone qui l'entoure, que la carte montre sous le pointeur pendant que le sort attend. Un sort se lance à 60 cases du château, ou là où sa propre règle le dit, et à 40 cases de chaque Tour magique royale achevée, un bâtiment que tout royaume peut élever dès le début (240 or) : la carte éclaire cette portée, et la zone sous le pointeur devient rouge hors d'elle.
 
 ## Voies du château
 
@@ -215,3 +222,10 @@ Routes gratuites: Terre battue, Gravier, Pavés, Dalles, Briques rouges, Pavés 
 <!-- town-beautification:end -->
 
 **Alchimiste · Guilde des alchimistes** — 230 Or, HP 750, Lv.2 → 320, Lv.3 → 480. Portée de 8 cases. Retire en priorité uniquement le poison des alliés. Le poison couvre un rayon de 2, jusqu’à 8 ennemis pendant 5s à 4 PV/s. Jusqu’à 6 fioles, 30 pièces chacune au marché ou à la guilde. Poison limité sur les boss ; sans réserve, lance des aiguilles.
+
+## À lire ensuite
+
+- [Quand les recettes arrivent-elles au trésor ?](equipment.md)
+- [Où acheter une recherche ?](../systems/research.md)
+- [Pourquoi la cible est-elle inaccessible ?](../systems/maps.md)
+- [Wayward Crown](../index.md)

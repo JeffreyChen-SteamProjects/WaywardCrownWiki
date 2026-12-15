@@ -1,10 +1,21 @@
 ---
 title: "Éditeurs de cartes et de campagnes"
+description: "Comment créer une carte jouable ?"
 ---
 
-Wayward Crown inclut des éditeurs de cartes et de campagnes intégrés qui vous permettent de créer des niveaux et des scénarios personnalisés.
+## Comment créer une carte jouable ?
 
----
+1. Choisissez un ouvrage, puis cliquez sur une case ou glissez sur la carte.
+
+2. Choisissez une décoration pour la placer, ou glissez puis relâchez pour peindre des routes. Utilisez Sélectionner → Déplacer pour repositionner un objet. R pivote, Échap annule, Suppr retire la décoration sélectionnée, et Ctrl+Z / Ctrl+Y annulent ou rétablissent les styles de route sans effacer les nouvelles routes. L'éditeur de cartes partage ces outils ; les décorations placées dans l'éditeur ne sont pas remboursées.
+
+3. Caméra : maintenez le bouton droit de la souris et faites glisser pour déplacer la vue. Utilisez la molette pour zoomer.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Cartes et terrain](../systems/maps.md)  ·  [Tutoriel du créateur](creator-tutorial.md)  ·  [Développement de plugins](plugins.md)
+
+</nav>
 
 ## Éditeur de cartes
 
@@ -40,8 +51,6 @@ Une carte enregistrée garde :
 - Bâtiments, forteresses ennemies, coffres au trésor, ainsi que les héros et les monstres placés
 - Position du Château
 - Détails de la carte, or de départ et condition de victoire
-
----
 
 ## Éditeur de campagnes
 
@@ -81,8 +90,6 @@ Les éditeurs les listent par leur nom, dans votre langue.
 
 Une campagne garde ensemble, dans un dossier à elle, son nom, son auteur et sa description, les paramètres de chaque niveau et une carte pour chaque niveau ; le gestionnaire de cartes l'exporte et l'importe en entier.
 
----
-
 ## Partage de contenu personnalisé
 
 - Les cartes et les campagnes se partagent avec l'export et l'import du gestionnaire de cartes
@@ -108,3 +115,10 @@ Aspects de route gratuits, avec la vitesse habituelle. Faites glisser puis relâ
 <!-- town-beautification:end -->
 
 Le pinceau de héros permet de choisir Couronne, Amicale, Neutre ou Hostile séparément de la classe ; la sauvegarde et les actions annuler/rétablir conservent cette identité.
+
+## À lire ensuite
+
+- [Pourquoi la cible est-elle inaccessible ?](../systems/maps.md)
+- [Comment tester ma première mission ?](creator-tutorial.md)
+- [Pourquoi les changements restent-ils invisibles ?](plugins.md)
+- [Wayward Crown](../index.md)

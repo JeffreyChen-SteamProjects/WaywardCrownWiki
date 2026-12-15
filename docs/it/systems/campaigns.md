@@ -1,16 +1,99 @@
 ---
 title: "Modalità campagna"
+description: "Cosa richiede la prossima missione?"
 ---
 
-La modalità campagna offre scenari a più livelli, ciascuno con condizioni di vittoria specifiche e un contesto narrativo.
+## Cosa richiede la prossima missione?
 
----
+Controlla scorte, soste, obiettivi e condizioni di sconfitta. Seleziona un'unità.
 
-## Campagne integrate
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
-Il gioco include una **Campagna tutorial** integrata (6 livelli) che guida i nuovi giocatori attraverso le varie meccaniche di gioco. Ha un pulsante tutto suo, il primo del menu principale. Ogni livello con obiettivi li mostra nel riquadro «Obiettivi», nell'angolo in alto a destra della mappa: la vittoria con i progressi fatti e gli altri obiettivi, ognuno spuntato appena viene raggiunto. Ciò che ti chiede un capitolo del tutorial si aggiunge al riquadro finché non è fatto, il pulsante da premere si illumina e una freccia sulla mappa ti indica dove andare (sul bordo della mappa quando il posto è fuori dallo schermo). Ogni pagina dei pannelli laterali viene spiegata dove serve per la prima volta: il capitolo ti chiede di aprirla e, finché il suo pannello è chiuso, la cornice indica la sua icona sulla barra.
+[Per iniziare](../gameplay/getting-started.md)  ·  [Sistema di combattimento](combat.md)  ·  [Tutorial del creatore](../development/creator-tutorial.md)
 
----
+</nav>
+
+## Tutorial
+
+| № | Livelli | Consiglio |
+| --- | --- | --- |
+| 1 | **Capitolo: Brucia gli accampamenti** | Tende goblin marciscono a vista delle mura, e i cittadini spariscono dopo il tramonto. Alza sale per avventurieri così che i mercenari arrivino da soli, poi lascia che il regno bruci ogni struttura nemica sulla mappa. Suggerimento: piazza una bandiera di taglia su un accampamento per radunarvi subito gli eroi inattivi. |
+| 2 | **Capitolo: Oro fra le ossa** | I tuoi esploratori sono tornati in due di meno, pallidi come sego. Vecchi forzieri giacciono sparsi tra gli alberi, ciascuno cerchiato da ossa senza padrone. Apri ogni forziere sulla mappa: chi vi cammina sopra intasca le monete. Suggerimento: i ranger si spingono più a fondo nel buio. Costruisci una Capanna del ranger per accelerare la ricerca. |
+| 3 | **Capitolo: Il registro e la strada** | Al consiglio reale non importa nulla del coraggio che non fa quadrare i conti. La tua città è già in piedi: tieni vivi i suoi eroi e fa' scorrere le monete verso il mastio. Suggerimento: i Mercati producono oro da soli, gli eroi pagano tasse quando comprano e gli esattori lo riportano dalle casse. Tieni sicure le strade e ricorda che ogni moneta spesa va riguadagnata. |
+| 4 | **Squadre reali** | Ci sono lavori di costruzione in coda. La squadra gestisce un incarico alla volta: apri la scheda Regno (K) per impostare la priorità tra nuovi edifici, riparazioni e potenziamenti, oppure segna un cantiere come prioritario. Completa tutti i compiti obbligatori |
+| 5 | **Decoro urbano** | Solo estetica: nessun servizio, collisione, reddito o bonus in battaglia. Spostamento e rotazione gratuiti. Completa tutti i compiti obbligatori |
+| 6 | **Scelte degli eroi** | Gli eroi che combattono fianco a fianco si ricordano l'uno dell'altro. Controlla il pannello di un eroe per vederne i compagni e lo stato; i compagni si guardano le spalle. Completa tutti i compiti obbligatori |
+| 7 | **Taglie e soccorsi** | Premi, poi clicca sulla mappa dove piantare la bandiera. Gli eroi decidono da sé se la ricompensa vale il viaggio. Completa tutti i compiti obbligatori |
+| 8 | **Capitolo: Tieni la pietra** | Un'orda nemica marcia sul mastio, e non viene a parlamentare. Tieni in piedi il castello finché il tempo non si esaurisce. Suggerimento: costruisci Posti di guardia e Torri di frecce proprio accanto al castello per coprirne le mura; le guardie tengono la posizione invece di inseguire gli sbandati. |
+| 9 | **Druidi e nani** | Segna le caselle sulla mappa e al resto penseranno gli operai adatti. L'oro si paga al momento del segno e viene rimborsato per intero se annulli prima dell'inizio dei lavori. Completa tutti i compiti obbligatori |
+| 10 | **Valichi e ponti** | Lastrica un valico. Torri e avamposti rallentano i nemici. I fari estendono la portata, i bastioni aumentano l’effetto. Completa tutti i compiti obbligatori |
+| 11 | **Commercio e decreti** | Gli eroi riservano il costo di due pozioni e depositano fino a un quarto della taglia. Le rotte redditizie pagano interessi. I rimborsi non superano il fondo. Completa tutti i compiti obbligatori |
+| 12 | **Esplorazione e mercato nero** | Mette sulla mappa ciò che il regno sa: dove gli eroi si riforniscono, l'oro in viaggio, i lavori della squadra in ordine, le tane che ha visto e fin dove arrivano gli incantesimi. Verde va bene, ambra merita un'occhiata, rosso sono guai. Completa tutti i compiti obbligatori |
+| 13 | **Crisi ed eredità** | Prima le decisioni in sospeso, poi la memoria del regno. Filtra per argomento in alto, oppure premi N per gli eventi del regno e J per il registro. Completa tutti i compiti obbligatori |
+| 14 | **Vie e specialità** | Il tuo castello ora può scegliere una via. Selezionalo per confrontare tutte le vie prima di compiere una scelta permanente. Completa tutti i compiti obbligatori |
+| 15 | **Capitolo: Verso il profondo** | Vecchi gradini di pietra affondano nelle montagne a nord-est del castello, e nessuno di chi è sceso ha mai detto cosa attenda là sotto. Manda una squadra nel buio e riportane il bottino alla luce del giorno. Suggerimento: eroi meglio armati scendono più in profondità, e le pozioni tengono in vita la squadra più a lungo. |
+| 16 | **Capitolo: Uccidi il drago** | Un drago si è preso le colline, nidificando sulle ossa carbonizzate di interi villaggi. Abbatti ogni Nido di draghi sulla mappa per chiudere questo capitolo. Suggerimento: i draghi puniscono gli sprovveduti. Riempi ogni gilda, arma i tuoi eroi dal Fabbro e acquista ricerche passive in Biblioteca prima di mandarli all'assalto. |
+
+## Campagna demo
+
+| № | Livelli | Consiglio |
+| --- | --- | --- |
+| 1 | **La prima corona** | I tuoi mezzi: le gilde attirano eroi; un Mercato e un Fabbro li tengono riforniti; una Locanda permette loro di rimettere insieme le ossa; le taglie dicono per cosa sei disposto a pagare il prezzo del sangue. I costruttori riparano i danni delle incursioni e segnare un cantiere come prioritario lo porta in cima alla coda della squadra. Le due rovine vengono ricostruite gratis, coi tempi degli operai. |
+| 2 | **Ombre sulla via commerciale** | I tuoi mezzi: nulla si costruisce su terra inesplorata, quindi la corona ha affisso taglie «Esplora» su entrambi i siti. Guardie, Torri di frecce e taglie «Difendi» o «Soccorri» tengono in vita le carovane; una taglia «Uccidi» recide la minaccia alla radice. |
+| 3 | **La notte di Zannastridente** | I tuoi mezzi: parti con una città già avviata e un Castello di livello 2. Usa le taglie per arricchire e temprare gli eroi prima del suo arrivo: una taglia «Uccidi» sulla fortezza manda una squadra a saccheggiarla, e ciò che guadagnano rientra dalle tue botteghe. Torri e guardie tengono la strada est; ogni assalto viene annunciato. Seleziona il castello per fissarne per sempre la via; gli incantesimi reali attendono in un pannello dedicato. Una fortezza rasa al suolo ferma le incursioni, ma gli eroi in marcia a est non sono in città quando sanguina la strada nord. |
+
+## Sfide
+
+| № | Livelli | Consiglio |
+| --- | --- | --- |
+| 1 | **Oro scarso** | Gli eroi pesano un accampamento sulla propria preparazione: pozioni, equipaggiamento, compagni e una locanda vicina tengono saldi i nervi, ma nessun mucchio d'oro rende un covo meno mortale. Controlla il pannello della taglia per vedere cosa aspetta ogni eroe. |
+| 2 | **Tieni la strada** | I predoni vogliono la Stazione commerciale, e senza di essa nessuna carovana parte. Torri di frecce e un Posto di guardia lì accanto, una taglia «Difendi» quando viene annunciata un'incursione ed eroi ben riforniti sono la tua risposta. Una carovana in fuga spreca tempo prezioso; una scortata non volta mai le spalle. |
+
+## Combinazioni di battaglia
+
+| № | Livelli | Consiglio |
+| --- | --- | --- |
+| 1 | **Resistenza con scudi** | Scudi e cure hanno comunque bisogno di chi infligga danni per spaccare le armature pesanti. |
+| 2 | **Torri a distanza** | Le torri presidiano terreno fisso; cacciatori e genieri puniscono le retrovie scoperte. |
+| 3 | **Controllo velenoso** | Il veleno consuma fiale a pagamento e perde efficacia contro purificazione o nemici dispersi. |
+| 4 | **Assalto ravvicinato** | Una carica rapida in mischia è vulnerabile a nubi velenose e fuoco incrociato. |
+| 5 | **Spedizione animale** | I compagni animali dipendono da custodi vivi; prime linee solide ne smorzano lo slancio. |
+| 6 | **Breccia d’assedio** | Le scorte d'assedio sono finite; difendi la linea di rifornimento e radi al suolo il covo prima dei rinforzi. |
+
+## Sfide dei boss
+
+| № | Livelli | Consiglio |
+| --- | --- | --- |
+| 1 | **Campo di guerra di Capo Zannastridente** | Lancia avanti le sue guardie, carica un fendente annunciato e, sotto un terzo di salute, si raccoglie per un ultimo assalto disperato. Sfoltisci la scorta con le torri o spezza la sua carica sugli scudi. |
+| 2 | **La conca dello Scorpione delle Dune** | A salute piena il suo carapace respinge i colpi leggeri. Sotto i due terzi avvelena la sabbia e sbuca dal sottosuolo accanto agli eroi (fino a tre volte); sotto un terzo carica dopo un avviso. Tieni vicini i guaritori e stai fuori dal veleno. |
+| 3 | **La vetta del Tiranno di Cenere** | Il suo soffio incenerisce il terreno davanti a sé. Sotto i due terzi sbarra i passaggi col fuoco e richiama guardie dal vicino santuario dei cultisti: radi il santuario per tagliare i rinforzi. Sotto un terzo la sua armatura si incrina. |
+
+## La spedizione di frontiera
+
+| № | Livelli | Consiglio |
+| --- | --- | --- |
+| 1 | **Campo di frontiera** | Alza qualche gilda prima di appendere taglie pesanti. Il faro in rovina a sud-ovest è facoltativo: riparalo per avere avvisi anticipati, o smantellane le pietre per oro. |
+| 2 | **Scorta sulla via commerciale** | Costruisci la Stazione commerciale in fondo alla strada sud e tieni ferro accanto. Una taglia «Difendi» sulla stazione si ripaga da sola. |
+| 3 | **Stazione perduta** | Ricostruirla rifornisce il campo; trascinare a casa il superstite può fruttarti un Ranger, purché la tua capanna abbia posto. |
+| 4 | **Tomba sigillata** | Sigillala se il cimitero ti dissangua, studiala se schieri maghi, o forzala se i tuoi eroi hanno stomaco per le guardie. |
+| 5 | **Confine nemico** | Sono i corrieri a portare il carico: piazza una taglia «Uccidi» su uno a metà strada, poi radi al suolo l'avamposto prima che lo rattoppino. |
+| 6 | **Passo della Corona** | Tieni prima la strada est, poi scaglia la squadra più affilata contro le mura della fortezza. |
+
+## Condizioni di vittoria
+
+Ogni livello di campagna può avere una delle seguenti condizioni di vittoria:
+
+| Condizione | Descrizione |
+|------------|-------------|
+| **Gioco libero** | Nessuna condizione di vittoria specifica; gioca liberamente |
+| **Distruggi tutte le roccaforti** | Elimina tutte le roccaforti nemiche sulla mappa |
+| **Sopravvivi per un tempo stabilito** | Mantieni il Castello in vita per un tempo stabilito |
+| **Accumula oro** | Raggiungi una quantità obiettivo di oro nel tuo tesoro |
+| **Distruggi roccaforte specifica** | Distruggi tutte le roccaforti nemiche di un tipo |
+| **Difendi il Castello** | Impedisci che il Castello venga distrutto entro un tempo stabilito |
+| **Raccogli tutti i forzieri** | Apri tutti i forzieri del tesoro sulla mappa |
+| **Mettere in sicurezza la via commerciale** | Viene pagato un numero stabilito di giri di carovana e tutte le roccaforti nemiche della mappa sono distrutte |
+| **Ripulire un sotterraneo** | Una squadra torna da un sotterraneo con il suo bottino un numero stabilito di volte (almeno una) |
 
 ## Spedizioni
 
@@ -66,98 +149,6 @@ Ogni campagna si sceglie su pergamena. I suoi livelli si dispongono nella scheda
 Una campagna diventa una spedizione nella scheda **Percorso della spedizione** dell'editor delle campagne: spunta *Esegui i livelli di questa campagna come percorso di spedizione*, assegna a ogni nodo un livello della campagna e l'oro che concede al nodo successivo (da 0 a 2000), elenca i collegamenti da un nodo al successivo, poi scegli partenza e arrivo. **Verifica percorso** ti dice quanti percorsi ne escono e quanti nodi ha ciascuno. I controlli del Workshop richiedono che ogni nodo sia un livello della stessa campagna o di una fornita dal gioco. Una prova di gioco può giocare il percorso dalla partenza.
 
 Un percorso deve portare dalla partenza all'arrivo, senza cicli; ogni nodo deve stare su qualche percorso e tutti i percorsi devono avere la stessa lunghezza. Un percorso il cui livello non è installato, o che richiede qualcosa che questa edizione del gioco non ha (le rovine o l'espansione delle tane goblin), resta comunque nella schermata delle spedizioni, con il motivo, ma non si può avviare. I trigger di un livello possono dipendere dalla spedizione (le condizioni `expedition_won` e `expedition_lacks`, ognuna con un nodo), e gli obiettivi *Completare una rovina* e *Tagliare i rifornimenti nemici* (un certo numero di trasportatori nemici uccisi prima della consegna, oppure tutti i campi che li inviano rasi al suolo) danno un traguardo a un nodo.
-
----
-
-## Condizioni di vittoria
-
-Ogni livello di campagna può avere una delle seguenti condizioni di vittoria:
-
-| Condizione | Descrizione |
-|------------|-------------|
-| **Gioco libero** | Nessuna condizione di vittoria specifica; gioca liberamente |
-| **Distruggi tutte le roccaforti** | Elimina tutte le roccaforti nemiche sulla mappa |
-| **Sopravvivi per un tempo stabilito** | Mantieni il Castello in vita per un tempo stabilito |
-| **Accumula oro** | Raggiungi una quantità obiettivo di oro nel tuo tesoro |
-| **Distruggi roccaforte specifica** | Distruggi tutte le roccaforti nemiche di un tipo |
-| **Difendi il Castello** | Impedisci che il Castello venga distrutto entro un tempo stabilito |
-| **Raccogli tutti i forzieri** | Apri tutti i forzieri del tesoro sulla mappa |
-| **Mettere in sicurezza la via commerciale** | Viene pagato un numero stabilito di giri di carovana e tutte le roccaforti nemiche della mappa sono distrutte |
-| **Ripulire un sotterraneo** | Una squadra torna da un sotterraneo con il suo bottino un numero stabilito di volte (almeno una) |
-
----
-
-## Struttura della campagna
-
-Una campagna è un progetto a sé: nome, autore e descrizione, l'elenco dei livelli e una mappa per ogni livello. Iniziane una con **Nuovo progetto** in **Creatore e workshop su Steam**, oppure con **Nuova campagna** nella scheda Campagne del gestore mappe, e modificala nell'editor delle campagne: il pannello accanto alla mappa contiene la campagna e le impostazioni di ogni livello, e salvando vengono scritte nella campagna.
-
-### Impostazioni del livello
-
-L'editor delle campagne chiama ogni impostazione come in questa tabella.
-
-| Impostazione | Descrizione |
-|-------|-------------|
-| **Titolo** | Titolo del livello |
-| **Intro** | Testo introduttivo |
-| **Outro** | Testo di completamento |
-| **Oro iniziale** | Oro iniziale (0 – 10 milioni) |
-| **Condizione di vittoria** | Ciò che fa vincere il livello |
-| **Valore obiettivo** | Il numero della vittoria: il tempo da sopravvivere (in tick, 300 al minuto), l'oro da raggiungere, i giri di carovana da vedere pagati… (0 – 1 miliardo) |
-| **Tipo di obiettivo** | Il tipo di roccaforte per *Distruggi roccaforte specifica*; sotto viene indicato se è del gioco o di un plugin e quante ce ne sono sulla mappa |
-| **Edifici sbloccati (vuoto = tutti)** | Limita le opzioni di costruzione del giocatore. Una lista vuota consente tutti gli edifici; l'azione `unlock_building` di un trigger amplia una lista non vuota. |
-| **Riporta dal livello precedente** | Cosa si conserva dal livello precedente: Oro, Avventurieri, Ricerca e Via del castello (con la sua specialità), ciascuno spuntato o no. Ciò che un livello riporta viene preso dal livello precedente quando il giocatore prosegue direttamente e annotato in quel momento; ogni nuovo tentativo del livello riparte da quell'annotazione. Un livello avviato dalla mappa della campagna non porta nulla, e ciò che un livello non spunta (nemmeno la ricerca e la via del castello) non sopravvive alla sua mappa. |
-| **Trigger** | Eventi programmati, creati nell'editor dei trigger (**Modifica trigger…**). Ogni trigger ha un **ID**, un **Dopo (ID del trigger)** facoltativo che lo fa attendere un altro trigger, **Attiva una sola volta**, una **Condizione** e un'**Azione**, ciascuna con i propri campi. Le condizioni, come le elenca l'editor: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Le azioni: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` e `bounties_completed` contano dall'inizio del livello. Un trigger che scatta più di una volta agisce in ogni momento in cui vale la sua condizione, quindi la convalida rifiuta quello che genera nemici, paga, pubblica una taglia o avvia un evento; un incontro con un boss inizia una volta e mai solo dopo la propria sconfitta. A un'ondata `spawn_enemies` si può dare un **Obiettivo di marcia** (il castello o la strada): allora marcia sul castello o sulla stazione commerciale più vicina invece di vagare dove compare. `reveal` (una casella e un raggio da 1 a 40) mostra un luogo al giocatore: il terreno entro quel raggio risulta esplorato. `ticks_after_step` conta dal momento in cui è scattato il trigger indicato in **Dopo**. Un `show_message` può indicare una chiave di lingua al posto del suo testo, così un messaggio nomina un pannello o un edificio con le parole del gioco, nella lingua del giocatore. `hero_fallen` vale quando sono caduti tanti eroi; `page_opened` quando il giocatore ha aperto quella pagina di un pannello laterale (ad esempio `tab_vault`, il Deposito del bottino); `dungeon_found`, `dungeon_sent` e `item_given` quando l'ingresso di un sotterraneo è stato visto, una squadra è scesa e un eroe indossa un reperto. `grant_item` mette un oggetto nel Deposito del bottino. |
-| **Livello iniziale del castello** | Il livello del castello con cui inizia il livello (1–3); se omesso, un mastio |
-| **Limite di tempo (tick; 300 = 1 min)** | Quanto può durare il livello; se il tempo finisce senza vittoria, è perso. *Nessuno*: nessun limite |
-| **Consiglio nel briefing** | Ciò che il briefing consiglia |
-| **Obiettivo facoltativo** | Fino a due scoperte facoltative nel livello, ciascuna con la sua casella: una squadra di rifornimento assediata, un deposito sorvegliato o il tesoro di un covo |
-| **Obiettivi extra** | Fino a 8 condizioni di vittoria in più, ciascuna con il suo **Valore** e **Bersaglio**, e **Richiesto** o no; qualsiasi vittoria tranne *Gioco libero*. Il livello è vinto quando la vittoria principale (salvo *Gioco libero*) e tutte quelle richieste sono soddisfatte; quelle facoltative sono contate nella riga dell'obiettivo ed elencate nei risultati |
-| **Condizioni di sconfitta** | Fino a 4 altri modi di perdere: eroi caduti, edifici perduti o carovane perdute che raggiungono il numero stabilito (**Sconfitta a**) dall'inizio del livello |
-| **Disattiva legami tra eroi** | In questo livello gli eroi non stringono nuovi legami e non invitano compagni (i legami già stretti restano) |
-
-Una campagna può anche essere giocata come sfide indipendenti, in cui vincerne una non porta alla successiva; può indicare gli eventi casuali che i suoi livelli non estraggono mai, e i tipi di nemico che vagano e invadono nei suoi livelli (tutti, a meno che non ne indichi alcuni).
-
-:::tip[Supporto alla localizzazione]
-Ogni testo di una campagna può essere dato invece come chiave di lingua, e viene allora mostrato nella lingua del giocatore.
-:::
-
----
-
-## La campagna demo
-
-La campagna narrativa della demo si apre dal menu principale.
-
-| Missione | Obiettivo | Perdi se | Inizio |
-|---|---|---|---|
-| 1. La prima corona | Trovare l'accampamento goblin a est del mastio e farlo distruggere | Il mastio cade | 1600 oro e una breve lista di edifici, più le rovine della bottega di un fabbro e di un mercato |
-| 2. Ombre sulla via commerciale | Portare a termine tre giri di carovana e distruggere l'accampamento dei banditi | Il castello cade | 2400 oro, un castello di livello 2, una piccola città e due strade lastricate |
-| 3. La notte di Zannastridente | Sconfiggere il Capo Zannastridente | Il castello cade | 3000 oro, un castello di livello 2 e una città di sei edifici |
-
-La missione 1 comincia accanto alle rovine della bottega di un fabbro e di un mercato: la squadra della corona le ricostruisce senza costi, prima la bottega del fabbro, e ciò che piazzi, anche la tua prima gilda, aspetta il suo turno dopo di loro a meno che tu non lo segni come prioritario. Nella missione 1 i messaggi guidano dalla prima gilda al primo eroe, al mercato e all'esattore. Dopo circa 48 secondi la corona pone a proprie spese una taglia «Esplora» vicino all'accampamento; quando un eroe l'ha completata, ti viene chiesto di porre una taglia «Uccidi» sull'accampamento. Nella missione 2 la corona fa esplorare entrambi i siti per la stazione commerciale, i banditi tendono un'imboscata sulla strada sud una volta (annunciata 20 secondi prima) e il primo edificio perduto porta 400 oro di aiuto. Nella missione 3 un'incursione arriva dalla strada est dopo circa 3 minuti e 20 secondi e un'altra dalla strada nord dopo circa 8 minuti e 20 secondi, e il Capo Zannastridente dopo circa 14 minuti e 20 secondi, ciascuno annunciato 20 secondi prima; radere al suolo la sua fortezza è una spedizione che vale il bottino, ma solo la sua sconfitta dà la vittoria. Le missioni 1 e 2 includono una Gilda dei costruttori per le riparazioni; nella missione 3 il castello, già al livello 2, può prendere subito la sua via, e una fortezza rasa al suolo non manda più le sue incursioni. Le missioni 2 e 3 conservano la ricerca della missione precedente quando prosegui direttamente; ogni nuovo tentativo riparte come il primo, e una missione scelta sulla mappa comincia senza.
-
-Le sfide sono indipendenti l'una dall'altra. *Oro scarso* si apre dopo la missione 2: 600 oro, un castello di livello 2, una piccola città con un emporio sulla strada a sud e 15 minuti per radere al suolo un accampamento goblin e un covo di banditi che assale la strada; i banditi tentano la strada due volte prima che inizino le incursioni del covo. *Tieni la strada* si apre dopo la missione 3: la stazione commerciale è già aperta, i banditi arrivano dalla strada sud ogni 100 secondi, ogni volta un po' più forti, e 9 giri di carovana devono andare a buon fine entro 14 minuti e 20 secondi. La modalità Sandbox (nella demo come nel gioco completo) non ha obiettivo; la finestra d'avvio permette di chiedere che il Capo Zannastridente venga una volta, 20 minuti dopo l'inizio. In *Tieni la strada* ogni incursione marcia sulla stazione commerciale: una stazione che nessuno difende viene rasa al suolo e la sua carovana sparisce con essa, quindi non fare nulla fa perdere la sfida.
-
-Le **sfide dei boss** si scelgono dal menu principale, su una mappa di pergamena tutta loro. Ognuno dei tre boss con nome — il capo Zannastridente, lo scorpione delle dune e il tiranno di cenere — si affronta da solo. Gli edifici e le ricerche sono già pagati con 14000 oro, e gli eroi sono quelli che arruolano le tue gilde: il boss arriva dopo dieci minuti, con il conto alla rovescia nella riga dell'obiettivo, e un messaggio ti avverte un minuto prima. Sconfiggere il boss fa vincere. Tenere l'avamposto e radere il santuario dei cultisti che manda le guardie del tiranno sono obiettivi facoltativi: mancarli non fa mai perdere. A Difficile ogni boss usa le sue mosse potenziate alle stesse soglie di salute.
-
-## Una missione di regno, passo dopo passo
-
-1. In Creator / Workshop scegli **Nuovo progetto**, poi **Missione di regno**, e una nuova cartella. Ottieni un livello giocabile: una città, un accampamento goblin a est, le taglie «Esplora», «Uccidi» e «Difendi» della corona, due ondate annunciate e il capo come boss con un nome.
-2. Aprilo nell'editor delle campagne. Il modulo del livello ha la storia (intro), il consiglio del briefing, l'oro iniziale e la vittoria; sotto, il livello iniziale del castello, il limite di tempo e fino a due scoperte facoltative con le loro caselle.
-3. Dipingi la mappa: sposta la città, il covo e le strade. Un luogo deve essere raggiungibile dal castello, altrimenti ciò che vi si trova viene omesso all'inizio del livello. Un edificio piazzato sulla mappa può cominciare come rovina con parte del lavoro già fatta, che la squadra della corona finisce senza costi.
-4. Apri i trigger per cambiare i messaggi, le taglie della corona (`post_bounty`), le ondate (`spawn_enemies`) e quando arriva il boss (`spawn_boss`). La condizione `enemy_building_seen` aspetta che un covo sia in vista.
-5. Il modello indica già i mostri che vagano sulla mappa e gli eventi casuali che non vengono mai tirati; tienili o cambiali.
-6. Convalida: i controlli indicano un livello del castello, un limite di tempo, una scoperta facoltativa, un mostro o un evento sbagliati e l'impostazione in cui si trova. Poi gioca il livello dall'area di lavoro; la difficoltà scelta lì dimensiona incursioni, ondate e oro iniziale.
-7. Pubblicalo prima in privato e rendilo pubblico quando si gioca come intendi.
-
-<!-- gameplay-preparation:start -->
-
-Gli eroi confrontano negozi raggiungibili, prezzi e capacità reale degli alloggi. Dopo la ritirata recuperano prima di riprendere lavori pericolosi; i dettagli delle spedizioni mostrano preparativi e riposi raggiungibili. I livelli personalizzati possono offrire fino a tre piani di vittoria completi, mantenendo i requisiti comuni. Un livello con una sola condizione di vittoria si vince ancora se il suo obiettivo è raggiunto nell'ultimo istante del suo limite di tempo; i piani alternativi mantengono la precedenza della sconfitta.
-
-Nelle regole dell'editor, *Completa un piano intero a scelta* dà a un livello fino a tre piani di vittoria, ciascuno con un **ID piano**, un titolo e fino a quattro obiettivi propri (per esempio un piano di due giri di carovana pagati e un altro che rade al suolo la tenda goblin); il livello è vinto dal piano completato per primo. Gli obiettivi comuni a tutti i piani, come *Proteggere un edificio indicato*, devono comunque reggere. Ogni edificio piazzato sulla mappa ha un ID obiettivo proprio, che un obiettivo di protezione indica come bersaglio.
-
-I dettagli della spedizione collegano negozi di pozioni e riposi raggiungibili e contano cure e scudi alleati appresi. I negozi registrano arrivi totali, viaggio medio e attacchi. I risultati indicano un piano di vittoria principale e imprese simultanee, con un solo saldo di base.
-
-<!-- gameplay-preparation:end -->
 
 ## Faro antico
 
@@ -284,3 +275,56 @@ La Demo e il gioco completo hanno tutte e quattro, e ognuna si attiva solo dove 
 - **Spedizioni**: turni, percorsi, un elenco che passa di mappa in mappa, nuovi tentativi e la *Spedizione di frontiera* di sei mappe e quattro percorsi; se manca qualcosa la spedizione dice cosa e non offre percorsi a metà.
 
 Non in questa versione: l'espansione di altre razze nemiche, altre rovine, spedizioni più lunghe e percorsi casuali.
+
+## Struttura della campagna
+
+Una campagna è un progetto a sé: nome, autore e descrizione, l'elenco dei livelli e una mappa per ogni livello. Iniziane una con **Nuovo progetto** in **Creatore e workshop su Steam**, oppure con **Nuova campagna** nella scheda Campagne del gestore mappe, e modificala nell'editor delle campagne: il pannello accanto alla mappa contiene la campagna e le impostazioni di ogni livello, e salvando vengono scritte nella campagna.
+
+### Impostazioni del livello
+
+L'editor delle campagne chiama ogni impostazione come in questa tabella.
+
+| Impostazione | Descrizione |
+|-------|-------------|
+| **Titolo** | Titolo del livello |
+| **Intro** | Testo introduttivo |
+| **Outro** | Testo di completamento |
+| **Oro iniziale** | Oro iniziale (0 – 10 milioni) |
+| **Condizione di vittoria** | Ciò che fa vincere il livello |
+| **Valore obiettivo** | Il numero della vittoria: il tempo da sopravvivere (in tick, 300 al minuto), l'oro da raggiungere, i giri di carovana da vedere pagati… (0 – 1 miliardo) |
+| **Tipo di obiettivo** | Il tipo di roccaforte per *Distruggi roccaforte specifica*; sotto viene indicato se è del gioco o di un plugin e quante ce ne sono sulla mappa |
+| **Edifici sbloccati (vuoto = tutti)** | Limita le opzioni di costruzione del giocatore. Una lista vuota consente tutti gli edifici; l'azione `unlock_building` di un trigger amplia una lista non vuota. |
+| **Riporta dal livello precedente** | Cosa si conserva dal livello precedente: Oro, Avventurieri, Ricerca e Via del castello (con la sua specialità), ciascuno spuntato o no. Ciò che un livello riporta viene preso dal livello precedente quando il giocatore prosegue direttamente e annotato in quel momento; ogni nuovo tentativo del livello riparte da quell'annotazione. Un livello avviato dalla mappa della campagna non porta nulla, e ciò che un livello non spunta (nemmeno la ricerca e la via del castello) non sopravvive alla sua mappa. |
+| **Trigger** | Eventi programmati, creati nell'editor dei trigger (**Modifica trigger…**). Ogni trigger ha un **ID**, un **Dopo (ID del trigger)** facoltativo che lo fa attendere un altro trigger, **Attiva una sola volta**, una **Condizione** e un'**Azione**, ciascuna con i propri campi. Le condizioni, come le elenca l'editor: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Le azioni: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` e `bounties_completed` contano dall'inizio del livello. Un trigger che scatta più di una volta agisce in ogni momento in cui vale la sua condizione, quindi la convalida rifiuta quello che genera nemici, paga, pubblica una taglia o avvia un evento; un incontro con un boss inizia una volta e mai solo dopo la propria sconfitta. A un'ondata `spawn_enemies` si può dare un **Obiettivo di marcia** (il castello o la strada): allora marcia sul castello o sulla stazione commerciale più vicina invece di vagare dove compare. `reveal` (una casella e un raggio da 1 a 40) mostra un luogo al giocatore: il terreno entro quel raggio risulta esplorato. `ticks_after_step` conta dal momento in cui è scattato il trigger indicato in **Dopo**. Un `show_message` può indicare una chiave di lingua al posto del suo testo, così un messaggio nomina un pannello o un edificio con le parole del gioco, nella lingua del giocatore. `hero_fallen` vale quando sono caduti tanti eroi; `page_opened` quando il giocatore ha aperto quella pagina di un pannello laterale (ad esempio `tab_vault`, il Deposito del bottino); `dungeon_found`, `dungeon_sent` e `item_given` quando l'ingresso di un sotterraneo è stato visto, una squadra è scesa e un eroe indossa un reperto. `grant_item` mette un oggetto nel Deposito del bottino. |
+| **Livello iniziale del castello** | Il livello del castello con cui inizia il livello (1–3); se omesso, un mastio |
+| **Limite di tempo (tick; 300 = 1 min)** | Quanto può durare il livello; se il tempo finisce senza vittoria, è perso. *Nessuno*: nessun limite |
+| **Consiglio nel briefing** | Ciò che il briefing consiglia |
+| **Obiettivo facoltativo** | Fino a due scoperte facoltative nel livello, ciascuna con la sua casella: una squadra di rifornimento assediata, un deposito sorvegliato o il tesoro di un covo |
+| **Obiettivi extra** | Fino a 8 condizioni di vittoria in più, ciascuna con il suo **Valore** e **Bersaglio**, e **Richiesto** o no; qualsiasi vittoria tranne *Gioco libero*. Il livello è vinto quando la vittoria principale (salvo *Gioco libero*) e tutte quelle richieste sono soddisfatte; quelle facoltative sono contate nella riga dell'obiettivo ed elencate nei risultati |
+| **Condizioni di sconfitta** | Fino a 4 altri modi di perdere: eroi caduti, edifici perduti o carovane perdute che raggiungono il numero stabilito (**Sconfitta a**) dall'inizio del livello |
+| **Disattiva legami tra eroi** | In questo livello gli eroi non stringono nuovi legami e non invitano compagni (i legami già stretti restano) |
+
+Una campagna può anche essere giocata come sfide indipendenti, in cui vincerne una non porta alla successiva; può indicare gli eventi casuali che i suoi livelli non estraggono mai, e i tipi di nemico che vagano e invadono nei suoi livelli (tutti, a meno che non ne indichi alcuni).
+
+:::tip[Supporto alla localizzazione]
+Ogni testo di una campagna può essere dato invece come chiave di lingua, e viene allora mostrato nella lingua del giocatore.
+:::
+
+## Obiettivi
+
+<!-- gameplay-preparation:start -->
+
+Gli eroi confrontano negozi raggiungibili, prezzi e capacità reale degli alloggi. Dopo la ritirata recuperano prima di riprendere lavori pericolosi; i dettagli delle spedizioni mostrano preparativi e riposi raggiungibili. I livelli personalizzati possono offrire fino a tre piani di vittoria completi, mantenendo i requisiti comuni. Un livello con una sola condizione di vittoria si vince ancora se il suo obiettivo è raggiunto nell'ultimo istante del suo limite di tempo; i piani alternativi mantengono la precedenza della sconfitta.
+
+Nelle regole dell'editor, *Completa un piano intero a scelta* dà a un livello fino a tre piani di vittoria, ciascuno con un **ID piano**, un titolo e fino a quattro obiettivi propri (per esempio un piano di due giri di carovana pagati e un altro che rade al suolo la tenda goblin); il livello è vinto dal piano completato per primo. Gli obiettivi comuni a tutti i piani, come *Proteggere un edificio indicato*, devono comunque reggere. Ogni edificio piazzato sulla mappa ha un ID obiettivo proprio, che un obiettivo di protezione indica come bersaglio.
+
+I dettagli della spedizione collegano negozi di pozioni e riposi raggiungibili e contano cure e scudi alleati appresi. I negozi registrano arrivi totali, viaggio medio e attacchi. I risultati indicano un piano di vittoria principale e imprese simultanee, con un solo saldo di base.
+
+<!-- gameplay-preparation:end -->
+
+## Continua a leggere
+
+- [Cosa costruisco per primo?](../gameplay/getting-started.md)
+- [C’è una via di fuga?](combat.md)
+- [Come provo la prima missione?](../development/creator-tutorial.md)
+- [Wayward Crown](../index.md)

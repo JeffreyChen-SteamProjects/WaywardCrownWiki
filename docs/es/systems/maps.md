@@ -1,19 +1,40 @@
 ---
 title: "Mapas y Terreno"
+description: "¿Por qué no llegan al objetivo?"
 ---
 
-El mapa se ve desde arriba y en ángulo, en casillas con forma de rombo, y tiene muchos tipos de terreno.
+## ¿Por qué no llegan al objetivo?
 
----
+1. Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. Gira la rueda para acercar o alejar.
 
-## Especificaciones del Mapa
+2. El terreno oscuro está sin explorar. Los héroes despejan la niebla al caminar, y los exploradores llegan más lejos. El terreno descubierto permanece en el mapa, pero los monstruos solo aparecen donde un héroe puede verlos ahora.
 
-| Propiedad | Valor |
-|-----------|-------|
-| Tamaño predeterminado | 1000 x 1000 casillas |
-| Rango ajustable | 250 ~ 1000 casillas |
+3. Tu reino ha avistado una guarida. Pulsa Capas (M) para alternar vistas sobre el mapa: amenazas conocidas, abastecimiento, oro en tránsito, obras de la cuadrilla y alcance de hechizos.
 
----
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Edificios](../gameplay/buildings.md)  ·  [Fortalezas Enemigas](enemy-buildings.md)  ·  [Editores de Mapas y Campañas](../development/editors.md)
+
+</nav>
+
+## obras de terreno
+
+Marca casillas en el mapa y los trabajadores adecuados se encargarán del resto. El oro se cobra al marcar y se reembolsa íntegro si anulas la orden antes de que empiecen.
+
+Elige una obra y haz clic en una casilla o arrastra por el mapa.
+
+| Nombre | Función |
+| --- | --- |
+| Camino | Los aldeanos tienden camino de piedra sobre terreno libre sin edificar. |
+| Hierba | Los druidas convierten arena, nieve, barro, prado florido o bosque en pradera abierta. |
+| Árbol | Los druidas alzan árboles, convirtiendo la casilla en bosque que frena el paso y bloquea la vista. |
+| Plantas | Los druidas siembran flores silvestres y maleza en terreno libre. |
+| Montaña | Los enanos alzan terreno libre en montañas que se cruzan despacio. Las casillas de montaña adyacentes se elevan más juntas. |
+| Excavar | Los enanos excavan roca junto a un túnel u otra casilla marcada. Cambia al subsuelo para marcar. |
+| Mina | Extrae 20 de oro por estación durante seis estaciones. |
+| Túnel | Abre un camino por una casilla de montaña. |
+| Paso fortificado | Pavimenta un paso. Puestos y torres frenan al enemigo. Las almenaras amplían el alcance y los bastiones el efecto. |
+| Puente levadizo | Elige la orilla para salvar 1–4 casillas. Maneja el puente en el resumen y repáralo allí tras cuatro estaciones. |
 
 ## Tipos de Terreno
 
@@ -38,37 +59,22 @@ El mapa se ve desde arriba y en ángulo, en casillas con forma de rombo, y tiene
 Los números más bajos significan movimiento más rápido. Camino y Pueblo tienen el menor coste de movimiento (1), mientras que Montaña y Pantano tienen el mayor (3). Hacer buen uso de los caminos puede mejorar enormemente la eficiencia de desplazamiento de los aventureros.
 :::
 
----
+## Cofres del Tesoro
 
-## Niebla de Guerra
+| Propiedad | Valor |
+|-----------|-------|
+| Cantidad inicial | 250 en un mapa de 1000 × 1000, en proporción en uno más pequeño, al menos 10 |
+| Rango de oro | 20 ~ 55o |
+| Ubicación | Áreas transitables fuera de los Pueblos |
 
-El mapa tiene tres capas de visibilidad:
+Los aventureros recogen automáticamente los cofres del tesoro al pasar sobre ellos. Con la habilidad de investigación "Sentido del tesoro", el oro se incrementa en un +50%. Un cofre abierto se queda donde estaba, con la tapa echada hacia atrás, durante dos minutos de juego y luego desaparece. No impide construir, y el edificio que se coloca encima lo retira.
 
-| Estado | Aspecto | Descripción |
-|--------|--------|-------------|
-| **Inexplorado** | Totalmente oscuro | Nunca visto por ningún aventurero o edificio |
-| **Explorado** | Atenuado | Visto anteriormente pero no actualmente en línea de visión |
-| **Visible** | Totalmente iluminado | Actualmente dentro de la línea de visión de un aventurero o edificio |
+## Especificaciones del Mapa
 
-**Qué se dibuja y dónde.** Lo tuyo se dibuja siempre: edificios, héroes, aldeanos, recaudadores, caravanas y banderas de recompensa, también en terreno que nadie ve. Una guarida o unas ruinas antiguas se dibujan en cuanto se ha visto cualquier parte de ellas, y se quedan dibujadas. Desde entonces los héroes también conocen la guarida y pueden ir a por ella por su cuenta. Los monstruos solo se dibujan mientras un héroe los ve. Los portales de una grieta dimensional se dibujan como anillos de luz violeta en cuanto se ha visto su terreno.
-
-### Fuentes de Visión
-
-| Fuente | Rango de Visión |
-|--------|-----------------|
-| Castillo | 30 casillas |
-| Aventurero (base) | 8 casillas |
-| Mago (a distancia) | 12 casillas |
-| Explorador (a distancia) | 11 casillas |
-| Edificio defensivo (Torre de arqueros) | 16 casillas |
-| Edificio regular | 7 casillas |
-| Estructura de fortaleza enemiga | 10 casillas |
-
-:::note[Visión de Aventureros a Distancia]
-Los Magos y Exploradores ven exactamente hasta donde alcanzan sus ataques (12 y 11 casillas), para que los jugadores vean los objetivos que están atacando.
-:::
-
----
+| Propiedad | Valor |
+|-----------|-------|
+| Tamaño predeterminado | 1000 x 1000 casillas |
+| Rango ajustable | 250 ~ 1000 casillas |
 
 ## Generación de Mapas
 
@@ -80,14 +86,9 @@ Los mapas del modo libre se crean al azar cada vez:
 4. Se dispersan cofres del tesoro por la naturaleza: 250 en un mapa de 1000 × 1000 casillas, menos en un mapa más pequeño en proporción a su superficie, nunca menos de 10
 5. Las fortalezas enemigas se colocan lejos del Castillo
 
----
+## Sigue leyendo
 
-## Cofres del Tesoro
-
-| Propiedad | Valor |
-|-----------|-------|
-| Cantidad inicial | 250 en un mapa de 1000 × 1000, en proporción en uno más pequeño, al menos 10 |
-| Rango de oro | 20 ~ 55o |
-| Ubicación | Áreas transitables fuera de los Pueblos |
-
-Los aventureros recogen automáticamente los cofres del tesoro al pasar sobre ellos. Con la habilidad de investigación "Sentido del tesoro", el oro se incrementa en un +50%. Un cofre abierto se queda donde estaba, con la tapa echada hacia atrás, durante dos minutos de juego y luego desaparece. No impide construir, y el edificio que se coloca encima lo retira.
+- [¿Por qué se paró la obra?](../gameplay/buildings.md)
+- [¿Cómo detengo los asaltos?](enemy-buildings.md)
+- [¿Cómo creo un mapa jugable?](../development/editors.md)
+- [Wayward Crown](../index.md)

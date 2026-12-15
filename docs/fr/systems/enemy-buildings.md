@@ -1,10 +1,45 @@
 ---
 title: "Forteresses ennemies"
+description: "Comment arrêter les raids ?"
 ---
 
-Les forteresses ennemies sont des bases ennemies disséminées sur la carte. Elles ont leurs propres gardes et la plupart lancent des raids sur votre ville (voir *Raids des repaires* ci-dessous).
+## Comment arrêter les raids ?
 
----
+1. Votre royaume a repéré un repaire. Cliquez sur Calques (M) pour afficher les surcouches de carte : menaces connues, ravitaillement, or en transit, travaux de l'équipe et portée des sorts.
+
+2. Appuyez, puis cliquez sur la carte à l'endroit où planter la bannière. Les héros décident eux-mêmes si la récompense vaut le déplacement. Accomplir les tâches obligatoires
+
+3. Les drapeaux de secours attirent des escortes. Vérifie les chances et décrète la chasse.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Système de primes](../gameplay/bounties.md)  ·  [Ennemis](../gameplay/enemies.md)  ·  [Cartes et terrain](maps.md)
+
+</nav>
+
+## Attaquer les forteresses
+
+### Séquence d'attaque
+
+1. Les aventuriers atteignent les environs de la forteresse
+2. Ils affrontent d'abord les **ennemis gardes** (jusqu'à 3) ; les gardes s'en prennent aussi à quiconque pille le trésor ou frappe les murs, même de loin
+3. À proximité de la forteresse, ils peuvent **voler de l'or**, mais pas en plein combat : le vol attend la fin du combat
+4. Une fois l'or épuisé, ils peuvent **attaquer les murs**
+5. Lorsque les PV des murs atteignent zéro, la forteresse est détruite
+
+### Conseils stratégiques
+
+:::tip[Comment détruire efficacement les forteresses]
+1. Placez une **prime** (avec une récompense élevée) près de la forteresse
+2. Assurez-vous d'avoir suffisamment d'aventuriers à distance (Mages / Rôdeurs)
+3. Les Mages (portée d'attaque 12) et les Rôdeurs (portée d'attaque 11) peuvent tirer à distance de sécurité
+4. Emmenez des Gardes pour protéger vos unités à distance
+5. Ayez des Bâtisseurs prêts à réparer les bâtiments endommagés
+:::
+
+:::caution[Remarque]
+Attaquer les murs de la forteresse **ne donne pas d'expérience**. Seule la mise à mort des ennemis gardes rapporte de l'expérience. Raser une forteresse rapporte +25 de renommée et paie la prime posée dessus ; rien n'est lâché.
+:::
 
 ## Types de forteresses
 
@@ -44,89 +79,6 @@ Les forteresses ennemies sont des bases ennemies disséminées sur la carte. Ell
 La Forteresse gobeline et le Château mort-vivant ne peuvent apparaître qu'une seule fois sur l'ensemble de la carte.
 :::
 
----
-
-## Statistiques des forteresses
-
-| Statistique | Valeur |
-|-------------|--------|
-| PV | 2 500 |
-| Gardes max. | 3 |
-| Renfort de gardes | Un toutes les 30 secondes jusqu'au maximum |
-| Vol d'or | 5g × (1 + luck ÷ 10) |
-| Dégâts d'attaque | 8 + ATK/4 |
-| Temps de recharge du vol | 9 secondes |
-
----
-
-## Règles d'apparition des forteresses
-
-| Règle | Valeur |
-|-------|--------|
-| Distance minimale du Château | 60 cases |
-| Distance minimale entre forteresses | 30 cases |
-| Nombre par défaut | 3 (ajustable dans les paramètres de difficulté) |
-
-## Le retour des monstres
-
-Quand plus aucune forteresse de la carte n'est debout, les monstres reviennent en reconstruire une :
-
-| Étape | Ce qui se passe |
-|------|-------------|
-| Délai | Environ 3 minutes après la chute de la dernière forteresse |
-| Groupe | Cinq monstres de l'un des types de forteresse de la carte arrivent par le bord de carte le plus proche |
-| Emplacement | L'un des anciens emplacements de forteresse, loin du château et à l'écart de vos bâtiments |
-| Chantier | Quand trois l'atteignent : la forteresse à environ un tiers de ses murs ; elle ne fait rien apparaître et n'envoie aucun raid |
-| Achevée | Au bout de 2 minutes, elle se dresse entière, comme une forteresse ordinaire |
-| Arrêtée | Tuez le groupe en chemin ou rasez le chantier ; la tentative suivante vient 5 minutes plus tard |
-
-Une carte ne récupère jamais plus de forteresses qu'elle n'en avait au départ, et une carte qui n'en avait aucune n'en reçoit jamais.
-
----
-
-## Attaquer les forteresses
-
-### Séquence d'attaque
-
-1. Les aventuriers atteignent les environs de la forteresse
-2. Ils affrontent d'abord les **ennemis gardes** (jusqu'à 3) ; les gardes s'en prennent aussi à quiconque pille le trésor ou frappe les murs, même de loin
-3. À proximité de la forteresse, ils peuvent **voler de l'or**, mais pas en plein combat : le vol attend la fin du combat
-4. Une fois l'or épuisé, ils peuvent **attaquer les murs**
-5. Lorsque les PV des murs atteignent zéro, la forteresse est détruite
-
-### Conseils stratégiques
-
-:::tip[Comment détruire efficacement les forteresses]
-1. Placez une **prime** (avec une récompense élevée) près de la forteresse
-2. Assurez-vous d'avoir suffisamment d'aventuriers à distance (Mages / Rôdeurs)
-3. Les Mages (portée d'attaque 12) et les Rôdeurs (portée d'attaque 11) peuvent tirer à distance de sécurité
-4. Emmenez des Gardes pour protéger vos unités à distance
-5. Ayez des Bâtisseurs prêts à réparer les bâtiments endommagés
-:::
-
-:::caution[Remarque]
-Attaquer les murs de la forteresse **ne donne pas d'expérience**. Seule la mise à mort des ennemis gardes rapporte de l'expérience. Raser une forteresse rapporte +25 de renommée et paie la prime posée dessus ; rien n'est lâché.
-:::
-
----
-
-## Groupes de factions
-
-Les forteresses sont regroupées par faction. En mode bac à sable, vous pouvez sélectionner des factions spécifiques :
-
-| Faction | Forteresses incluses |
-|---------|---------------------|
-| **Slime** | Mare à Slimes, Écloserie pestilentielle, Marais des cracheurs |
-| **Gobelin** | Camp gobelin, Forteresse gobeline, Tour de guet gobeline, Camp de guerre orque, Hutte du chaman |
-| **Mort-vivant** | Cimetière, Château mort-vivant, Sanctuaire sombre, Crypte du nécromancien, Tumulus spectral, Cercle des maléfices |
-| **Dragon** | Nid de dragons |
-| **Bête** | Nid d'araignées, Tanière de loups, Terrier de rats, Caverne du troll, Aire des harpies, Grotte aux chauves-souris |
-| **Bandit** | Camp de bandits, Planque des saboteurs |
-| **Désert** | Tombeau des sables, Terrier de scorpions, Sanctuaire ensablé |
-| **Légion** | Caserne blindée, Camp de siège |
-
----
-
 ## Raids des repaires
 
 Chaque forteresse lance des raids selon sa nature :
@@ -161,3 +113,59 @@ Chaque forteresse lance des raids selon sa nature :
 - Raser un repaire met fin à ses raids et rapporte à la couronne la moitié de ce qui reste de son butin ; ce que les héros ont pillé avant leur appartient.
 - Sélectionner un repaire montre qui y vit et ce qui lui répond, quand part le prochain raid et ce que le raser rapporterait.
 - Les autres repaires attaquent la ville selon le profil par défaut (le premier après 10:00, puis toutes les 6:40, 3 à 6 pillards) ; un Nid d'araignées, une Tanière de loups et un Terrier de rats n'en envoient aucun.
+
+## Le retour des monstres
+
+Quand plus aucune forteresse de la carte n'est debout, les monstres reviennent en reconstruire une :
+
+| Étape | Ce qui se passe |
+|------|-------------|
+| Délai | Environ 3 minutes après la chute de la dernière forteresse |
+| Groupe | Cinq monstres de l'un des types de forteresse de la carte arrivent par le bord de carte le plus proche |
+| Emplacement | L'un des anciens emplacements de forteresse, loin du château et à l'écart de vos bâtiments |
+| Chantier | Quand trois l'atteignent : la forteresse à environ un tiers de ses murs ; elle ne fait rien apparaître et n'envoie aucun raid |
+| Achevée | Au bout de 2 minutes, elle se dresse entière, comme une forteresse ordinaire |
+| Arrêtée | Tuez le groupe en chemin ou rasez le chantier ; la tentative suivante vient 5 minutes plus tard |
+
+Une carte ne récupère jamais plus de forteresses qu'elle n'en avait au départ, et une carte qui n'en avait aucune n'en reçoit jamais.
+
+## Statistiques des forteresses
+
+| Statistique | Valeur |
+|-------------|--------|
+| PV | 2 500 |
+| Gardes max. | 3 |
+| Renfort de gardes | Un toutes les 30 secondes jusqu'au maximum |
+| Vol d'or | 5g × (1 + luck ÷ 10) |
+| Dégâts d'attaque | 8 + ATK/4 |
+| Temps de recharge du vol | 9 secondes |
+
+## Règles d'apparition des forteresses
+
+| Règle | Valeur |
+|-------|--------|
+| Distance minimale du Château | 60 cases |
+| Distance minimale entre forteresses | 30 cases |
+| Nombre par défaut | 3 (ajustable dans les paramètres de difficulté) |
+
+## Groupes de factions
+
+Les forteresses sont regroupées par faction. En mode bac à sable, vous pouvez sélectionner des factions spécifiques :
+
+| Faction | Forteresses incluses |
+|---------|---------------------|
+| **Slime** | Mare à Slimes, Écloserie pestilentielle, Marais des cracheurs |
+| **Gobelin** | Camp gobelin, Forteresse gobeline, Tour de guet gobeline, Camp de guerre orque, Hutte du chaman |
+| **Mort-vivant** | Cimetière, Château mort-vivant, Sanctuaire sombre, Crypte du nécromancien, Tumulus spectral, Cercle des maléfices |
+| **Dragon** | Nid de dragons |
+| **Bête** | Nid d'araignées, Tanière de loups, Terrier de rats, Caverne du troll, Aire des harpies, Grotte aux chauves-souris |
+| **Bandit** | Camp de bandits, Planque des saboteurs |
+| **Désert** | Tombeau des sables, Terrier de scorpions, Sanctuaire ensablé |
+| **Légion** | Caserne blindée, Camp de siège |
+
+## À lire ensuite
+
+- [Pourquoi personne ne prend la prime ?](../gameplay/bounties.md)
+- [Quel ennemi faut-il surveiller ?](../gameplay/enemies.md)
+- [Pourquoi la cible est-elle inaccessible ?](maps.md)
+- [Wayward Crown](../index.md)

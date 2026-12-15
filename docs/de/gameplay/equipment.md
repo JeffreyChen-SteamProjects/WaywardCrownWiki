@@ -1,10 +1,40 @@
 ---
 title: "Ausrüstung und Läden"
+description: "Wann kommt das Geld aus den Läden an?"
 ---
 
-Abenteurer kaufen automatisch Ausrüstung und Verbrauchsgüter in Läden nahe der Burg.
+## Wann kommt das Geld aus den Läden an?
 
----
+1. Helden haben eigene Bedürfnisse: Ruhe in einem Gasthaus oder einer Gilde, Waffen und Rüstung aus der Schmiede, Tränke vom Markt. Eine Stadt, die sie versorgt, hält ihr Gold im Umlauf, und die Krone kassiert an jedem Kauf mit.
+
+2. Läden verwahren den Anteil der Krone in ihrer Kasse, bis ein Steuereintreiber ihn heimbringt. Wähle einen Laden aus, um seine Kasse zuerst einzuziehen; fahre über dein Gold, um den noch wartenden Betrag zu sehen.
+
+3. Gold liegt brach. Öffne im Reiter „Königreich“ (K) den Abschnitt für stockendes Gold, um direkt zu jedem Engpass zu springen.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Gebäude](buildings.md)  ·  [Forschung und Fähigkeiten](../systems/research.md)  ·  [Zufallsereignisse](../systems/events.md)
+
+</nav>
+
+## Einkaufsverhalten
+
+Abenteurer kaufen automatisch ein, wenn sie innerhalb von 7 Feldern um einen **Markt** oder eine **Schmiede** anhalten.
+
+Am Markt, in dieser Reihenfolge:
+
+1. Bei Verletzung sofort vor Ort einen Heiltrank trinken
+2. Einen Todesschutzring kaufen (Markt Stufe 3)
+3. Mitgeführte Tränke auffüllen (bis zu 3)
+4. Geschwindigkeitstränke kaufen (Markt Stufe 2, bis zu 2)
+
+In der Schmiede kaufen sie die **nächste** Waffenstufe und die nächste Rüstungsstufe, die sie sich leisten können, eine Stufe pro Besuch, bis zur Stufe der Schmiede.
+
+**Nur Läden verkaufen.** Burg, Gilden und Gasthäuser verkaufen nichts: Ein Held, der Ausrüstung oder Tränke braucht, geht zu einer Schmiede oder einem Markt (siehe *Das Gold des Königreichs* unten).
+
+:::note[Steuereinnahmen]
+Immer wenn Abenteurer Gold ausgeben (Ausrüstung, Tränke, Studium) oder verdienen (Tötungen, Truhen), sind **20%** des Betrags die Steuer der Schatzkammer: 30% während einer Steuererhöhung, nichts während eines Schwarzmarkts. Sie wartet in der Kasse des Gebäudes, in dem das Gold ausgegeben wurde, bis ein Steuereintreiber sie zur Burg trägt.
+:::
 
 ## Ausrüstungssystem
 
@@ -26,8 +56,6 @@ Eine Stufe-1-Schmiede kann nur Stufe-1-Ausrüstung verkaufen. Um deinen Abenteur
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Verbrauchsgüter
 
@@ -67,29 +95,6 @@ Wird erst verkauft, sobald ein Markt Stufe 2 erreicht; ein Abenteurer trägt hö
 | **Todesschutzring** | 500g | Blockiert einen tödlichen Treffer |
 
 Wird erst verkauft, sobald ein Markt Stufe 3 erreicht.
-
----
-
-## Einkaufsverhalten
-
-Abenteurer kaufen automatisch ein, wenn sie innerhalb von 7 Feldern um einen **Markt** oder eine **Schmiede** anhalten.
-
-Am Markt, in dieser Reihenfolge:
-
-1. Bei Verletzung sofort vor Ort einen Heiltrank trinken
-2. Einen Todesschutzring kaufen (Markt Stufe 3)
-3. Mitgeführte Tränke auffüllen (bis zu 3)
-4. Geschwindigkeitstränke kaufen (Markt Stufe 2, bis zu 2)
-
-In der Schmiede kaufen sie die **nächste** Waffenstufe und die nächste Rüstungsstufe, die sie sich leisten können, eine Stufe pro Besuch, bis zur Stufe der Schmiede.
-
-**Nur Läden verkaufen.** Burg, Gilden und Gasthäuser verkaufen nichts: Ein Held, der Ausrüstung oder Tränke braucht, geht zu einer Schmiede oder einem Markt (siehe *Das Gold des Königreichs* unten).
-
-:::note[Steuereinnahmen]
-Immer wenn Abenteurer Gold ausgeben (Ausrüstung, Tränke, Studium) oder verdienen (Tötungen, Truhen), sind **20%** des Betrags die Steuer der Schatzkammer: 30% während einer Steuererhöhung, nichts während eines Schwarzmarkts. Sie wartet in der Kasse des Gebäudes, in dem das Gold ausgegeben wurde, bis ein Steuereintreiber sie zur Burg trägt.
-:::
-
----
 
 ## Das Gold des Königreichs
 
@@ -133,3 +138,10 @@ Die Ausrüstung beeinflusst den Schaden feindlicher Abenteurer an Karawanen, Ste
 Die Knochenwache des Nekromanten folgt ihrem Beschwörer und kehrt nach Kämpfen in der Nähe zu ihm zurück. Ihre Details nennen den Beschwörer. Von Gebäuden beschworene Wachen patrouillieren weiterhin an ihrem Gebäude.
 
 <!-- gameplay-preparation:end -->
+
+## Weiterlesen
+
+- [Warum steht die Baustelle still?](buildings.md)
+- [Wo kaufe ich Forschung?](../systems/research.md)
+- [Welche Entscheidung hat Zeit?](../systems/events.md)
+- [Wayward Crown](../index.md)

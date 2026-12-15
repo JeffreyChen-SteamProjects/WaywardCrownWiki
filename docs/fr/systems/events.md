@@ -1,14 +1,50 @@
 ---
 title: "Événements aléatoires"
+description: "Quelle décision peut attendre ?"
 ---
 
-Le jeu déclenche des événements aléatoires à intervalles réguliers, ajoutant de l'imprévisibilité au gameplay. L'intensité des événements s'adapte dynamiquement en fonction de votre nombre d'aventuriers. Le tutoriel intégré ne tire jamais de tremblement de terre ni d'événement qui pose une nouvelle structure sur la carte.
+## Quelle décision peut attendre ?
 
-Les cartes de prêt portent une lettre scellée ; une nouvelle invitation émet un seul signal discret, au volume des effets. Les invitations et les prêts en cours attendent en haut de la page Chronique, sous un sceau rond marqué « ? » (ce qui attend votre décision), sans mettre le jeu en pause ; N ouvre la chronique sur les événements du royaume. Les cartes de prêt indiquent le capital à verser immédiatement, le délai, les remboursements et la perte maximale ; refuser ou ignorer une invitation est gratuit. Les éditeurs de cartes et de campagnes enregistrent les groupes d'événements : les réglages du niveau priment sur ceux de la campagne, puis de la carte, et hériter des réglages diffère de désactiver tous les groupes. Chaque groupe ajoute ses propres événements aléatoires (voir Groupes d'événements plus bas) ; un niveau sans groupe n'a que les événements habituels. Les cartes de prêt s’adaptent à la largeur du panneau latéral et défilent verticalement pour garder toutes les conditions lisibles. Chaque carte est une lettre sur parchemin sous un sceau de cire couleur or de ce qui attend votre décision : une lettre scellée ne montre que son titre et le temps restant, et « Briser le sceau » (Espace dessus) ouvre la lettre entière, ses chiffres clés dans un petit tableau quand elle en a (trois pour un prêt ou une commande) et ses choix marqués du sceau ; une lettre ouverte le reste.
+1. Les décisions en attente en haut, puis les annales du royaume. Filtrez par sujet ci-dessus, ou appuyez sur N pour les événements du royaume et J pour le journal. Accomplir les tâches obligatoires
 
-Avec un prêt en cours, l’aperçu du niveau suivant distingue le trésor actuel, le capital rendu sans intérêts et l’or prévu à transférer. La règle du niveau de destination s’applique ; l’aperçu ne verse rien.
+2. Le royaume a déclenché une pression active. Ouvrez l'onglet Royaume (K) ou la Chronique pour en connaître la cause, la parade et le temps restant.
 
----
+3. Vos héros ont découvert un site ancien. Sélectionnez-le (ou consultez la Chronique) pour voir vos options et leurs coûts. Rien n'est prélevé avant votre décision, et l'ignorer ne coûte rien.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Équipement et boutiques](../gameplay/equipment.md)  ·  [Forteresses ennemies](enemy-buildings.md)  ·  [Mode Campagne](campaigns.md)
+
+</nav>
+
+## Stratégies d'adaptation
+
+:::tip[Événements de menace]
+- Maintenez en permanence une défense composée de Gardes et de Tours à flèches
+- Pendant les événements d'invasion, assurez-vous d'avoir suffisamment de puissance de combat autour du Château
+- Envoyez des expéditions de primes pour détruire les Nids de dragons et les Guildes rebelles le plus rapidement possible
+- Les deux sont indiqués sur la carte dès leur apparition : cliquez dessus pour voir leurs points de vie, et mettez-y une prime « Tuer » pour envoyer des héros les raser
+:::
+
+:::tip[Tirer parti des événements bénéfiques]
+- Pendant l'XP doublée, faites combattre vos aventuriers autant que possible pour monter en niveau
+- Pendant la Frénésie de construction, profitez-en pour vous étendre
+- Pendant la Vague de recrutement, assurez-vous d'avoir suffisamment de bâtiments de recrutement en place
+:::
+
+## Jour, nuit et météo
+
+Une partie libre peut commencer avec le jour qui tourne, avec la météo, ou avec les deux ; chacun se coche à part, et aucun n'est un événement : il n'y a rien à quoi répondre.
+
+- **Une journée** dure 8, 12 ou 16 minutes de jeu, au choix : aube, jour, crépuscule et nuit. La barre du haut indique le jour, son moment et le temps, et son infobulle dit ce qui vient ensuite et quand. La prévision est toujours ce qui arrive.
+- **La pluie et l'orage** arrêtent quiconque marche hors des routes, héros ou monstre, un tour sur dix au plus. Sur les routes, on avance au sec.
+- **La neige** est fréquente en pays froid, là où le sol est surtout enneigé, et rare en pays tempéré ; elle ne tombe jamais sur un désert ni sur un marais. Elle vient d'un ciel couvert, jamais juste après un ciel dégagé ou un orage, et aucun orage ne la suit directement. Comme la pluie, elle arrête quiconque marche hors des routes un tour sur dix au plus (les routes sont tassées par le passage), et la plus forte chute raccourcit de 8 % ce que voient héros et bâtiments ; la brume en retire jusqu'à 15 %. Les flocons descendent sans bruit sur la carte sous une lumière pâle et froide, et le journal note quand elle commence.
+- **La neige tient.** Tant qu'elle tombe, la neige s'accumule au sol : la plus forte chute le couvre en 4 minutes environ et, une fois arrêtée, elle fond en 8 minutes environ, trois fois plus lentement en pays froid. Une couche mince reste en plaques qui s'étendent jusqu'à former un manteau ; l'eau ne blanchit jamais, et les routes piétinées à peine. Bâtiments, château, camps ennemis, décors et arbres portent de la neige sur le dessus ; ceux qui marchent, non. Ce n'est qu'une image : elle ne change rien au jeu et est enregistrée avec la partie.
+- **La brume et la nuit** raccourcissent d'un quart au plus ce que voient héros et bâtiments, neige comprise. Près du château et des bâtiments du royaume, les fenêtres sont éclairées et la nuit ne retire rien ; un archer ne voit jamais moins loin qu'il ne tire.
+- **Le vent** retire un dixième des dégâts des flèches, carreaux et javelots. Les sorts ne sont pas emportés.
+- **Une tempête de sable ou un brouillard épais** prend la place de la météo là où il règle la même chose : les deux ne s'additionnent jamais.
+- **Les monstres ont leurs heures.** Squelettes, zombies, spectres, cultistes, araignées et rats sont lents le jour ; gobelins, orques, bandits, harpies et fantassins de la légion, la nuit. Trolls, loups et le dragon n'en ont pas.
+- **Vu pour la dernière fois.** Un monstre qui sort de la vue de votre royaume laisse un point d'interrogation qui s'estompe là où il a été vu pour la dernière fois. C'est une marque, pas le monstre : elle disparaît quand il est revu ou que l'endroit est regardé.
 
 ## Règles de déclenchement
 
@@ -18,8 +54,6 @@ Avec un prêt en cours, l’aperçu du niveau suivant distingue le trésor actue
 | Intervalle de vérification | Toutes les minutes |
 | Probabilité de déclenchement | 60 % |
 | Temps de recharge | Environ 2 minutes |
-
----
 
 ## Événements de menace
 
@@ -51,8 +85,6 @@ Ces événements exercent une pression sur le joueur pendant leur durée et néc
 | **Défi du champion** | Instantané | 2 | Un monstre champion rôde sur vos terres. Dangereux — et très lucratif |
 | **Soulèvement des monstres** | 70 s | 2 | Tout monstre qui apparaît est désormais vétéran ou pire |
 
----
-
 ## Événements bénéfiques
 
 Ces événements accordent des avantages ou des bonus au joueur.
@@ -76,8 +108,6 @@ Ces événements accordent des avantages ou des bonus au joueur.
 | **Sagesse partagée** | 60 s | 1 | 30 % de l'XP gagnée est partagée avec tous |
 | **Distorsion temporelle** | 60 s | 1 | Tous les minuteurs tournent à 2x — y compris les spawns ennemis ! |
 
----
-
 ## Événements instantanés
 
 Prennent effet immédiatement, sans durée.
@@ -100,8 +130,6 @@ Prennent effet immédiatement, sans durée.
 | **Clone** | 1 | Un aventurier aléatoire est dupliqué ! |
 | **Accueil des héros** | 1 | Les bardes chantent votre guilde — un afflux de renommée |
 
----
-
 ## Événements de structure
 
 Font apparaître des structures persistantes sur la carte.
@@ -112,8 +140,6 @@ Font apparaître des structures persistantes sur la carte.
 | **Guilde rebelle** | 80 s | Une guilde hostile apparaît et génère des ennemis. Détruisez-la ! |
 | **Ruines antiques** | 90 s | Des ruines apparaissent. Le premier arrivé remporte les récompenses ! |
 | **Faille dimensionnelle** | 60 s | Des portails apparaissent et téléportent aléatoirement les aventuriers |
-
----
 
 ## Groupes d'événements
 
@@ -229,33 +255,9 @@ Avec le groupe « Histoires de guildes » activé, une guilde peut se diviser su
 
 Avec le groupe « Histoires de guildes » activé, un maître retraité peut proposer de venir quand un de tes héros a encore une compétence de classe à apprendre. Le maître s'installe près d'une maison de village ou juste devant le château. Tu as 30 secondes pour choisir : financer trois leçons pour 150 or, ou laisser les héros payer eux-mêmes, ce qui ne te coûte rien. Le maître arrive à pied par la frontière, et les leçons durent jusqu'à 180 secondes après ton choix. Les héros de la classe du maître et de niveau inférieur au sien viennent s'ils le veulent, deux à la fois, une leçon chacun par visite. Une leçon dure 20 secondes et donne 25 XP fixes, que les bonus d'XP n'augmentent pas. Elle coûte 50 or pris dans la bourse du héros, sauf si ton financement la couvre. Un héros blessé en pleine leçon récupère la part inutilisée de ses frais et peut revenir pour finir. Aucune compétence n'est enseignée : elles s'obtiennent toujours gratuitement à leur niveau habituel. Ensuite, les leçons en cours ont encore 20 secondes, le maître s'en va et le financement inutilisé revient. Refuser est gratuit.
 
----
+## À lire ensuite
 
-## Jour, nuit et météo
-
-Une partie libre peut commencer avec le jour qui tourne, avec la météo, ou avec les deux ; chacun se coche à part, et aucun n'est un événement : il n'y a rien à quoi répondre.
-
-- **Une journée** dure 8, 12 ou 16 minutes de jeu, au choix : aube, jour, crépuscule et nuit. La barre du haut indique le jour, son moment et le temps, et son infobulle dit ce qui vient ensuite et quand. La prévision est toujours ce qui arrive.
-- **La pluie et l'orage** arrêtent quiconque marche hors des routes, héros ou monstre, un tour sur dix au plus. Sur les routes, on avance au sec.
-- **La neige** est fréquente en pays froid, là où le sol est surtout enneigé, et rare en pays tempéré ; elle ne tombe jamais sur un désert ni sur un marais. Elle vient d'un ciel couvert, jamais juste après un ciel dégagé ou un orage, et aucun orage ne la suit directement. Comme la pluie, elle arrête quiconque marche hors des routes un tour sur dix au plus (les routes sont tassées par le passage), et la plus forte chute raccourcit de 8 % ce que voient héros et bâtiments ; la brume en retire jusqu'à 15 %. Les flocons descendent sans bruit sur la carte sous une lumière pâle et froide, et le journal note quand elle commence.
-- **La neige tient.** Tant qu'elle tombe, la neige s'accumule au sol : la plus forte chute le couvre en 4 minutes environ et, une fois arrêtée, elle fond en 8 minutes environ, trois fois plus lentement en pays froid. Une couche mince reste en plaques qui s'étendent jusqu'à former un manteau ; l'eau ne blanchit jamais, et les routes piétinées à peine. Bâtiments, château, camps ennemis, décors et arbres portent de la neige sur le dessus ; ceux qui marchent, non. Ce n'est qu'une image : elle ne change rien au jeu et est enregistrée avec la partie.
-- **La brume et la nuit** raccourcissent d'un quart au plus ce que voient héros et bâtiments, neige comprise. Près du château et des bâtiments du royaume, les fenêtres sont éclairées et la nuit ne retire rien ; un archer ne voit jamais moins loin qu'il ne tire.
-- **Le vent** retire un dixième des dégâts des flèches, carreaux et javelots. Les sorts ne sont pas emportés.
-- **Une tempête de sable ou un brouillard épais** prend la place de la météo là où il règle la même chose : les deux ne s'additionnent jamais.
-- **Les monstres ont leurs heures.** Squelettes, zombies, spectres, cultistes, araignées et rats sont lents le jour ; gobelins, orques, bandits, harpies et fantassins de la légion, la nuit. Trolls, loups et le dragon n'en ont pas.
-- **Vu pour la dernière fois.** Un monstre qui sort de la vue de votre royaume laisse un point d'interrogation qui s'estompe là où il a été vu pour la dernière fois. C'est une marque, pas le monstre : elle disparaît quand il est revu ou que l'endroit est regardé.
-
-## Stratégies d'adaptation
-
-:::tip[Événements de menace]
-- Maintenez en permanence une défense composée de Gardes et de Tours à flèches
-- Pendant les événements d'invasion, assurez-vous d'avoir suffisamment de puissance de combat autour du Château
-- Envoyez des expéditions de primes pour détruire les Nids de dragons et les Guildes rebelles le plus rapidement possible
-- Les deux sont indiqués sur la carte dès leur apparition : cliquez dessus pour voir leurs points de vie, et mettez-y une prime « Tuer » pour envoyer des héros les raser
-:::
-
-:::tip[Tirer parti des événements bénéfiques]
-- Pendant l'XP doublée, faites combattre vos aventuriers autant que possible pour monter en niveau
-- Pendant la Frénésie de construction, profitez-en pour vous étendre
-- Pendant la Vague de recrutement, assurez-vous d'avoir suffisamment de bâtiments de recrutement en place
-:::
+- [Quand les recettes arrivent-elles au trésor ?](../gameplay/equipment.md)
+- [Comment arrêter les raids ?](enemy-buildings.md)
+- [Quel est le prochain objectif ?](campaigns.md)
+- [Wayward Crown](../index.md)

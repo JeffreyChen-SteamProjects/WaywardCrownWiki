@@ -1,6 +1,23 @@
 ---
 title: "Ricerche e abilità"
+description: "Dove compro una ricerca?"
 ---
+
+## Dove compro una ricerca?
+
+1. I castelli possono essere potenziati. Ogni livello richiede una città più grande, eroi vivi e tasse portate a casa; seleziona il castello per vedere cosa manca. I livelli superiori aggiungono esattori, e il livello 2 sblocca la Stazione commerciale, la Via del castello e la Ricognizione.
+
+2. Il tuo castello ora può scegliere una via. Selezionalo per confrontare tutte le vie prima di compiere una scelta permanente.
+
+3. La via del tuo regno ora può scegliere una specializzazione. Seleziona il castello: ciascuna porta un guadagno, un prezzo e nessun ritorno.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Edifici](../gameplay/buildings.md)  ·  [Avventurieri](../gameplay/adventurers.md)  ·  [Equipaggiamento e negozi](../gameplay/equipment.md)
+
+</nav>
+
+## Ricerca abilità passive
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 La ricerca si compra nell'edificio a cui appartiene: quella di una classe nella sua gilda, quella della fede al tempio, quella del commercio al mercato, il sapere in biblioteca e quella di una via del castello negli edifici propri di quella via. Conta il livello del miglior edificio di quel tipo in piedi. Si paga una volta e resta per tutta la partita, anche se l'edificio cade.
@@ -98,8 +115,6 @@ La ricerca si compra nell'edificio a cui appartiene: quella di una classe nella 
 | Gilda degli alchimisti | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Consigli per la ricerca
 
 :::tip[Ordine di priorità]
@@ -112,3 +127,10 @@ La ricerca si compra nell'edificio a cui appartiene: quella di una classe nella 
 :::note[Abilità per tutte le classi]
 Le abilità contrassegnate come "Tutte le classi" si applicano a **ogni** avventuriero e generalmente offrono il miglior rapporto qualità-prezzo.
 :::
+
+## Continua a leggere
+
+- [Perché il cantiere è fermo?](../gameplay/buildings.md)
+- [Perché un eroe lascia il gruppo?](../gameplay/adventurers.md)
+- [Quando arrivano gli incassi al tesoro?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

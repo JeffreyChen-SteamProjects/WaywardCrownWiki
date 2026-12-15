@@ -1,19 +1,40 @@
 ---
 title: "Mapy i teren"
+description: "Dlaczego cel jest poza zasięgiem?"
 ---
 
-Mapę widać z góry pod kątem, w polach w kształcie rombów, i ma ona wiele rodzajów terenu.
+## Dlaczego cel jest poza zasięgiem?
 
----
+1. Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. Kółko myszy przybliża i oddala.
 
-## Specyfikacja mapy
+2. Ciemny teren jest niezbadany. Bohaterowie rozpraszają mgłę w marszu, a łowcy zapuszczają się najdalej. Odsłonięty teren zostaje na mapie, lecz potwory widać tylko tam, gdzie sięga obecny wzrok bohatera.
 
-| Właściwość | Wartość |
-|------------|---------|
-| Domyślny rozmiar | 1000 × 1000 pól |
-| Regulowany zakres | 250 ~ 1000 pól |
+3. Twoje królestwo wykryło legowisko. Kliknij Warstwy (M), aby przełączać nakładki mapy: znane zagrożenia, zaopatrzenie, złoto w drodze, prace ekipy i zasięg zaklęć.
 
----
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Budynki](../gameplay/buildings.md)  ·  [Twierdze wrogów](enemy-buildings.md)  ·  [Edytor map i kampanii](../development/editors.md)
+
+</nav>
+
+## prace terenowe
+
+Oznacz pola na mapie, a właściwi robotnicy zajmą się resztą. Złoto pobierane jest przy oznaczeniu i zwracane w całości, jeśli anulujesz przed rozpoczęciem prac.
+
+Wybierz projekt, a następnie kliknij pole lub przeciągnij po mapie.
+
+| Nazwa | Funkcja |
+| --- | --- |
+| Droga | Wieśniacy kładą kamienną drogę na otwartym, niezabudowanym terenie. |
+| Trawa | Druidzi zamieniają piasek, śnieg, błoto, łąkę lub las z powrotem w otwartą trawę. |
+| Drzewo | Druidzi sadzą drzewa, zmieniając pole w las spowalniający ruch i zasłaniający wzrok. |
+| Rośliny | Druidzi sieją dzikie kwiaty i zarośla na otwartym terenie. |
+| Góra | Krasnoludy spiętrzają otwarty teren w góry, przez które idzie się powoli. Sąsiadujące pola górskie wznoszą się wspólnie wyżej. |
+| Kopanie | Krasnoludy drążą skałę przylegającą do tunelu lub innego oznaczonego pola. Przełącz widok na podziemia, by oznaczać. |
+| Kopalnia | Wydobywaj 20 złota co porę roku przez sześć pór. |
+| Tunel | Przebij drogę przez jedno pole gór. |
+| Obrona przełęczy | Wybrukuj przełęcz. Posterunki i wieże spowalniają wrogów. Latarnie zwiększają zasięg, bastiony siłę efektu. |
+| Most zwodzony | Wybierz brzeg przy 1–4 polach wody. Steruj w podsumowaniu i napraw na tym brzegu po czterech porach roku. |
 
 ## Typy terenu
 
@@ -38,37 +59,22 @@ Mapę widać z góry pod kątem, w polach w kształcie rombów, i ma ona wiele r
 Niższe wartości oznaczają szybsze poruszanie się. Droga i Miasto mają najniższy koszt ruchu (1), podczas gdy Góry i Bagno mają najwyższy (3). Dobre wykorzystanie dróg może znacznie poprawić efektywność podróżowania poszukiwaczy przygód.
 :::
 
----
+## Skrzynie ze skarbami
 
-## Mgła wojny
+| Właściwość | Wartość |
+|------------|---------|
+| Początkowa liczba | 250 na mapie 1000 × 1000, proporcjonalnie mniej na mniejszej, co najmniej 10 |
+| Zakres złota | 20 ~ 55 szt. złota |
+| Lokalizacja | Przejezdne obszary poza Miastami |
 
-Mapa posiada trzy warstwy widoczności:
+Poszukiwacze przygód automatycznie podnoszą skrzynie ze skarbami, gdy po nich przechodzą. Dzięki umiejętności badawczej „Zmysł skarbów” ilość złota jest zwiększona o +50%. Otwarta skrzynia zostaje na miejscu z odchylonym wiekiem przez dwie minuty czasu gry, a potem znika. Nie blokuje placu budowy, a postawiony na niej budynek ją usuwa.
 
-| Stan | Wygląd | Opis |
-|------|---------|------|
-| **Niezbadane** | Całkowicie ciemne | Nigdy nie widziane przez żadnego poszukiwacza przygód ani budynek |
-| **Zbadane** | Przyciemnione | Wcześniej widziane, ale obecnie poza zasięgiem wzroku |
-| **Widoczne** | W pełni oświetlone | Obecnie w zasięgu wzroku poszukiwacza przygód lub budynku |
+## Specyfikacja mapy
 
-**Co jest rysowane i gdzie.** To, co twoje, jest rysowane zawsze: budynki, bohaterowie, mieszkańcy, poborcy podatków, karawany i flagi nagród, także na terenie, którego nikt nie widzi. Leże albo starożytne ruiny są rysowane, gdy tylko zobaczono jakąkolwiek ich część, i tak zostają. Od tej chwili bohaterowie także wiedzą o leżu i mogą ruszyć na nie z własnej woli. Potwory są rysowane tylko wtedy, gdy widzi je bohater. Portale rozdarcia wymiarów są rysowane jako pierścienie fioletowego światła, gdy tylko zobaczono ich teren.
-
-### Źródła widzenia
-
-| Źródło | Zasięg widzenia |
-|--------|-----------------|
-| Zamek | 30 pól |
-| Poszukiwacz przygód (bazowy) | 8 pól |
-| Mag (dystansowy) | 12 pól |
-| Łowca (dystansowy) | 11 pól |
-| Budynek obronny (Wieża strzelnicza) | 16 pól |
-| Zwykły budynek | 7 pól |
-| Struktura twierdzy wrogów | 10 pól |
-
-:::note[Widzenie poszukiwaczy dystansowych]
-Magowie i Łowcy widzą dokładnie tak daleko, jak sięga ich atak (12 i 11 pól), dzięki czemu gracze widzą atakowane cele.
-:::
-
----
+| Właściwość | Wartość |
+|------------|---------|
+| Domyślny rozmiar | 1000 × 1000 pól |
+| Regulowany zakres | 250 ~ 1000 pól |
 
 ## Generowanie mapy
 
@@ -80,14 +86,9 @@ Mapy piaskownicy powstają za każdym razem losowo:
 4. Na dzikich terenach rozrzuca się skrzynie ze skarbami: 250 na mapie 1000 × 1000 pól, na mniejszej mapie mniej, proporcjonalnie do jej powierzchni, nigdy mniej niż 10
 5. Twierdze wrogów stają z dala od Zamku
 
----
+## Czytaj dalej
 
-## Skrzynie ze skarbami
-
-| Właściwość | Wartość |
-|------------|---------|
-| Początkowa liczba | 250 na mapie 1000 × 1000, proporcjonalnie mniej na mniejszej, co najmniej 10 |
-| Zakres złota | 20 ~ 55 szt. złota |
-| Lokalizacja | Przejezdne obszary poza Miastami |
-
-Poszukiwacze przygód automatycznie podnoszą skrzynie ze skarbami, gdy po nich przechodzą. Dzięki umiejętności badawczej „Zmysł skarbów” ilość złota jest zwiększona o +50%. Otwarta skrzynia zostaje na miejscu z odchylonym wiekiem przez dwie minuty czasu gry, a potem znika. Nie blokuje placu budowy, a postawiony na niej budynek ją usuwa.
+- [Dlaczego budowa stoi?](../gameplay/buildings.md)
+- [Jak powstrzymać najazdy?](enemy-buildings.md)
+- [Jak stworzyć grywalną mapę?](../development/editors.md)
+- [Wayward Crown](../index.md)

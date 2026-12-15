@@ -1,6 +1,23 @@
 ---
 title: "Investigación y Habilidades"
+description: "¿Dónde compro una investigación?"
 ---
+
+## ¿Dónde compro una investigación?
+
+1. Los castillos pueden mejorarse. Cada nivel exige un pueblo mayor, héroes con vida e impuestos traídos a casa; selecciona el castillo para ver qué falta. Los niveles superiores añaden recaudadores, y el nivel 2 desbloquea el Puesto comercial, la Senda del castillo y la exploración real.
+
+2. Tu castillo ya puede elegir una senda. Selecciónalo para comparar cada senda antes de tomar una decisión definitiva.
+
+3. La senda de tu reino ya puede elegir una especialidad. Selecciona el castillo: cada una trae una ventaja, un precio y ninguna marcha atrás.
+
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Edificios](../gameplay/buildings.md)  ·  [Aventureros](../gameplay/adventurers.md)  ·  [Equipamiento y Tiendas](../gameplay/equipment.md)
+
+</nav>
+
+## Investigación de habilidades pasivas
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 La investigación se compra en el edificio al que pertenece: la de una clase en su gremio, la de la fe en el templo, la del comercio en el mercado, el saber en la biblioteca y la de una senda del castillo en los edificios propios de esa senda. Cuenta el nivel del mejor edificio de ese tipo en pie. Se paga una vez y se conserva toda la partida, también si el edificio cae.
@@ -98,8 +115,6 @@ La investigación se compra en el edificio al que pertenece: la de una clase en 
 | Gremio de alquimia | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Consejos de Investigación
 
 :::tip[Orden de Prioridad]
@@ -112,3 +127,10 @@ La investigación se compra en el edificio al que pertenece: la de una clase en 
 :::note[Habilidades para Todas las Clases]
 Las habilidades marcadas como "Todas las Clases" se aplican a **todos** los aventureros y típicamente ofrecen la mejor relación calidad-precio.
 :::
+
+## Sigue leyendo
+
+- [¿Por qué se paró la obra?](../gameplay/buildings.md)
+- [¿Por qué se separa un héroe del grupo?](../gameplay/adventurers.md)
+- [¿Cuándo llega el dinero al tesoro?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

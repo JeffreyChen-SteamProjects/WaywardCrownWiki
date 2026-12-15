@@ -1,119 +1,23 @@
 ---
 title: "Bắt đầu"
+description: "Nên xây gì trước?"
 ---
 
-## Vai trò của bạn
+## Nên xây gì trước?
 
-Bạn là người quản lý Wayward Crown. Bạn **không thể** trực tiếp điều khiển di chuyển hay tấn công của bất kỳ nhà phiêu lưu nào — họ hành động tự chủ dựa trên tính cách, nhu cầu và trạng thái hiện tại.
+1. Anh hùng sẽ tự tìm đến, miễn là bạn dựng mái nhà cho họ. Mở bảng Công trình (F1) bên trái và xây một hội quán như Doanh trại, Nhà Xạ thủ hoặc Tháp Pháp sư gần lâu đài. Tân binh sẽ tự động xuất hiện.
 
-Những gì bạn có thể làm:
+2. Cắm cờ truy nã để ra giá. Mở bảng Truy nã, bấm Đặt lệnh truy nã, rồi nhấp vào một ô đất, kẻ địch hoặc trại địch trên bản đồ. Anh hùng tự cân nhắc xem số tiền có xứng với rủi ro không; chọn lá cờ để xem ai nhận và vì sao những người khác từ chối.
 
-- Đặt **cờ truy nã** để thu hút nhà phiêu lưu đến vị trí cụ thể bằng phần thưởng vàng
-- Xây dựng **công trình** để tuyển dụng các lớp nhân vật cụ thể và cung cấp trang bị cùng nơi nghỉ ngơi
-- Ra lệnh **việc địa hình** từng ô ở trang Địa hình: đường, núi, đào dưới lòng đất, cỏ, cây và hoa, do dân làng, người lùn và tu sĩ druid làm
-- Nghiên cứu kỹ năng tại **Thư viện** để tăng sức mạnh cho tất cả nhà phiêu lưu
-- Quản lý **kinh tế** để giữ cân bằng thu chi nhằm duy trì hoạt động của hội
+3. Anh hùng tiêu vàng của mình tại các cửa hàng của bạn, còn phần của vương triều nằm chờ trong két từng tiệm cho đến khi người thu thuế mang về. Hãy xây một Chợ gần lâu đài: bản thân Chợ cũng tự kiếm vàng vào két.
 
----
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-## Ván chơi đầu tiên
+[Công trình](buildings.md)  ·  [Hệ thống truy nã](bounties.md)  ·  [Chế độ chiến dịch](../systems/campaigns.md)
 
-Menu chính chia làm hai cột. Mỗi mục là một ô: một hình vẽ với dòng chữ ngắn bên dưới. Rê chuột lên là thấy tên đầy đủ và phím số để mở nó. **Chơi** đứng trước, gồm ba thẻ: **Cho người mới** (hướng dẫn và chiến dịch cốt truyện), **Chế độ chơi** (thử thách, phối hợp chiến đấu, thử thách trùm, viễn chinh, Chiến dịch và chơi tự do) và **Chơi tiếp** (Tải game). **Công cụ** có thẻ riêng, gồm các trình chỉnh sửa, plugin, Workshop và trình xem tài nguyên. Cài đặt, Giấy phép và Thoát nằm ở hàng nút nhỏ hơn dưới cùng. **Chiến dịch** liệt kê mọi chiến dịch bạn có; chọn một cái là nó mở ra trên tấm bản đồ da của nó. Dùng bàn phím thì phím mũi tên chuyển giữa các nút, Enter để mở, phím 1–9 mở thẳng chín nút đầu, còn Esc, cũng như nút Thoát, sẽ hỏi lại trước khi thoát.
+</nav>
 
-### 1. Xây dựng ban đầu
-
-Bạn bắt đầu trò chơi với **1.500 vàng** và một lâu đài. Xây dựng theo thứ tự sau:
-
-1. **Doanh trại** (150g) — Tuyển chiến binh, lực lượng chiến đấu cơ bản nhất
-2. **Chợ** (300g) — Cung cấp nguồn thu thuế ổn định
-3. **Quán trọ** (120g) — Cho phép nhà phiêu lưu bị thương nghỉ ngơi và hồi phục HP
-4. **Trạm gác** (120g) — Tuyển vệ binh tuần tra và bảo vệ công trình
-
-Trong danh sách xây dựng (F1), mỗi công trình là một dòng ngắn: hình, tên và giá. Rê chuột lên để đọc công dụng, hoặc bật **Chi tiết** cạnh ô tìm kiếm để thấy công dụng dưới mỗi tên.
-
-:::tip[Mẹo đặt công trình]
-Bản vẽ xem trước hiện ra khi đặt công trình: **xanh dương** nghĩa là vị trí hợp lệ, **đỏ** nghĩa là không hợp lệ. Công trình cần đặt trên đất khô đã khám phá, cách Lâu đài ít nhất 14 ô và cách các công trình khác ít nhất 3 ô.
-:::
-
-### 2. Đăng lệnh truy nã
-
-Mở trang Truy nã bên trái (F2) để đặt cờ trên bản đồ:
-
-- **Truy nã khám phá** — Mở sương mù chiến tranh và khám phá khu vực mới
-- **Truy nã tiêu diệt** — Gửi nhà phiêu lưu đi tiêu diệt mục tiêu được chỉ định
-- **Truy nã phòng thủ** — Phân công nhà phiêu lưu tuần tra và canh giữ một công trình của bạn hoặc Lâu đài
-
-:::note[Phần thưởng truy nã]
-Phần thưởng càng cao, càng nhiều nhà phiêu lưu sẵn sàng nhận lệnh. Nhưng hãy để ý ngân sách!
-:::
-
-### 3. Quan sát và thích nghi
-
-Nhà phiêu lưu sẽ tự động:
-
-- Mua thuốc và trang bị từ cửa hàng gần lâu đài
-- Nhận lệnh truy nã phù hợp với tính cách của họ
-- Giao chiến với kẻ thù khi gặp phải
-- Quay về nghỉ ngơi khi HP thấp
-- Khám phá khu vực chưa biết và nhặt rương kho báu
-
-### 4. Ứng phó với mối đe dọa
-
-Khi trò chơi tiến triển, các sự kiện ngẫu nhiên sẽ xảy ra:
-
-- **Quái vật xâm lược**: Đợt sóng lớn kẻ thù tấn công lâu đài
-- **Trăng máu**: Sức tấn công của kẻ thù tăng lên
-- **Tổ rồng thức tỉnh**: Tổ rồng xuất hiện ở xa và phải bị phá hủy
-
-Hãy chắc chắn bạn có đủ chiến binh và tháp bắn tên để phòng thủ!
-
----
-
-## Quản lý kinh tế
-
-### Nguồn thu nhập
-
-| Nguồn | Số lượng | Tần suất |
-|-------|----------|----------|
-| Thu nhập từ chợ | 30g × cấp Chợ | Mỗi 72 giây thời gian trong game |
-| Thuế | 20% số vàng nhà phiêu lưu tiêu hoặc kiếm được | Khi nhà phiêu lưu mua sắm, học tập, tiêu diệt kẻ thù hoặc mở rương |
-
-Thuế và thu nhập từ chợ chờ trong két của công trình cho đến khi một người thu thuế mang chúng về lâu đài.
-
-### Chi phí chính
-
-| Mục | Chi phí |
-|-----|---------|
-| Xây dựng công trình | 0 – 300g (mỗi bản sao thêm của cùng loại đắt hơn 50%) |
-| Nâng cấp công trình | 140 – 600g |
-| Phần thưởng truy nã | Tùy chỉnh (mặc định 200g) |
-| Nghiên cứu kỹ năng | 150 – 900g |
-| Việc địa hình | 4 – 25 v mỗi ô (hoàn đủ nếu hủy trước khi làm) |
-
-:::caution[Cảnh báo]
-Hội không thể hoạt động nếu chi phí vượt quá thu nhập. Ưu tiên xây Chợ để đảm bảo nguồn doanh thu ổn định.
-:::
-
----
-
-## Cài đặt độ khó
-
-Bạn có thể điều chỉnh các mục sau khi bắt đầu ván mới:
-
-| Cài đặt | Mô tả | Mặc định |
-|---------|-------|----------|
-| Tỷ lệ kẻ thù | Số kẻ thù trên mỗi nhà phiêu lưu | 2 |
-| Hệ số HP kẻ thù | Hệ số nhân HP kẻ thù | 1.0x |
-| Hệ số vàng | Hệ số nhân thu nhập vàng | 1.0x |
-| Căn cứ kẻ thù | Số căn cứ kẻ thù trên bản đồ | 3 |
-| Kích thước bản đồ | Chiều dài cạnh bản đồ (250 – 1000) | 1000 |
-| Loại tự do | Giới hạn các căn cứ được tạo ra vào một chủng tộc | Bất kỳ |
-| Độ khó tự do | Dễ, Thường hoặc Khó: mỗi đợt cướp từ sào huyệt ít đi một tên hoặc nhiều thêm hai tên | Thường |
-| Thử thách trùm | Tù trưởng Nanh Nghiến tới một lần, sau 20 phút | Tắt |
-
-Dễ và khó không bao giờ thay đổi máu của kẻ thù: dễ bớt một tên ở mỗi đợt cướp từ sào huyệt, khó thêm hai tên; ở một màn chiến dịch, nơi độ khó được chọn trên màn hình nhiệm vụ, một đợt theo kịch bản còn bằng 75% hoặc 125% kích thước của nó và màn bắt đầu với 125% hoặc 85% số vàng. Khi không còn hội nào và không có vàng để xây, hoàng gia bù phần thiếu (nhiều nhất năm phút một lần). Độ khó cũng đặt thời gian vương quốc có để chuẩn bị cho những sức ép nó tự chuốc lấy, cả giai đoạn đầu yên ổn lẫn lời báo trước khi một bầy kéo tới: 125% thời gian thông thường ở mức dễ, 80% ở mức khó. Lời báo trước luôn đến.
-
----
+Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chuột để phóng to, thu nhỏ.
 
 ## Điều khiển
 
@@ -170,3 +74,27 @@ Dễ và khó không bao giờ thay đổi máu của kẻ thù: dễ bớt mộ
 Mọi phím ở trên trừ Esc đều đổi được trong Cài đặt > Phím; một phím gán cho hai hành động chỉ dùng cho hành động đầu tiên trong danh sách, và phần cài đặt sẽ báo; phím đã dùng sẽ bị từ chối. Chữ số trên bàn phím số được tính là chữ số đó. Giữ một phím chỉ có tác dụng một lần.
 
 Một gợi ý ngắn xuất hiện lần đầu khi có thể làm điều mới: một công trường, một két nên thu, một lệnh không ai nhận, một lâu đài sẵn sàng nâng cấp, một con đường để chọn, một chuyên môn để chọn, một phép đã sẵn sàng. Mỗi gợi ý chỉ đến một lần, được lưu trong biên niên sử để đọc lại; tùy chọn cố vấn giữ nó ngoài hàng thông báo, và Cài đặt > Hiện lại các gợi ý sẽ đưa tất cả trở lại. Những gợi ý về sau đến cùng các hệ thống của chúng: lớp phủ bản đồ khi đã biết một hang ổ, thứ tự công việc của đội thợ khi việc dồn lại, vàng bị giữ lại, một sức ép vương quốc tự chuốc lấy, một anh hùng mất hội, một anh hùng đang tính rời đi.
+
+## Cài đặt độ khó
+
+Bạn có thể điều chỉnh các mục sau khi bắt đầu ván mới:
+
+| Cài đặt | Mô tả | Mặc định |
+|---------|-------|----------|
+| Tỷ lệ kẻ thù | Số kẻ thù trên mỗi nhà phiêu lưu | 2 |
+| Hệ số HP kẻ thù | Hệ số nhân HP kẻ thù | 1.0x |
+| Hệ số vàng | Hệ số nhân thu nhập vàng | 1.0x |
+| Căn cứ kẻ thù | Số căn cứ kẻ thù trên bản đồ | 3 |
+| Kích thước bản đồ | Chiều dài cạnh bản đồ (250 – 1000) | 1000 |
+| Loại tự do | Giới hạn các căn cứ được tạo ra vào một chủng tộc | Bất kỳ |
+| Độ khó tự do | Dễ, Thường hoặc Khó: mỗi đợt cướp từ sào huyệt ít đi một tên hoặc nhiều thêm hai tên | Thường |
+| Thử thách trùm | Tù trưởng Nanh Nghiến tới một lần, sau 20 phút | Tắt |
+
+Dễ và khó không bao giờ thay đổi máu của kẻ thù: dễ bớt một tên ở mỗi đợt cướp từ sào huyệt, khó thêm hai tên; ở một màn chiến dịch, nơi độ khó được chọn trên màn hình nhiệm vụ, một đợt theo kịch bản còn bằng 75% hoặc 125% kích thước của nó và màn bắt đầu với 125% hoặc 85% số vàng. Khi không còn hội nào và không có vàng để xây, hoàng gia bù phần thiếu (nhiều nhất năm phút một lần). Độ khó cũng đặt thời gian vương quốc có để chuẩn bị cho những sức ép nó tự chuốc lấy, cả giai đoạn đầu yên ổn lẫn lời báo trước khi một bầy kéo tới: 125% thời gian thông thường ở mức dễ, 80% ở mức khó. Lời báo trước luôn đến.
+
+## Đọc tiếp
+
+- [Vì sao công trình bị đình trệ?](buildings.md)
+- [Sao không ai nhận nhiệm vụ?](bounties.md)
+- [Nhiệm vụ tiếp theo yêu cầu gì?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

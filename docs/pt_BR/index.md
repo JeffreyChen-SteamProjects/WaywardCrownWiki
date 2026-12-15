@@ -1,45 +1,42 @@
 ---
 title: "Wayward Crown"
+description: "Onde seu reino precisa de ajuda?"
 ---
 
-**Wayward Crown** é um jogo de simulação de gerenciamento. Você joga como o líder de Wayward Crown, guiando um grupo de aventureiros com vontade própria **indiretamente** através de recompensas, construções e incentivos econômicos. Você não pode controlar diretamente nenhum personagem — só pode observar e manipular o ecossistema de aventureiros como um todo.
+## Onde seu reino precisa de ajuda?
 
----
+Comece com um quartel e uma bandeira de exploração. Escolha a pergunta que combina com a sua partida.
 
-## Principais Características
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-- **Controle Indireto** — Os aventureiros agem por conta própria com base em personalidade e necessidades; você só pode influenciá-los através de recompensas, construções e pesquisa
-- **Eventos Aleatórios Variados** — Mais de 50 tipos de eventos, desde invasões da Lua de Sangue até a Chuva de Tesouros, tornando cada partida única
-- **Economia Profunda** — Equilibre pagamentos de recompensas, investimentos em construções, impostos do mercado e gastos dos aventureiros
-- **Batalhas em Grande Escala** — Suporta milhares de aventureiros e dezenas de milhares de inimigos no campo simultaneamente
-- **Níveis Personalizados** — Editor de mapas e editor de campanhas integrados para criar e compartilhar seus próprios cenários
-- **Sistema de Plugins** — Altere as classes, inimigos e construções embutidas e adicione pacotes de idioma com as próprias ferramentas de criação do jogo
-- **15 Idiomas** — Inglês, chinês tradicional, chinês simplificado, japonês, coreano, russo, alemão, francês e mais
+[Primeiros Passos](gameplay/getting-started.md)  ·  [Modo Campanha](systems/campaigns.md)  ·  [Sistema de Recompensas](gameplay/bounties.md)
 
----
+</nav>
 
-## Modos de Jogo
+## Primeiros Passos
 
-| Modo | Descrição |
-|------|-----------|
-| **Tutorial** | O primeiro botão do menu principal: seis capítulos que ensinam o jogo passo a passo |
-| **Modo Sandbox** | Um reino livre iniciado do zero em um mapa grande gerado aleatoriamente, com dificuldade e tamanho de mapa ajustáveis e um chefe opcional |
-| **Mapa Personalizado** | Carregue níveis criados com o editor de mapas |
-| **Campanha** | Cenários de múltiplos níveis, inclui uma campanha tutorial integrada (6 níveis) |
-| **Carregar Jogo** | Continue uma partida anterior |
+- **[O que construir primeiro?](gameplay/getting-started.md)** · Primeiros Passos
+- **[O que a próxima missão exige?](systems/campaigns.md)** · Modo Campanha
+- **[Por que ninguém chega ao destino?](systems/maps.md)** · Mapas e Terreno
+- **[Por que a obra parou?](gameplay/buildings.md)** · Construções
 
----
+## Sistema de Recompensas
 
-## Navegação Rápida
+- **[Por que ninguém aceita a missão?](gameplay/bounties.md)** · Sistema de Recompensas
+- **[Por que o herói saiu do grupo?](gameplay/adventurers.md)** · Aventureiros
+- **[Há uma rota de fuga?](systems/combat.md)** · Sistema de Combate
+- **[Qual inimigo é mais perigoso?](gameplay/enemies.md)** · Inimigos
+- **[Como impedir novos ataques?](systems/enemy-buildings.md)** · Fortalezas Inimigas
 
+## Equipamentos e Lojas
 
-- ⚔️ **[Primeiros Passos](gameplay/getting-started.md)** — Como jogar sua primeira partida
-- 👤 **[Aventureiros](gameplay/adventurers.md)** — Guia detalhado de todas as 6 classes
-- 👹 **[Inimigos](gameplay/enemies.md)** — Tipos de inimigos e níveis de perigo
-- 🏠 **[Construções](gameplay/buildings.md)** — Todas as funções e melhorias de construções
-- 🚩 **[Sistema de Recompensas](gameplay/bounties.md)** — Como usar recompensas eficazmente
-- ⚡ **[Sistema de Combate](systems/combat.md)** — Mecânicas de combate em profundidade
-- 🎲 **[Eventos Aleatórios](systems/events.md)** — Visão geral de mais de 50 tipos de eventos
-- 📚 **[Pesquisa e Habilidades](systems/research.md)** — Árvore de habilidades da Biblioteca
-- 💀 **[Fortalezas Inimigas](systems/enemy-buildings.md)** — Guia estratégico de fortalezas
-- 🧩 **[Desenvolvimento de Plugins](development/plugins.md)** — Adicione conteúdo personalizado ao jogo
+- **[Quando a receita chega ao tesouro?](gameplay/equipment.md)** · Equipamentos e Lojas
+- **[Onde comprar uma pesquisa?](systems/research.md)** · Pesquisa e Habilidades
+- **[Qual decisão pode esperar?](systems/events.md)** · Eventos Aleatórios
+
+## Editores de Mapas e Campanhas
+
+- **[Como criar um mapa jogável?](development/editors.md)** · Editores de Mapas e Campanhas
+- **[Como testar a primeira missão?](development/creator-tutorial.md)** · Tutorial do criador
+- **[Por que as mudanças não aparecem?](development/plugins.md)** · Desenvolvimento de Plugins
+- **[Como mudar o idioma?](development/i18n.md)** · Internacionalização

@@ -1,10 +1,40 @@
 ---
 title: "Equipaggiamento e negozi"
+description: "Quando arrivano gli incassi al tesoro?"
 ---
 
-Gli avventurieri acquistano automaticamente equipaggiamento e consumabili nei negozi vicino al Castello.
+## Quando arrivano gli incassi al tesoro?
 
----
+1. Gli eroi hanno bisogni propri: riposo in locanda o in gilda, armi e armature dal fabbro, pozioni al mercato. Una città che li serve tiene in circolo il loro oro, e la corona incassa una quota su ogni acquisto.
+
+2. I negozi trattengono la quota della corona in cassa finché un esattore non la porta a casa. Seleziona un negozio per svuotarne prima la cassa; passa il puntatore sull'Oro per vedere quanto attende ancora nelle casse.
+
+3. Dell'oro è rimasto fermo. Apri la scheda Regno (K) sotto Oro fermo per saltare subito a ogni collo di bottiglia.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Edifici](buildings.md)  ·  [Ricerche e abilità](../systems/research.md)  ·  [Eventi casuali](../systems/events.md)
+
+</nav>
+
+## Comportamento d'acquisto
+
+Gli avventurieri fanno acquisti automaticamente quando si fermano entro 7 caselle da un **Mercato** o **Fabbro**.
+
+Al Mercato, in quest'ordine:
+
+1. Bevono subito una pozione curativa se sono feriti
+2. Comprano un Anello antimorte (Mercato Lv.3)
+3. Riforniscono le pozioni che portano con sé (fino a 3)
+4. Comprano Pozioni di velocità (Mercato Lv.2, fino a 2)
+
+Al Fabbro comprano il livello di arma **successivo** e il livello di armatura successivo che possono permettersi, un livello per visita, fino al livello del Fabbro.
+
+**Solo i negozi vendono.** Il castello, le gilde e le locande non vendono nulla: un eroe che ha bisogno di equipaggiamento o pozioni va a piedi da un Fabbro o a un Mercato (vedi *L'oro del regno* più sotto).
+
+:::note[Entrate fiscali]
+Ogni volta che gli avventurieri spendono oro (equipaggiamento, pozioni, studio) o lo guadagnano (uccisioni, forzieri), il **20%** dell'importo è la tassa del tesoro: il 30% durante un Aumento delle tasse, niente durante un Mercato nero. Attende nella cassa dell'edificio in cui l'oro è stato speso finché un esattore non la porta al castello.
+:::
 
 ## Sistema di equipaggiamento
 
@@ -26,8 +56,6 @@ Un Fabbro Lv.1 può vendere solo equipaggiamento Lv.1. Per dare ai tuoi avventur
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Consumabili
 
@@ -67,29 +95,6 @@ In vendita solo quando un Mercato raggiunge il Lv.2; un avventuriero ne porta al
 | **Anello antimorte** | 500g | Blocca un colpo letale |
 
 In vendita solo quando un Mercato raggiunge il Lv.3.
-
----
-
-## Comportamento d'acquisto
-
-Gli avventurieri fanno acquisti automaticamente quando si fermano entro 7 caselle da un **Mercato** o **Fabbro**.
-
-Al Mercato, in quest'ordine:
-
-1. Bevono subito una pozione curativa se sono feriti
-2. Comprano un Anello antimorte (Mercato Lv.3)
-3. Riforniscono le pozioni che portano con sé (fino a 3)
-4. Comprano Pozioni di velocità (Mercato Lv.2, fino a 2)
-
-Al Fabbro comprano il livello di arma **successivo** e il livello di armatura successivo che possono permettersi, un livello per visita, fino al livello del Fabbro.
-
-**Solo i negozi vendono.** Il castello, le gilde e le locande non vendono nulla: un eroe che ha bisogno di equipaggiamento o pozioni va a piedi da un Fabbro o a un Mercato (vedi *L'oro del regno* più sotto).
-
-:::note[Entrate fiscali]
-Ogni volta che gli avventurieri spendono oro (equipaggiamento, pozioni, studio) o lo guadagnano (uccisioni, forzieri), il **20%** dell'importo è la tassa del tesoro: il 30% durante un Aumento delle tasse, niente durante un Mercato nero. Attende nella cassa dell'edificio in cui l'oro è stato speso finché un esattore non la porta al castello.
-:::
-
----
 
 ## L'oro del regno
 
@@ -133,3 +138,10 @@ L’equipaggiamento influisce sui danni che gli avventurieri ostili infliggono a
 La Guardia d’Ossa del Necromante segue il suo evocatore e torna al suo fianco dopo gli scontri vicini. I dettagli indicano chi segue. Le guardie evocate dagli edifici continuano a pattugliare il proprio edificio.
 
 <!-- gameplay-preparation:end -->
+
+## Continua a leggere
+
+- [Perché il cantiere è fermo?](buildings.md)
+- [Dove compro una ricerca?](../systems/research.md)
+- [Quale decisione può aspettare?](../systems/events.md)
+- [Wayward Crown](../index.md)

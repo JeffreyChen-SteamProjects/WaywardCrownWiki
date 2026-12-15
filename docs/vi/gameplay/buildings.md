@@ -1,10 +1,104 @@
 ---
 title: "Công trình"
+description: "Vì sao công trình bị đình trệ?"
 ---
 
-Công trình là phương tiện chính để bạn ảnh hưởng đến hành vi nhà phiêu lưu. Các công trình khác nhau phục vụ các mục đích khác nhau: tuyển mộ lớp nhân vật, bán trang bị, cung cấp nơi nghỉ ngơi, phòng thủ tự động và nhiều hơn nữa.
+## Vì sao công trình bị đình trệ?
 
----
+1. Công trình vừa đặt bắt đầu là công trường. Đội thợ hoàng gia hoàn thiện từng cái một, có Thợ xây phụ giúp. Chọn một công trường để ưu tiên xây trước hoặc hủy.
+
+2. Có nhiều hạng mục đang chờ thi công. Đội thợ làm từng việc một: mở thẻ Vương quốc (K) để đặt thứ tự ưu tiên giữa xây mới, sửa chữa và nâng cấp, hoặc đánh dấu một công trường để xây trước.
+
+3. Lâu đài có thể nâng cấp. Mỗi cấp đòi hỏi thị trấn lớn hơn, anh hùng còn sống và thuế đã thu về; chọn lâu đài để xem còn thiếu gì. Cấp cao hơn thêm người thu thuế, và cấp 2 mở khóa Trạm giao thương, Con đường Lâu đài cùng phép trinh sát.
+
+4. Lâu đài nay đã có thể chọn hướng phát triển. Chọn Lâu đài để so sánh các nhánh trước khi đưa ra lựa chọn vĩnh viễn.
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Trang bị và cửa hàng](equipment.md)  ·  [Nghiên cứu và kỹ năng](../systems/research.md)  ·  [Bản đồ và địa hình](../systems/maps.md)
+
+</nav>
+
+Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chuột để phóng to, thu nhỏ.
+
+Chọn đồ trang trí để đặt, hoặc kéo thả để tô kiểu đường. Dùng Chọn → Di chuyển để đổi vị trí món đã đặt. R để xoay, Esc để hủy, Delete để xóa món đang chọn, còn Ctrl+Z / Ctrl+Y hoàn tác hoặc làm lại kiểu đường mà không xóa đường mới lát. Trình biên tập bản đồ dùng chung bộ công cụ này; đồ trang trí đặt sẵn từ trình biên tập không có giá trị hoàn tiền.
+
+## Quy tắc đặt công trình
+
+- Không thể đặt trên **mặt nước** hoặc trên vùng đất chưa khám phá
+- Phải chừa ít nhất 3 ô giữa mép công trình và bất kỳ công trình nào khác
+- Không thể đặt trong phạm vi 14 ô quanh **Lâu đài**
+- Không thể chồng lên **rương kho báu**, nhà phiêu lưu, kẻ thù hoặc Căn cứ kẻ thù
+- Bản vẽ xem trước được hiển thị khi đặt (xanh = có thể xây, đỏ = không thể xây)
+- Chỗ bị từ chối được gạch chéo, lý do ở bên cạnh; thiếu vàng thì báo giá và số còn thiếu, còn khi trò chơi đang bận, bản xem trước ghi *Đang kiểm tra…* thay vì trông như xây được. Kéo đường thì thấy nó lát được bao nhiêu ô và ô đầu tiên không lát được kèm lý do (chưa khám phá, nước, đã là đường, đất của lâu đài); kéo tường thì thấy từng đoạn mà vàng lần lượt đủ, tổng tiền và đoạn đầu tiên không dựng được
+- *Chưa mở khóa*, gập dưới các nút xây, liệt kê mọi công trình bạn chưa đặt được kèm công dụng và điều còn thiếu: sau này ở màn này, một con đường lâu đài còn chọn được, của con đường khác, không có ở màn này hoặc không có ở phiên bản này
+- Các nút xây là những dòng ngắn: hình, tên và giá của từng công trình. Rê chuột lên một nút để xem nó dùng để làm gì và có tác dụng gì, hoặc bật *Chi tiết* cạnh ô tìm kiếm để hiện công dụng ngay dưới mỗi tên; trò chơi sẽ nhớ lựa chọn này
+
+## Nâng cấp công trình
+
+Một số công trình có thể được nâng cấp lên **Cấp 3**:
+
+- **Chợ** — Tăng thu nhập
+- **Lò rèn** — Cung cấp trang bị cấp cao hơn
+- **Thư viện** — Mở khóa kỹ năng nghiên cứu nâng cao hơn
+- **Doanh trại**, **Tháp Pháp sư**, **Nhà Xạ thủ**, **Trạm gác** (Cấp 3), **Phường hội Thợ xây** (Cấp 2) — Mỗi cấp mở khóa nghiên cứu tiếp theo của bang hội
+- **Quán trọ** — Chứa 3 / 4 / 5 khách theo cấp, hồi máu nhanh ×1 / ×1,2 / ×1,5 (lâu đài và công trình lớp nghề chứa 3 người ở tốc độ cơ bản)
+- **Tháp bắn tên** — Tăng sức tấn công
+- **Đền thờ**, **Nhà kho** — Hiệu ứng mạnh hơn; **Hội đạo tặc** — Cấp 2 mở khóa nghiên cứu Lưỡi dao tẩm độc (300g): đòn của đạo tặc gây độc 5 giây, mỗi giây mất 1% HP tối đa, không cộng dồn; **Nhà dân** — Không thể nâng cấp; **Tường thành** — tối đa Cấp 2
+
+Mỗi cấp tăng thêm 50% HP cơ bản của công trình. Nâng cấp giữ nguyên tỉ lệ máu của công trình (trước còn một nửa thì sau vẫn một nửa), nên không phải là sửa chữa. Công trình đã nâng cấp cũng trông khác đi trên bản đồ: mỗi cấp thêm nhiều hơn những gì làm nên công trình đó (chợ có thêm sạp hàng và dây cờ, lò rèn có ống khói thứ hai và áo giáp trên giá, thư viện có quả địa cầu rồi đến kính viễn vọng), tường thành nâng cấp có lối đi có mái che, còn lâu đài có thêm tháp và ở cấp cuối là một đại sảnh.
+
+:::note[Chi phí xây dựng]
+Mỗi công trình cùng loại với loại bạn đã có sẽ cộng thêm 50% giá gốc (cái thứ hai giá 1,5×, cái thứ ba 2×; trừ công trình trang trí), sau đó Nhà kho mới áp dụng mức giảm giá của mình.
+:::
+
+## Hư hại và sửa chữa công trình
+
+- Công trình bị hư hại bởi kẻ thù và bị phá hủy khi HP về 0
+- Công trình bị hư hại hiển thị thanh máu; khi máu còn dưới một nửa, khói đen bốc lên từ mái, và dưới một phần tư thì công trình bốc cháy
+- **Thợ xây** sẽ tự động di chuyển đến công trình bị hư hại để sửa chữa
+- Công trình không tự hồi phục
+- **Xây dựng**: công trình bạn đặt là một công trường cho tới khi xây xong. Nó đứng đó từ lúc trả tiền, có thể bị tấn công, được bảo vệ và sửa chữa, nhưng không phục vụ ai, không chiêu mộ và không bắn cho tới khi xong. Đội thợ của hoàng gia xây xong từng công trường một (20 máu mỗi giây cho mỗi người thợ có mặt), công trường đánh dấu *Xây cái này trước* trước công trường lâu nhất, còn thợ xây làm ở công trường như ở bất kỳ công trình hư hại nào, ưu tiên công trường được đánh dấu; không ai làm khi có quái vật ở gần, và thợ xây về nhà khi quái vật tới. Hủy một công trường trả lại 75% giá; công trường bị phá trước khi xây xong (do quái vật hay sự kiện) được trả lại một nửa số tiền đã bỏ ra. Đường, đồ trang trí và công trình do bản đồ đặt xong ngay, còn giá và luật chỉ một trạm giao thương có tính cả công trường. Đội thợ được nhìn thấy khi làm việc: những người thợ mặc màu xanh của hoàng gia đi bộ từ lâu đài đến công trường đó, gõ búa ở mặt trước công trình rồi đi về khi xong việc; công trường chỉ được xây khi một người trong số họ đã tới nơi, nên công trường ở xa phải chờ quãng đường đó. Những người thợ nghỉ trong lâu đài khi chưa có việc. Thợ chạy về nhà khi gặp quái vật và không bao giờ chiến đấu; quái vật đứng cạnh có thể giết họ, và lâu đài nhận người khác sau một phút, cho tới khi đội thợ lại đủ người. Bảng của lâu đài có một dòng cho đội thợ, cho biết từng người thợ đang ở đâu. Lâu đài giữ hai người thợ và thêm một người cho mỗi cấp của nó trên cấp một, và tất cả cùng làm từng việc một theo thứ tự: công trường được đánh dấu xây trước; công trình đã xong còn dưới 30% máu; công trường cũ nhất; lần nâng cấp đang làm cũ nhất; mọi công trình bị hư hại, nặng nhất trước. Nâng cấp cũng là việc phải làm: trả tiền khi đặt, trong lúc đó công trình vẫn phục vụ ở cấp hiện tại, và cấp tăng lên khi đội thợ làm xong lượng việc bằng một nửa máu gốc của công trình. Một người thợ sửa 10 máu mỗi giây và đi trên đường nhanh gấp đôi. Tổng quan vương quốc đặt thứ tự đội thợ nhận việc: công trình mới trước (như thường), sửa chữa trước hoặc nâng cấp trước; công trường được đánh dấu ưu tiên và công trình hư hại nặng luôn đi trước tất cả. Trên bản đồ, công trường có một thanh màu hổ phách đầy dần khi xây, còn công trình đang nâng cấp có một thanh màu xanh lam đầy dần theo tiến độ (nằm trên thanh máu khi công trình cũng bị hư hại). Thợ xây cũng làm công việc nâng cấp như ở công trường: cùng đội thợ, hoặc tự làm khi đội thợ bận nơi khác. Xây dựng và sửa chữa cần một công nhân còn sống thực sự đến trong phạm vi làm việc. Công nhân đang đi, bỏ chạy, ở trong lâu đài hoặc không tìm được đường không làm tăng tiến độ; công trường không thể tiếp cận sẽ chờ. Thợ xây thường sửa lâu đài khi đến đủ gần, còn đội thợ hoàng gia cũng sửa các tòa nhà đã hoàn thành theo chính sách công việc. Thợ của đội thợ hoàng gia nằm trong sổ sách, ở mục đội thợ (phím U), sau thợ của hội: nhấp đúp vào một người để xem họ ở đâu và đang làm gì.
+
+:::caution[An toàn cư dân]
+Khi một công trình bị phá hủy, bất kỳ nhà phiêu lưu nào đang nghỉ bên trong sẽ bị đẩy ra bản đồ ngay lập tức. Hãy đảm bảo bạn có đủ Vệ binh và Tháp bắn tên để bảo vệ các công trình quan trọng.
+:::
+
+## Lâu đài
+
+Lâu đài là trung tâm của khu định cư:
+
+| Thuộc tính | Giá trị |
+|------------|---------|
+| HP | 3000 |
+| Bán kính chiếm đất | 10 ô |
+| Tầm nhìn | 30 ô lúc bắt đầu, sau đó 5 |
+| Sức chứa | 3 |
+
+**Nếu Lâu đài bị phá hủy, trò chơi kết thúc.**
+
+## Cấp lâu đài
+
+Lâu đài có cấp. Cấp này quyết định số người thu thuế mà lâu đài giữ và những gì được mở khóa; nó không giới hạn số anh hùng (mỗi hội tuyển đến hết sức chứa của chính nó) cũng không giới hạn cấp công trình (công trình nào cũng nâng cấp được lên cấp cao nhất của loại đó):
+
+| Cấp | Người thu thuế | Mở khóa | Điều kiện |
+|---|---|---|---|
+| 1 Pháo đài | 1 | — | Khởi đầu |
+| 2 Lâu đài | 2 | Trạm giao thương, việc chọn con đường của lâu đài, phép trinh sát | 1200 vàng; 4 hội và cửa hàng đang đứng, 3 anh hùng còn sống, 1500 vàng thuế đã đem về |
+| 3 Hoàng cung | 3 | Bước tiếp theo của con đường | 3000 vàng; 8 hội và cửa hàng đang đứng, một anh hùng từng đạt cấp 8, 1 cứ điểm đã phá |
+
+Chọn lâu đài để xem điều kiện của cấp tiếp theo cùng tiến độ từng mục, rồi nâng cấp bằng nút khi đã đủ. Cấp không bao giờ mất khi công trình sụp đổ sau đó.
+
+## Phép hoàng gia
+
+Hoàng gia có hai phép riêng, trả bằng ngân khố, nằm trong bảng Phép hoàng gia riêng (có thể di chuyển, tách ra hoặc đóng như các bảng khác). Chọn một phép rồi bấm lên bản đồ: mục tiêu không phù hợp bị từ chối kèm lý do và không mất tiền. Anh hùng vẫn tự quyết định; phép không ra lệnh cho ai. Khi phép trinh sát đã sẵn sàng, bản đồ sáng lên vùng nó vươn tới, và Q với W chuẩn bị hai phép từ bàn phím. Vương quốc đã chọn một con đường của lâu đài còn có các phép riêng của con đường đó, mỗi phép được mở bằng một công trình của con đường (bảng các con đường liệt kê chúng); E, R và T chuẩn bị phép thứ ba đến thứ năm trong bảng. Phép đặt lên cả vương quốc không cần mục tiêu: bấm nút hoặc phím của nó là dùng ngay.
+
+| Phép | Mở khóa bởi | Mục tiêu | Tác dụng | Giá | Sẵn sàng lại sau |
+|---|---|---|---|---|---|
+| Chữa trị khẩn cấp | Một ngôi đền đã xây xong | Một điểm trong tầm: mọi anh hùng bị thương trong vòng 3 ô quanh điểm đó mà lâu đài nhìn thấy (không tính người đang nghỉ trong nhà) | Mỗi người hồi ngay 60% máu | 250 vàng | 3 phút |
+| Trinh sát | Lâu đài cấp 2 | Vùng chưa biết trong 70 ô quanh lâu đài hoặc 30 ô quanh tháp cung | Vùng trong bán kính 8 ô hiện ra | 150 vàng | 2 phút |
+
+Quán trọ, thuốc và đền vẫn là cách chữa rẻ hơn, và lệnh thám hiểm vẫn là cách rẻ hơn để vẽ bản đồ vùng chưa cần gấp. Thời gian chờ chạy theo tốc độ trò chơi, dừng khi tạm dừng và được lưu lại. Phép đã dùng hiện trên bản đồ ngay nơi nó rơi xuống: một vương miện ánh sáng trên đầu anh hùng được chữa, một cột sáng và những vòng sáng lan ra trên vùng đất được do thám. Mọi phép đều được niệm lên một điểm và có tác dụng trên vùng quanh điểm đó; bản đồ hiển thị vùng này dưới con trỏ khi phép đang chờ mục tiêu. Phép được niệm trong vòng 60 ô quanh lâu đài, hoặc ở nơi quy tắc riêng của nó cho phép, và trong vòng 40 ô quanh mỗi Tháp Phép Hoàng Gia đã xây xong, một công trình mà vương quốc nào cũng dựng được ngay từ đầu (240 vàng): bản đồ làm sáng tầm đó, và vùng dưới con trỏ chuyển đỏ khi ở ngoài tầm.
 
 ## Tổng quan công trình
 
@@ -65,93 +159,6 @@ Mỗi công trình tuyển mộ có thể chứa tối đa **3** nhà phiêu lư
 | **Vườn** | 60g | 300 | Trang trí |
 | **Tháp chuông** | 70g | 300 | Trang trí |
 | **Đường** | 0g | — | Vẽ lên mặt đất bằng cách kéo chuột; chi phí di chuyển 1, bằng với đồng cỏ |
-
----
-
-## Nâng cấp công trình
-
-Một số công trình có thể được nâng cấp lên **Cấp 3**:
-
-- **Chợ** — Tăng thu nhập
-- **Lò rèn** — Cung cấp trang bị cấp cao hơn
-- **Thư viện** — Mở khóa kỹ năng nghiên cứu nâng cao hơn
-- **Doanh trại**, **Tháp Pháp sư**, **Nhà Xạ thủ**, **Trạm gác** (Cấp 3), **Phường hội Thợ xây** (Cấp 2) — Mỗi cấp mở khóa nghiên cứu tiếp theo của bang hội
-- **Quán trọ** — Chứa 3 / 4 / 5 khách theo cấp, hồi máu nhanh ×1 / ×1,2 / ×1,5 (lâu đài và công trình lớp nghề chứa 3 người ở tốc độ cơ bản)
-- **Tháp bắn tên** — Tăng sức tấn công
-- **Đền thờ**, **Nhà kho** — Hiệu ứng mạnh hơn; **Hội đạo tặc** — Cấp 2 mở khóa nghiên cứu Lưỡi dao tẩm độc (300g): đòn của đạo tặc gây độc 5 giây, mỗi giây mất 1% HP tối đa, không cộng dồn; **Nhà dân** — Không thể nâng cấp; **Tường thành** — tối đa Cấp 2
-
-Mỗi cấp tăng thêm 50% HP cơ bản của công trình. Nâng cấp giữ nguyên tỉ lệ máu của công trình (trước còn một nửa thì sau vẫn một nửa), nên không phải là sửa chữa. Công trình đã nâng cấp cũng trông khác đi trên bản đồ: mỗi cấp thêm nhiều hơn những gì làm nên công trình đó (chợ có thêm sạp hàng và dây cờ, lò rèn có ống khói thứ hai và áo giáp trên giá, thư viện có quả địa cầu rồi đến kính viễn vọng), tường thành nâng cấp có lối đi có mái che, còn lâu đài có thêm tháp và ở cấp cuối là một đại sảnh.
-
-:::note[Chi phí xây dựng]
-Mỗi công trình cùng loại với loại bạn đã có sẽ cộng thêm 50% giá gốc (cái thứ hai giá 1,5×, cái thứ ba 2×; trừ công trình trang trí), sau đó Nhà kho mới áp dụng mức giảm giá của mình.
-:::
-
----
-
-## Quy tắc đặt công trình
-
-- Không thể đặt trên **mặt nước** hoặc trên vùng đất chưa khám phá
-- Phải chừa ít nhất 3 ô giữa mép công trình và bất kỳ công trình nào khác
-- Không thể đặt trong phạm vi 14 ô quanh **Lâu đài**
-- Không thể chồng lên **rương kho báu**, nhà phiêu lưu, kẻ thù hoặc Căn cứ kẻ thù
-- Bản vẽ xem trước được hiển thị khi đặt (xanh = có thể xây, đỏ = không thể xây)
-- Chỗ bị từ chối được gạch chéo, lý do ở bên cạnh; thiếu vàng thì báo giá và số còn thiếu, còn khi trò chơi đang bận, bản xem trước ghi *Đang kiểm tra…* thay vì trông như xây được. Kéo đường thì thấy nó lát được bao nhiêu ô và ô đầu tiên không lát được kèm lý do (chưa khám phá, nước, đã là đường, đất của lâu đài); kéo tường thì thấy từng đoạn mà vàng lần lượt đủ, tổng tiền và đoạn đầu tiên không dựng được
-- *Chưa mở khóa*, gập dưới các nút xây, liệt kê mọi công trình bạn chưa đặt được kèm công dụng và điều còn thiếu: sau này ở màn này, một con đường lâu đài còn chọn được, của con đường khác, không có ở màn này hoặc không có ở phiên bản này
-- Các nút xây là những dòng ngắn: hình, tên và giá của từng công trình. Rê chuột lên một nút để xem nó dùng để làm gì và có tác dụng gì, hoặc bật *Chi tiết* cạnh ô tìm kiếm để hiện công dụng ngay dưới mỗi tên; trò chơi sẽ nhớ lựa chọn này
-
----
-
-## Hư hại và sửa chữa công trình
-
-- Công trình bị hư hại bởi kẻ thù và bị phá hủy khi HP về 0
-- Công trình bị hư hại hiển thị thanh máu; khi máu còn dưới một nửa, khói đen bốc lên từ mái, và dưới một phần tư thì công trình bốc cháy
-- **Thợ xây** sẽ tự động di chuyển đến công trình bị hư hại để sửa chữa
-- Công trình không tự hồi phục
-- **Xây dựng**: công trình bạn đặt là một công trường cho tới khi xây xong. Nó đứng đó từ lúc trả tiền, có thể bị tấn công, được bảo vệ và sửa chữa, nhưng không phục vụ ai, không chiêu mộ và không bắn cho tới khi xong. Đội thợ của hoàng gia xây xong từng công trường một (20 máu mỗi giây cho mỗi người thợ có mặt), công trường đánh dấu *Xây cái này trước* trước công trường lâu nhất, còn thợ xây làm ở công trường như ở bất kỳ công trình hư hại nào, ưu tiên công trường được đánh dấu; không ai làm khi có quái vật ở gần, và thợ xây về nhà khi quái vật tới. Hủy một công trường trả lại 75% giá; công trường bị phá trước khi xây xong (do quái vật hay sự kiện) được trả lại một nửa số tiền đã bỏ ra. Đường, đồ trang trí và công trình do bản đồ đặt xong ngay, còn giá và luật chỉ một trạm giao thương có tính cả công trường. Đội thợ được nhìn thấy khi làm việc: những người thợ mặc màu xanh của hoàng gia đi bộ từ lâu đài đến công trường đó, gõ búa ở mặt trước công trình rồi đi về khi xong việc; công trường chỉ được xây khi một người trong số họ đã tới nơi, nên công trường ở xa phải chờ quãng đường đó. Những người thợ nghỉ trong lâu đài khi chưa có việc. Thợ chạy về nhà khi gặp quái vật và không bao giờ chiến đấu; quái vật đứng cạnh có thể giết họ, và lâu đài nhận người khác sau một phút, cho tới khi đội thợ lại đủ người. Bảng của lâu đài có một dòng cho đội thợ, cho biết từng người thợ đang ở đâu. Lâu đài giữ hai người thợ và thêm một người cho mỗi cấp của nó trên cấp một, và tất cả cùng làm từng việc một theo thứ tự: công trường được đánh dấu xây trước; công trình đã xong còn dưới 30% máu; công trường cũ nhất; lần nâng cấp đang làm cũ nhất; mọi công trình bị hư hại, nặng nhất trước. Nâng cấp cũng là việc phải làm: trả tiền khi đặt, trong lúc đó công trình vẫn phục vụ ở cấp hiện tại, và cấp tăng lên khi đội thợ làm xong lượng việc bằng một nửa máu gốc của công trình. Một người thợ sửa 10 máu mỗi giây và đi trên đường nhanh gấp đôi. Tổng quan vương quốc đặt thứ tự đội thợ nhận việc: công trình mới trước (như thường), sửa chữa trước hoặc nâng cấp trước; công trường được đánh dấu ưu tiên và công trình hư hại nặng luôn đi trước tất cả. Trên bản đồ, công trường có một thanh màu hổ phách đầy dần khi xây, còn công trình đang nâng cấp có một thanh màu xanh lam đầy dần theo tiến độ (nằm trên thanh máu khi công trình cũng bị hư hại). Thợ xây cũng làm công việc nâng cấp như ở công trường: cùng đội thợ, hoặc tự làm khi đội thợ bận nơi khác. Xây dựng và sửa chữa cần một công nhân còn sống thực sự đến trong phạm vi làm việc. Công nhân đang đi, bỏ chạy, ở trong lâu đài hoặc không tìm được đường không làm tăng tiến độ; công trường không thể tiếp cận sẽ chờ. Thợ xây thường sửa lâu đài khi đến đủ gần, còn đội thợ hoàng gia cũng sửa các tòa nhà đã hoàn thành theo chính sách công việc. Thợ của đội thợ hoàng gia nằm trong sổ sách, ở mục đội thợ (phím U), sau thợ của hội: nhấp đúp vào một người để xem họ ở đâu và đang làm gì.
-
-:::caution[An toàn cư dân]
-Khi một công trình bị phá hủy, bất kỳ nhà phiêu lưu nào đang nghỉ bên trong sẽ bị đẩy ra bản đồ ngay lập tức. Hãy đảm bảo bạn có đủ Vệ binh và Tháp bắn tên để bảo vệ các công trình quan trọng.
-:::
-
----
-
-## Lâu đài
-
-Lâu đài là trung tâm của khu định cư:
-
-| Thuộc tính | Giá trị |
-|------------|---------|
-| HP | 3000 |
-| Bán kính chiếm đất | 10 ô |
-| Tầm nhìn | 30 ô lúc bắt đầu, sau đó 5 |
-| Sức chứa | 3 |
-
-**Nếu Lâu đài bị phá hủy, trò chơi kết thúc.**
-
----
-
-## Cấp lâu đài
-
-Lâu đài có cấp. Cấp này quyết định số người thu thuế mà lâu đài giữ và những gì được mở khóa; nó không giới hạn số anh hùng (mỗi hội tuyển đến hết sức chứa của chính nó) cũng không giới hạn cấp công trình (công trình nào cũng nâng cấp được lên cấp cao nhất của loại đó):
-
-| Cấp | Người thu thuế | Mở khóa | Điều kiện |
-|---|---|---|---|
-| 1 Pháo đài | 1 | — | Khởi đầu |
-| 2 Lâu đài | 2 | Trạm giao thương, việc chọn con đường của lâu đài, phép trinh sát | 1200 vàng; 4 hội và cửa hàng đang đứng, 3 anh hùng còn sống, 1500 vàng thuế đã đem về |
-| 3 Hoàng cung | 3 | Bước tiếp theo của con đường | 3000 vàng; 8 hội và cửa hàng đang đứng, một anh hùng từng đạt cấp 8, 1 cứ điểm đã phá |
-
-Chọn lâu đài để xem điều kiện của cấp tiếp theo cùng tiến độ từng mục, rồi nâng cấp bằng nút khi đã đủ. Cấp không bao giờ mất khi công trình sụp đổ sau đó.
-
-## Phép hoàng gia
-
-Hoàng gia có hai phép riêng, trả bằng ngân khố, nằm trong bảng Phép hoàng gia riêng (có thể di chuyển, tách ra hoặc đóng như các bảng khác). Chọn một phép rồi bấm lên bản đồ: mục tiêu không phù hợp bị từ chối kèm lý do và không mất tiền. Anh hùng vẫn tự quyết định; phép không ra lệnh cho ai. Khi phép trinh sát đã sẵn sàng, bản đồ sáng lên vùng nó vươn tới, và Q với W chuẩn bị hai phép từ bàn phím. Vương quốc đã chọn một con đường của lâu đài còn có các phép riêng của con đường đó, mỗi phép được mở bằng một công trình của con đường (bảng các con đường liệt kê chúng); E, R và T chuẩn bị phép thứ ba đến thứ năm trong bảng. Phép đặt lên cả vương quốc không cần mục tiêu: bấm nút hoặc phím của nó là dùng ngay.
-
-| Phép | Mở khóa bởi | Mục tiêu | Tác dụng | Giá | Sẵn sàng lại sau |
-|---|---|---|---|---|---|
-| Chữa trị khẩn cấp | Một ngôi đền đã xây xong | Một điểm trong tầm: mọi anh hùng bị thương trong vòng 3 ô quanh điểm đó mà lâu đài nhìn thấy (không tính người đang nghỉ trong nhà) | Mỗi người hồi ngay 60% máu | 250 vàng | 3 phút |
-| Trinh sát | Lâu đài cấp 2 | Vùng chưa biết trong 70 ô quanh lâu đài hoặc 30 ô quanh tháp cung | Vùng trong bán kính 8 ô hiện ra | 150 vàng | 2 phút |
-
-Quán trọ, thuốc và đền vẫn là cách chữa rẻ hơn, và lệnh thám hiểm vẫn là cách rẻ hơn để vẽ bản đồ vùng chưa cần gấp. Thời gian chờ chạy theo tốc độ trò chơi, dừng khi tạm dừng và được lưu lại. Phép đã dùng hiện trên bản đồ ngay nơi nó rơi xuống: một vương miện ánh sáng trên đầu anh hùng được chữa, một cột sáng và những vòng sáng lan ra trên vùng đất được do thám. Mọi phép đều được niệm lên một điểm và có tác dụng trên vùng quanh điểm đó; bản đồ hiển thị vùng này dưới con trỏ khi phép đang chờ mục tiêu. Phép được niệm trong vòng 60 ô quanh lâu đài, hoặc ở nơi quy tắc riêng của nó cho phép, và trong vòng 40 ô quanh mỗi Tháp Phép Hoàng Gia đã xây xong, một công trình mà vương quốc nào cũng dựng được ngay từ đầu (240 vàng): bản đồ làm sáng tầm đó, và vùng dưới con trỏ chuyển đỏ khi ở ngoài tầm.
 
 ## Con đường của lâu đài
 
@@ -215,3 +222,10 @@ Kiểu đường miễn phí dùng tốc độ đường thường. Kéo rồi t
 <!-- town-beautification:end -->
 
 **Nhà giả kim · Hội giả kim** — 230 Vàng, HP 750, Lv.2 → 320, Lv.3 → 480. Tầm ném 8 ô. Ưu tiên chỉ giải độc cho đồng minh. Độc bán kính 2 ô, tối đa 8 kẻ địch trong 5 giây, 4 HP/giây. Tối đa 6 lọ, mỗi lọ 30 vàng tại chợ hoặc hội. Độc lên trùm có giới hạn; hết thuốc vẫn phóng kim.
+
+## Đọc tiếp
+
+- [Khi nào tiền về kho bạc?](equipment.md)
+- [Mua nghiên cứu ở đâu?](../systems/research.md)
+- [Vì sao không đến được mục tiêu?](../systems/maps.md)
+- [Wayward Crown](../index.md)

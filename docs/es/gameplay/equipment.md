@@ -1,10 +1,40 @@
 ---
 title: "Equipamiento y Tiendas"
+description: "¿Cuándo llega el dinero al tesoro?"
 ---
 
-Los aventureros compran automáticamente equipamiento y consumibles en las tiendas cerca del Castillo.
+## ¿Cuándo llega el dinero al tesoro?
 
----
+1. Los héroes tienen necesidades propias: descanso en una posada o gremio, armas y armadura en la herrería, pociones en el mercado. Un pueblo que los atiende mantiene su moneda en circulación, y la corona cobra su parte de cada compra.
+
+2. Las tiendas guardan la parte de la corona en su caja hasta que un recaudador la lleva a casa. Selecciona una tienda para vaciar su caja primero; pasa el cursor sobre Oro para ver cuánto espera en cajas.
+
+3. Hay oro detenido. Abre la pestaña Reino (K), bajo Oro retenido, para saltar directamente a cada cuello de botella.
+
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Edificios](buildings.md)  ·  [Investigación y Habilidades](../systems/research.md)  ·  [Eventos Aleatorios](../systems/events.md)
+
+</nav>
+
+## Comportamiento de Compra
+
+Los aventureros compran automáticamente cuando se detienen a menos de 7 casillas de un **Mercado** o una **Herrería**.
+
+En un Mercado, en este orden:
+
+1. Beber una poción de curación en el acto si están heridos
+2. Comprar un Anillo de Protección Mortal (Mercado Nv.3)
+3. Reabastecer las pociones que llevan (hasta 3)
+4. Comprar Pociones de Velocidad (Mercado Nv.2, hasta 2)
+
+En una Herrería, compran el **siguiente** nivel de arma y el siguiente nivel de armadura que puedan permitirse, un nivel por visita, hasta el nivel de la Herrería.
+
+**Solo las tiendas venden.** El castillo, los gremios y las posadas no venden nada: un héroe que necesita equipo o pociones camina hasta una Herrería o un Mercado (véase *El oro del reino* más abajo).
+
+:::note[Ingresos por Impuestos]
+Siempre que los aventureros gastan oro (equipamiento, pociones, estudio) o lo ganan (eliminaciones, cofres), el **20%** de la cantidad es el impuesto del tesoro: el 30% durante una Subida de impuestos y nada durante un Mercado negro. Espera en la caja del edificio donde se gastó hasta que un recaudador lo lleva al castillo.
+:::
 
 ## Sistema de Equipamiento
 
@@ -26,8 +56,6 @@ Una Herrería Nv.1 solo puede vender equipamiento Nv.1. Para dar mejor equipamie
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Consumibles
 
@@ -67,29 +95,6 @@ Solo se vende cuando un Mercado alcanza Nv.2; un aventurero lleva como máximo 2
 | **Anillo de Protección Mortal** | 500g | Bloquea un golpe letal |
 
 Solo se vende cuando un Mercado alcanza Nv.3.
-
----
-
-## Comportamiento de Compra
-
-Los aventureros compran automáticamente cuando se detienen a menos de 7 casillas de un **Mercado** o una **Herrería**.
-
-En un Mercado, en este orden:
-
-1. Beber una poción de curación en el acto si están heridos
-2. Comprar un Anillo de Protección Mortal (Mercado Nv.3)
-3. Reabastecer las pociones que llevan (hasta 3)
-4. Comprar Pociones de Velocidad (Mercado Nv.2, hasta 2)
-
-En una Herrería, compran el **siguiente** nivel de arma y el siguiente nivel de armadura que puedan permitirse, un nivel por visita, hasta el nivel de la Herrería.
-
-**Solo las tiendas venden.** El castillo, los gremios y las posadas no venden nada: un héroe que necesita equipo o pociones camina hasta una Herrería o un Mercado (véase *El oro del reino* más abajo).
-
-:::note[Ingresos por Impuestos]
-Siempre que los aventureros gastan oro (equipamiento, pociones, estudio) o lo ganan (eliminaciones, cofres), el **20%** de la cantidad es el impuesto del tesoro: el 30% durante una Subida de impuestos y nada durante un Mercado negro. Espera en la caja del edificio donde se gastó hasta que un recaudador lo lleva al castillo.
-:::
-
----
 
 ## El oro del reino
 
@@ -133,3 +138,10 @@ El equipo influye en el daño que los aventureros hostiles causan a las caravana
 La Guardia Ósea del Nigromante sigue a su invocador cuando se mueve y vuelve a su lado tras el combate cercano. Sus detalles indican a quién sigue. Los guardias invocados por edificios siguen patrullando su edificio.
 
 <!-- gameplay-preparation:end -->
+
+## Sigue leyendo
+
+- [¿Por qué se paró la obra?](buildings.md)
+- [¿Dónde compro una investigación?](../systems/research.md)
+- [¿Qué decisión puede esperar?](../systems/events.md)
+- [Wayward Crown](../index.md)

@@ -1,50 +1,27 @@
 ---
 title: "Sistema de Combate"
+description: "Há uma rota de fuga?"
 ---
 
-O combate é totalmente automático. Aventureiros e inimigos se enfrentam sempre que estão dentro do alcance de ataque um do outro.
+## Há uma rota de fuga?
 
----
+1. Personalidade, velocidade e rotas de fuga influenciam a fúria. Heróis furiosos não fogem. Proteja os novatos por decreto.
 
-## Fluxo de Combate
+2. Heróis que lutam lado a lado lembram uns dos outros. Confira o painel de um herói para ver seus companheiros e situação; companheiros protegem as costas uns dos outros.
 
-1. **Detecção** — Um aventureiro detecta um inimigo dentro de sua visão (ele olha em volta algumas vezes por segundo)
-2. **Aproximação** — Se o inimigo é visível mas está fora do alcance de ataque, o aventureiro o persegue
-3. **Ataque** — Uma vez dentro do alcance de ataque, ambos os lados começam a lutar
-4. **Resolução** — Os golpes acertam uma vez por segundo
+3. Bandeiras de resgate atraem escoltas. Confira as chances e decrete uma caçada.
 
----
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Aventureiros](../gameplay/adventurers.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Sistema de Recompensas](../gameplay/bounties.md)
+
+</nav>
 
 ## Cálculo de Dano
-
-### Aventureiro Atacando Inimigo
-
-| Tipo | Dano |
-|------|-----------------|
-| Corpo a corpo | O dobro do seu ataque (ATK × 2) |
-| À distância | O seu ataque (ATK), levado pelo projétil |
-
-### Inimigo Atacando Aventureiro
-
-Dano = (o ATK do inimigo + 0 a 2 ao acaso) × 2
 
 ### Defesa
 
 Dano sofrido = o dano menos a DEF do alvo, mas sempre pelo menos 1
-
-### Evasão
-
-| Fonte | Taxa de Evasão |
-|-------|----------------|
-| Esquiva base dos aventureiros | 10% + 1% × AGI (≤ 70%) |
-| Evasão base inimiga | 5% |
-| Habilidade "Evasão" do Patrulheiro | +15% |
-| Ladrão: Evasão | +10% |
-| Ladrão: Dança das sombras | +18% |
-| Patrulheiro: Quebra-vento | +25% |
-| Aventureiro em fuga | pelo menos 60% (a própria taxa, se for maior) |
-
----
 
 ## Sistema de Projéteis
 
@@ -63,8 +40,6 @@ Cada unidade que luta à distância dispara um projétil próprio, de modo que u
 
 Os projéteis voam em direção ao alvo após serem disparados e causam dano ao impactar. Cada um é desenhado conforme o rumo em que voa: o que sobe pelo mapa é visto por trás, e o que o cruza, de lado.
 
----
-
 ## Torre de Flechas
 
 A Torre de Flechas é uma construção defensiva automatizada:
@@ -76,8 +51,6 @@ A Torre de Flechas é uma construção defensiva automatizada:
 | Escala por melhoria | Aumenta com o nível |
 
 As Torres de Flechas atacam automaticamente o inimigo mais próximo dentro de seu alcance.
-
----
 
 ## Recompensas de Experiência
 
@@ -94,23 +67,7 @@ As Torres de Flechas atacam automaticamente o inimigo mais próximo dentro de se
 Cada vez que um aventureiro acerta um inimigo — seja corpo a corpo ou com projétil — ele recebe 1/5 da XP de eliminação daquele inimigo. Isso garante que os aventureiros ganhem experiência mesmo sem desferir o golpe final.
 :::
 
----
-
 ## IA de Combate
-
-### Condições de Fuga do Aventureiro
-
-- Abaixo de 30% da vida
-- A probabilidade de fuga é influenciada pelo traço de personalidade Segurança
-- Um ladrão a caminho de roubar uma fortaleza, ou roubando-a, compara cada monstro que vê (e os que cercam a fortaleza) com a própria força; se julgar que não pode vencer, larga o ouro e foge
-- Um herói em combate não tenta roubar: enquanto a luta durar, não começa nenhum roubo nem pega ouro. O roubo que estava fazendo fica em pausa e, quando a luta acaba, ele avalia de novo se tem coragem de continuar
-
-### Uso de Poções
-
-| Condição | Comportamento |
-|----------|---------------|
-| HP < 30% | Usar poção urgentemente |
-| HP < 50% | Usar poção |
 
 ### Prioridade de Alvos do Inimigo
 
@@ -125,3 +82,10 @@ O veneno mantém a duração restante, o próximo dano e o crédito da morte ao 
 Missões permitem até oito etapas ordenadas com objetivos obrigatórios e opcionais. Etapas concluídas e resultados opcionais são salvos; falhar em um extra não impede a vitória básica. Inimigos e fortalezas designados precisam morrer de verdade: remover um alvo vivo não conclui a meta. A proteção acompanha a unidade ou prédio aliado original até o fim, sem aceitar substitutos. Criadores podem usar renome, ondas finitas e listas de alvos; referências ausentes são rejeitadas antes de jogar.
 
 **Alquimista · Guilda de alquimia** — 230 Ouro, HP 750, Lv.2 → 320, Lv.3 → 480. Alcance de 8 casas. Prioriza remover somente veneno dos aliados. Veneno em raio 2, até 8 inimigos por 5s a 4 PV/s. Até 6 frascos, 30 de ouro cada no mercado ou guilda. Veneno em chefes tem limite; sem estoque ainda lança agulhas.
+
+## Leia também
+
+- [Por que o herói saiu do grupo?](../gameplay/adventurers.md)
+- [Qual inimigo é mais perigoso?](../gameplay/enemies.md)
+- [Por que ninguém aceita a missão?](../gameplay/bounties.md)
+- [Wayward Crown](../index.md)

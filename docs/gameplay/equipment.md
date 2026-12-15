@@ -1,10 +1,42 @@
 ---
 title: "Equipment and Shops"
+description: "Why is the shop earning money but the treasury empty?"
 ---
 
-Adventurers automatically purchase equipment and consumables at shops near the Castle.
+## Why is the shop earning money but the treasury empty?
 
----
+Check the shop till, then look for gold in transit in the kingdom overview. Heroes buy gear with their own money. You can spend the crown’s share on construction once a collector brings it back to the castle.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Buildings](buildings.md)  ·  [Research and Skills](../systems/research.md)  ·  [Random Events](../systems/events.md)
+
+</nav>
+
+1. Heroes have needs of their own: rest at an inn or guild, weapons and armour from the blacksmith, potions from the market. A town that serves them keeps their coin circulating, and the crown takes a cut of every purchase.
+
+2. Shops hold the crown's share in their till until a tax collector brings it home. Select a shop to collect its till first; hover over Gold to see what's still waiting in tills.
+
+3. Gold is sitting idle. Open the Kingdom tab (K) under Gold held up to jump straight to each bottleneck.
+
+## Shopping Behavior
+
+Adventurers automatically shop when they stop within 7 tiles of a **Market** or **Blacksmith**.
+
+At a Market, in this order:
+
+1. Drink a healing potion on the spot if hurt
+2. Buy a Death Ward Ring (Market Lv.3)
+3. Restock carried potions (up to 3)
+4. Buy Speed Potions (Market Lv.2, up to 2)
+
+At a Blacksmith, they buy the **next** weapon tier and the next armor tier they can afford, one tier per visit, up to the Blacksmith's level.
+
+**Only shops sell.** The castle, guilds and inns sell nothing: a hero who needs gear or potions walks to a Blacksmith or a Market (see *The Kingdom's Gold* below).
+
+:::note[Tax Revenue]
+Whenever adventurers spend gold (equipment, potions, study) or earn it (kills, chests), **20%** of the amount is the treasury's tax: 30% during a Tax Boost, nothing during a Black Market. It waits in the till of the building where it was spent until a tax collector carries it to the castle.
+:::
 
 ## Equipment System
 
@@ -26,8 +58,6 @@ A Lv.1 Blacksmith can only sell Lv.1 equipment. To give your adventurers better 
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Consumables
 
@@ -67,29 +97,6 @@ Sold only once a Market reaches Lv.2; an adventurer carries at most 2.
 | **Death Ward Ring** | 500g | Blocks one lethal hit |
 
 Sold only once a Market reaches Lv.3.
-
----
-
-## Shopping Behavior
-
-Adventurers automatically shop when they stop within 7 tiles of a **Market** or **Blacksmith**.
-
-At a Market, in this order:
-
-1. Drink a healing potion on the spot if hurt
-2. Buy a Death Ward Ring (Market Lv.3)
-3. Restock carried potions (up to 3)
-4. Buy Speed Potions (Market Lv.2, up to 2)
-
-At a Blacksmith, they buy the **next** weapon tier and the next armor tier they can afford, one tier per visit, up to the Blacksmith's level.
-
-**Only shops sell.** The castle, guilds and inns sell nothing: a hero who needs gear or potions walks to a Blacksmith or a Market (see *The Kingdom's Gold* below).
-
-:::note[Tax Revenue]
-Whenever adventurers spend gold (equipment, potions, study) or earn it (kills, chests), **20%** of the amount is the treasury's tax: 30% during a Tax Boost, nothing during a Black Market. It waits in the till of the building where it was spent until a tax collector carries it to the castle.
-:::
-
----
 
 ## The Kingdom's Gold
 
@@ -133,3 +140,10 @@ Equipment affects the damage hostile adventurers deal to caravans, tax collector
 A Necromancer’s Bone Guard follows its summoner as they move and returns after nearby combat. Its details name the summoner it is following. Guards raised by buildings keep their building patrols.
 
 <!-- gameplay-preparation:end -->
+
+## Read next
+
+- [Why is construction stalled?](buildings.md)
+- [Where do I buy a particular upgrade?](../systems/research.md)
+- [Which decision can wait?](../systems/events.md)
+- [Wayward Crown Player Guide](../index.md)

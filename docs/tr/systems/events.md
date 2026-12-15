@@ -1,14 +1,50 @@
 ---
 title: "Rastgele Olaylar"
+description: "Hangi karar bekleyebilir?"
 ---
 
-Oyun, oynanışa beklenmediklik katmak için düzenli aralıklarla rastgele olayları tetikler. Olay yoğunluğu, maceraperest sayınıza göre dinamik olarak ölçeklenir. Yerleşik eğitim hiçbir zaman deprem ya da haritaya yeni bir yapı koyan bir olay çekmez.
+## Hangi karar bekleyebilir?
 
-Kredi kartlarında mühürlü bir mektup simgesi bulunur; yeni davet, efekt ses düzeyine göre yalnızca bir kez hafifçe çalar. Davetler ve ödenmemiş borçlar, oyunu duraklatmadan Kronik sayfasının en üstünde, içinde “?” olan yuvarlak bir mührün altında (kararını bekleyenler) seni bekler; N, kroniği krallık olaylarında açar. Borç kartları hemen ödenecek anaparayı, süreyi, geri ödeme tutarlarını ve en yüksek kaybı belirtir; daveti reddetmek veya yok saymak ücretsizdir. Harita ve sefer düzenleyicileri olay havuzlarını kaydeder: bölüm ayarları seferden, sefer ayarları da haritadan önce gelir; ayarları devralmak tüm havuzları kapatmaktan farklıdır. Her havuz kendi rastgele olaylarını ekler (aşağıdaki Olay havuzları bölümüne bak); havuzu olmayan bir bölümde yalnızca alışılmış olaylar çıkar. Kredi kartları dar kenar çubuğunun genişliğine göre satırları kaydırır ve tüm koşulların okunabilmesi için gerektiğinde dikey kaydırılır. Her kart, kararını bekleyen işlerin altın rengi mum mührüyle kapanmış bir parşömen mektuptur: mühürlü mektup yalnızca başlığını ve kalan süreyi gösterir, „Mührü kır“ (üzerinde Boşluk) mektubun tamamını açar; varsa önemli sayıları küçük bir tabloda (borç ve siparişte üçer satır), seçenekleri de aynı mühürle damgalı durur; açılan mektup açık kalır.
+1. Önce bekleyen kararlar, ardından krallığın kayıtları. Üstten konuya göre süz ya da krallık olayları için N, günlük için J tuşuna bas. Tüm zorunlu görevleri tamamla
 
-Açık bir kredi varsa sonraki bölüm önizlemesi mevcut hazineyi, faizsiz iade edilecek anaparayı ve aktarılması beklenen altını ayrı gösterir. Hedef bölümün hazine kuralı uygulanır; önizleme ödeme yapmaz.
+2. Krallık aktif bir baskıyı tetikledi. Nedenini, çaresini ve kalan süreyi görmek için Krallık sekmesini (K) veya Vakayiname'yi açın.
 
----
+3. Kahramanlarınız kadim bir alan keşfetti. Seçenekleri ve bedelleri görmek için alanı seçin (veya Vakayiname'ye bakın). Karar verene dek ücret kesilmez; görmezden gelmenin de bir bedeli yoktur.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Teçhizat ve Dükkanlar](../gameplay/equipment.md)  ·  [Düşman Kaleleri](enemy-buildings.md)  ·  [Kampanya Modu](campaigns.md)
+
+</nav>
+
+## Başa Çıkma Stratejileri
+
+:::tip[Tehdit Olayları]
+- Her zaman Muhafızlar ve Ok Kulelerinden oluşan sabit bir savunma hattı bulundurun
+- İstila olayları sırasında Kale çevresinde yeterli savaş gücünün olduğundan emin olun
+- Ejderha Yuvalarını ve Asi Loncaları mümkün olan en kısa sürede yok etmek için görev seferleri gönderin
+- İkisi de ortaya çıktığı anda haritada işaretlenir: canını görmek için birine tıklayın ve kahramanları onu yıkmaya göndermek için üzerine bir «Öldür» ödülü asın
+:::
+
+:::tip[Güçlendirmelerden Yararlanma]
+- Çift TP sırasında maceraperestlerinizi seviye atlamak için mümkün olduğunca savaştırın
+- İnşa Çılgınlığı sırasında genişleme fırsatını değerlendirin
+- Toplama Dalgası sırasında yeterli işe alım binasının mevcut olduğundan emin olun
+:::
+
+## Gündüz, gece ve hava
+
+Serbest oyun, dönen bir günle, havayla ya da ikisiyle birlikte başlatılabilir; her biri ayrı işaretlenir ve hiçbiri bir olay değildir: yanıtlanacak bir şey yoktur.
+
+- **Bir gün**, seçime göre 8, 12 ya da 16 oyun dakikası sürer: şafak, gündüz, alacakaranlık ve gece. Üst çubuk günü, bölümünü ve havayı gösterir; ipucu ise sırada ne olduğunu ve ne zaman geleceğini söyler. Tahmin her zaman gerçekleşir.
+- **Yağmur ve fırtına**, yol dışında yürüyen herkesi, kahraman ya da canavar, en çok on turda bir tur durdurur. Yollarda etkisi yoktur.
+- **Kar**, toprağı çoğunlukla karla kaplı soğuk bir diyarda sık, ılıman bir diyarda seyrek yağar; çölde ve bataklıkta hiç yağmaz. Bulutlu bir gökten düşer: açık bir gökten ya da fırtınadan hemen sonra gelmez, ardından da hemen fırtına gelmez. Yağmur gibi, yol dışında yürüyen herkesi en çok on turda bir tur durdurur (yollar çiğnenip açılmıştır) ve en yoğun kar yağışı kahramanların ve binaların görüşünü %8 kısaltır; sis %15'e kadar alır. Kar taneleri soluk, soğuk bir ışıkta sessizce haritaya süzülür ve günlük, kar başladığında bunu yazar.
+- **Kar tutar.** Kar yağdıkça yerde birikir: en yoğun yağış yeri yaklaşık 4 dakikada tamamen örter, yağış dinince kar yaklaşık 8 dakikada erir; soğuk bir diyarda bu üç kat uzun sürer. İnce kar önce yamalar hâlinde durur, sonra yayılıp her yeri kaplar; su asla beyazlamaz, çiğnenen yollar ise yalnızca biraz. Binaların, kalenin, düşman kamplarının, süslerin ve ağaçların tepesinde kar birikir; yürüyenlerde birikmez. Bu yalnızca bir görüntüdür: oyunda hiçbir şeyi değiştirmez ve oyunla birlikte kaydedilir.
+- **Sis ve gece**, kahramanların ve binaların görüşünü, yağan kar da eklense en çok dörtte bir kısaltır. Kalenin ve krallığın binalarının yakınında pencereler aydınlıktır ve gece hiçbir şey almaz; bir okçu asla atabildiğinden daha yakını görmez.
+- **Rüzgâr**, okların, arbalet oklarının ve ciritlerin hasarının onda birini alır. Büyüler rüzgârdan etkilenmez.
+- **Kum fırtınası ya da yoğun sis**, aynı şeyi yönettiği yerde havanın yerini alır: ikisi asla üst üste eklenmez.
+- **Canavarların kendi saatleri vardır.** İskeletler, zombiler, hayaletler, tarikatçılar, örümcekler ve fareler gündüz ağırdır; goblinler, orklar, haydutlar, harpiler ve lejyonun piyadesi gece. Troller, kurtlar ve ejderha saat tanımaz.
+- **Son görüldüğü yer.** Krallığının görüşünden çıkan bir canavar, son görüldüğü yerde solan bir soru işareti bırakır. Bu bir işarettir, canavarın kendisi değil: canavar yeniden görüldüğünde ya da oraya bakıldığında kaybolur.
 
 ## Olay Tetikleme Kuralları
 
@@ -18,8 +54,6 @@ Açık bir kredi varsa sonraki bölüm önizlemesi mevcut hazineyi, faizsiz iade
 | Kontrol Aralığı | Her dakika |
 | Tetiklenme Şansı | %60 |
 | Olay Bekleme Süresi | Yaklaşık 2 dakika |
-
----
 
 ## Tehdit Olayları
 
@@ -51,8 +85,6 @@ Bunlar süreleri boyunca oyuncuya baskı uygular ve aktif müdahale gerektirir.
 | **Şampiyonun Meydan Okuması** | Anlık | 2 | Topraklarınızda bir şampiyon canavar dolaşıyor. Tehlikeli ama çok kazançlı |
 | **Canavar Ayaklanması** | 70 sn | 2 | Şimdi çıkan her canavar en az kıdemli |
 
----
-
 ## Güçlendirme Olayları
 
 Bunlar oyuncuya avantajlar veya güç artışları sağlar.
@@ -76,8 +108,6 @@ Bunlar oyuncuya avantajlar veya güç artışları sağlar.
 | **Paylaşılan Bilgelik** | 60 sn | 1 | Kazanılan TP'nin %30'u herkesle paylaşılır |
 | **Zaman Bükülmesi** | 60 sn | 1 | Tüm zamanlayıcılar 2x hızda çalışır — düşman doğuşları dahil! |
 
----
-
 ## Anlık Olaylar
 
 Süresi olmadan anında geçerli olur.
@@ -100,8 +130,6 @@ Süresi olmadan anında geçerli olur.
 | **Klon** | 1 | Rastgele bir maceracı kopyalanır! |
 | **Kahraman Karşılaması** | 1 | Gezgin ozanlar loncanızı anlatıyor — itibar patlaması |
 
----
-
 ## Yapı Olayları
 
 Kalıcı harita yapıları oluşturur.
@@ -112,8 +140,6 @@ Kalıcı harita yapıları oluşturur.
 | **Asi Lonca** | 80 sn | Düşman bir lonca belirir ve düşman doğurur. Yok et! |
 | **Antik Harabeler** | 90 sn | Haritada harabeler belirir. İlk ulaşan ödülleri kapar! |
 | **Boyutsal Yarık** | 60 sn | Portallar belirir ve maceracıları rastgele ışınlar |
-
----
 
 ## Olay havuzları
 
@@ -229,33 +255,9 @@ Bir harita, sefer ya da bölüm, düzenleyicide beş olay havuzundan istediğini
 
 “Lonca öyküleri” havuzu açıksa, kahramanlarından birinin öğreneceği bir sınıf yeteneği hâlâ varken emekli bir usta ziyarete gelmeyi teklif edebilir. Usta bir köy evinin yanına ya da şatonun hemen dışına yerleşir. Seçmek için 30 saniyen var: üç dersi 150 altınla finanse edersin ya da kahramanların kendi parasıyla ders almasına izin verirsin, bu sana hiçbir şeye mal olmaz. Usta sınırdan yürüyerek gelir ve dersler seçiminden sonraki 180 saniyeye kadar sürer. Ustanın sınıfından olup onun seviyesinin altında kalan kahramanlar isterlerse gelir; ikişer ikişer, her ziyarette birer ders alırlar. Bir ders 20 saniye sürer ve XP bonuslarının artırmadığı sabit 25 XP verir. Senin finansmanın karşılamıyorsa kahramanın kesesinden 50 altına mal olur. Ders ortasında yaralanan kahraman ücretin kullanılmamış kısmını geri alır ve bitirmek için yeniden gelebilir. Yetenek öğretilmez: yetenekler yine her zamanki seviyelerinde bedava gelir. Sonra süren derslere 20 saniye daha verilir, usta ayrılır ve kullanılmayan finansman geri gelir. Reddetmek ücretsizdir.
 
----
+## Sırada ne var?
 
-## Gündüz, gece ve hava
-
-Serbest oyun, dönen bir günle, havayla ya da ikisiyle birlikte başlatılabilir; her biri ayrı işaretlenir ve hiçbiri bir olay değildir: yanıtlanacak bir şey yoktur.
-
-- **Bir gün**, seçime göre 8, 12 ya da 16 oyun dakikası sürer: şafak, gündüz, alacakaranlık ve gece. Üst çubuk günü, bölümünü ve havayı gösterir; ipucu ise sırada ne olduğunu ve ne zaman geleceğini söyler. Tahmin her zaman gerçekleşir.
-- **Yağmur ve fırtına**, yol dışında yürüyen herkesi, kahraman ya da canavar, en çok on turda bir tur durdurur. Yollarda etkisi yoktur.
-- **Kar**, toprağı çoğunlukla karla kaplı soğuk bir diyarda sık, ılıman bir diyarda seyrek yağar; çölde ve bataklıkta hiç yağmaz. Bulutlu bir gökten düşer: açık bir gökten ya da fırtınadan hemen sonra gelmez, ardından da hemen fırtına gelmez. Yağmur gibi, yol dışında yürüyen herkesi en çok on turda bir tur durdurur (yollar çiğnenip açılmıştır) ve en yoğun kar yağışı kahramanların ve binaların görüşünü %8 kısaltır; sis %15'e kadar alır. Kar taneleri soluk, soğuk bir ışıkta sessizce haritaya süzülür ve günlük, kar başladığında bunu yazar.
-- **Kar tutar.** Kar yağdıkça yerde birikir: en yoğun yağış yeri yaklaşık 4 dakikada tamamen örter, yağış dinince kar yaklaşık 8 dakikada erir; soğuk bir diyarda bu üç kat uzun sürer. İnce kar önce yamalar hâlinde durur, sonra yayılıp her yeri kaplar; su asla beyazlamaz, çiğnenen yollar ise yalnızca biraz. Binaların, kalenin, düşman kamplarının, süslerin ve ağaçların tepesinde kar birikir; yürüyenlerde birikmez. Bu yalnızca bir görüntüdür: oyunda hiçbir şeyi değiştirmez ve oyunla birlikte kaydedilir.
-- **Sis ve gece**, kahramanların ve binaların görüşünü, yağan kar da eklense en çok dörtte bir kısaltır. Kalenin ve krallığın binalarının yakınında pencereler aydınlıktır ve gece hiçbir şey almaz; bir okçu asla atabildiğinden daha yakını görmez.
-- **Rüzgâr**, okların, arbalet oklarının ve ciritlerin hasarının onda birini alır. Büyüler rüzgârdan etkilenmez.
-- **Kum fırtınası ya da yoğun sis**, aynı şeyi yönettiği yerde havanın yerini alır: ikisi asla üst üste eklenmez.
-- **Canavarların kendi saatleri vardır.** İskeletler, zombiler, hayaletler, tarikatçılar, örümcekler ve fareler gündüz ağırdır; goblinler, orklar, haydutlar, harpiler ve lejyonun piyadesi gece. Troller, kurtlar ve ejderha saat tanımaz.
-- **Son görüldüğü yer.** Krallığının görüşünden çıkan bir canavar, son görüldüğü yerde solan bir soru işareti bırakır. Bu bir işarettir, canavarın kendisi değil: canavar yeniden görüldüğünde ya da oraya bakıldığında kaybolur.
-
-## Başa Çıkma Stratejileri
-
-:::tip[Tehdit Olayları]
-- Her zaman Muhafızlar ve Ok Kulelerinden oluşan sabit bir savunma hattı bulundurun
-- İstila olayları sırasında Kale çevresinde yeterli savaş gücünün olduğundan emin olun
-- Ejderha Yuvalarını ve Asi Loncaları mümkün olan en kısa sürede yok etmek için görev seferleri gönderin
-- İkisi de ortaya çıktığı anda haritada işaretlenir: canını görmek için birine tıklayın ve kahramanları onu yıkmaya göndermek için üzerine bir «Öldür» ödülü asın
-:::
-
-:::tip[Güçlendirmelerden Yararlanma]
-- Çift TP sırasında maceraperestlerinizi seviye atlamak için mümkün olduğunca savaştırın
-- İnşa Çılgınlığı sırasında genişleme fırsatını değerlendirin
-- Toplama Dalgası sırasında yeterli işe alım binasının mevcut olduğundan emin olun
-:::
+- [Gelir hazineye ne zaman ulaşır?](../gameplay/equipment.md)
+- [Baskınları nasıl durdururum?](enemy-buildings.md)
+- [Sıradaki görev ne istiyor?](campaigns.md)
+- [Wayward Crown](../index.md)

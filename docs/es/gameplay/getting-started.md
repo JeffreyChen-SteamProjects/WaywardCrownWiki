@@ -1,119 +1,23 @@
 ---
 title: "Primeros Pasos"
+description: "¿Qué construyo primero?"
 ---
 
-## Tu Rol
+## ¿Qué construyo primero?
 
-Eres el administrador de Wayward Crown. **No puedes** controlar directamente el movimiento o los ataques de ningún aventurero — ellos actúan de forma autónoma según su personalidad, necesidades y estado actual.
+1. Los héroes acuden por su cuenta, siempre que les levantes un techo. Abre el panel Edificios (F1) a la izquierda y coloca un gremio como un Cuartel, un Refugio del explorador o una Torre del mago cerca del castillo. Los reclutas aparecerán solos.
 
-Lo que puedes hacer:
+2. Coloca una bandera de misión para fijar tu precio. Abre el panel Misiones, pulsa Colocar misión y luego haz clic en una casilla, un enemigo o un campamento del mapa. Los héroes deciden por sí mismos si el oro compensa el riesgo; selecciona la bandera para ver quién la aceptará y por qué el resto la rechaza.
 
-- Colocar **banderas de recompensa** para atraer aventureros a ubicaciones específicas con recompensas de oro
-- Construir **edificios** para reclutar clases específicas y proporcionar equipamiento y lugares de descanso
-- Ordenar **obras de terreno** casilla a casilla desde la página Terreno: caminos, montañas, excavar bajo tierra, hierba, árboles y flores, que hacen aldeanos, enanos y druidas
-- Investigar habilidades en la **Biblioteca** para fortalecer a todos los aventureros
-- Gestionar la **economía** para mantener los ingresos y gastos equilibrados y que el gremio siga operativo
+3. Los héroes gastan su propio oro en tus tiendas, y la parte de la corona espera en la caja de cada tienda hasta que un recaudador la lleva a casa. Construye un Mercado cerca del castillo: también genera oro propio en su caja.
 
----
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-## Tu Primera Partida
+[Edificios](buildings.md)  ·  [Sistema de Recompensas](bounties.md)  ·  [Modo Campaña](../systems/campaigns.md)
 
-El menú principal tiene dos columnas. Cada entrada es una baldosa: un dibujo con un rótulo corto debajo. Pasa el ratón por encima y verás su nombre completo y la tecla numérica que la abre. Primero va **Jugar**, en tres tarjetas: **Primeros pasos** (el tutorial y la campaña de historia), **Modos de juego** (los desafíos, las combinaciones de combate, los desafíos de jefe, la expedición, Campañas y el juego libre) y **Continuar** (Cargar). **Herramientas** tiene su propia tarjeta con los editores, los plugins, el Workshop y el visor de recursos. Ajustes, Licencias y Salir van abajo, en una fila de botones más pequeños. **Campañas** te enseña todas las que tienes; elige una y se abre en su mapa de pergamino. Con el teclado, las flechas van de botón en botón, Enter abre uno, del 1 al 9 abren los nueve primeros y Esc te pregunta antes de salir, igual que el botón Salir.
+</nav>
 
-### 1. Construcción Inicial
-
-Comienzas el juego con **1.500 de oro** y un castillo. Construye en este orden:
-
-1. **Cuartel** (150g) — Recluta guerreros, tu fuerza de combate más básica
-2. **Mercado** (300g) — Proporciona ingresos fiscales estables
-3. **Posada** (120g) — Permite a los aventureros heridos descansar y recuperar HP
-4. **Puesto de guardia** (120g) — Recluta guardias para patrullar y proteger edificios
-
-En el menú de construcción (F1), cada edificio es una fila corta: imagen, nombre y precio. Deja el puntero encima para leer para qué sirve, o activa **Detalles** junto a la búsqueda para verlo bajo cada nombre.
-
-:::tip[Consejos de Colocación de Edificios]
-Al colocar edificios aparece una vista previa del plano: **azul** significa que la ubicación es válida, **rojo** significa que no lo es. Los edificios necesitan terreno explorado y seco, a al menos 14 casillas del Castillo y a 3 casillas de otros edificios.
-:::
-
-### 2. Publica Recompensas
-
-Abre la página Misiones a la izquierda (F2) para colocar banderas en el mapa:
-
-- **Recompensa de Exploración** — Revela la niebla de guerra y descubre nuevas áreas
-- **Recompensa de Eliminación** — Envía aventureros a eliminar un objetivo designado
-- **Recompensa de Defensa** — Asigna aventureros para patrullar y defender uno de tus edificios o el Castillo
-
-:::note[Recompensas]
-Cuanto mayor sea la recompensa, más aventureros estarán dispuestos a aceptarla. ¡Pero vigila tu presupuesto!
-:::
-
-### 3. Observa y Adapta
-
-Los aventureros automáticamente:
-
-- Compran pociones y equipamiento en tiendas cerca del castillo
-- Aceptan recompensas que coincidan con su personalidad
-- Entran en combate con enemigos cuando los encuentran
-- Regresan a descansar cuando su HP es bajo
-- Exploran áreas desconocidas y saquean cofres del tesoro
-
-### 4. Responde a las Amenazas
-
-A medida que avanza el juego, ocurrirán varios eventos aleatorios:
-
-- **Invasión de monstruos**: Una gran oleada de enemigos ataca el castillo
-- **Luna de sangre**: El poder de ataque enemigo aumenta
-- **Nido de Dragones**: Un nido de dragones aparece en la distancia y debe ser destruido
-
-¡Asegúrate de tener suficientes luchadores y torres de arqueros para defenderte!
-
----
-
-## Gestión Económica
-
-### Fuentes de Ingreso
-
-| Fuente | Cantidad | Frecuencia |
-|--------|----------|------------|
-| Ingreso del mercado | 30g × nivel del Mercado | Cada 72 segundos de tiempo de juego |
-| Impuestos | 20% de lo que los aventureros gastan o ganan | Cuando los aventureros compran, estudian, eliminan enemigos o abren cofres |
-
-Los impuestos y los ingresos del mercado esperan en la caja del edificio hasta que un recaudador los lleva al castillo.
-
-### Gastos Principales
-
-| Concepto | Coste |
-|----------|-------|
-| Construcción de edificios | 0 – 300g (cada copia adicional de un tipo cuesta un 50% más) |
-| Mejoras de edificios | 140 – 600g |
-| Recompensas | Personalizable (por defecto 200g) |
-| Investigación de habilidades | 150 – 900g |
-| Obras de terreno | 4 – 25 o por casilla (se devuelve todo si la anulas antes de que se haga) |
-
-:::caution[Advertencia]
-El gremio no puede funcionar si los gastos superan los ingresos. Prioriza la construcción de Mercados para asegurar un flujo de ingresos estable.
-:::
-
----
-
-## Configuración de Dificultad
-
-Puedes ajustar lo siguiente al iniciar una nueva partida:
-
-| Ajuste | Descripción | Por defecto |
-|--------|-------------|-------------|
-| Proporción de enemigos | Número de enemigos por aventurero | 2 |
-| Multiplicador de HP enemigo | Multiplicador de HP de los enemigos | 1.0x |
-| Multiplicador de oro | Multiplicador de ganancias de oro | 1.0x |
-| Fortalezas enemigas | Número de fortalezas enemigas en el mapa | 3 |
-| Tamaño del mapa | Longitud del borde del mapa (250 – 1000) | 1000 |
-| Raza de fortalezas del modo libre | Limita las fortalezas generadas a una sola raza | Cualquiera |
-| Dificultad del modo libre | Fácil, normal o difícil: un asaltante menos o dos más en cada incursión de guarida | Normal |
-| Desafío de jefe | El Jefe Colmillo Rechinante viene una vez, a los 20 minutos | Desactivado |
-
-Fácil y difícil nunca cambian la salud de los enemigos: fácil quita un asaltante a cada incursión de guarida y difícil añade dos; en un nivel de campaña, cuya dificultad se elige en la pantalla de misión, una oleada del guion tiene además el 75% o el 125% de su tamaño y el nivel empieza con el 125% o el 85% de su oro. Sin gremios y sin oro para uno, la corona cubre la diferencia (como mucho una vez cada cinco minutos). La dificultad también fija cuánto tiempo tiene el reino para prepararse ante las presiones que se busca él mismo, tanto el comienzo tranquilo como el aviso antes de que llegue una manada: 125 % del tiempo habitual en fácil, 80 % en difícil. El aviso siempre llega.
-
----
+Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. Gira la rueda para acercar o alejar.
 
 ## Controles
 
@@ -170,3 +74,27 @@ Fácil y difícil nunca cambian la salud de los enemigos: fácil quita un asalta
 Todas las teclas de arriba salvo Esc se pueden cambiar en Ajustes > Teclas; una tecla asignada a dos acciones sirve para la primera de la lista, y los ajustes lo dicen; una tecla ya usada se rechaza. Un dígito del teclado numérico cuenta como el dígito. Una tecla mantenida pulsada actúa una sola vez.
 
 Llega un consejo breve la primera vez que se puede hacer algo nuevo: una obra, una caja por vaciar, una misión que nadie toma, un castillo listo para subir, una senda por tomar, una especialidad por elegir, un hechizo listo. Cada uno llega una vez, queda en la crónica para releerlo, el ajuste del consejero lo deja fuera de los avisos y Ajustes > Volver a mostrar los consejos los trae de nuevo. Las posteriores llegan con los sistemas a los que pertenecen: las capas del mapa cuando se conoce una guarida, el orden de trabajo de la cuadrilla cuando se acumulan obras, el oro retenido, una presión que el reino se ha buscado, un héroe cuyo gremio ya no está, un héroe que piensa en irse.
+
+## Configuración de Dificultad
+
+Puedes ajustar lo siguiente al iniciar una nueva partida:
+
+| Ajuste | Descripción | Por defecto |
+|--------|-------------|-------------|
+| Proporción de enemigos | Número de enemigos por aventurero | 2 |
+| Multiplicador de HP enemigo | Multiplicador de HP de los enemigos | 1.0x |
+| Multiplicador de oro | Multiplicador de ganancias de oro | 1.0x |
+| Fortalezas enemigas | Número de fortalezas enemigas en el mapa | 3 |
+| Tamaño del mapa | Longitud del borde del mapa (250 – 1000) | 1000 |
+| Raza de fortalezas del modo libre | Limita las fortalezas generadas a una sola raza | Cualquiera |
+| Dificultad del modo libre | Fácil, normal o difícil: un asaltante menos o dos más en cada incursión de guarida | Normal |
+| Desafío de jefe | El Jefe Colmillo Rechinante viene una vez, a los 20 minutos | Desactivado |
+
+Fácil y difícil nunca cambian la salud de los enemigos: fácil quita un asaltante a cada incursión de guarida y difícil añade dos; en un nivel de campaña, cuya dificultad se elige en la pantalla de misión, una oleada del guion tiene además el 75% o el 125% de su tamaño y el nivel empieza con el 125% o el 85% de su oro. Sin gremios y sin oro para uno, la corona cubre la diferencia (como mucho una vez cada cinco minutos). La dificultad también fija cuánto tiempo tiene el reino para prepararse ante las presiones que se busca él mismo, tanto el comienzo tranquilo como el aviso antes de que llegue una manada: 125 % del tiempo habitual en fácil, 80 % en difícil. El aviso siempre llega.
+
+## Sigue leyendo
+
+- [¿Por qué se paró la obra?](buildings.md)
+- [¿Por qué nadie acepta el encargo?](bounties.md)
+- [¿Qué pide la siguiente misión?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

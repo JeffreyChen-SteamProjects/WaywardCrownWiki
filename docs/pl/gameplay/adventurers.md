@@ -1,229 +1,85 @@
 ---
 title: "Poszukiwacze przygód"
+description: "Dlaczego bohater opuszcza grupę?"
 ---
 
-Poszukiwacze przygód są sercem gry. Mają wolną wolę i podejmują decyzje na podstawie swojej osobowości, potrzeb i aktualnego stanu.
+## Dlaczego bohater opuszcza grupę?
 
----
+1. Bohaterowie walczący ramię w ramię pamiętają o sobie. Zajrzyj do panelu bohatera, by zobaczyć jego towarzyszy i ich stan; towarzysze osłaniają sobie plecy.
+
+2. Bohater stracił swoją gildię. Zamek daje mu krótkie schronienie; zapewnij mu gildię jego klasy z wolnym miejscem, inaczej odejdzie. Sprawdź Rejestry (L), aby zobaczyć bezdomnych bohaterów.
+
+3. Bohater rozważa odejście. Jego panel pokazuje dlaczego i jak długo będzie czekał; sprawdź Rejestry (L), aby zobaczyć wszystkich na wypowiedzeniu.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Wyposażenie i sklepy](equipment.md)  ·  [System walki](../systems/combat.md)  ·  [Badania i umiejętności](../systems/research.md)
+
+</nav>
 
 ## Przegląd klas
-
-| Klasa | Główna statystyka | Atak skaluje się z | Zasięg ataku | Budynek rekrutacyjny | Cechy |
-|-------|------------------|-------------------|--------------|---------------------|-------|
-| **Wojownik** | STR | Siła | 3 | Koszary | Wysokie HP, wysoki atak, walczy z bliska |
-| **Mag** | INT | Inteligencja | 12 | Wieża maga | Magiczne ataki dystansowe, niskie HP |
-| **Łowca** | AGI | Zwinność | 11 | Chata łowcy | Ataki łukiem na dystans, wysoka ciekawość |
-| **Strażnik** | STR | Siła | 3 | Posterunek strażnika | Patroluje budynki miasta, nigdy nie opuszcza miasta |
-| **Budowniczy** | AGI | — | 3 | Gildia budowniczych | Naprawia budynki; walczy tylko z potworem, który go zaatakuje |
-| **Złodziej** | AGI | Zwinność | 3 | Gildia złodziei | Chciwy i unikający ciosów, niskie HP |
-
-:::note[Zasięg ataku]
-Łowca (strzały), Mag (kule ognia), Tropiciel (oszczepy), Strażnik Traktów (bełty kuszy) i Adept (odłamki światła) atakują pociskami, każdy własnym rodzajem. Pozostałe walczące klasy walczą wręcz: uderzają z odległości do 3 pól i zadają podwójne obrażenia.
-:::
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
 Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje każde królestwo, oraz klasy werbowane przez własne budynki drogi zamku.
 
 | Klasa | Droga zamku | Werbowana w | Zdrowie | Atak | Zasięg ataku | Umiejętności |
 |---|---|---|---|---|---|---|
-| **Wojownik** | — | Koszary | 70–150 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Okrzyk bojowy |
-| **Mag** | — | Wieża maga | 25–65 | INT | 12 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Ognisty tornado |
-| **Łowca** | — | Chata łowcy | 45–100 | ZRC | 11 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Przełamanie wiatru |
-| **Strażnik** | — | Posterunek strażnika | 50–120 | SIŁ | 3 | Czujność, Fortyfikacja, Prowokacja, Bastion, Straż przyboczna |
-| **Budowniczy** | — | Gildia budowniczych | 30–70 | — | 3 | Szybka naprawa, Wzmocnienie, Mistrzowskie rzemiosło, Architekt, Naprawa awaryjna |
-| **Złodziej** | — | Gildia złodziei | 35–80 | ZRC | 3 | Cios w plecy, Uniki, Kieszonkowiec, Taniec cieni, Wymknięcie |
-| **Rycerz Tarczy** | Strażnik | Bastion | 90–170 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Bastion, Tarcza Przysięgi, Przysięga Zastępcy, Na Ratunek |
-| **Szpitalnik** | Strażnik | Sanktuarium | 50–100 | INT | 3 | Czujność, Tarcza many, Fortyfikacja, Bastion, Modlitwa Uzdrowienia |
-| **Tropiciel** | Dzicz | Dziki obóz | 50–105 | ZRC | 11 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Znak Łowcy |
-| **Opiekun Bestii** | Dzicz | Leśna Zagroda | 65–135 | SIŁ | 3 | Potężne uderzenie, Uniki, Berserker, Orle oko, Atak Jastrzębia, Tropienie, Zwierzęcy Towarzysz, Osłona Towarzysza, Ziołowa Pomoc |
-| **Rycerz Grobów** | Nieumarli | Ossuarium | 95–175 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Kościany Pancerz |
-| **Nekromanta** | Nieumarli | Krypta | 40–90 | INT | 3 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Pieczęć Więdnięcia, Kościana Straż, Dług Duszy |
-| **Marszałek** | Ład | Posterunek Straży | 80–155 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Wódz wojenny, Blokada, Rozkaz Zbiórki, Obchód Alarmowy |
-| **Strażnik Traktów** | Ład | Rogatka | 55–115 | ZRC | 10 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Straż Konwoju |
-| **Zaprzysiężony** | Męstwo | Hala Wojenna | 85–165 | SIŁ | 3 | Potężne uderzenie, Uniki, Berserker, Wódz wojenny, Rozłupujący Cios, Szturm na Mury, Krwawy Szał |
-| **Chorąży** | Męstwo | Kwatermistrzostwo | 70–140 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Prowokacja, Wódz wojenny, Nieugięty Ryk |
-| **Ostrze Zaklęć** | Tajemne | Akademia | 60–125 | INT | 3 | Ognisty pocisk, Uniki, Łańcuch błyskawic, Arcymag, Rozdzierające Światło, Krok Fazowy, Runiczna Riposta |
-| **Adept** | Tajemne | Iglica | 40–88 | INT | 11 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Runiczna Osłona |
-| **Eskortant** | Handel | Gildia Kupiecka | 80–150 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Bastion, Straż Towaru, Forsowny Marsz, Służba Konwojowa |
-| **Karawaniarz** | Handel | Skład | 55–115 | ZRC | 3 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Znak Szlaku |
-| **Inkwizytor** | Tyrania | Trybunał | 65–130 | INT | 3 | Ognisty pocisk, Tarcza many, Prowokacja, Arcymag, Piętno Grozy, Żelazna Przysięga |
-| **Egzekutor** | Tyrania | Urząd Poboru | 90–170 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Wyrok Łańcuchów |
-| **Alchemik** | — | Gildia alchemików | 45–85 | INT | 8 | Odmierzone strzałki, Fartuch polowy, Precyzyjne mieszanie, Mistrz destylacji, Alchemia polowa |
-| **Krasnolud** | — | Sala krasnoludów | 90–150 | SIŁ | 3 | Zrodzony z kamienia, Żelazna broda, Rytm młota, Serce góry, Kruszenie ziemi, Kamienna skóra |
-| **Druid** | — | Gaj druidów | 55–95 | INT | 8 | Skóra z kory, Dzika żywotność, Burza liści, Serce puszczy, Oplatające korzenie, Odnowa, Wybuch cierni |
+| **Wojownik** | — | Koszary | 56–120 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Okrzyk bojowy |
+| **Mag** | — | Wieża maga | 20–52 | INT | 12 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Ognisty tornado |
+| **Łowca** | — | Chata łowcy | 36–80 | ZRC | 11 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Przełamanie wiatru |
+| **Strażnik** | — | Posterunek strażnika | 40–96 | SIŁ | 3 | Czujność, Fortyfikacja, Prowokacja, Bastion, Straż przyboczna |
+| **Budowniczy** | — | Gildia budowniczych | 24–56 | — | 3 | Szybka naprawa, Wzmocnienie, Mistrzowskie rzemiosło, Architekt, Naprawa awaryjna |
+| **Złodziej** | — | Gildia złodziei | 28–64 | ZRC | 3 | Cios w plecy, Uniki, Kieszonkowiec, Taniec cieni, Wymknięcie |
+| **Rycerz Tarczy** | Strażnik | Bastion | 72–136 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Bastion, Tarcza Przysięgi, Przysięga Zastępcy, Na Ratunek |
+| **Szpitalnik** | Strażnik | Sanktuarium | 40–80 | INT | 3 | Czujność, Tarcza many, Fortyfikacja, Bastion, Modlitwa Uzdrowienia |
+| **Tropiciel** | Dzicz | Dziki obóz | 40–84 | ZRC | 11 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Znak Łowcy |
+| **Opiekun Bestii** | Dzicz | Leśna Zagroda | 52–108 | SIŁ | 3 | Potężne uderzenie, Uniki, Berserker, Orle oko, Atak Jastrzębia, Tropienie, Zwierzęcy Towarzysz, Osłona Towarzysza, Ziołowa Pomoc |
+| **Rycerz Grobów** | Nieumarli | Ossuarium | 76–140 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Kościany Pancerz |
+| **Nekromanta** | Nieumarli | Krypta | 32–72 | INT | 3 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Pieczęć Więdnięcia, Kościana Straż, Dług Duszy |
+| **Marszałek** | Ład | Posterunek Straży | 64–124 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Wódz wojenny, Blokada, Rozkaz Zbiórki, Obchód Alarmowy |
+| **Strażnik Traktów** | Ład | Rogatka | 44–92 | ZRC | 10 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Straż Konwoju |
+| **Zaprzysiężony** | Męstwo | Hala Wojenna | 68–132 | SIŁ | 3 | Potężne uderzenie, Uniki, Berserker, Wódz wojenny, Rozłupujący Cios, Szturm na Mury, Krwawy Szał |
+| **Chorąży** | Męstwo | Kwatermistrzostwo | 56–112 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Prowokacja, Wódz wojenny, Nieugięty Ryk |
+| **Ostrze Zaklęć** | Tajemne | Akademia | 48–100 | INT | 3 | Ognisty pocisk, Uniki, Łańcuch błyskawic, Arcymag, Rozdzierające Światło, Krok Fazowy, Runiczna Riposta |
+| **Adept** | Tajemne | Iglica | 32–70 | INT | 11 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Runiczna Osłona |
+| **Eskortant** | Handel | Gildia Kupiecka | 64–120 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Bastion, Straż Towaru, Forsowny Marsz, Służba Konwojowa |
+| **Karawaniarz** | Handel | Skład | 44–92 | ZRC | 3 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Znak Szlaku |
+| **Inkwizytor** | Tyrania | Trybunał | 52–104 | INT | 3 | Ognisty pocisk, Tarcza many, Prowokacja, Arcymag, Piętno Grozy, Żelazna Przysięga |
+| **Egzekutor** | Tyrania | Urząd Poboru | 72–136 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Wyrok Łańcuchów |
+| **Alchemik** | — | Gildia alchemików | 36–68 | INT | 8 | Odmierzone strzałki, Fartuch polowy, Precyzyjne mieszanie, Mistrz destylacji, Alchemia polowa |
+| **Krasnolud** | — | Sala krasnoludów | 72–120 | SIŁ | 3 | Zrodzony z kamienia, Żelazna broda, Rytm młota, Serce góry, Kruszenie ziemi, Kamienna skóra |
+| **Druid** | — | Gaj druidów | 44–76 | INT | 8 | Skóra z kory, Dzika żywotność, Burza liści, Serce puszczy, Oplatające korzenie, Odnowa, Wybuch cierni |
 <!-- hero-classes:end -->
-
----
 
 ## Szczegółowe statystyki
 
-### Wojownik
-
-| Stat | Zakres |
-|------|--------|
-| HP | 70 – 150 |
-| STR | 8 – 22 |
-| AGI | 3 – 12 |
-| INT | 1 – 8 |
-| LCK | 1 – 10 |
-
-**Tendencje osobowości**: Wysoka Chwała (0,5–1,0), umiarkowana Chciwość (0,2–0,8), niska Ciekawość (0,0–0,2)
-
-**Drzewo umiejętności**:
-
-| Poziom | Umiejętność | Efekt |
-|--------|------------|-------|
-| 3 | Potężne uderzenie | Atak ×1,15 |
-| 6 | Ściana tarcz | Obrona +5 |
-| 10 | Berserker | Atak ×1,3, HP ×0,9 |
-| 15 | Wódz wojenny | Atak ×1,5, Obrona +8 |
-
-### Mag
-
-| Stat | Zakres |
-|------|--------|
-| HP | 25 – 65 |
-| STR | 1 – 3 |
-| AGI | 1 – 8 |
-| INT | 12 – 28 |
-| LCK | 3 – 14 |
-
-**Tendencje osobowości**: Wysokie Bezpieczeństwo (0,3–0,9), umiarkowana Ciekawość (0,1–0,3)
-
-**Drzewo umiejętności**:
-
-| Poziom | Umiejętność | Efekt |
-|--------|------------|-------|
-| 3 | Ognisty pocisk | Atak +5 |
-| 6 | Tarcza many | Obrona +4 |
-| 10 | Łańcuch błyskawic | Atak ×1,4 |
-| 15 | Arcymag | Atak ×1,6, Atak +8 |
-
-### Łowca
-
-| Stat | Zakres |
-|------|--------|
-| HP | 45 – 100 |
-| STR | 4 – 14 |
-| AGI | 8 – 20 |
-| INT | 3 – 12 |
-| LCK | 3 – 14 |
-
-**Tendencje osobowości**: Bardzo wysoka Ciekawość (0,7–1,0), niskie Bezpieczeństwo (0,0–0,4)
-
-**Drzewo umiejętności**:
-
-| Poziom | Umiejętność | Efekt |
-|--------|------------|-------|
-| 3 | Precyzyjny strzał | Atak +4 |
-| 6 | Uniki | Szansa na unik +15% |
-| 10 | Wielostrzał | Atak ×1,35 |
-| 15 | Orle oko | Atak ×1,5, Szansa na krytyk +20% |
-
-### Strażnik
-
-| Stat | Zakres |
-|------|--------|
-| HP | 50 – 120 |
-| STR | 3 – 10 |
-| AGI | 2 – 8 |
-| INT | 1 – 5 |
-| LCK | 1 – 6 |
-
-**Tendencje osobowości**: Bardzo wysokie Bezpieczeństwo (0,5–1,0), brak Ciekawości
-
-**Zachowanie specjalne**: Automatycznie przypisany do patrolowania budynków; nie opuści swojego posterunku, aby gonić odległych wrogów.
-
-**Drzewo umiejętności**:
-
-| Poziom | Umiejętność | Efekt |
-|--------|------------|-------|
-| 3 | Czujność | Obrona +3 |
-| 6 | Fortyfikacja | HP ×1,2 |
-| 10 | Prowokacja | Obrona +6, Atak +3 |
-| 15 | Bastion | HP ×1,4, Obrona +10 |
-
-### Budowniczy
-
-| Stat | Zakres |
-|------|--------|
-| HP | 30 – 70 |
-| STR | 1 – 6 |
-| AGI | 4 – 14 |
-| INT | 2 – 8 |
-| LCK | 2 – 10 |
-
-**Tendencje osobowości**: Bardzo wysokie Bezpieczeństwo (0,8–1,0), brak Ciekawości, brak Chwały
-
-**Zachowanie specjalne**: Sam nigdy nie walczy, tylko z potworem, który go zaatakuje. Automatycznie udaje się do uszkodzonych budynków, aby je naprawić.
-
-**Drzewo umiejętności**:
-
-| Poziom | Umiejętność | Efekt |
-|--------|------------|-------|
-| 3 | Szybka naprawa | Szybkość naprawy ×1,3 |
-| 6 | Wzmocnienie | Szybkość naprawy ×1,5 |
-| 10 | Mistrzowskie rzemiosło | Szybkość naprawy ×2,0 |
-| 15 | Architekt | Szybkość naprawy ×2,5, HP ×1,3 |
-
-### Złodziej
-
-| Stat | Zakres |
-|------|--------|
-| HP | 35 – 80 |
-| STR | 4 – 12 |
-| AGI | 12 – 30 |
-| INT | 3 – 12 |
-| LCK | 6 – 18 |
-
-**Tendencje osobowości**: Bardzo wysoka Chciwość (0,75–1,0), wysokie Bezpieczeństwo (0,5–1,0), umiarkowana Ciekawość (0,3–0,7), niska Chwała (0,0–0,3)
-
-**Zachowanie specjalne**: Jego obroną jest unik (10% + 1% za każdy punkt AGI), a nie HP, a chciwość ciągnie go do najlepiej płatnych zleceń.
-
-**Drzewo umiejętności**:
-
-| Poziom | Umiejętność | Efekt |
-|--------|------------|-------|
-| 3 | Cios w plecy | Szansa na krytyk +12% |
-| 6 | Uniki | Szansa na unik +10% |
-| 10 | Kieszonkowiec | Szansa na krytyk +20%, Atak ×1,15 |
-| 15 | Taniec cieni | Szansa na unik +18%, Atak ×1,35 |
-
----
-
-## System stanów
-
-Szczegóły bohatera mówią, co właśnie robi. Ze stanu **Bezczynny** wyrusza: **W drodze do zlecenia**, **Eksploracja**, **Patroluje** albo **Naprawia** (tylko budowniczy), albo zaczyna walkę (**W walce**); po walce wraca do domu (**Powrót**), potem **Odpoczywa**, a następnie znów jest **Bezczynny**.
-
----
-
-## System kwater
-
-- Przy niskim zdrowiu poszukiwacze przygód odpoczywają i leczą się w najbliższym miejscu z wolnym łóżkiem: we własnej gildii (tej, która ich zwerbowała, albo tej, do której się przenieśli), w gospodzie lub w dzikim obozie. Zamek przyjmuje tylko bohatera bez gildii; ten, czyja gildia jest pełna, czeka tam na łóżko. Spośród miejsc niemal równie bliskich najpierw jest własna gildia (liczy się jako 8 pól bliżej); uciekający, by ratować życie, bierze najbliższe
-- Poszukiwacze przygód w kwaterach wchodzą w stan **Odpoczywa**: znikają z mapy i stają się nietykalni
-- Każdy budynek może pomieścić do **3** gości
-- Jeśli budynek zostanie zniszczony, wszyscy goście w środku są natychmiast uwalniani
-- Poszukiwacze przygód automatycznie opuszczają kwatery, gdy ich HP zostanie w pełni odzyskane
-
----
-
-## System poziomów
-
-| Pozycja | Opis |
-|---------|------|
-| Maksymalny poziom | 20 |
-| Bazowe XP | 40 XP (do osiągnięcia Lv. 2) |
-| XP do następnego poziomu | 40, mnożone przez 1,6 za każdy poziom powyżej pierwszego (40 na 1. poziomie, 64 na 2., około 102 na 3.) |
-| XP za zabójstwo | Zależy od typu wroga (10 – 160 XP) |
-| XP kroplowe | Każde trafienie daje 1/5 XP za zabójstwo |
-| Wspólne zabójstwo | Złoto i PD za zabójstwo są dzielone, bez żadnego dodatku: bohater, który zadał ostatni cios, zachowuje 60%, gdy inni mają udział, a reszta trafia w równych częściach do najwyżej 3 bohaterów walczących w promieniu 6 pól albo takich, którzy w promieniu 10 pól w ciągu ostatnich 30 sekund zadbali o innego bohatera |
-| XP ze zlecenia | Eksploracja 15 XP, Obrona 25 XP, Zabójstwo 30 XP |
-
-Przy awansie na wyższy poziom rosną statystyki główne i poboczne oraz HP.
-
-**Drzewko umiejętności**: umiejętności klasy tworzą drzewko, a nie stałą liczbę miejsc: każda umiejętność ma poziom, na którym się jej uczy, i może wymagać wcześniej innych, a drzewko jest tak duże, ile umiejętności ma jego klasa. Bohater uczy się każdej umiejętności, na którą pozwalają jego poziom i to, czego już się nauczył. Jego panel pokazuje drzewko: pogrubione to, co ma, szare to, co dopiero przyjdzie, z poziomem, na którym przyjdzie, każda pod umiejętnością, której wymaga. Umiejętności oznaczonej (aktywna) bohater używa sam; pozostałe zmieniają jego liczby na stałe. Bohater ścieżki zamku (szesnaście klas, które rekrutują budynki ścieżek) może rzucać swoją pierwszą umiejętność aktywną już od poziomu 1, ale słabszą: do poziomu 3 z połową siły, od poziomu 4 z trzema czwartymi, a od poziomu 7 z pełną siłą; jego panel pokazuje, jak silna jest teraz. Okrzyk bojowy i spowolnienie rosną w czasie trwania, każda inna umiejętność w działaniu.
-
----
+| Klasa | HP | STR | AGI | INT | LCK |
+| --- | --- | --- | --- | --- | --- |
+| Wojownik | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
+| Mag | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
+| Łowca | 36–80 | 1–4 | 2–5 | 1–3 | 1–4 |
+| Strażnik | 40–96 | 1–3 | 1–2 | 1–2 | 1–2 |
+| Budowniczy | 24–56 | 1–2 | 1–4 | 1–2 | 1–3 |
+| Złodziej | 28–64 | 1–3 | 2–6 | 1–3 | 2–5 |
+| Rycerz Tarczy | 72–136 | 2–5 | 1–2 | 1–2 | 1–2 |
+| Szpitalnik | 40–80 | 1–3 | 1–3 | 2–5 | 1–3 |
+| Tropiciel | 40–84 | 1–4 | 3–6 | 1–3 | 1–4 |
+| Opiekun Bestii | 52–108 | 2–5 | 2–4 | 1–2 | 1–3 |
+| Rycerz Grobów | 76–140 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Nekromanta | 32–72 | 1–2 | 1–3 | 3–6 | 1–3 |
+| Marszałek | 64–124 | 2–5 | 1–3 | 1–3 | 1–3 |
+| Strażnik Traktów | 44–92 | 2–4 | 2–5 | 1–3 | 1–3 |
+| Zaprzysiężony | 68–132 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Chorąży | 56–112 | 2–5 | 2–4 | 1–3 | 1–3 |
+| Ostrze Zaklęć | 48–100 | 2–4 | 2–4 | 2–5 | 1–3 |
+| Adept | 32–70 | 1–2 | 1–3 | 3–6 | 1–4 |
+| Eskortant | 64–120 | 2–5 | 1–3 | 1–2 | 1–3 |
+| Karawaniarz | 44–92 | 2–4 | 2–5 | 1–3 | 2–4 |
+| Inkwizytor | 52–104 | 2–4 | 1–3 | 2–5 | 1–3 |
+| Egzekutor | 72–136 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Alchemik | 36–68 | 1–2 | 2–4 | 3–5 | 1–3 |
+| Krasnolud | 72–120 | 2–4 | 1–2 | 1–2 | 1–3 |
+| Druid | 44–76 | 1–2 | 2–3 | 2–5 | 1–3 |
 
 ## System osobowości
 
@@ -251,7 +107,32 @@ Szczegóły bohatera podają każdą wartość słowem: **niska** poniżej 0,35,
 - Bohaterowie poniżej 8. poziomu odrzucają zlecenia w strefie ostrzeżenia
 - Poszukiwacz przygód podejmuje zlecenie z najwyższym wynikiem, jeśli przekracza on 0,1
 
----
+## System stanów
+
+Szczegóły bohatera mówią, co właśnie robi. Ze stanu **Bezczynny** wyrusza: **W drodze do zlecenia**, **Eksploracja**, **Patroluje** albo **Naprawia** (tylko budowniczy), albo zaczyna walkę (**W walce**); po walce wraca do domu (**Powrót**), potem **Odpoczywa**, a następnie znów jest **Bezczynny**.
+
+## System kwater
+
+- Przy niskim zdrowiu poszukiwacze przygód odpoczywają i leczą się w najbliższym miejscu z wolnym łóżkiem: we własnej gildii (tej, która ich zwerbowała, albo tej, do której się przenieśli), w gospodzie lub w dzikim obozie. Zamek przyjmuje tylko bohatera bez gildii; ten, czyja gildia jest pełna, czeka tam na łóżko. Spośród miejsc niemal równie bliskich najpierw jest własna gildia (liczy się jako 8 pól bliżej); uciekający, by ratować życie, bierze najbliższe
+- Poszukiwacze przygód w kwaterach wchodzą w stan **Odpoczywa**: znikają z mapy i stają się nietykalni
+- Każdy budynek może pomieścić do **3** gości
+- Jeśli budynek zostanie zniszczony, wszyscy goście w środku są natychmiast uwalniani
+- Poszukiwacze przygód automatycznie opuszczają kwatery, gdy ich HP zostanie w pełni odzyskane
+
+## System poziomów
+
+| Pozycja | Opis |
+|---------|------|
+| Maksymalny poziom | 20 |
+| Bazowe XP | 40 XP (do osiągnięcia Lv. 2) |
+| XP do następnego poziomu | 40, mnożone przez 1,6 za każdy poziom powyżej pierwszego (40 na 1. poziomie, 64 na 2., około 102 na 3.) |
+| XP kroplowe | Każde trafienie daje 1/5 XP za zabójstwo |
+| Wspólne zabójstwo | Złoto i PD za zabójstwo są dzielone, bez żadnego dodatku: bohater, który zadał ostatni cios, zachowuje 60%, gdy inni mają udział, a reszta trafia w równych częściach do najwyżej 3 bohaterów walczących w promieniu 6 pól albo takich, którzy w promieniu 10 pól w ciągu ostatnich 30 sekund zadbali o innego bohatera |
+| XP ze zlecenia | Eksploracja 15 XP, Obrona 25 XP, Zabójstwo 30 XP |
+
+Przy awansie na wyższy poziom rosną statystyki główne i poboczne oraz HP.
+
+**Drzewko umiejętności**: umiejętności klasy tworzą drzewko, a nie stałą liczbę miejsc: każda umiejętność ma poziom, na którym się jej uczy, i może wymagać wcześniej innych, a drzewko jest tak duże, ile umiejętności ma jego klasa. Bohater uczy się każdej umiejętności, na którą pozwalają jego poziom i to, czego już się nauczył. Jego panel pokazuje drzewko: pogrubione to, co ma, szare to, co dopiero przyjdzie, z poziomem, na którym przyjdzie, każda pod umiejętnością, której wymaga. Umiejętności oznaczonej (aktywna) bohater używa sam; pozostałe zmieniają jego liczby na stałe. Wszystkie umiejętności aktywne każdej klasy są dostępne od poziomu 1. Ich skuteczność rośnie z 50% do 75% na poziomie 4 i do 100% na poziomie 7. Czas odnowienia się nie zmienia.
 
 ## Własne życie bohaterów
 
@@ -266,7 +147,7 @@ Bohater, który nie ma nic do roboty, porównuje wszystko, co może zrobić, i w
 - **Co pokazuje bohater**: bohater wzdryga się po trafieniu, unosi rękę, gdy zadziała jego umiejętność, wiwatuje po zdobyciu poziomu i osuwa się tam, gdzie pada, zanim zabierze go pył. Przy opcji „Ogranicz ruch” (Ustawienia) nie robi żadnej z tych rzeczy.
 - **Skłonności klas**: każda klasa ma swoje zwyczaje. Wojownicy walczą, aż zostaną ciężko ranni, i lubią szturmować twierdze; magowie trzymają się blisko miasta, wcześnie się wycofują i lubią się uczyć; łowcy podróżują daleko i wolą zlecenia eksploracji; złodzieje wybierają najlepiej płatne zlecenie i okradają twierdze; strażnicy i budowniczowie zostają w mieście. Własna ostrożność i ciekawość bohatera nieco to zmieniają, a jego panel pokazuje skłonności. Zasięg wypraw również jest u każdego bohatera inny: im śmielszy i ciekawszy, tym dalej oddala się od zamku, więc dwóch bohaterów tej samej klasy nie trzyma się tych samych okolic. Bohater najpierw idzie na nieznane ziemie w swoim zasięgu; gdy ich zabraknie, wypuszcza się nieco dalej i przechodzi na drugą stronę swojego zasięgu, zamiast krążyć wokół miasta.
 - **Oddawanie ciosów**: gdy potwór zaatakował bohatera w ciągu mniej więcej ostatnich dwóch sekund (ugryzieniem, ciosem, strzałą albo umiejętnością; liczy się też cios, którego bohater uniknął), bohater oddaje: najpierw rusza właśnie na tego potwora, przed wszystkim innym (swoją wyprawą, kradzieżą, sprawą do załatwienia), gdziekolwiek ten stoi; jeśli strzela spoza zasięgu wzroku bohatera, bohater do niego podchodzi, a gdy ma go w zasięgu, walczy. Robi tak każda klasa, także Budowniczy, który poza tym nigdy nie walczy i bije się tylko z potworem, który go zaatakował. Odpowiedź trwa, dopóki ten potwór żyje i da się go znaleźć: jest w zasięgu wzroku bohatera albo wciąż widać go na mapie, bo zaatakował bohatera. Kończy się, gdy potwór padnie albo zniknie z oczu, albo gdy bohaterowi puszczą nerwy i postanowi uciekać; wtedy bohater porzuca pościg i decyduje od nowa. Bohater wracający do domu albo idący odpocząć nie oddaje. Potwór, który zaatakował bohatera, przez 10 sekund jest widoczny na mapie, gdziekolwiek jest, żeby od razu było widać napastnika.
-- **Ucieczka z walki**: poniżej połowy HP walczący bohater rozważa ucieczkę przy 50%, 40%, 30%, 20% i 10% HP, raz na każdym progu, a im niżej spadł, tym chętniej ucieka. Za każdym razem zestawia swój strach ze swoją odwagą. Na jego strach składają się strach najgroźniejszego potwora w pobliżu (każdy rodzaj potwora ma własny: olbrzymi szczur 1, goblin 3, szkielet 6, troll 14, smok 18, a elitarny potwór więcej), głębokość jego rany i to, jak chętnie ucieka jego klasa (jej próg odwrotu, od 15% do 50% HP, który własna potrzeba bezpieczeństwa bohatera nieco przesuwa; klasy walczące do śmierci, Rycerz Grobów, Zaprzysiężony, Egzekutor i Rycerz Tarczy, nic nie dodają). Na jego odwagę składają się jego poziom, to, co dodaje śmiała cecha (Odważny i Fanatyk 4, Stoicki i Wybraniec 3, Wytrzymały 2), oraz hart ducha, jaki daje mu to, co nosi. Im bardziej jego strach przewyższa odwagę, tym chętniej ucieka. Bohater 1. poziomu walczący z potworem o strachu 5 ucieka, zanim walka zbije go do 10% HP, w około 83% przypadków jako Mag, w 64% jako Łowca, w 55% jako Wojownik i w 32% jako Zaprzysiężony; na 20. poziomie to 62%, 27%, 12% i prawie nigdy, a przeciw trollowi na 1. poziomie 89%, 76%, 69% i 51%. Bohater, któremu oddaje potwór, którego sam zaatakował, decyduje tak samo. Gdy w pobliżu nie ma już żadnego potwora, bohater poniżej progu odwrotu swojej klasy idzie się leczyć.
+- Charakter, szybkość i droga ucieczki wpływają na szał. Rozwścieczony bohater nie ucieka. Chroń nowicjuszy dekretem.
 - **Czytanie bohatera**: panel bohatera mówi, co robi i dlaczego, dokąd idzie, czego potrzebuje i jak odnosi się do każdego otwartego zlecenia: w drodze, zajęty albo powód odmowy wraz z nagrodą, która zmieniłaby jego zdanie. Panel zlecenia grupuje bohaterów według tych powodów, najłatwiejszych do przekonania na początku. Panel kończą dzieje bohatera, osiem ostatnich czynów z czasem gry każdego: kupiony ekwipunek i nauka, przyjęte zlecenia i to, co przeważyło (zapłata, inni, którzy już się go podjęli, albo to, co pamięta), ile dostał i u czyjego boku, kto przyszedł mu z pomocą, gdy był ciężko ranny, i kiedy zawrócił do domu.
 
 ## Poszukiwacze przygód i frakcje
@@ -302,8 +183,8 @@ Tarcze i leczenie wciąż potrzebują zadających obrażenia, by przełamać ci�
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Rycerz Tarczy ×2, Szpitalnik ×2, Łowca ×2, Mag ×2 | Bastion, Sanktuarium, Wieża maga | Splot osłony, Dyscyplina leczenia | 7000 | 143.6–319 | 8 | 12.9–26.28 | 0 / 3, 222 / 140 |
-| 2 | Wojownik ×2, Mag ×2, Łowca ×4 | Koszary, Wieża maga, Chata łowcy | Taktyka bitewna, Arkaniczna więź | 7000 | 124.6–198.6 | 8 | 19.5–28.37 | 0 / 0, 0 / 0 |
+| 1 | Rycerz Tarczy ×2, Szpitalnik ×2, Łowca ×2, Mag ×2 | Bastion, Sanktuarium, Wieża maga | Splot osłony, Dyscyplina leczenia | 7000 | 80.6–122 | 8 | 33.42–46.49 | 77 / 66, 0 / 90 |
+| 2 | Wojownik ×2, Mag ×2, Łowca ×4 | Koszary, Wieża maga, Chata łowcy | Taktyka bitewna, Arkaniczna więź | 7000 | 80–174.6 | 8 | 26.49–49.59 | 0 / 0, 0 / 0 |
 
 #### Kontrola trucizną
 
@@ -311,8 +192,8 @@ Trucizna zużywa płatne fiolki i słabnie wobec oczyszczania lub rozproszonych 
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Alchemik ×2, Rycerz Tarczy ×2, Szpitalnik ×2, Łowca ×2 | Gildia alchemików, Bastion, Sanktuarium, Ołtarz oczyszczenia | Żrące odczynniki, Splot osłony, Zasięg oczyszczenia | 7000 | 118.6–140.6 | 8 | 19.76–21.5 | 201 / 0, 30 / 0 |
-| 2 | Mag ×3, Łowca ×3, Wojownik ×2 | Wieża maga, Chata łowcy, Ołtarz oczyszczenia | Arkaniczna więź, Sokole oko, Zasięg oczyszczenia | 7000 | 91.6–106.6 | 8 | 25.98–27.67 | 0 / 0, 0 / 0 |
+| 1 | Alchemik ×2, Rycerz Tarczy ×2, Szpitalnik ×2, Łowca ×2 | Gildia alchemików, Bastion, Sanktuarium, Ołtarz oczyszczenia | Żrące odczynniki, Splot osłony, Zasięg oczyszczenia | 7000 | 84–134 | 8 | 25.01–35.1 | 0 / 67, 62 / 49 |
+| 2 | Mag ×3, Łowca ×3, Wojownik ×2 | Wieża maga, Chata łowcy, Ołtarz oczyszczenia | Arkaniczna więź, Sokole oko, Zasięg oczyszczenia | 7000 | 92.6–104.6 | 8 | 29.16–31.97 | 0 / 0, 0 / 0 |
 
 #### Wieże dystansowe
 
@@ -320,8 +201,8 @@ Wieże bronią stałego terenu; łowcy i saperzy karzą odsłonięte tyły.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Strażnik ×2, Łowca ×4, Strażnik Traktów ×2 | Posterunek strażnika, Chata łowcy, Rogatka, Wieża strzelnicza, Wieża strzelnicza, Wieża mrozu, Stos sygnałowy | Siatka mrozu, Soczewki sygnałowe, Sokole oko | 7000 | 35.6–104.6 | 8 | 12.88–35.51 | 0 / 0, 0 / 0 |
-| 2 | Wojownik ×3, Mag ×2, Łowca ×3 | Koszary, Wieża maga, Wieża strzelnicza, Wieża mrozu | Taktyka bitewna, Siatka mrozu | 7000 | 57.6–83.6 | 7 | 14.63–22.29 | 0 / 0, 0 / 0 |
+| 1 | Strażnik ×2, Łowca ×4, Strażnik Traktów ×2 | Posterunek strażnika, Chata łowcy, Rogatka, Wieża strzelnicza, Wieża strzelnicza, Wieża mrozu, Stos sygnałowy | Siatka mrozu, Soczewki sygnałowe, Sokole oko | 7000 | 60.6–74 | 8 | 18.57–22.28 | 0 / 19, 0 / 0 |
+| 2 | Wojownik ×3, Mag ×2, Łowca ×3 | Koszary, Wieża maga, Wieża strzelnicza, Wieża mrozu | Taktyka bitewna, Siatka mrozu | 7000 | 72.6–86 | 8 | 17.79–23.28 | 0 / 0, 0 / 0 |
 
 #### Wyprawa ze zwierzętami
 
@@ -329,8 +210,8 @@ Towarzysze zależą od żywych opiekunów; mocna pierwsza linia tępi ich natarc
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Opiekun Bestii ×3, Tropiciel ×3, Łowca ×2 | Leśna Zagroda, Dziki obóz, Chata łowcy | Szkolenie stada, Straż bestii, Celny lot | 7000 | 33.4–226.6 | 8 | 15.63–51.77 | 0 / 0, 0 / 0 |
-| 2 | Wojownik ×2, Łowca ×3, Mag ×3 | Koszary, Chata łowcy, Wieża maga | Sokole oko, Taktyka bitewna | 7000 | 74.6–142.6 | 8 | 18.79–24.92 | 0 / 0, 0 / 0 |
+| 1 | Opiekun Bestii ×3, Tropiciel ×3, Łowca ×2 | Leśna Zagroda, Dziki obóz, Chata łowcy | Szkolenie stada, Straż bestii, Celny lot | 7000 | 64–74 | 8 | 34.32–35.44 | 0 / 0, 0 / 0 |
+| 2 | Wojownik ×2, Łowca ×3, Mag ×3 | Koszary, Chata łowcy, Wieża maga | Sokole oko, Taktyka bitewna | 7000 | 64–72.6 | 8 | 30.34–32.45 | 0 / 0, 0 / 0 |
 
 #### Szturm wręcz
 
@@ -338,8 +219,8 @@ Szybkie natarcie w zwarciu jest podatne na chmury trucizny i ogień krzyżowy.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Zaprzysiężony ×4, Chorąży ×2, Łowca ×2 | Hala Wojenna, Kwatermistrzostwo, Chata łowcy | Przysięga krwi, Straż chorągwi | 7000 | 60.6–63.6 | 7 | 20.28–25.3 | 0 / 0, 0 / 0 |
-| 2 | Wojownik ×4, Mag ×2, Łowca ×2 | Koszary, Wieża maga, Chata łowcy | Taktyka bitewna, Żelazna skóra | 7000 | 43.6–108.6 | 8 | 18.49–24.38 | 0 / 0, 0 / 0 |
+| 1 | Zaprzysiężony ×4, Chorąży ×2, Łowca ×2 | Hala Wojenna, Kwatermistrzostwo, Chata łowcy | Przysięga krwi, Straż chorągwi | 7000 | 58–66 | 8 | 18.27–22.66 | 0 / 0, 0 / 0 |
+| 2 | Wojownik ×4, Mag ×2, Łowca ×2 | Koszary, Wieża maga, Chata łowcy | Taktyka bitewna, Żelazna skóra | 7000 | 58.6–62 | 8 | 19.45–21.06 | 0 / 0, 0 / 0 |
 
 #### Przełamanie oblężenia
 
@@ -347,7 +228,14 @@ Zapasy oblężnicze są skończone; chroń linię zaopatrzenia i zrównaj legowi
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Chorąży ×2, Zaprzysiężony ×2, Łowca ×4 | Kwatermistrzostwo, Hala Wojenna, Chata łowcy | Zaopatrzenie oblężnicze, Przysięga krwi | 7000 | 51.6–102 | 8 | 42.12–81.96 | 0 / 0, 0 / 0 |
-| 2 | Łowca ×4, Wojownik ×2, Mag ×2 | Chata łowcy, Koszary, Wieża maga | Sokole oko, Taktyka bitewna | 7000 | 58.6–171 | 8 | 27.89–71.19 | 0 / 0, 0 / 0 |
+| 1 | Chorąży ×2, Zaprzysiężony ×2, Łowca ×4 | Kwatermistrzostwo, Hala Wojenna, Chata łowcy | Zaopatrzenie oblężnicze, Przysięga krwi | 7000 | 98–102 | 8 | 46.89–46.99 | 0 / 0, 0 / 0 |
+| 2 | Łowca ×4, Wojownik ×2, Mag ×2 | Chata łowcy, Koszary, Wieża maga | Sokole oko, Taktyka bitewna | 7000 | 94–96.6 | 8 | 46.39–48.23 | 0 / 0, 0 / 0 |
 
 <!-- END COMBAT PAIRINGS -->
+
+## Czytaj dalej
+
+- [Kiedy dochód trafi do skarbca?](equipment.md)
+- [Czy jest droga odwrotu?](../systems/combat.md)
+- [Gdzie kupić badania?](../systems/research.md)
+- [Wayward Crown](../index.md)

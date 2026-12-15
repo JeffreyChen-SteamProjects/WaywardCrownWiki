@@ -1,50 +1,27 @@
 ---
 title: "System walki"
+description: "Czy jest droga odwrotu?"
 ---
 
-Walka jest w pełni automatyczna. Poszukiwacze przygód i wrogowie wchodzą w starcie, gdy znajdują się w zasięgu ataku siebie nawzajem.
+## Czy jest droga odwrotu?
 
----
+1. Charakter, szybkość i droga ucieczki wpływają na szał. Rozwścieczony bohater nie ucieka. Chroń nowicjuszy dekretem.
 
-## Przebieg walki
+2. Bohaterowie walczący ramię w ramię pamiętają o sobie. Zajrzyj do panelu bohatera, by zobaczyć jego towarzyszy i ich stan; towarzysze osłaniają sobie plecy.
 
-1. **Wykrycie** — Poszukiwacz przygód dostrzega wroga w swoim polu widzenia (rozgląda się kilka razy na sekundę)
-2. **Zbliżanie** — Jeśli wróg jest widoczny, ale poza zasięgiem ataku, poszukiwacz przygód go ściga
-3. **Atak** — Gdy znajdą się w zasięgu ataku, obie strony zaczynają walczyć
-4. **Rozstrzygnięcie** — Ciosy padają raz na sekundę
+3. Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie.
 
----
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Poszukiwacze przygód](../gameplay/adventurers.md)  ·  [Wrogowie](../gameplay/enemies.md)  ·  [System zleceń](../gameplay/bounties.md)
+
+</nav>
 
 ## Obliczanie obrażeń
-
-### Poszukiwacz przygód atakujący wroga
-
-| Typ | Obrażenia |
-|-----|-----------------|
-| Walka wręcz | Dwukrotność ataku (ATK × 2) |
-| Dystansowy | Atak (ATK), niesiony przez pocisk |
-
-### Wróg atakujący poszukiwacza przygód
-
-Obrażenia = (ATK wroga + losowo od 0 do 2) × 2
 
 ### Obrona
 
 Otrzymane obrażenia = obrażenia minus DEF celu, ale zawsze co najmniej 1
-
-### Unik
-
-| Źródło | Szansa na unik |
-|--------|---------------|
-| Bazowy unik poszukiwaczy | 10% + 1% × AGI (≤ 70%) |
-| Bazowy unik wroga | 5% |
-| Łowca: Uniki | +15% |
-| Złodziej: Uniki | +10% |
-| Złodziej: Taniec cieni | +18% |
-| Łowca: Przełamanie wiatru | +25% |
-| Uciekający poszukiwacz przygód | co najmniej 60% (własny wskaźnik, jeśli wyższy) |
-
----
 
 ## System pocisków
 
@@ -63,8 +40,6 @@ Każda jednostka walcząca na dystans wystrzeliwuje własny pocisk, więc strza�
 
 Pociski lecą w kierunku celu po wystrzeleniu i zadają obrażenia przy trafieniu. Każdy jest rysowany zgodnie z kierunkiem lotu: ten, który leci w górę mapy, widać od tyłu, a ten, który leci w poprzek, z boku.
 
----
-
 ## Wieża strzelnicza
 
 Wieża strzelnicza to zautomatyzowany budynek obronny:
@@ -76,8 +51,6 @@ Wieża strzelnicza to zautomatyzowany budynek obronny:
 | Skalowanie ulepszenia | Wzrasta z poziomem |
 
 Wieże strzelnicze automatycznie atakują najbliższego wroga w zasięgu.
-
----
 
 ## Nagrody doświadczenia
 
@@ -94,23 +67,7 @@ Wieże strzelnicze automatycznie atakują najbliższego wroga w zasięgu.
 Za każdym razem, gdy poszukiwacz przygód trafia wroga — czy to wręcz, czy pociskiem — otrzymuje 1/5 XP za zabójstwo tego wroga. Dzięki temu poszukiwacze przygód zdobywają doświadczenie nawet bez zadania ostatecznego ciosu.
 :::
 
----
-
 ## AI walki
-
-### Warunki ucieczki poszukiwacza przygód
-
-- Poniżej 30% zdrowia
-- Prawdopodobieństwo ucieczki zależy od cechy osobowości Bezpieczeństwo
-- Złodziej idący okraść twierdzę lub ją okradający porównuje każdego potwora w zasięgu wzroku (i tych wokół twierdzy) z własną siłą; gdy uzna, że nie wygra, porzuca złoto i ucieka
-- Bohater w trakcie walki nie próbuje kraść: dopóki walka trwa, nie zaczyna kradzieży i nie bierze złota. Rozpoczęta kradzież czeka, a po walce bohater na nowo ocenia, czy odważy się ją dokończyć
-
-### Użycie mikstur
-
-| Warunek | Zachowanie |
-|---------|-----------|
-| HP < 30% | Użyj mikstury pilnie |
-| HP < 50% | Użyj mikstury |
 
 ### Priorytet celów wroga
 
@@ -125,3 +82,10 @@ Trucizna zachowuje w zapisie pozostały czas, termin następnych obrażeń i prz
 Misje mogą mieć osiem kolejnych etapów z celami obowiązkowymi i dodatkowymi. Ukończone etapy i wyniki dodatkowe są zapisywane; porażka dodatkowego celu nie blokuje podstawowego zwycięstwa. Nazwani wrogowie i twierdze muszą rzeczywiście paść: usunięcie żywego celu nie wystarcza. Ochrona śledzi oryginalną sojuszniczą jednostkę lub budynek do końca misji, bez zamienników. Autorzy mogą używać sławy, skończonych fal i list celów; brakujące odwołania są odrzucane przed grą.
 
 **Alchemik · Gildia alchemików** — 230 Złoto, HP 750, Lv.2 → 320, Lv.3 → 480. Zasięg 8 pól. Najpierw usuwa tylko truciznę z sojuszników. Trucizna w promieniu 2 trafia do 8 wrogów przez 5s po 4 PŻ/s. Do 6 fiolek, każda za 30 złota na rynku lub w gildii. Trucizna na bossach ma limit; bez zapasu rzuca igłami.
+
+## Czytaj dalej
+
+- [Dlaczego bohater opuszcza grupę?](../gameplay/adventurers.md)
+- [Który wróg jest groźniejszy?](../gameplay/enemies.md)
+- [Dlaczego nikt nie przyjmuje zlecenia?](../gameplay/bounties.md)
+- [Wayward Crown](../index.md)

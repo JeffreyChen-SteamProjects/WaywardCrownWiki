@@ -1,55 +1,72 @@
 ---
 title: "Kẻ thù"
+description: "Kẻ địch nào nguy hiểm hơn?"
 ---
 
-Kẻ thù xuất hiện tự nhiên trong các vùng hoang dã trên bản đồ, đe dọa nhà phiêu lưu và lâu đài của bạn.
+## Kẻ địch nào nguy hiểm hơn?
 
----
+1. Vương quốc đã phát hiện một hang ổ. Bấm Lớp phủ (M) để bật tắt các lớp bản đồ: mối đe dọa đã biết, tiếp tế, vàng đang chuyển, công trình của đội thợ và tầm phép.
+
+2. Tính cách, tốc độ và đường lui ảnh hưởng đến cơn thịnh nộ. Anh hùng nổi giận sẽ không chạy. Hãy bảo vệ tân binh bằng sắc lệnh.
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Hệ thống chiến đấu](../systems/combat.md)  ·  [Căn cứ kẻ thù](../systems/enemy-buildings.md)  ·  [Chế độ chiến dịch](../systems/campaigns.md)
+
+</nav>
+
+## Thử thách trùm
+
+| № | Cấp độ | Lời khuyên |
+| --- | --- | --- |
+| 1 | **Chiến Trại Của Tù Trưởng Nanh Nghiến** | Hắn tung hộ vệ đi trước, vung đòn quét nặng có báo trước, và khi dưới một phần ba máu sẽ hô hào đợt tổng công liều mạng. Dọn mỏng hộ vệ bằng tháp canh, hoặc bẻ gãy cú lao của hắn trước hàng khiên. |
+| 2 | **Lòng Chảo Bọ Cạp Cồn Cát** | Lúc đầy máu, lớp vỏ của nó coi thường mọi đòn nhẹ. Dưới hai phần ba máu, nó rải độc lên cát và đào hầm trồi lên sát anh hùng (tối đa ba lần); dưới một phần ba sẽ lao húc sau cảnh báo. Giữ người chữa trị ở gần và tránh xa vũng độc. |
+| 3 | **Đỉnh Núi Bạo Chúa Tro Tàn** | Hơi thở của nó thiêu rụi mặt đất phía trước. Dưới hai phần ba máu, nó dựng tường lửa bịt lối và gọi hộ vệ từ ngôi đền giáo phái gần đó: san phẳng ngôi đền để cắt đứt viện binh. Dưới một phần ba, giáp của nó nứt vỡ. |
 
 ## Các loại kẻ thù
 
 | Kẻ thù | HP | ATK | DEF | Tốc độ | XP | Vàng | Tầm tấn công | Tầm nhìn | Địa hình sinh | Mức nguy hiểm | Nỗi sợ |
 |---------|-----|-----|-----|--------|-----|------|-------------|---------|--------------|--------------|------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Rừng | 1 | 2 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Núi | 2 | 3 |
-| **Bộ xương** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Núi | 3 | 6 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Rừng | 4 | 7 |
-| **Rồng** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Núi | 5 | 18 |
-| **Sói dữ** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Rừng | 2 | 5 |
-| **Orc lực lưỡng** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Núi | 4 | 9 |
-| **Cung thủ Goblin** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Núi | 3 | 4 |
-| **Oan hồn cát** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Sa mạc | 3 | 9 |
-| **Giáo đồ bóng tối** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Rừng | 3 | 8 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Núi | 5 | 14 |
-| **Nhện khổng lồ** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Rừng | 2 | 6 |
-| **Chuột khổng lồ** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Đồng cỏ | 1 | 1 |
-| **Thổ phỉ** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Đồng cỏ | 2 | 3 |
-| **Harpy** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Đồng cỏ | 3 | 6 |
-| **Lính giáo dài** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Núi | 3 | 5 |
-| **Lính khiên** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Núi | 4 | 5 |
-| **Lính phá hoại** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Rừng | 4 | 4 |
-| **Quái thú công thành** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Núi | 5 | 13 |
-| **Pháp sư goblin** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Rừng | 2 | 4 |
-| **Kẻ phá hoại cướp** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Rừng | 3 | 4 |
-| **Bọ cạp độc** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Sa mạc | 3 | 6 |
-| **Vệ binh sa thạch** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Sa mạc | 4 | 10 |
-| **Goblin vận chuyển tiếp tế** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
-| **Thuật sĩ gọi hồn địch** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Núi | 4 | 11 |
-| **Thợ săn vong hồn** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Núi | 4 | 11 |
-| **Kẻ phun nọc** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Đầm lầy | 4 | 7 |
-| **Kẻ trói nguyền** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Rừng | 4 | 9 |
-| **Dơi hút máu** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Núi | 3 | 5 |
-| **Chất nhầy phân đôi** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Đầm lầy | 3 | 6 |
-| **Rết hang** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Đất rêu | 2 | 3 |
-| **Xác bào tử** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Đất rêu | 3 | 6 |
-| **Pháp sư sợi nấm** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Đất rêu | 3 | 5 |
-| **Người đá pha lê** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Nền pha lê | 5 | 9 |
-| **Kẻ rình vực sâu** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Nền pha lê | 5 | 8 |
-| **Ma trơi mảnh vỡ** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Nền pha lê | 4 | 7 |
-| **Thợ săn mù** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Đá bazan | 6 | 11 |
-| **Rồng non dung nham** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Đá bazan | 7 | 13 |
-| **Quái vực thẳm** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Đá bazan | 8 | 15 |
-| **Vệ binh lòng đất** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Đá bazan | 9 | 20 |
+| **Slime** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Rừng | 1 | 2 |
+| **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Núi | 2 | 3 |
+| **Bộ xương** | 192 | 2 | 3 | 0.9 | 40 | 20 | 3 | 22 | Núi | 3 | 6 |
+| **Zombie** | 312 | 3 | 4 | 0.6 | 60 | 30 | 3 | 16 | Rừng | 4 | 7 |
+| **Rồng** | 660 | 5 | 6 | 1.4 | 150 | 80 | 16 | 32 | Núi | 5 | 18 |
+| **Sói dữ** | 108 | 2 | 2 | 1.6 | 28 | 10 | 3 | 26 | Rừng | 2 | 5 |
+| **Orc lực lưỡng** | 384 | 4 | 4 | 0.8 | 70 | 35 | 3 | 18 | Núi | 4 | 9 |
+| **Cung thủ Goblin** | 102 | 2 | 2 | 1.0 | 35 | 15 | 10 | 24 | Núi | 3 | 4 |
+| **Oan hồn cát** | 168 | 3 | 2 | 1.0 | 38 | 22 | 3 | 13 | Sa mạc | 3 | 9 |
+| **Giáo đồ bóng tối** | 96 | 4 | 2 | 0.8 | 42 | 25 | 11 | 16 | Rừng | 3 | 8 |
+| **Troll** | 744 | 6 | 4 | 0.7 | 160 | 90 | 3 | 12 | Núi | 5 | 14 |
+| **Nhện khổng lồ** | 90 | 2 | 2 | 1.3 | 24 | 9 | 3 | 11 | Rừng | 2 | 6 |
+| **Chuột khổng lồ** | 54 | 1 | 1 | 1.4 | 12 | 4 | 3 | 10 | Đồng cỏ | 1 | 1 |
+| **Thổ phỉ** | 120 | 2 | 2 | 1.1 | 26 | 16 | 3 | 12 | Đồng cỏ | 2 | 3 |
+| **Harpy** | 114 | 3 | 2 | 1.8 | 36 | 18 | 3 | 14 | Đồng cỏ | 3 | 6 |
+| **Lính giáo dài** | 180 | 2 | 3 | 0.9 | 34 | 18 | 3 | 12 | Núi | 3 | 5 |
+| **Lính khiên** | 264 | 2 | 4 | 0.8 | 40 | 20 | 3 | 12 | Núi | 4 | 5 |
+| **Lính phá hoại** | 108 | 1 | 2 | 1.0 | 36 | 22 | 3 | 12 | Rừng | 4 | 4 |
+| **Quái thú công thành** | 624 | 4 | 3 | 0.5 | 110 | 55 | 3 | 12 | Núi | 5 | 13 |
+| **Pháp sư goblin** | 120 | 1 | 2 | 0.8 | 26 | 15 | 3 | 12 | Rừng | 2 | 4 |
+| **Kẻ phá hoại cướp** | 168 | 1 | 2 | 1.0 | 32 | 20 | 3 | 16 | Rừng | 3 | 4 |
+| **Bọ cạp độc** | 156 | 2 | 2 | 0.9 | 34 | 18 | 3 | 14 | Sa mạc | 3 | 6 |
+| **Vệ binh sa thạch** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Sa mạc | 4 | 10 |
+| **Goblin vận chuyển tiếp tế** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Thuật sĩ gọi hồn địch** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Núi | 4 | 11 |
+| **Thợ săn vong hồn** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Núi | 4 | 11 |
+| **Kẻ phun nọc** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Đầm lầy | 4 | 7 |
+| **Kẻ trói nguyền** | 132 | 2 | 2 | 0.8 | 52 | 32 | 9 | 16 | Rừng | 4 | 9 |
+| **Dơi hút máu** | 96 | 3 | 2 | 1.8 | 30 | 16 | 3 | 16 | Núi | 3 | 5 |
+| **Chất nhầy phân đôi** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Đầm lầy | 3 | 6 |
+| **Rết hang** | 84 | 2 | 2 | 1.2 | 14 | 6 | 3 | 12 | Đất rêu | 2 | 3 |
+| **Xác bào tử** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Đất rêu | 3 | 6 |
+| **Pháp sư sợi nấm** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Đất rêu | 3 | 5 |
+| **Người đá pha lê** | 528 | 3 | 5 | 0.4 | 92 | 40 | 3 | 12 | Nền pha lê | 5 | 9 |
+| **Kẻ rình vực sâu** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Nền pha lê | 5 | 8 |
+| **Ma trơi mảnh vỡ** | 144 | 3 | 2 | 0.95 | 62 | 30 | 9 | 16 | Nền pha lê | 4 | 7 |
+| **Thợ săn mù** | 468 | 4 | 3 | 1.25 | 122 | 50 | 3 | 22 | Đá bazan | 6 | 11 |
+| **Rồng non dung nham** | 516 | 4 | 3 | 0.7 | 142 | 60 | 9 | 18 | Đá bazan | 7 | 13 |
+| **Quái vực thẳm** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Đá bazan | 8 | 15 |
+| **Vệ binh lòng đất** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Đá bazan | 9 | 20 |
 
 **Đạo quân**: bốn loại kẻ địch chiến đấu thành hàng ngũ và đội công thành. Đòn đánh của Lính giáo dài làm anh hùng trúng đòn chậm lại trong chốc lát. Lính khiên thỉnh thoảng dựng khiên cho mình và quái vật bên cạnh. Lính phá hoại đặt thuốc nổ, được đánh dấu trên mặt đất trước khi nổ (không bao giờ nổ nếu Lính phá hoại gục trước) và đánh công trình mạnh gấp ba. Quái thú công thành chậm, khó hạ và đánh công trình mạnh gấp bốn.
 
@@ -66,8 +83,6 @@ Khi phường hội của bạn lớn lên (số nhà phiêu lưu cộng số Ch
 | **Lão luyện** | 8 | 16% | ×1.5 | ×1.25 | ×1.2 | ×1.6 | ×1.8 | +2 |
 | **Tinh nhuệ** | 22 | 8% | ×2.5 | ×1.6 | ×1.5 | ×2.5 | ×3 | +4 |
 | **Quán quân** | 45 | 3% | ×4.5 | ×2.2 | ×2 | ×4 | ×6 | +6 |
-
----
 
 ## Hành vi kẻ thù
 
@@ -91,8 +106,6 @@ Kẻ thù tấn công mục tiêu theo thứ tự sau:
 
 Khi sự kiện xâm lăng kích hoạt, kẻ thù đi thẳng đến lâu đài của người chơi theo đường ngắn nhất.
 
----
-
 ## Sinh kẻ thù
 
 | Cài đặt | Giá trị |
@@ -115,8 +128,6 @@ Kẻ thù sinh dựa trên **loại địa hình**:
 :::note[Rồng]
 Rồng và Troll là những kẻ thù nguy hiểm nhất (mức nguy hiểm 5). Với tầm tấn công 16, 550 HP và luồng lửa làm đạn, cách tốt nhất để đối phó với Rồng là dùng nhà phiêu lưu tầm xa và tháp bắn tên; Troll có nhiều HP và sức tấn công hơn nhưng phải áp sát mới đánh được.
 :::
-
----
 
 ## Cơ chế đặc biệt của Rồng
 
@@ -188,3 +199,10 @@ Bọ cạp cồn cát đào bầy con lên ở mọi giai đoạn: bốn bọ c�
 **Vòng Đá Nguyền** — Kẻ trói nguyền đánh dấu anh hùng để họ chịu thêm sát thương trong chốc lát, và giáo đồ tiến quân cùng chúng. Thanh tẩy xóa được lời nguyền; hãy đánh kẻ trói nguyền trước khi nó giáng xuống.
 
 **Hang Dơi** — Dơi hút máu ùa ra rất nhanh và hồi máu từ thứ chúng cắn. Khiên khiến chúng không hút được máu; cung thủ và tháp bắn hạ chúng.
+
+## Đọc tiếp
+
+- [Có đường rút lui không?](../systems/combat.md)
+- [Làm sao để ngăn các đợt tập kích?](../systems/enemy-buildings.md)
+- [Nhiệm vụ tiếp theo yêu cầu gì?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

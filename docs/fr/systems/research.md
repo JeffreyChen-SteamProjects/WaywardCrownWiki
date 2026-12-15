@@ -1,6 +1,23 @@
 ---
 title: "Recherche et compétences"
+description: "Où acheter une recherche ?"
 ---
+
+## Où acheter une recherche ?
+
+1. Les châteaux peuvent être améliorés. Chaque niveau exige une ville plus vaste, des héros en vie et des impôts rentrés au trésor ; sélectionnez le château pour voir ce qui manque encore. Les niveaux supérieurs ajoutent des percepteurs, et le niveau 2 débloque le Comptoir commercial, la Voie du château et la reconnaissance royale.
+
+2. Votre château peut désormais choisir une voie. Sélectionnez-le pour comparer chaque voie avant un choix définitif.
+
+3. La voie de votre royaume peut désormais choisir une spécialité. Sélectionnez le château : chacune apporte un gain, un prix, et aucun retour en arrière.
+
+<nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
+
+[Bâtiments](../gameplay/buildings.md)  ·  [Aventuriers](../gameplay/adventurers.md)  ·  [Équipement et boutiques](../gameplay/equipment.md)
+
+</nav>
+
+## Recherche de compétences passives
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 La recherche s'achète dans le bâtiment auquel elle appartient : celle d'une classe dans sa guilde, celle de la foi au temple, celle du commerce au marché, le savoir à la bibliothèque et celle d'une voie du château dans les bâtiments propres à cette voie. Le niveau compté est celui du meilleur bâtiment de ce type encore debout. Elle se paie une fois et se garde toute la partie, même si le bâtiment tombe.
@@ -98,8 +115,6 @@ La recherche s'achète dans le bâtiment auquel elle appartient : celle d'une cl
 | Guilde des alchimistes | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Conseils de recherche
 
 :::tip[Ordre de priorité]
@@ -112,3 +127,10 @@ La recherche s'achète dans le bâtiment auquel elle appartient : celle d'une cl
 :::note[Compétences toutes classes]
 Les compétences marquées « Toutes les classes » s'appliquent à **tous** les aventuriers et offrent généralement le meilleur rapport qualité-prix.
 :::
+
+## À lire ensuite
+
+- [Pourquoi ce chantier est-il à l’arrêt ?](../gameplay/buildings.md)
+- [Pourquoi un héros quitte-t-il le groupe ?](../gameplay/adventurers.md)
+- [Quand les recettes arrivent-elles au trésor ?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

@@ -1,8 +1,19 @@
 ---
 title: "Yapımcı eğitimi"
+description: "İlk görevimi nasıl denerim?"
 ---
 
-Her şablon **Yaratıcı ve Steam Atölyesi** içinde (ana menü, harita yöneticisi ya da eklenti yöneticisi) başlar ve **Yeni proje** adımından özel bir Atölye öğesine aynı yoldan gider. Yalnızca son adım Steam ister.
+## İlk görevimi nasıl denerim?
+
+**Frostfang örneği (içerik paketi + harita)** → **İçeriği doğrulama** → **Oyun testi**
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Harita ve Kampanya Editörleri](editors.md)  ·  [Eklenti Geliştirme](plugins.md)  ·  [Uluslararasılaştırma](i18n.md)
+
+</nav>
+
+Dosyaları ve hedefi gözden geçirin. Yayını gönder'e tıklayana dek Steam'e hiçbir şey gönderilmez.
 
 ## Ortak adımlar
 
@@ -12,6 +23,14 @@ Her şablon **Yaratıcı ve Steam Atölyesi** içinde (ana menü, harita yöneti
 4. **Oyun testi**: yalnızca bu proje ve gerektirdikleriyle ayrı bir oyun. Raporu neyin yüklendiğini ve çalışırken tik süresini, belleği ve sprite atlasını iyiden çok ağıra derecelendirerek listeler.
 5. **Dışa aktar…**: aynı proje kimliğiyle bir ZIP ya da klasör; saklamak ya da paylaşmak için.
 6. **Atölyede yayınla**: Steam açıkken ilk deneme için **Gizli** seçin, ardından **Kontrol et ve gözden geçir** ve **Yayını gönder**. Yayımlamak yüklemeyi sınamaz: öğeyi **Atölyeye Göz Atın** içinde bulun, **Abone ol** kullanın ve kullanılabilir olana dek **Abonelikler** içinde izleyin.
+
+## Frostfang örneği (bitmiş bir içerik paketi ve haritası)
+
+Şablon, söküp incelenecek bitmiş bir örnektir: bir kahraman sınıfı (Ayaz Muhafızı), bir canavar (Kırağı Yetisi), sınıfı toplayan salon, canavarın geldiği in, iki yetenek, bir araştırma ve adlı bir boss içeren, her birinin kendi resmi ve sesi olan bir içerik paketi ile bu paketi gerektiren ve boss yenilerek kazanılan bir harita. Aynı pencere, diğer Atölye kategorileri için de bitmiş birer örnek sunar; her biri **Örnek: <kategori>** adıyla yer alır (aralarında bir harita, bir kampanya, bir hikâye, bir dizi meydan okuma ve araştırma, etkinlik ve dil paketleri vardır): oynamak, incelemek ve değiştirmek için kendi projeniz olarak kopyalanır.
+
+1. Haritayı arazi editöründe açın ve **Nesneler…** düğmesine basarak her tanımın oyundaki hangi şeyi temel aldığını görün; bir sayıyı ya da adı değiştirin, kaydedin ve sonucu haritaya yerleştirin.
+2. **Deneme oyunu** düğmesine basarak haritayı yalnızca bu paketle oynayın.
+3. Önce paketi, sonra haritayı yayımlayın: yayımlama penceresi paketin Atölye öğesini gerekli öğe olarak önerir.
 
 ## Harita
 
@@ -29,6 +48,10 @@ Her şablon **Yaratıcı ve Steam Atölyesi** içinde (ana menü, harita yöneti
 2. **Oyun testi** herhangi bir bölümden başlayabilir.
 3. Bağımlılıklar: bir bölüm bir eklentinin birimlerini kullanıyorsa, o eklentinin projesini **Bağımlılıklar** içine `>=1.0.0, <2.0.0` gibi bir sürüm aralığıyla ekleyin.
 
+## Krallık görevi (tek bölüm: brifing, ödüller, dalgalar, boss)
+
+Şablon; brifing, kasaba, in, tacın Keşfet, Öldür ve Savun bayrakları, duyurulan iki dalga, adı olan bir patron ve isteğe bağlı bir buluntu içeren tek bir krallık bölümüdür. Kampanya panelinde bölüm bölüm parçalarına ayırın, sonra ortak adımları izleyin.
+
 ## Eklenti
 
 Şablonda bir kahraman sınıfı, bir düşman, sınıfı toplayan bir yapı, düşmanı gönderen bir kale, bir yetenek, bir araştırma, bir olay, adı olan bir patron, bir kare görünümü ve bir İngilizce dil dosyası vardır; hepsi projenin kendi ad alanındadır.
@@ -45,22 +68,6 @@ Her şablon **Yaratıcı ve Steam Atölyesi** içinde (ana menü, harita yöneti
 1. Kampanyanın **Bağımlılıklar** alanı eklentinin projesini ve sürümünü verir, bu yüzden deneme eklentiyi de yanında götürür.
 2. Önce eklentiyi, sonra kampanyayı yayımlayın: yayımlama penceresi eklentinin Atölye öğesini gerekli öğe olarak önerir.
 3. Her değişiklikte eklentinin **Proje versiyonu** değerini yükseltin; kampanyanın aralığını onu kabul edecek genişlikte tutun.
-
-## Krallık görevi (tek bölüm: brifing, ödüller, dalgalar, boss)
-
-Şablon; brifing, kasaba, in, tacın Keşfet, Öldür ve Savun bayrakları, duyurulan iki dalga, adı olan bir patron ve isteğe bağlı bir buluntu içeren tek bir krallık bölümüdür. Kampanya panelinde bölüm bölüm parçalarına ayırın, sonra ortak adımları izleyin.
-
-## Frostfang örneği (bitmiş bir içerik paketi ve haritası)
-
-Şablon, söküp incelenecek bitmiş bir örnektir: bir kahraman sınıfı (Ayaz Muhafızı), bir canavar (Kırağı Yetisi), sınıfı toplayan salon, canavarın geldiği in, iki yetenek, bir araştırma ve adlı bir boss içeren, her birinin kendi resmi ve sesi olan bir içerik paketi ile bu paketi gerektiren ve boss yenilerek kazanılan bir harita. Aynı pencere, diğer Atölye kategorileri için de bitmiş birer örnek sunar; her biri **Örnek: <kategori>** adıyla yer alır (aralarında bir harita, bir kampanya, bir hikâye, bir dizi meydan okuma ve araştırma, etkinlik ve dil paketleri vardır): oynamak, incelemek ve değiştirmek için kendi projeniz olarak kopyalanır.
-
-1. Haritayı arazi editöründe açın ve **Nesneler…** düğmesine basarak her tanımın oyundaki hangi şeyi temel aldığını görün; bir sayıyı ya da adı değiştirin, kaydedin ve sonucu haritaya yerleştirin.
-2. **Deneme oyunu** düğmesine basarak haritayı yalnızca bu paketle oynayın.
-3. Önce paketi, sonra haritayı yayımlayın: yayımlama penceresi paketin Atölye öğesini gerekli öğe olarak önerir.
-
-## Şablonlarda asla bulunmayanlar
-
-Bir şablonda gerçek bir Atölye öğe kimliği, bir Steam hesabı ya da mutlak bir yol bulunmaz: proje kimlikleri bilgisayarınızda yeniden oluşturulur ve her dosya projeye göre adlandırılır.
 
 ## İsteğe bağlı harabe verileri
 
@@ -81,3 +88,14 @@ Düşman ikmal istihbaratı yalnızca gözlenen noktaları ve alanları gösteri
 Serbest oyunda sonlu goblin çadırı genişlemesi isteğe bağlıdır ve başlangıçta kapalıdır. Karma veya goblin oyunları seçilen yuva sayısından bir yeri çadıra ayırır ve en fazla dört mevcut çadırı bağlar; toplam artmaz. Diğer ırklara yeni kaynak eklenmez. Seferler yazar ayarlarını kullanır.
 
 İskele, depo ve harabe ayrı siluetler ve hareketli kumaş taşır; azaltılmış hareket kumaşı durdurur. Kurye yalnızca gerçek çalışma ilerlerken çekiç kullanır. Konvoy keşfi ve gözlenen inşaat, tamamlanma ve harabe kendi simge ve seslerine sahiptir. Gizli değişimler ve yükleme bildirimleri tekrarlamaz. Küçük yazar formları ve istihbarat kaydırılabilir; bilgi paneli klavyeyle de kaydırılır.
+
+## Şablonlarda asla bulunmayanlar
+
+Bir şablonda gerçek bir Atölye öğe kimliği, bir Steam hesabı ya da mutlak bir yol bulunmaz: proje kimlikleri bilgisayarınızda yeniden oluşturulur ve her dosya projeye göre adlandırılır.
+
+## Sırada ne var?
+
+- [Oynanabilir bir harita nasıl yapılır?](editors.md)
+- [Değişiklikler neden görünmüyor?](plugins.md)
+- [Dili nasıl değiştiririm?](i18n.md)
+- [Wayward Crown](../index.md)

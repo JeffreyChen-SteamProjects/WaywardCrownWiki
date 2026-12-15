@@ -1,6 +1,23 @@
 ---
 title: "Forschung und Fähigkeiten"
+description: "Wo kaufe ich Forschung?"
 ---
+
+## Wo kaufe ich Forschung?
+
+1. Burgen lassen sich ausbauen. Jede Stufe verlangt eine größere Stadt, lebende Helden und heimgebrachte Steuern; wähle die Burg aus, um zu sehen, was noch fehlt. Höhere Stufen bringen zusätzliche Steuereintreiber, und Stufe 2 schaltet den Handelsposten, deinen Burgpfad sowie die königliche Aufklärung frei.
+
+2. Deine Burg kann nun einen Pfad wählen. Wähle sie aus, um alle Pfade zu vergleichen, bevor du eine endgültige Entscheidung triffst.
+
+3. Der Pfad deines Königreichs kann nun eine Spezialisierung wählen. Wähle die Burg: Jede bringt einen Gewinn, einen Preis und kein Zurück.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Gebäude](../gameplay/buildings.md)  ·  [Abenteurer](../gameplay/adventurers.md)  ·  [Ausrüstung und Läden](../gameplay/equipment.md)
+
+</nav>
+
+## Passive Skill-Forschung
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 Forschung wird in dem Gebäude gekauft, zu dem sie gehört: die einer Klasse in ihrer Gilde, die des Glaubens im Tempel, die des Handels auf dem Markt, Wissen in der Bibliothek und die eines Burgwegs in dessen eigenen Gebäuden. Es zählt die Stufe des besten stehenden Gebäudes dieser Art. Sie wird einmal bezahlt und bleibt das ganze Spiel erhalten, auch wenn das Gebäude fällt.
@@ -98,8 +115,6 @@ Forschung wird in dem Gebäude gekauft, zu dem sie gehört: die einer Klasse in 
 | Alchemistengilde | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Forschungstipps
 
 :::tip[Empfohlene Reihenfolge]
@@ -112,3 +127,10 @@ Forschung wird in dem Gebäude gekauft, zu dem sie gehört: die einer Klasse in 
 :::note[Fähigkeiten für alle Klassen]
 Fähigkeiten mit der Kennzeichnung „Alle Klassen" gelten für **jeden** Abenteurer und bieten in der Regel das beste Preis-Leistungs-Verhältnis.
 :::
+
+## Weiterlesen
+
+- [Warum steht die Baustelle still?](../gameplay/buildings.md)
+- [Warum verlässt ein Held die Gruppe?](../gameplay/adventurers.md)
+- [Wann kommt das Geld aus den Läden an?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

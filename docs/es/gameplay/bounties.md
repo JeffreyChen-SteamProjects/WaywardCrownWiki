@@ -1,10 +1,23 @@
 ---
 title: "Sistema de Recompensas"
+description: "¿Por qué nadie acepta el encargo?"
 ---
 
-Las recompensas son tu principal medio para dirigir las acciones de los aventureros. Coloca banderas de recompensa en el mapa y establece una recompensa para atraer aventureros a una ubicación específica.
+## ¿Por qué nadie acepta el encargo?
 
----
+1. Coloca una bandera de misión para fijar tu precio. Abre el panel Misiones, pulsa Colocar misión y luego haz clic en una casilla, un enemigo o un campamento del mapa. Los héroes deciden por sí mismos si el oro compensa el riesgo; selecciona la bandera para ver quién la aceptará y por qué el resto la rechaza.
+
+2. Nadie ha aceptado tu misión todavía. Selecciona la bandera para ver qué necesita cada héroe y qué recompensa lo convencería.
+
+3. Las banderas de rescate atraen escoltas. Revisa las probabilidades y decreta una cacería.
+
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Aventureros](adventurers.md)  ·  [Fortalezas Enemigas](../systems/enemy-buildings.md)  ·  [Sistema de Combate](../systems/combat.md)
+
+</nav>
+
+**Explorar** → **Matar** · Defender · Advertencia · Rescatar
 
 ## Tipos de Recompensa
 
@@ -14,6 +27,7 @@ Las recompensas son tu principal medio para dirigir las acciones de los aventure
 | **Eliminación** | 200g | 0.8 | 0.9 | Eliminar un objetivo designado (enemigo o Fortaleza Enemiga) |
 | **Defensa** | 200g | 0.5 | 0.6 | Patrullar alrededor del edificio objetivo hasta que expire el temporizador |
 | **Advertencia** | 50g de tarifa | — | — | Marca un punto como zona vedada: nunca se acepta ni se paga; los héroes por debajo del nivel 8 se mantienen alejados de todo lo que esté a menos de 25 casillas de él |
+| **Rescatar** | — | — | — | Las banderas de rescate atraen escoltas. Revisa las probabilidades y decreta una cacería. |
 
 ### Colocar, aumentar y cancelar
 
@@ -21,7 +35,12 @@ Las recompensas son tu principal medio para dirigir las acciones de los aventure
 - La recompensa de una misión publicada puede aumentarse en +100g o +500g
 - Al cancelar se reembolsa la recompensa, excepto en una recompensa de Defensa cuya guardia ya empezó
 
----
+## Consejos Estratégicos
+
+1. **Comienza con Recompensas de Exploración al principio** — necesitas despejar la niebla de guerra para localizar enemigos y recursos
+2. **Coloca Recompensas de Eliminación cerca de Fortalezas Enemigas** — guía a los aventureros para destruir amenazas
+3. **Coloca Recompensas de Defensa cerca de edificios importantes** — las aceptan otros aventureros; los Guardias ya patrullan allí sin ellas
+4. **Ajusta las recompensas según la personalidad de los aventureros** — no necesitas pagar de más por cada recompensa
 
 ## Cómo Eligen los Aventureros las Recompensas
 
@@ -43,8 +62,6 @@ Las recompensas y la distancia se escalan según el nivel del aventurero, y algu
 - Aumentar la recompensa puede persuadir a aventureros reacios a aceptarla
 :::
 
----
-
 ## Mecánicas de Recompensa de Defensa
 
 Las Recompensas de Defensa requieren que los aventureros **patrullen continuamente** cerca del objetivo:
@@ -54,8 +71,6 @@ Las Recompensas de Defensa requieren que los aventureros **patrullen continuamen
 | Tiempo de patrulla requerido | 12 segundos |
 
 Después de aceptar una Recompensa de Defensa, el aventurero patrulla de ida y vuelta cerca del objetivo. Una vez acumulado suficiente tiempo de patrulla, la recompensa se completa: los héroes que están en su puesto se la reparten, y cada uno gana 25 XP si un enemigo llegó a la vista durante la guardia.
-
----
 
 ## Mecánicas de Recompensa de Eliminación
 
@@ -68,17 +83,6 @@ Una vez que el objetivo es eliminado, la recompensa se completa automáticamente
 
 - La recompensa se reparte a partes iguales entre los héroes que la aceptaron y están a menos de 20 casillas del objetivo, y cada uno de ellos gana 30 XP; ningún rasgo la aumenta
 - Contra una Fortaleza Enemiga, los aventureros se reúnen primero a unas 22 casillas, del lado del Castillo, y atacan juntos cuando han llegado entre 2 y 5 de ellos (según el tamaño de la fortaleza), o 24 segundos después de que el primer aventurero acepte la recompensa
-
----
-
-## Consejos Estratégicos
-
-1. **Comienza con Recompensas de Exploración al principio** — necesitas despejar la niebla de guerra para localizar enemigos y recursos
-2. **Coloca Recompensas de Eliminación cerca de Fortalezas Enemigas** — guía a los aventureros para destruir amenazas
-3. **Coloca Recompensas de Defensa cerca de edificios importantes** — las aceptan otros aventureros; los Guardias ya patrullan allí sin ellas
-4. **Ajusta las recompensas según la personalidad de los aventureros** — no necesitas pagar de más por cada recompensa
-
----
 
 ## Reglas de las misiones
 
@@ -94,3 +98,10 @@ La recompensa queda en la misión desde que se publica:
 - **Rescate**: una misión de rescate se coloca sobre un recaudador o una caravana y lo sigue. Los héroes que la aceptan caminan hasta él y permanecen a su lado; con escolta deja de huir de los monstruos y continúa su recorrido mientras ellos luchan. Cuando ha sido escoltado 4 segundos en el camino y está en el castillo (una caravana: o en su puesto comercial) sin monstruos a 8 casillas, la misión se reparte a partes iguales entre quienes la tienen y están a su lado; esperar junto a uno que no ha salido no cuenta. Solo da renombre y experiencia si estaba herido o si un monstruo llegó a verse, y devuelve la recompensa si se pierde. Un doble clic sobre un recaudador o una caravana coloca una.
 - **Panel de publicación**: muestra lo que el tesoro paga ahora y, al señalar el mapa, cuál sería el objetivo de la misión. Cuando un clic podría referirse a varias cosas (monstruos amontonados para una misión de matar, portadores para una de rescate, varios héroes heridos bajo el puntero para un hechizo dirigido a un héroe), aparece una lista y la misión o el hechizo va al elegido.
 - **Misiones otorgadas**: un mapa o un nivel de campaña puede publicar por sí mismo una misión en nombre de la corona; no cuesta nada al tesoro ni devuelve nada.
+
+## Sigue leyendo
+
+- [¿Por qué se separa un héroe del grupo?](adventurers.md)
+- [¿Cómo detengo los asaltos?](../systems/enemy-buildings.md)
+- [¿Hay una salida segura?](../systems/combat.md)
+- [Wayward Crown](../index.md)

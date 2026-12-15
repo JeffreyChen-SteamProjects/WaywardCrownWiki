@@ -1,10 +1,45 @@
 ---
 title: "Fortalezas Inimigas"
+description: "Como impedir novos ataques?"
 ---
 
-As Fortalezas Inimigas são bases inimigas espalhadas pelo mapa. Elas mantêm guardas próprios e a maioria delas ataca a sua cidade (veja *Ataques dos covis* abaixo).
+## Como impedir novos ataques?
 
----
+1. Seu reino avistou um covil. Clique em Camadas (M) para alternar sobreposições no mapa: ameaças conhecidas, abastecimento, ouro em trânsito, obras da equipe e alcance de feitiços.
+
+2. Pressione e clique no mapa onde a bandeira deve ficar. Os heróis decidem por si mesmos se a recompensa vale a caminhada. Conclua todas as tarefas obrigatórias
+
+3. Bandeiras de resgate atraem escoltas. Confira as chances e decrete uma caçada.
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Sistema de Recompensas](../gameplay/bounties.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Mapas e Terreno](maps.md)
+
+</nav>
+
+## Atacando Fortalezas
+
+### Sequência de Ataque
+
+1. Os aventureiros chegam às proximidades da fortaleza
+2. Primeiro enfrentam os **inimigos guardiões** (até 3); os guardiões também vão atrás de quem rouba o cofre ou ataca as muralhas, mesmo de longe
+3. Enquanto estão perto da fortaleza, podem **roubar ouro**, mas não no meio de uma luta: o roubo espera a luta acabar
+4. Quando o ouro se esgota, podem **atacar as muralhas**
+5. Quando o HP das muralhas chega a zero, a fortaleza é destruída
+
+### Dicas Estratégicas
+
+:::tip[Como Destruir Fortalezas de Forma Eficaz]
+1. Coloque uma **recompensa** (com uma recompensa alta) perto da fortaleza
+2. Certifique-se de ter aventureiros à distância suficientes (Magos / Patrulheiros)
+3. Magos (alcance de ataque 12) e Patrulheiros (alcance de ataque 11) podem atacar a uma distância segura
+4. Leve Guardas junto para proteger suas unidades à distância
+5. Tenha Construtores prontos para reparar construções danificadas
+:::
+
+:::caution[Observação]
+Atacar as muralhas da fortaleza **não concede experiência**. Apenas derrotar inimigos guardiões concede experiência. Arrasar uma fortaleza concede +25 de renome e paga a recompensa colocada nela; nada é deixado cair.
+:::
 
 ## Tipos de Fortalezas
 
@@ -44,89 +79,6 @@ As Fortalezas Inimigas são bases inimigas espalhadas pelo mapa. Elas mantêm gu
 A Fortaleza Goblin e o Castelo dos Mortos-Vivos podem aparecer no máximo uma vez em todo o mapa.
 :::
 
----
-
-## Atributos das Fortalezas
-
-| Atributo | Valor |
-|----------|-------|
-| HP | 2.500 |
-| Guardas Máximos | 3 |
-| Reposição de guardas | Um a cada 30 segundos até o máximo |
-| Roubo de Ouro | 5g × (1 + luck ÷ 10) |
-| Dano de Ataque | 8 + ATK/4 |
-| Intervalo de Roubo | 9 segundos |
-
----
-
-## Regras de Geração de Fortalezas
-
-| Regra | Valor |
-|-------|-------|
-| Distância Mínima do Castelo | 60 tiles |
-| Distância Mínima entre Fortalezas | 30 tiles |
-| Quantidade Padrão | 3 (ajustável nas configurações de dificuldade) |
-
-## A Volta dos Monstros
-
-Quando nenhuma fortaleza do mapa continua de pé, os monstros voltam para reconstruir uma:
-
-| Etapa | O que acontece |
-|------|-------------|
-| Espera | Cerca de 3 minutos depois que a última fortaleza cai |
-| Grupo | Cinco monstros de um dos tipos de fortaleza do mapa entram pela borda do mapa mais próxima |
-| Local | Um dos antigos locais de fortaleza, longe do castelo e afastado das suas construções |
-| Canteiro de obras | Quando três chegam: a fortaleza com cerca de um terço das muralhas; não gera nada e não envia ataques |
-| Concluída | Depois de 2 minutos, fica inteira como uma fortaleza comum |
-| Interrompida | Mate o grupo no caminho ou arrase o canteiro de obras; a próxima tentativa vem 5 minutos depois |
-
-Um mapa nunca recupera mais fortalezas do que tinha no começo, e um mapa que começou sem nenhuma nunca ganha uma.
-
----
-
-## Atacando Fortalezas
-
-### Sequência de Ataque
-
-1. Os aventureiros chegam às proximidades da fortaleza
-2. Primeiro enfrentam os **inimigos guardiões** (até 3); os guardiões também vão atrás de quem rouba o cofre ou ataca as muralhas, mesmo de longe
-3. Enquanto estão perto da fortaleza, podem **roubar ouro**, mas não no meio de uma luta: o roubo espera a luta acabar
-4. Quando o ouro se esgota, podem **atacar as muralhas**
-5. Quando o HP das muralhas chega a zero, a fortaleza é destruída
-
-### Dicas Estratégicas
-
-:::tip[Como Destruir Fortalezas de Forma Eficaz]
-1. Coloque uma **recompensa** (com uma recompensa alta) perto da fortaleza
-2. Certifique-se de ter aventureiros à distância suficientes (Magos / Patrulheiros)
-3. Magos (alcance de ataque 12) e Patrulheiros (alcance de ataque 11) podem atacar a uma distância segura
-4. Leve Guardas junto para proteger suas unidades à distância
-5. Tenha Construtores prontos para reparar construções danificadas
-:::
-
-:::caution[Observação]
-Atacar as muralhas da fortaleza **não concede experiência**. Apenas derrotar inimigos guardiões concede experiência. Arrasar uma fortaleza concede +25 de renome e paga a recompensa colocada nela; nada é deixado cair.
-:::
-
----
-
-## Grupos de Facção
-
-As fortalezas são agrupadas por facção. No modo sandbox, você pode selecionar facções específicas:
-
-| Facção | Fortalezas Incluídas |
-|--------|---------------------|
-| **Slime** | Poça de Slime, Incubadora de praga, Pântano dos Cuspidores |
-| **Goblin** | Acampamento Goblin, Fortaleza Goblin, Torre de Vigia Goblin, Acampamento de Guerra Orc, Cabana do Xamã |
-| **Mortos-Vivos** | Cemitério, Castelo dos Mortos-Vivos, Santuário Sombrio, Cripta do Necromante, Túmulo Espectral, Círculo de Maldições |
-| **Dragão** | Ninho de Dragão |
-| **Fera** | Ninho de Aranhas, Covil de Lobos, Toca de Ratos, Caverna do Troll, Ninho de Harpias, Caverna de Morcegos |
-| **Bandido** | Acampamento de Bandidos, Esconderijo do Sabotador |
-| **Deserto** | Tumba de Areia, Toca de Escorpiões, Santuário Soterrado |
-| **Legião** | Quartel blindado, Acampamento de cerco |
-
----
-
 ## Ataques dos covis
 
 Cada fortaleza ataca conforme o seu tipo:
@@ -161,3 +113,59 @@ Cada fortaleza ataca conforme o seu tipo:
 - Arrasar um covil encerra seus ataques e dá à coroa metade do que resta do seu tesouro; o que os heróis saquearam antes é deles.
 - Selecionar um covil mostra quem vive ali e o que lhe faz frente, quando parte o próximo ataque e quanto se recuperaria ao arrasá-lo.
 - Os outros covis atacam a cidade com o perfil padrão (o primeiro após 10:00, depois a cada 6:40, de 3 a 6 saqueadores); um Ninho de Aranhas, um Covil de Lobos e uma Toca de Ratos não enviam nenhum.
+
+## A Volta dos Monstros
+
+Quando nenhuma fortaleza do mapa continua de pé, os monstros voltam para reconstruir uma:
+
+| Etapa | O que acontece |
+|------|-------------|
+| Espera | Cerca de 3 minutos depois que a última fortaleza cai |
+| Grupo | Cinco monstros de um dos tipos de fortaleza do mapa entram pela borda do mapa mais próxima |
+| Local | Um dos antigos locais de fortaleza, longe do castelo e afastado das suas construções |
+| Canteiro de obras | Quando três chegam: a fortaleza com cerca de um terço das muralhas; não gera nada e não envia ataques |
+| Concluída | Depois de 2 minutos, fica inteira como uma fortaleza comum |
+| Interrompida | Mate o grupo no caminho ou arrase o canteiro de obras; a próxima tentativa vem 5 minutos depois |
+
+Um mapa nunca recupera mais fortalezas do que tinha no começo, e um mapa que começou sem nenhuma nunca ganha uma.
+
+## Atributos das Fortalezas
+
+| Atributo | Valor |
+|----------|-------|
+| HP | 2.500 |
+| Guardas Máximos | 3 |
+| Reposição de guardas | Um a cada 30 segundos até o máximo |
+| Roubo de Ouro | 5g × (1 + luck ÷ 10) |
+| Dano de Ataque | 8 + ATK/4 |
+| Intervalo de Roubo | 9 segundos |
+
+## Regras de Geração de Fortalezas
+
+| Regra | Valor |
+|-------|-------|
+| Distância Mínima do Castelo | 60 tiles |
+| Distância Mínima entre Fortalezas | 30 tiles |
+| Quantidade Padrão | 3 (ajustável nas configurações de dificuldade) |
+
+## Grupos de Facção
+
+As fortalezas são agrupadas por facção. No modo sandbox, você pode selecionar facções específicas:
+
+| Facção | Fortalezas Incluídas |
+|--------|---------------------|
+| **Slime** | Poça de Slime, Incubadora de praga, Pântano dos Cuspidores |
+| **Goblin** | Acampamento Goblin, Fortaleza Goblin, Torre de Vigia Goblin, Acampamento de Guerra Orc, Cabana do Xamã |
+| **Mortos-Vivos** | Cemitério, Castelo dos Mortos-Vivos, Santuário Sombrio, Cripta do Necromante, Túmulo Espectral, Círculo de Maldições |
+| **Dragão** | Ninho de Dragão |
+| **Fera** | Ninho de Aranhas, Covil de Lobos, Toca de Ratos, Caverna do Troll, Ninho de Harpias, Caverna de Morcegos |
+| **Bandido** | Acampamento de Bandidos, Esconderijo do Sabotador |
+| **Deserto** | Tumba de Areia, Toca de Escorpiões, Santuário Soterrado |
+| **Legião** | Quartel blindado, Acampamento de cerco |
+
+## Leia também
+
+- [Por que ninguém aceita a missão?](../gameplay/bounties.md)
+- [Qual inimigo é mais perigoso?](../gameplay/enemies.md)
+- [Por que ninguém chega ao destino?](maps.md)
+- [Wayward Crown](../index.md)

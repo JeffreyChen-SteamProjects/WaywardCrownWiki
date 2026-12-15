@@ -1,8 +1,19 @@
 ---
 title: "Hướng dẫn cho người sáng tạo"
+description: "Làm sao để thử nhiệm vụ đầu tiên?"
 ---
 
-Mọi mẫu đều bắt đầu ở **Creator & Steam Workshop** (menu chính, trình quản lý bản đồ hoặc trình quản lý plugin) và đi cùng một con đường từ **Dự án mới** tới một vật phẩm Workshop riêng tư. Chỉ bước cuối cần Steam.
+## Làm sao để thử nhiệm vụ đầu tiên?
+
+**Mẫu Frostfang (gói nội dung + bản đồ)** → **Xác thực nội dung** → **Chơi thử**
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Trình chỉnh sửa bản đồ và chiến dịch](editors.md)  ·  [Phát triển Plugin](plugins.md)  ·  [Quốc tế hóa](i18n.md)
+
+</nav>
+
+Kiểm tra lại các tệp và đích đăng. Sẽ chưa có gì được gửi lên Steam cho đến khi bạn bấm Gửi bản đăng.
 
 ## Các bước chung
 
@@ -12,6 +23,14 @@ Mọi mẫu đều bắt đầu ở **Creator & Steam Workshop** (menu chính, t
 4. **Chơi thử**: một ván riêng chỉ có dự án này và những gì nó cần. Báo cáo liệt kê những gì đã tải và, trong lúc chạy, thời gian tick, bộ nhớ và atlas sprite, xếp mức từ ổn tới quá nặng.
 5. **Xuất…**: một tệp ZIP hoặc thư mục giữ nguyên ID dự án, để cất giữ hoặc chia sẻ.
 6. **Đăng lên Workshop**: khi Steam đang chạy, chọn **Riêng tư** cho lần thử đầu, rồi **Kiểm tra và xem xét** và **Gửi bản xuất bản**. Xuất bản không kiểm tra việc tải: hãy tìm vật phẩm trong **Duyệt Workshop**, dùng **Đăng ký** và theo dõi nó ở **Đăng ký** cho tới khi dùng được.
+
+## Mẫu Frostfang (một gói nội dung hoàn chỉnh và bản đồ của nó)
+
+Mẫu này là một ví dụ hoàn chỉnh để tháo ra xem: một gói nội dung gồm một lớp anh hùng (Vệ binh Băng giá), một quái vật (Yeti Sương muối), sảnh chiêu mộ lớp đó, hang ổ của quái vật, hai kỹ năng, một nghiên cứu và một trùm có tên, mỗi thứ có hình và âm thanh riêng, cùng một bản đồ yêu cầu gói này và thắng bằng cách hạ trùm. Cửa sổ đó cũng có sẵn một ví dụ hoàn chỉnh cho các danh mục Workshop khác, mỗi ví dụ mang tên **Mẫu: <danh mục>** (trong đó có một bản đồ, một chiến dịch, một cốt truyện, một bộ thử thách và các gói nghiên cứu, sự kiện, ngôn ngữ): nó được sao chép thành dự án của riêng bạn để chơi, mổ xẻ và chỉnh sửa.
+
+1. Mở bản đồ trong trình chỉnh sửa địa hình và nhấn **Đối tượng…** để xem mỗi định nghĩa dựa trên thứ nào của trò chơi; đổi một con số hoặc một cái tên, lưu lại rồi đặt kết quả lên bản đồ.
+2. Nhấn **Chơi thử** để chơi bản đồ chỉ với gói này, không kèm nội dung nào khác của bạn.
+3. Phát hành gói trước, rồi đến bản đồ: cửa sổ phát hành sẽ gợi ý vật phẩm Workshop của gói làm vật phẩm bắt buộc.
 
 ## Bản đồ
 
@@ -29,6 +48,10 @@ Mẫu gồm hai màn, mỗi màn có bản đồ riêng với cùng lâu đài v
 2. **Chơi thử** có thể bắt đầu ở bất kỳ màn nào.
 3. Phụ thuộc: khi một màn dùng đơn vị của một plugin, thêm dự án của plugin đó vào **Phụ thuộc** với một khoảng phiên bản như `>=1.0.0, <2.0.0`.
 
+## Nhiệm vụ vương quốc (một màn: tóm tắt, lệnh treo thưởng, các đợt địch, trùm)
+
+Mẫu là một màn vương quốc với lời giao nhiệm vụ, một thị trấn, một hang ổ, các cờ Khám phá, Tiêu diệt và Phòng thủ của hoàng gia, hai đợt tấn công được báo trước, một trùm có tên và một vật tìm thấy tùy chọn. Hãy tháo rời từng màn trong bảng chiến dịch, rồi theo các bước chung.
+
 ## Plugin
 
 Mẫu có một lớp anh hùng, một kẻ địch, một công trình tuyển lớp đó, một thành trì gửi kẻ địch đó, một kỹ năng, một nghiên cứu, một sự kiện, một trùm có tên, một diện mạo ô đất và một tệp ngôn ngữ tiếng Anh, tất cả dưới không gian tên của chính dự án.
@@ -45,22 +68,6 @@ Mẫu là một thư mục có một plugin và một chiến dịch hai màn c�
 1. **Phụ thuộc** của chiến dịch ghi dự án và phiên bản của plugin, nên khi chơi thử plugin được mang theo.
 2. Xuất bản plugin trước, rồi tới chiến dịch: cửa sổ xuất bản sẽ gợi ý vật phẩm Workshop của plugin làm vật phẩm bắt buộc.
 3. Tăng **Phiên bản dự án** của plugin mỗi lần sửa; giữ khoảng của chiến dịch đủ rộng để chấp nhận nó.
-
-## Nhiệm vụ vương quốc (một màn: tóm tắt, lệnh treo thưởng, các đợt địch, trùm)
-
-Mẫu là một màn vương quốc với lời giao nhiệm vụ, một thị trấn, một hang ổ, các cờ Khám phá, Tiêu diệt và Phòng thủ của hoàng gia, hai đợt tấn công được báo trước, một trùm có tên và một vật tìm thấy tùy chọn. Hãy tháo rời từng màn trong bảng chiến dịch, rồi theo các bước chung.
-
-## Mẫu Frostfang (một gói nội dung hoàn chỉnh và bản đồ của nó)
-
-Mẫu này là một ví dụ hoàn chỉnh để tháo ra xem: một gói nội dung gồm một lớp anh hùng (Vệ binh Băng giá), một quái vật (Yeti Sương muối), sảnh chiêu mộ lớp đó, hang ổ của quái vật, hai kỹ năng, một nghiên cứu và một trùm có tên, mỗi thứ có hình và âm thanh riêng, cùng một bản đồ yêu cầu gói này và thắng bằng cách hạ trùm. Cửa sổ đó cũng có sẵn một ví dụ hoàn chỉnh cho các danh mục Workshop khác, mỗi ví dụ mang tên **Mẫu: <danh mục>** (trong đó có một bản đồ, một chiến dịch, một cốt truyện, một bộ thử thách và các gói nghiên cứu, sự kiện, ngôn ngữ): nó được sao chép thành dự án của riêng bạn để chơi, mổ xẻ và chỉnh sửa.
-
-1. Mở bản đồ trong trình chỉnh sửa địa hình và nhấn **Đối tượng…** để xem mỗi định nghĩa dựa trên thứ nào của trò chơi; đổi một con số hoặc một cái tên, lưu lại rồi đặt kết quả lên bản đồ.
-2. Nhấn **Chơi thử** để chơi bản đồ chỉ với gói này, không kèm nội dung nào khác của bạn.
-3. Phát hành gói trước, rồi đến bản đồ: cửa sổ phát hành sẽ gợi ý vật phẩm Workshop của gói làm vật phẩm bắt buộc.
-
-## Những gì mẫu không bao giờ có
-
-Mẫu không có ID vật phẩm Workshop thật, tài khoản Steam hay đường dẫn tuyệt đối nào: ID dự án được tạo mới trên máy của bạn và mọi tệp được đặt tên tương đối theo dự án.
 
 ## Dữ liệu di tích tùy chọn
 
@@ -81,3 +88,14 @@ Lớp tình báo tiếp tế địch chỉ hiện điểm đường và địa �
 Chơi tự do có tùy chọn mở rộng lều goblin hữu hạn, mặc định tắt. Trò chơi hỗn hợp hoặc chỉ goblin dành một vị trí trong số sào huyệt đã chọn cho lều và liên kết tối đa bốn lều có sẵn, không tăng tổng số. Chủng tộc khác không nhận nguồn mới. Chiến dịch dùng cấu hình của tác giả.
 
 Giàn giáo, kho và phế tích có hình dáng riêng cùng vải chuyển động; giảm chuyển động giữ vải đứng yên. Người vận chuyển chỉ gõ búa khi xây dựng thực sự tiến triển. Phát hiện đoàn và quan sát công trình, hoàn tất, phế tích có biểu tượng và âm thanh riêng. Thay đổi ẩn và tải không lặp thông báo. Biểu mẫu nhỏ và thông tin có thể cuộn, bảng thông tin cũng cuộn bằng bàn phím.
+
+## Những gì mẫu không bao giờ có
+
+Mẫu không có ID vật phẩm Workshop thật, tài khoản Steam hay đường dẫn tuyệt đối nào: ID dự án được tạo mới trên máy của bạn và mọi tệp được đặt tên tương đối theo dự án.
+
+## Đọc tiếp
+
+- [Làm sao để tạo bản đồ chơi được?](editors.md)
+- [Vì sao chưa thấy thay đổi?](plugins.md)
+- [Làm sao để đổi ngôn ngữ?](i18n.md)
+- [Wayward Crown](../index.md)

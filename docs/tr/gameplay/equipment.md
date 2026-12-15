@@ -1,10 +1,40 @@
 ---
 title: "Teçhizat ve Dükkanlar"
+description: "Gelir hazineye ne zaman ulaşır?"
 ---
 
-Maceraperestler, Kale yakınındaki dükkanlarda otomatik olarak teçhizat ve sarf malzeme satın alır.
+## Gelir hazineye ne zaman ulaşır?
 
----
+1. Kahramanların kendi ihtiyaçları vardır: handa ya da loncada dinlenme, demirciden silah ve zırh, pazardan iksir. Onlara hizmet eden bir kasaba sikkeyi döndürür; taç da her alışverişten payını alır.
+
+2. Dükkânlar tacın payını bir vergi tahsildarı gelip götürene dek kasalarında tutar. Kasasını öncelikle toplamak için bir dükkânı seçin; kasalarda bekleyen tutarı görmek için imleci Altın üzerine getirin.
+
+3. Altın boşta bekliyor. Her tıkanıklığa doğrudan gitmek için Krallık sekmesindeki (K) Bekleyen altın bölümünü açın.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Binalar](buildings.md)  ·  [Araştırma ve Yetenekler](../systems/research.md)  ·  [Rastgele Olaylar](../systems/events.md)
+
+</nav>
+
+## Alışveriş Davranışı
+
+Maceraperestler bir **Pazar** veya **Demirci**'nin 7 karo yakınında durduklarında otomatik olarak alışveriş yapar.
+
+Pazarda, şu sırayla:
+
+1. Yaralıysa yerinde bir şifa iksiri içer
+2. Ölüm Koruyucu Yüzük satın alır (Pazar Sv.3)
+3. Taşıdığı iksirleri yeniler (en fazla 3)
+4. Hız İksiri satın alır (Pazar Sv.2, en fazla 2)
+
+Demircide, karşılayabildikleri **bir sonraki** silah kademesini ve bir sonraki zırh kademesini satın alırlar; her ziyarette bir kademe, Demirci'nin seviyesine kadar.
+
+**Yalnızca dükkânlar satar.** Şato, loncalar ve hanlar hiçbir şey satmaz: teçhizata ya da iksire ihtiyacı olan bir kahraman bir Demirciye ya da bir Pazara yürür (aşağıdaki *Krallığın altını* bölümüne bakın).
+
+:::note[Vergi Geliri]
+Maceraperestler altın harcadığında (teçhizat, iksir, eğitim) veya kazandığında (öldürmeler, sandıklar), miktarın **%20**'si hazinenin vergisidir: Vergi Artışı sırasında %30, Karaborsa sırasında hiç. Bu vergi, bir vergi tahsildarı şatoya taşıyana kadar altının harcandığı binanın kasasında bekler.
+:::
 
 ## Teçhizat Sistemi
 
@@ -26,8 +56,6 @@ Sv.1 Demirci yalnızca Sv.1 teçhizat satabilir. Maceraperestlerinize daha iyi t
 | 1 | +3 | +2 | 100a | 100a |
 | 2 | +6 | +4 | 200a | 200a |
 | 3 | +9 | +6 | 300a | 300a |
-
----
 
 ## Sarf Malzemeler
 
@@ -67,29 +95,6 @@ Yalnızca bir Pazar Sv.2'ye ulaştığında satılır; bir maceraperest en fazla
 | **Ölüm Koruyucu Yüzük** | 500a | Bir ölümcül darbeyi engeller |
 
 Yalnızca bir Pazar Sv.3'e ulaştığında satılır.
-
----
-
-## Alışveriş Davranışı
-
-Maceraperestler bir **Pazar** veya **Demirci**'nin 7 karo yakınında durduklarında otomatik olarak alışveriş yapar.
-
-Pazarda, şu sırayla:
-
-1. Yaralıysa yerinde bir şifa iksiri içer
-2. Ölüm Koruyucu Yüzük satın alır (Pazar Sv.3)
-3. Taşıdığı iksirleri yeniler (en fazla 3)
-4. Hız İksiri satın alır (Pazar Sv.2, en fazla 2)
-
-Demircide, karşılayabildikleri **bir sonraki** silah kademesini ve bir sonraki zırh kademesini satın alırlar; her ziyarette bir kademe, Demirci'nin seviyesine kadar.
-
-**Yalnızca dükkânlar satar.** Şato, loncalar ve hanlar hiçbir şey satmaz: teçhizata ya da iksire ihtiyacı olan bir kahraman bir Demirciye ya da bir Pazara yürür (aşağıdaki *Krallığın altını* bölümüne bakın).
-
-:::note[Vergi Geliri]
-Maceraperestler altın harcadığında (teçhizat, iksir, eğitim) veya kazandığında (öldürmeler, sandıklar), miktarın **%20**'si hazinenin vergisidir: Vergi Artışı sırasında %30, Karaborsa sırasında hiç. Bu vergi, bir vergi tahsildarı şatoya taşıyana kadar altının harcandığı binanın kasasında bekler.
-:::
-
----
 
 ## Krallığın altını
 
@@ -133,3 +138,10 @@ Düşman maceracıların donanımı, kervanlara, vergi tahsildarlarına ve krali
 Nekromansırın Kemik Muhafızı, onu çağıranı takip eder ve yakındaki çatışmalardan sonra yanına döner. Ayrıntılar kimi takip ettiğini gösterir. Binaların çağırdığı muhafızlar kendi binalarında devriye gezmeye devam eder.
 
 <!-- gameplay-preparation:end -->
+
+## Sırada ne var?
+
+- [İnşaat neden durdu?](buildings.md)
+- [Araştırmayı nereden satın alırım?](../systems/research.md)
+- [Hangi karar bekleyebilir?](../systems/events.md)
+- [Wayward Crown](../index.md)

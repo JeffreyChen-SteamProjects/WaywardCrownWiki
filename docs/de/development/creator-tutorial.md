@@ -1,8 +1,19 @@
 ---
 title: "Ersteller-Tutorial"
+description: "Wie teste ich meine erste Mission?"
 ---
 
-Jede Vorlage beginnt in **Creator & Steam Workshop** (Hauptmenü, Kartenverwaltung oder Pluginverwaltung) und führt auf demselben Weg von **Neues Projekt** zu einem privaten Workshop-Artikel. Nur der letzte Schritt braucht Steam.
+## Wie teste ich meine erste Mission?
+
+**Frostfang-Beispiel (Inhaltspaket + Karte)** → **Inhalt validieren** → **Spieltest**
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Karten- und Kampagnen-Editor](editors.md)  ·  [Plugin-Entwicklung](plugins.md)  ·  [Internationalisierung](i18n.md)
+
+</nav>
+
+Prüfe Dateien und Ziel. Erst mit einem Klick auf „Veröffentlichung einreichen“ wird etwas an Steam gesendet.
 
 ## Die gemeinsamen Schritte
 
@@ -12,6 +23,14 @@ Jede Vorlage beginnt in **Creator & Steam Workshop** (Hauptmenü, Kartenverwaltu
 4. **Spieltest**: ein eigenes Spiel nur mit diesem Projekt und dem, was es benötigt. Sein Bericht nennt, was geladen wurde, und während es läuft Tickzeit, Speicher und Sprite-Atlas, eingestuft von in Ordnung bis zu hoch.
 5. **Exportieren…**: ein ZIP oder Ordner mit derselben Projekt-ID, zum Aufbewahren oder Teilen.
 6. **Im Workshop veröffentlichen**: Wähle bei laufendem Steam für einen ersten Test **Privat**, dann **Prüfen und durchsehen** und **Veröffentlichung einreichen**. Das Veröffentlichen testet das Laden nicht: Finde den Artikel unter **Workshop durchsuchen**, nutze **Abonnieren** und beobachte ihn unter **Abonnements**, bis er verfügbar ist.
+
+## Frostfang-Beispiel (ein fertiges Inhaltspaket und seine Karte)
+
+Die Vorlage ist ein fertiges Beispiel zum Auseinandernehmen: ein Inhaltspaket mit einer Heldenklasse (dem Frostwächter), einem Monster (dem Raureif-Yeti), der Halle, die die Klasse rekrutiert, dem Bau, aus dem das Monster kommt, zwei Fähigkeiten, einer Forschung und einem benannten Boss, jeweils mit eigenem Bild und Ton, und eine Karte, die das Paket voraussetzt und durch den Sieg über den Boss gewonnen wird. Dasselbe Fenster bietet auch für andere Workshop-Kategorien ein fertiges Beispiel an, jeweils als **Beispiel: <Kategorie>** (darunter eine Karte, eine Kampagne, eine Geschichte, eine Reihe von Herausforderungen sowie Pakete mit Forschung, Ereignissen und einer Sprache): Es wird als eigenes Projekt kopiert, zum Spielen, Auseinandernehmen und Ändern.
+
+1. Öffne die Karte im Geländeeditor und drücke **Objekte…**, um zu sehen, wie jede Definition auf einer des Spiels aufbaut; ändere eine Zahl oder einen Namen, speichere und platziere das Ergebnis auf der Karte.
+2. Drücke **Testspiel**, um die Karte mit dem Paket und sonst nichts von dir zu spielen.
+3. Veröffentliche zuerst das Paket, dann die Karte: Das Veröffentlichungsfenster schlägt das Workshop-Objekt des Pakets als erforderliches Objekt vor.
 
 ## Karte
 
@@ -29,6 +48,10 @@ Die Vorlage sind zwei Level, jedes mit einer eigenen Karte mit derselben Burg un
 2. **Spieltest** kann bei jedem Level beginnen.
 3. Abhängigkeiten: Nutzt ein Level die Einheiten eines Plugins, füge dessen Projekt unter **Abhängigkeiten** mit einem Versionsbereich wie `>=1.0.0, <2.0.0` hinzu.
 
+## Königreich-Mission (einzelnes Level: Briefing, Aufträge, Wellen, Boss)
+
+Die Vorlage ist ein Königreichslevel mit Einsatzbesprechung, Stadt, Bau, den Erkunden-, Töten- und Verteidigen-Flaggen der Krone, zwei angekündigten Wellen, einem benannten Boss und einem optionalen Fund. Zerlege sie Level für Level im Kampagnenpanel und folge dann den gemeinsamen Schritten.
+
 ## Plugin
 
 Die Vorlage enthält eine Heldenklasse, einen Gegner, ein Gebäude, das die Klasse anwirbt, eine Festung, die den Gegner schickt, eine Fähigkeit, eine Forschung, ein Ereignis, einen benannten Boss, einen Gelände-Skin und eine englische Sprachdatei, alles im eigenen Namensraum des Projekts.
@@ -45,22 +68,6 @@ Die Vorlage ist ein Ordner mit einem Plugin und einer zweistufigen Kampagne, die
 1. Die **Abhängigkeiten** der Kampagne nennen Projekt und Version des Plugins, daher nimmt ein Testspiel das Plugin mit.
 2. Veröffentliche zuerst das Plugin, dann die Kampagne: Das Veröffentlichungsfenster schlägt den Workshop-Artikel des Plugins als benötigten Artikel vor.
 3. Erhöhe die **Projektversion** des Plugins bei jeder Änderung; halte den Bereich der Kampagne weit genug, um sie anzunehmen.
-
-## Königreich-Mission (einzelnes Level: Briefing, Aufträge, Wellen, Boss)
-
-Die Vorlage ist ein Königreichslevel mit Einsatzbesprechung, Stadt, Bau, den Erkunden-, Töten- und Verteidigen-Flaggen der Krone, zwei angekündigten Wellen, einem benannten Boss und einem optionalen Fund. Zerlege sie Level für Level im Kampagnenpanel und folge dann den gemeinsamen Schritten.
-
-## Frostfang-Beispiel (ein fertiges Inhaltspaket und seine Karte)
-
-Die Vorlage ist ein fertiges Beispiel zum Auseinandernehmen: ein Inhaltspaket mit einer Heldenklasse (dem Frostwächter), einem Monster (dem Raureif-Yeti), der Halle, die die Klasse rekrutiert, dem Bau, aus dem das Monster kommt, zwei Fähigkeiten, einer Forschung und einem benannten Boss, jeweils mit eigenem Bild und Ton, und eine Karte, die das Paket voraussetzt und durch den Sieg über den Boss gewonnen wird. Dasselbe Fenster bietet auch für andere Workshop-Kategorien ein fertiges Beispiel an, jeweils als **Beispiel: <Kategorie>** (darunter eine Karte, eine Kampagne, eine Geschichte, eine Reihe von Herausforderungen sowie Pakete mit Forschung, Ereignissen und einer Sprache): Es wird als eigenes Projekt kopiert, zum Spielen, Auseinandernehmen und Ändern.
-
-1. Öffne die Karte im Geländeeditor und drücke **Objekte…**, um zu sehen, wie jede Definition auf einer des Spiels aufbaut; ändere eine Zahl oder einen Namen, speichere und platziere das Ergebnis auf der Karte.
-2. Drücke **Testspiel**, um die Karte mit dem Paket und sonst nichts von dir zu spielen.
-3. Veröffentliche zuerst das Paket, dann die Karte: Das Veröffentlichungsfenster schlägt das Workshop-Objekt des Pakets als erforderliches Objekt vor.
-
-## Was Vorlagen nie enthalten
-
-Eine Vorlage enthält keine echte Workshop-Artikel-ID, kein Steam-Konto und keinen absoluten Pfad: Projekt-IDs entstehen neu auf deinem Computer, und jede Datei wird relativ zum Projekt benannt.
 
 ## Optionale Ruinendaten
 
@@ -81,3 +88,14 @@ Die feindlichen Versorgungsinformationen zeigen nur beobachtete Wegpunkte und St
 Im freien Spiel ist eine endliche Goblinzelt-Erweiterung optional und zunächst ausgeschaltet. Gemischte oder Goblin-Spiele reservieren einen der gewählten Lagerplätze für ein Zelt und binden höchstens vier vorhandene Zelte ein; die Gesamtzahl bleibt gleich. Andere Völker erhalten keine künstliche Quelle. Kampagnen nutzen die Einstellungen des Autors.
 
 Gerüst, Depot und Ruine haben eigene Silhouetten und bewegten Stoff; reduzierte Bewegung hält ihn still. Der Kurier hämmert nur bei tatsächlichem Baufortschritt. Sichtung von Konvoi, Baustelle, Fertigstellung und Ruine hat eigene Symbole und Töne. Verborgene Änderungen und Laden wiederholen keine Meldung. Kleine Autorenformulare und Informationen sind scrollbar, das Informationsfeld auch per Tastatur.
+
+## Was Vorlagen nie enthalten
+
+Eine Vorlage enthält keine echte Workshop-Artikel-ID, kein Steam-Konto und keinen absoluten Pfad: Projekt-IDs entstehen neu auf deinem Computer, und jede Datei wird relativ zum Projekt benannt.
+
+## Weiterlesen
+
+- [Wie baue ich eine spielbare Karte?](editors.md)
+- [Warum sehe ich keine Änderungen?](plugins.md)
+- [Wie wechsle ich die Sprache?](i18n.md)
+- [Wayward Crown](../index.md)

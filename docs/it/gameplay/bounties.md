@@ -1,10 +1,23 @@
 ---
 title: "Sistema di taglie"
+description: "Perché nessuno accetta la taglia?"
 ---
 
-Le taglie sono il tuo principale mezzo per dirigere le azioni degli avventurieri. Piazza bandiere di taglia sulla mappa e imposta una ricompensa per attirare gli avventurieri in una posizione specifica.
+## Perché nessuno accetta la taglia?
 
----
+1. Piazza una bandiera di taglia per fissare il tuo prezzo. Apri il pannello Taglie, clicca Piazza taglia, poi clicca una casella, un nemico o un accampamento sulla mappa. Gli eroi decidono da sé se l'oro vale il rischio; seleziona la bandiera per vedere chi l'accetta e perché gli altri rifiutano.
+
+2. Nessuno ha ancora accettato la tua taglia. Seleziona la bandiera per vedere cosa serve a ciascun eroe e quale ricompensa lo convincerebbe.
+
+3. Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Avventurieri](adventurers.md)  ·  [Roccaforti nemiche](../systems/enemy-buildings.md)  ·  [Sistema di combattimento](../systems/combat.md)
+
+</nav>
+
+**Esplora** → **Uccidi** · Difendi · Avviso · Soccorri
 
 ## Tipi di taglie
 
@@ -14,6 +27,7 @@ Le taglie sono il tuo principale mezzo per dirigere le azioni degli avventurieri
 | **Eliminazione** | 200g | 0,8 | 0,9 | Elimina un bersaglio designato (nemico o Roccaforte nemica) |
 | **Difesa** | 200g | 0,5 | 0,6 | Pattuglia intorno all'edificio obiettivo fino allo scadere del timer |
 | **Avviso** | Costo di 50g | — | — | Segna un punto come zona vietata: non viene mai accettato né pagato; gli eroi sotto il livello 8 si tengono lontani da tutto ciò che si trova entro 25 caselle |
+| **Soccorri** | — | — | — | Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia. |
 
 ### Piazzare, aumentare e annullare
 
@@ -21,7 +35,12 @@ Le taglie sono il tuo principale mezzo per dirigere le azioni degli avventurieri
 - La ricompensa di una taglia già pubblicata può essere aumentata di +100g o +500g
 - L'annullamento rimborsa la ricompensa, tranne per una taglia di difesa la cui guardia è iniziata
 
----
+## Consigli strategici
+
+1. **Inizia con le taglie di esplorazione** — devi dissipare la nebbia di guerra per localizzare nemici e risorse
+2. **Piazza taglie di eliminazione vicino alle Roccaforti nemiche** — guida gli avventurieri a distruggere le minacce
+3. **Piazza taglie di difesa vicino agli edifici importanti** — le accettano gli altri avventurieri; le Guardie vi pattugliano già senza taglia
+4. **Regola le ricompense in base alla personalità degli avventurieri** — non devi pagare troppo per ogni taglia
 
 ## Come gli avventurieri scelgono le taglie
 
@@ -43,8 +62,6 @@ Ricompense e distanza sono scalate in base al livello dell'avventuriero, e alcun
 - Aumentare la ricompensa può persuadere gli avventurieri riluttanti ad accettare una taglia
 :::
 
----
-
 ## Meccaniche della taglia di difesa
 
 Le taglie di difesa richiedono agli avventurieri di **pattugliare continuamente** vicino al bersaglio:
@@ -54,8 +71,6 @@ Le taglie di difesa richiedono agli avventurieri di **pattugliare continuamente*
 | Tempo di pattuglia richiesto | 12 secondi |
 
 Dopo aver accettato una taglia di difesa, l'avventuriero pattuglia avanti e indietro vicino al bersaglio. Una volta accumulato abbastanza tempo di pattuglia, la taglia viene completata: gli eroi al loro posto si dividono la ricompensa, e ciascuno guadagna 25 XP se durante la guardia un nemico è arrivato a vista.
-
----
 
 ## Meccaniche della taglia di eliminazione
 
@@ -68,17 +83,6 @@ Una volta eliminato il bersaglio, la taglia viene completata automaticamente. Gl
 
 - La ricompensa viene divisa equamente tra gli eroi che detengono la taglia entro 20 caselle dal bersaglio, e ciascuno di loro guadagna 30 XP; nessun tratto la aumenta
 - Contro una Roccaforte nemica, gli avventurieri si radunano prima a circa 22 caselle di distanza sul lato del Castello e attaccano insieme quando ne sono arrivati 2–5 (in base alla dimensione della roccaforte), oppure 24 secondi dopo che il primo avventuriero ha accettato la taglia
-
----
-
-## Consigli strategici
-
-1. **Inizia con le taglie di esplorazione** — devi dissipare la nebbia di guerra per localizzare nemici e risorse
-2. **Piazza taglie di eliminazione vicino alle Roccaforti nemiche** — guida gli avventurieri a distruggere le minacce
-3. **Piazza taglie di difesa vicino agli edifici importanti** — le accettano gli altri avventurieri; le Guardie vi pattugliano già senza taglia
-4. **Regola le ricompense in base alla personalità degli avventurieri** — non devi pagare troppo per ogni taglia
-
----
 
 ## Regole delle taglie
 
@@ -94,3 +98,10 @@ La ricompensa resta nella taglia dal momento dell'affissione:
 - **Soccorso**: una taglia di soccorso si pone su un esattore o una carovana e lo segue. Gli eroi che la accettano lo raggiungono e gli restano accanto; con una scorta smette di fuggire dai mostri e prosegue il suo giro mentre loro combattono. Quando è stato scortato per 4 secondi lungo la strada e si trova al castello (una carovana: o alla sua stazione commerciale) senza mostri entro 8 caselle, la taglia viene divisa in parti uguali tra chi la detiene e gli sta accanto; aspettare accanto a uno che non è partito non conta. Dà fama ed esperienza solo se era ferito o se un mostro è arrivato a vista, e restituisce la ricompensa se viene perduto. Un doppio clic su un esattore o una carovana ne pone una.
 - **Pannello di affissione**: mostra quanto paga ora il tesoro e, puntando la mappa, quale sarebbe il bersaglio della taglia. Quando un clic potrebbe indicare più cose (mostri ammassati per una taglia di uccisione, portatori per una di soccorso, più eroi feriti sotto il puntatore per un incantesimo rivolto a un eroe), compare un elenco e la taglia o l'incantesimo va a quello scelto.
 - **Taglie concesse**: una mappa o un livello di campagna può affiggere da sé una taglia per la corona; non costa nulla al tesoro e non restituisce nulla.
+
+## Continua a leggere
+
+- [Perché un eroe lascia il gruppo?](adventurers.md)
+- [Come fermo le incursioni?](../systems/enemy-buildings.md)
+- [C’è una via di fuga?](../systems/combat.md)
+- [Wayward Crown](../index.md)

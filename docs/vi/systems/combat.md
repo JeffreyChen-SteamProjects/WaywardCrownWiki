@@ -1,50 +1,27 @@
 ---
 title: "Hệ thống chiến đấu"
+description: "Có đường rút lui không?"
 ---
 
-Chiến đấu hoàn toàn tự động. Nhà phiêu lưu và kẻ thù giao chiến bất cứ khi nào họ ở trong tầm tấn công của nhau.
+## Có đường rút lui không?
 
----
+1. Tính cách, tốc độ và đường lui ảnh hưởng đến cơn thịnh nộ. Anh hùng nổi giận sẽ không chạy. Hãy bảo vệ tân binh bằng sắc lệnh.
 
-## Luồng chiến đấu
+2. Những anh hùng từng sát cánh chiến đấu sẽ nhớ đến nhau. Xem bảng anh hùng để biết đồng đội và tình trạng của họ; đồng đội luôn bọc lót cho nhau.
 
-1. **Phát hiện** — Nhà phiêu lưu phát hiện kẻ thù trong tầm nhìn (nó quan sát xung quanh vài lần mỗi giây)
-2. **Tiếp cận** — Nếu kẻ thù trong tầm nhìn nhưng ngoài tầm tấn công, nhà phiêu lưu truy đuổi
-3. **Tấn công** — Khi ở trong tầm tấn công, cả hai bên bắt đầu chiến đấu
-4. **Giải quyết** — Đòn đánh trúng mỗi giây một lần
+3. Cờ cứu hộ thu hút người hộ tống. Xem cơ hội thắng rồi ban lệnh săn.
 
----
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Nhà phiêu lưu](../gameplay/adventurers.md)  ·  [Kẻ thù](../gameplay/enemies.md)  ·  [Hệ thống truy nã](../gameplay/bounties.md)
+
+</nav>
 
 ## Tính toán sát thương
-
-### Nhà phiêu lưu tấn công kẻ thù
-
-| Loại | Sát thương |
-|------|---------------------|
-| Cận chiến | Gấp đôi tấn công của nó (ATK × 2) |
-| Tầm xa | Tấn công của nó (ATK), do đạn mang đi |
-
-### Kẻ thù tấn công nhà phiêu lưu
-
-Sát thương = (ATK của kẻ thù + ngẫu nhiên từ 0 đến 2) × 2
 
 ### Phòng thủ
 
 Sát thương nhận vào = sát thương trừ đi DEF của mục tiêu, nhưng luôn ít nhất là 1
-
-### Né tránh
-
-| Nguồn | Tỷ lệ né |
-|-------|----------|
-| Né tránh cơ bản của nhà phiêu lưu | 10% + 1% × AGI (≤ 70%) |
-| Né tránh cơ bản kẻ thù | 5% |
-| Kỹ năng "Né tránh" Xạ thủ | +15% |
-| Kẻ trộm: Né tránh | +10% |
-| Kẻ trộm: Vũ điệu bóng tối | +18% |
-| Xạ thủ: Phá Phong | +25% |
-| Nhà thám hiểm đang bỏ chạy | ít nhất 60% (dùng tỉ lệ của chính họ nếu cao hơn) |
-
----
 
 ## Hệ thống đạn
 
@@ -63,8 +40,6 @@ Mỗi đơn vị chiến đấu từ xa bắn một loại đạn riêng, nên n
 
 Đạn bay về phía mục tiêu sau khi được bắn ra và gây sát thương khi trúng. Mỗi loại được vẽ theo hướng nó bay: viên bay lên phía trên bản đồ được nhìn từ phía sau, viên bay ngang được nhìn từ bên cạnh.
 
----
-
 ## Tháp bắn tên
 
 Tháp bắn tên là công trình phòng thủ tự động:
@@ -76,8 +51,6 @@ Tháp bắn tên là công trình phòng thủ tự động:
 | Tăng theo cấp | Tăng theo cấp độ |
 
 Tháp bắn tên tự động tấn công kẻ thù gần nhất trong tầm.
-
----
 
 ## Phần thưởng kinh nghiệm
 
@@ -94,23 +67,7 @@ Tháp bắn tên tự động tấn công kẻ thù gần nhất trong tầm.
 Mỗi lần nhà phiêu lưu đánh trúng kẻ thù — dù bằng cận chiến hay đạn — họ nhận được 1/5 XP tiêu diệt của kẻ thù đó. Điều này đảm bảo nhà phiêu lưu kiếm được kinh nghiệm ngay cả khi không giết được mục tiêu.
 :::
 
----
-
 ## AI chiến đấu
-
-### Điều kiện bỏ chạy của nhà phiêu lưu
-
-- Dưới 30% máu
-- Xác suất bỏ chạy bị ảnh hưởng bởi đặc điểm tính cách An toàn
-- Tên trộm đang đi cướp hoặc đang cướp một thành trì sẽ so sánh mọi quái vật trong tầm nhìn (và quanh thành trì) với sức mạnh của mình; nếu thấy không thắng được, nó bỏ vàng và bỏ chạy
-- Anh hùng đang giao chiến sẽ không tìm cách trộm: chừng nào trận đánh chưa xong, nó không bắt đầu vụ trộm nào và không lấy vàng. Vụ trộm đang làm dở được tạm gác, đánh xong nó mới cân nhắc lại xem có dám làm tiếp không
-
-### Sử dụng thuốc
-
-| Điều kiện | Hành vi |
-|-----------|---------|
-| HP < 30% | Sử dụng thuốc khẩn cấp |
-| HP < 50% | Sử dụng thuốc |
 
 ### Ưu tiên mục tiêu của kẻ thù
 
@@ -125,3 +82,10 @@ Chất độc giữ thời gian còn lại, thời điểm gây sát thương ti
 Nhiệm vụ có tối đa tám giai đoạn theo thứ tự với mục tiêu bắt buộc và tùy chọn. Giai đoạn hoàn tất và kết quả tùy chọn được lưu; thất bại mục tiêu phụ không chặn chiến thắng cơ bản. Địch và cứ điểm chỉ định phải thực sự chết: xóa mục tiêu còn sống không hoàn thành mục tiêu. Bảo vệ theo đơn vị hoặc công trình đồng minh ban đầu tới hết nhiệm vụ, không chấp nhận thay thế. Tác giả dùng danh tiếng, đợt địch hữu hạn và danh sách mục tiêu; tham chiếu thiếu bị từ chối trước khi chơi.
 
 **Nhà giả kim · Hội giả kim** — 230 Vàng, HP 750, Lv.2 → 320, Lv.3 → 480. Tầm ném 8 ô. Ưu tiên chỉ giải độc cho đồng minh. Độc bán kính 2 ô, tối đa 8 kẻ địch trong 5 giây, 4 HP/giây. Tối đa 6 lọ, mỗi lọ 30 vàng tại chợ hoặc hội. Độc lên trùm có giới hạn; hết thuốc vẫn phóng kim.
+
+## Đọc tiếp
+
+- [Vì sao anh hùng rời nhóm?](../gameplay/adventurers.md)
+- [Kẻ địch nào nguy hiểm hơn?](../gameplay/enemies.md)
+- [Sao không ai nhận nhiệm vụ?](../gameplay/bounties.md)
+- [Wayward Crown](../index.md)

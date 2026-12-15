@@ -1,10 +1,40 @@
 ---
 title: "Wyposażenie i sklepy"
+description: "Kiedy dochód trafi do skarbca?"
 ---
 
-Poszukiwacze przygód automatycznie kupują wyposażenie i materiały eksploatacyjne w sklepach w pobliżu Zamku.
+## Kiedy dochód trafi do skarbca?
 
----
+1. Bohaterowie mają własne potrzeby: odpoczynek w karczmie lub gildii, broń i pancerz z kuźni, mikstury z targu. Miasto, które im służy, utrzymuje obieg monety, a korona bierze dolę z każdego zakupu.
+
+2. Sklepy trzymają udział korony w kasie, póki poborca nie zaniesie go do zamku. Zaznacz sklep, by opróżnić jego kasę w pierwszej kolejności; najedź na Złoto, by zobaczyć, ile czeka w kasach.
+
+3. Złoto leży bezczynnie. Otwórz kartę Królestwo (K) w sekcji Zatrzymane złoto, aby przeskoczyć wprost do każdego zatoru.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Budynki](buildings.md)  ·  [Badania i umiejętności](../systems/research.md)  ·  [Losowe wydarzenia](../systems/events.md)
+
+</nav>
+
+## Zachowanie zakupowe
+
+Poszukiwacze przygód automatycznie robią zakupy, gdy zatrzymają się w promieniu 7 kafelków od **Targu** lub **Kuźni**.
+
+Na Targu, w tej kolejności:
+
+1. Wypijają na miejscu miksturę leczniczą, jeśli są ranni
+2. Kupują Pierścień ochrony przed śmiercią (Targ Lv.3)
+3. Uzupełniają noszone mikstury (do 3)
+4. Kupują Mikstury szybkości (Targ Lv.2, do 2)
+
+W Kuźni kupują **następny** poziom broni i następny poziom zbroi, na który ich stać, po jednym poziomie na wizytę, do poziomu Kuźni.
+
+**Sprzedają tylko sklepy.** Zamek, gildie i karczmy niczego nie sprzedają: bohater, który potrzebuje ekwipunku lub mikstur, idzie do Kuźni albo na Targ (zob. *Złoto królestwa* poniżej).
+
+:::note[Dochód podatkowy]
+Za każdym razem, gdy poszukiwacze przygód wydają złoto (wyposażenie, mikstury, nauka) lub je zdobywają (zabójstwa, skrzynie), **20%** kwoty to podatek dla skarbca: 30% podczas wydarzenia Podwyżka podatków, nic podczas wydarzenia Czarny rynek. Czeka on w kasie budynku, w którym wydano złoto, aż poborca podatków zaniesie go do zamku.
+:::
 
 ## System wyposażenia
 
@@ -26,8 +56,6 @@ Kuźnia Lv.1 może sprzedawać tylko wyposażenie Lv.1. Aby dać swoim poszukiwa
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Materiały eksploatacyjne
 
@@ -67,29 +95,6 @@ Sprzedawana dopiero, gdy Targ osiągnie Lv.2; poszukiwacz przygód nosi najwyże
 | **Pierścień ochrony przed śmiercią** | 500g | Blokuje jedno śmiertelne trafienie |
 
 Sprzedawany dopiero, gdy Targ osiągnie Lv.3.
-
----
-
-## Zachowanie zakupowe
-
-Poszukiwacze przygód automatycznie robią zakupy, gdy zatrzymają się w promieniu 7 kafelków od **Targu** lub **Kuźni**.
-
-Na Targu, w tej kolejności:
-
-1. Wypijają na miejscu miksturę leczniczą, jeśli są ranni
-2. Kupują Pierścień ochrony przed śmiercią (Targ Lv.3)
-3. Uzupełniają noszone mikstury (do 3)
-4. Kupują Mikstury szybkości (Targ Lv.2, do 2)
-
-W Kuźni kupują **następny** poziom broni i następny poziom zbroi, na który ich stać, po jednym poziomie na wizytę, do poziomu Kuźni.
-
-**Sprzedają tylko sklepy.** Zamek, gildie i karczmy niczego nie sprzedają: bohater, który potrzebuje ekwipunku lub mikstur, idzie do Kuźni albo na Targ (zob. *Złoto królestwa* poniżej).
-
-:::note[Dochód podatkowy]
-Za każdym razem, gdy poszukiwacze przygód wydają złoto (wyposażenie, mikstury, nauka) lub je zdobywają (zabójstwa, skrzynie), **20%** kwoty to podatek dla skarbca: 30% podczas wydarzenia Podwyżka podatków, nic podczas wydarzenia Czarny rynek. Czeka on w kasie budynku, w którym wydano złoto, aż poborca podatków zaniesie go do zamku.
-:::
-
----
 
 ## Złoto królestwa
 
@@ -133,3 +138,10 @@ Wyposażenie wpływa na obrażenia zadawane przez wrogich poszukiwaczy przygód 
 Kościany strażnik nekromanty podąża za swoim przywoływaczem i wraca do niego po pobliskiej walce. Szczegóły pokazują, za kim podąża. Strażnicy przywołani przez budynki nadal patrolują swój budynek.
 
 <!-- gameplay-preparation:end -->
+
+## Czytaj dalej
+
+- [Dlaczego budowa stoi?](buildings.md)
+- [Gdzie kupić badania?](../systems/research.md)
+- [Która decyzja może poczekać?](../systems/events.md)
+- [Wayward Crown](../index.md)

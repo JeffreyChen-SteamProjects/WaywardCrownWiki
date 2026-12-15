@@ -1,119 +1,23 @@
 ---
 title: "Pierwsze kroki"
+description: "Co zbudować najpierw?"
 ---
 
-## Twoja rola
+## Co zbudować najpierw?
 
-Jesteś zarządcą Wayward Crown. **Nie możesz** bezpośrednio kontrolować ruchu ani ataków żadnego poszukiwacza przygód — działają oni samodzielnie na podstawie swojej osobowości, potrzeb i aktualnego stanu.
+1. Bohaterowie przychodzą sami, o ile postawisz im dach nad głową. Otwórz panel Budynki (F1) po lewej i postaw obok zamku gildię, np. Koszary, Chatę łowcy lub Wieżę maga. Rekruci zjawią się automatycznie.
 
-Co możesz robić:
+2. Wystaw flagę zlecenia, aby podać swoją cenę. Otwórz panel Zlecenia, kliknij Wystaw zlecenie, a potem wskaż pole, wroga lub obóz na mapie. Bohaterowie sami ocenią, czy moneta warta jest ryzyka; zaznacz flagę, by zobaczyć, kto ją podejmie i dlaczego reszta odmawia.
 
-- Umieszczać **flagi zleceń**, aby przyciągać poszukiwaczy przygód do określonych lokalizacji za pomocą nagród w złocie
-- Budować **budynki** do rekrutacji określonych klas oraz zapewnienia wyposażenia i miejsc odpoczynku
-- Zlecać **prace terenowe** pole po polu na stronie Teren: drogi, góry, kopanie pod ziemią, trawę, drzewa i kwiaty; robią je wieśniacy, krasnoludy i druidzi
-- Badać umiejętności w **Bibliotece**, aby wzmocnić wszystkich poszukiwaczy przygód
-- Zarządzać **ekonomią**, aby utrzymać równowagę między przychodami a wydatkami, dzięki czemu gildia będzie działać
+3. Bohaterowie wydają własne złoto w twoich sklepach, a udział korony czeka w kasie każdego sklepu, aż poborca zaniesie go do zamku. Postaw Targ blisko zamku: zarabia też złoto sam z siebie.
 
----
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
-## Twoja pierwsza gra
+[Budynki](buildings.md)  ·  [System zleceń](bounties.md)  ·  [Tryb kampanii](../systems/campaigns.md)
 
-Menu główne ma dwie kolumny. Każda pozycja to kafelek: obrazek z krótkim podpisem pod spodem. Najedź na niego myszą, a zobaczysz pełną nazwę i klawisz z cyfrą, który go otwiera. Najpierw jest **Graj**, w trzech kartach: **Na początek** (samouczek i kampania fabularna), **Tryby gry** (wyzwania, zestawienia bojowe, wyzwania z bossami, wyprawa, Kampanie i wolna gra) oraz **Kontynuuj** (wczytywanie). **Narzędzia** mają własną kartę z edytorami, pluginami, Warsztatem i przeglądarką zasobów. Ustawienia, Licencje i Wyjście stoją na dole, w rzędzie mniejszych przycisków. **Kampanie** pokazują wszystkie, które masz; wybierz jedną, a otworzy się na swojej pergaminowej mapie. Na klawiaturze strzałki przechodzą między przyciskami, Enter otwiera wybrany, 1–9 otwierają pierwsze dziewięć, a Esc, tak jak przycisk Wyjście, pyta, zanim wyjdziesz z gry.
+</nav>
 
-### 1. Początkowa budowa
-
-Zaczynasz grę z **1500 złota** i zamkiem. Buduj w tej kolejności:
-
-1. **Koszary** (150g) — Rekrutują wojowników, twoją najbardziej podstawową siłę bojową
-2. **Targ** (300g) — Zapewnia stały dochód podatkowy
-3. **Karczma** (120g) — Pozwala rannym poszukiwaczom przygód odpoczywać i regenerować HP
-4. **Posterunek strażnika** (120g) — Rekrutuje strażników do patrolowania i ochrony budynków
-
-W menu budowy (F1) każdy budynek to krótki wiersz: obrazek, nazwa i cena. Najedź kursorem, by przeczytać, do czego służy, albo włącz **Szczegóły** obok wyszukiwania, a zobaczysz to pod każdą nazwą.
-
-:::tip[Wskazówki dotyczące umieszczania budynków]
-Podczas umieszczania budynków pojawia się podgląd planu: **niebieski** oznacza, że lokalizacja jest prawidłowa, **czerwony** oznacza, że nie jest. Budynki wymagają zbadanego, suchego terenu, co najmniej 14 kafelków od Zamku i 3 kafelków od innych budynków.
-:::
-
-### 2. Wystawiaj zlecenia
-
-Otwórz stronę Zlecenia po lewej (F2), aby umieścić flagi na mapie:
-
-- **Zlecenie eksploracji** — Odsłania mgłę wojny i odkrywa nowe obszary
-- **Zlecenie eliminacji** — Wysyła poszukiwaczy przygód do wyeliminowania wyznaczonego celu
-- **Zlecenie obrony** — Przydziela poszukiwaczy przygód do patrolowania i pilnowania jednego z twoich budynków lub Zamku
-
-:::note[Nagrody za zlecenia]
-Im wyższa nagroda, tym więcej poszukiwaczy przygód będzie chętnych ją podjąć. Ale miej oko na budżet!
-:::
-
-### 3. Obserwuj i dostosowuj się
-
-Poszukiwacze przygód automatycznie:
-
-- Kupują mikstury i wyposażenie w sklepach w pobliżu zamku
-- Przyjmują zlecenia pasujące do ich osobowości
-- Walczą z wrogami, gdy ich napotkają
-- Wracają odpoczywać, gdy ich HP jest niskie
-- Eksplorują nieznane obszary i grabią skrzynie ze skarbami
-
-### 4. Reaguj na zagrożenia
-
-W miarę postępu gry będą występować różne losowe wydarzenia:
-
-- **Inwazja potworów**: Duża fala wrogów atakuje zamek
-- **Krwawy księżyc**: Siła ataku wrogów wzrasta
-- **Gniazdo smoka**: W oddali pojawia się gniazdo smoka, które trzeba zniszczyć
-
-Upewnij się, że masz wystarczającą liczbę wojowników i wież strzelniczych do obrony!
-
----
-
-## Zarządzanie ekonomią
-
-### Źródła dochodu
-
-| Źródło | Kwota | Częstotliwość |
-|--------|-------|---------------|
-| Dochód z Targu | 30g × poziom Targu | Co 72 sekundy czasu gry |
-| Podatek | 20% tego, co poszukiwacze przygód wydają lub zarabiają | Gdy poszukiwacze przygód kupują, uczą się, zabijają lub otwierają skrzynie |
-
-Podatki i dochód z Targu czekają w kasie budynku, aż poborca podatków zaniesie je do zamku.
-
-### Główne wydatki
-
-| Pozycja | Koszt |
-|---------|-------|
-| Budowa budynków | 0 – 300g (każda kolejna kopia danego typu kosztuje o 50% więcej) |
-| Ulepszanie budynków | 140 – 600g |
-| Nagrody za zlecenia | Niestandardowe (domyślnie 200g) |
-| Badanie umiejętności | 150 – 900g |
-| Prace terenowe | 4 – 25 zł. za pole (całość wraca, jeśli cofniesz przed pracą) |
-
-:::caution[Ostrzeżenie]
-Gildia nie może funkcjonować, jeśli wydatki przewyższają dochody. Priorytetowo buduj Targi, aby zapewnić stabilne źródło przychodów.
-:::
-
----
-
-## Ustawienia trudności
-
-Możesz dostosować poniższe parametry, rozpoczynając nową grę:
-
-| Ustawienie | Opis | Domyślnie |
-|-----------|------|-----------|
-| Współczynnik wrogów | Liczba wrogów na poszukiwacza przygód | 2 |
-| Mnożnik HP wrogów | Mnożnik HP wrogów | 1.0x |
-| Mnożnik złota | Mnożnik zarobków złota | 1.0x |
-| Twierdze wrogów | Liczba twierdz wrogów na mapie | 3 |
-| Rozmiar mapy | Długość krawędzi mapy (250 – 1000) | 1000 |
-| Rasa twierdz w piaskownicy | Ogranicza generowane twierdze do jednej rasy | Dowolny (losowy) |
-| Trudność piaskownicy | Łatwy, Normalny lub Trudny: o jednego najeźdźcę mniej lub o dwóch więcej w każdym najeździe z leża | Normalny |
-| Wyzwanie z bossem | Wódz Zgrzytokieł przychodzi raz, po 20 minutach | Wyłączone |
-
-Łatwy i trudny nigdy nie zmieniają zdrowia wrogów: łatwy odejmuje jednego najeźdźcę z każdego najazdu z leża, trudny dodaje dwóch; na poziomie kampanii, którego trudność wybiera się na ekranie misji, fala ze skryptu ma ponadto 75% lub 125% swojej wielkości, a poziom zaczyna się ze 125% lub 85% swojego złota. Gdy nie ma żadnej gildii ani złota na nową, korona pokrywa różnicę (najwyżej raz na pięć minut). Trudność ustala też, ile czasu ma królestwo, by przygotować się na presje, które samo na siebie ściąga, zarówno spokojny początek, jak i ostrzeżenie przed nadejściem stada: 125% zwykłego czasu na łatwym, 80% na trudnym. Ostrzeżenie przychodzi zawsze.
-
----
+Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. Kółko myszy przybliża i oddala.
 
 ## Sterowanie
 
@@ -170,3 +74,27 @@ Możesz dostosować poniższe parametry, rozpoczynając nową grę:
 Każdy klawisz powyżej poza Esc można zmienić w Ustawienia > Klawisze; klawisz przypisany dwóm czynnościom działa dla pierwszej na liście, a ustawienia o tym mówią; klawisz już zajęty jest odrzucany. Cyfra z klawiatury numerycznej liczy się jako cyfra. Przytrzymany klawisz działa raz.
 
 Krótka wskazówka przychodzi, gdy po raz pierwszy można zrobić coś nowego: budowa, kasa do opróżnienia, zlecenie, którego nikt nie bierze, zamek gotowy do rozbudowy, droga do obrania, specjalizacja do wyboru, gotowe zaklęcie. Każda przychodzi raz, zostaje w kronice do ponownego przeczytania, ustawienie doradcy trzyma ją poza powiadomieniami, a Ustawienia > Pokaż wskazówki ponownie przywraca wszystkie. Późniejsze przychodzą razem z systemami, do których należą: warstwy mapy, gdy znane jest legowisko, kolejność prac ekipy, gdy prace się piętrzą, wstrzymane złoto, presja, którą królestwo samo na siebie ściągnęło, bohater, którego gildii już nie ma, bohater myślący o odejściu.
+
+## Ustawienia trudności
+
+Możesz dostosować poniższe parametry, rozpoczynając nową grę:
+
+| Ustawienie | Opis | Domyślnie |
+|-----------|------|-----------|
+| Współczynnik wrogów | Liczba wrogów na poszukiwacza przygód | 2 |
+| Mnożnik HP wrogów | Mnożnik HP wrogów | 1.0x |
+| Mnożnik złota | Mnożnik zarobków złota | 1.0x |
+| Twierdze wrogów | Liczba twierdz wrogów na mapie | 3 |
+| Rozmiar mapy | Długość krawędzi mapy (250 – 1000) | 1000 |
+| Rasa twierdz w piaskownicy | Ogranicza generowane twierdze do jednej rasy | Dowolny (losowy) |
+| Trudność piaskownicy | Łatwy, Normalny lub Trudny: o jednego najeźdźcę mniej lub o dwóch więcej w każdym najeździe z leża | Normalny |
+| Wyzwanie z bossem | Wódz Zgrzytokieł przychodzi raz, po 20 minutach | Wyłączone |
+
+Łatwy i trudny nigdy nie zmieniają zdrowia wrogów: łatwy odejmuje jednego najeźdźcę z każdego najazdu z leża, trudny dodaje dwóch; na poziomie kampanii, którego trudność wybiera się na ekranie misji, fala ze skryptu ma ponadto 75% lub 125% swojej wielkości, a poziom zaczyna się ze 125% lub 85% swojego złota. Gdy nie ma żadnej gildii ani złota na nową, korona pokrywa różnicę (najwyżej raz na pięć minut). Trudność ustala też, ile czasu ma królestwo, by przygotować się na presje, które samo na siebie ściąga, zarówno spokojny początek, jak i ostrzeżenie przed nadejściem stada: 125% zwykłego czasu na łatwym, 80% na trudnym. Ostrzeżenie przychodzi zawsze.
+
+## Czytaj dalej
+
+- [Dlaczego budowa stoi?](buildings.md)
+- [Dlaczego nikt nie przyjmuje zlecenia?](bounties.md)
+- [Czego wymaga kolejna misja?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

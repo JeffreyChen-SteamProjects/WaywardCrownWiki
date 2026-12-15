@@ -1,10 +1,23 @@
 ---
 title: "Map and Campaign Editors"
+description: "How do I make a playable map?"
 ---
 
-Wayward Crown includes built-in map and campaign editors that let you create custom levels and scenarios.
+## How do I make a playable map?
 
----
+Place the castle and leave a route from its gate to the goal. Save and play the map. Check that a hero can stand beside the target before adding scenery, chests and extra enemies.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Maps and Terrain](../systems/maps.md)  ·  [Creator Tutorial](creator-tutorial.md)  ·  [Plugin Development](plugins.md)
+
+</nav>
+
+1. Choose a project, then click a tile or drag across the map.
+
+2. Pick a decoration to place it, or drag and release to paint roads. Use Select → Move to reposition placed objects. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road styles without deleting new roads. The map editor shares these tools; editor-placed decorations have no refund value.
+
+3. Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to zoom.
 
 ## Map Editor
 
@@ -83,8 +96,6 @@ The editors list these by name, in your language.
 
 A campaign keeps its name, author and description, every level's settings and one map for each level together, in a folder of its own; the map manager exports and imports it whole.
 
----
-
 ## Sharing Custom Content
 
 - Maps and campaigns are shared with the map manager's export and import
@@ -108,3 +119,10 @@ Select a decoration to place it, or drag a road stroke and release to apply. Sel
 
 Free road appearances use ordinary road speed. Drag and release to paint; clearing keeps the road. Road surfaces follow slopes and changes in terrain height.
 <!-- town-beautification:end -->
+
+## Read next
+
+- [Why can I see the goal but nobody can reach it?](../systems/maps.md)
+- [How do I test my first mission?](creator-tutorial.md)
+- [Why did enabling a pack change nothing?](plugins.md)
+- [Wayward Crown Player Guide](../index.md)

@@ -1,8 +1,19 @@
 ---
 title: "Tutorial do criador"
+description: "Como testar a primeira missão?"
 ---
 
-Todo modelo começa em **Criador e Workshop Steam** (menu principal, gerenciador de mapas ou gerenciador de plugins) e segue o mesmo caminho de **Novo projeto** até um item privado da Oficina. Só o último passo precisa da Steam.
+## Como testar a primeira missão?
+
+**Exemplo Frostfang (pacote de conteúdo + mapa)** → **Validar conteúdo** → **Teste de jogo**
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Editores de Mapas e Campanhas](editors.md)  ·  [Desenvolvimento de Plugins](plugins.md)  ·  [Internacionalização](i18n.md)
+
+</nav>
+
+Revise os arquivos e o destino. Nada é enviado ao Steam até você clicar em Enviar publicação.
 
 ## Os passos comuns
 
@@ -12,6 +23,14 @@ Todo modelo começa em **Criador e Workshop Steam** (menu principal, gerenciador
 4. **Teste de jogo**: uma partida separada só com este projeto e o que ele exige. O relatório lista o que carregou e, enquanto roda, o tempo de tick, a memória e o atlas de sprites, classificados de ok a pesado demais.
 5. **Exportar…**: um ZIP ou uma pasta com o mesmo ID de projeto, para guardar ou compartilhar.
 6. **Publicar na Oficina**: com a Steam aberta, escolha **Privado** num primeiro teste e depois **Verificar e revisar** e **Enviar publicação**. Publicar não testa o carregamento: encontre o item em **Navegar pela Oficina**, use **Inscrever-se** e acompanhe-o em **Assinaturas** até ficar disponível.
+
+## Exemplo Frostfang (um pacote de conteúdo pronto e seu mapa)
+
+O modelo é um exemplo pronto para desmontar: um pacote de conteúdo com uma classe de herói (o Guardião da Geada), um monstro (o Yeti da Geada), o salão que recruta a classe, o covil de onde vem o monstro, duas habilidades, uma pesquisa e um chefe nomeado, cada um com imagem e som próprios, e um mapa que exige o pacote e é vencido ao derrotar o chefe. A mesma janela também oferece um exemplo pronto para outras categorias da Oficina, cada um como **Exemplo: <categoria>** (entre eles um mapa, uma campanha, uma história, um conjunto de desafios e pacotes de pesquisa, de eventos e de um idioma): ele é copiado como projeto seu, para jogar, desmontar e alterar.
+
+1. Abra o mapa no editor de terreno e pressione **Objetos…** para ver como cada definição se baseia em uma do jogo; mude um número ou um nome, salve e coloque o resultado no mapa.
+2. Pressione **Testar** para jogar o mapa com o pacote e nada mais seu.
+3. Publique primeiro o pacote e depois o mapa: a janela de publicação sugere o item da Oficina do pacote como item necessário.
 
 ## Mapa
 
@@ -29,6 +48,10 @@ O modelo tem duas fases, cada uma com o próprio mapa com o mesmo castelo e baú
 2. **Teste de jogo** pode começar em qualquer fase.
 3. Dependências: quando uma fase usa unidades de um plugin, adicione o projeto desse plugin em **Dependências** com uma faixa de versões como `>=1.0.0, <2.0.0`.
 
+## Missão de reino (fase única: instruções, recompensas, ondas, chefe)
+
+O modelo é uma fase de reino com um briefing, uma cidade, um covil, as bandeiras de Explorar, Matar e Defender da coroa, duas ondas anunciadas, um chefe com nome e um achado opcional. Desmonte-o fase por fase no painel da campanha e depois siga os passos comuns.
+
 ## Plug-in
 
 O modelo tem uma classe de herói, um inimigo, uma construção que recruta a classe, uma fortaleza que envia o inimigo, uma habilidade, uma pesquisa, um evento, um chefe com nome, uma aparência de tile e um arquivo de idioma inglês, tudo no espaço de nomes do próprio projeto.
@@ -45,22 +68,6 @@ O modelo é uma pasta com um plugin e uma campanha de duas fases que o exige; a 
 1. As **Dependências** da campanha citam o projeto e a versão do plugin, então um teste leva o plugin junto.
 2. Publique primeiro o plugin e depois a campanha: a janela de publicação sugere o item da Oficina do plugin como item necessário.
 3. Aumente a **Versão do projeto** do plugin a cada mudança; mantenha a faixa da campanha larga o bastante para aceitá-la.
-
-## Missão de reino (fase única: instruções, recompensas, ondas, chefe)
-
-O modelo é uma fase de reino com um briefing, uma cidade, um covil, as bandeiras de Explorar, Matar e Defender da coroa, duas ondas anunciadas, um chefe com nome e um achado opcional. Desmonte-o fase por fase no painel da campanha e depois siga os passos comuns.
-
-## Exemplo Frostfang (um pacote de conteúdo pronto e seu mapa)
-
-O modelo é um exemplo pronto para desmontar: um pacote de conteúdo com uma classe de herói (o Guardião da Geada), um monstro (o Yeti da Geada), o salão que recruta a classe, o covil de onde vem o monstro, duas habilidades, uma pesquisa e um chefe nomeado, cada um com imagem e som próprios, e um mapa que exige o pacote e é vencido ao derrotar o chefe. A mesma janela também oferece um exemplo pronto para outras categorias da Oficina, cada um como **Exemplo: <categoria>** (entre eles um mapa, uma campanha, uma história, um conjunto de desafios e pacotes de pesquisa, de eventos e de um idioma): ele é copiado como projeto seu, para jogar, desmontar e alterar.
-
-1. Abra o mapa no editor de terreno e pressione **Objetos…** para ver como cada definição se baseia em uma do jogo; mude um número ou um nome, salve e coloque o resultado no mapa.
-2. Pressione **Testar** para jogar o mapa com o pacote e nada mais seu.
-3. Publique primeiro o pacote e depois o mapa: a janela de publicação sugere o item da Oficina do pacote como item necessário.
-
-## O que um modelo nunca tem
-
-Um modelo não tem nenhum ID real de item da Oficina, nenhuma conta da Steam e nenhum caminho absoluto: os IDs de projeto são criados novos no seu computador e cada arquivo é nomeado em relação ao projeto.
 
 ## Dados opcionais de ruínas
 
@@ -81,3 +88,14 @@ A camada de informações de suprimentos inimigos só mostra pontos e locais obs
 O jogo livre oferece expansão finita das tendas goblins, desligada por padrão. Partidas mistas ou de goblins reservam uma das vagas escolhidas para uma tenda e vinculam até quatro tendas existentes, sem aumentar o total de covis. Outras raças não recebem fontes extras. Campanhas usam a configuração do autor.
 
 Andaime, depósito e ruína têm silhuetas distintas e tecido animado, parado com movimento reduzido. O mensageiro martela apenas durante trabalho real. Descoberta de comboio e observação de obra, conclusão e ruína têm ícones e sons próprios; mudanças ocultas e carregar não repetem avisos. Formulários compactos e painel de informações permitem rolagem, também pelo teclado no painel.
+
+## O que um modelo nunca tem
+
+Um modelo não tem nenhum ID real de item da Oficina, nenhuma conta da Steam e nenhum caminho absoluto: os IDs de projeto são criados novos no seu computador e cada arquivo é nomeado em relação ao projeto.
+
+## Leia também
+
+- [Como criar um mapa jogável?](editors.md)
+- [Por que as mudanças não aparecem?](plugins.md)
+- [Como mudar o idioma?](i18n.md)
+- [Wayward Crown](../index.md)

@@ -1,119 +1,23 @@
 ---
 title: "Primeiros Passos"
+description: "O que construir primeiro?"
 ---
 
-## Seu Papel
+## O que construir primeiro?
 
-Você é o administrador de Wayward Crown. Você **não pode** controlar diretamente o movimento ou os ataques de nenhum aventureiro — eles agem de forma autônoma com base em sua personalidade, necessidades e estado atual.
+1. Heróis chegam por conta própria, desde que você lhes construa um teto. Abra o painel de Construções (F1) à esquerda e erga uma guilda, como um Quartel, um Abrigo do Patrulheiro ou uma Torre do Mago, perto do castelo. Novos recrutas aparecerão automaticamente.
 
-O que você pode fazer:
+2. Coloque uma bandeira de recompensa para ditar o seu preço. Abra o painel Recompensas, clique em Colocar recompensa e depois em uma casa, inimigo ou acampamento no mapa. Os heróis decidem sozinhos se o ouro vale o risco; selecione a bandeira para ver quem aceita e por que os outros recusam.
 
-- Colocar **bandeiras de recompensa** para atrair aventureiros a locais específicos com recompensas em ouro
-- Construir **edificações** para recrutar classes específicas e fornecer equipamentos e locais de descanso
-- Ordenar **obras de terreno** casa por casa na página Terreno: estradas, montanhas, escavação no subterrâneo, grama, árvores e flores, feitas por aldeões, anões e druidas
-- Pesquisar habilidades na **Biblioteca** para fortalecer todos os aventureiros
-- Gerenciar a **economia** para manter receitas e despesas equilibradas e a guilda operacional
+3. Heróis gastam o próprio ouro nas suas lojas, e a parte da coroa aguarda no caixa de cada loja até que um coletor de impostos a leve para casa. Construa um Mercado perto do castelo: ele também gera ouro próprio para o seu caixa.
 
----
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-## Sua Primeira Partida
+[Construções](buildings.md)  ·  [Sistema de Recompensas](bounties.md)  ·  [Modo Campanha](../systems/campaigns.md)
 
-O menu principal tem duas colunas. Cada entrada é um ladrilho: uma figura com uma legenda curta embaixo. Passe o mouse por cima para ver o nome completo e a tecla numérica que a abre. Primeiro vem **Jogar**, em três cartões: **Primeiros passos** (o tutorial e a campanha da história), **Modos de jogo** (os desafios, as combinações de combate, os desafios de chefe, a expedição, Campanhas e o jogo livre) e **Continuar** (Carregar). **Ferramentas** tem um cartão só seu, com os editores, os plugins, a Oficina e o visualizador de recursos. Configurações, Licenças e Sair ficam embaixo, numa fileira de botões menores. **Campanhas** mostra todas as que você tem; escolha uma e ela abre no mapa de pergaminho. No teclado, as setas passam de um botão para outro, Enter abre, de 1 a 9 abrem os nove primeiros e Esc pergunta antes de sair, assim como o botão Sair.
+</nav>
 
-### 1. Construção Inicial
-
-Você começa o jogo com **1.500 de ouro** e um castelo. Construa nesta ordem:
-
-1. **Quartel** (150g) — Recruta guerreiros, sua força de combate mais básica
-2. **Mercado** (300g) — Fornece renda tributária estável
-3. **Estalagem** (120g) — Permite que aventureiros feridos descansem e recuperem HP
-4. **Posto de Guarda** (120g) — Recruta guardas para patrulhar e proteger construções
-
-No menu de construção (F1), cada construção é uma linha curta: imagem, nome e preço. Pare o ponteiro em cima para ler para que serve, ou ligue **Detalhes** ao lado da busca para ver isso embaixo de cada nome.
-
-:::tip[Dicas de Posicionamento de Construções]
-Uma pré-visualização da planta aparece ao posicionar construções: **azul** significa que o local é válido, **vermelho** significa que não é. As construções precisam de terreno explorado e seco, a pelo menos 14 tiles do Castelo e 3 tiles de outras construções.
-:::
-
-### 2. Publique Recompensas
-
-Abra a página Recompensas à esquerda (F2) para colocar bandeiras no mapa:
-
-- **Recompensa de Exploração** — Revela a névoa de guerra e descobre novas áreas
-- **Recompensa de Eliminação** — Envia aventureiros para eliminar um alvo designado
-- **Recompensa de Defesa** — Designa aventureiros para patrulhar e defender uma de suas construções ou o Castelo
-
-:::note[Recompensas]
-Quanto maior a recompensa, mais aventureiros estarão dispostos a aceitá-la. Mas fique de olho no seu orçamento!
-:::
-
-### 3. Observe e Adapte
-
-Os aventureiros automaticamente:
-
-- Compram poções e equipamentos em lojas perto do castelo
-- Aceitam recompensas que combinam com sua personalidade
-- Entram em combate com inimigos quando os encontram
-- Retornam para descansar quando seu HP está baixo
-- Exploram áreas desconhecidas e saqueiam baús de tesouro
-
-### 4. Responda às Ameaças
-
-Conforme o jogo avança, vários eventos aleatórios ocorrerão:
-
-- **Invasão de Monstros**: Uma grande onda de inimigos ataca o castelo
-- **Lua de Sangue**: O poder de ataque inimigo aumenta
-- **Ninho de Dragão**: Um ninho de dragão aparece à distância e deve ser destruído
-
-Certifique-se de ter lutadores e torres de flechas suficientes para se defender!
-
----
-
-## Gestão Econômica
-
-### Fontes de Renda
-
-| Fonte | Valor | Frequência |
-|-------|-------|------------|
-| Renda do mercado | 30g × nível do Mercado | A cada 72 segundos de tempo de jogo |
-| Imposto | 20% do que os aventureiros gastam ou ganham | Quando aventureiros compram, estudam, abatem inimigos ou abrem baús |
-
-Os impostos e a renda do mercado esperam no caixa da construção até que um coletor de impostos os leve ao castelo.
-
-### Principais Despesas
-
-| Item | Custo |
-|------|-------|
-| Construção de edificações | 0 – 300g (cada cópia extra de um tipo custa 50% a mais) |
-| Melhorias de edificações | 140 – 600g |
-| Recompensas | Personalizável (padrão 200g) |
-| Pesquisa de habilidades | 150 – 900g |
-| Obras de terreno | 4 – 25 o por casa (tudo de volta se cancelar antes da obra) |
-
-:::caution[Aviso]
-A guilda não pode funcionar se as despesas superarem a receita. Priorize a construção de Mercados para garantir um fluxo de receita estável.
-:::
-
----
-
-## Configurações de Dificuldade
-
-Você pode ajustar o seguinte ao iniciar uma nova partida:
-
-| Configuração | Descrição | Padrão |
-|--------------|-----------|--------|
-| Proporção de inimigos | Número de inimigos por aventureiro | 2 |
-| Multiplicador de HP inimigo | Multiplicador de HP dos inimigos | 1.0x |
-| Multiplicador de ouro | Multiplicador de ganhos de ouro | 1.0x |
-| Fortalezas inimigas | Número de fortalezas inimigas no mapa | 3 |
-| Tamanho do mapa | Comprimento da borda do mapa (250 – 1000) | 1000 |
-| Raça das fortalezas do Sandbox | Restringe as fortalezas geradas a uma raça | Qualquer |
-| Dificuldade do Sandbox | Fácil, normal ou difícil: um saqueador a menos ou dois a mais em cada ataque de covil | Normal |
-| Desafio de chefe | O Chefe Presa-Rangente vem uma vez, após 20 minutos | Desligado |
-
-Fácil e difícil nunca mudam a vida dos inimigos: fácil tira um saqueador de cada ataque de covil e difícil acrescenta dois; em uma fase de campanha, cuja dificuldade é escolhida na tela da missão, uma onda do roteiro também tem 75% ou 125% do seu tamanho e a fase começa com 125% ou 85% do seu ouro. Sem guildas e sem ouro para uma, a coroa cobre a diferença (no máximo uma vez a cada cinco minutos). A dificuldade também define quanto tempo o reino tem para se preparar para as pressões que ele mesmo atrai, tanto o começo tranquilo quanto o aviso antes de uma matilha chegar: 125% do tempo usual no fácil, 80% no difícil. O aviso sempre vem.
-
----
+Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a roda do mouse para dar zoom.
 
 ## Controles
 
@@ -170,3 +74,27 @@ Fácil e difícil nunca mudam a vida dos inimigos: fácil tira um saqueador de c
 Toda tecla acima exceto Esc pode ser trocada em Configurações > Teclas; uma tecla dada a duas ações vale para a primeira da lista, e as configurações avisam; uma tecla já usada é recusada. Um dígito do teclado numérico conta como o dígito. Uma tecla mantida pressionada age uma vez só.
 
 Chega uma dica curta na primeira vez em que algo novo pode ser feito: uma obra, um caixa a esvaziar, uma recompensa que ninguém pega, um castelo pronto para subir, um caminho a escolher, uma especialidade a escolher, um feitiço pronto. Cada uma vem uma vez, fica na crônica para ser relida, a opção do conselheiro o deixa fora dos avisos e Configurações > Mostrar as dicas de novo as traz de volta. As seguintes vêm com os sistemas a que pertencem: as camadas do mapa quando um covil é conhecido, a ordem de trabalho da equipe quando as obras se acumulam, o ouro parado, uma pressão que o reino atraiu sobre si, um herói cuja guilda se foi, um herói pensando em partir.
+
+## Configurações de Dificuldade
+
+Você pode ajustar o seguinte ao iniciar uma nova partida:
+
+| Configuração | Descrição | Padrão |
+|--------------|-----------|--------|
+| Proporção de inimigos | Número de inimigos por aventureiro | 2 |
+| Multiplicador de HP inimigo | Multiplicador de HP dos inimigos | 1.0x |
+| Multiplicador de ouro | Multiplicador de ganhos de ouro | 1.0x |
+| Fortalezas inimigas | Número de fortalezas inimigas no mapa | 3 |
+| Tamanho do mapa | Comprimento da borda do mapa (250 – 1000) | 1000 |
+| Raça das fortalezas do Sandbox | Restringe as fortalezas geradas a uma raça | Qualquer |
+| Dificuldade do Sandbox | Fácil, normal ou difícil: um saqueador a menos ou dois a mais em cada ataque de covil | Normal |
+| Desafio de chefe | O Chefe Presa-Rangente vem uma vez, após 20 minutos | Desligado |
+
+Fácil e difícil nunca mudam a vida dos inimigos: fácil tira um saqueador de cada ataque de covil e difícil acrescenta dois; em uma fase de campanha, cuja dificuldade é escolhida na tela da missão, uma onda do roteiro também tem 75% ou 125% do seu tamanho e a fase começa com 125% ou 85% do seu ouro. Sem guildas e sem ouro para uma, a coroa cobre a diferença (no máximo uma vez a cada cinco minutos). A dificuldade também define quanto tempo o reino tem para se preparar para as pressões que ele mesmo atrai, tanto o começo tranquilo quanto o aviso antes de uma matilha chegar: 125% do tempo usual no fácil, 80% no difícil. O aviso sempre vem.
+
+## Leia também
+
+- [Por que a obra parou?](buildings.md)
+- [Por que ninguém aceita a missão?](bounties.md)
+- [O que a próxima missão exige?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

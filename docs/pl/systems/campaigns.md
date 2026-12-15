@@ -1,16 +1,99 @@
 ---
 title: "Tryb kampanii"
+description: "Czego wymaga kolejna misja?"
 ---
 
-Tryb kampanii oferuje wielopoziomowe scenariusze, każdy z określonymi warunkami zwycięstwa i tłem fabularnym.
+## Czego wymaga kolejna misja?
 
----
+Sprawdź zapasy, miejsca odpoczynku, cele i warunki porażki. Wybierz jednostkę.
 
-## Wbudowane kampanie
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
-Gra zawiera wbudowaną **Kampanię samouczka** (6 poziomów), która prowadzi nowych graczy przez różne mechaniki gry. Ma własny przycisk, pierwszy w menu głównym. Każdy poziom z celami pokazuje je w ramce „Cele” w prawym górnym rogu mapy: zwycięstwo wraz z postępem i pozostałe cele, każdy odhaczany, gdy tylko zostanie spełniony. To, o co prosi rozdział samouczka, trafia do ramki, dopóki tego nie zrobisz; przycisk, który trzeba nacisnąć, świeci się, a strzałka na mapie pokazuje, dokąd iść (przy krawędzi mapy, gdy miejsce jest poza ekranem). Każda strona paneli bocznych jest objaśniana tam, gdzie po raz pierwszy się przydaje: rozdział prosi, by ją otworzyć, a gdy jej panel jest zwinięty, ramka wskazuje jej ikonę na pasku.
+[Pierwsze kroki](../gameplay/getting-started.md)  ·  [System walki](combat.md)  ·  [Samouczek twórcy](../development/creator-tutorial.md)
 
----
+</nav>
+
+## Samouczek
+
+| № | Poziomy | Rada |
+| --- | --- | --- |
+| 1 | **Rozdział: Spal obozy** | Namioty goblinów gniją w zasięgu wzroku z murów, a mieszczanie znikają po zmroku. Postaw siedziby poszukiwaczy przygód, by najemnicy sami zaczęli ściągać, a potem puść z dymem każdą wrogą budowlę na mapie. Wskazówka: rzuć flagę zlecenia na obóz, by ściągnąć bezczynnych bohaterów prosto na niego. |
+| 2 | **Rozdział: Złoto wśród kości** | Twoi zwiadowcy wrócili w mniejszym składzie, biali jak łój. W lesie leżą stare skrzynie, każda otoczona niczyimi kośćmi. Otwórz każdą skrzynię na mapie; kto na nią wejdzie, zgarnia jej monetę. Wskazówka: łowcy zapuszczają się w mrok najdalej. Postaw Chatę łowcy, by przyspieszyć poszukiwania. |
+| 3 | **Rozdział: Księga i trakt** | Rada królewska ma w pogardzie odwagę, która nie potrafi zamknąć bilansu. Twoje miasto już stoi: utrzymuj bohaterów przy życiu, a monetę w drodze do twierdzy. Wskazówka: Targ zarabia złoto sam z siebie, bohaterowie płacą podatki przy zakupach, a poborcy znoszą je z kas. Pilnuj traktów i pamiętaj, że każda wydana moneta musi się najpierw zwrócić. |
+| 4 | **Królewskie ekipy** | Prace budowlane czekają w kolejce. Ekipa wykonuje jedno zadanie naraz: otwórz kartę Królestwo (K), by ustawić priorytet między nowymi budowami, naprawami i ulepszeniami, lub wskaż dowolny plac do budowy w pierwszej kolejności. Wykonaj wszystkie wymagane zadania |
+| 5 | **Wystrój miasta** | Wyłącznie ozdoba: bez usług, kolizji, dochodu ani premii bojowych. Darmowe przenoszenie i obracanie. Wykonaj wszystkie wymagane zadania |
+| 6 | **Decyzje bohaterów** | Bohaterowie walczący ramię w ramię pamiętają o sobie. Zajrzyj do panelu bohatera, by zobaczyć jego towarzyszy i ich stan; towarzysze osłaniają sobie plecy. Wykonaj wszystkie wymagane zadania |
+| 7 | **Nagrody i ratunek** | Naciśnij, a potem kliknij na mapie miejsce, w którym ma stanąć flaga. Bohaterowie sami decydują, czy nagroda jest warta drogi. Wykonaj wszystkie wymagane zadania |
+| 8 | **Rozdział: Utrzymaj kamień** | Na twierdzę maszeruje wroga armia i nie idzie na rokowania. Utrzymaj zamek, póki nie upłynie czas. Wskazówka: buduj Posterunki strażnika i Wieże strzelnicze tuż przy zamku, by osłaniały mury; strażnicy trzymają posterunek zamiast gonić maruderów. |
+| 9 | **Druidzi i krasnoludy** | Oznacz pola na mapie, a właściwi robotnicy zajmą się resztą. Złoto pobierane jest przy oznaczeniu i zwracane w całości, jeśli anulujesz przed rozpoczęciem prac. Wykonaj wszystkie wymagane zadania |
+| 10 | **Przełęcze i mosty** | Wybrukuj przełęcz. Posterunki i wieże spowalniają wrogów. Latarnie zwiększają zasięg, bastiony siłę efektu. Wykonaj wszystkie wymagane zadania |
+| 11 | **Handel i dekrety** | Bohaterowie zostawiają na dwie mikstury i odkładają do jednej czwartej nagrody. Zyskowne szlaki dają odsetki. Wypłaty ogranicza saldo funduszu. Wykonaj wszystkie wymagane zadania |
+| 12 | **Zwiad i czarny rynek** | Nakłada na mapę to, co królestwo wie: gdzie bohaterowie się zaopatrują, złoto w drodze, prace ekipy po kolei, legowiska, które widziało, i zasięg zaklęć. Zielony oznacza, że jest dobrze, bursztynowy, że warto spojrzeć, czerwony to kłopoty. Wykonaj wszystkie wymagane zadania |
+| 13 | **Kryzysy i dziedzictwo** | Najpierw oczekujące decyzje, potem zapis dziejów królestwa. Filtruj tematycznie u góry albo naciśnij N dla wydarzeń królestwa i J dla dziennika. Wykonaj wszystkie wymagane zadania |
+| 14 | **Ścieżki i specjalizacje** | Twój zamek może teraz wybrać drogę. Zaznacz go, aby porównać wszystkie drogi przed podjęciem nieodwołalnej decyzji. Wykonaj wszystkie wymagane zadania |
+| 15 | **Rozdział: W głąb** | Stare kamienne schody zapadają się w góry na północny wschód od zamku, a nikt, kto zszedł, nie opowiedział, co czeka na dole. Poślij drużynę w ciemność i wywlecz jej łupy na światło dzienne. Wskazówka: lepiej uzbrojeni bohaterowie schodzą głębiej, a mikstury pozwalają drużynie dłużej oddychać. |
+| 16 | **Rozdział: Zabij smoka** | Smok zagarnął wzgórza, wijąc gniazdo na zwęglonych kościach całych wsi. Zniszcz każde Smocze gniazdo na mapie, aby ukończyć rozdział. Wskazówka: smoki karzą nieprzygotowanych. Zapełnij każdą gildię, uzbrój bohaterów w Kuźni i wykup pasywne badania w Bibliotece, zanim poślesz ich do walki. |
+
+## Kampania demo
+
+| № | Poziomy | Rada |
+| --- | --- | --- |
+| 1 | **Pierwsza korona** | Twoje narzędzia: gildie ściągają bohaterów; Targ i Kuźnia zapewniają zapasy; Karczma pozwala poskładać kości; zlecenia mówią im, za co zapłacisz krwawym złotem. Budowniczowie łatają szkody po najazdach, a oznaczenie placu jako priorytetowego przesuwa go na początek kolejki ekipy. Dwie ruiny odbudowują się za darmo w tempie ekipy. |
+| 2 | **Cienie na szlaku handlowym** | Twoje narzędzia: niczego nie da się zbudować na niezbadanym terenie, więc korona wystawiła zlecenia Zbadaj w obu miejscach. Strażnicy, Wieże strzelnicze oraz zlecenia Broń lub Ratuj utrzymują karawany przy życiu; zlecenie Zabij wycina zagrożenie u korzenia. |
+| 3 | **Noc Zgrzytokła** | Twoje narzędzia: zaczynasz z gotowym miastem i zamkiem 2. poziomu. Zleceniami wzbogać i zahartuj bohaterów, zanim nadejdzie wódz: zlecenie Zabij na twierdzy wyśle drużynę, by ją złupiła, a zdobyte złoto wróci przez twoje sklepy. Wieże i strażnicy trzymają wschodni trakt; każdy szturm jest zapowiadany. Zaznacz zamek, by na stałe wybrać jego drogę; zaklęcia korony czekają w osobnym panelu. Zrównanie twierdzy z ziemią kończy najazdy, ale bohaterowie maszerujący na wschód nie zdążą do domu, gdy zapłonie północny trakt. |
+
+## Wyzwania
+
+| № | Poziomy | Rada |
+| --- | --- | --- |
+| 1 | **Cienkie złoto** | Bohaterowie zestawiają obóz z własną gotowością: mikstury, sprzęt, towarzystwo i pobliska karczma wzmacniają ich nerwy, choć żadna góra złota nie uczyni legowiska mniej śmiertelnym. Zajrzyj do panelu zlecenia, by zobaczyć, na co czeka każdy bohater. |
+| 2 | **Utrzymaj drogę** | Najeźdźcy polują na Faktorię, a bez niej nie ruszy żadna karawana. Wieże strzelnicze i Posterunek strażnika tuż obok, zlecenie Broń przy zapowiedzi najazdu oraz dobrze zaopatrzeni bohaterowie to twoja odpowiedź. Uciekająca karawana marnuje cenny czas; eskortowana karawana nigdy nie zawraca. |
+
+## Zestawienia bojowe
+
+| № | Poziomy | Rada |
+| --- | --- | --- |
+| 1 | **Wytrzymałość tarcz** | Tarcze i leczenie wciąż potrzebują zadających obrażenia, by przełamać ciężki pancerz. |
+| 2 | **Wieże dystansowe** | Wieże bronią stałego terenu; łowcy i saperzy karzą odsłonięte tyły. |
+| 3 | **Kontrola trucizną** | Trucizna zużywa płatne fiolki i słabnie wobec oczyszczania lub rozproszonych wrogów. |
+| 4 | **Szturm wręcz** | Szybkie natarcie w zwarciu jest podatne na chmury trucizny i ogień krzyżowy. |
+| 5 | **Wyprawa ze zwierzętami** | Towarzysze zależą od żywych opiekunów; mocna pierwsza linia tępi ich natarcie. |
+| 6 | **Przełamanie oblężenia** | Zapasy oblężnicze są skończone; chroń linię zaopatrzenia i zrównaj legowisko z ziemią przed przybyciem posiłków. |
+
+## Wyzwania z bossami
+
+| № | Poziomy | Rada |
+| --- | --- | --- |
+| 1 | **Obóz wojenny Wodza Zgrzytokła** | Rzuca przed sobą strażników, zamierza się sygnalizowanym ciosem, a poniżej jednej trzeciej zdrowia zbiera się do desperackiego natarcia. Przerzedź jego eskortę wieżami albo złam szarżę na tarczach. |
+| 2 | **Kotlina Wydmowego skorpiona** | Jego pancerz przy pełnym zdrowiu zbywa lekkie ciosy. Poniżej dwóch trzecich zatruwa piasek i wynurza się spod ziemi obok bohaterów (do trzech razy); poniżej jednej trzeciej szarżuje po ostrzeżeniu. Trzymaj uzdrowicieli blisko i schodź z jadu. |
+| 3 | **Szczyt Popielnego tyrana** | Jego oddech wypala ziemię przed sobą. Poniżej dwóch trzecich odcina przejścia ogniem i wzywa strażników z pobliskiej kapliczki kultystów: zburz kapliczkę, by odciąć posiłki. Poniżej jednej trzeciej pęka mu pancerz. |
+
+## Wyprawa na rubieże
+
+| № | Poziomy | Rada |
+| --- | --- | --- |
+| 1 | **Obóz graniczny** | Postaw kilka gildii, zanim zawiesisz wielkie złoto. Zrujnowany stos sygnałowy na południowym zachodzie jest opcjonalny: napraw go po wczesne ostrzeżenia albo rozbierz kamień na monetę. |
+| 2 | **Eskorta na szlaku handlowym** | Postaw Faktorię na końcu południowego traktu i trzymaj przy niej żelazo. Zlecenie Broń na faktorii spłaci się z nawiązką. |
+| 3 | **Opuszczona stacja** | Odbudowa uzupełnia polowe zapasy; sprowadzenie ocalałego do domu może dać ci Łowcę, o ile w chacie jest wolne miejsce. |
+| 4 | **Zapieczętowany grobowiec** | Zapieczętuj ją, jeśli cmentarz wysysa ci krew, zbadaj, jeśli masz magów, albo rozłup, jeśli twoi bohaterowie wytrzymają strażników. |
+| 5 | **Wroga granica** | Towar noszą kurierzy: rzuć na jednego zlecenie Zabij w połowie drogi, a potem zrównaj posterunek z ziemią, zanim go załatają. |
+| 6 | **Przełęcz Korony** | Najpierw utrzymaj wschodni trakt, potem rzuć najostrzejszą drużynę na mury twierdzy. |
+
+## Warunki zwycięstwa
+
+Każdy poziom kampanii może mieć jeden z następujących warunków zwycięstwa:
+
+| Warunek | Opis |
+|---------|------|
+| **Tryb swobodny** | Brak określonego warunku zwycięstwa; graj dowolnie |
+| **Zniszcz wszystkie twierdze** | Wyeliminuj wszystkie twierdze wrogów na mapie |
+| **Przetrwaj określony czas** | Utrzymaj Zamek przy życiu przez określony czas |
+| **Zgromadź złoto** | Osiągnij docelową ilość złota w skarbcu |
+| **Zniszcz konkretną twierdzę** | Zniszcz każdą twierdzę wrogów jednego rodzaju |
+| **Broń Zamku** | Nie dopuść do zniszczenia Zamku w określonym czasie |
+| **Zbierz wszystkie skrzynie** | Otwórz każdą skrzynię ze skarbami na mapie |
+| **Zabezpiecz szlak handlowy** | Opłacono określoną liczbę kursów karawany i zniszczono wszystkie twierdze wroga na mapie |
+| **Oczyść loch** | Drużyna wraca z lochu z łupami określoną liczbę razy (co najmniej raz) |
 
 ## Wyprawy
 
@@ -66,98 +149,6 @@ Każdą kampanię wybiera się na pergaminie. Jej poziomy rozmieszcza się w zak
 Kampania staje się wyprawą w zakładce **Trasa wyprawy** edytora kampanii: zaznacz *Uruchamiaj poziomy tej kampanii jako trasę wyprawy*, przypisz każdemu węzłowi poziom kampanii i złoto, które daje następnemu węzłowi (od 0 do 2000), wypisz ścieżki z jednego węzła do następnego, a potem wybierz start i koniec. **Sprawdź trasę** mówi, ile tras z tego wychodzi i ile węzłów ma każda. Kontrole Warsztatu wymagają, by każdy węzeł wskazywał poziom tej samej kampanii albo kampanii dołączonej do gry. Test gry może zagrać trasę od jej startu.
 
 Trasa musi prowadzić od startu do końca, bez pętli; każdy węzeł musi leżeć na jakiejś trasie, a wszystkie trasy muszą mieć tę samą długość. Trasa, której poziom nie jest zainstalowany albo która potrzebuje czegoś, czego to wydanie gry nie ma (reliktów albo rozbudowy kryjówek goblinów), nadal widnieje na ekranie wyprawy wraz z powodem, ale nie da się jej rozpocząć. Wyzwalacze poziomu mogą zależeć od przebiegu wyprawy (warunki `expedition_won` i `expedition_lacks`, każdy wskazujący węzeł), a cele *Dokończ prace przy ruinie* i *Odetnij wrogie zaopatrzenie* (określona liczba wrogich kurierów z zaopatrzeniem zabitych, zanim dostarczą ładunek, albo zburzone wszystkie obozy, które ich wysyłają) dają węzłowi zadanie.
-
----
-
-## Warunki zwycięstwa
-
-Każdy poziom kampanii może mieć jeden z następujących warunków zwycięstwa:
-
-| Warunek | Opis |
-|---------|------|
-| **Tryb swobodny** | Brak określonego warunku zwycięstwa; graj dowolnie |
-| **Zniszcz wszystkie twierdze** | Wyeliminuj wszystkie twierdze wrogów na mapie |
-| **Przetrwaj określony czas** | Utrzymaj Zamek przy życiu przez określony czas |
-| **Zgromadź złoto** | Osiągnij docelową ilość złota w skarbcu |
-| **Zniszcz konkretną twierdzę** | Zniszcz każdą twierdzę wrogów jednego rodzaju |
-| **Broń Zamku** | Nie dopuść do zniszczenia Zamku w określonym czasie |
-| **Zbierz wszystkie skrzynie** | Otwórz każdą skrzynię ze skarbami na mapie |
-| **Zabezpiecz szlak handlowy** | Opłacono określoną liczbę kursów karawany i zniszczono wszystkie twierdze wroga na mapie |
-| **Oczyść loch** | Drużyna wraca z lochu z łupami określoną liczbę razy (co najmniej raz) |
-
----
-
-## Struktura kampanii
-
-Kampania to osobny projekt: jej nazwa, autor i opis, lista poziomów i mapa dla każdego poziomu. Zacznij ją przyciskiem **Nowy projekt** w **Twórca i warsztat Steam** albo **Nowa kampania** na karcie Kampanie menedżera map i edytuj w edytorze kampanii: panel obok mapy zawiera kampanię i ustawienia każdego poziomu, a zapis zapisuje je w kampanii.
-
-### Ustawienia poziomu
-
-Edytor kampanii nazywa każde ustawienie tak jak poniżej.
-
-| Ustawienie | Opis |
-|------|------|
-| **Tytuł** | Tytuł poziomu |
-| **Wstęp** | Tekst wprowadzający |
-| **Zakończenie** | Tekst po ukończeniu |
-| **Początkowe złoto** | Złoto początkowe (0 – 10 milionów) |
-| **Warunek zwycięstwa** | Co wygrywa poziom |
-| **Wartość celu** | Liczba zwycięstwa: czas do przetrwania (w tikach, 300 na minutę), złoto do zgromadzenia, kursy do opłacenia… (0 – 1 miliard) |
-| **Typ celu** | Rodzaj twierdzy dla *Zniszcz konkretną twierdzę*; pod nim widać, czy pochodzi z gry, czy z wtyczki, i ile ich stoi na mapie |
-| **Odblokowane budynki (puste = wszystkie)** | Ogranicza opcje budowania gracza. Pusta lista pozwala na wszystkie budynki; `unlock_building` wyzwalacza dopisuje do niepustej listy. |
-| **Przenieś z poprzedniego poziomu** | Co przechodzi z poprzedniego poziomu: Złoto, Bohaterowie, Badania i Droga zamku (z jej specjalizacją), każde zaznaczone lub nie. To, co poziom przenosi, jest brane z poziomu przed nim, gdy gracz przechodzi prosto dalej, i w tej chwili zapisywane; każda ponowna próba poziomu zaczyna się od tego zapisu. Poziom uruchomiony z mapy kampanii niczego nie przenosi, a to, czego poziom nie zaznacza (także badania i droga zamku), nie przetrwa zmiany mapy. |
-| **Wyzwalacze** | Zdarzenia skryptowe, tworzone w edytorze wyzwalaczy (**Edytuj wyzwalacze…**). Każdy wyzwalacz ma **ID**, opcjonalne **Po (ID wyzwalacza)**, które każe mu czekać na inny wyzwalacz, **Uruchom tylko raz**, **Warunek** i **Akcja**, każde z własnymi polami. Warunki, tak jak wymienia je edytor: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Akcje: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` i `bounties_completed` liczą od początku poziomu. Wyzwalacz, który działa więcej niż raz, działa w każdej chwili, gdy spełniony jest jego warunek, więc weryfikacja odrzuca taki, który przywołuje wrogów, płaci, wystawia zlecenie lub uruchamia zdarzenie; spotkanie z bossem zaczyna się raz i nigdy dopiero po jego własnej porażce. Fali `spawn_enemies` można nadać **Cel marszu** (zamek albo drogę): wtedy maszeruje na zamek lub na najbliższą faktorię, zamiast błąkać się tam, gdzie się pojawiła. `reveal` (pole i promień od 1 do 40) pokazuje graczowi miejsce: teren w tym promieniu staje się zbadany. `ticks_after_step` liczy od chwili, w której zadziałał wyzwalacz wskazany w **Po**. `show_message` może zamiast tekstu podać klucz językowy, więc komunikat nazywa panel lub budynek słowami samej gry, w języku gracza. `hero_fallen` zachodzi, gdy poległo tylu bohaterów; `page_opened`, gdy gracz otworzył tę stronę panelu bocznego (np. `tab_vault`, Skład łupów); `dungeon_found`, `dungeon_sent` i `item_given`, gdy zobaczono wejście do lochu, drużyna zeszła na dół, a bohater nosi znalezisko. `grant_item` wkłada przedmiot do Składu łupów. |
-| **Początkowy poziom zamku** | Poziom zamku, z którym zaczyna się poziom (1–3); gdy pominięty, stołp |
-| **Limit czasu (tiki; 300 = 1 min)** | Jak długo może trwać poziom; gdy czas minie bez wygranej, poziom jest przegrany. *Brak*: bez limitu |
-| **Porada w odprawie** | Co radzi odprawa |
-| **Cel opcjonalny** | Do dwóch opcjonalnych znalezisk na poziomie, każde z własnym polem: oblężony tabor z zaopatrzeniem, strzeżona skrytka albo skarb leża |
-| **Dodatkowe cele** | Do 8 dodatkowych warunków zwycięstwa, każdy ze swoją **Wartość** i **Cel**, **Wymagany** lub nie; dowolne zwycięstwo oprócz *Trybu swobodnego*. Poziom jest wygrany, gdy spełnione są zwycięstwo główne (jeśli nie *Tryb swobodny*) i wszystkie wymagane; opcjonalne są liczone w wierszu celu i wymienione w wynikach |
-| **Warunki porażki** | Do 4 dodatkowych sposobów przegranej: polegli bohaterowie, utracone budynki lub utracone karawany osiągają ustawioną liczbę (**Porażka przy**) od początku poziomu |
-| **Wyłącz więzi bohaterów** | Na tym poziomie bohaterowie nie zawierają nowych więzi i nie zapraszają towarzyszy (dotychczasowe więzi zostają) |
-
-Kampanię można też rozgrywać jako niezależne wyzwania, w których wygrana nie prowadzi do następnego; może wymienić zdarzenia losowe, których jej poziomy nigdy nie losują, oraz rodzaje wrogów, które wędrują i najeżdżają na jej poziomach (wszystkie, chyba że wymieni niektóre).
-
-:::tip[Obsługa lokalizacji]
-Każdy tekst kampanii można zamiast tego podać jako klucz językowy; wtedy jest pokazywany w języku gracza.
-:::
-
----
-
-## Kampania demo
-
-Fabularną kampanię demo otwiera się z menu głównego.
-
-| Misja | Cel | Przegrywasz, gdy | Start |
-|---|---|---|---|
-| 1. Pierwsza korona | Znaleźć obóz goblinów na wschód od stołpu i doprowadzić do jego zniszczenia | Stołp upadnie | 1600 złota i krótka lista budynków, a do tego ruiny kuźni i targu |
-| 2. Cienie na szlaku handlowym | Doprowadzić do trzech opłaconych kursów karawany i zniszczyć obóz rabusiów | Zamek upadnie | 2400 złota, zamek na poziomie 2, małe miasto i dwie brukowane drogi |
-| 3. Noc Zgrzytokła | Pokonać Wodza Zgrzytokła | Zamek upadnie | 3000 złota, zamek na poziomie 2 i miasto z sześcioma budynkami |
-
-Misja 1 zaczyna się obok ruin kuźni i targu: ekipa korony odbudowuje je bez kosztów, najpierw kuźnię, a to, co postawisz, także twoja pierwsza gildia, czeka za nimi na swoją kolej, chyba że oznaczysz to jako pierwsze. W misji 1 komunikaty prowadzą od pierwszej gildii do pierwszego bohatera, targu i poborcy podatków. Po około 48 sekundach korona na własny koszt wystawia zlecenie „Zbadaj” w pobliżu obozu; gdy bohater je wykona, pojawia się prośba o wystawienie zlecenia „Zabij” na obóz. W misji 2 korona zleca zbadanie obu miejsc pod faktorię, rabusie raz urządzają zasadzkę na drodze południowej (zapowiedzianą 20 sekund wcześniej), a pierwszy utracony budynek przynosi 400 złota pomocy. W misji 3 jeden najazd nadchodzi wschodnią drogą po około 3 minutach 20 sekundach, drugi północną po około 8 minutach 20 sekundach, a Wódz Zgrzytokieł po około 14 minutach 20 sekundach, każdy zapowiedziany 20 sekund wcześniej; zburzenie jego twierdzy to wyprawa warta łupu, ale zwycięstwo daje tylko pokonanie jego samego. W misjach 1 i 2 można postawić Gildię budowniczych do napraw; w misji 3 zamek, już na 2. poziomie, od razu może obrać drogę, a zburzona twierdza przestaje wysyłać własne najazdy. Misje 2 i 3 zachowują badania z poprzedniej misji, gdy przechodzisz prosto dalej; każda ponowna próba zaczyna się jak pierwsza, a misja wybrana na mapie zaczyna się bez nich.
-
-Wyzwania są od siebie niezależne. *Cienkie złoto* otwiera się po misji 2: 600 złota, zamek 2. poziomu, małe miasto z faktorią na południowej drodze i 15 minut na zburzenie obozu goblinów i obozu bandytów, który napada na drogę; bandyci dwa razy próbują drogi, zanim zaczną się napady samego obozu. *Utrzymaj drogę* otwiera się po misji 3: faktoria jest już otwarta, rabusie nadchodzą drogą południową co 100 sekund, za każdym razem trochę silniejsi, a w 14 minut i 20 sekund trzeba doprowadzić do 9 opłaconych kursów karawany. Tryb piaskownicy (w wersji demo i w pełnej grze) nie ma celu; w oknie startowym można poprosić, by Wódz Zgrzytokieł przyszedł raz, 20 minut po rozpoczęciu. W *Utrzymaj drogę* każdy najazd maszeruje na faktorię: faktoria, której nikt nie broni, zostaje zburzona, a jej karawana znika razem z nią, więc bezczynność oznacza przegraną.
-
-**Wyzwania z bossami** wybiera się w menu głównym, na ich własnej pergaminowej mapie. Z każdym z trzech bossów — wodzem Zgrzytokłem, wydmowym skorpionem i popielnym tyranem — walczy się osobno. Budynki i badania opłacono już z 14000 zł, a bohaterowie to ci, których zwerbują twoje gildie: boss przybywa po dziesięciu minutach, odliczanie widać w wierszu celu, a minutę wcześniej ostrzega komunikat. Pokonanie bossa daje zwycięstwo. Utrzymanie placówki i zburzenie świątyni kultystów, która przysyła strażników tyrana, to cele dodatkowe: ich niewykonanie nigdy nie oznacza porażki. Na poziomie Trudny każdy boss używa wzmocnionych ataków przy tych samych progach zdrowia.
-
-## Misja królestwa, krok po kroku
-
-1. W Creator / Workshop wybierz **Nowy projekt**, potem **Misja królestwa** i nowy folder. Dostajesz grywalny poziom: miasto, obóz goblinów na wschodzie, zlecenia korony „Zbadaj”, „Zabij” i „Broń”, dwie zapowiedziane fale i wodza jako nazwanego bossa.
-2. Otwórz go w edytorze kampanii. Formularz poziomu ma historię (wstęp), radę z odprawy, złoto na start i zwycięstwo; niżej początkowy poziom zamku, limit czasu i do dwóch opcjonalnych znalezisk z ich polami.
-3. Namaluj mapę: przesuń miasto, leże i drogi. Miejsce musi być osiągalne z zamku, inaczej to, co na nim stoi, jest pomijane przy starcie poziomu. Budynek postawiony na mapie może zaczynać jako ruina z częścią wykonanej pracy, którą ekipa korony kończy bez kosztów.
-4. Otwórz wyzwalacze, aby zmienić komunikaty, zlecenia korony (`post_bounty`), fale (`spawn_enemies`) i czas przybycia bossa (`spawn_boss`). Warunek `enemy_building_seen` czeka, aż leże będzie widoczne.
-5. Szablon już wymienia potwory wędrujące po mapie i zdarzenia losowe, których nigdy nie losuje; zachowaj je albo zmień.
-6. Zweryfikuj: kontrole wskazują błędny poziom zamku, limit czasu, opcjonalne znalezisko, potwora lub zdarzenie i ustawienie, w którym się znajduje. Potem zagraj poziom z obszaru roboczego; wybrana tam trudność ustala wielkość najazdów, fal i złota na start.
-7. Najpierw opublikuj prywatnie, a publicznie udostępnij, gdy gra się tak, jak chcesz.
-
-<!-- gameplay-preparation:start -->
-
-Bohaterowie porównują dostępne sklepy, ceny i rzeczywistą liczbę miejsc noclegowych. Po odwrocie regenerują się przed niebezpieczną pracą; szczegóły wyprawy pokazują przygotowanie i dostępny odpoczynek. Własne poziomy mogą oferować do trzech kompletnych planów zwycięstwa z zachowaniem wspólnych wymagań. Poziom z jednym warunkiem zwycięstwa nadal jest wygrany, gdy jego cel zostanie osiągnięty w ostatniej chwili limitu czasu; alternatywne plany zachowują pierwszeństwo porażki.
-
-W regułach edytora *Ukończ dowolny jeden plan* daje poziomowi do trzech planów zwycięstwa, każdy z **ID planu**, tytułem i do czterech własnych celów (na przykład jeden plan z dwoma opłaconymi kursami karawany, drugi, który burzy namiot goblinów); poziom wygrywa ten plan, który zostanie ukończony pierwszy. Cele wspólne dla wszystkich planów, takie jak *Ochrona wskazanego budynku*, nadal muszą być spełnione. Każdy budynek postawiony na mapie ma własne ID celu, które cel ochrony wskazuje jako swój cel.
-
-Szczegóły wyprawy prowadzą do dostępnych sklepów z miksturami i odpoczynków oraz pokazują nauczone leczenie i tarcze sojuszników. Sklepy zapisują wizyty, średni czas podróży i ataki. Wyniki podają jeden główny plan zwycięstwa i jednoczesne osiągnięcia, z jednorazowym rozliczeniem podstawowym.
-
-<!-- gameplay-preparation:end -->
 
 ## Starożytna latarnia
 
@@ -284,3 +275,56 @@ Demo i pełna gra mają wszystkie cztery; każde włącza się tylko tam, gdzie 
 - **Wyprawy**: rundy, trasy, lista przechodząca z mapy na mapę, ponowne próby i *Wyprawa pograniczna* z sześciu map i czterech tras; trasa, której brakuje poziomu albo czegoś, czego to wydanie gry nie ma, mówi czego i nie jest oferowana na pół gotowa.
 
 Nie w tej wersji: rozrost innych ras wrogów, więcej ruin, dłuższe wyprawy i losowe trasy.
+
+## Struktura kampanii
+
+Kampania to osobny projekt: jej nazwa, autor i opis, lista poziomów i mapa dla każdego poziomu. Zacznij ją przyciskiem **Nowy projekt** w **Twórca i warsztat Steam** albo **Nowa kampania** na karcie Kampanie menedżera map i edytuj w edytorze kampanii: panel obok mapy zawiera kampanię i ustawienia każdego poziomu, a zapis zapisuje je w kampanii.
+
+### Ustawienia poziomu
+
+Edytor kampanii nazywa każde ustawienie tak jak poniżej.
+
+| Ustawienie | Opis |
+|------|------|
+| **Tytuł** | Tytuł poziomu |
+| **Wstęp** | Tekst wprowadzający |
+| **Zakończenie** | Tekst po ukończeniu |
+| **Początkowe złoto** | Złoto początkowe (0 – 10 milionów) |
+| **Warunek zwycięstwa** | Co wygrywa poziom |
+| **Wartość celu** | Liczba zwycięstwa: czas do przetrwania (w tikach, 300 na minutę), złoto do zgromadzenia, kursy do opłacenia… (0 – 1 miliard) |
+| **Typ celu** | Rodzaj twierdzy dla *Zniszcz konkretną twierdzę*; pod nim widać, czy pochodzi z gry, czy z wtyczki, i ile ich stoi na mapie |
+| **Odblokowane budynki (puste = wszystkie)** | Ogranicza opcje budowania gracza. Pusta lista pozwala na wszystkie budynki; `unlock_building` wyzwalacza dopisuje do niepustej listy. |
+| **Przenieś z poprzedniego poziomu** | Co przechodzi z poprzedniego poziomu: Złoto, Bohaterowie, Badania i Droga zamku (z jej specjalizacją), każde zaznaczone lub nie. To, co poziom przenosi, jest brane z poziomu przed nim, gdy gracz przechodzi prosto dalej, i w tej chwili zapisywane; każda ponowna próba poziomu zaczyna się od tego zapisu. Poziom uruchomiony z mapy kampanii niczego nie przenosi, a to, czego poziom nie zaznacza (także badania i droga zamku), nie przetrwa zmiany mapy. |
+| **Wyzwalacze** | Zdarzenia skryptowe, tworzone w edytorze wyzwalaczy (**Edytuj wyzwalacze…**). Każdy wyzwalacz ma **ID**, opcjonalne **Po (ID wyzwalacza)**, które każe mu czekać na inny wyzwalacz, **Uruchom tylko raz**, **Warunek** i **Akcja**, każde z własnymi polami. Warunki, tak jak wymienia je edytor: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Akcje: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` i `bounties_completed` liczą od początku poziomu. Wyzwalacz, który działa więcej niż raz, działa w każdej chwili, gdy spełniony jest jego warunek, więc weryfikacja odrzuca taki, który przywołuje wrogów, płaci, wystawia zlecenie lub uruchamia zdarzenie; spotkanie z bossem zaczyna się raz i nigdy dopiero po jego własnej porażce. Fali `spawn_enemies` można nadać **Cel marszu** (zamek albo drogę): wtedy maszeruje na zamek lub na najbliższą faktorię, zamiast błąkać się tam, gdzie się pojawiła. `reveal` (pole i promień od 1 do 40) pokazuje graczowi miejsce: teren w tym promieniu staje się zbadany. `ticks_after_step` liczy od chwili, w której zadziałał wyzwalacz wskazany w **Po**. `show_message` może zamiast tekstu podać klucz językowy, więc komunikat nazywa panel lub budynek słowami samej gry, w języku gracza. `hero_fallen` zachodzi, gdy poległo tylu bohaterów; `page_opened`, gdy gracz otworzył tę stronę panelu bocznego (np. `tab_vault`, Skład łupów); `dungeon_found`, `dungeon_sent` i `item_given`, gdy zobaczono wejście do lochu, drużyna zeszła na dół, a bohater nosi znalezisko. `grant_item` wkłada przedmiot do Składu łupów. |
+| **Początkowy poziom zamku** | Poziom zamku, z którym zaczyna się poziom (1–3); gdy pominięty, stołp |
+| **Limit czasu (tiki; 300 = 1 min)** | Jak długo może trwać poziom; gdy czas minie bez wygranej, poziom jest przegrany. *Brak*: bez limitu |
+| **Porada w odprawie** | Co radzi odprawa |
+| **Cel opcjonalny** | Do dwóch opcjonalnych znalezisk na poziomie, każde z własnym polem: oblężony tabor z zaopatrzeniem, strzeżona skrytka albo skarb leża |
+| **Dodatkowe cele** | Do 8 dodatkowych warunków zwycięstwa, każdy ze swoją **Wartość** i **Cel**, **Wymagany** lub nie; dowolne zwycięstwo oprócz *Trybu swobodnego*. Poziom jest wygrany, gdy spełnione są zwycięstwo główne (jeśli nie *Tryb swobodny*) i wszystkie wymagane; opcjonalne są liczone w wierszu celu i wymienione w wynikach |
+| **Warunki porażki** | Do 4 dodatkowych sposobów przegranej: polegli bohaterowie, utracone budynki lub utracone karawany osiągają ustawioną liczbę (**Porażka przy**) od początku poziomu |
+| **Wyłącz więzi bohaterów** | Na tym poziomie bohaterowie nie zawierają nowych więzi i nie zapraszają towarzyszy (dotychczasowe więzi zostają) |
+
+Kampanię można też rozgrywać jako niezależne wyzwania, w których wygrana nie prowadzi do następnego; może wymienić zdarzenia losowe, których jej poziomy nigdy nie losują, oraz rodzaje wrogów, które wędrują i najeżdżają na jej poziomach (wszystkie, chyba że wymieni niektóre).
+
+:::tip[Obsługa lokalizacji]
+Każdy tekst kampanii można zamiast tego podać jako klucz językowy; wtedy jest pokazywany w języku gracza.
+:::
+
+## Cele
+
+<!-- gameplay-preparation:start -->
+
+Bohaterowie porównują dostępne sklepy, ceny i rzeczywistą liczbę miejsc noclegowych. Po odwrocie regenerują się przed niebezpieczną pracą; szczegóły wyprawy pokazują przygotowanie i dostępny odpoczynek. Własne poziomy mogą oferować do trzech kompletnych planów zwycięstwa z zachowaniem wspólnych wymagań. Poziom z jednym warunkiem zwycięstwa nadal jest wygrany, gdy jego cel zostanie osiągnięty w ostatniej chwili limitu czasu; alternatywne plany zachowują pierwszeństwo porażki.
+
+W regułach edytora *Ukończ dowolny jeden plan* daje poziomowi do trzech planów zwycięstwa, każdy z **ID planu**, tytułem i do czterech własnych celów (na przykład jeden plan z dwoma opłaconymi kursami karawany, drugi, który burzy namiot goblinów); poziom wygrywa ten plan, który zostanie ukończony pierwszy. Cele wspólne dla wszystkich planów, takie jak *Ochrona wskazanego budynku*, nadal muszą być spełnione. Każdy budynek postawiony na mapie ma własne ID celu, które cel ochrony wskazuje jako swój cel.
+
+Szczegóły wyprawy prowadzą do dostępnych sklepów z miksturami i odpoczynków oraz pokazują nauczone leczenie i tarcze sojuszników. Sklepy zapisują wizyty, średni czas podróży i ataki. Wyniki podają jeden główny plan zwycięstwa i jednoczesne osiągnięcia, z jednorazowym rozliczeniem podstawowym.
+
+<!-- gameplay-preparation:end -->
+
+## Czytaj dalej
+
+- [Co zbudować najpierw?](../gameplay/getting-started.md)
+- [Czy jest droga odwrotu?](combat.md)
+- [Jak sprawdzić pierwszą misję?](../development/creator-tutorial.md)
+- [Wayward Crown](../index.md)

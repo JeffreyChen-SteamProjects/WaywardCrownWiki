@@ -1,10 +1,104 @@
 ---
 title: "Edificios"
+description: "¿Por qué se paró la obra?"
 ---
 
-Los edificios son tu principal medio para influir en el comportamiento de los aventureros. Diferentes edificios cumplen diferentes propósitos: reclutar clases, vender equipamiento, proporcionar descanso, defensa automatizada y más.
+## ¿Por qué se paró la obra?
 
----
+1. Los edificios colocados empiezan como obras. La cuadrilla de la corona termina una a la vez, con ayuda de los constructores. Selecciona una obra para darle prioridad o cancelarla.
+
+2. Hay obras en cola. La cuadrilla atiende un trabajo a la vez: abre la pestaña Reino (K) para fijar prioridad entre edificios nuevos, reparaciones y mejoras, o marca cualquier obra para construirla primero.
+
+3. Los castillos pueden mejorarse. Cada nivel exige un pueblo mayor, héroes con vida e impuestos traídos a casa; selecciona el castillo para ver qué falta. Los niveles superiores añaden recaudadores, y el nivel 2 desbloquea el Puesto comercial, la Senda del castillo y la exploración real.
+
+4. Tu castillo ya puede elegir una senda. Selecciónalo para comparar cada senda antes de tomar una decisión definitiva.
+
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Equipamiento y Tiendas](equipment.md)  ·  [Investigación y Habilidades](../systems/research.md)  ·  [Mapas y Terreno](../systems/maps.md)
+
+</nav>
+
+Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. Gira la rueda para acercar o alejar.
+
+Elige una decoración para colocarla, o arrastra y suelta para pintar caminos. Usa Seleccionar → Mover para reubicar objetos. R gira, Esc cancela, Supr elimina la decoración elegida, y Ctrl+Z / Ctrl+Y deshacen o rehacen estilos sin borrar caminos nuevos. El editor de mapas comparte estas herramientas; las decoraciones colocadas en él no dan reembolso.
+
+## Reglas de Colocación de Edificios
+
+- No pueden colocarse sobre **agua** ni sobre terreno sin explorar
+- Deben dejar al menos 3 casillas entre su borde y cualquier otro edificio
+- No pueden colocarse a menos de 14 casillas del **Castillo**
+- No pueden superponerse con **cofres del tesoro**, aventureros, enemigos ni Fortalezas Enemigas
+- Se muestra una vista previa del plano al colocar (azul = construible, rojo = no construible)
+- Un sitio rechazado se tacha con el motivo al lado; si falta oro, dice el precio y cuánto falta, y mientras el juego está ocupado la vista previa dice *Comprobando…* en vez de parecer construible. Al arrastrar un camino ves cuántas casillas pone y la primera que no puede, con el motivo (sin explorar, agua, ya es camino, terreno del castillo); al arrastrar una muralla, cada tramo que el oro alcanza en orden, el total y el primero que no puede alzarse
+- *Aún sin desbloquear*, plegado bajo los botones de construcción, muestra cada edificio que aún no puedes colocar con para qué sirve y qué le falta: más adelante en este nivel, una senda del castillo aún posible, la de otra senda, no en este nivel o no en esta edición
+- Los botones de construcción son filas cortas: la imagen, el nombre y el precio de cada edificio. Deja el puntero encima de uno para ver para qué sirve y qué hace, o activa *Detalles* junto a la búsqueda para ver su función bajo cada nombre; el juego recuerda tu elección
+
+## Mejoras de Edificios
+
+Algunos edificios pueden mejorarse hasta **Nv.3**:
+
+- **Mercado** — Aumenta los ingresos
+- **Herrería** — Ofrece equipamiento de nivel superior
+- **Biblioteca** — Desbloquea habilidades de investigación más avanzadas
+- **Cuartel**, **Torre del mago**, **Refugio del explorador**, **Puesto de guardia** (Nivel 3), **Gremio de Constructores** (Nivel 2) — Cada nivel desbloquea la investigación posterior del gremio
+- **Posada** — Espacio para 3 / 4 / 5 huéspedes según el nivel, que se curan ×1 / ×1,2 / ×1,5 de rápido (el castillo y los edificios de clase alojan 3 al ritmo base)
+- **Torre de arqueros** — Aumenta el poder de ataque
+- **Templo**, **Almacén** — Efecto más fuerte; **Gremio de ladrones** — El Nv.2 desbloquea la investigación Hojas envenenadas (300g): el golpe de un ladrón envenena 5 s, 1 % de los HP máx. por segundo, sin acumularse; **Casa de aldea** — No se puede mejorar; **Muralla** — hasta Nv.2
+
+Cada nivel añade un 50% del HP base del edificio. Mejorar conserva la proporción de salud del edificio (a medio HP antes, a medio HP después), así que no lo repara. Un edificio mejorado también se nota en el mapa: cada nivel añade más de lo que el edificio es (el mercado gana puestos y banderines, la herrería una segunda chimenea y armaduras en sus soportes, la biblioteca un globo terráqueo y después un telescopio), una muralla mejorada recibe un adarve techado y el castillo suma torres y, en su último nivel, un gran salón.
+
+:::note[Coste de construcción]
+Cada edificio de un tipo que ya tienes suma un 50% del precio base (el segundo cuesta 1,5×, el tercero 2×; salvo las decoraciones), y después se aplica el descuento de los Almacenes.
+:::
+
+## Daño y Reparación de Edificios
+
+- Los edificios reciben daño de los enemigos y se destruyen cuando el HP llega a 0
+- Los edificios dañados muestran una barra de salud; por debajo de la mitad de su salud echan humo oscuro por el tejado, y por debajo de un cuarto arden
+- Los **Constructores** viajarán automáticamente a edificios dañados para repararlos
+- Los edificios no se regeneran por sí solos
+- **Obras**: un edificio que colocas es una obra hasta terminarse. Está en pie desde que se paga y puede ser atacado, defendido y reparado, pero no atiende a nadie, no recluta y no dispara hasta estar terminado. La cuadrilla de la corona termina una obra cada vez (20 de salud por segundo por cada obrero presente), la marcada *Construir esto primero* antes que la más antigua, y los constructores trabajan en las obras como en cualquier edificio dañado, atraídos primero por una obra prioritaria; ninguno trabaja con monstruos cerca, y un constructor vuelve a casa cuando llega uno. Cancelar una obra devuelve el 75 % de su precio; una obra destruida antes de terminarse (por monstruos o por un evento) te devuelve la mitad de lo pagado. Los caminos, las decoraciones y los edificios que coloca un mapa se terminan al instante, y los precios y la regla de un solo puesto comercial cuentan las obras. La cuadrilla se ve trabajar: sus obreros con el azul de la corona caminan del castillo a esa obra, martillean en su fachada y vuelven a casa cuando termina; la obra solo avanza cuando uno de ellos ha llegado, así que una obra lejana espera el camino. Los obreros descansan dentro del castillo mientras no hay trabajo. Un obrero corre a casa ante un monstruo y nunca lucha; un monstruo a su lado puede matarlo, y el castillo contrata a otro un minuto después, hasta que la cuadrilla vuelve a estar completa. El panel del castillo tiene una fila para la cuadrilla que dice dónde está cada obrero. El castillo mantiene dos obreros y uno más por cada nivel suyo por encima del primero, y todos hacen un trabajo cada vez, en este orden: la obra marcada primero; un edificio terminado por debajo del 30 % de su salud; la obra más antigua; la mejora en curso más antigua; cualquier edificio dañado, el peor primero. Una mejora también es trabajo: se paga al encargarla, el edificio sigue sirviendo a su nivel actual y el nivel sube cuando la cuadrilla ha hecho un trabajo igual a la mitad de la salud base del edificio. Un obrero repara 10 de salud por segundo y camina por un camino el doble de rápido. El resumen del reino fija el orden en que la cuadrilla toma sus obras: primero los edificios nuevos (lo habitual), primero las reparaciones o primero las mejoras; una obra marcada como prioritaria y un edificio muy dañado van antes que todo lo demás. En el mapa, una obra lleva una barra ámbar que se llena a medida que se construye, y un edificio en mejora una barra azul que se llena a medida que avanzan los trabajos (encima de su barra de salud si además está dañado). Los constructores trabajan en una mejora igual que en una obra: junto a la cuadrilla, o sin ella cuando la cuadrilla está ocupada en otra parte. La construcción y la reparación requieren un trabajador vivo que haya llegado al alcance de trabajo. Quienes caminan, huyen, están dentro del castillo o no encuentran camino no aportan progreso; una obra inaccesible espera. Los constructores normales reparan el castillo al llegar al alcance, y la cuadrilla real también repara edificios terminados según su política de obras. Los obreros de la cuadrilla aparecen en los registros, en la cuadrilla (tecla U), después de los constructores del gremio: haz doble clic en uno para ver dónde está y qué hace.
+
+:::caution[Seguridad de los Residentes]
+Cuando un edificio es destruido, todos los aventureros descansando en su interior son liberados inmediatamente al mapa. Asegúrate de tener suficientes Guardias y Torres de arqueros para proteger los edificios clave.
+:::
+
+## Castillo
+
+El Castillo es el núcleo de tu asentamiento:
+
+| Propiedad | Valor |
+|-----------|-------|
+| HP | 3000 |
+| Radio de ocupación | 10 casillas |
+| Rango de visión | 30 casillas al principio, luego 5 |
+| Capacidad de alojamiento | 3 |
+
+**Si el Castillo es destruido, la partida termina.**
+
+## Niveles del castillo
+
+El castillo tiene nivel. Fija cuántos recaudadores mantiene el castillo y qué desbloquea; no limita ni los héroes (cada gremio recluta hasta su propia capacidad) ni los niveles de edificio (cualquier edificio puede mejorarse hasta el nivel máximo de su tipo):
+
+| Nivel | Recaudadores | Desbloquea | Para alcanzarlo |
+|---|---|---|---|
+| 1 Torreón | 1 | — | Inicio |
+| 2 Castillo | 2 | El puesto comercial, la elección de la senda del castillo, el hechizo de exploración | 1200 de oro; 4 gremios y tiendas en pie, 3 héroes vivos, 1500 de oro en impuestos traídos a casa |
+| 3 Palacio real | 3 | El siguiente paso de la senda | 3000 de oro; 8 gremios y tiendas en pie, un héroe que haya llegado al nivel 8, 1 fortaleza arrasada |
+
+Selecciona el castillo para ver los requisitos del siguiente nivel y cuánto llevas de cada uno, y amplíalo con el botón cuando se cumplan. Un nivel nunca se pierde si después caen edificios.
+
+## Hechizos reales
+
+La corona tiene dos hechizos propios, pagados del tesoro, en un panel propio de Hechizos reales (se puede mover, soltar o cerrar como cualquier otro). Activa uno y haz clic en el mapa: un objetivo que no sirve se rechaza con el motivo y no cuesta nada. Los héroes siguen decidiendo por su cuenta; un hechizo no da órdenes a nadie. Con la exploración preparada, el mapa ilumina hasta dónde llega, y Q y W preparan los dos hechizos desde el teclado. Un reino que ha tomado una senda del castillo tiene además los hechizos propios de esa senda, cada uno desbloqueado por uno de sus edificios (la tabla de las sendas los enumera); E, R y T preparan del tercero al quinto del panel. Un hechizo que recae sobre todo el reino no necesita objetivo: su botón, o su tecla, lo lanza al instante.
+
+| Hechizo | Se desbloquea con | Objetivo | Efecto | Coste | Listo de nuevo tras |
+|---|---|---|---|---|---|
+| Curación de urgencia | Un templo terminado | Un punto al alcance: todos los héroes heridos a 3 casillas de él que el castillo pueda ver (no los que descansan bajo techo) | Cada uno recupera al instante el 60% de su salud | 250 de oro | 3 minutos |
+| Exploración | Un castillo de nivel 2 | Terreno desconocido a 70 casillas del castillo o a 30 de una torre de arqueros | Se revela el terreno en 8 casillas | 150 de oro | 2 minutos |
+
+Posadas, pociones y el templo siguen siendo la forma más barata de curar, y una misión de exploración la más barata de cartografiar terreno que no corre prisa. La espera avanza con la velocidad del juego, se detiene en pausa y se guarda. El hechizo lanzado se ve en el mapa allí donde cae: una corona de luz sobre el héroe curado, un faro y anillos de luz que se extienden sobre el terreno explorado. Todo hechizo se lanza sobre un punto y actúa sobre el área que lo rodea, que el mapa muestra bajo el puntero mientras el hechizo espera. Un hechizo se lanza a 60 casillas del castillo, o donde diga su propia regla, y a 40 casillas de cada Torre Mágica Real terminada, un edificio que cualquier reino puede levantar desde el principio (240 de oro): el mapa ilumina ese alcance, y el área bajo el puntero se vuelve roja fuera de él.
 
 ## Resumen de Edificios
 
@@ -65,93 +159,6 @@ Cada edificio de reclutamiento puede alojar hasta **3** aventureros. Construye c
 | **Jardín** | 60g | 300 | Decoración |
 | **Campanario** | 70g | 300 | Decoración |
 | **Camino** | 0g | — | Se pinta sobre el terreno arrastrando; coste de movimiento 1, igual que la pradera |
-
----
-
-## Mejoras de Edificios
-
-Algunos edificios pueden mejorarse hasta **Nv.3**:
-
-- **Mercado** — Aumenta los ingresos
-- **Herrería** — Ofrece equipamiento de nivel superior
-- **Biblioteca** — Desbloquea habilidades de investigación más avanzadas
-- **Cuartel**, **Torre del mago**, **Refugio del explorador**, **Puesto de guardia** (Nivel 3), **Gremio de Constructores** (Nivel 2) — Cada nivel desbloquea la investigación posterior del gremio
-- **Posada** — Espacio para 3 / 4 / 5 huéspedes según el nivel, que se curan ×1 / ×1,2 / ×1,5 de rápido (el castillo y los edificios de clase alojan 3 al ritmo base)
-- **Torre de arqueros** — Aumenta el poder de ataque
-- **Templo**, **Almacén** — Efecto más fuerte; **Gremio de ladrones** — El Nv.2 desbloquea la investigación Hojas envenenadas (300g): el golpe de un ladrón envenena 5 s, 1 % de los HP máx. por segundo, sin acumularse; **Casa de aldea** — No se puede mejorar; **Muralla** — hasta Nv.2
-
-Cada nivel añade un 50% del HP base del edificio. Mejorar conserva la proporción de salud del edificio (a medio HP antes, a medio HP después), así que no lo repara. Un edificio mejorado también se nota en el mapa: cada nivel añade más de lo que el edificio es (el mercado gana puestos y banderines, la herrería una segunda chimenea y armaduras en sus soportes, la biblioteca un globo terráqueo y después un telescopio), una muralla mejorada recibe un adarve techado y el castillo suma torres y, en su último nivel, un gran salón.
-
-:::note[Coste de construcción]
-Cada edificio de un tipo que ya tienes suma un 50% del precio base (el segundo cuesta 1,5×, el tercero 2×; salvo las decoraciones), y después se aplica el descuento de los Almacenes.
-:::
-
----
-
-## Reglas de Colocación de Edificios
-
-- No pueden colocarse sobre **agua** ni sobre terreno sin explorar
-- Deben dejar al menos 3 casillas entre su borde y cualquier otro edificio
-- No pueden colocarse a menos de 14 casillas del **Castillo**
-- No pueden superponerse con **cofres del tesoro**, aventureros, enemigos ni Fortalezas Enemigas
-- Se muestra una vista previa del plano al colocar (azul = construible, rojo = no construible)
-- Un sitio rechazado se tacha con el motivo al lado; si falta oro, dice el precio y cuánto falta, y mientras el juego está ocupado la vista previa dice *Comprobando…* en vez de parecer construible. Al arrastrar un camino ves cuántas casillas pone y la primera que no puede, con el motivo (sin explorar, agua, ya es camino, terreno del castillo); al arrastrar una muralla, cada tramo que el oro alcanza en orden, el total y el primero que no puede alzarse
-- *Aún sin desbloquear*, plegado bajo los botones de construcción, muestra cada edificio que aún no puedes colocar con para qué sirve y qué le falta: más adelante en este nivel, una senda del castillo aún posible, la de otra senda, no en este nivel o no en esta edición
-- Los botones de construcción son filas cortas: la imagen, el nombre y el precio de cada edificio. Deja el puntero encima de uno para ver para qué sirve y qué hace, o activa *Detalles* junto a la búsqueda para ver su función bajo cada nombre; el juego recuerda tu elección
-
----
-
-## Daño y Reparación de Edificios
-
-- Los edificios reciben daño de los enemigos y se destruyen cuando el HP llega a 0
-- Los edificios dañados muestran una barra de salud; por debajo de la mitad de su salud echan humo oscuro por el tejado, y por debajo de un cuarto arden
-- Los **Constructores** viajarán automáticamente a edificios dañados para repararlos
-- Los edificios no se regeneran por sí solos
-- **Obras**: un edificio que colocas es una obra hasta terminarse. Está en pie desde que se paga y puede ser atacado, defendido y reparado, pero no atiende a nadie, no recluta y no dispara hasta estar terminado. La cuadrilla de la corona termina una obra cada vez (20 de salud por segundo por cada obrero presente), la marcada *Construir esto primero* antes que la más antigua, y los constructores trabajan en las obras como en cualquier edificio dañado, atraídos primero por una obra prioritaria; ninguno trabaja con monstruos cerca, y un constructor vuelve a casa cuando llega uno. Cancelar una obra devuelve el 75 % de su precio; una obra destruida antes de terminarse (por monstruos o por un evento) te devuelve la mitad de lo pagado. Los caminos, las decoraciones y los edificios que coloca un mapa se terminan al instante, y los precios y la regla de un solo puesto comercial cuentan las obras. La cuadrilla se ve trabajar: sus obreros con el azul de la corona caminan del castillo a esa obra, martillean en su fachada y vuelven a casa cuando termina; la obra solo avanza cuando uno de ellos ha llegado, así que una obra lejana espera el camino. Los obreros descansan dentro del castillo mientras no hay trabajo. Un obrero corre a casa ante un monstruo y nunca lucha; un monstruo a su lado puede matarlo, y el castillo contrata a otro un minuto después, hasta que la cuadrilla vuelve a estar completa. El panel del castillo tiene una fila para la cuadrilla que dice dónde está cada obrero. El castillo mantiene dos obreros y uno más por cada nivel suyo por encima del primero, y todos hacen un trabajo cada vez, en este orden: la obra marcada primero; un edificio terminado por debajo del 30 % de su salud; la obra más antigua; la mejora en curso más antigua; cualquier edificio dañado, el peor primero. Una mejora también es trabajo: se paga al encargarla, el edificio sigue sirviendo a su nivel actual y el nivel sube cuando la cuadrilla ha hecho un trabajo igual a la mitad de la salud base del edificio. Un obrero repara 10 de salud por segundo y camina por un camino el doble de rápido. El resumen del reino fija el orden en que la cuadrilla toma sus obras: primero los edificios nuevos (lo habitual), primero las reparaciones o primero las mejoras; una obra marcada como prioritaria y un edificio muy dañado van antes que todo lo demás. En el mapa, una obra lleva una barra ámbar que se llena a medida que se construye, y un edificio en mejora una barra azul que se llena a medida que avanzan los trabajos (encima de su barra de salud si además está dañado). Los constructores trabajan en una mejora igual que en una obra: junto a la cuadrilla, o sin ella cuando la cuadrilla está ocupada en otra parte. La construcción y la reparación requieren un trabajador vivo que haya llegado al alcance de trabajo. Quienes caminan, huyen, están dentro del castillo o no encuentran camino no aportan progreso; una obra inaccesible espera. Los constructores normales reparan el castillo al llegar al alcance, y la cuadrilla real también repara edificios terminados según su política de obras. Los obreros de la cuadrilla aparecen en los registros, en la cuadrilla (tecla U), después de los constructores del gremio: haz doble clic en uno para ver dónde está y qué hace.
-
-:::caution[Seguridad de los Residentes]
-Cuando un edificio es destruido, todos los aventureros descansando en su interior son liberados inmediatamente al mapa. Asegúrate de tener suficientes Guardias y Torres de arqueros para proteger los edificios clave.
-:::
-
----
-
-## Castillo
-
-El Castillo es el núcleo de tu asentamiento:
-
-| Propiedad | Valor |
-|-----------|-------|
-| HP | 3000 |
-| Radio de ocupación | 10 casillas |
-| Rango de visión | 30 casillas al principio, luego 5 |
-| Capacidad de alojamiento | 3 |
-
-**Si el Castillo es destruido, la partida termina.**
-
----
-
-## Niveles del castillo
-
-El castillo tiene nivel. Fija cuántos recaudadores mantiene el castillo y qué desbloquea; no limita ni los héroes (cada gremio recluta hasta su propia capacidad) ni los niveles de edificio (cualquier edificio puede mejorarse hasta el nivel máximo de su tipo):
-
-| Nivel | Recaudadores | Desbloquea | Para alcanzarlo |
-|---|---|---|---|
-| 1 Torreón | 1 | — | Inicio |
-| 2 Castillo | 2 | El puesto comercial, la elección de la senda del castillo, el hechizo de exploración | 1200 de oro; 4 gremios y tiendas en pie, 3 héroes vivos, 1500 de oro en impuestos traídos a casa |
-| 3 Palacio real | 3 | El siguiente paso de la senda | 3000 de oro; 8 gremios y tiendas en pie, un héroe que haya llegado al nivel 8, 1 fortaleza arrasada |
-
-Selecciona el castillo para ver los requisitos del siguiente nivel y cuánto llevas de cada uno, y amplíalo con el botón cuando se cumplan. Un nivel nunca se pierde si después caen edificios.
-
-## Hechizos reales
-
-La corona tiene dos hechizos propios, pagados del tesoro, en un panel propio de Hechizos reales (se puede mover, soltar o cerrar como cualquier otro). Activa uno y haz clic en el mapa: un objetivo que no sirve se rechaza con el motivo y no cuesta nada. Los héroes siguen decidiendo por su cuenta; un hechizo no da órdenes a nadie. Con la exploración preparada, el mapa ilumina hasta dónde llega, y Q y W preparan los dos hechizos desde el teclado. Un reino que ha tomado una senda del castillo tiene además los hechizos propios de esa senda, cada uno desbloqueado por uno de sus edificios (la tabla de las sendas los enumera); E, R y T preparan del tercero al quinto del panel. Un hechizo que recae sobre todo el reino no necesita objetivo: su botón, o su tecla, lo lanza al instante.
-
-| Hechizo | Se desbloquea con | Objetivo | Efecto | Coste | Listo de nuevo tras |
-|---|---|---|---|---|---|
-| Curación de urgencia | Un templo terminado | Un punto al alcance: todos los héroes heridos a 3 casillas de él que el castillo pueda ver (no los que descansan bajo techo) | Cada uno recupera al instante el 60% de su salud | 250 de oro | 3 minutos |
-| Exploración | Un castillo de nivel 2 | Terreno desconocido a 70 casillas del castillo o a 30 de una torre de arqueros | Se revela el terreno en 8 casillas | 150 de oro | 2 minutos |
-
-Posadas, pociones y el templo siguen siendo la forma más barata de curar, y una misión de exploración la más barata de cartografiar terreno que no corre prisa. La espera avanza con la velocidad del juego, se detiene en pausa y se guarda. El hechizo lanzado se ve en el mapa allí donde cae: una corona de luz sobre el héroe curado, un faro y anillos de luz que se extienden sobre el terreno explorado. Todo hechizo se lanza sobre un punto y actúa sobre el área que lo rodea, que el mapa muestra bajo el puntero mientras el hechizo espera. Un hechizo se lanza a 60 casillas del castillo, o donde diga su propia regla, y a 40 casillas de cada Torre Mágica Real terminada, un edificio que cualquier reino puede levantar desde el principio (240 de oro): el mapa ilumina ese alcance, y el área bajo el puntero se vuelve roja fuera de él.
 
 ## Sendas del castillo
 
@@ -215,3 +222,10 @@ Caminos gratuitos: Tierra apisonada, Grava, Adoquines, Losas, Ladrillo rojo, Pav
 <!-- town-beautification:end -->
 
 **Alquimista · Gremio de alquimia** — 230 Oro, HP 750, Lv.2 → 320, Lv.3 → 480. Alcance de 8 casillas. Prioriza quitar solo el veneno de aliados. El veneno cubre radio 2, hasta 8 enemigos durante 5s a 4 PV/s. Lleva hasta 6 frascos, 30 de oro cada uno en mercado o gremio. El veneno de jefes tiene límite; sin frascos usa agujas.
+
+## Sigue leyendo
+
+- [¿Cuándo llega el dinero al tesoro?](equipment.md)
+- [¿Dónde compro una investigación?](../systems/research.md)
+- [¿Por qué no llegan al objetivo?](../systems/maps.md)
+- [Wayward Crown](../index.md)

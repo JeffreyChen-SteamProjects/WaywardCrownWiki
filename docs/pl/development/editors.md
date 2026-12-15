@@ -1,10 +1,21 @@
 ---
 title: "Edytor map i kampanii"
+description: "Jak stworzyć grywalną mapę?"
 ---
 
-Wayward Crown zawiera wbudowane edytory map i kampanii, które pozwalają tworzyć niestandardowe poziomy i scenariusze.
+## Jak stworzyć grywalną mapę?
 
----
+1. Wybierz projekt, a następnie kliknij pole lub przeciągnij po mapie.
+
+2. Wybierz dekorację, by ją postawić, albo przeciągnij i puść, by malować drogi. Użyj Zaznacz → Przenieś, by przestawić postawione obiekty. R obraca, Esc anuluje, Delete usuwa wybraną dekorację, a Ctrl+Z / Ctrl+Y cofa lub ponawia style dróg bez usuwania nowych dróg. Edytor map współdzieli te narzędzia; dekoracje z edytora nie podlegają zwrotowi.
+
+3. Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. Kółko myszy przybliża i oddala.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Mapy i teren](../systems/maps.md)  ·  [Samouczek twórcy](creator-tutorial.md)  ·  [Tworzenie pluginów](plugins.md)
+
+</nav>
 
 ## Edytor map
 
@@ -40,8 +51,6 @@ Zapisana mapa zachowuje:
 - Budynki, twierdze wrogów, skrzynie ze skarbami oraz postawieni bohaterowie i potwory
 - Pozycję Zamku
 - Szczegóły mapy, początkowe złoto i warunek zwycięstwa
-
----
 
 ## Edytor kampanii
 
@@ -81,8 +90,6 @@ Edytory pokazują je z nazwy, w twoim języku.
 
 Kampania zachowuje razem, we własnym folderze, swoją nazwę, autora i opis, ustawienia każdego poziomu i po jednej mapie na poziom; menedżer map eksportuje ją i importuje w całości.
 
----
-
 ## Udostępnianie niestandardowych treści
 
 - Mapy i kampanie udostępnia się eksportem i importem w menedżerze map
@@ -108,3 +115,10 @@ Darmowe style zachowują zwykłą prędkość drogi. Przeciągnij i puść; czys
 <!-- town-beautification:end -->
 
 Pędzel bohaterów pozwala wybrać Koronę, Przyjazną, Neutralną lub Wrogą frakcję niezależnie od klasy; zapis mapy oraz cofanie i ponawianie zachowują tę tożsamość.
+
+## Czytaj dalej
+
+- [Dlaczego cel jest poza zasięgiem?](../systems/maps.md)
+- [Jak sprawdzić pierwszą misję?](creator-tutorial.md)
+- [Dlaczego nie widać zmian?](plugins.md)
+- [Wayward Crown](../index.md)

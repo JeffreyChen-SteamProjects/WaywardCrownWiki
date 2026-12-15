@@ -1,6 +1,23 @@
 ---
 title: "Nghiên cứu và kỹ năng"
+description: "Mua nghiên cứu ở đâu?"
 ---
+
+## Mua nghiên cứu ở đâu?
+
+1. Lâu đài có thể nâng cấp. Mỗi cấp đòi hỏi thị trấn lớn hơn, anh hùng còn sống và thuế đã thu về; chọn lâu đài để xem còn thiếu gì. Cấp cao hơn thêm người thu thuế, và cấp 2 mở khóa Trạm giao thương, Con đường Lâu đài cùng phép trinh sát.
+
+2. Lâu đài nay đã có thể chọn hướng phát triển. Chọn Lâu đài để so sánh các nhánh trước khi đưa ra lựa chọn vĩnh viễn.
+
+3. Nhánh vương quốc của bạn đã có thể chọn chuyên môn. Chọn Lâu đài: mỗi lựa chọn đều có cái được, cái giá, và không thể quay đầu.
+
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
+
+[Công trình](../gameplay/buildings.md)  ·  [Nhà phiêu lưu](../gameplay/adventurers.md)  ·  [Trang bị và cửa hàng](../gameplay/equipment.md)
+
+</nav>
+
+## Nghiên cứu kỹ năng thụ động
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 Nghiên cứu được mua ở công trình mà nó thuộc về: của một lớp nhân vật ở bang hội của lớp đó, của đức tin ở đền thờ, của thương mại ở chợ, tri thức ở thư viện, còn của một con đường lâu đài thì ở các công trình riêng của con đường ấy. Cấp được tính là cấp của công trình tốt nhất thuộc loại đó đang đứng. Trả tiền một lần và giữ suốt ván chơi, kể cả khi công trình sụp đổ.
@@ -98,8 +115,6 @@ Nghiên cứu được mua ở công trình mà nó thuộc về: của một l�
 | Hội giả kim | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Mẹo nghiên cứu
 
 :::tip[Thứ tự ưu tiên]
@@ -112,3 +127,10 @@ Nghiên cứu được mua ở công trình mà nó thuộc về: của một l�
 :::note[Kỹ năng toàn lớp]
 Kỹ năng được đánh dấu "Tất cả lớp" áp dụng cho **mọi** nhà phiêu lưu và thường mang lại giá trị tốt nhất so với chi phí.
 :::
+
+## Đọc tiếp
+
+- [Vì sao công trình bị đình trệ?](../gameplay/buildings.md)
+- [Vì sao anh hùng rời nhóm?](../gameplay/adventurers.md)
+- [Khi nào tiền về kho bạc?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

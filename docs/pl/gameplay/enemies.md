@@ -1,55 +1,72 @@
 ---
 title: "Wrogowie"
+description: "Który wróg jest groźniejszy?"
 ---
 
-Wrogowie pojawiają się naturalnie na dzikich obszarach mapy, zagrażając twoim poszukiwaczom przygód i zamkowi.
+## Który wróg jest groźniejszy?
 
----
+1. Twoje królestwo wykryło legowisko. Kliknij Warstwy (M), aby przełączać nakładki mapy: znane zagrożenia, zaopatrzenie, złoto w drodze, prace ekipy i zasięg zaklęć.
+
+2. Charakter, szybkość i droga ucieczki wpływają na szał. Rozwścieczony bohater nie ucieka. Chroń nowicjuszy dekretem.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[System walki](../systems/combat.md)  ·  [Twierdze wrogów](../systems/enemy-buildings.md)  ·  [Tryb kampanii](../systems/campaigns.md)
+
+</nav>
+
+## Wyzwania z bossami
+
+| № | Poziomy | Rada |
+| --- | --- | --- |
+| 1 | **Obóz wojenny Wodza Zgrzytokła** | Rzuca przed sobą strażników, zamierza się sygnalizowanym ciosem, a poniżej jednej trzeciej zdrowia zbiera się do desperackiego natarcia. Przerzedź jego eskortę wieżami albo złam szarżę na tarczach. |
+| 2 | **Kotlina Wydmowego skorpiona** | Jego pancerz przy pełnym zdrowiu zbywa lekkie ciosy. Poniżej dwóch trzecich zatruwa piasek i wynurza się spod ziemi obok bohaterów (do trzech razy); poniżej jednej trzeciej szarżuje po ostrzeżeniu. Trzymaj uzdrowicieli blisko i schodź z jadu. |
+| 3 | **Szczyt Popielnego tyrana** | Jego oddech wypala ziemię przed sobą. Poniżej dwóch trzecich odcina przejścia ogniem i wzywa strażników z pobliskiej kapliczki kultystów: zburz kapliczkę, by odciąć posiłki. Poniżej jednej trzeciej pęka mu pancerz. |
 
 ## Typy wrogów
 
 | Wróg | HP | ATK | DEF | Szybkość | XP | Złoto | Zasięg ataku | Wizja | Teren pojawienia | Poziom zagrożenia | Strach |
 |------|-----|-----|-----|----------|-----|-------|-------------|-------|-----------------|-------------------|------|
-| **Szlam** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Las | 1 | 2 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Góry | 2 | 3 |
-| **Szkielet** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Góry | 3 | 6 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Las | 4 | 7 |
-| **Smok** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Góry | 5 | 18 |
-| **Wilkor** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Las | 2 | 5 |
-| **Ork siłacz** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Góry | 4 | 9 |
-| **Goblin łucznik** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Góry | 3 | 4 |
-| **Piaskowa zjawa** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Pustynia | 3 | 9 |
-| **Mroczny kultysta** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Las | 3 | 8 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Góry | 5 | 14 |
-| **Olbrzymi pająk** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Las | 2 | 6 |
-| **Olbrzymi szczur** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Łąka | 1 | 1 |
-| **Bandyta** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Łąka | 2 | 3 |
-| **Harpia** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Łąka | 3 | 6 |
-| **Pikinier** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Góry | 3 | 5 |
-| **Tarczownik** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Góry | 4 | 5 |
-| **Saper** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Las | 4 | 4 |
-| **Bestia oblężnicza** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Góry | 5 | 13 |
-| **Gobliński szaman** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Las | 2 | 4 |
-| **Bandycki sabotażysta** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Las | 3 | 4 |
-| **Jadowity skorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Pustynia | 3 | 6 |
-| **Piaskowcowy strażnik** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Pustynia | 4 | 10 |
-| **Gobliński przewoźnik** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
-| **Wrogi nekromanta** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Góry | 4 | 11 |
-| **Łowca widm** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Góry | 4 | 11 |
-| **Plujnik jadu** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Bagno | 4 | 7 |
-| **Wiązacz klątw** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Las | 4 | 9 |
-| **Nietoperz wampir** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Góry | 3 | 5 |
-| **Dzielący się śluz** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Bagno | 3 | 6 |
-| **Jaskiniowy pełzacz** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Mech | 2 | 3 |
-| **Zarodnikowy truposz** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Mech | 3 | 6 |
-| **Grzybni szaman** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Mech | 3 | 5 |
-| **Kryształowy golem** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Kryształowe dno | 5 | 9 |
-| **Głębinowy czatownik** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Kryształowe dno | 5 | 8 |
-| **Odłamkowy ognik** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Kryształowe dno | 4 | 7 |
-| **Ślepy łowca** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Bazalt | 6 | 11 |
-| **Magmowe smoczę** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Bazalt | 7 | 13 |
-| **Otchłanna groza** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Bazalt | 8 | 15 |
-| **Strażnik głębin** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Bazalt | 9 | 20 |
+| **Szlam** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Las | 1 | 2 |
+| **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Góry | 2 | 3 |
+| **Szkielet** | 192 | 2 | 3 | 0.9 | 40 | 20 | 3 | 22 | Góry | 3 | 6 |
+| **Zombie** | 312 | 3 | 4 | 0.6 | 60 | 30 | 3 | 16 | Las | 4 | 7 |
+| **Smok** | 660 | 5 | 6 | 1.4 | 150 | 80 | 16 | 32 | Góry | 5 | 18 |
+| **Wilkor** | 108 | 2 | 2 | 1.6 | 28 | 10 | 3 | 26 | Las | 2 | 5 |
+| **Ork siłacz** | 384 | 4 | 4 | 0.8 | 70 | 35 | 3 | 18 | Góry | 4 | 9 |
+| **Goblin łucznik** | 102 | 2 | 2 | 1.0 | 35 | 15 | 10 | 24 | Góry | 3 | 4 |
+| **Piaskowa zjawa** | 168 | 3 | 2 | 1.0 | 38 | 22 | 3 | 13 | Pustynia | 3 | 9 |
+| **Mroczny kultysta** | 96 | 4 | 2 | 0.8 | 42 | 25 | 11 | 16 | Las | 3 | 8 |
+| **Troll** | 744 | 6 | 4 | 0.7 | 160 | 90 | 3 | 12 | Góry | 5 | 14 |
+| **Olbrzymi pająk** | 90 | 2 | 2 | 1.3 | 24 | 9 | 3 | 11 | Las | 2 | 6 |
+| **Olbrzymi szczur** | 54 | 1 | 1 | 1.4 | 12 | 4 | 3 | 10 | Łąka | 1 | 1 |
+| **Bandyta** | 120 | 2 | 2 | 1.1 | 26 | 16 | 3 | 12 | Łąka | 2 | 3 |
+| **Harpia** | 114 | 3 | 2 | 1.8 | 36 | 18 | 3 | 14 | Łąka | 3 | 6 |
+| **Pikinier** | 180 | 2 | 3 | 0.9 | 34 | 18 | 3 | 12 | Góry | 3 | 5 |
+| **Tarczownik** | 264 | 2 | 4 | 0.8 | 40 | 20 | 3 | 12 | Góry | 4 | 5 |
+| **Saper** | 108 | 1 | 2 | 1.0 | 36 | 22 | 3 | 12 | Las | 4 | 4 |
+| **Bestia oblężnicza** | 624 | 4 | 3 | 0.5 | 110 | 55 | 3 | 12 | Góry | 5 | 13 |
+| **Gobliński szaman** | 120 | 1 | 2 | 0.8 | 26 | 15 | 3 | 12 | Las | 2 | 4 |
+| **Bandycki sabotażysta** | 168 | 1 | 2 | 1.0 | 32 | 20 | 3 | 16 | Las | 3 | 4 |
+| **Jadowity skorpion** | 156 | 2 | 2 | 0.9 | 34 | 18 | 3 | 14 | Pustynia | 3 | 6 |
+| **Piaskowcowy strażnik** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Pustynia | 4 | 10 |
+| **Gobliński przewoźnik** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Wrogi nekromanta** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Góry | 4 | 11 |
+| **Łowca widm** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Góry | 4 | 11 |
+| **Plujnik jadu** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Bagno | 4 | 7 |
+| **Wiązacz klątw** | 132 | 2 | 2 | 0.8 | 52 | 32 | 9 | 16 | Las | 4 | 9 |
+| **Nietoperz wampir** | 96 | 3 | 2 | 1.8 | 30 | 16 | 3 | 16 | Góry | 3 | 5 |
+| **Dzielący się śluz** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Bagno | 3 | 6 |
+| **Jaskiniowy pełzacz** | 84 | 2 | 2 | 1.2 | 14 | 6 | 3 | 12 | Mech | 2 | 3 |
+| **Zarodnikowy truposz** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Mech | 3 | 6 |
+| **Grzybni szaman** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Mech | 3 | 5 |
+| **Kryształowy golem** | 528 | 3 | 5 | 0.4 | 92 | 40 | 3 | 12 | Kryształowe dno | 5 | 9 |
+| **Głębinowy czatownik** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Kryształowe dno | 5 | 8 |
+| **Odłamkowy ognik** | 144 | 3 | 2 | 0.95 | 62 | 30 | 9 | 16 | Kryształowe dno | 4 | 7 |
+| **Ślepy łowca** | 468 | 4 | 3 | 1.25 | 122 | 50 | 3 | 22 | Bazalt | 6 | 11 |
+| **Magmowe smoczę** | 516 | 4 | 3 | 0.7 | 142 | 60 | 9 | 18 | Bazalt | 7 | 13 |
+| **Otchłanna groza** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Bazalt | 8 | 15 |
+| **Strażnik głębin** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Bazalt | 9 | 20 |
 
 **Zastęp**: czterech wrogów walczy jako szyk i oddział oblężniczy. Cios, który zadaje Pikinier, na chwilę spowalnia trafionego bohatera. Tarczownik co jakiś czas wznosi tarczę nad sobą i potworami obok. Saper podkłada ładunek, który przed wybuchem jest zaznaczony na ziemi (nie wybucha, jeśli Saper padnie wcześniej), i uderza w budynki trzy razy mocniej. Bestia oblężnicza jest powolna, trudna do powalenia i uderza w budynki cztery razy mocniej.
 
@@ -66,8 +83,6 @@ Wraz z rozwojem twojej gildii (poszukiwacze przygód plus Targi) niektóre potwo
 | **Weteran** | 8 | 16% | ×1,5 | ×1,25 | ×1,2 | ×1,6 | ×1,8 | +2 |
 | **Elitarny** | 22 | 8% | ×2,5 | ×1,6 | ×1,5 | ×2,5 | ×3 | +4 |
 | **Czempion** | 45 | 3% | ×4,5 | ×2,2 | ×2 | ×4 | ×6 | +6 |
-
----
 
 ## Zachowanie wrogów
 
@@ -91,8 +106,6 @@ Wrogowie atakują cele w następującej kolejności:
 
 Gdy wydarzenie inwazji się uruchomi, wrogowie kierują się prosto do zamku gracza najkrótszą drogą.
 
----
-
 ## Pojawianie się wrogów
 
 | Ustawienie | Wartość |
@@ -115,8 +128,6 @@ Wrogowie pojawiają się na podstawie **typu terenu**:
 :::note[Smoki]
 Smoki i Trolle to najgroźniejsi wrogowie (poziom zagrożenia 5). Ze Smokami, które mają zasięg ataku 16, 550 HP i strugi ognia jako pociski, najlepiej radzić sobie za pomocą poszukiwaczy przygód dystansowych i wież strzelniczych; Troll ma więcej HP i ataku, ale musi podejść blisko.
 :::
-
----
 
 ## Specjalne mechaniki smoka
 
@@ -188,3 +199,10 @@ Wydmowy skorpion w każdej fazie wykopuje swój miot: cztery jadowite skorpiony 
 **Krąg klątw** — Wiązacze klątw znaczą bohaterów, którzy przez chwilę dostają więcej obrażeń, a kultyści maszerują obok nich. Oczyszczenie zmywa klątwę; uderz w wiązaczy, zanim spadnie.
 
 **Jaskinia nietoperzy** — Nietoperze wampiry szybko wylatują roją i leczą się tym, co ugryzą. Tarcze odbierają im posiłek; łucznicy i wieże je strącają.
+
+## Czytaj dalej
+
+- [Czy jest droga odwrotu?](../systems/combat.md)
+- [Jak powstrzymać najazdy?](../systems/enemy-buildings.md)
+- [Czego wymaga kolejna misja?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

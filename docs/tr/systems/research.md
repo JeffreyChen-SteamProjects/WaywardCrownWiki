@@ -1,6 +1,23 @@
 ---
 title: "Araştırma ve Yetenekler"
+description: "Araştırmayı nereden satın alırım?"
 ---
+
+## Araştırmayı nereden satın alırım?
+
+1. Şatolar yükseltilebilir. Her seviye daha büyük bir kasaba, yaşayan kahramanlar ve eve getirilmiş vergi ister; eksik olanları görmek için şatoyu seç. Yüksek seviyeler daha fazla vergi tahsildarı ekler; 2. seviye Ticaret Karakolunu, Şato Yolunu ve kraliyet keşfini açar.
+
+2. Şatonuz artık bir yol seçebilir. Kalıcı kararınızı vermeden önce tüm yolları karşılaştırmak için şatoyu seçin.
+
+3. Krallığınızın yolu artık bir uzmanlık seçebilir. Şatoyu seçin: her birinin bir kazancı, bir bedeli vardır ve dönüşü yoktur.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Binalar](../gameplay/buildings.md)  ·  [Maceraperestler](../gameplay/adventurers.md)  ·  [Teçhizat ve Dükkanlar](../gameplay/equipment.md)
+
+</nav>
+
+## Pasif Yetenek Araştırması
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 Araştırma ait olduğu binada satın alınır: bir sınıfınki loncasında, inancınki tapınakta, ticaretinki pazarda, bilgi kütüphanede, bir şato yolununki ise o yolun kendi binalarında. Ayakta duran o türden en iyi binanın seviyesi sayılır. Bedeli bir kez ödenir ve bina yıkılsa bile oyun boyunca kalır.
@@ -98,8 +115,6 @@ Araştırma ait olduğu binada satın alınır: bir sınıfınki loncasında, in
 | Simyacılar loncası | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## Araştırma İpuçları
 
 :::tip[Öncelik Sırası]
@@ -112,3 +127,10 @@ Araştırma ait olduğu binada satın alınır: bir sınıfınki loncasında, in
 :::note[Tüm Sınıf Yetenekleri]
 "Tüm Sınıflar" olarak işaretlenen yetenekler **her** maceraperest için geçerlidir ve genellikle maliyetlerine göre en iyi değeri sunar.
 :::
+
+## Sırada ne var?
+
+- [İnşaat neden durdu?](../gameplay/buildings.md)
+- [Kahraman gruptan neden ayrıldı?](../gameplay/adventurers.md)
+- [Gelir hazineye ne zaman ulaşır?](../gameplay/equipment.md)
+- [Wayward Crown](../index.md)

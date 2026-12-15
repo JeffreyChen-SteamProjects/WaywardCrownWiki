@@ -1,10 +1,104 @@
 ---
 title: "Binalar"
+description: "İnşaat neden durdu?"
 ---
 
-Binalar, maceraperest davranışını etkilemenin temel aracıdır. Farklı binalar farklı amaçlara hizmet eder: sınıf işe alma, teçhizat satışı, dinlenme sağlama, otomatik savunma ve daha fazlası.
+## İnşaat neden durdu?
 
----
+1. Yerleştirilen binalar şantiye olarak başlar. Tacın ekibi inşaatçıların yardımıyla bunları tek tek tamamlar. Öncelik vermek ya da iptal etmek için bir şantiyeyi seçin.
+
+2. İnşaat işleri sırada bekliyor. Ekip her seferinde tek işle ilgilenir: yeni inşaat, onarım ve yükseltme önceliğini ayarlamak için Krallık sekmesini (K) açın veya herhangi bir şantiyeyi öncelikli işaretleyin.
+
+3. Şatolar yükseltilebilir. Her seviye daha büyük bir kasaba, yaşayan kahramanlar ve eve getirilmiş vergi ister; eksik olanları görmek için şatoyu seç. Yüksek seviyeler daha fazla vergi tahsildarı ekler; 2. seviye Ticaret Karakolunu, Şato Yolunu ve kraliyet keşfini açar.
+
+4. Şatonuz artık bir yol seçebilir. Kalıcı kararınızı vermeden önce tüm yolları karşılaştırmak için şatoyu seçin.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Teçhizat ve Dükkanlar](equipment.md)  ·  [Araştırma ve Yetenekler](../systems/research.md)  ·  [Haritalar ve Arazi](../systems/maps.md)
+
+</nav>
+
+Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaştırmak için fare tekerleğini çevir.
+
+Yerleştirmek için bir süsleme seçin veya yol boyamak için sürükleyip bırakın. Yerleştirilen nesneleri taşımak için Seç → Taşı'yı kullanın. R döndürür, Esc iptal eder, Delete seçili süslemeyi kaldırır ve Ctrl+Z / Ctrl+Y yeni yolları silmeden yol stillerini geri alır veya yineler. Harita düzenleyici aynı araçları paylaşır; editörde yerleştirilen süslemelerin iade değeri yoktur.
+
+## Bina Yerleştirme Kuralları
+
+- **Su** üzerine veya keşfedilmemiş zemine yerleştirilemez
+- Kenarı ile diğer her bina arasında en az 3 karo bırakmalıdır
+- **Kale**'nin 14 karo yakınına yerleştirilemez
+- **Hazine sandıkları**, maceraperestler, düşmanlar veya Düşman Kaleleri ile çakışamaz
+- Yerleştirirken bir plan önizlemesi gösterilir (mavi = inşa edilebilir, kırmızı = inşa edilemez)
+- Reddedilen bir yerin üstü çizilir, nedeni yanında yazar; altın yetmezse fiyatı ve eksiği söyler, oyun meşgulken önizleme inşa edilebilir görünmek yerine *Denetleniyor…* yazar. Yol sürüklerken kaç kare döşeyeceğini ve döşeyemediği ilk kareyi nedeniyle (keşfedilmedi, su, zaten yol, kale toprağı) görürsün; sur sürüklerken altının sırayla yettiği her parçayı, toplamı ve dikilemeyen ilk parçayı
+- İnşa düğmelerinin altında katlanmış *Henüz açılmadı*, henüz koyamadığın her binayı ne işe yaradığı ve neyin eksik olduğuyla listeler: bu bölümde daha sonra, hâlâ seçilebilecek bir kale yolu, başka bir yolunki, bu bölümde yok ya da bu sürümde yok
+- İnşa düğmeleri kısa satırlardır: her binanın resmi, adı ve fiyatı. Ne işe yaradığını ve ne yaptığını görmek için imleci üzerinde tut ya da aramanın yanındaki *Ayrıntılar*'ı aç; o zaman her adın altında ne işe yaradığı yazar. Oyun seçimini hatırlar
+
+## Bina Yükseltmeleri
+
+Bazı binalar **Sv.3**'e kadar yükseltilebilir:
+
+- **Pazar** — Geliri artırır
+- **Demirci** — Daha yüksek seviye teçhizat sunar
+- **Kütüphane** — Daha gelişmiş araştırma yeteneklerinin kilidini açar
+- **Kışla**, **Büyücü Kulesi**, **Kolcu Kulübesi**, **Muhafız Mevzisi** (Seviye 3), **İnşaatçılar Loncası** (Seviye 2) — Her seviye loncanın sonraki araştırmalarını açar
+- **Han** — Seviyeye göre 3 / 4 / 5 konuk için yer; konuklar ×1 / ×1,2 / ×1,5 hızla iyileşir (şato ve sınıf binaları 3 kişiyi temel hızda barındırır)
+- **Ok Kulesi** — Saldırı gücünü artırır
+- **Tapınak**, **Ambar** — Daha güçlü etki; **Hırsızlar Loncası** — Sv.2, Zehirli Bıçaklar araştırmasını açar (300a): bir hırsızın vuruşu 5 sn boyunca saniyede azami HP'nin %1'i kadar zehirler, üst üste binmez; **Köy Evi** — Yükseltilemez; **Sur** — en fazla Sv.2
+
+Her seviye, binanın temel HP'sinin %50'si kadar HP ekler. Yükseltme binanın sağlık oranını korur (önce yarı CP ise sonra da yarı), yani onarım sayılmaz. Yükseltilen bir bina haritada da farklı görünür: her seviye, binayı o bina yapan şeylerden daha fazlasını ekler (pazar tezgâhlar ve flamalar, demirci ikinci bir baca ve askılarda zırhlar, kütüphane bir küre, ardından bir teleskop kazanır), yükseltilen sur üstü örtülü bir yürüyüş yolu alır, kale ise kuleler ve son seviyesinde büyük bir salon kazanır.
+
+:::note[İnşa maliyeti]
+Zaten sahip olduğunuz türden her yeni bina taban fiyatın %50'si kadar daha pahalıdır (ikincisi 1,5×, üçüncüsü 2×; dekorasyonlar hariç); ardından Ambarların indirimi uygulanır.
+:::
+
+## Bina Hasarı ve Tamiri
+
+- Binalar düşmanlardan hasar alır ve HP sıfıra ulaştığında yıkılır
+- Hasarlı binalar bir sağlık çubuğu gösterir; sağlığı yarının altına düşen binanın çatısından koyu duman çıkar, çeyreğin altında ise bina yanar
+- **İnşaatçılar** hasarlı binaları tamir etmek için otomatik olarak hareket eder
+- Binalar kendi kendine yenilenmez
+- **İnşaat**: yerleştirdiğin bina, iş bitene kadar bir şantiyedir. Parası ödendiği andan itibaren ayaktadır; saldırıya uğrayabilir, savunulabilir ve onarılabilir, ama bitene kadar kimseye hizmet vermez, asker toplamaz ve ateş etmez. Tacın ekibi şantiyeleri teker teker bitirir (orada bulunan her işçi için saniyede 20 can), *Önce bunu inşa et* işaretli olanı en eskisinden önce; inşaatçılar şantiyelerde de hasarlı bir binada çalıştıkları gibi çalışır ve önce öncelikli şantiyeye gider. Yakında canavar varken kimse çalışmaz, bir canavar gelince inşaatçı eve döner. Bir şantiyeyi iptal etmek fiyatının %75'ini geri verir; bitmeden yıkılan bir şantiye (canavarlar ya da bir olay yüzünden) ödediğinin yarısını geri verir. Yollar, süslemeler ve haritanın yerleştirdiği binalar hemen tamamdır; fiyatlar ve tek ticaret karakolu kuralı şantiyeleri de sayar. Ekip iş başında görülür: tacın mavisini giymiş işçileri şatodan o şantiyeye yürür, binanın ön yüzünde çekiç sallar ve iş bitince eve döner; iş ancak biri vardığında ilerler, bu yüzden uzak bir şantiye o yürüyüşü bekler. İş yokken işçiler şatonun içinde dinlenir. İşçi bir canavardan eve kaçar ve asla savaşmaz; yanındaki bir canavar onu öldürebilir ve şato bir dakika sonra yenisini alır, ta ki ekip yeniden tam kadro olana kadar. Şatonun panelinde ekip için her işçinin nerede olduğunu söyleyen bir satır vardır. Şato iki işçi tutar ve birinciden yüksek her seviyesi için bir işçi daha; hepsi aynı anda tek bir işi şu sırayla yapar: önce işaretlenen şantiye; canı %30'un altına düşmüş bitmiş bir bina; en eski şantiye; süren en eski yükseltme; hasarlı herhangi bir bina, en kötüsü önce. Yükseltme de bir iştir: sipariş verilince ödenir, bina bu sırada mevcut seviyesinde hizmet verir ve ekip binanın temel canının yarısı kadar iş yapınca seviye yükselir. Bir işçi saniyede 10 can onarır ve yolda iki kat hızlı yürür. Krallık özeti, ekibin işlerini hangi sırayla ele alacağını belirler: önce yeni binalar (olağan), önce onarımlar ya da önce yükseltmeler; önce yapılsın diye işaretlenen şantiye ve ağır hasarlı bina hepsinden önce gelir. Haritada bir şantiyenin üzerinde inşa ilerledikçe dolan kehribar rengi bir çubuk, yükseltilen bir binanın üzerinde ise işler ilerledikçe dolan mavi bir çubuk bulunur (bina hasarlıysa can çubuğunun üstünde). İnşaatçılar bir yükseltmede de şantiyedeki gibi çalışır: ekibin yanında ya da ekip başka yerde meşgulken ekip olmadan. İnşaat ve onarım için yaşayan bir işçinin gerçekten çalışma mesafesine ulaşması gerekir. Yürüyen, kaçan, kalenin içinde olan veya yol bulamayan işçiler ilerleme sağlamaz; ulaşılamayan şantiye bekler. Normal inşaatçılar menzile geldiklerinde kaleyi onarır; kraliyet ekibi de iş politikasına göre tamamlanmış binaları onarır. Ekibin işçileri, Kayıtlar'da ekip bölümünde (U tuşu) loncanın inşaatçılarından sonra listelenir: nerede olduğunu ve ne yaptığını görmek için birine çift tıkla.
+
+:::caution[Sakin Güvenliği]
+Bir bina yıkıldığında, içinde dinlenen tüm maceraperestler anında haritaya bırakılır. Kilit binaları korumak için yeterli Muhafız ve Ok Kulesi'ne sahip olduğunuzdan emin olun.
+:::
+
+## Kale
+
+Kale, yerleşiminizin merkezidir:
+
+| Özellik | Değer |
+|---------|-------|
+| HP | 3000 |
+| Taban yarıçapı | 10 karo |
+| Görüş menzili | Başlangıçta 30 karo, sonra 5 |
+| Konaklama kapasitesi | 3 |
+
+**Kale yıkılırsa oyun biter.**
+
+## Şato seviyeleri
+
+Şatonun bir seviyesi vardır. Seviye, şatonun kaç vergi tahsildarı tutacağını ve neleri açacağını belirler; ne kahramanları (her lonca kendi kapasitesine kadar kahraman alır) ne de bina seviyelerini (her bina kendi türünün en yüksek seviyesine kadar yükseltilebilir) sınırlar:
+
+| Seviye | Vergi tahsildarları | Açtıkları | Ulaşmak için |
+|---|---|---|---|
+| 1 Hisar | 1 | — | Başlangıç |
+| 2 Şato | 2 | Ticaret karakolu, şatonun yolunun seçimi, keşif büyüsü | 1200 altın; ayakta duran 4 lonca ve dükkân, hayatta 3 kahraman, eve getirilen 1500 altın vergi |
+| 3 Kraliyet Sarayı | 3 | Yolun sonraki adımı | 3000 altın; ayakta duran 8 lonca ve dükkân, 8. seviyeye ulaşmış bir kahraman, yıkılmış 1 kale |
+
+Sonraki seviyenin koşullarını ve her birinden ne kadarına sahip olduğunu görmek için şatoyu seç; koşullar sağlanınca düğmeyle yükselt. Sonradan binalar yıkılsa da seviye asla kaybedilmez.
+
+## Kraliyet büyüleri
+
+Tacın hazineden ödenen iki kendi büyüsü vardır, kendilerine ait Kraliyet büyüleri panelinde (diğerleri gibi taşınabilir, ayrılabilir ya da kapatılabilir). Birini seç, sonra haritaya tıkla: uygun olmayan hedef gerekçesiyle reddedilir ve bir şeye mal olmaz. Kahramanlar kendi akıllarıyla davranır; büyü kimseye emir vermez. Keşif hazırken harita ulaştığı yeri aydınlatır; Q ve W iki büyüyü klavyeden hazırlar. Bir şato yolu seçmiş krallığın o yola özgü büyüleri de vardır; her biri yolun binalarından biriyle açılır (şato yolları tablosunda listelenir). E, R ve T paneldeki üçüncü, dördüncü ve beşinci büyüyü hazırlar. Bütün krallığa yapılan bir büyü hedef gerektirmez: düğmesi ya da tuşu onu hemen yapar.
+
+| Büyü | Açan | Hedef | Etki | Bedel | Yeniden hazır |
+|---|---|---|---|---|---|
+| Acil iyileştirme | Bitmiş bir tapınak | Menzildeki bir nokta: o noktanın 3 kare çevresinde şatonun görebildiği her yaralı kahraman (içeride dinlenenler hariç) | Her biri canının %60'ını hemen geri kazanır | 250 altın | 3 dakika |
+| Keşif | 2. seviye şato | Şatodan 70, bir okçu kulesinden 30 karo içindeki bilinmeyen arazi | 8 karo içindeki arazi açığa çıkar | 150 altın | 2 dakika |
+
+Hanlar, iksirler ve tapınak iyileşmenin daha ucuz yolu, keşif ödülü de acil olmayan araziyi haritalamanın daha ucuz yolu olarak kalır. Bekleme oyun hızıyla ilerler, duraklatınca durur ve kayda geçer. Yapılan büyü, haritada düştüğü yerde görünür: iyileştirilen kahramanın üzerinde ışıktan bir taç, keşfedilen arazinin üzerinde bir ışık sütunu ve yayılan ışık halkaları. Her büyü bir noktaya yapılır ve çevresindeki alanı etkiler; büyü hedefini beklerken harita bu alanı imlecin altında gösterir. Bir büyü şatonun 60 kare çevresinde ya da kendi kuralının dediği yerde ve tamamlanmış her Kraliyet Büyü Kulesi'nin 40 kare çevresinde yapılır; bu kule her krallığın baştan kurabildiği bir binadır (240 altın). Harita bu menzili aydınlatır, imlecin altındaki alan menzil dışında kırmızıya döner.
 
 ## Bina Genel Bakışı
 
@@ -65,93 +159,6 @@ Her işe alma binası en fazla **3** maceraperest barındırabilir. Daha fazla i
 | **Bahçe** | 60a | 300 | Dekorasyon |
 | **Çan Kulesi** | 70a | 300 | Dekorasyon |
 | **Yol** | 0a | — | Sürüklenerek zemine çizilir; hareket maliyeti 1, çayırlıkla aynı |
-
----
-
-## Bina Yükseltmeleri
-
-Bazı binalar **Sv.3**'e kadar yükseltilebilir:
-
-- **Pazar** — Geliri artırır
-- **Demirci** — Daha yüksek seviye teçhizat sunar
-- **Kütüphane** — Daha gelişmiş araştırma yeteneklerinin kilidini açar
-- **Kışla**, **Büyücü Kulesi**, **Kolcu Kulübesi**, **Muhafız Mevzisi** (Seviye 3), **İnşaatçılar Loncası** (Seviye 2) — Her seviye loncanın sonraki araştırmalarını açar
-- **Han** — Seviyeye göre 3 / 4 / 5 konuk için yer; konuklar ×1 / ×1,2 / ×1,5 hızla iyileşir (şato ve sınıf binaları 3 kişiyi temel hızda barındırır)
-- **Ok Kulesi** — Saldırı gücünü artırır
-- **Tapınak**, **Ambar** — Daha güçlü etki; **Hırsızlar Loncası** — Sv.2, Zehirli Bıçaklar araştırmasını açar (300a): bir hırsızın vuruşu 5 sn boyunca saniyede azami HP'nin %1'i kadar zehirler, üst üste binmez; **Köy Evi** — Yükseltilemez; **Sur** — en fazla Sv.2
-
-Her seviye, binanın temel HP'sinin %50'si kadar HP ekler. Yükseltme binanın sağlık oranını korur (önce yarı CP ise sonra da yarı), yani onarım sayılmaz. Yükseltilen bir bina haritada da farklı görünür: her seviye, binayı o bina yapan şeylerden daha fazlasını ekler (pazar tezgâhlar ve flamalar, demirci ikinci bir baca ve askılarda zırhlar, kütüphane bir küre, ardından bir teleskop kazanır), yükseltilen sur üstü örtülü bir yürüyüş yolu alır, kale ise kuleler ve son seviyesinde büyük bir salon kazanır.
-
-:::note[İnşa maliyeti]
-Zaten sahip olduğunuz türden her yeni bina taban fiyatın %50'si kadar daha pahalıdır (ikincisi 1,5×, üçüncüsü 2×; dekorasyonlar hariç); ardından Ambarların indirimi uygulanır.
-:::
-
----
-
-## Bina Yerleştirme Kuralları
-
-- **Su** üzerine veya keşfedilmemiş zemine yerleştirilemez
-- Kenarı ile diğer her bina arasında en az 3 karo bırakmalıdır
-- **Kale**'nin 14 karo yakınına yerleştirilemez
-- **Hazine sandıkları**, maceraperestler, düşmanlar veya Düşman Kaleleri ile çakışamaz
-- Yerleştirirken bir plan önizlemesi gösterilir (mavi = inşa edilebilir, kırmızı = inşa edilemez)
-- Reddedilen bir yerin üstü çizilir, nedeni yanında yazar; altın yetmezse fiyatı ve eksiği söyler, oyun meşgulken önizleme inşa edilebilir görünmek yerine *Denetleniyor…* yazar. Yol sürüklerken kaç kare döşeyeceğini ve döşeyemediği ilk kareyi nedeniyle (keşfedilmedi, su, zaten yol, kale toprağı) görürsün; sur sürüklerken altının sırayla yettiği her parçayı, toplamı ve dikilemeyen ilk parçayı
-- İnşa düğmelerinin altında katlanmış *Henüz açılmadı*, henüz koyamadığın her binayı ne işe yaradığı ve neyin eksik olduğuyla listeler: bu bölümde daha sonra, hâlâ seçilebilecek bir kale yolu, başka bir yolunki, bu bölümde yok ya da bu sürümde yok
-- İnşa düğmeleri kısa satırlardır: her binanın resmi, adı ve fiyatı. Ne işe yaradığını ve ne yaptığını görmek için imleci üzerinde tut ya da aramanın yanındaki *Ayrıntılar*'ı aç; o zaman her adın altında ne işe yaradığı yazar. Oyun seçimini hatırlar
-
----
-
-## Bina Hasarı ve Tamiri
-
-- Binalar düşmanlardan hasar alır ve HP sıfıra ulaştığında yıkılır
-- Hasarlı binalar bir sağlık çubuğu gösterir; sağlığı yarının altına düşen binanın çatısından koyu duman çıkar, çeyreğin altında ise bina yanar
-- **İnşaatçılar** hasarlı binaları tamir etmek için otomatik olarak hareket eder
-- Binalar kendi kendine yenilenmez
-- **İnşaat**: yerleştirdiğin bina, iş bitene kadar bir şantiyedir. Parası ödendiği andan itibaren ayaktadır; saldırıya uğrayabilir, savunulabilir ve onarılabilir, ama bitene kadar kimseye hizmet vermez, asker toplamaz ve ateş etmez. Tacın ekibi şantiyeleri teker teker bitirir (orada bulunan her işçi için saniyede 20 can), *Önce bunu inşa et* işaretli olanı en eskisinden önce; inşaatçılar şantiyelerde de hasarlı bir binada çalıştıkları gibi çalışır ve önce öncelikli şantiyeye gider. Yakında canavar varken kimse çalışmaz, bir canavar gelince inşaatçı eve döner. Bir şantiyeyi iptal etmek fiyatının %75'ini geri verir; bitmeden yıkılan bir şantiye (canavarlar ya da bir olay yüzünden) ödediğinin yarısını geri verir. Yollar, süslemeler ve haritanın yerleştirdiği binalar hemen tamamdır; fiyatlar ve tek ticaret karakolu kuralı şantiyeleri de sayar. Ekip iş başında görülür: tacın mavisini giymiş işçileri şatodan o şantiyeye yürür, binanın ön yüzünde çekiç sallar ve iş bitince eve döner; iş ancak biri vardığında ilerler, bu yüzden uzak bir şantiye o yürüyüşü bekler. İş yokken işçiler şatonun içinde dinlenir. İşçi bir canavardan eve kaçar ve asla savaşmaz; yanındaki bir canavar onu öldürebilir ve şato bir dakika sonra yenisini alır, ta ki ekip yeniden tam kadro olana kadar. Şatonun panelinde ekip için her işçinin nerede olduğunu söyleyen bir satır vardır. Şato iki işçi tutar ve birinciden yüksek her seviyesi için bir işçi daha; hepsi aynı anda tek bir işi şu sırayla yapar: önce işaretlenen şantiye; canı %30'un altına düşmüş bitmiş bir bina; en eski şantiye; süren en eski yükseltme; hasarlı herhangi bir bina, en kötüsü önce. Yükseltme de bir iştir: sipariş verilince ödenir, bina bu sırada mevcut seviyesinde hizmet verir ve ekip binanın temel canının yarısı kadar iş yapınca seviye yükselir. Bir işçi saniyede 10 can onarır ve yolda iki kat hızlı yürür. Krallık özeti, ekibin işlerini hangi sırayla ele alacağını belirler: önce yeni binalar (olağan), önce onarımlar ya da önce yükseltmeler; önce yapılsın diye işaretlenen şantiye ve ağır hasarlı bina hepsinden önce gelir. Haritada bir şantiyenin üzerinde inşa ilerledikçe dolan kehribar rengi bir çubuk, yükseltilen bir binanın üzerinde ise işler ilerledikçe dolan mavi bir çubuk bulunur (bina hasarlıysa can çubuğunun üstünde). İnşaatçılar bir yükseltmede de şantiyedeki gibi çalışır: ekibin yanında ya da ekip başka yerde meşgulken ekip olmadan. İnşaat ve onarım için yaşayan bir işçinin gerçekten çalışma mesafesine ulaşması gerekir. Yürüyen, kaçan, kalenin içinde olan veya yol bulamayan işçiler ilerleme sağlamaz; ulaşılamayan şantiye bekler. Normal inşaatçılar menzile geldiklerinde kaleyi onarır; kraliyet ekibi de iş politikasına göre tamamlanmış binaları onarır. Ekibin işçileri, Kayıtlar'da ekip bölümünde (U tuşu) loncanın inşaatçılarından sonra listelenir: nerede olduğunu ve ne yaptığını görmek için birine çift tıkla.
-
-:::caution[Sakin Güvenliği]
-Bir bina yıkıldığında, içinde dinlenen tüm maceraperestler anında haritaya bırakılır. Kilit binaları korumak için yeterli Muhafız ve Ok Kulesi'ne sahip olduğunuzdan emin olun.
-:::
-
----
-
-## Kale
-
-Kale, yerleşiminizin merkezidir:
-
-| Özellik | Değer |
-|---------|-------|
-| HP | 3000 |
-| Taban yarıçapı | 10 karo |
-| Görüş menzili | Başlangıçta 30 karo, sonra 5 |
-| Konaklama kapasitesi | 3 |
-
-**Kale yıkılırsa oyun biter.**
-
----
-
-## Şato seviyeleri
-
-Şatonun bir seviyesi vardır. Seviye, şatonun kaç vergi tahsildarı tutacağını ve neleri açacağını belirler; ne kahramanları (her lonca kendi kapasitesine kadar kahraman alır) ne de bina seviyelerini (her bina kendi türünün en yüksek seviyesine kadar yükseltilebilir) sınırlar:
-
-| Seviye | Vergi tahsildarları | Açtıkları | Ulaşmak için |
-|---|---|---|---|
-| 1 Hisar | 1 | — | Başlangıç |
-| 2 Şato | 2 | Ticaret karakolu, şatonun yolunun seçimi, keşif büyüsü | 1200 altın; ayakta duran 4 lonca ve dükkân, hayatta 3 kahraman, eve getirilen 1500 altın vergi |
-| 3 Kraliyet Sarayı | 3 | Yolun sonraki adımı | 3000 altın; ayakta duran 8 lonca ve dükkân, 8. seviyeye ulaşmış bir kahraman, yıkılmış 1 kale |
-
-Sonraki seviyenin koşullarını ve her birinden ne kadarına sahip olduğunu görmek için şatoyu seç; koşullar sağlanınca düğmeyle yükselt. Sonradan binalar yıkılsa da seviye asla kaybedilmez.
-
-## Kraliyet büyüleri
-
-Tacın hazineden ödenen iki kendi büyüsü vardır, kendilerine ait Kraliyet büyüleri panelinde (diğerleri gibi taşınabilir, ayrılabilir ya da kapatılabilir). Birini seç, sonra haritaya tıkla: uygun olmayan hedef gerekçesiyle reddedilir ve bir şeye mal olmaz. Kahramanlar kendi akıllarıyla davranır; büyü kimseye emir vermez. Keşif hazırken harita ulaştığı yeri aydınlatır; Q ve W iki büyüyü klavyeden hazırlar. Bir şato yolu seçmiş krallığın o yola özgü büyüleri de vardır; her biri yolun binalarından biriyle açılır (şato yolları tablosunda listelenir). E, R ve T paneldeki üçüncü, dördüncü ve beşinci büyüyü hazırlar. Bütün krallığa yapılan bir büyü hedef gerektirmez: düğmesi ya da tuşu onu hemen yapar.
-
-| Büyü | Açan | Hedef | Etki | Bedel | Yeniden hazır |
-|---|---|---|---|---|---|
-| Acil iyileştirme | Bitmiş bir tapınak | Menzildeki bir nokta: o noktanın 3 kare çevresinde şatonun görebildiği her yaralı kahraman (içeride dinlenenler hariç) | Her biri canının %60'ını hemen geri kazanır | 250 altın | 3 dakika |
-| Keşif | 2. seviye şato | Şatodan 70, bir okçu kulesinden 30 karo içindeki bilinmeyen arazi | 8 karo içindeki arazi açığa çıkar | 150 altın | 2 dakika |
-
-Hanlar, iksirler ve tapınak iyileşmenin daha ucuz yolu, keşif ödülü de acil olmayan araziyi haritalamanın daha ucuz yolu olarak kalır. Bekleme oyun hızıyla ilerler, duraklatınca durur ve kayda geçer. Yapılan büyü, haritada düştüğü yerde görünür: iyileştirilen kahramanın üzerinde ışıktan bir taç, keşfedilen arazinin üzerinde bir ışık sütunu ve yayılan ışık halkaları. Her büyü bir noktaya yapılır ve çevresindeki alanı etkiler; büyü hedefini beklerken harita bu alanı imlecin altında gösterir. Bir büyü şatonun 60 kare çevresinde ya da kendi kuralının dediği yerde ve tamamlanmış her Kraliyet Büyü Kulesi'nin 40 kare çevresinde yapılır; bu kule her krallığın baştan kurabildiği bir binadır (240 altın). Harita bu menzili aydınlatır, imlecin altındaki alan menzil dışında kırmızıya döner.
 
 ## Şatonun yolları
 
@@ -215,3 +222,10 @@ Bir süsleme seçip yere tıkla veya yol çizgisini sürükleyip bırak. Seç �
 <!-- town-beautification:end -->
 
 **Simyacı · Simyacılar loncası** — 230 Altın, HP 750, Lv.2 → 320, Lv.3 → 480. Menzil 8 kare. Önce müttefiklerden yalnızca zehri temizler. Zehir, 2 kare yarıçapında en fazla 8 düşmana 5sn boyunca 4 can/sn uygular. En fazla 6 şişe, pazar veya loncada tanesi 30 altın. Boss zehri sınırlıdır; malzemesiz iğne atar.
+
+## Sırada ne var?
+
+- [Gelir hazineye ne zaman ulaşır?](equipment.md)
+- [Araştırmayı nereden satın alırım?](../systems/research.md)
+- [Hedefe neden ulaşılamıyor?](../systems/maps.md)
+- [Wayward Crown](../index.md)

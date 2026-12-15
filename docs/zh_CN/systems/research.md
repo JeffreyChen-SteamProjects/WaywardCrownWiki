@@ -1,6 +1,23 @@
 ---
 title: "研究与技能"
+description: "在哪里购买研究？"
 ---
+
+## 在哪里购买研究？
+
+1. 城堡可以升级，条件包括城镇规模、存活英雄与收回的税金；选中城堡即可查看尚缺项目。每升一级都会增加税务员，2 级还会解锁交易站、城堡路线与王室侦察。
+
+2. 城堡现在可以选择路线了。选中城堡比较各条路线再决定（选定后无法更改）。
+
+3. 王国路线现在可以选择专精了。选中城堡查看：每种专精各有好处与代价，选定后无法更改。
+
+<nav class="guide-links" data-search="搜寻" aria-label="接着看">
+
+[建筑](../gameplay/buildings.md)  ·  [冒险者](../gameplay/adventurers.md)  ·  [装备与商店](../gameplay/equipment.md)
+
+</nav>
+
+## 被动技能研发
 
 <!-- research-places:begin (written by tools/research_docs.py from the game's data; do not edit) -->
 研发在它所属的建筑购买：职业的研发在该职业的公会，信仰的在神殿，贸易的在市场，知识类在图书馆，城堡路线的在该路线自己的建筑。等级看的是现存同类建筑里最高的一座。只付一次钱，整局有效，建筑倒了也保留。
@@ -98,8 +115,6 @@ title: "研究与技能"
 | 炼金公会 | 230 → 320 → 480 |
 <!-- research-places:end -->
 
----
-
 ## 研究建议
 
 :::tip[优先顺序]
@@ -112,3 +127,10 @@ title: "研究与技能"
 :::note[全职业技能]
 标记为「全职业」的技能对**所有**冒险者生效，性价比通常最高。
 :::
+
+## 接着看
+
+- [工地一直没动静？](../gameplay/buildings.md)
+- [英雄为什么离开队伍？](../gameplay/adventurers.md)
+- [商店的收入什么时候进国库？](../gameplay/equipment.md)
+- [不驯之冠 Wayward Crown](../index.md)

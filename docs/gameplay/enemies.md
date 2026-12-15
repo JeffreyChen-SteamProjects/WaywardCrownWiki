@@ -1,55 +1,74 @@
 ---
 title: "Enemies"
+description: "Which enemy stats matter first?"
 ---
 
-Enemies spawn naturally in wilderness areas across the map, threatening your adventurers and castle.
+## Which enemy stats matter first?
 
----
+Pause and check the enemy’s rank before comparing it with the base values below. Reach tells you who can strike first. Speed can decide whether an injured hero gets away. For a boss, also check where reinforcements come from.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Combat System](../systems/combat.md)  ·  [Enemy Strongholds](../systems/enemy-buildings.md)  ·  [Campaign Mode](../systems/campaigns.md)
+
+</nav>
+
+1. Your kingdom has spotted a lair. Click Layers (M) to toggle map overlays: known threats, supply, gold in transit, crew works, and spell reach.
+
+2. Temperament, speed and escape routes affect fury. A furious hero drinks potions but will not retreat. Heroes also stand fast when their home is attacked. Protect novices by decree in Kingdom.
+
+## Boss challenges
+
+| № | Levels | Advice |
+| --- | --- | --- |
+| 1 | **Chief Gnashfang's War Camp** | He throws guards ahead of him, winds up a telegraphed cleave, and rallies for a desperate push below one-third health. Thin his escorts with towers, or break his charge against shields. |
+| 2 | **The Dune Scorpion's Hollow** | Its shell shrugs off light blows at full health. Below two-thirds it poisons the sand and burrows up beside heroes (up to three times); below one-third it charges after a warning. Keep healers close and step clear of the venom. |
+| 3 | **The Ash Tyrant's Peak** | Its breath scorches the ground ahead. Below two-thirds it seals off lanes with fire and calls guards from the nearby cultist shrine: raze the shrine to cut them off. Below one-third its armour cracks. |
 
 ## Enemy Types
 
 | Enemy | HP | ATK | DEF | Speed | XP | Gold | Attack Range | Vision | Spawn Terrain | Danger Level | Fear |
 |-------|-----|-----|-----|-------|-----|------|-------------|--------|--------------|-------------|------|
-| **Slime** | 60 | 3 | 2 | 0.6 | 10 | 5 | 3 | 12 | Forest | 1 | 2 |
-| **Goblin** | 110 | 6 | 4 | 1.0 | 25 | 12 | 3 | 20 | Mountain | 2 | 3 |
-| **Skeleton** | 160 | 9 | 6 | 0.9 | 40 | 20 | 3 | 22 | Mountain | 3 | 6 |
-| **Zombie** | 260 | 12 | 10 | 0.6 | 60 | 30 | 3 | 16 | Forest | 4 | 7 |
-| **Dragon** | 550 | 20 | 18 | 1.4 | 150 | 80 | 16 | 32 | Mountain | 5 | 18 |
-| **Dire Wolf** | 90 | 8 | 3 | 1.6 | 28 | 10 | 3 | 26 | Forest | 2 | 5 |
-| **Orc Brute** | 320 | 15 | 12 | 0.8 | 70 | 35 | 3 | 18 | Mountain | 4 | 9 |
-| **Goblin Archer** | 85 | 9 | 3 | 1.0 | 35 | 15 | 10 | 24 | Mountain | 3 | 4 |
-| **Sand Wraith** | 140 | 10 | 5 | 1.0 | 38 | 22 | 3 | 13 | Desert | 3 | 9 |
-| **Dark Cultist** | 80 | 14 | 2 | 0.8 | 42 | 25 | 11 | 16 | Forest | 3 | 8 |
-| **Troll** | 620 | 22 | 12 | 0.7 | 160 | 90 | 3 | 12 | Mountain | 5 | 14 |
-| **Giant Spider** | 75 | 7 | 3 | 1.3 | 24 | 9 | 3 | 11 | Forest | 2 | 6 |
-| **Giant Rat** | 45 | 4 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grassland | 1 | 1 |
-| **Bandit** | 100 | 7 | 4 | 1.1 | 26 | 16 | 3 | 12 | Grassland | 2 | 3 |
-| **Harpy** | 95 | 11 | 3 | 1.8 | 36 | 18 | 3 | 14 | Grassland | 3 | 6 |
-| **Pikeman** | 150 | 9 | 6 | 0.9 | 34 | 18 | 3 | 12 | Mountain | 3 | 5 |
-| **Shieldbearer** | 220 | 7 | 10 | 0.8 | 40 | 20 | 3 | 12 | Mountain | 4 | 5 |
-| **Sapper** | 90 | 5 | 3 | 1.0 | 36 | 22 | 3 | 12 | Forest | 4 | 4 |
-| **Siege Beast** | 520 | 16 | 9 | 0.5 | 110 | 55 | 3 | 12 | Mountain | 5 | 13 |
-| **Goblin Shaman** | 100 | 4 | 2 | 0.8 | 26 | 15 | 3 | 12 | Forest | 2 | 4 |
-| **Bandit Saboteur** | 140 | 5 | 3 | 1.0 | 32 | 20 | 3 | 16 | Forest | 3 | 4 |
-| **Venom Scorpion** | 130 | 6 | 5 | 0.9 | 34 | 18 | 3 | 14 | Desert | 3 | 6 |
-| **Sand Guardian** | 360 | 11 | 15 | 0.5 | 82 | 42 | 3 | 14 | Desert | 4 | 10 |
-| **Goblin Supply Courier** | 110 | 4 | 3 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
-| **Enemy Necromancer** | 180 | 7 | 4 | 0.7 | 55 | 30 | 3 | 16 | Mountain | 4 | 11 |
-| **Wraith Hunter** | 125 | 14 | 3 | 1.5 | 50 | 26 | 3 | 18 | Mountain | 4 | 11 |
-| **Venom Spitter** | 150 | 6 | 4 | 0.65 | 48 | 28 | 8 | 16 | Swamp | 4 | 7 |
-| **Hex Binder** | 110 | 8 | 3 | 0.8 | 52 | 32 | 9 | 16 | Forest | 4 | 9 |
-| **Vampire Bat** | 80 | 10 | 2 | 1.8 | 30 | 16 | 3 | 16 | Mountain | 3 | 5 |
-| **Fission Slime** | 240 | 10 | 5 | 0.6 | 58 | 28 | 3 | 12 | Swamp | 3 | 6 |
-| **Cave Crawler** | 70 | 6 | 3 | 1.2 | 14 | 6 | 3 | 12 | Moss | 2 | 3 |
-| **Spore Shambler** | 180 | 8 | 6 | 0.55 | 32 | 14 | 3 | 12 | Moss | 3 | 6 |
-| **Mycelid Shaman** | 110 | 10 | 3 | 0.65 | 34 | 18 | 9 | 16 | Moss | 3 | 5 |
-| **Crystal Golem** | 440 | 12 | 14 | 0.4 | 92 | 40 | 3 | 12 | Crystal floor | 5 | 9 |
-| **Deep Lurker** | 270 | 14 | 8 | 0.85 | 82 | 36 | 3 | 10 | Crystal floor | 5 | 8 |
-| **Shard Wisp** | 120 | 12 | 4 | 0.95 | 62 | 30 | 9 | 16 | Crystal floor | 4 | 7 |
-| **Blind Stalker** | 390 | 15 | 8 | 1.25 | 122 | 50 | 3 | 22 | Basalt | 6 | 11 |
-| **Magma Wyrmling** | 430 | 16 | 9 | 0.7 | 142 | 60 | 9 | 18 | Basalt | 7 | 13 |
-| **Abyssal Horror** | 760 | 22 | 14 | 0.55 | 220 | 90 | 3 | 14 | Basalt | 8 | 15 |
-| **Warden of the Depths** | 620 | 22 | 12 | 0.6 | 300 | 160 | 3 | 16 | Basalt | 9 | 20 |
+| **Slime** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Forest | 1 | 2 |
+| **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Mountain | 2 | 3 |
+| **Skeleton** | 192 | 2 | 3 | 0.9 | 40 | 20 | 3 | 22 | Mountain | 3 | 6 |
+| **Zombie** | 312 | 3 | 4 | 0.6 | 60 | 30 | 3 | 16 | Forest | 4 | 7 |
+| **Dragon** | 660 | 5 | 6 | 1.4 | 150 | 80 | 16 | 32 | Mountain | 5 | 18 |
+| **Dire Wolf** | 108 | 2 | 2 | 1.6 | 28 | 10 | 3 | 26 | Forest | 2 | 5 |
+| **Orc Brute** | 384 | 4 | 4 | 0.8 | 70 | 35 | 3 | 18 | Mountain | 4 | 9 |
+| **Goblin Archer** | 102 | 2 | 2 | 1.0 | 35 | 15 | 10 | 24 | Mountain | 3 | 4 |
+| **Sand Wraith** | 168 | 3 | 2 | 1.0 | 38 | 22 | 3 | 13 | Desert | 3 | 9 |
+| **Dark Cultist** | 96 | 4 | 2 | 0.8 | 42 | 25 | 11 | 16 | Forest | 3 | 8 |
+| **Troll** | 744 | 6 | 4 | 0.7 | 160 | 90 | 3 | 12 | Mountain | 5 | 14 |
+| **Giant Spider** | 90 | 2 | 2 | 1.3 | 24 | 9 | 3 | 11 | Forest | 2 | 6 |
+| **Giant Rat** | 54 | 1 | 1 | 1.4 | 12 | 4 | 3 | 10 | Grassland | 1 | 1 |
+| **Bandit** | 120 | 2 | 2 | 1.1 | 26 | 16 | 3 | 12 | Grassland | 2 | 3 |
+| **Harpy** | 114 | 3 | 2 | 1.8 | 36 | 18 | 3 | 14 | Grassland | 3 | 6 |
+| **Pikeman** | 180 | 2 | 3 | 0.9 | 34 | 18 | 3 | 12 | Mountain | 3 | 5 |
+| **Shieldbearer** | 264 | 2 | 4 | 0.8 | 40 | 20 | 3 | 12 | Mountain | 4 | 5 |
+| **Sapper** | 108 | 1 | 2 | 1.0 | 36 | 22 | 3 | 12 | Forest | 4 | 4 |
+| **Siege Beast** | 624 | 4 | 3 | 0.5 | 110 | 55 | 3 | 12 | Mountain | 5 | 13 |
+| **Goblin Shaman** | 120 | 1 | 2 | 0.8 | 26 | 15 | 3 | 12 | Forest | 2 | 4 |
+| **Bandit Saboteur** | 168 | 1 | 2 | 1.0 | 32 | 20 | 3 | 16 | Forest | 3 | 4 |
+| **Venom Scorpion** | 156 | 2 | 2 | 0.9 | 34 | 18 | 3 | 14 | Desert | 3 | 6 |
+| **Sand Guardian** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Desert | 4 | 10 |
+| **Goblin Supply Courier** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Enemy Necromancer** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Mountain | 4 | 11 |
+| **Wraith Hunter** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Mountain | 4 | 11 |
+| **Venom Spitter** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Swamp | 4 | 7 |
+| **Hex Binder** | 132 | 2 | 2 | 0.8 | 52 | 32 | 9 | 16 | Forest | 4 | 9 |
+| **Vampire Bat** | 96 | 3 | 2 | 1.8 | 30 | 16 | 3 | 16 | Mountain | 3 | 5 |
+| **Fission Slime** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Swamp | 3 | 6 |
+| **Cave Crawler** | 84 | 2 | 2 | 1.2 | 14 | 6 | 3 | 12 | Moss | 2 | 3 |
+| **Spore Shambler** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Moss | 3 | 6 |
+| **Mycelid Shaman** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Moss | 3 | 5 |
+| **Crystal Golem** | 528 | 3 | 5 | 0.4 | 92 | 40 | 3 | 12 | Crystal floor | 5 | 9 |
+| **Deep Lurker** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Crystal floor | 5 | 8 |
+| **Shard Wisp** | 144 | 3 | 2 | 0.95 | 62 | 30 | 9 | 16 | Crystal floor | 4 | 7 |
+| **Blind Stalker** | 468 | 4 | 3 | 1.25 | 122 | 50 | 3 | 22 | Basalt | 6 | 11 |
+| **Magma Wyrmling** | 516 | 4 | 3 | 0.7 | 142 | 60 | 9 | 18 | Basalt | 7 | 13 |
+| **Abyssal Horror** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Basalt | 8 | 15 |
+| **Warden of the Depths** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Basalt | 9 | 20 |
 
 **The host**: four enemies fight as a line and its siege. A Pikeman's blow holds the hero it lands on back for a moment. A Shieldbearer now and then raises a shield over itself and the monsters beside it. A Sapper lays a charge that is marked on the ground before it goes off (it never does if the Sapper falls first) and hits buildings three times as hard. A Siege Beast is slow, hard to bring down, and hits buildings four times as hard.
 
@@ -66,8 +85,6 @@ As your guild grows (adventurers plus Markets), some monsters spawn with a rank 
 | **Veteran** | 8 | 16% | ×1.5 | ×1.25 | ×1.2 | ×1.6 | ×1.8 | +2 |
 | **Elite** | 22 | 8% | ×2.5 | ×1.6 | ×1.5 | ×2.5 | ×3 | +4 |
 | **Champion** | 45 | 3% | ×4.5 | ×2.2 | ×2 | ×4 | ×6 | +6 |
-
----
 
 ## Enemy Behavior
 
@@ -91,8 +108,6 @@ Enemies attack targets in the following order:
 
 When an invasion event triggers, enemies head straight for the player's castle along the shortest path.
 
----
-
 ## Enemy Spawning
 
 | Setting | Value |
@@ -115,8 +130,6 @@ Enemies spawn based on **terrain type**:
 :::note[Dragons]
 Dragons and Trolls are the most dangerous enemies (danger level 5). With an attack range of 16, 550 HP, and gouts of flame for projectiles, Dragons are best dealt with using ranged adventurers and arrow towers; the Troll has more HP and attack but must close in.
 :::
-
----
 
 ## Dragon Special Mechanics
 
@@ -188,3 +201,10 @@ The Dune Scorpion digs up its brood in every phase: four venom scorpions a call,
 **Hex Circle** — Hex binders mark heroes to take more damage for a moment, and cultists march beside them. A cleanse washes the hex off; strike the binders before it lands.
 
 **Bat Cave** — Vampire bats pour out fast and heal on what they bite. Shields deny them their meal; archers and towers bring them down.
+
+## Read next
+
+- [Can my heroes survive this fight?](../systems/combat.md)
+- [Why do the raids keep coming?](../systems/enemy-buildings.md)
+- [What does the next mission require?](../systems/campaigns.md)
+- [Wayward Crown Player Guide](../index.md)

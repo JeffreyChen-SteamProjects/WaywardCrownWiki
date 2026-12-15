@@ -1,8 +1,19 @@
 ---
 title: "Tutorial del creador"
+description: "¿Cómo pruebo mi primera misión?"
 ---
 
-Cada plantilla empieza en **Creador y Taller de Steam** (menú principal, gestor de mapas o gestor de plugins) y sigue el mismo camino de **Nuevo proyecto** a un elemento privado del Workshop. Solo el último paso necesita Steam.
+## ¿Cómo pruebo mi primera misión?
+
+**Ejemplo Frostfang (paquete de contenido + mapa)** → **Validar contenido** → **Prueba de juego**
+
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Editores de Mapas y Campañas](editors.md)  ·  [Desarrollo de Plugins](plugins.md)  ·  [Internacionalización](i18n.md)
+
+</nav>
+
+Revisa los archivos y el destino. Nada se envía a Steam hasta que pulses Enviar publicación.
 
 ## Los pasos comunes
 
@@ -12,6 +23,14 @@ Cada plantilla empieza en **Creador y Taller de Steam** (menú principal, gestor
 4. **Prueba de juego**: una partida aparte solo con este proyecto y lo que requiere. Su informe lista lo que se cargó y, mientras se ejecuta, el tiempo de tick, la memoria y el atlas de sprites, calificados de bien a demasiado alto.
 5. **Exportar…**: un ZIP o una carpeta con el mismo ID de proyecto, para guardarlo o compartirlo.
 6. **Publicar en Workshop**: con Steam abierto, elige **Privado** para una primera prueba y luego **Verificar y revisar** y **Presentar publicación**. Publicar no prueba la carga: busca el elemento en **Explorar el taller**, usa **Suscríbete** y síguelo en **Suscripciones** hasta que esté disponible.
+
+## Ejemplo Frostfang (un paquete de contenido terminado y su mapa)
+
+La plantilla es un ejemplo terminado para desmontar: un paquete de contenido con una clase de héroe (el Guardián de la Escarcha), un monstruo (el Yeti de Escarcha), el salón que recluta la clase, la guarida de la que sale el monstruo, dos habilidades, una investigación y un jefe con nombre, cada uno con su propia imagen y sonido, y un mapa que requiere el paquete y se gana derrotando al jefe. La misma ventana ofrece también un ejemplo terminado para otras categorías del Workshop, cada uno como **Ejemplo: <categoría>** (entre ellos un mapa, una campaña, una historia, un conjunto de desafíos y paquetes de investigación, de eventos y de un idioma): se copia como proyecto tuyo, para jugarlo, desmontarlo y cambiarlo.
+
+1. Abre el mapa en el editor de terreno y pulsa **Objetos…** para ver cómo cada definición se basa en una del juego; cambia un número o un nombre, guarda y coloca el resultado en el mapa.
+2. Pulsa **Probar** para jugar el mapa con el paquete y nada más de lo tuyo.
+3. Publica primero el paquete y luego el mapa: la ventana de publicación sugiere el elemento de Workshop del paquete como elemento requerido.
 
 ## Mapa
 
@@ -29,6 +48,10 @@ La plantilla son dos niveles, cada uno con su propio mapa con el mismo castillo 
 2. **Prueba de juego** puede empezar en cualquier nivel.
 3. Dependencias: si un nivel usa las unidades de un plugin, añade el proyecto de ese plugin en **Dependencias** con un rango de versiones como `>=1.0.0, <2.0.0`.
 
+## Misión de reino (un nivel: informe, misiones, oleadas, jefe)
+
+La plantilla es un nivel de reino con un informe, una ciudad, una guarida, las banderas de Explorar, Matar y Defender de la corona, dos oleadas anunciadas, un jefe con nombre y un hallazgo opcional. Desmóntala nivel a nivel en el panel de campaña y luego sigue los pasos comunes.
+
 ## Complemento
 
 La plantilla tiene una clase de héroe, un enemigo, un edificio que recluta la clase, una fortaleza que envía al enemigo, una habilidad, una investigación, un evento, un jefe con nombre, una apariencia de casilla y un archivo de idioma inglés, todo bajo el espacio de nombres del propio proyecto.
@@ -45,22 +68,6 @@ La plantilla es una carpeta con un plugin y una campaña de dos niveles que lo r
 1. Las **Dependencias** de la campaña nombran el proyecto y la versión del plugin, así que una prueba lleva el plugin consigo.
 2. Publica primero el plugin y luego la campaña: la ventana de publicación sugiere el elemento del Workshop del plugin como elemento necesario.
 3. Sube la **Versión del proyecto** del plugin con cada cambio; deja el rango de la campaña lo bastante amplio para aceptarla.
-
-## Misión de reino (un nivel: informe, misiones, oleadas, jefe)
-
-La plantilla es un nivel de reino con un informe, una ciudad, una guarida, las banderas de Explorar, Matar y Defender de la corona, dos oleadas anunciadas, un jefe con nombre y un hallazgo opcional. Desmóntala nivel a nivel en el panel de campaña y luego sigue los pasos comunes.
-
-## Ejemplo Frostfang (un paquete de contenido terminado y su mapa)
-
-La plantilla es un ejemplo terminado para desmontar: un paquete de contenido con una clase de héroe (el Guardián de la Escarcha), un monstruo (el Yeti de Escarcha), el salón que recluta la clase, la guarida de la que sale el monstruo, dos habilidades, una investigación y un jefe con nombre, cada uno con su propia imagen y sonido, y un mapa que requiere el paquete y se gana derrotando al jefe. La misma ventana ofrece también un ejemplo terminado para otras categorías del Workshop, cada uno como **Ejemplo: <categoría>** (entre ellos un mapa, una campaña, una historia, un conjunto de desafíos y paquetes de investigación, de eventos y de un idioma): se copia como proyecto tuyo, para jugarlo, desmontarlo y cambiarlo.
-
-1. Abre el mapa en el editor de terreno y pulsa **Objetos…** para ver cómo cada definición se basa en una del juego; cambia un número o un nombre, guarda y coloca el resultado en el mapa.
-2. Pulsa **Probar** para jugar el mapa con el paquete y nada más de lo tuyo.
-3. Publica primero el paquete y luego el mapa: la ventana de publicación sugiere el elemento de Workshop del paquete como elemento requerido.
-
-## Lo que una plantilla nunca tiene
-
-Una plantilla no tiene ningún ID real de elemento del Workshop, ninguna cuenta de Steam ni ninguna ruta absoluta: los ID de proyecto se crean nuevos en tu ordenador y cada archivo se nombra en relación con el proyecto.
 
 ## Datos opcionales de ruinas
 
@@ -81,3 +88,14 @@ La capa de inteligencia de suministro enemigo muestra solo puntos y sitios obser
 El juego libre permite activar la expansión finita de tiendas goblin; está desactivada por defecto. Las partidas mixtas o goblin reservan una de las guaridas elegidas para una tienda y vinculan hasta cuatro existentes, sin aumentar el total. Otras razas no reciben fuentes nuevas. Las campañas usan la configuración del autor.
 
 Andamio, depósito y ruina tienen siluetas distintas y tela animada, inmóvil con movimiento reducido. El mensajero martilla solo durante trabajo real. Descubrir convoyes y observar obras, finalización o ruinas tiene iconos y sonidos propios; cambios ocultos y cargar no repiten avisos. Formularios compactos y panel de inteligencia permiten desplazamiento, también por teclado en el panel.
+
+## Lo que una plantilla nunca tiene
+
+Una plantilla no tiene ningún ID real de elemento del Workshop, ninguna cuenta de Steam ni ninguna ruta absoluta: los ID de proyecto se crean nuevos en tu ordenador y cada archivo se nombra en relación con el proyecto.
+
+## Sigue leyendo
+
+- [¿Cómo creo un mapa jugable?](editors.md)
+- [¿Por qué no se ven los cambios?](plugins.md)
+- [¿Cómo cambio el idioma?](i18n.md)
+- [Wayward Crown](../index.md)

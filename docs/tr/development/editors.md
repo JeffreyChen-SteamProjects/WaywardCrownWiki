@@ -1,10 +1,21 @@
 ---
 title: "Harita ve Kampanya Editörleri"
+description: "Oynanabilir bir harita nasıl yapılır?"
 ---
 
-Wayward Crown, özel seviyeler ve senaryolar oluşturmanıza olanak tanıyan yerleşik harita ve kampanya editörleri içerir.
+## Oynanabilir bir harita nasıl yapılır?
 
----
+1. Bir iş seç, sonra bir kareye tıkla ya da harita üzerinde sürükle.
+
+2. Yerleştirmek için bir süsleme seçin veya yol boyamak için sürükleyip bırakın. Yerleştirilen nesneleri taşımak için Seç → Taşı'yı kullanın. R döndürür, Esc iptal eder, Delete seçili süslemeyi kaldırır ve Ctrl+Z / Ctrl+Y yeni yolları silmeden yol stillerini geri alır veya yineler. Harita düzenleyici aynı araçları paylaşır; editörde yerleştirilen süslemelerin iade değeri yoktur.
+
+3. Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaştırmak için fare tekerleğini çevir.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Haritalar ve Arazi](../systems/maps.md)  ·  [Yapımcı eğitimi](creator-tutorial.md)  ·  [Eklenti Geliştirme](plugins.md)
+
+</nav>
 
 ## Harita Editörü
 
@@ -40,8 +51,6 @@ Kaydedilen bir harita şunları saklar:
 - Binalar, Düşman Kaleleri, hazine sandıkları ve yerleştirilen kahramanlar ile canavarlar
 - Kale konumu
 - Harita ayrıntıları, başlangıç altını ve zafer koşulu
-
----
 
 ## Kampanya Editörü
 
@@ -81,8 +90,6 @@ Düzenleyiciler bunları kendi dilinizde, adlarıyla listeler.
 
 Bir kampanya adını, yazarını ve açıklamasını, her seviyenin ayarlarını ve her seviye için bir haritayı kendi klasöründe bir arada saklar; harita yöneticisi onu bütün olarak dışa ve içe aktarır.
 
----
-
 ## Özel İçerik Paylaşımı
 
 - Haritalar ve kampanyalar harita yöneticisinin dışa ve içe aktarma özelliğiyle paylaşılır
@@ -108,3 +115,10 @@ Bir süsleme seçip yere tıkla veya yol çizgisini sürükleyip bırak. Seç �
 <!-- town-beautification:end -->
 
 Kahraman fırçasında sınıftan ayrı olarak Taç, Dost, Tarafsız veya Düşman tarafı seçilebilir; harita kaydı ile geri alma/yineleme bu kimliği korur.
+
+## Sırada ne var?
+
+- [Hedefe neden ulaşılamıyor?](../systems/maps.md)
+- [İlk görevimi nasıl denerim?](creator-tutorial.md)
+- [Değişiklikler neden görünmüyor?](plugins.md)
+- [Wayward Crown](../index.md)

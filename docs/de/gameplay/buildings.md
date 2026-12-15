@@ -1,10 +1,104 @@
 ---
 title: "Gebäude"
+description: "Warum steht die Baustelle still?"
 ---
 
-Gebäude sind dein wichtigstes Mittel, um das Verhalten der Abenteurer zu beeinflussen. Verschiedene Gebäude dienen unterschiedlichen Zwecken: Klassenrekrutierung, Ausrüstungsverkauf, Ruheplätze, automatische Verteidigung und mehr.
+## Warum steht die Baustelle still?
 
----
+1. Platzierte Gebäude beginnen als Baustellen. Der Bautrupp der Krone stellt eine nach der anderen fertig, unterstützt von Baumeistern. Wähle eine Baustelle aus, um sie vorzuziehen oder abzubrechen.
+
+2. Bauaufträge warten in der Reihe. Der Bautrupp erledigt einen nach dem anderen: Öffne den Reiter „Königreich“ (K), um Neubauten, Reparaturen und Ausbauten zu gewichten, oder markiere eine Baustelle als vorrangig.
+
+3. Burgen lassen sich ausbauen. Jede Stufe verlangt eine größere Stadt, lebende Helden und heimgebrachte Steuern; wähle die Burg aus, um zu sehen, was noch fehlt. Höhere Stufen bringen zusätzliche Steuereintreiber, und Stufe 2 schaltet den Handelsposten, deinen Burgpfad sowie die königliche Aufklärung frei.
+
+4. Deine Burg kann nun einen Pfad wählen. Wähle sie aus, um alle Pfade zu vergleichen, bevor du eine endgültige Entscheidung triffst.
+
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Ausrüstung und Läden](equipment.md)  ·  [Forschung und Fähigkeiten](../systems/research.md)  ·  [Karten und Gelände](../systems/maps.md)
+
+</nav>
+
+Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad drehen zum Zoomen.
+
+Wähle eine Dekoration zum Platzieren oder ziehe und lasse los, um Straßen zu gestalten. Nutze Auswählen → Verschieben zum Umsetzen. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration, Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, ohne neue Straßen zu löschen. Der Karteneditor teilt diese Werkzeuge; dort gesetzte Dekorationen haben keinen Erstattungswert.
+
+## Regeln zur Gebäudeplatzierung
+
+- Kann nicht auf **Wasser** oder auf unerforschtem Gelände platziert werden
+- Muss zwischen seinem Rand und jedem anderen Gebäude mindestens 3 Felder Abstand lassen
+- Kann nicht innerhalb von 14 Feldern um die **Burg** platziert werden
+- Kann sich nicht mit **Schatzkisten**, Abenteurern, Feinden oder feindlichen Festungen überlappen
+- Beim Platzieren wird eine Bauplanvorschau angezeigt (Blau = baubar, Rot = nicht baubar)
+- Ein abgelehnter Platz wird durchgestrichen, der Grund steht daneben; fehlt Gold, nennt er den Preis und was fehlt, und solange das Spiel beschäftigt ist, zeigt die Vorschau *Wird geprüft…* statt baubar auszusehen. Beim Ziehen einer Straße siehst du, wie viele Felder sie belegt und das erste, auf das sie nicht kann, mit Grund (unerkundet, Wasser, schon Straße, Burggrund); beim Ziehen einer Mauer jedes Teil, das das Gold der Reihe nach erreicht, die Summe und das erste Teil, das nicht stehen kann
+- *Noch nicht freigeschaltet*, unter den Bauknöpfen eingeklappt, listet jedes Gebäude, das du noch nicht setzen kannst, mit Zweck und Bedingung: später auf diesem Level, ein Burgpfad, der noch gewählt werden kann, der eines anderen Pfades, nicht auf diesem Level oder nicht in dieser Ausgabe
+- Die Bauknöpfe sind kurze Zeilen: Bild, Name und Preis jedes Gebäudes. Fahr mit dem Mauszeiger darüber, um zu sehen, wofür es da ist und was es tut, oder schalte *Details* neben der Suche ein, dann steht der Zweck unter jedem Namen; das Spiel merkt sich die Wahl
+
+## Gebäude-Upgrades
+
+Einige Gebäude können bis auf **Stufe 3** aufgewertet werden:
+
+- **Markt** — Erhöht das Einkommen
+- **Schmiede** — Bietet höherstufige Ausrüstung
+- **Bibliothek** — Schaltet fortgeschrittenere Forschungsfähigkeiten frei
+- **Kaserne**, **Magierturm**, **Waldläuferhütte**, **Wachposten** (Stufe 3), **Baumeistergilde** (Stufe 2) — Jede Stufe schaltet die spätere Forschung der Gilde frei
+- **Gasthaus** — Platz für 3 / 4 / 5 Gäste je nach Stufe, die ×1 / ×1,2 / ×1,5 so schnell heilen (Burg und Klassengebäude beherbergen 3 zur Grundrate)
+- **Pfeilturm** — Erhöht die Angriffskraft
+- **Tempel**, **Lagerhaus** — Stärkerer Effekt; **Diebesgilde** — Stufe 2 schaltet die Forschung Giftklingen frei (300g): Ein Treffer eines Diebs vergiftet 5 s lang mit 1 % der max. HP pro Sekunde, ohne zu stapeln; **Dorfhaus** — Nicht ausbaubar; **Wall** — bis Stufe 2
+
+Jede Stufe fügt 50% der Basis-HP des Gebäudes hinzu. Ein Ausbau behält den Gesundheitsanteil des Gebäudes bei (vorher halbe HP, danach halbe HP) und ist daher keine Reparatur. Ein ausgebautes Gebäude sieht man auch auf der Karte: Jede Stufe bringt mehr von dem, was das Gebäude ausmacht (der Markt bekommt Stände und Wimpel, die Schmiede einen zweiten Schornstein und Rüstungen auf Ständern, die Bibliothek einen Globus und dann ein Teleskop), eine ausgebaute Mauer erhält einen überdachten Wehrgang, und die Burg bekommt Türme und auf der letzten Stufe eine große Halle.
+
+:::note[Baukosten]
+Jedes weitere Gebäude eines Typs, den du bereits hast, kostet 50% des Grundpreises mehr (das zweite das 1,5-Fache, das dritte das 2-Fache; Dekorationen ausgenommen), und Lagerhäuser gewähren danach ihren Rabatt.
+:::
+
+## Gebäudeschaden und Reparatur
+
+- Gebäude erleiden Schaden durch Feinde und werden zerstört, wenn die HP 0 erreichen
+- Beschädigte Gebäude zeigen einen Lebensbalken an; unter der Hälfte ihrer Lebenspunkte steigt dunkler Rauch vom Dach auf, unter einem Viertel brennen sie
+- **Baumeister** reisen automatisch zu beschädigten Gebäuden, um sie zu reparieren
+- Gebäude regenerieren sich nicht von selbst
+- **Bauarbeit**: Ein gesetztes Gebäude ist eine Baustelle, bis die Arbeit getan ist. Es steht ab der Bezahlung und kann angegriffen, verteidigt und repariert werden, dient aber niemandem, rekrutiert niemanden und schießt nicht, bevor es fertig ist. Der Bautrupp der Krone stellt eine Baustelle nach der anderen fertig (20 Lebenspunkte pro Sekunde je Arbeiter vor Ort), die mit *Zuerst bauen* markierte vor der ältesten, und Baumeister arbeiten an Baustellen wie an jedem beschädigten Gebäude, wobei eine vorrangige sie zuerst anzieht; keiner arbeitet mit Monstern in der Nähe, und ein Baumeister kehrt heim, wenn eines kommt. Ein Abbruch erstattet 75 % des Preises; eine Baustelle, die vor der Fertigstellung zerstört wird (von Monstern oder einem Ereignis), erstattet die Hälfte des Preises. Straßen, Dekorationen und von einer Karte gesetzte Gebäude sind sofort fertig, und Preise sowie die Regel des einen Handelspostens zählen Baustellen mit. Der Trupp ist bei der Arbeit zu sehen: Seine Arbeiter im Blau der Krone gehen von der Burg zu dieser Baustelle, hämmern an ihrer Vorderseite und gehen heim, wenn sie fertig ist; gebaut wird erst, wenn einer von ihnen angekommen ist, eine ferne Baustelle wartet also auf den Weg. Die Arbeiter ruhen in der Burg, solange es keine Arbeit gibt. Ein Arbeiter läuft vor einem Monster nach Hause und kämpft nie; ein Monster neben ihm kann ihn töten, und die Burg stellt eine Minute später einen neuen ein, bis der Trupp wieder vollzählig ist. Das Feld der Burg hat eine Zeile für den Bautrupp, die sagt, wo jeder Arbeiter ist. Die Burg hält zwei Arbeiter und für jede ihrer Stufen über der ersten einen weiteren, und alle erledigen gemeinsam eine Arbeit nach der anderen, in dieser Reihenfolge: die zuerst markierte Baustelle; ein fertiges Gebäude unter 30 % seiner Lebenspunkte; die älteste Baustelle; der älteste laufende Ausbau; jedes beschädigte Gebäude, das schlimmste zuerst. Auch ein Ausbau ist Arbeit: Er wird bei der Bestellung bezahlt, das Gebäude dient solange auf seiner bisherigen Stufe, und die Stufe steigt, sobald der Trupp Arbeit im Umfang der halben Grund-Lebenspunkte geleistet hat. Ein Arbeiter repariert 10 Lebenspunkte pro Sekunde und geht auf einer Straße doppelt so schnell. Die Königreichsübersicht legt fest, in welcher Reihenfolge der Bautrupp seine Arbeiten angeht: neue Gebäude zuerst (üblich), Reparaturen zuerst oder Ausbauten zuerst; eine als vorrangig markierte Baustelle und ein schwer beschädigtes Gebäude kommen vor allem anderen. Auf der Karte trägt eine Baustelle einen bernsteinfarbenen Balken, der sich mit dem Bau füllt, und ein Gebäude im Ausbau einen blauen, der sich mit dem Fortschritt der Arbeiten füllt (über seinem Lebensbalken, wenn es zugleich beschädigt ist). Baumeister arbeiten an einem Ausbau wie an einer Baustelle: neben dem Bautrupp oder ohne ihn, wenn er anderswo beschäftigt ist. Bau und Reparatur erfordern einen lebenden Arbeiter tatsächlich in Arbeitsreichweite. Wer noch geht, flieht, im Schloss ist oder keinen Weg findet, leistet keine Arbeit; eine unerreichbare Baustelle wartet. Gewöhnliche Baumeister reparieren das Schloss in Reichweite, und die königliche Bautruppe repariert auch fertige Gebäude nach ihrer Arbeitsrichtlinie. Die Arbeiter der Krone stehen in den Verzeichnissen beim Bautrupp (Taste U) nach den Baumeistern der Gilde: Ein Doppelklick dort zeigt, wo einer ist und was er gerade tut.
+
+:::caution[Bewohnersicherheit]
+Wenn ein Gebäude zerstört wird, werden alle darin ruhenden Abenteurer sofort auf die Karte freigelassen. Stelle sicher, dass du genügend Wachen und Pfeiltürme zum Schutz wichtiger Gebäude hast.
+:::
+
+## Burg
+
+Die Burg ist das Herzstück deiner Siedlung:
+
+| Eigenschaft | Wert |
+|-------------|------|
+| HP | 3000 |
+| Grundflächenradius | 10 Felder |
+| Sichtweite | 30 Felder zu Beginn, danach 5 |
+| Unterkunftskapazität | 3 |
+
+**Wenn die Burg zerstört wird, ist das Spiel vorbei.**
+
+## Burgstufen
+
+Die Burg hat eine Stufe. Sie bestimmt, wie viele Steuereintreiber die Burg hält und was sie freischaltet; sie begrenzt weder die Helden (jede Gilde wirbt bis zu ihrer eigenen Kapazität an) noch die Gebäudestufen (jedes Gebäude lässt sich bis zur höchsten Stufe seines Typs ausbauen):
+
+| Stufe | Steuereintreiber | Freischaltungen | Voraussetzungen |
+|---|---|---|---|
+| 1 Bergfried | 1 | — | Start |
+| 2 Burg | 2 | Der Handelsposten, die Wahl des Weges der Burg, der Zauber Aufklärung | 1200 Gold; 4 stehende Gilden und Läden, 3 lebende Helden, 1500 Gold heimgebrachte Steuern |
+| 3 Königspalast | 3 | Der nächste Schritt des Weges | 3000 Gold; 8 stehende Gilden und Läden, ein Held, der Stufe 8 erreicht hat, 1 zerstörte Festung |
+
+Wähle die Burg aus, um die Voraussetzungen der nächsten Stufe und deinen Stand zu sehen, und baue sie mit der Schaltfläche aus, sobald sie erfüllt sind. Eine Stufe geht nie verloren, wenn danach Gebäude fallen.
+
+## Königliche Zauber
+
+Die Krone hat zwei eigene Zauber, bezahlt aus der Schatzkammer, in einem eigenen Fenster „Königliche Zauber“ (es lässt sich wie jedes andere verschieben, ablösen oder schließen). Einen aktivieren, dann auf die Karte klicken: Ein unpassendes Ziel wird mit Begründung abgelehnt und kostet nichts. Helden behalten ihren eigenen Kopf; ein Zauber befiehlt niemandem etwas. Ist die Aufklärung bereit, zeigt die Karte ihre Reichweite, und Q und W machen die zwei Zauber per Tastatur bereit. Ein Königreich, das einen Burgweg gewählt hat, besitzt zusätzlich die Zauber dieses Wegs, jeder freigeschaltet durch eines der Gebäude des Wegs (die Tabelle der Burgwege führt sie auf); E, R und T machen den dritten bis fünften Zauber der Leiste bereit. Ein Zauber, der auf dem ganzen Königreich liegt, braucht kein Ziel: Sein Knopf oder seine Taste wirkt ihn sofort.
+
+| Zauber | Freigeschaltet durch | Ziel | Wirkung | Kosten | Wieder bereit nach |
+|---|---|---|---|---|---|
+| Notheilung | Ein fertiger Tempel | Ein Punkt in Reichweite: jeder verletzte Held im Umkreis von 3 Feldern, den die Burg sehen kann (keiner, der drinnen ruht) | Jeder erhält sofort 60 % seiner Lebenspunkte zurück | 250 Gold | 3 Minuten |
+| Aufklärung | Eine Burg der Stufe 2 | Unbekanntes Gelände bis 70 Felder von der Burg oder 30 von einem Bogenturm | Das Gelände im Umkreis von 8 Feldern wird aufgedeckt | 150 Gold | 2 Minuten |
+
+Gasthäuser, Tränke und der Tempel bleiben der günstigere Weg zu heilen, ein Erkundungsauftrag der günstigere Weg, Gelände zu erkunden, das nicht sofort gebraucht wird. Die Wartezeit läuft mit dem Spieltempo, steht bei Pause still und wird gespeichert. Ein gewirkter Zauber ist auf der Karte dort zu sehen, wo er wirkt: eine Lichtkrone über dem geheilten Helden, ein Leuchtfeuer und sich ausbreitende Lichtringe über dem aufgeklärten Gelände. Jeder Zauber wird auf einen Punkt gewirkt und wirkt auf das Gebiet darum, das die Karte unter dem Zeiger zeigt, solange der Zauber wartet. Ein Zauber wird im Umkreis von 60 Feldern um die Burg gewirkt, oder wo seine eigene Regel es sagt, und im Umkreis von 40 Feldern um jeden fertigen Königlichen Magieturm, ein Gebäude, das jedes Königreich von Anfang an errichten kann (240 Gold): Die Karte erleuchtet diese Reichweite, und das Gebiet unter dem Zeiger wird außerhalb davon rot.
 
 ## Gebäudeübersicht
 
@@ -65,93 +159,6 @@ Jedes Rekrutierungsgebäude kann bis zu **3** Abenteurer beherbergen. Baue zusä
 | **Garten** | 60g | 300 | Dekoration |
 | **Glockenturm** | 70g | 300 | Dekoration |
 | **Straße** | 0g | — | Wird durch Ziehen auf den Boden gemalt; Bewegungskosten 1, genauso wie Grasland |
-
----
-
-## Gebäude-Upgrades
-
-Einige Gebäude können bis auf **Stufe 3** aufgewertet werden:
-
-- **Markt** — Erhöht das Einkommen
-- **Schmiede** — Bietet höherstufige Ausrüstung
-- **Bibliothek** — Schaltet fortgeschrittenere Forschungsfähigkeiten frei
-- **Kaserne**, **Magierturm**, **Waldläuferhütte**, **Wachposten** (Stufe 3), **Baumeistergilde** (Stufe 2) — Jede Stufe schaltet die spätere Forschung der Gilde frei
-- **Gasthaus** — Platz für 3 / 4 / 5 Gäste je nach Stufe, die ×1 / ×1,2 / ×1,5 so schnell heilen (Burg und Klassengebäude beherbergen 3 zur Grundrate)
-- **Pfeilturm** — Erhöht die Angriffskraft
-- **Tempel**, **Lagerhaus** — Stärkerer Effekt; **Diebesgilde** — Stufe 2 schaltet die Forschung Giftklingen frei (300g): Ein Treffer eines Diebs vergiftet 5 s lang mit 1 % der max. HP pro Sekunde, ohne zu stapeln; **Dorfhaus** — Nicht ausbaubar; **Wall** — bis Stufe 2
-
-Jede Stufe fügt 50% der Basis-HP des Gebäudes hinzu. Ein Ausbau behält den Gesundheitsanteil des Gebäudes bei (vorher halbe HP, danach halbe HP) und ist daher keine Reparatur. Ein ausgebautes Gebäude sieht man auch auf der Karte: Jede Stufe bringt mehr von dem, was das Gebäude ausmacht (der Markt bekommt Stände und Wimpel, die Schmiede einen zweiten Schornstein und Rüstungen auf Ständern, die Bibliothek einen Globus und dann ein Teleskop), eine ausgebaute Mauer erhält einen überdachten Wehrgang, und die Burg bekommt Türme und auf der letzten Stufe eine große Halle.
-
-:::note[Baukosten]
-Jedes weitere Gebäude eines Typs, den du bereits hast, kostet 50% des Grundpreises mehr (das zweite das 1,5-Fache, das dritte das 2-Fache; Dekorationen ausgenommen), und Lagerhäuser gewähren danach ihren Rabatt.
-:::
-
----
-
-## Regeln zur Gebäudeplatzierung
-
-- Kann nicht auf **Wasser** oder auf unerforschtem Gelände platziert werden
-- Muss zwischen seinem Rand und jedem anderen Gebäude mindestens 3 Felder Abstand lassen
-- Kann nicht innerhalb von 14 Feldern um die **Burg** platziert werden
-- Kann sich nicht mit **Schatzkisten**, Abenteurern, Feinden oder feindlichen Festungen überlappen
-- Beim Platzieren wird eine Bauplanvorschau angezeigt (Blau = baubar, Rot = nicht baubar)
-- Ein abgelehnter Platz wird durchgestrichen, der Grund steht daneben; fehlt Gold, nennt er den Preis und was fehlt, und solange das Spiel beschäftigt ist, zeigt die Vorschau *Wird geprüft…* statt baubar auszusehen. Beim Ziehen einer Straße siehst du, wie viele Felder sie belegt und das erste, auf das sie nicht kann, mit Grund (unerkundet, Wasser, schon Straße, Burggrund); beim Ziehen einer Mauer jedes Teil, das das Gold der Reihe nach erreicht, die Summe und das erste Teil, das nicht stehen kann
-- *Noch nicht freigeschaltet*, unter den Bauknöpfen eingeklappt, listet jedes Gebäude, das du noch nicht setzen kannst, mit Zweck und Bedingung: später auf diesem Level, ein Burgpfad, der noch gewählt werden kann, der eines anderen Pfades, nicht auf diesem Level oder nicht in dieser Ausgabe
-- Die Bauknöpfe sind kurze Zeilen: Bild, Name und Preis jedes Gebäudes. Fahr mit dem Mauszeiger darüber, um zu sehen, wofür es da ist und was es tut, oder schalte *Details* neben der Suche ein, dann steht der Zweck unter jedem Namen; das Spiel merkt sich die Wahl
-
----
-
-## Gebäudeschaden und Reparatur
-
-- Gebäude erleiden Schaden durch Feinde und werden zerstört, wenn die HP 0 erreichen
-- Beschädigte Gebäude zeigen einen Lebensbalken an; unter der Hälfte ihrer Lebenspunkte steigt dunkler Rauch vom Dach auf, unter einem Viertel brennen sie
-- **Baumeister** reisen automatisch zu beschädigten Gebäuden, um sie zu reparieren
-- Gebäude regenerieren sich nicht von selbst
-- **Bauarbeit**: Ein gesetztes Gebäude ist eine Baustelle, bis die Arbeit getan ist. Es steht ab der Bezahlung und kann angegriffen, verteidigt und repariert werden, dient aber niemandem, rekrutiert niemanden und schießt nicht, bevor es fertig ist. Der Bautrupp der Krone stellt eine Baustelle nach der anderen fertig (20 Lebenspunkte pro Sekunde je Arbeiter vor Ort), die mit *Zuerst bauen* markierte vor der ältesten, und Baumeister arbeiten an Baustellen wie an jedem beschädigten Gebäude, wobei eine vorrangige sie zuerst anzieht; keiner arbeitet mit Monstern in der Nähe, und ein Baumeister kehrt heim, wenn eines kommt. Ein Abbruch erstattet 75 % des Preises; eine Baustelle, die vor der Fertigstellung zerstört wird (von Monstern oder einem Ereignis), erstattet die Hälfte des Preises. Straßen, Dekorationen und von einer Karte gesetzte Gebäude sind sofort fertig, und Preise sowie die Regel des einen Handelspostens zählen Baustellen mit. Der Trupp ist bei der Arbeit zu sehen: Seine Arbeiter im Blau der Krone gehen von der Burg zu dieser Baustelle, hämmern an ihrer Vorderseite und gehen heim, wenn sie fertig ist; gebaut wird erst, wenn einer von ihnen angekommen ist, eine ferne Baustelle wartet also auf den Weg. Die Arbeiter ruhen in der Burg, solange es keine Arbeit gibt. Ein Arbeiter läuft vor einem Monster nach Hause und kämpft nie; ein Monster neben ihm kann ihn töten, und die Burg stellt eine Minute später einen neuen ein, bis der Trupp wieder vollzählig ist. Das Feld der Burg hat eine Zeile für den Bautrupp, die sagt, wo jeder Arbeiter ist. Die Burg hält zwei Arbeiter und für jede ihrer Stufen über der ersten einen weiteren, und alle erledigen gemeinsam eine Arbeit nach der anderen, in dieser Reihenfolge: die zuerst markierte Baustelle; ein fertiges Gebäude unter 30 % seiner Lebenspunkte; die älteste Baustelle; der älteste laufende Ausbau; jedes beschädigte Gebäude, das schlimmste zuerst. Auch ein Ausbau ist Arbeit: Er wird bei der Bestellung bezahlt, das Gebäude dient solange auf seiner bisherigen Stufe, und die Stufe steigt, sobald der Trupp Arbeit im Umfang der halben Grund-Lebenspunkte geleistet hat. Ein Arbeiter repariert 10 Lebenspunkte pro Sekunde und geht auf einer Straße doppelt so schnell. Die Königreichsübersicht legt fest, in welcher Reihenfolge der Bautrupp seine Arbeiten angeht: neue Gebäude zuerst (üblich), Reparaturen zuerst oder Ausbauten zuerst; eine als vorrangig markierte Baustelle und ein schwer beschädigtes Gebäude kommen vor allem anderen. Auf der Karte trägt eine Baustelle einen bernsteinfarbenen Balken, der sich mit dem Bau füllt, und ein Gebäude im Ausbau einen blauen, der sich mit dem Fortschritt der Arbeiten füllt (über seinem Lebensbalken, wenn es zugleich beschädigt ist). Baumeister arbeiten an einem Ausbau wie an einer Baustelle: neben dem Bautrupp oder ohne ihn, wenn er anderswo beschäftigt ist. Bau und Reparatur erfordern einen lebenden Arbeiter tatsächlich in Arbeitsreichweite. Wer noch geht, flieht, im Schloss ist oder keinen Weg findet, leistet keine Arbeit; eine unerreichbare Baustelle wartet. Gewöhnliche Baumeister reparieren das Schloss in Reichweite, und die königliche Bautruppe repariert auch fertige Gebäude nach ihrer Arbeitsrichtlinie. Die Arbeiter der Krone stehen in den Verzeichnissen beim Bautrupp (Taste U) nach den Baumeistern der Gilde: Ein Doppelklick dort zeigt, wo einer ist und was er gerade tut.
-
-:::caution[Bewohnersicherheit]
-Wenn ein Gebäude zerstört wird, werden alle darin ruhenden Abenteurer sofort auf die Karte freigelassen. Stelle sicher, dass du genügend Wachen und Pfeiltürme zum Schutz wichtiger Gebäude hast.
-:::
-
----
-
-## Burg
-
-Die Burg ist das Herzstück deiner Siedlung:
-
-| Eigenschaft | Wert |
-|-------------|------|
-| HP | 3000 |
-| Grundflächenradius | 10 Felder |
-| Sichtweite | 30 Felder zu Beginn, danach 5 |
-| Unterkunftskapazität | 3 |
-
-**Wenn die Burg zerstört wird, ist das Spiel vorbei.**
-
----
-
-## Burgstufen
-
-Die Burg hat eine Stufe. Sie bestimmt, wie viele Steuereintreiber die Burg hält und was sie freischaltet; sie begrenzt weder die Helden (jede Gilde wirbt bis zu ihrer eigenen Kapazität an) noch die Gebäudestufen (jedes Gebäude lässt sich bis zur höchsten Stufe seines Typs ausbauen):
-
-| Stufe | Steuereintreiber | Freischaltungen | Voraussetzungen |
-|---|---|---|---|
-| 1 Bergfried | 1 | — | Start |
-| 2 Burg | 2 | Der Handelsposten, die Wahl des Weges der Burg, der Zauber Aufklärung | 1200 Gold; 4 stehende Gilden und Läden, 3 lebende Helden, 1500 Gold heimgebrachte Steuern |
-| 3 Königspalast | 3 | Der nächste Schritt des Weges | 3000 Gold; 8 stehende Gilden und Läden, ein Held, der Stufe 8 erreicht hat, 1 zerstörte Festung |
-
-Wähle die Burg aus, um die Voraussetzungen der nächsten Stufe und deinen Stand zu sehen, und baue sie mit der Schaltfläche aus, sobald sie erfüllt sind. Eine Stufe geht nie verloren, wenn danach Gebäude fallen.
-
-## Königliche Zauber
-
-Die Krone hat zwei eigene Zauber, bezahlt aus der Schatzkammer, in einem eigenen Fenster „Königliche Zauber“ (es lässt sich wie jedes andere verschieben, ablösen oder schließen). Einen aktivieren, dann auf die Karte klicken: Ein unpassendes Ziel wird mit Begründung abgelehnt und kostet nichts. Helden behalten ihren eigenen Kopf; ein Zauber befiehlt niemandem etwas. Ist die Aufklärung bereit, zeigt die Karte ihre Reichweite, und Q und W machen die zwei Zauber per Tastatur bereit. Ein Königreich, das einen Burgweg gewählt hat, besitzt zusätzlich die Zauber dieses Wegs, jeder freigeschaltet durch eines der Gebäude des Wegs (die Tabelle der Burgwege führt sie auf); E, R und T machen den dritten bis fünften Zauber der Leiste bereit. Ein Zauber, der auf dem ganzen Königreich liegt, braucht kein Ziel: Sein Knopf oder seine Taste wirkt ihn sofort.
-
-| Zauber | Freigeschaltet durch | Ziel | Wirkung | Kosten | Wieder bereit nach |
-|---|---|---|---|---|---|
-| Notheilung | Ein fertiger Tempel | Ein Punkt in Reichweite: jeder verletzte Held im Umkreis von 3 Feldern, den die Burg sehen kann (keiner, der drinnen ruht) | Jeder erhält sofort 60 % seiner Lebenspunkte zurück | 250 Gold | 3 Minuten |
-| Aufklärung | Eine Burg der Stufe 2 | Unbekanntes Gelände bis 70 Felder von der Burg oder 30 von einem Bogenturm | Das Gelände im Umkreis von 8 Feldern wird aufgedeckt | 150 Gold | 2 Minuten |
-
-Gasthäuser, Tränke und der Tempel bleiben der günstigere Weg zu heilen, ein Erkundungsauftrag der günstigere Weg, Gelände zu erkunden, das nicht sofort gebraucht wird. Die Wartezeit läuft mit dem Spieltempo, steht bei Pause still und wird gespeichert. Ein gewirkter Zauber ist auf der Karte dort zu sehen, wo er wirkt: eine Lichtkrone über dem geheilten Helden, ein Leuchtfeuer und sich ausbreitende Lichtringe über dem aufgeklärten Gelände. Jeder Zauber wird auf einen Punkt gewirkt und wirkt auf das Gebiet darum, das die Karte unter dem Zeiger zeigt, solange der Zauber wartet. Ein Zauber wird im Umkreis von 60 Feldern um die Burg gewirkt, oder wo seine eigene Regel es sagt, und im Umkreis von 40 Feldern um jeden fertigen Königlichen Magieturm, ein Gebäude, das jedes Königreich von Anfang an errichten kann (240 Gold): Die Karte erleuchtet diese Reichweite, und das Gebiet unter dem Zeiger wird außerhalb davon rot.
 
 ## Wege der Burg
 
@@ -215,3 +222,10 @@ Kostenlose Wege: Stampflehm, Kies, Kopfsteinpflaster, Steinplatten, Rote Ziegel,
 <!-- town-beautification:end -->
 
 **Alchemist · Alchemistengilde** — 230 Gold, HP 750, Lv.2 → 320, Lv.3 → 480. Wurfweite 8 Felder. Gegenmittel entfernen zuerst nur Gift bei Verbündeten. Gift trifft bis zu 8 Gegner im Radius 2 für 5s mit 4 LP/s. Höchstens 6 Fläschchen, je 30 Gold am Markt oder in der Gilde. Bossgift ist begrenzt; ohne Vorrat bleiben Wurfnadeln.
+
+## Weiterlesen
+
+- [Wann kommt das Geld aus den Läden an?](equipment.md)
+- [Wo kaufe ich Forschung?](../systems/research.md)
+- [Warum ist das Ziel unerreichbar?](../systems/maps.md)
+- [Wayward Crown](../index.md)

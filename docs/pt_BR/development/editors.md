@@ -1,10 +1,21 @@
 ---
 title: "Editores de Mapas e Campanhas"
+description: "Como criar um mapa jogável?"
 ---
 
-Wayward Crown inclui editores integrados de mapas e campanhas que permitem criar níveis e cenários personalizados.
+## Como criar um mapa jogável?
 
----
+1. Escolha uma obra e clique numa casa ou arraste pelo mapa.
+
+2. Escolha uma decoração para posicioná-la, ou arraste e solte para pintar estradas. Use Selecionar → Mover para reposicionar objetos colocados. R gira, Esc cancela, Delete remove a decoração selecionada e Ctrl+Z / Ctrl+Y desfazem ou refazem estilos de estrada sem apagar estradas novas. O editor de mapas compartilha essas ferramentas; decorações colocadas no editor não têm reembolso.
+
+3. Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a roda do mouse para dar zoom.
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Mapas e Terreno](../systems/maps.md)  ·  [Tutorial do criador](creator-tutorial.md)  ·  [Desenvolvimento de Plugins](plugins.md)
+
+</nav>
 
 ## Editor de Mapas
 
@@ -40,8 +51,6 @@ Um mapa salvo guarda:
 - Construções, Fortalezas Inimigas, baús de tesouro e os heróis e monstros colocados
 - Posição do Castelo
 - Detalhes do mapa, ouro inicial e condição de vitória
-
----
 
 ## Editor de Campanhas
 
@@ -81,8 +90,6 @@ Os editores as listam pelo nome, no seu idioma.
 
 Uma campanha guarda o nome, o autor e a descrição, as configurações de cada nível e um mapa para cada nível, tudo junto numa pasta própria; o gerenciador de mapas a exporta e importa inteira.
 
----
-
 ## Compartilhando Conteúdo Personalizado
 
 - Mapas e campanhas são compartilhados com a exportação e importação do gerenciador de mapas
@@ -108,3 +115,10 @@ Aparências gratuitas com a velocidade normal da estrada. Arraste e solte para p
 <!-- town-beautification:end -->
 
 O pincel de heróis permite escolher Coroa, Amigável, Neutra ou Hostil separadamente da classe; salvar, desfazer e refazer preservam essa identidade.
+
+## Leia também
+
+- [Por que ninguém chega ao destino?](../systems/maps.md)
+- [Como testar a primeira missão?](creator-tutorial.md)
+- [Por que as mudanças não aparecem?](plugins.md)
+- [Wayward Crown](../index.md)

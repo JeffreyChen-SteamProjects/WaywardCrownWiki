@@ -1,10 +1,25 @@
 ---
 title: "Bounty System"
+description: "Why is nobody taking my bounty?"
 ---
 
-Bounties are your primary means of directing adventurer actions. Place bounty flags on the map and set a reward to attract adventurers to a specific location.
+## Why is nobody taking my bounty?
 
----
+Select the flag and read the objections. Raise the reward if the pay is too low. If the hero needs companions, give them time to recover. To guard a trading post, place Defend on the building itself. Put Warn over nearby danger to steer novices away.
+
+<nav class="guide-links" data-search="Search" aria-label="Read next">
+
+[Adventurers](adventurers.md)  ·  [Enemy Strongholds](../systems/enemy-buildings.md)  ·  [Combat System](../systems/combat.md)
+
+</nav>
+
+1. Post a bounty flag to name your price. Open the Bounties panel, click Place Bounty, then click a tile, enemy, or camp on the map. Heroes decide for themselves whether the coin is worth the risk; select the flag to see who will take it and why the rest refuse.
+
+2. No one has taken your bounty yet. Select the flag to see what each hero needs and what reward would win them over.
+
+3. Rescue flags attract escorts. Before a hunt, check the party and its odds. Issue a hunting decree in Kingdom to attract volunteers.
+
+**Explore** → **Kill** · Defend · Warning · Rescue
 
 ## Bounty Types
 
@@ -21,7 +36,12 @@ Bounties are your primary means of directing adventurer actions. Place bounty fl
 - A posted bounty's reward can be raised by +100g or +500g
 - Cancelling refunds the reward, except for a Defend bounty whose watch has begun
 
----
+## Strategy Tips
+
+1. **Start with Explore Bounties early on** — you need to clear the fog of war to locate enemies and resources
+2. **Place Kill Bounties near Enemy Strongholds** — guide adventurers to destroy threats
+3. **Place Defend Bounties near important buildings** — other adventurers take them; Guards already patrol there without one
+4. **Adjust rewards based on adventurer personality** — you don't need to overpay for every bounty
 
 ## How Adventurers Choose Bounties
 
@@ -43,8 +63,6 @@ Rewards and distance are scaled by the adventurer's level, and some bounties are
 - Increasing the reward can persuade reluctant adventurers to accept a bounty
 :::
 
----
-
 ## Defend Bounty Mechanics
 
 Defend Bounties require adventurers to **continuously patrol** near the target:
@@ -54,8 +72,6 @@ Defend Bounties require adventurers to **continuously patrol** near the target:
 | Required patrol time | 12 seconds |
 
 After accepting a Defend Bounty, the adventurer patrols back and forth near the target. Once enough patrol time has been accumulated, the bounty is completed: the heroes on station split the reward, and each gains 25 XP if an enemy came within sight during the watch.
-
----
 
 ## Kill Bounty Mechanics
 
@@ -68,17 +84,6 @@ Once the target is eliminated, the bounty is automatically completed. Adventurer
 
 - The reward is split evenly among the heroes holding the bounty within 20 tiles of the target, and each of them gains 30 XP; no trait raises it
 - Against an Enemy Stronghold, adventurers first gather about 22 tiles out on the Castle side and attack together once 2–5 of them (by the stronghold's size) have arrived, or 24 seconds after the first adventurer takes the bounty
-
----
-
-## Strategy Tips
-
-1. **Start with Explore Bounties early on** — you need to clear the fog of war to locate enemies and resources
-2. **Place Kill Bounties near Enemy Strongholds** — guide adventurers to destroy threats
-3. **Place Defend Bounties near important buildings** — other adventurers take them; Guards already patrol there without one
-4. **Adjust rewards based on adventurer personality** — you don't need to overpay for every bounty
-
----
 
 ## Bounty Rules
 
@@ -94,3 +99,10 @@ The reward sits in the bounty from the moment it is posted:
 - **Rescue**: a Rescue bounty is posted on a tax collector or a caravan and follows it. The heroes who take it walk to it and stay beside it; with an escort it stops running from monsters and goes on with its errand while they fight. Once it has been escorted on the road for 4 seconds and stands at the castle (a caravan: or at its trading post) with no monster within 8 tiles, the bounty pays the holders beside it, split evenly; waiting beside one that has not set out does not count. It earns renown and experience only if the carrier was hurt or a monster came within sight, and returns its reward if the carrier is lost. Double-clicking a tax collector or caravan posts one.
 - **Posting panel**: shows what the treasury pays now and, while you point at the map, what the bounty would target. Where a click could mean several things (monsters crowded on a spot for a Kill bounty, carriers for a Rescue bounty, several hurt heroes under the pointer for a spell aimed at a hero), a list of them comes up and the bounty or the spell goes to the one chosen.
 - **Granted bounties**: a map or a campaign level can post a bounty for the crown by itself; it costs the treasury nothing and returns nothing.
+
+## Read next
+
+- [Why did a hero leave the group?](adventurers.md)
+- [Why do the raids keep coming?](../systems/enemy-buildings.md)
+- [Can my heroes survive this fight?](../systems/combat.md)
+- [Wayward Crown Player Guide](../index.md)

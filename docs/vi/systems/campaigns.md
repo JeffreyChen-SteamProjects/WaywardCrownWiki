@@ -1,16 +1,99 @@
 ---
 title: "Chế độ chiến dịch"
+description: "Nhiệm vụ tiếp theo yêu cầu gì?"
 ---
 
-Chế độ chiến dịch cung cấp các kịch bản nhiều màn, mỗi màn có điều kiện chiến thắng cụ thể và bối cảnh câu chuyện.
+## Nhiệm vụ tiếp theo yêu cầu gì?
 
----
+Kiểm tra tiếp tế, điểm nghỉ, mục tiêu và điều kiện thua. Chọn một đơn vị.
 
-## Chiến dịch tích hợp
+<nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-Trò chơi bao gồm một **Chiến dịch hướng dẫn** tích hợp (6 màn) giúp người chơi mới làm quen với các cơ chế trò chơi. Nó có nút riêng, nút đầu tiên của menu chính. Mỗi màn có mục tiêu sẽ hiện chúng trong khung «Mục tiêu» ở góc trên bên phải bản đồ: điều kiện chiến thắng kèm tiến độ hiện tại, cùng các mục tiêu khác, mỗi mục được đánh dấu ngay khi hoàn thành. Việc một chương hướng dẫn yêu cầu bạn làm sẽ nằm trong khung cho đến khi xong, nút cần nhấn sẽ sáng lên và một mũi tên trên bản đồ chỉ cho bạn nơi cần đến (nằm ở mép bản đồ khi nơi đó ở ngoài màn hình). Mỗi trang của các bảng bên được hướng dẫn vào lúc lần đầu cần đến: chương sẽ yêu cầu bạn mở nó, và khi bảng của nó đang gập, khung sẽ chỉ vào biểu tượng của trang đó trên thanh.
+[Bắt đầu](../gameplay/getting-started.md)  ·  [Hệ thống chiến đấu](combat.md)  ·  [Hướng dẫn cho người sáng tạo](../development/creator-tutorial.md)
 
----
+</nav>
+
+## Hướng dẫn
+
+| № | Cấp độ | Lời khuyên |
+| --- | --- | --- |
+| 1 | **Chương: Đốt Sạch Trại Địch** | Lều trại Goblin thối rữa ngay trong tầm mắt tường thành, còn dân trấn cứ mất tích dần sau khi trời tối. Dựng hội quán để lính đánh thuê tự kéo tới, rồi để vương quốc thiêu rụi mọi công trình địch trên bản đồ. Mẹo: cắm cờ truy nã lên một trại địch để kéo thẳng các anh hùng đang rảnh tới đó. |
+| 2 | **Chương: Vàng Giữa Đống Xương** | Trinh sát quay về thiếu mất hai người, mặt tái như sáp. Những chiếc rương cũ nằm rải rác giữa rừng cây, quanh mỗi rương là một vòng xương vô chủ. Hãy mở mọi chiếc rương trên bản đồ; ai giẫm lên rương sẽ bỏ túi số tiền bên trong. Mẹo: Xạ thủ đi sâu nhất vào bóng tối. Xây Nhà Xạ thủ để đẩy nhanh cuộc tìm kiếm. |
+| 3 | **Chương: Sổ Sách Và Con Đường** | Hội đồng hoàng gia chẳng màng thứ dũng khí không cân bằng nổi cuốn sổ thu chi. Thị trấn đã dựng sẵn: giữ cho anh hùng còn thở và dòng tiền còn chảy về thành. Mẹo: Chợ tự kiếm vàng, anh hùng nộp thuế khi mua sắm, còn người thu thuế mang tiền từ két về lâu đài. Giữ an toàn các tuyến đường, và nhớ rằng từng đồng bạn tiêu đều phải kiếm lại được. |
+| 4 | **Đội thợ hoàng gia** | Có nhiều hạng mục đang chờ thi công. Đội thợ làm từng việc một: mở thẻ Vương quốc (K) để đặt thứ tự ưu tiên giữa xây mới, sửa chữa và nâng cấp, hoặc đánh dấu một công trường để xây trước. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 5 | **Trang trí thị trấn** | Thuần trang trí: không có dịch vụ, va chạm, thu nhập hay thưởng chiến đấu. Di chuyển và xoay miễn phí. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 6 | **Lựa chọn của anh hùng** | Những anh hùng từng sát cánh chiến đấu sẽ nhớ đến nhau. Xem bảng anh hùng để biết đồng đội và tình trạng của họ; đồng đội luôn bọc lót cho nhau. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 7 | **Tiền thưởng và cứu hộ** | Nhấn, rồi nhấp vào bản đồ nơi cắm cờ. Các anh hùng tự quyết định phần thưởng có đáng để đi hay không. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 8 | **Chương: Giữ Vững Thành Đá** | Một đạo quân địch đang tiến thẳng về pháo đài, và chúng không đến để thương lượng. Giữ lâu đài đứng vững cho đến khi đồng hồ cạn sạch. Mẹo: xây Trạm gác và Tháp bắn tên ngay sát lâu đài để bọc lấy tường thành; vệ binh sẽ bám trụ vị trí thay vì đuổi theo kẻ đi lẻ. |
+| 9 | **Druid và người lùn** | Đánh dấu ô trên bản đồ và đúng người thợ sẽ lo phần còn lại. Vàng được trừ khi đánh dấu và hoàn đủ nếu hủy trước khi khởi công. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 10 | **Đèo và cầu** | Lát đường giữa hai núi. Đồn và tháp làm chậm địch. Tháp hiệu tăng tầm, pháo đài tăng hiệu lực. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 11 | **Giao thương và sắc lệnh** | Anh hùng để lại tiền mua hai bình thuốc và gửi tối đa một phần tư tiền thưởng. Tuyến có lãi trả lãi gửi. Bảo hiểm chỉ chi trong số dư quỹ. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 12 | **Trinh sát và chợ đen** | Phủ lên bản đồ những gì vương quốc biết: nơi anh hùng được tiếp tế, vàng đang trên đường, công việc của đội thợ theo thứ tự, hang ổ đã thấy và tầm với của phép. Xanh là ổn, hổ phách cần xem qua, đỏ là rắc rối. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 13 | **Khủng hoảng và di sản** | Trên cùng là việc chờ quyết định, bên dưới là biên niên sử vương quốc. Lọc theo chủ đề phía trên, hoặc nhấn N xem sự kiện vương quốc và J xem nhật ký. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 14 | **Đường lối và chuyên môn** | Lâu đài nay đã có thể chọn hướng phát triển. Chọn Lâu đài để so sánh các nhánh trước khi đưa ra lựa chọn vĩnh viễn. Hoàn thành mọi nhiệm vụ bắt buộc |
+| 15 | **Chương: Xuống chốn sâu thẳm** | Những bậc đá cũ ăn sâu vào lòng núi phía đông bắc lâu đài, và chưa kẻ nào bước xuống từng kể lại điều chờ đợi bên dưới. Hãy cử một nhóm đi vào bóng tối và mang chiến lợi phẩm về dưới ánh ngày. Mẹo: anh hùng trang bị tốt đi được sâu hơn, còn thuốc giúp cả nhóm cầm cự lâu hơn. |
+| 16 | **Chương: Diệt Rồng** | Một con rồng đã chiếm lấy vùng đồi, làm tổ trên đống xương cháy đen của cả những ngôi làng. San phẳng mọi Tổ Rồng trên bản đồ để hoàn tất chương này. Mẹo: rồng trừng phạt thẳng tay kẻ thiếu chuẩn bị. Tuyển kín mọi hội quán, sắm sửa trang bị tại Lò rèn và mua nghiên cứu bị động ở Thư viện trước khi tung quân vào. |
+
+## Chiến dịch Demo
+
+| № | Cấp độ | Lời khuyên |
+| --- | --- | --- |
+| 1 | **Vương miện đầu tiên** | Công cụ của bạn: hội quán kéo anh hùng tới; Chợ và Lò rèn lo tiếp tế; Quán trọ cho họ dưỡng thương; lệnh treo thưởng nói rõ bạn chịu chi tiền máu cho việc gì. Thợ xây vá lại phần hư hại sau đột kích, còn đánh dấu ưu tiên xây trước sẽ đẩy công trường lên đầu hàng chờ của đội thợ. Hai phế tích sẽ được dựng lại miễn phí theo nhịp của đội thợ. |
+| 2 | **Bóng tối trên đường buôn** | Công cụ của bạn: không thể xây trên vùng chưa khám phá, nên vương triều đã treo lệnh Khám phá tại cả hai vị trí. Vệ binh, Tháp bắn tên và lệnh Phòng thủ hay Giải cứu giúp giữ đoàn buôn sống sót; lệnh Tiêu diệt nhổ tận gốc mối họa. |
+| 3 | **Đêm của Nanh Nghiến** | Công cụ của bạn: khởi đầu với thị trấn sẵn có và Lâu đài cấp 2. Dùng lệnh treo thưởng để anh hùng giàu và dày dạn hơn trước khi hắn tới: lệnh Tiêu diệt lên pháo đài sẽ kéo cả nhóm đi đánh phá, còn số vàng họ kiếm được sẽ quay về qua các cửa hàng của bạn. Tháp và vệ binh chặn đường đông; mọi đợt tấn công đều có báo trước. Chọn Lâu đài để khóa vĩnh viễn hướng phát triển; phép hoàng gia nằm ở bảng riêng. San phẳng pháo đài sẽ chấm dứt các đợt cướp, nhưng anh hùng đang tiến về đông sẽ không kịp có mặt ở nhà khi đường bắc đổ máu. |
+
+## Thử thách
+
+| № | Cấp độ | Lời khuyên |
+| --- | --- | --- |
+| 1 | **Vàng mỏng** | Anh hùng luôn cân đo độ hiểm của trại với độ sẵn sàng của chính mình: thuốc, trang bị, đồng đội và một Quán trọ gần đó giúp họ vững gan hơn, dù chẳng đống vàng nào làm hang ổ bớt chết chóc. Xem bảng lệnh để biết từng anh hùng đang chờ gì. |
+| 2 | **Giữ lấy con đường** | Bọn cướp nhắm vào Trạm giao thương — mất trạm là chẳng còn đoàn buôn nào lăn bánh. Tháp bắn tên cùng Trạm gác ngay sát bên, lệnh Phòng thủ khi có tin báo đột kích và anh hùng đủ tiếp tế chính là câu trả lời. Đoàn buôn bỏ chạy sẽ tốn thời gian quý báu; đoàn có hộ tống không bao giờ quay đầu. |
+
+## Phối hợp chiến đấu
+
+| № | Cấp độ | Lời khuyên |
+| --- | --- | --- |
+| 1 | **Duy trì bằng khiên** | Khiên và chữa trị vẫn cần người gây sát thương để phá giáp nặng. |
+| 2 | **Tháp tầm xa** | Tháp canh chỉ giữ được vùng cố định; thợ săn và công binh phá nổ sẽ trừng phạt hậu tuyến sơ hở. |
+| 3 | **Khống chế bằng độc** | Độc tốn lọ phải mua bằng tiền và giảm hiệu quả trước thanh tẩy hoặc địch đứng tản mát. |
+| 4 | **Xung kích cận chiến** | Đợt xung kích cận chiến tốc độ cao dễ vỡ trước vùng độc và hỏa lực chéo. |
+| 5 | **Viễn chinh cùng thú** | Thú đồng hành phụ thuộc vào Người giữ thú còn sống; tiền tuyến vững chắc sẽ làm cùn sức bùng nổ của chúng. |
+| 6 | **Phá vây công thành** | Tiếp tế công thành có hạn; hãy bảo vệ tuyến tiếp tế và san phẳng hang ổ trước khi viện binh kéo tới. |
+
+## Thử thách trùm
+
+| № | Cấp độ | Lời khuyên |
+| --- | --- | --- |
+| 1 | **Chiến Trại Của Tù Trưởng Nanh Nghiến** | Hắn tung hộ vệ đi trước, vung đòn quét nặng có báo trước, và khi dưới một phần ba máu sẽ hô hào đợt tổng công liều mạng. Dọn mỏng hộ vệ bằng tháp canh, hoặc bẻ gãy cú lao của hắn trước hàng khiên. |
+| 2 | **Lòng Chảo Bọ Cạp Cồn Cát** | Lúc đầy máu, lớp vỏ của nó coi thường mọi đòn nhẹ. Dưới hai phần ba máu, nó rải độc lên cát và đào hầm trồi lên sát anh hùng (tối đa ba lần); dưới một phần ba sẽ lao húc sau cảnh báo. Giữ người chữa trị ở gần và tránh xa vũng độc. |
+| 3 | **Đỉnh Núi Bạo Chúa Tro Tàn** | Hơi thở của nó thiêu rụi mặt đất phía trước. Dưới hai phần ba máu, nó dựng tường lửa bịt lối và gọi hộ vệ từ ngôi đền giáo phái gần đó: san phẳng ngôi đền để cắt đứt viện binh. Dưới một phần ba, giáp của nó nứt vỡ. |
+
+## Viễn chinh biên cương
+
+| № | Cấp độ | Lời khuyên |
+| --- | --- | --- |
+| 1 | **Trại biên cương** | Dựng vài hội quán trước khi treo thưởng lớn. Đài lửa hiệu đổ nát phía tây nam là tùy chọn: sửa lại để sớm thấy biến, hoặc dỡ đá đổi lấy vàng. |
+| 2 | **Hộ tống đường buôn** | Dựng Trạm giao thương ở cuối đường nam và giữ thép ngay cạnh đó. Một lệnh Phòng thủ trên trạm tự nó sẽ gỡ lại vốn. |
+| 3 | **Trạm thất lạc** | Dựng lại sẽ có đồ tiếp tế dã chiến; lôi người sống sót về có thể mang lại một Xạ thủ, miễn Nhà Xạ thủ còn chỗ. |
+| 4 | **Mộ phong ấn** | Niêm kín lại nếu nghĩa địa cứ rút máu bạn, nghiên cứu nếu có Pháp sư, còn không thì cạy nắp ra nếu anh hùng đủ sức nuốt đám lính canh. |
+| 5 | **Biên giới địch** | Lính vận tải mang hàng: thả lệnh Tiêu diệt lên một tên ngay giữa đường, rồi san phẳng tiền đồn trước khi chúng kịp vá lại. |
+| 6 | **Đèo Vương miện** | Giữ chặt đường đông trước, rồi tung đội hình sắc bén nhất đánh thẳng vào tường pháo đài. |
+
+## Điều kiện chiến thắng
+
+Mỗi màn chiến dịch có thể có một trong các điều kiện chiến thắng sau:
+
+| Điều kiện | Mô tả |
+|-----------|-------|
+| **Chơi tự do** | Không có điều kiện chiến thắng cụ thể; chơi tự do |
+| **Phá hủy tất cả căn cứ** | Loại bỏ tất cả Căn cứ kẻ thù trên bản đồ |
+| **Sống sót theo thời gian** | Giữ Lâu đài tồn tại trong một khoảng thời gian định sẵn |
+| **Tích lũy vàng** | Đạt đến số vàng mục tiêu trong ngân khố |
+| **Phá hủy căn cứ cụ thể** | Phá hủy mọi Căn cứ kẻ thù thuộc một loại |
+| **Bảo vệ Lâu đài** | Ngăn Lâu đài bị phá hủy trong thời gian quy định |
+| **Thu thập tất cả rương** | Mở tất cả rương kho báu trên bản đồ |
+| **Giữ vững đường buôn** | Một số chuyến khứ hồi định sẵn của đoàn buôn được trả tiền và mọi cứ điểm kẻ thù trên bản đồ bị phá hủy |
+| **Dọn sạch hầm ngục** | Một nhóm trở về từ hầm ngục cùng chiến lợi phẩm một số lần định sẵn (ít nhất một lần) |
 
 ## Viễn chinh
 
@@ -66,98 +149,6 @@ Mọi chiến dịch đều được chọn trên da thuộc. Các màn của n�
 Một chiến dịch trở thành viễn chinh trong thẻ **Lộ trình viễn chinh** của trình chỉnh sửa chiến dịch: đánh dấu *Chơi các màn của chiến dịch này như một lộ trình viễn chinh*, gán cho mỗi nút một màn của chiến dịch và số vàng nó cho nút kế tiếp (từ 0 đến 2000), liệt kê các ngả đường từ nút này sang nút kế, rồi chọn điểm đầu và điểm cuối. **Kiểm tra lộ trình** cho biết nó tạo ra bao nhiêu lộ trình và mỗi lộ trình có bao nhiêu nút. Các bước kiểm tra của Workshop yêu cầu mỗi nút trỏ tới một màn của cùng chiến dịch hoặc của một chiến dịch có sẵn trong trò chơi. Chơi thử có thể chơi lộ trình từ điểm đầu.
 
 Lộ trình phải đi được từ điểm đầu đến điểm cuối, không có vòng lặp; mọi nút phải nằm trên một lộ trình nào đó, và mọi lộ trình phải dài bằng nhau. Lộ trình có màn chưa được cài, hoặc cần thứ mà phiên bản trò chơi này không có (di tích, hay việc mở rộng sào huyệt của goblin), vẫn được liệt kê trên màn hình viễn chinh kèm lý do, nhưng không thể bắt đầu. Trình kích hoạt của một màn có thể chờ diễn biến của lượt chơi (các điều kiện `expedition_won` và `expedition_lacks`, mỗi điều kiện nêu một nút), còn các mục tiêu *Hoàn tất một phế tích* và *Cắt tiếp tế của địch* (một số người vận chuyển tiếp tế của địch bị giết trước khi giao hàng, hoặc mọi trại phái chúng đi bị san phẳng) cho một nút một mục đích.
-
----
-
-## Điều kiện chiến thắng
-
-Mỗi màn chiến dịch có thể có một trong các điều kiện chiến thắng sau:
-
-| Điều kiện | Mô tả |
-|-----------|-------|
-| **Chơi tự do** | Không có điều kiện chiến thắng cụ thể; chơi tự do |
-| **Phá hủy tất cả căn cứ** | Loại bỏ tất cả Căn cứ kẻ thù trên bản đồ |
-| **Sống sót theo thời gian** | Giữ Lâu đài tồn tại trong một khoảng thời gian định sẵn |
-| **Tích lũy vàng** | Đạt đến số vàng mục tiêu trong ngân khố |
-| **Phá hủy căn cứ cụ thể** | Phá hủy mọi Căn cứ kẻ thù thuộc một loại |
-| **Bảo vệ Lâu đài** | Ngăn Lâu đài bị phá hủy trong thời gian quy định |
-| **Thu thập tất cả rương** | Mở tất cả rương kho báu trên bản đồ |
-| **Giữ vững đường buôn** | Một số chuyến khứ hồi định sẵn của đoàn buôn được trả tiền và mọi cứ điểm kẻ thù trên bản đồ bị phá hủy |
-| **Dọn sạch hầm ngục** | Một nhóm trở về từ hầm ngục cùng chiến lợi phẩm một số lần định sẵn (ít nhất một lần) |
-
----
-
-## Cấu trúc chiến dịch
-
-Một chiến dịch là một dự án riêng: tên, tác giả và mô tả của nó, danh sách màn, và một bản đồ cho mỗi màn. Hãy bắt đầu một chiến dịch bằng **Dự án mới** trong Creator & Steam Workshop, hoặc **Chiến dịch mới** ở thẻ **Chiến dịch** của trình quản lý bản đồ, và chỉnh sửa nó trong trình chỉnh sửa chiến dịch: bảng bên cạnh bản đồ chứa chiến dịch và thiết lập của từng màn, và khi lưu chúng được ghi vào chiến dịch.
-
-### Cài đặt màn chơi
-
-Trình chỉnh sửa chiến dịch gọi tên từng thiết lập như dưới đây.
-
-| Thiết lập | Mô tả |
-|--------|-------|
-| **Tiêu đề** | Tiêu đề màn chơi |
-| **Lời dẫn** | Văn bản mở đầu |
-| **Lời kết** | Văn bản kết thúc |
-| **Vàng ban đầu** | Vàng khởi đầu (0 – 10 triệu) |
-| **Điều kiện chiến thắng** | Điều gì làm nên chiến thắng của màn |
-| **Giá trị mục tiêu** | Con số của điều kiện thắng: thời gian phải sống sót (tính bằng tick, 300 tick là một phút), số vàng cần đạt, số chuyến khứ hồi cần được trả tiền… (0 – 1 tỷ) |
-| **Loại mục tiêu** | Loại căn cứ cho *Phá hủy căn cứ cụ thể*; bên dưới cho biết nó là của trò chơi hay của plugin, và có bao nhiêu cái trên bản đồ |
-| **Công trình đã mở (trống = tất cả)** | Giới hạn tùy chọn xây dựng của người chơi. Danh sách trống cho phép mọi công trình; `unlock_building` của một trình kích hoạt bổ sung vào danh sách không trống. |
-| **Chuyển tiếp từ cấp trước** | Những gì giữ lại từ màn trước: **Vàng**, **Nhà phiêu lưu**, **Nghiên cứu** và **Con đường lâu đài** (cùng chuyên môn của nó), mỗi mục đánh dấu hoặc không. Những gì một màn chuyển tiếp được lấy từ màn trước nó khi người chơi đi thẳng tiếp, và được ghi lại ngay lúc đó; mỗi lần thử lại màn đều bắt đầu từ bản ghi ấy. Một màn bắt đầu từ bản đồ của chiến dịch không mang theo gì, và những gì màn không đánh dấu (kể cả nghiên cứu và con đường của lâu đài) không còn sau khi đổi bản đồ. |
-| **Kích hoạt** | Sự kiện theo kịch bản, tạo trong trình sửa kích hoạt (**Sửa trình kích hoạt…**). Mỗi trình kích hoạt có một **ID**, một **Sau (ID trình kích hoạt)** tùy chọn để nó chờ một trình kích hoạt khác, **Chỉ kích hoạt một lần**, một **Điều kiện** và một **Hành động**, mỗi thứ có các trường riêng. Các điều kiện, theo thứ tự trình sửa liệt kê: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Các hành động: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` và `bounties_completed` đếm từ lúc bắt đầu màn chơi. Trình kích hoạt chạy nhiều lần sẽ hành động ở mọi khoảnh khắc mà điều kiện còn đúng, nên bước kiểm tra từ chối trình kích hoạt gọi quái, trả vàng, treo thưởng hay bắt đầu sự kiện; một cuộc chạm trán trùm chỉ bắt đầu một lần và không bao giờ chỉ sau khi chính nó bị đánh bại. Một đợt `spawn_enemies` có thể được cho một **Mục tiêu tiến quân** (lâu đài, hoặc con đường): khi đó nó tiến đánh lâu đài hoặc trạm giao thương gần nhất thay vì lang thang ở nơi xuất hiện. `reveal` (một ô và bán kính từ 1 đến 40) cho người chơi thấy một nơi: vùng đất trong bán kính đó được coi là đã khám phá. `ticks_after_step` đếm từ lúc trình kích hoạt nêu trong **Sau** đã kích hoạt. `show_message` có thể dùng một khóa ngôn ngữ thay cho văn bản, để thông điệp gọi tên một bảng hay một công trình đúng như trò chơi gọi, bằng ngôn ngữ của người chơi. `hero_fallen` đúng khi đã có chừng ấy anh hùng ngã xuống; `page_opened` khi người chơi đã mở trang đó của một bảng bên (ví dụ `tab_vault`, Kho chiến lợi phẩm); `dungeon_found`, `dungeon_sent` và `item_given` khi lối vào hầm ngục đã được nhìn thấy, một nhóm đã xuống và một anh hùng mang món đồ tìm được. `grant_item` đặt một món đồ vào Kho chiến lợi phẩm. |
-| **Cấp lâu đài khởi đầu** | Cấp lâu đài khi màn chơi bắt đầu (1–3); nếu bỏ qua là pháo đài |
-| **Giới hạn thời gian (tick; 300 = 1 phút)** | Màn chơi được phép kéo dài bao lâu; hết thời gian mà chưa thắng thì thua. *Không*: không giới hạn |
-| **Lời khuyên tóm tắt** | Điều bản tóm tắt khuyên |
-| **Mục tiêu tùy chọn** | Tối đa hai phát hiện tùy chọn trên màn chơi, mỗi cái kèm ô của nó: một đoàn tiếp tế bị vây, một kho báu có canh giữ hoặc kho báu của một sào huyệt |
-| **Mục tiêu bổ sung** | Tối đa 8 điều kiện thắng bổ sung, mỗi điều kiện có **Giá trị** và **Đối tượng**, và **Bắt buộc** hay không; bất kỳ loại thắng nào trừ *Chơi tự do*. Màn được thắng khi điều kiện chính (nếu không phải *Chơi tự do*) và mọi điều kiện bắt buộc đều đạt; điều kiện tùy chọn được đếm trên dòng mục tiêu và liệt kê trong kết quả |
-| **Điều kiện thua** | Tối đa 4 cách thua thêm: số anh hùng ngã xuống, công trình bị mất hoặc đoàn buôn bị mất đạt con số đã đặt (**Thua khi đạt**) kể từ đầu màn |
-| **Tắt gắn kết anh hùng** | Trong màn này anh hùng không kết thân thêm và không rủ đồng đội (những mối gắn bó có từ trước vẫn còn) |
-
-Một chiến dịch cũng có thể được chơi như các thử thách độc lập, nơi thắng một màn không dẫn sang màn kế tiếp; nó có thể nêu các sự kiện ngẫu nhiên mà các màn của nó không bao giờ gieo ra, và các loại kẻ thù lang thang và xâm lược trong các màn của nó (mọi loại, trừ khi nó nêu một số loại).
-
-:::tip[Hỗ trợ bản địa hóa]
-Mọi văn bản của một chiến dịch đều có thể được cho dưới dạng một khóa ngôn ngữ, và khi đó sẽ hiển thị bằng ngôn ngữ của người chơi.
-:::
-
----
-
-## Chiến dịch Demo
-
-Chiến dịch cốt truyện của Demo được mở từ menu chính.
-
-| Nhiệm vụ | Mục tiêu | Thua khi | Khởi đầu |
-|---|---|---|---|
-| 1. Vương miện đầu tiên | Tìm trại goblin ở phía đông pháo đài và khiến nó bị phá hủy | Pháo đài thất thủ | 1600 vàng và một danh sách công trình ngắn, cùng tàn tích của một lò rèn và một khu chợ |
-| 2. Bóng tối trên đường buôn | Để đoàn buôn hoàn thành ba chuyến khứ hồi và phá hủy trại cướp | Lâu đài thất thủ | 2400 vàng, lâu đài cấp 2, một thị trấn nhỏ và hai con đường lát |
-| 3. Đêm của Nanh Nghiến | Đánh bại Tù trưởng Nanh Nghiến | Lâu đài thất thủ | 3000 vàng, lâu đài cấp 2 và một thị trấn sáu công trình |
-
-Nhiệm vụ 1 bắt đầu bên tàn tích của một lò rèn và một khu chợ: đội thợ của triều đình dựng lại chúng miễn phí, lò rèn trước, và thứ bạn đặt xuống, kể cả hội đầu tiên, phải chờ sau chúng trừ khi bạn đánh dấu ưu tiên. Trong nhiệm vụ 1, các thông báo dẫn từ hội đầu tiên tới anh hùng đầu tiên, chợ và người thu thuế. Sau khoảng 48 giây, vương triều tự bỏ tiền đặt một lệnh «Khám phá» gần trại; khi một anh hùng hoàn thành, bạn được đề nghị đặt lệnh «Tiêu diệt» lên trại. Trong nhiệm vụ 2, vương triều cho trinh sát cả hai địa điểm đặt trạm giao thương, bọn cướp phục kích đường phía nam một lần (báo trước 20 giây), và công trình đầu tiên bị mất sẽ đem về 400 vàng cứu trợ. Trong nhiệm vụ 3, đợt cướp phá đầu tới bằng đường phía đông vào khoảng phút thứ 3 giây 20 và đợt thứ hai bằng đường phía bắc vào khoảng phút thứ 8 giây 20, còn Tù trưởng Nanh Nghiến tới vào khoảng phút thứ 14 giây 20, mỗi lần đều được báo trước 20 giây; san phẳng pháo đài của hắn là một chuyến viễn chinh đáng với chiến lợi phẩm, nhưng chỉ khi đánh bại hắn mới thắng. Nhiệm vụ 1 và 2 có Phường hội Thợ xây để sửa chữa; ở nhiệm vụ 3 lâu đài đã ở cấp 2 nên có thể chọn con đường ngay, và pháo đài bị san phẳng không còn gửi các đợt cướp của riêng nó. Nhiệm vụ 2 và 3 giữ nghiên cứu của nhiệm vụ trước khi bạn đi thẳng tiếp; mỗi lần thử lại bắt đầu như lần đầu, và nhiệm vụ chọn trên bản đồ bắt đầu mà không có nghiên cứu đó.
-
-Các thử thách độc lập với nhau. *Vàng mỏng* mở sau nhiệm vụ 2: 600 vàng, lâu đài cấp 2, một thị trấn nhỏ có trạm giao thương trên đường phía nam và 15 phút để phá hủy một trại goblin và một trại cướp chuyên đánh con đường; bọn cướp thử con đường hai lần trước khi trại bắt đầu các đợt đột kích của riêng nó. *Giữ lấy con đường* mở sau nhiệm vụ 3: trạm giao thương đã mở sẵn, bọn cướp tới bằng đường phía nam mỗi 100 giây, mỗi lần mạnh hơn một chút, và phải có 9 chuyến khứ hồi của đoàn buôn hoàn thành trong 14 phút 20 giây. Chế độ tự do (ở bản Demo lẫn bản đầy đủ) không có mục tiêu; hộp thoại bắt đầu cho phép yêu cầu Tù trưởng Nanh Nghiến tới một lần, 20 phút sau khi bắt đầu. Trong *Giữ lấy con đường*, mọi đợt cướp đều kéo tới trạm giao thương: trạm không ai phòng thủ sẽ bị phá và đoàn buôn cũng mất theo, nên không làm gì là thua thử thách.
-
-**Thử thách trùm** được chọn từ menu chính, trên tấm bản đồ da dê riêng. Mỗi trong ba trùm có tên — Tù trưởng Nanh Nghiến, bọ cạp cồn cát và bạo chúa tro tàn — được đánh riêng. Công trình và nghiên cứu đã trả bằng 14000 vàng, còn anh hùng là những người hội của bạn chiêu mộ: trùm đến sau mười phút, thời gian đếm ngược hiện ở dòng mục tiêu, và một tin nhắn báo trước một phút. Đánh bại trùm là thắng. Giữ tiền đồn và phá đền giáo phái gửi hộ vệ của bạo chúa là mục tiêu tùy chọn: không đạt cũng không bao giờ thua. Ở mức Khó, mỗi trùm dùng chiêu tăng cường với cùng các ngưỡng máu.
-
-## Làm một nhiệm vụ vương quốc, từng bước
-
-1. Trong Creator / Workshop chọn **Dự án mới**, rồi **Nhiệm vụ vương quốc**, và một thư mục mới. Bạn có một màn chơi được ngay: một thị trấn, một trại goblin ở phía đông, các lệnh «Khám phá», «Tiêu diệt» và «Phòng thủ» của hoàng gia, hai đợt được báo trước và tù trưởng là trùm có tên.
-2. Mở nó trong trình biên tập chiến dịch. Biểu mẫu màn có câu chuyện (mở đầu), lời khuyên hiện trong bản tóm tắt, vàng khởi đầu và điều kiện thắng; bên dưới là cấp lâu đài khởi đầu, giới hạn thời gian và tối đa hai phát hiện tùy chọn cùng ô của chúng.
-3. Vẽ bản đồ: di chuyển thị trấn, sào huyệt và đường. Một địa điểm phải đi tới được từ lâu đài, nếu không thứ đứng ở đó sẽ bị bỏ qua khi màn bắt đầu. Một công trình đặt trên bản đồ có thể bắt đầu là một phế tích đã xong một phần công việc, và đội thợ của triều đình hoàn thành nó miễn phí.
-4. Mở các trình kích hoạt để đổi thông điệp, các lệnh hoàng gia ban (`post_bounty`), các đợt (`spawn_enemies`) và lúc trùm tới (`spawn_boss`). Điều kiện `enemy_building_seen` chờ tới khi một sào huyệt nằm trong tầm nhìn.
-5. Mẫu đã nêu sẵn các quái vật lang thang trên bản đồ và các sự kiện ngẫu nhiên nó không bao giờ gieo; giữ nguyên hoặc thay đổi chúng.
-6. Kiểm tra: các phép kiểm chỉ ra một cấp lâu đài, giới hạn thời gian, phát hiện tùy chọn, quái vật hay sự kiện sai cùng thiết lập chứa nó. Sau đó chơi màn từ không gian làm việc; độ khó chọn ở đó quyết định độ lớn của các đợt cướp, các đợt theo kịch bản và vàng khởi đầu.
-7. Hãy đăng ở chế độ riêng tư trước, rồi công khai khi nó chơi đúng như ý bạn.
-
-<!-- gameplay-preparation:start -->
-
-Anh hùng so sánh cửa hàng có thể tới, giá cả và sức chứa lưu trú thực tế. Sau khi rút lui, họ hồi phục trước khi trở lại việc nguy hiểm; chi tiết viễn chinh cho biết chuẩn bị và chỗ nghỉ có thể tới. Màn chơi tùy chỉnh có thể có tối đa ba phương án thắng hoàn chỉnh và vẫn yêu cầu điều kiện chung. Màn chỉ có một điều kiện thắng vẫn thắng khi mục tiêu đạt được vào đúng khoảnh khắc cuối cùng của giới hạn thời gian; các phương án thắng thay thế vẫn ưu tiên thất bại.
-
-Trong luật của trình chỉnh sửa, *Hoàn tất một phương án bất kỳ* cho một màn tối đa ba phương án thắng, mỗi phương án có một **ID phương án**, một tiêu đề và tối đa bốn mục tiêu riêng (ví dụ một phương án gồm hai chuyến khứ hồi thương đội có trả tiền, một phương án khác san phẳng lều goblin); màn được thắng bởi phương án nào hoàn tất trước. Các mục tiêu mà mọi phương án cùng có, như *Bảo vệ công trình chỉ định*, vẫn phải được giữ. Mỗi công trình đặt trên bản đồ có một ID mục tiêu riêng, mà mục tiêu bảo vệ dùng làm đối tượng.
-
-Chi tiết viễn chinh dẫn đến tiệm thuốc và nơi nghỉ có thể tới, đồng thời đếm kỹ năng hồi máu và khiên đồng đội đã học. Tiệm ghi tổng lượt đến, thời gian đi trung bình và các cuộc tấn công. Kết quả nêu một kế hoạch thắng chính cùng thành tích đồng thời, chỉ quyết toán cơ bản một lần.
-
-<!-- gameplay-preparation:end -->
 
 ## Đài hiệu lửa cổ
 
@@ -284,3 +275,56 @@ Cả bản Demo lẫn bản đầy đủ đều có cả bốn; mỗi cái chỉ
 - **Viễn chinh**: lượt, tuyến đường, danh sách mang qua từng bản đồ, chơi lại và *Viễn chinh biên giới* sáu bản đồ bốn tuyến; tuyến thiếu một màn, hoặc thiếu thứ mà phiên bản trò chơi này không có, sẽ nói thiếu gì và không được đưa ra khi còn dở dang.
 
 Chưa có trong bản này: mở rộng của các tộc địch khác, thêm di tích, viễn chinh dài hơn và tuyến ngẫu nhiên.
+
+## Cấu trúc chiến dịch
+
+Một chiến dịch là một dự án riêng: tên, tác giả và mô tả của nó, danh sách màn, và một bản đồ cho mỗi màn. Hãy bắt đầu một chiến dịch bằng **Dự án mới** trong Creator & Steam Workshop, hoặc **Chiến dịch mới** ở thẻ **Chiến dịch** của trình quản lý bản đồ, và chỉnh sửa nó trong trình chỉnh sửa chiến dịch: bảng bên cạnh bản đồ chứa chiến dịch và thiết lập của từng màn, và khi lưu chúng được ghi vào chiến dịch.
+
+### Cài đặt màn chơi
+
+Trình chỉnh sửa chiến dịch gọi tên từng thiết lập như dưới đây.
+
+| Thiết lập | Mô tả |
+|--------|-------|
+| **Tiêu đề** | Tiêu đề màn chơi |
+| **Lời dẫn** | Văn bản mở đầu |
+| **Lời kết** | Văn bản kết thúc |
+| **Vàng ban đầu** | Vàng khởi đầu (0 – 10 triệu) |
+| **Điều kiện chiến thắng** | Điều gì làm nên chiến thắng của màn |
+| **Giá trị mục tiêu** | Con số của điều kiện thắng: thời gian phải sống sót (tính bằng tick, 300 tick là một phút), số vàng cần đạt, số chuyến khứ hồi cần được trả tiền… (0 – 1 tỷ) |
+| **Loại mục tiêu** | Loại căn cứ cho *Phá hủy căn cứ cụ thể*; bên dưới cho biết nó là của trò chơi hay của plugin, và có bao nhiêu cái trên bản đồ |
+| **Công trình đã mở (trống = tất cả)** | Giới hạn tùy chọn xây dựng của người chơi. Danh sách trống cho phép mọi công trình; `unlock_building` của một trình kích hoạt bổ sung vào danh sách không trống. |
+| **Chuyển tiếp từ cấp trước** | Những gì giữ lại từ màn trước: **Vàng**, **Nhà phiêu lưu**, **Nghiên cứu** và **Con đường lâu đài** (cùng chuyên môn của nó), mỗi mục đánh dấu hoặc không. Những gì một màn chuyển tiếp được lấy từ màn trước nó khi người chơi đi thẳng tiếp, và được ghi lại ngay lúc đó; mỗi lần thử lại màn đều bắt đầu từ bản ghi ấy. Một màn bắt đầu từ bản đồ của chiến dịch không mang theo gì, và những gì màn không đánh dấu (kể cả nghiên cứu và con đường của lâu đài) không còn sau khi đổi bản đồ. |
+| **Kích hoạt** | Sự kiện theo kịch bản, tạo trong trình sửa kích hoạt (**Sửa trình kích hoạt…**). Mỗi trình kích hoạt có một **ID**, một **Sau (ID trình kích hoạt)** tùy chọn để nó chờ một trình kích hoạt khác, **Chỉ kích hoạt một lần**, một **Điều kiện** và một **Hành động**, mỗi thứ có các trường riêng. Các điều kiện, theo thứ tự trình sửa liệt kê: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Các hành động: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` và `bounties_completed` đếm từ lúc bắt đầu màn chơi. Trình kích hoạt chạy nhiều lần sẽ hành động ở mọi khoảnh khắc mà điều kiện còn đúng, nên bước kiểm tra từ chối trình kích hoạt gọi quái, trả vàng, treo thưởng hay bắt đầu sự kiện; một cuộc chạm trán trùm chỉ bắt đầu một lần và không bao giờ chỉ sau khi chính nó bị đánh bại. Một đợt `spawn_enemies` có thể được cho một **Mục tiêu tiến quân** (lâu đài, hoặc con đường): khi đó nó tiến đánh lâu đài hoặc trạm giao thương gần nhất thay vì lang thang ở nơi xuất hiện. `reveal` (một ô và bán kính từ 1 đến 40) cho người chơi thấy một nơi: vùng đất trong bán kính đó được coi là đã khám phá. `ticks_after_step` đếm từ lúc trình kích hoạt nêu trong **Sau** đã kích hoạt. `show_message` có thể dùng một khóa ngôn ngữ thay cho văn bản, để thông điệp gọi tên một bảng hay một công trình đúng như trò chơi gọi, bằng ngôn ngữ của người chơi. `hero_fallen` đúng khi đã có chừng ấy anh hùng ngã xuống; `page_opened` khi người chơi đã mở trang đó của một bảng bên (ví dụ `tab_vault`, Kho chiến lợi phẩm); `dungeon_found`, `dungeon_sent` và `item_given` khi lối vào hầm ngục đã được nhìn thấy, một nhóm đã xuống và một anh hùng mang món đồ tìm được. `grant_item` đặt một món đồ vào Kho chiến lợi phẩm. |
+| **Cấp lâu đài khởi đầu** | Cấp lâu đài khi màn chơi bắt đầu (1–3); nếu bỏ qua là pháo đài |
+| **Giới hạn thời gian (tick; 300 = 1 phút)** | Màn chơi được phép kéo dài bao lâu; hết thời gian mà chưa thắng thì thua. *Không*: không giới hạn |
+| **Lời khuyên tóm tắt** | Điều bản tóm tắt khuyên |
+| **Mục tiêu tùy chọn** | Tối đa hai phát hiện tùy chọn trên màn chơi, mỗi cái kèm ô của nó: một đoàn tiếp tế bị vây, một kho báu có canh giữ hoặc kho báu của một sào huyệt |
+| **Mục tiêu bổ sung** | Tối đa 8 điều kiện thắng bổ sung, mỗi điều kiện có **Giá trị** và **Đối tượng**, và **Bắt buộc** hay không; bất kỳ loại thắng nào trừ *Chơi tự do*. Màn được thắng khi điều kiện chính (nếu không phải *Chơi tự do*) và mọi điều kiện bắt buộc đều đạt; điều kiện tùy chọn được đếm trên dòng mục tiêu và liệt kê trong kết quả |
+| **Điều kiện thua** | Tối đa 4 cách thua thêm: số anh hùng ngã xuống, công trình bị mất hoặc đoàn buôn bị mất đạt con số đã đặt (**Thua khi đạt**) kể từ đầu màn |
+| **Tắt gắn kết anh hùng** | Trong màn này anh hùng không kết thân thêm và không rủ đồng đội (những mối gắn bó có từ trước vẫn còn) |
+
+Một chiến dịch cũng có thể được chơi như các thử thách độc lập, nơi thắng một màn không dẫn sang màn kế tiếp; nó có thể nêu các sự kiện ngẫu nhiên mà các màn của nó không bao giờ gieo ra, và các loại kẻ thù lang thang và xâm lược trong các màn của nó (mọi loại, trừ khi nó nêu một số loại).
+
+:::tip[Hỗ trợ bản địa hóa]
+Mọi văn bản của một chiến dịch đều có thể được cho dưới dạng một khóa ngôn ngữ, và khi đó sẽ hiển thị bằng ngôn ngữ của người chơi.
+:::
+
+## Mục tiêu
+
+<!-- gameplay-preparation:start -->
+
+Anh hùng so sánh cửa hàng có thể tới, giá cả và sức chứa lưu trú thực tế. Sau khi rút lui, họ hồi phục trước khi trở lại việc nguy hiểm; chi tiết viễn chinh cho biết chuẩn bị và chỗ nghỉ có thể tới. Màn chơi tùy chỉnh có thể có tối đa ba phương án thắng hoàn chỉnh và vẫn yêu cầu điều kiện chung. Màn chỉ có một điều kiện thắng vẫn thắng khi mục tiêu đạt được vào đúng khoảnh khắc cuối cùng của giới hạn thời gian; các phương án thắng thay thế vẫn ưu tiên thất bại.
+
+Trong luật của trình chỉnh sửa, *Hoàn tất một phương án bất kỳ* cho một màn tối đa ba phương án thắng, mỗi phương án có một **ID phương án**, một tiêu đề và tối đa bốn mục tiêu riêng (ví dụ một phương án gồm hai chuyến khứ hồi thương đội có trả tiền, một phương án khác san phẳng lều goblin); màn được thắng bởi phương án nào hoàn tất trước. Các mục tiêu mà mọi phương án cùng có, như *Bảo vệ công trình chỉ định*, vẫn phải được giữ. Mỗi công trình đặt trên bản đồ có một ID mục tiêu riêng, mà mục tiêu bảo vệ dùng làm đối tượng.
+
+Chi tiết viễn chinh dẫn đến tiệm thuốc và nơi nghỉ có thể tới, đồng thời đếm kỹ năng hồi máu và khiên đồng đội đã học. Tiệm ghi tổng lượt đến, thời gian đi trung bình và các cuộc tấn công. Kết quả nêu một kế hoạch thắng chính cùng thành tích đồng thời, chỉ quyết toán cơ bản một lần.
+
+<!-- gameplay-preparation:end -->
+
+## Đọc tiếp
+
+- [Nên xây gì trước?](../gameplay/getting-started.md)
+- [Có đường rút lui không?](combat.md)
+- [Làm sao để thử nhiệm vụ đầu tiên?](../development/creator-tutorial.md)
+- [Wayward Crown](../index.md)

@@ -1,10 +1,45 @@
 ---
 title: "Fortalezas Enemigas"
+description: "¿Cómo detengo los asaltos?"
 ---
 
-Las Fortalezas Enemigas son bases enemigas dispersas por el mapa. Mantienen sus propios guardias y la mayoría hace incursiones contra tu pueblo (véase *Incursiones de las guaridas* más abajo).
+## ¿Cómo detengo los asaltos?
 
----
+1. Tu reino ha avistado una guarida. Pulsa Capas (M) para alternar vistas sobre el mapa: amenazas conocidas, abastecimiento, oro en tránsito, obras de la cuadrilla y alcance de hechizos.
+
+2. Púlsalo y haz clic en el mapa donde debe plantarse la bandera. Los héroes deciden por sí mismos si la recompensa merece el viaje. Completa las tareas obligatorias
+
+3. Las banderas de rescate atraen escoltas. Revisa las probabilidades y decreta una cacería.
+
+<nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
+
+[Sistema de Recompensas](../gameplay/bounties.md)  ·  [Enemigos](../gameplay/enemies.md)  ·  [Mapas y Terreno](maps.md)
+
+</nav>
+
+## Atacar Fortalezas
+
+### Secuencia de Ataque
+
+1. Los aventureros llegan a las cercanías de la fortaleza
+2. Primero enfrentan a los **enemigos guardianes** (hasta 3); los guardianes también van a por quien robe el tesoro o golpee los muros, aunque sea desde lejos
+3. Mientras están cerca de la fortaleza, pueden **robar oro**, pero no en mitad de un combate: el robo espera a que termine la pelea
+4. Una vez que el oro se agota, pueden **atacar las murallas**
+5. Cuando los PV de las murallas llegan a cero, la fortaleza es destruida
+
+### Consejos Estratégicos
+
+:::tip[Cómo Destruir Fortalezas de Forma Efectiva]
+1. Coloca una **recompensa** (con una recompensa alta) cerca de la fortaleza
+2. Asegúrate de tener suficientes aventureros a distancia (Magos / Exploradores)
+3. Los Magos (alcance de ataque 12) y los Exploradores (alcance de ataque 11) pueden disparar desde una distancia segura
+4. Lleva Guardias para proteger a tus unidades a distancia
+5. Ten Constructores listos para reparar cualquier edificio dañado
+:::
+
+:::caution[Nota]
+Atacar las murallas de la fortaleza **no otorga experiencia**. Solo matar enemigos guardianes otorga experiencia. Arrasar una fortaleza otorga +25 de renombre y paga la recompensa que tenga; no suelta botín.
+:::
 
 ## Tipos de Fortalezas
 
@@ -44,89 +79,6 @@ Las Fortalezas Enemigas son bases enemigas dispersas por el mapa. Mantienen sus 
 La Fortaleza Goblin y el Castillo No-muerto pueden aparecer como máximo una vez en todo el mapa.
 :::
 
----
-
-## Estadísticas de las Fortalezas
-
-| Estadística | Valor |
-|-------------|-------|
-| PV | 2.500 |
-| Guardias Máximos | 3 |
-| Reposición de guardias | Uno cada 30 segundos hasta el máximo |
-| Robo de Oro | 5g × (1 + luck ÷ 10) |
-| Daño de Ataque | 8 + ATK/4 |
-| Enfriamiento de Robo | 9 segundos |
-
----
-
-## Reglas de Aparición de Fortalezas
-
-| Regla | Valor |
-|-------|-------|
-| Distancia Mínima del Castillo | 60 casillas |
-| Distancia Mínima Entre Fortalezas | 30 casillas |
-| Cantidad Predeterminada | 3 (ajustable en la configuración de dificultad) |
-
-## Regreso de los Monstruos
-
-Cuando en el mapa no queda en pie ninguna fortaleza, los monstruos vuelven para reconstruir una:
-
-| Paso | Qué ocurre |
-|------|-------------|
-| Espera | Unos 3 minutos después de que caiga la última fortaleza |
-| Grupo | Cinco monstruos de uno de los tipos de fortaleza del mapa entran desde el borde más cercano del mapa |
-| Lugar | Uno de los antiguos emplazamientos de fortaleza, lejos del castillo y apartado de tus edificios |
-| Obra | Cuando llegan tres: la fortaleza con cerca de un tercio de sus muros; no genera nada ni envía incursiones |
-| Terminada | A los 2 minutos se alza entera como una fortaleza normal |
-| Detenida | Mata al grupo por el camino o arrasa la obra; el siguiente intento llega 5 minutos después |
-
-Un mapa nunca recupera más fortalezas de las que tenía al principio, y uno que empezó sin ninguna nunca recibe ninguna.
-
----
-
-## Atacar Fortalezas
-
-### Secuencia de Ataque
-
-1. Los aventureros llegan a las cercanías de la fortaleza
-2. Primero enfrentan a los **enemigos guardianes** (hasta 3); los guardianes también van a por quien robe el tesoro o golpee los muros, aunque sea desde lejos
-3. Mientras están cerca de la fortaleza, pueden **robar oro**, pero no en mitad de un combate: el robo espera a que termine la pelea
-4. Una vez que el oro se agota, pueden **atacar las murallas**
-5. Cuando los PV de las murallas llegan a cero, la fortaleza es destruida
-
-### Consejos Estratégicos
-
-:::tip[Cómo Destruir Fortalezas de Forma Efectiva]
-1. Coloca una **recompensa** (con una recompensa alta) cerca de la fortaleza
-2. Asegúrate de tener suficientes aventureros a distancia (Magos / Exploradores)
-3. Los Magos (alcance de ataque 12) y los Exploradores (alcance de ataque 11) pueden disparar desde una distancia segura
-4. Lleva Guardias para proteger a tus unidades a distancia
-5. Ten Constructores listos para reparar cualquier edificio dañado
-:::
-
-:::caution[Nota]
-Atacar las murallas de la fortaleza **no otorga experiencia**. Solo matar enemigos guardianes otorga experiencia. Arrasar una fortaleza otorga +25 de renombre y paga la recompensa que tenga; no suelta botín.
-:::
-
----
-
-## Grupos de Facción
-
-Las fortalezas se agrupan por facción. En el modo libre, puedes seleccionar facciones específicas:
-
-| Facción | Fortalezas Incluidas |
-|---------|---------------------|
-| **Slime** | Poza de Slimes, Criadero de peste, Ciénaga del Escupidor |
-| **Goblin** | Campamento Goblin, Fortaleza Goblin, Atalaya Goblin, Campamento de Guerra Orco, Choza del Chamán |
-| **No-muerto** | Cementerio, Castillo No-muerto, Santuario Oscuro, Cripta del Nigromante, Túmulo Espectral, Círculo de Maleficios |
-| **Dragón** | Nido de Dragones |
-| **Bestia** | Nido de Arañas, Guarida de Lobos, Madriguera de Ratas, Cueva del Trol, Nido de Arpías, Cueva de Murciélagos |
-| **Bandido** | Campamento Bandido, Escondite del Saboteador |
-| **Desierto** | Tumba de Arena, Madriguera de Escorpiones, Santuario Hundido |
-| **Legión** | Cuartel acorazado, Campamento de asedio |
-
----
-
 ## Incursiones de las guaridas
 
 Cada fortaleza hace incursiones según su tipo:
@@ -161,3 +113,59 @@ Cada fortaleza hace incursiones según su tipo:
 - Arrasar una guarida acaba con sus incursiones y da a la corona la mitad de lo que queda de su botín; lo que los héroes saquearon antes es suyo.
 - Seleccionar una guarida muestra quién vive allí y qué le hace frente, cuándo sale la próxima incursión y cuánto se recuperaría al arrasarla.
 - Las demás guaridas atacan el pueblo con el perfil por defecto (la primera tras 10:00, luego cada 6:40, de 3 a 6 asaltantes); un Nido de Arañas, una Guarida de Lobos y una Madriguera de Ratas no envían ninguna.
+
+## Regreso de los Monstruos
+
+Cuando en el mapa no queda en pie ninguna fortaleza, los monstruos vuelven para reconstruir una:
+
+| Paso | Qué ocurre |
+|------|-------------|
+| Espera | Unos 3 minutos después de que caiga la última fortaleza |
+| Grupo | Cinco monstruos de uno de los tipos de fortaleza del mapa entran desde el borde más cercano del mapa |
+| Lugar | Uno de los antiguos emplazamientos de fortaleza, lejos del castillo y apartado de tus edificios |
+| Obra | Cuando llegan tres: la fortaleza con cerca de un tercio de sus muros; no genera nada ni envía incursiones |
+| Terminada | A los 2 minutos se alza entera como una fortaleza normal |
+| Detenida | Mata al grupo por el camino o arrasa la obra; el siguiente intento llega 5 minutos después |
+
+Un mapa nunca recupera más fortalezas de las que tenía al principio, y uno que empezó sin ninguna nunca recibe ninguna.
+
+## Estadísticas de las Fortalezas
+
+| Estadística | Valor |
+|-------------|-------|
+| PV | 2.500 |
+| Guardias Máximos | 3 |
+| Reposición de guardias | Uno cada 30 segundos hasta el máximo |
+| Robo de Oro | 5g × (1 + luck ÷ 10) |
+| Daño de Ataque | 8 + ATK/4 |
+| Enfriamiento de Robo | 9 segundos |
+
+## Reglas de Aparición de Fortalezas
+
+| Regla | Valor |
+|-------|-------|
+| Distancia Mínima del Castillo | 60 casillas |
+| Distancia Mínima Entre Fortalezas | 30 casillas |
+| Cantidad Predeterminada | 3 (ajustable en la configuración de dificultad) |
+
+## Grupos de Facción
+
+Las fortalezas se agrupan por facción. En el modo libre, puedes seleccionar facciones específicas:
+
+| Facción | Fortalezas Incluidas |
+|---------|---------------------|
+| **Slime** | Poza de Slimes, Criadero de peste, Ciénaga del Escupidor |
+| **Goblin** | Campamento Goblin, Fortaleza Goblin, Atalaya Goblin, Campamento de Guerra Orco, Choza del Chamán |
+| **No-muerto** | Cementerio, Castillo No-muerto, Santuario Oscuro, Cripta del Nigromante, Túmulo Espectral, Círculo de Maleficios |
+| **Dragón** | Nido de Dragones |
+| **Bestia** | Nido de Arañas, Guarida de Lobos, Madriguera de Ratas, Cueva del Trol, Nido de Arpías, Cueva de Murciélagos |
+| **Bandido** | Campamento Bandido, Escondite del Saboteador |
+| **Desierto** | Tumba de Arena, Madriguera de Escorpiones, Santuario Hundido |
+| **Legión** | Cuartel acorazado, Campamento de asedio |
+
+## Sigue leyendo
+
+- [¿Por qué nadie acepta el encargo?](../gameplay/bounties.md)
+- [¿Qué enemigo es más peligroso?](../gameplay/enemies.md)
+- [¿Por qué no llegan al objetivo?](maps.md)
+- [Wayward Crown](../index.md)

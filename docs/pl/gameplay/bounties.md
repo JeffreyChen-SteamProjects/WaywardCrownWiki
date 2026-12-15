@@ -1,10 +1,23 @@
 ---
 title: "System zleceń"
+description: "Dlaczego nikt nie przyjmuje zlecenia?"
 ---
 
-Zlecenia to twój główny sposób kierowania działaniami poszukiwaczy przygód. Umieszczaj flagi zleceń na mapie i ustalaj nagrodę, aby przyciągnąć poszukiwaczy przygód do określonej lokalizacji.
+## Dlaczego nikt nie przyjmuje zlecenia?
 
----
+1. Wystaw flagę zlecenia, aby podać swoją cenę. Otwórz panel Zlecenia, kliknij Wystaw zlecenie, a potem wskaż pole, wroga lub obóz na mapie. Bohaterowie sami ocenią, czy moneta warta jest ryzyka; zaznacz flagę, by zobaczyć, kto ją podejmie i dlaczego reszta odmawia.
+
+2. Nikt jeszcze nie podjął tego zlecenia. Zaznacz flagę, aby zobaczyć, czego potrzebuje każdy bohater i jaka nagroda go przekona.
+
+3. Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Poszukiwacze przygód](adventurers.md)  ·  [Twierdze wrogów](../systems/enemy-buildings.md)  ·  [System walki](../systems/combat.md)
+
+</nav>
+
+**Zbadaj** → **Zabij** · Broń · Ostrzeżenie · Ratuj
 
 ## Typy zleceń
 
@@ -14,6 +27,7 @@ Zlecenia to twój główny sposób kierowania działaniami poszukiwaczy przygód
 | **Eliminacja** | 200g | 0,8 | 0,9 | Wyeliminuj wyznaczony cel (wroga lub Twierdzę wrogów) |
 | **Obrona** | 200g | 0,5 | 0,6 | Patroluj wokół docelowego budynku do wygaśnięcia timera |
 | **Ostrzeżenie** | opłata 50g | — | — | Oznacza miejsce jako zakazane: nigdy nie jest podejmowane ani wypłacane; bohaterowie poniżej 8. poziomu trzymają się z dala od wszystkiego w promieniu 25 pól od niego |
+| **Ratuj** | — | — | — | Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie. |
 
 ### Umieszczanie, podnoszenie i anulowanie
 
@@ -21,7 +35,12 @@ Zlecenia to twój główny sposób kierowania działaniami poszukiwaczy przygód
 - Nagrodę za wystawione zlecenie można podnieść o +100g lub +500g
 - Anulowanie zwraca nagrodę, z wyjątkiem zlecenia obronnego, którego warta już się zaczęła
 
----
+## Wskazówki strategiczne
+
+1. **Na początku stawiaj zlecenia eksploracyjne** — musisz odsłonić mgłę wojny, aby zlokalizować wrogów i zasoby
+2. **Umieszczaj zlecenia eliminacyjne w pobliżu Twierdz wrogów** — kieruj poszukiwaczy przygód do niszczenia zagrożeń
+3. **Umieszczaj zlecenia obronne w pobliżu ważnych budynków** — podejmują je inni poszukiwacze przygód; Strażnicy i tak tam patrolują
+4. **Dostosowuj nagrody do osobowości poszukiwaczy przygód** — nie musisz przepłacać za każde zlecenie
 
 ## Jak poszukiwacze przygód wybierają zlecenia
 
@@ -43,8 +62,6 @@ Nagroda i odległość są skalowane poziomem poszukiwacza przygód, a niektóre
 - Zwiększenie nagrody może przekonać niechętnych poszukiwaczy przygód do przyjęcia zlecenia
 :::
 
----
-
 ## Mechanika zlecenia obronnego
 
 Zlecenia obronne wymagają od poszukiwaczy przygód **ciągłego patrolowania** w pobliżu celu:
@@ -54,8 +71,6 @@ Zlecenia obronne wymagają od poszukiwaczy przygód **ciągłego patrolowania** 
 | Wymagany czas patrolowania | 12 sekund |
 
 Po przyjęciu zlecenia obronnego poszukiwacz przygód patroluje w tę i z powrotem w pobliżu celu. Po nagromadzeniu wystarczającej ilości czasu patrolowania zlecenie zostaje ukończone: bohaterowie na posterunku dzielą się nagrodą, a każdy z nich otrzymuje 25 XP, jeśli podczas warty wróg pojawił się w zasięgu wzroku.
-
----
 
 ## Mechanika zlecenia eliminacyjnego
 
@@ -68,17 +83,6 @@ Po wyeliminowaniu celu zlecenie zostaje automatycznie ukończone. Poszukiwacze p
 
 - Nagroda jest dzielona po równo między bohaterów, którzy przyjęli zlecenie i są w promieniu 20 pól od celu, a każdy z nich otrzymuje 30 XP; żadna cecha jej nie zwiększa
 - Przeciwko Twierdzy wrogów poszukiwacze przygód najpierw zbierają się około 22 pól od niej po stronie Zamku i atakują razem, gdy dotrze ich 2–5 (zależnie od wielkości twierdzy) lub 24 sekundy po tym, jak pierwszy poszukiwacz przygód przyjmie nagrodę
-
----
-
-## Wskazówki strategiczne
-
-1. **Na początku stawiaj zlecenia eksploracyjne** — musisz odsłonić mgłę wojny, aby zlokalizować wrogów i zasoby
-2. **Umieszczaj zlecenia eliminacyjne w pobliżu Twierdz wrogów** — kieruj poszukiwaczy przygód do niszczenia zagrożeń
-3. **Umieszczaj zlecenia obronne w pobliżu ważnych budynków** — podejmują je inni poszukiwacze przygód; Strażnicy i tak tam patrolują
-4. **Dostosowuj nagrody do osobowości poszukiwaczy przygód** — nie musisz przepłacać za każde zlecenie
-
----
 
 ## Zasady zleceń
 
@@ -94,3 +98,10 @@ Nagroda leży w zleceniu od chwili wywieszenia:
 - **Ratunek**: zlecenie ratunku wystawia się na poborcę podatków albo karawanę i podąża ono za nim. Bohaterowie, którzy je przyjmą, idą do niego i trzymają się obok; z eskortą przestaje uciekać przed potworami i kontynuuje swoją trasę, gdy oni walczą. Gdy był eskortowany w drodze przez 4 sekundy i stoi przy zamku (karawana: albo przy swojej faktorii), a w promieniu 8 pól nie ma potwora, zlecenie jest dzielone po równo między posiadaczy stojących obok; czekanie przy takim, który jeszcze nie wyruszył, się nie liczy. Renomę i doświadczenie daje tylko wtedy, gdy był ranny albo potwór pojawił się w zasięgu wzroku, a nagroda wraca, jeśli zostanie utracony. Dwuklik na poborcy podatków albo karawanie wystawia takie zlecenie.
 - **Panel wywieszania**: pokazuje, ile skarbiec płaci teraz, a po wskazaniu mapy — co byłoby celem zlecenia. Gdy kliknięcie mogłoby oznaczać kilka rzeczy (stłoczone potwory przy zleceniu zabicia, tragarze przy zleceniu ratunku, kilku rannych bohaterów pod wskaźnikiem przy zaklęciu wymierzonym w bohatera), pojawia się ich lista, a zlecenie lub zaklęcie trafia do wybranego.
 - **Nadane zlecenia**: mapa lub poziom kampanii może sam wywiesić zlecenie w imieniu korony; nic nie kosztuje skarbca i nic nie zwraca.
+
+## Czytaj dalej
+
+- [Dlaczego bohater opuszcza grupę?](adventurers.md)
+- [Jak powstrzymać najazdy?](../systems/enemy-buildings.md)
+- [Czy jest droga odwrotu?](../systems/combat.md)
+- [Wayward Crown](../index.md)

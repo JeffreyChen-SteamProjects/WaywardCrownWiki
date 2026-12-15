@@ -1,10 +1,104 @@
 ---
 title: "Edifici"
+description: "Perché il cantiere è fermo?"
 ---
 
-Gli edifici sono il tuo principale mezzo per influenzare il comportamento degli avventurieri. Diversi edifici servono a scopi diversi: reclutamento di classi, vendita di equipaggiamento, alloggio, difesa automatica e altro.
+## Perché il cantiere è fermo?
 
----
+1. Gli edifici piazzati iniziano come cantieri. La squadra della corona ne completa uno alla volta, aiutata dai costruttori. Seleziona un cantiere per dargli priorità o annullarlo.
+
+2. Ci sono lavori di costruzione in coda. La squadra gestisce un incarico alla volta: apri la scheda Regno (K) per impostare la priorità tra nuovi edifici, riparazioni e potenziamenti, oppure segna un cantiere come prioritario.
+
+3. I castelli possono essere potenziati. Ogni livello richiede una città più grande, eroi vivi e tasse portate a casa; seleziona il castello per vedere cosa manca. I livelli superiori aggiungono esattori, e il livello 2 sblocca la Stazione commerciale, la Via del castello e la Ricognizione.
+
+4. Il tuo castello ora può scegliere una via. Selezionalo per confrontare tutte le vie prima di compiere una scelta permanente.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Equipaggiamento e negozi](equipment.md)  ·  [Ricerche e abilità](../systems/research.md)  ·  [Mappe e terreno](../systems/maps.md)
+
+</nav>
+
+Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorri la rotella per lo zoom.
+
+Scegli una decorazione per piazzarla, oppure trascina e rilascia per applicare stili alle strade. Usa Seleziona → Sposta per riposizionare gli oggetti. R ruota, Esc annulla, Canc rimuove la decorazione selezionata e Ctrl+Z / Ctrl+Y annullano o ripetono gli stili stradali senza eliminare le nuove strade. L'editor di mappe condivide questi strumenti; le decorazioni piazzate nell'editor non danno rimborso.
+
+## Regole di piazzamento degli edifici
+
+- Non possono essere piazzati sull'**acqua** né su terreno inesplorato
+- Devono lasciare almeno 3 caselle tra il proprio bordo e qualsiasi altro edificio
+- Non possono essere piazzati entro 14 caselle dal **Castello**
+- Non possono sovrapporsi ai **forzieri del tesoro**, ad avventurieri, a nemici o a Roccaforti nemiche
+- Quando si piazza un edificio viene mostrata un'anteprima del progetto (blu = costruibile, rosso = non costruibile)
+- Un punto rifiutato è barrato con il motivo accanto; se manca oro, dice il prezzo e quanto manca, e mentre il gioco è occupato l'anteprima dice *Verifica…* invece di sembrare costruibile. Trascinando una strada vedi quante caselle posa e la prima che non può, con il motivo (inesplorato, acqua, già strada, terreno del castello); trascinando un muro, ogni pezzo che l'oro raggiunge in ordine, il totale e il primo che non può sorgere
+- *Non ancora sbloccato*, ripiegato sotto i pulsanti di costruzione, elenca ogni edificio che non puoi ancora piazzare con a cosa serve e cosa gli manca: più avanti in questo livello, una via del castello ancora possibile, quella di un'altra via, non in questo livello o non in questa edizione
+- I pulsanti di costruzione sono righe brevi: immagine, nome e prezzo di ogni edificio. Tieni il puntatore sopra uno per vedere a cosa serve e cosa fa, oppure attiva *Dettagli* accanto alla ricerca per leggere la funzione sotto ogni nome; il gioco ricorda la scelta
+
+## Potenziamenti degli edifici
+
+Alcuni edifici possono essere potenziati fino al **Lv.3**:
+
+- **Mercato** — Aumenta il reddito
+- **Fabbro** — Offre equipaggiamento di livello superiore
+- **Biblioteca** — Sblocca abilità di ricerca più avanzate
+- **Caserma**, **Torre del mago**, **Capanna del ranger**, **Posto di guardia** (Livello 3), **Gilda dei costruttori** (Livello 2) — Ogni livello sblocca le ricerche successive della gilda
+- **Locanda** — Posto per 3 / 4 / 5 ospiti a seconda del livello, che guariscono ×1 / ×1,2 / ×1,5 più in fretta (il castello e gli edifici di classe ne ospitano 3 al ritmo base)
+- **Torre di frecce** — Aumenta la potenza d'attacco
+- **Tempio**, **Magazzino** — Effetto più forte; **Gilda dei ladri** — Il Lv.2 sblocca la ricerca Lame avvelenate (300g): il colpo di un ladro avvelena per 5 s, 1% degli HP massimi al secondo, senza accumulo; **Casa del villaggio** — Non si può potenziare; **Bastione** — fino al Lv.2
+
+Ogni livello aggiunge il 50% degli HP base dell'edificio. Un potenziamento mantiene la quota di salute dell'edificio (a metà HP prima, a metà HP dopo), quindi non lo ripara. Un edificio potenziato si vede anche sulla mappa: ogni livello aggiunge qualcosa di ciò che l'edificio è (il mercato guadagna bancarelle e bandierine, la fucina un secondo camino e armature sui supporti, la biblioteca un globo e poi un telescopio), una muraglia potenziata riceve un camminamento coperto e il castello guadagna torri e, all'ultimo livello, una grande sala.
+
+:::note[Costo di costruzione]
+Ogni edificio di un tipo che possiedi già aggiunge il 50% del prezzo base (il secondo costa 1,5×, il terzo 2×; decorazioni escluse), e poi si applica lo sconto dei Magazzini.
+:::
+
+## Danni e riparazione degli edifici
+
+- Gli edifici subiscono danni dai nemici e vengono distrutti quando gli HP raggiungono 0
+- Gli edifici danneggiati mostrano una barra della salute; sotto metà della salute dal tetto sale fumo scuro, e sotto un quarto bruciano
+- I **Costruttori** si recano automaticamente agli edifici danneggiati per ripararli
+- Gli edifici non si rigenerano da soli
+- **Cantieri**: un edificio che piazzi è un cantiere finché il lavoro non è finito. È in piedi da quando è pagato e può essere attaccato, difeso e riparato, ma non serve nessuno, non recluta e non spara finché non è finito. La squadra della corona finisce un cantiere alla volta (20 punti salute al secondo per ogni operaio sul posto), quello segnato *Costruisci prima questo* prima del più vecchio, e i costruttori lavorano sui cantieri come su ogni edificio danneggiato, attirati prima da un cantiere prioritario; nessuno lavora con mostri vicino, e un costruttore torna a casa quando ne arriva uno. Annullare un cantiere restituisce il 75% del prezzo; un cantiere distrutto prima di essere finito (dai mostri o da un evento) restituisce metà di quello che hai pagato. Strade, decorazioni ed edifici piazzati da una mappa sono finiti subito, e i prezzi e la regola dell'emporio unico contano i cantieri. La squadra si vede al lavoro: i suoi operai con il blu della corona camminano dal castello a quel cantiere, martellano sulla sua facciata e tornano a casa quando è finito; il lavoro procede solo quando uno di loro è arrivato, perciò un cantiere lontano aspetta il cammino. Gli operai riposano dentro il castello finché non c'è lavoro. Un operaio corre a casa davanti a un mostro e non combatte mai; un mostro accanto a lui può ucciderlo, e il castello ne assume un altro un minuto dopo, finché la squadra torna al completo. Il pannello del castello ha una riga per la squadra che dice dove si trova ogni operaio. Il castello tiene due operai e uno in più per ogni suo livello oltre il primo, e tutti fanno un lavoro alla volta, in quest'ordine: il cantiere segnato per primo; un edificio finito sotto il 30% della sua salute; il cantiere più vecchio; il miglioramento in corso più vecchio; qualsiasi edificio danneggiato, il peggiore per primo. Anche un miglioramento è lavoro: si paga all'ordine, l'edificio intanto serve al livello attuale e il livello sale quando la squadra ha fatto un lavoro pari a metà della salute base dell'edificio. Un operaio ripara 10 punti salute al secondo e su una strada cammina a velocità doppia. La panoramica del regno stabilisce l'ordine in cui la squadra affronta i lavori: prima i nuovi edifici (il solito), prima le riparazioni o prima i potenziamenti; un cantiere segnato come prioritario e un edificio gravemente danneggiato vengono prima di tutto il resto. Sulla mappa un cantiere porta una barra ambra che si riempie man mano che viene costruito, e un edificio in potenziamento una barra blu che si riempie man mano che i lavori avanzano (sopra la barra della salute se è anche danneggiato). I costruttori lavorano a un potenziamento come a un cantiere: accanto alla squadra, o senza di essa quando la squadra è impegnata altrove. Costruzioni e riparazioni richiedono un lavoratore vivo effettivamente entro la distanza di lavoro. Chi cammina, fugge, è nel castello o non trova un percorso non aggiunge progresso; un cantiere irraggiungibile aspetta. I costruttori comuni riparano il castello una volta a portata, e la squadra reale ripara anche gli edifici completati secondo la politica dei lavori. Gli operai della squadra compaiono nei registri, sulla squadra (tasto U), dopo i costruttori della gilda: fai doppio clic su uno per vedere dove si trova e cosa sta facendo.
+
+:::caution[Sicurezza dei residenti]
+Quando un edificio viene distrutto, tutti gli avventurieri che riposano al suo interno vengono immediatamente rilasciati sulla mappa. Assicurati di avere abbastanza Guardie e Torri di frecce per proteggere gli edifici chiave.
+:::
+
+## Castello
+
+Il Castello è il fulcro del tuo insediamento:
+
+| Proprietà | Valore |
+|-----------|--------|
+| HP | 3000 |
+| Raggio dell'impronta | 10 caselle |
+| Raggio visivo | 30 caselle all'inizio, poi 5 |
+| Capacità di alloggio | 3 |
+
+**Se il Castello viene distrutto, la partita è finita.**
+
+## Livelli del castello
+
+Il castello ha un livello. Stabilisce quanti esattori tiene il castello e che cosa sblocca; non limita né gli eroi (ogni gilda recluta fino alla propria capacità) né i livelli degli edifici (ogni edificio si può potenziare fino al livello massimo del suo tipo):
+
+| Livello | Esattori | Sblocca | Per raggiungerlo |
+|---|---|---|---|
+| 1 Mastio | 1 | — | Inizio |
+| 2 Castello | 2 | La stazione commerciale, la scelta della via del castello, l'incantesimo di ricognizione | 1200 oro; 4 gilde e negozi in piedi, 3 eroi in vita, 1500 oro di tasse portate a casa |
+| 3 Palazzo reale | 3 | Il passo successivo della via | 3000 oro; 8 gilde e negozi in piedi, un eroe che abbia raggiunto il livello 8, 1 roccaforte rasa al suolo |
+
+Seleziona il castello per vedere i requisiti del livello successivo e a che punto sei, e ampliarlo con il pulsante quando sono soddisfatti. Un livello non si perde mai se in seguito cadono edifici.
+
+## Incantesimi reali
+
+La corona ha due incantesimi suoi, pagati dal tesoro, in un pannello Incantesimi reali tutto loro (si sposta, si stacca o si chiude come gli altri). Attivane uno, poi clicca sulla mappa: un bersaglio non adatto viene rifiutato con il motivo e non costa nulla. Gli eroi restano liberi; un incantesimo non dà ordini a nessuno. Con la ricognizione pronta, la mappa illumina fin dove arriva, e Q e W preparano i due incantesimi dalla tastiera. Un regno che ha preso una via del castello ha anche gli incantesimi propri di quella via, ciascuno sbloccato da uno dei suoi edifici (la tabella delle vie li elenca); E, R e T preparano dal terzo al quinto del pannello. Un incantesimo che ricade su tutto il regno non ha bisogno di bersaglio: il suo pulsante, o il suo tasto, lo lancia subito.
+
+| Incantesimo | Sbloccato da | Bersaglio | Effetto | Costo | Di nuovo pronto dopo |
+|---|---|---|---|---|---|
+| Cura d'urgenza | Un tempio finito | Un punto a portata: tutti gli eroi feriti entro 3 caselle da esso che il castello può vedere (non quelli che riposano al chiuso) | Ognuno recupera subito il 60% della salute | 250 oro | 3 minuti |
+| Ricognizione | Un castello di livello 2 | Terreno sconosciuto entro 70 caselle dal castello o 30 da una torre degli arcieri | Il terreno entro 8 caselle viene rivelato | 150 oro | 2 minuti |
+
+Locande, pozioni e il tempio restano il modo più economico di curare, e una taglia di esplorazione quello di mappare terreno che non serve subito. L'attesa segue la velocità del gioco, si ferma in pausa e viene salvata. L'incantesimo lanciato si vede sulla mappa dove cade: una corona di luce sopra l'eroe curato, un faro e anelli di luce che si allargano sul terreno esplorato. Ogni incantesimo si lancia su un punto e agisce sull'area intorno a esso, che la mappa mostra sotto il puntatore mentre l'incantesimo attende. Un incantesimo si lancia entro 60 caselle dal castello, o dove dice la sua regola, ed entro 40 caselle da ogni Torre Magica Reale finita, un edificio che ogni regno può erigere fin dall'inizio (240 oro): la mappa illumina quella portata, e l'area sotto il puntatore diventa rossa fuori da essa.
 
 ## Panoramica degli edifici
 
@@ -65,93 +159,6 @@ Ogni edificio di reclutamento può ospitare fino a **3** avventurieri. Costruisc
 | **Giardino** | 60g | 300 | Decorazione |
 | **Campanile** | 70g | 300 | Decorazione |
 | **Strada** | 0g | — | Si dipinge sul terreno trascinando; costo di movimento 1, lo stesso della prateria |
-
----
-
-## Potenziamenti degli edifici
-
-Alcuni edifici possono essere potenziati fino al **Lv.3**:
-
-- **Mercato** — Aumenta il reddito
-- **Fabbro** — Offre equipaggiamento di livello superiore
-- **Biblioteca** — Sblocca abilità di ricerca più avanzate
-- **Caserma**, **Torre del mago**, **Capanna del ranger**, **Posto di guardia** (Livello 3), **Gilda dei costruttori** (Livello 2) — Ogni livello sblocca le ricerche successive della gilda
-- **Locanda** — Posto per 3 / 4 / 5 ospiti a seconda del livello, che guariscono ×1 / ×1,2 / ×1,5 più in fretta (il castello e gli edifici di classe ne ospitano 3 al ritmo base)
-- **Torre di frecce** — Aumenta la potenza d'attacco
-- **Tempio**, **Magazzino** — Effetto più forte; **Gilda dei ladri** — Il Lv.2 sblocca la ricerca Lame avvelenate (300g): il colpo di un ladro avvelena per 5 s, 1% degli HP massimi al secondo, senza accumulo; **Casa del villaggio** — Non si può potenziare; **Bastione** — fino al Lv.2
-
-Ogni livello aggiunge il 50% degli HP base dell'edificio. Un potenziamento mantiene la quota di salute dell'edificio (a metà HP prima, a metà HP dopo), quindi non lo ripara. Un edificio potenziato si vede anche sulla mappa: ogni livello aggiunge qualcosa di ciò che l'edificio è (il mercato guadagna bancarelle e bandierine, la fucina un secondo camino e armature sui supporti, la biblioteca un globo e poi un telescopio), una muraglia potenziata riceve un camminamento coperto e il castello guadagna torri e, all'ultimo livello, una grande sala.
-
-:::note[Costo di costruzione]
-Ogni edificio di un tipo che possiedi già aggiunge il 50% del prezzo base (il secondo costa 1,5×, il terzo 2×; decorazioni escluse), e poi si applica lo sconto dei Magazzini.
-:::
-
----
-
-## Regole di piazzamento degli edifici
-
-- Non possono essere piazzati sull'**acqua** né su terreno inesplorato
-- Devono lasciare almeno 3 caselle tra il proprio bordo e qualsiasi altro edificio
-- Non possono essere piazzati entro 14 caselle dal **Castello**
-- Non possono sovrapporsi ai **forzieri del tesoro**, ad avventurieri, a nemici o a Roccaforti nemiche
-- Quando si piazza un edificio viene mostrata un'anteprima del progetto (blu = costruibile, rosso = non costruibile)
-- Un punto rifiutato è barrato con il motivo accanto; se manca oro, dice il prezzo e quanto manca, e mentre il gioco è occupato l'anteprima dice *Verifica…* invece di sembrare costruibile. Trascinando una strada vedi quante caselle posa e la prima che non può, con il motivo (inesplorato, acqua, già strada, terreno del castello); trascinando un muro, ogni pezzo che l'oro raggiunge in ordine, il totale e il primo che non può sorgere
-- *Non ancora sbloccato*, ripiegato sotto i pulsanti di costruzione, elenca ogni edificio che non puoi ancora piazzare con a cosa serve e cosa gli manca: più avanti in questo livello, una via del castello ancora possibile, quella di un'altra via, non in questo livello o non in questa edizione
-- I pulsanti di costruzione sono righe brevi: immagine, nome e prezzo di ogni edificio. Tieni il puntatore sopra uno per vedere a cosa serve e cosa fa, oppure attiva *Dettagli* accanto alla ricerca per leggere la funzione sotto ogni nome; il gioco ricorda la scelta
-
----
-
-## Danni e riparazione degli edifici
-
-- Gli edifici subiscono danni dai nemici e vengono distrutti quando gli HP raggiungono 0
-- Gli edifici danneggiati mostrano una barra della salute; sotto metà della salute dal tetto sale fumo scuro, e sotto un quarto bruciano
-- I **Costruttori** si recano automaticamente agli edifici danneggiati per ripararli
-- Gli edifici non si rigenerano da soli
-- **Cantieri**: un edificio che piazzi è un cantiere finché il lavoro non è finito. È in piedi da quando è pagato e può essere attaccato, difeso e riparato, ma non serve nessuno, non recluta e non spara finché non è finito. La squadra della corona finisce un cantiere alla volta (20 punti salute al secondo per ogni operaio sul posto), quello segnato *Costruisci prima questo* prima del più vecchio, e i costruttori lavorano sui cantieri come su ogni edificio danneggiato, attirati prima da un cantiere prioritario; nessuno lavora con mostri vicino, e un costruttore torna a casa quando ne arriva uno. Annullare un cantiere restituisce il 75% del prezzo; un cantiere distrutto prima di essere finito (dai mostri o da un evento) restituisce metà di quello che hai pagato. Strade, decorazioni ed edifici piazzati da una mappa sono finiti subito, e i prezzi e la regola dell'emporio unico contano i cantieri. La squadra si vede al lavoro: i suoi operai con il blu della corona camminano dal castello a quel cantiere, martellano sulla sua facciata e tornano a casa quando è finito; il lavoro procede solo quando uno di loro è arrivato, perciò un cantiere lontano aspetta il cammino. Gli operai riposano dentro il castello finché non c'è lavoro. Un operaio corre a casa davanti a un mostro e non combatte mai; un mostro accanto a lui può ucciderlo, e il castello ne assume un altro un minuto dopo, finché la squadra torna al completo. Il pannello del castello ha una riga per la squadra che dice dove si trova ogni operaio. Il castello tiene due operai e uno in più per ogni suo livello oltre il primo, e tutti fanno un lavoro alla volta, in quest'ordine: il cantiere segnato per primo; un edificio finito sotto il 30% della sua salute; il cantiere più vecchio; il miglioramento in corso più vecchio; qualsiasi edificio danneggiato, il peggiore per primo. Anche un miglioramento è lavoro: si paga all'ordine, l'edificio intanto serve al livello attuale e il livello sale quando la squadra ha fatto un lavoro pari a metà della salute base dell'edificio. Un operaio ripara 10 punti salute al secondo e su una strada cammina a velocità doppia. La panoramica del regno stabilisce l'ordine in cui la squadra affronta i lavori: prima i nuovi edifici (il solito), prima le riparazioni o prima i potenziamenti; un cantiere segnato come prioritario e un edificio gravemente danneggiato vengono prima di tutto il resto. Sulla mappa un cantiere porta una barra ambra che si riempie man mano che viene costruito, e un edificio in potenziamento una barra blu che si riempie man mano che i lavori avanzano (sopra la barra della salute se è anche danneggiato). I costruttori lavorano a un potenziamento come a un cantiere: accanto alla squadra, o senza di essa quando la squadra è impegnata altrove. Costruzioni e riparazioni richiedono un lavoratore vivo effettivamente entro la distanza di lavoro. Chi cammina, fugge, è nel castello o non trova un percorso non aggiunge progresso; un cantiere irraggiungibile aspetta. I costruttori comuni riparano il castello una volta a portata, e la squadra reale ripara anche gli edifici completati secondo la politica dei lavori. Gli operai della squadra compaiono nei registri, sulla squadra (tasto U), dopo i costruttori della gilda: fai doppio clic su uno per vedere dove si trova e cosa sta facendo.
-
-:::caution[Sicurezza dei residenti]
-Quando un edificio viene distrutto, tutti gli avventurieri che riposano al suo interno vengono immediatamente rilasciati sulla mappa. Assicurati di avere abbastanza Guardie e Torri di frecce per proteggere gli edifici chiave.
-:::
-
----
-
-## Castello
-
-Il Castello è il fulcro del tuo insediamento:
-
-| Proprietà | Valore |
-|-----------|--------|
-| HP | 3000 |
-| Raggio dell'impronta | 10 caselle |
-| Raggio visivo | 30 caselle all'inizio, poi 5 |
-| Capacità di alloggio | 3 |
-
-**Se il Castello viene distrutto, la partita è finita.**
-
----
-
-## Livelli del castello
-
-Il castello ha un livello. Stabilisce quanti esattori tiene il castello e che cosa sblocca; non limita né gli eroi (ogni gilda recluta fino alla propria capacità) né i livelli degli edifici (ogni edificio si può potenziare fino al livello massimo del suo tipo):
-
-| Livello | Esattori | Sblocca | Per raggiungerlo |
-|---|---|---|---|
-| 1 Mastio | 1 | — | Inizio |
-| 2 Castello | 2 | La stazione commerciale, la scelta della via del castello, l'incantesimo di ricognizione | 1200 oro; 4 gilde e negozi in piedi, 3 eroi in vita, 1500 oro di tasse portate a casa |
-| 3 Palazzo reale | 3 | Il passo successivo della via | 3000 oro; 8 gilde e negozi in piedi, un eroe che abbia raggiunto il livello 8, 1 roccaforte rasa al suolo |
-
-Seleziona il castello per vedere i requisiti del livello successivo e a che punto sei, e ampliarlo con il pulsante quando sono soddisfatti. Un livello non si perde mai se in seguito cadono edifici.
-
-## Incantesimi reali
-
-La corona ha due incantesimi suoi, pagati dal tesoro, in un pannello Incantesimi reali tutto loro (si sposta, si stacca o si chiude come gli altri). Attivane uno, poi clicca sulla mappa: un bersaglio non adatto viene rifiutato con il motivo e non costa nulla. Gli eroi restano liberi; un incantesimo non dà ordini a nessuno. Con la ricognizione pronta, la mappa illumina fin dove arriva, e Q e W preparano i due incantesimi dalla tastiera. Un regno che ha preso una via del castello ha anche gli incantesimi propri di quella via, ciascuno sbloccato da uno dei suoi edifici (la tabella delle vie li elenca); E, R e T preparano dal terzo al quinto del pannello. Un incantesimo che ricade su tutto il regno non ha bisogno di bersaglio: il suo pulsante, o il suo tasto, lo lancia subito.
-
-| Incantesimo | Sbloccato da | Bersaglio | Effetto | Costo | Di nuovo pronto dopo |
-|---|---|---|---|---|---|
-| Cura d'urgenza | Un tempio finito | Un punto a portata: tutti gli eroi feriti entro 3 caselle da esso che il castello può vedere (non quelli che riposano al chiuso) | Ognuno recupera subito il 60% della salute | 250 oro | 3 minuti |
-| Ricognizione | Un castello di livello 2 | Terreno sconosciuto entro 70 caselle dal castello o 30 da una torre degli arcieri | Il terreno entro 8 caselle viene rivelato | 150 oro | 2 minuti |
-
-Locande, pozioni e il tempio restano il modo più economico di curare, e una taglia di esplorazione quello di mappare terreno che non serve subito. L'attesa segue la velocità del gioco, si ferma in pausa e viene salvata. L'incantesimo lanciato si vede sulla mappa dove cade: una corona di luce sopra l'eroe curato, un faro e anelli di luce che si allargano sul terreno esplorato. Ogni incantesimo si lancia su un punto e agisce sull'area intorno a esso, che la mappa mostra sotto il puntatore mentre l'incantesimo attende. Un incantesimo si lancia entro 60 caselle dal castello, o dove dice la sua regola, ed entro 40 caselle da ogni Torre Magica Reale finita, un edificio che ogni regno può erigere fin dall'inizio (240 oro): la mappa illumina quella portata, e l'area sotto il puntatore diventa rossa fuori da essa.
 
 ## Vie del castello
 
@@ -215,3 +222,10 @@ Strade gratuite: Terra battuta, Ghiaia, Ciottoli, Lastre, Mattoni rossi, Pavimen
 <!-- town-beautification:end -->
 
 **Alchimista · Gilda degli alchimisti** — 230 Oro, HP 750, Lv.2 → 320, Lv.3 → 480. Gittata 8 caselle. Prima rimuove solo il veleno dagli alleati. Veleno in raggio 2, fino a 8 nemici per 5s a 4 PV/s. Massimo 6 fiale, 30 monete ciascuna al mercato o in gilda. Veleno sui boss limitato; senza scorte usa aghi.
+
+## Continua a leggere
+
+- [Quando arrivano gli incassi al tesoro?](equipment.md)
+- [Dove compro una ricerca?](../systems/research.md)
+- [Perché la meta è irraggiungibile?](../systems/maps.md)
+- [Wayward Crown](../index.md)

@@ -1,10 +1,40 @@
 ---
 title: "Equipamentos e Lojas"
+description: "Quando a receita chega ao tesouro?"
 ---
 
-Os aventureiros compram automaticamente equipamentos e consumíveis nas lojas perto do Castelo.
+## Quando a receita chega ao tesouro?
 
----
+1. Heróis têm necessidades próprias: descanso em uma estalagem ou guilda, armas e armaduras na ferraria, poções no mercado. Uma cidade que os atende mantém suas moedas circulando, e a coroa leva uma fatia de cada compra.
+
+2. Lojas guardam a parte da coroa no caixa até que um coletor de impostos a traga para casa. Selecione uma loja para coletar o caixa primeiro; passe o mouse sobre Ouro para ver o que ainda espera nos caixas.
+
+3. Há ouro parado. Abra a aba Reino (K) em Ouro retido para ir direto a cada gargalo.
+
+<nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
+
+[Construções](buildings.md)  ·  [Pesquisa e Habilidades](../systems/research.md)  ·  [Eventos Aleatórios](../systems/events.md)
+
+</nav>
+
+## Comportamento de Compra
+
+Os aventureiros compram automaticamente quando param a até 7 tiles de um **Mercado** ou **Ferraria**.
+
+Em um Mercado, nesta ordem:
+
+1. Beber uma poção de cura na hora, se estiverem feridos
+2. Comprar um Anel de Proteção Mortal (Mercado Nv.3)
+3. Reabastecer as poções carregadas (até 3)
+4. Comprar Poções de Velocidade (Mercado Nv.2, até 2)
+
+Em uma Ferraria, compram o **próximo** nível de arma e o próximo nível de armadura que puderem pagar, um nível por visita, até o nível da Ferraria.
+
+**Só as lojas vendem.** O castelo, as guildas e as estalagens não vendem nada: um herói que precisa de equipamento ou poções caminha até uma Ferraria ou um Mercado (veja *O ouro do reino* abaixo).
+
+:::note[Receita de Impostos]
+Sempre que os aventureiros gastam ouro (equipamentos, poções, estudo) ou o ganham (abates, baús), **20%** do valor é o imposto do tesouro: 30% durante um Aumento de Impostos, nada durante um Mercado Negro. Ele espera no caixa da construção onde o ouro foi gasto até que um coletor de impostos o leve ao castelo.
+:::
 
 ## Sistema de Equipamentos
 
@@ -26,8 +56,6 @@ Uma Ferraria Nv.1 só pode vender equipamentos Nv.1. Para dar equipamentos melho
 | 1 | +3 | +2 | 100g | 100g |
 | 2 | +6 | +4 | 200g | 200g |
 | 3 | +9 | +6 | 300g | 300g |
-
----
 
 ## Consumíveis
 
@@ -67,29 +95,6 @@ Vendida apenas quando um Mercado chega ao Nv.2; um aventureiro carrega no máxim
 | **Anel de Proteção Mortal** | 500g | Bloqueia um golpe letal |
 
 Vendido apenas quando um Mercado chega ao Nv.3.
-
----
-
-## Comportamento de Compra
-
-Os aventureiros compram automaticamente quando param a até 7 tiles de um **Mercado** ou **Ferraria**.
-
-Em um Mercado, nesta ordem:
-
-1. Beber uma poção de cura na hora, se estiverem feridos
-2. Comprar um Anel de Proteção Mortal (Mercado Nv.3)
-3. Reabastecer as poções carregadas (até 3)
-4. Comprar Poções de Velocidade (Mercado Nv.2, até 2)
-
-Em uma Ferraria, compram o **próximo** nível de arma e o próximo nível de armadura que puderem pagar, um nível por visita, até o nível da Ferraria.
-
-**Só as lojas vendem.** O castelo, as guildas e as estalagens não vendem nada: um herói que precisa de equipamento ou poções caminha até uma Ferraria ou um Mercado (veja *O ouro do reino* abaixo).
-
-:::note[Receita de Impostos]
-Sempre que os aventureiros gastam ouro (equipamentos, poções, estudo) ou o ganham (abates, baús), **20%** do valor é o imposto do tesouro: 30% durante um Aumento de Impostos, nada durante um Mercado Negro. Ele espera no caixa da construção onde o ouro foi gasto até que um coletor de impostos o leve ao castelo.
-:::
-
----
 
 ## O ouro do reino
 
@@ -133,3 +138,10 @@ O equipamento influencia o dano que aventureiros hostis causam às caravanas, ao
 O Guarda Ósseo do Necromante acompanha seu invocador e volta para perto dele após combates próximos. Os detalhes mostram quem ele segue. Guardas invocados por edifícios continuam patrulhando seu edifício.
 
 <!-- gameplay-preparation:end -->
+
+## Leia também
+
+- [Por que a obra parou?](buildings.md)
+- [Onde comprar uma pesquisa?](../systems/research.md)
+- [Qual decisão pode esperar?](../systems/events.md)
+- [Wayward Crown](../index.md)

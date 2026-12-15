@@ -1,10 +1,23 @@
 ---
 title: "Görev Sistemi"
+description: "Görevi neden kimse almıyor?"
 ---
 
-Görevler, maceraperest eylemlerini yönlendirmenin temel aracıdır. Haritaya görev bayrakları yerleştirin ve maceraperestleri belirli bir konuma çekmek için bir ödül belirleyin.
+## Görevi neden kimse almıyor?
 
----
+1. Fiyatını koymak için bir ödül bayrağı dik. Ödüller panelini aç, Ödül Koy'a tıkla, sonra haritada bir kareyi, düşmanı ya da kampı seç. Sikkenin riske değip değmeyeceğine kahramanlar kendileri karar verir; kimin kabul edeceğini ve kalanların neden yanaşmadığını görmek için bayrağı seç.
+
+2. Ödülünüzü henüz kimse üstlenmedi. Her kahramanın neye ihtiyaç duyduğunu ve ne kadar ödülle ikna olacağını görmek için bayrağı seçin.
+
+3. Kurtarma bayrakları muhafız çeker. Şansı kontrol et ve av fermanı çıkar.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Maceraperestler](adventurers.md)  ·  [Düşman Kaleleri](../systems/enemy-buildings.md)  ·  [Savaş Sistemi](../systems/combat.md)
+
+</nav>
+
+**Keşfet** → **Öldür** · Savun · Uyarı · Kurtar
 
 ## Görev Türleri
 
@@ -14,6 +27,7 @@ Görevler, maceraperest eylemlerini yönlendirmenin temel aracıdır. Haritaya g
 | **Öldürme** | 200a | 0.8 | 0.9 | Belirlenmiş bir hedefi (düşman veya Düşman Kalesi) yok eder |
 | **Savunma** | 200a | 0.5 | 0.6 | Zamanlayıcı dolana kadar hedef binanın çevresinde devriye gezer |
 | **Uyarı** | 50a ücret | — | — | Bir noktayı yasak bölge olarak işaretler: hiç kabul edilmez ve ödeme yapılmaz; 8. seviyenin altındaki kahramanlar çevresindeki 25 karo içindeki her şeyden uzak durur |
+| **Kurtar** | — | — | — | Kurtarma bayrakları muhafız çeker. Şansı kontrol et ve av fermanı çıkar. |
 
 ### Yerleştirme, artırma ve iptal
 
@@ -21,7 +35,12 @@ Görevler, maceraperest eylemlerini yönlendirmenin temel aracıdır. Haritaya g
 - Verilmiş bir görevin ödülü +100a veya +500a artırılabilir
 - İptal etmek ödülü iade eder; nöbeti başlamış bir Savunma görevi hariç
 
----
+## Strateji İpuçları
+
+1. **Oyunun başlarında Keşif Görevleri ile başlayın** — düşmanları ve kaynakları bulmak için savaş sisini dağıtmanız gerekir
+2. **Düşman Kaleleri yakınına Öldürme Görevleri yerleştirin** — maceraperestleri tehditleri yok etmeye yönlendirin
+3. **Önemli binaların yakınına Savunma Görevleri yerleştirin** — bunları diğer maceracılar alır; Muhafızlar zaten orada devriye gezer
+4. **Ödülleri maceraperest kişiliğine göre ayarlayın** — her görev için fazla ödeme yapmanız gerekmez
 
 ## Maceraperestler Görevleri Nasıl Seçer
 
@@ -43,8 +62,6 @@ Maceraperestler **kişiliklerine** ve **görev özelliklerine** göre çekicilik
 - Ödülü artırmak isteksiz maceraperestleri bir görevi kabul etmeye ikna edebilir
 :::
 
----
-
 ## Savunma Görevi Mekanikleri
 
 Savunma Görevleri, maceraperestlerin hedefin yakınında **sürekli devriye gezmesini** gerektirir:
@@ -54,8 +71,6 @@ Savunma Görevleri, maceraperestlerin hedefin yakınında **sürekli devriye gez
 | Gerekli devriye süresi | 12 saniye |
 
 Bir Savunma Görevini kabul ettikten sonra maceraperest hedefin yakınında ileri geri devriye gezer. Yeterli devriye süresi biriktiğinde görev tamamlanır: nöbet yerindeki kahramanlar ödülü paylaşır ve nöbet sırasında bir düşman görüş alanına girdiyse her biri 25 XP kazanır.
-
----
 
 ## Öldürme Görevi Mekanikleri
 
@@ -68,17 +83,6 @@ Hedef yok edildiğinde görev otomatik olarak tamamlanır. Görevi kabul eden ma
 
 - Ödül, hedefin 20 karo çevresindeki, görevi üstlenmiş kahramanlar arasında eşit olarak bölünür ve her biri 30 XP kazanır; hiçbir özellik ödülü artırmaz
 - Bir Düşman Kalesine karşı maceraperestler önce Kale tarafında yaklaşık 22 karo uzakta toplanır ve (kalenin büyüklüğüne göre) 2–5 tanesi vardığında ya da ilk maceraperest ödülü aldıktan 24 saniye sonra birlikte saldırır
-
----
-
-## Strateji İpuçları
-
-1. **Oyunun başlarında Keşif Görevleri ile başlayın** — düşmanları ve kaynakları bulmak için savaş sisini dağıtmanız gerekir
-2. **Düşman Kaleleri yakınına Öldürme Görevleri yerleştirin** — maceraperestleri tehditleri yok etmeye yönlendirin
-3. **Önemli binaların yakınına Savunma Görevleri yerleştirin** — bunları diğer maceracılar alır; Muhafızlar zaten orada devriye gezer
-4. **Ödülleri maceraperest kişiliğine göre ayarlayın** — her görev için fazla ödeme yapmanız gerekmez
-
----
 
 ## Ödül kuralları
 
@@ -94,3 +98,10 @@ Hedef yok edildiğinde görev otomatik olarak tamamlanır. Görevi kabul eden ma
 - **Kurtarma**: kurtarma ödülü bir vergi tahsildarına ya da kervana asılır ve onu izler. Ödülü alan kahramanlar yanına yürür ve yanında kalır; refakatçisi varken canavarlardan kaçmayı bırakır ve onlar savaşırken işine devam eder. Yolda 4 saniye boyunca eşlik edildikten sonra şatoda (kervan: ya da ticaret karakolunda) durduğunda ve 8 kare içinde canavar yoksa, ödül yanındaki sahipleri arasında eşit paylaşılır; henüz yola çıkmamış birinin yanında beklemek sayılmaz. Yalnızca yaralıysa ya da bir canavar görüş alanına girdiyse itibar ve deneyim kazandırır; kaybedilirse ödül geri döner. Bir vergi tahsildarına ya da kervana çift tıklamak bu ödülü asar.
 - **Asma paneli**: hazinenin şimdi ne ödediğini ve haritayı işaret ederken ödülün neyi hedefleyeceğini gösterir. Bir tıklamanın birkaç şeyi kastedebileceği yerde (öldürme ödülü için bir noktaya üşüşmüş canavarlar, kurtarma ödülü için taşıyıcılar, bir kahramana yönelen büyü için imlecin altındaki birkaç yaralı kahraman) bunların listesi çıkar ve ödül ya da büyü seçilene gider.
 - **Bahşedilen ödüller**: bir harita ya da kampanya bölümü taç adına kendiliğinden ödül asabilir; hazineye maliyeti yoktur ve hiçbir şey geri dönmez.
+
+## Sırada ne var?
+
+- [Kahraman gruptan neden ayrıldı?](adventurers.md)
+- [Baskınları nasıl durdururum?](../systems/enemy-buildings.md)
+- [Geri çekilmek mümkün mü?](../systems/combat.md)
+- [Wayward Crown](../index.md)

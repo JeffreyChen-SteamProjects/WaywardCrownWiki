@@ -26,7 +26,8 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Wayward Crown — Wiki',
-      description: 'Wayward Crown Game Wiki — Complete guides, system documentation & developer reference',
+      description: 'Play your first campaign, compare heroes and enemies, and build your own maps.',
+      head: [{ tag: 'script', attrs: { type: 'module', src: BASE + '/table-search.js' } }],
       social: [
         { icon: 'github', label: 'GitHub', href: 'https://github.com/JeffreyChen-SteamProjects/WaywardCrownWiki' },
       ],

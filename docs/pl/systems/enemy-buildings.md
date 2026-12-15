@@ -1,10 +1,45 @@
 ---
 title: "Twierdze wrogów"
+description: "Jak powstrzymać najazdy?"
 ---
 
-Twierdze wrogów to bazy wroga rozmieszczone na mapie. Utrzymują własnych strażników, a większość z nich najeżdża twoje miasto (zob. *Najazdy z leży* poniżej).
+## Jak powstrzymać najazdy?
 
----
+1. Twoje królestwo wykryło legowisko. Kliknij Warstwy (M), aby przełączać nakładki mapy: znane zagrożenia, zaopatrzenie, złoto w drodze, prace ekipy i zasięg zaklęć.
+
+2. Naciśnij, a potem kliknij na mapie miejsce, w którym ma stanąć flaga. Bohaterowie sami decydują, czy nagroda jest warta drogi. Wykonaj wszystkie wymagane zadania
+
+3. Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[System zleceń](../gameplay/bounties.md)  ·  [Wrogowie](../gameplay/enemies.md)  ·  [Mapy i teren](maps.md)
+
+</nav>
+
+## Atakowanie twierdz
+
+### Sekwencja ataku
+
+1. Poszukiwacze przygód docierają w pobliże twierdzy
+2. Najpierw walczą ze **strażnikami** (do 3); strażnicy ruszają też na każdego, kto okrada skarbiec lub atakuje mury, nawet z daleka
+3. Przebywając w pobliżu twierdzy, mogą **kraść złoto**, ale nie w trakcie walki: kradzież czeka, aż walka się skończy
+4. Gdy złoto się wyczerpie, mogą **atakować mury**
+5. Gdy PŻ murów spadną do zera, twierdza zostaje zniszczona
+
+### Wskazówki strategiczne
+
+:::tip[Jak skutecznie niszczyć twierdze]
+1. Umieść **zlecenie** (z wysoką nagrodą) w pobliżu twierdzy
+2. Upewnij się, że masz wystarczająco dużo poszukiwaczy przygód dystansowych (Magowie / Łowcy)
+3. Magowie (zasięg ataku 12) i Łowcy (zasięg ataku 11) mogą strzelać z bezpiecznej odległości
+4. Weź ze sobą Strażników, aby chronili jednostki dystansowe
+5. Przygotuj Budowniczych do naprawy uszkodzonych budynków
+:::
+
+:::caution[Uwaga]
+Atakowanie murów twierdzy **nie daje doświadczenia**. Tylko zabijanie strażników daje doświadczenie. Zrównanie twierdzy z ziemią daje +25 sławy i wypłaca wyznaczoną za nią nagrodę; nic z niej nie wypada.
+:::
 
 ## Typy twierdz
 
@@ -44,89 +79,6 @@ Twierdze wrogów to bazy wroga rozmieszczone na mapie. Utrzymują własnych stra
 Forteca goblinów i Zamek nieumarłych mogą pojawić się najwyżej raz na całej mapie.
 :::
 
----
-
-## Statystyki twierdz
-
-| Statystyka | Wartość |
-|------------|---------|
-| PŻ | 2 500 |
-| Maks. strażników | 3 |
-| Uzupełnianie strażników | Jeden co 30 sekund aż do maksimum |
-| Kradzież złota | 5g × (1 + luck ÷ 10) |
-| Obrażenia ataku | 8 + ATK/4 |
-| Czas odnowienia kradzieży | 9 sekund |
-
----
-
-## Zasady pojawiania się twierdz
-
-| Zasada | Wartość |
-|--------|---------|
-| Minimalna odległość od Zamku | 60 pól |
-| Minimalna odległość między twierdzami | 30 pól |
-| Domyślna liczba | 3 (regulowana w ustawieniach trudności) |
-
-## Powrót potworów
-
-Gdy na mapie nie stoi już żadna twierdza, potwory wracają, by odbudować jedną z nich:
-
-| Etap | Co się dzieje |
-|------|-------------|
-| Opóźnienie | Około 3 minut po upadku ostatniej twierdzy |
-| Oddział | Pięć potworów jednego z rodzajów twierdz z tej mapy wchodzi od najbliższej krawędzi mapy |
-| Miejsce | Jedno z dawnych miejsc twierdz, daleko od zamku i z dala od twoich budynków |
-| Plac budowy | Gdy dotrą trzy: twierdza z około jedną trzecią murów; nic z niej nie wychodzi i nie wysyła najazdów |
-| Gotowe | Po 2 minutach stoi w całości jako zwykła twierdza |
-| Przerwane | Zabij oddział po drodze albo zburz plac budowy; następna próba przychodzi 5 minut później |
-
-Mapa nigdy nie odzyskuje więcej twierdz, niż miała na początku, a mapa, która zaczęła bez żadnej, nigdy żadnej nie dostaje.
-
----
-
-## Atakowanie twierdz
-
-### Sekwencja ataku
-
-1. Poszukiwacze przygód docierają w pobliże twierdzy
-2. Najpierw walczą ze **strażnikami** (do 3); strażnicy ruszają też na każdego, kto okrada skarbiec lub atakuje mury, nawet z daleka
-3. Przebywając w pobliżu twierdzy, mogą **kraść złoto**, ale nie w trakcie walki: kradzież czeka, aż walka się skończy
-4. Gdy złoto się wyczerpie, mogą **atakować mury**
-5. Gdy PŻ murów spadną do zera, twierdza zostaje zniszczona
-
-### Wskazówki strategiczne
-
-:::tip[Jak skutecznie niszczyć twierdze]
-1. Umieść **zlecenie** (z wysoką nagrodą) w pobliżu twierdzy
-2. Upewnij się, że masz wystarczająco dużo poszukiwaczy przygód dystansowych (Magowie / Łowcy)
-3. Magowie (zasięg ataku 12) i Łowcy (zasięg ataku 11) mogą strzelać z bezpiecznej odległości
-4. Weź ze sobą Strażników, aby chronili jednostki dystansowe
-5. Przygotuj Budowniczych do naprawy uszkodzonych budynków
-:::
-
-:::caution[Uwaga]
-Atakowanie murów twierdzy **nie daje doświadczenia**. Tylko zabijanie strażników daje doświadczenie. Zrównanie twierdzy z ziemią daje +25 sławy i wypłaca wyznaczoną za nią nagrodę; nic z niej nie wypada.
-:::
-
----
-
-## Grupy frakcji
-
-Twierdze są pogrupowane według frakcji. W trybie piaskownicy możesz wybrać konkretne frakcje:
-
-| Frakcja | Zawarte twierdze |
-|---------|------------------|
-| **Szlam** | Sadzawka szlamów, Wylęgarnia zarazy, Bagno plujników |
-| **Goblin** | Obóz goblinów, Forteca goblinów, Strażnica goblinów, Orczy obóz wojenny, Chata szamana |
-| **Nieumarli** | Cmentarz, Zamek nieumarłych, Mroczna kaplica, Krypta nekromanty, Kurhan widm, Krąg klątw |
-| **Smok** | Gniazdo smoka |
-| **Bestie** | Gniazdo pająków, Wilcza nora, Szczurza nora, Jaskinia trolla, Gniazdo harpii, Jaskinia nietoperzy |
-| **Bandyci** | Obóz bandytów, Kryjówka sabotażystów |
-| **Pustynia** | Piaskowy grobowiec, Nora skorpionów, Zasypane sanktuarium |
-| **Legion** | Pancerne koszary, Obóz oblężniczy |
-
----
-
 ## Najazdy z leży
 
 Każda twierdza najeżdża według swojego rodzaju:
@@ -161,3 +113,59 @@ Każda twierdza najeżdża według swojego rodzaju:
 - Zburzenie leża kończy jego najazdy i daje koronie połowę tego, co zostało z jego skarbu; to, co bohaterowie złupili wcześniej, jest ich.
 - Zaznaczenie leża pokazuje, kto w nim mieszka i co mu się przeciwstawia, kiedy wyruszy następny najazd i ile odzyska się po zburzeniu.
 - Pozostałe leża najeżdżają miasto według profilu domyślnego (pierwszy po 10:00, potem co 6:40, od 3 do 6 najeźdźców); Gniazdo pająków, Wilcza nora i Szczurza nora nie wysyłają żadnych.
+
+## Powrót potworów
+
+Gdy na mapie nie stoi już żadna twierdza, potwory wracają, by odbudować jedną z nich:
+
+| Etap | Co się dzieje |
+|------|-------------|
+| Opóźnienie | Około 3 minut po upadku ostatniej twierdzy |
+| Oddział | Pięć potworów jednego z rodzajów twierdz z tej mapy wchodzi od najbliższej krawędzi mapy |
+| Miejsce | Jedno z dawnych miejsc twierdz, daleko od zamku i z dala od twoich budynków |
+| Plac budowy | Gdy dotrą trzy: twierdza z około jedną trzecią murów; nic z niej nie wychodzi i nie wysyła najazdów |
+| Gotowe | Po 2 minutach stoi w całości jako zwykła twierdza |
+| Przerwane | Zabij oddział po drodze albo zburz plac budowy; następna próba przychodzi 5 minut później |
+
+Mapa nigdy nie odzyskuje więcej twierdz, niż miała na początku, a mapa, która zaczęła bez żadnej, nigdy żadnej nie dostaje.
+
+## Statystyki twierdz
+
+| Statystyka | Wartość |
+|------------|---------|
+| PŻ | 2 500 |
+| Maks. strażników | 3 |
+| Uzupełnianie strażników | Jeden co 30 sekund aż do maksimum |
+| Kradzież złota | 5g × (1 + luck ÷ 10) |
+| Obrażenia ataku | 8 + ATK/4 |
+| Czas odnowienia kradzieży | 9 sekund |
+
+## Zasady pojawiania się twierdz
+
+| Zasada | Wartość |
+|--------|---------|
+| Minimalna odległość od Zamku | 60 pól |
+| Minimalna odległość między twierdzami | 30 pól |
+| Domyślna liczba | 3 (regulowana w ustawieniach trudności) |
+
+## Grupy frakcji
+
+Twierdze są pogrupowane według frakcji. W trybie piaskownicy możesz wybrać konkretne frakcje:
+
+| Frakcja | Zawarte twierdze |
+|---------|------------------|
+| **Szlam** | Sadzawka szlamów, Wylęgarnia zarazy, Bagno plujników |
+| **Goblin** | Obóz goblinów, Forteca goblinów, Strażnica goblinów, Orczy obóz wojenny, Chata szamana |
+| **Nieumarli** | Cmentarz, Zamek nieumarłych, Mroczna kaplica, Krypta nekromanty, Kurhan widm, Krąg klątw |
+| **Smok** | Gniazdo smoka |
+| **Bestie** | Gniazdo pająków, Wilcza nora, Szczurza nora, Jaskinia trolla, Gniazdo harpii, Jaskinia nietoperzy |
+| **Bandyci** | Obóz bandytów, Kryjówka sabotażystów |
+| **Pustynia** | Piaskowy grobowiec, Nora skorpionów, Zasypane sanktuarium |
+| **Legion** | Pancerne koszary, Obóz oblężniczy |
+
+## Czytaj dalej
+
+- [Dlaczego nikt nie przyjmuje zlecenia?](../gameplay/bounties.md)
+- [Który wróg jest groźniejszy?](../gameplay/enemies.md)
+- [Dlaczego cel jest poza zasięgiem?](maps.md)
+- [Wayward Crown](../index.md)

@@ -1,14 +1,50 @@
 ---
 title: "Losowe wydarzenia"
+description: "Która decyzja może poczekać?"
 ---
 
-Gra uruchamia losowe wydarzenia w regularnych odstępach czasu, dodając nieprzewidywalności do rozgrywki. Intensywność wydarzeń skaluje się dynamicznie w zależności od liczby poszukiwaczy przygód. Wbudowany samouczek nigdy nie losuje trzęsienia ziemi ani zdarzenia, które stawia na mapie nową budowlę.
+## Która decyzja może poczekać?
 
-Karty pożyczek mają ikonę zapieczętowanego listu; nowe zaproszenie wydaje jeden cichy sygnał z ustawioną głośnością efektów. Zaproszenia i niespłacone pożyczki czekają na samej górze strony Kroniki, pod okrągłą pieczęcią ze znakiem „?” (to, co czeka na twoją decyzję), a gra się przy tym nie zatrzymuje; N otwiera kronikę na wydarzeniach w królestwie. Karty pożyczek podają kapitał płatny od razu, termin, kwoty zwrotu i maksymalną stratę; odmowa lub zignorowanie zaproszenia nic nie kosztuje. Edytory map i kampanii zapisują pule wydarzeń: ustawienia poziomu mają pierwszeństwo przed kampanią, a potem mapą; przejęcie ustawień różni się od wyłączenia wszystkich pul. Każda pula dodaje własne losowe wydarzenia (zob. „Pule wydarzeń” niżej); poziom bez żadnej puli dostaje tylko zwykłe wydarzenia. Tekst kart pożyczek dopasowuje się do szerokości panelu bocznego; w razie potrzeby można przewijać je pionowo, aby przeczytać wszystkie warunki. Każda karta to list na pergaminie pod woskową pieczęcią w złocie tego, co czeka na twoją decyzję: zapieczętowany list pokazuje tylko tytuł i pozostały czas, a „Złam pieczęć” (Spacja na nim) otwiera cały list, jego najważniejsze liczby w małej tabeli, jeśli je ma (po trzy przy pożyczce i zamówieniu), i wybory opatrzone pieczęcią; otwarty list zostaje otwarty.
+1. Najpierw oczekujące decyzje, potem zapis dziejów królestwa. Filtruj tematycznie u góry albo naciśnij N dla wydarzeń królestwa i J dla dziennika. Wykonaj wszystkie wymagane zadania
 
-Przy niespłaconej pożyczce podgląd następnego poziomu rozdziela obecną skarbonę, kapitał zwracany bez odsetek i przewidywane przeniesione złoto. Obowiązuje zasada poziomu docelowego; podgląd niczego nie wypłaca.
+2. Królestwo wywołało aktywną presję. Otwórz kartę Królestwo (K) lub Kronikę, aby sprawdzić przyczynę, środek zaradczy i pozostały czas.
 
----
+3. Twoi bohaterowie odkryli starożytne miejsce. Zaznacz je (lub zajrzyj do Kroniki), aby zobaczyć opcje i koszty. Nic nie jest pobierane przed decyzją, a zignorowanie go nic nie kosztuje.
+
+<nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
+
+[Wyposażenie i sklepy](../gameplay/equipment.md)  ·  [Twierdze wrogów](enemy-buildings.md)  ·  [Tryb kampanii](campaigns.md)
+
+</nav>
+
+## Strategie radzenia sobie
+
+:::tip[Wydarzenia zagrożenia]
+- Utrzymuj stałą obronę ze Strażników i Wież strzelniczych przez cały czas
+- Podczas wydarzeń inwazji upewnij się, że wokół Zamku jest wystarczająca siła bojowa
+- Wysyłaj ekspedycje ze zleceniami, aby jak najszybciej zniszczyć Gniazda smoka i Zbuntowane gildie
+- Oba są zaznaczane na mapie od razu po pojawieniu się: kliknij jedno z nich, by zobaczyć jego zdrowie, i wyznacz na nie zlecenie „Zabij”, by wysłać bohaterów do jego zburzenia
+:::
+
+:::tip[Wykorzystanie wzmocnień]
+- Podczas wydarzenia Podwójne PD pozwól swoim poszukiwaczom przygód walczyć jak najwięcej, aby awansować
+- Podczas Szału budowlanego wykorzystaj okazję do rozbudowy
+- Podczas Fali rekrutacji upewnij się, że masz wystarczającą liczbę budynków rekrutacyjnych
+:::
+
+## Dzień, noc i pogoda
+
+Wolną grę można zacząć z płynącym dniem, z pogodą albo z jednym i drugim; każde zaznacza się osobno i żadne nie jest wydarzeniem: na nic nie trzeba odpowiadać.
+
+- **Dzień** trwa do wyboru 8, 12 lub 16 minut gry: świt, dzień, zmierzch i noc. Górny pasek podaje dzień, jego porę i pogodę, a podpowiedź mówi, co będzie dalej i kiedy. Prognoza zawsze się sprawdza.
+- **Deszcz i burza** zatrzymują każdego, kto idzie poza drogami, bohatera czy potwora, najwyżej raz na dziesięć tur. Po drogach idzie się sucho.
+- **Śnieg** pada często w zimnym kraju, gdzie ziemia jest w większości pokryta śniegiem, rzadko w umiarkowanym, a na pustyni i na mokradłach nigdy. Spada z zachmurzonego nieba: nigdy zaraz po pogodnym niebie ani po burzy, a zaraz po nim nie przychodzi burza. Tak jak deszcz zatrzymuje każdego, kto idzie poza drogami, najwyżej raz na dziesięć tur (drogi są wydeptane), a najgęstszy opad skraca zasięg wzroku bohaterów i budynków o 8%; mgła zabiera do 15%. Płatki spadają bezgłośnie na mapę w bladym, zimnym świetle, a dziennik odnotowuje, kiedy zaczyna padać.
+- **Śnieg leży.** Dopóki pada, śnieg zbiera się na ziemi: najgęstszy opad pokrywa ją w około 4 minuty, a gdy przestaje padać, śnieg topnieje w około 8, w zimnym kraju trzy razy dłużej. Cienka warstwa leży płatami, które rozrastają się w pokrywę; woda nigdy nie bieleje, a wydeptane drogi tylko trochę. Budynki, zamek, obozy wrogów, dekoracje i drzewa mają czapę śniegu na górze; ci, którzy chodzą, nie. To tylko obraz: niczego w grze nie zmienia i zapisuje się razem z grą.
+- **Mgła i noc** skracają zasięg wzroku bohaterów i budynków najwyżej o jedną czwartą, także razem z padającym śniegiem. Przy zamku i budynkach królestwa świecą się okna i noc niczego nie odbiera; łucznik nigdy nie widzi bliżej, niż strzela.
+- **Wiatr** odbiera jedną dziesiątą obrażeń strzał, bełtów i oszczepów. Zaklęć wiatr nie znosi.
+- **Burza piaskowa lub gęsta mgła** zajmuje miejsce pogody tam, gdzie rządzi tym samym: nigdy się nie sumują.
+- **Potwory mają swoje pory.** Szkielety, zombie, upiory, kultyści, pająki i szczury są ospałe za dnia; gobliny, orkowie, bandyci, harpie i piechota legionu nocą. Trolle, wilki i smok nie mają pór.
+- **Ostatnio widziany.** Potwór, który wychodzi z pola widzenia królestwa, zostawia blednący znak zapytania tam, gdzie widziano go ostatnio. To znak, nie potwór: znika, gdy potwór znów zostanie zauważony albo gdy to miejsce zostanie obejrzane.
 
 ## Zasady wyzwalania wydarzeń
 
@@ -18,8 +54,6 @@ Przy niespłaconej pożyczce podgląd następnego poziomu rozdziela obecną skar
 | Interwał sprawdzania | Co minutę |
 | Szansa na wyzwolenie | 60% |
 | Czas odnowienia wydarzenia | Około 2 minut |
-
----
 
 ## Wydarzenia zagrożenia
 
@@ -51,8 +85,6 @@ Wywierają presję na gracza przez czas trwania i wymagają aktywnej reakcji.
 | **Wyzwanie czempiona** | Natychmiast | 2 | Po twoich ziemiach grasuje czempion. Groźny — i wart fortunę |
 | **Powstanie potworów** | 70 s | 2 | Każdy pojawiający się potwór jest co najmniej weteranem |
 
----
-
 ## Wydarzenia wzmocnień
 
 Zapewniają graczowi korzyści lub ulepszenia.
@@ -76,8 +108,6 @@ Zapewniają graczowi korzyści lub ulepszenia.
 | **Wspólna mądrość** | 60 s | 1 | 30% zdobytego PD jest dzielone ze wszystkimi |
 | **Zakrzywienie czasu** | 60 s | 1 | Wszystkie timery chodzą z 2x prędkością — także pojawianie wrogów! |
 
----
-
 ## Wydarzenia natychmiastowe
 
 Działają natychmiast, bez czasu trwania.
@@ -100,8 +130,6 @@ Działają natychmiast, bez czasu trwania.
 | **Klon** | 1 | Losowy bohater zostaje zduplikowany! |
 | **Powitanie bohaterów** | 1 | Wędrowni bardowie śpiewają o twojej gildii — zastrzyk renomy |
 
----
-
 ## Wydarzenia strukturalne
 
 Tworzą trwałe struktury na mapie.
@@ -112,8 +140,6 @@ Tworzą trwałe struktury na mapie.
 | **Zbuntowana gildia** | 80 s | Pojawia się wroga gildia tworząca wrogów. Zniszcz ją! |
 | **Starożytne ruiny** | 90 s | Na mapie pojawiają się ruiny. Kto pierwszy dotrze, ten zdobędzie nagrody! |
 | **Rozdarcie wymiarów** | 60 s | Pojawiają się portale i losowo teleportują bohaterów |
-
----
 
 ## Pule wydarzeń
 
@@ -229,33 +255,9 @@ Gdy włączona jest pula „Historie gildii”, gildia może się podzielić w s
 
 Gdy włączona jest pula „Historie gildii”, mistrz na emeryturze może zaproponować wizytę, gdy któryś z twoich bohaterów ma jeszcze do nauczenia umiejętność klasową. Mistrz rozstawia się przy domu wiejskim albo tuż za zamkiem. Na wybór masz 30 sekund: sfinansuj trzy lekcje za 150 złota albo pozwól bohaterom płacić samym, co nic cię nie kosztuje. Mistrz przychodzi od granicy, a lekcje trwają do 180 sekund po twoim wyborze. Bohaterowie klasy mistrza i na niższym niż on poziomie przychodzą z własnej woli, po dwóch naraz, po jednej lekcji na wizytę. Lekcja trwa 20 sekund i daje stałe 25 PD, których premie do PD nie zwiększają. Kosztuje 50 złota z sakiewki bohatera, chyba że pokrywa ją twoje finansowanie. Bohater ranny w trakcie lekcji dostaje zwrot niewykorzystanej części opłaty i może wrócić, by ją dokończyć. Mistrz nie uczy umiejętności: te nadal przychodzą za darmo na zwykłym poziomie. Potem trwające lekcje dostają jeszcze 20 sekund, mistrz odchodzi, a niewykorzystane finansowanie wraca. Odmowa jest darmowa.
 
----
+## Czytaj dalej
 
-## Dzień, noc i pogoda
-
-Wolną grę można zacząć z płynącym dniem, z pogodą albo z jednym i drugim; każde zaznacza się osobno i żadne nie jest wydarzeniem: na nic nie trzeba odpowiadać.
-
-- **Dzień** trwa do wyboru 8, 12 lub 16 minut gry: świt, dzień, zmierzch i noc. Górny pasek podaje dzień, jego porę i pogodę, a podpowiedź mówi, co będzie dalej i kiedy. Prognoza zawsze się sprawdza.
-- **Deszcz i burza** zatrzymują każdego, kto idzie poza drogami, bohatera czy potwora, najwyżej raz na dziesięć tur. Po drogach idzie się sucho.
-- **Śnieg** pada często w zimnym kraju, gdzie ziemia jest w większości pokryta śniegiem, rzadko w umiarkowanym, a na pustyni i na mokradłach nigdy. Spada z zachmurzonego nieba: nigdy zaraz po pogodnym niebie ani po burzy, a zaraz po nim nie przychodzi burza. Tak jak deszcz zatrzymuje każdego, kto idzie poza drogami, najwyżej raz na dziesięć tur (drogi są wydeptane), a najgęstszy opad skraca zasięg wzroku bohaterów i budynków o 8%; mgła zabiera do 15%. Płatki spadają bezgłośnie na mapę w bladym, zimnym świetle, a dziennik odnotowuje, kiedy zaczyna padać.
-- **Śnieg leży.** Dopóki pada, śnieg zbiera się na ziemi: najgęstszy opad pokrywa ją w około 4 minuty, a gdy przestaje padać, śnieg topnieje w około 8, w zimnym kraju trzy razy dłużej. Cienka warstwa leży płatami, które rozrastają się w pokrywę; woda nigdy nie bieleje, a wydeptane drogi tylko trochę. Budynki, zamek, obozy wrogów, dekoracje i drzewa mają czapę śniegu na górze; ci, którzy chodzą, nie. To tylko obraz: niczego w grze nie zmienia i zapisuje się razem z grą.
-- **Mgła i noc** skracają zasięg wzroku bohaterów i budynków najwyżej o jedną czwartą, także razem z padającym śniegiem. Przy zamku i budynkach królestwa świecą się okna i noc niczego nie odbiera; łucznik nigdy nie widzi bliżej, niż strzela.
-- **Wiatr** odbiera jedną dziesiątą obrażeń strzał, bełtów i oszczepów. Zaklęć wiatr nie znosi.
-- **Burza piaskowa lub gęsta mgła** zajmuje miejsce pogody tam, gdzie rządzi tym samym: nigdy się nie sumują.
-- **Potwory mają swoje pory.** Szkielety, zombie, upiory, kultyści, pająki i szczury są ospałe za dnia; gobliny, orkowie, bandyci, harpie i piechota legionu nocą. Trolle, wilki i smok nie mają pór.
-- **Ostatnio widziany.** Potwór, który wychodzi z pola widzenia królestwa, zostawia blednący znak zapytania tam, gdzie widziano go ostatnio. To znak, nie potwór: znika, gdy potwór znów zostanie zauważony albo gdy to miejsce zostanie obejrzane.
-
-## Strategie radzenia sobie
-
-:::tip[Wydarzenia zagrożenia]
-- Utrzymuj stałą obronę ze Strażników i Wież strzelniczych przez cały czas
-- Podczas wydarzeń inwazji upewnij się, że wokół Zamku jest wystarczająca siła bojowa
-- Wysyłaj ekspedycje ze zleceniami, aby jak najszybciej zniszczyć Gniazda smoka i Zbuntowane gildie
-- Oba są zaznaczane na mapie od razu po pojawieniu się: kliknij jedno z nich, by zobaczyć jego zdrowie, i wyznacz na nie zlecenie „Zabij”, by wysłać bohaterów do jego zburzenia
-:::
-
-:::tip[Wykorzystanie wzmocnień]
-- Podczas wydarzenia Podwójne PD pozwól swoim poszukiwaczom przygód walczyć jak najwięcej, aby awansować
-- Podczas Szału budowlanego wykorzystaj okazję do rozbudowy
-- Podczas Fali rekrutacji upewnij się, że masz wystarczającą liczbę budynków rekrutacyjnych
-:::
+- [Kiedy dochód trafi do skarbca?](../gameplay/equipment.md)
+- [Jak powstrzymać najazdy?](enemy-buildings.md)
+- [Czego wymaga kolejna misja?](campaigns.md)
+- [Wayward Crown](../index.md)

@@ -1,10 +1,21 @@
 ---
 title: "Editor di mappe e campagne"
+description: "Come creo una mappa giocabile?"
 ---
 
-Wayward Crown include editor di mappe e campagne integrati che permettono di creare livelli e scenari personalizzati.
+## Come creo una mappa giocabile?
 
----
+1. Scegli un lavoro, poi clicca una casella o trascina sulla mappa.
+
+2. Scegli una decorazione per piazzarla, oppure trascina e rilascia per applicare stili alle strade. Usa Seleziona → Sposta per riposizionare gli oggetti. R ruota, Esc annulla, Canc rimuove la decorazione selezionata e Ctrl+Z / Ctrl+Y annullano o ripetono gli stili stradali senza eliminare le nuove strade. L'editor di mappe condivide questi strumenti; le decorazioni piazzate nell'editor non danno rimborso.
+
+3. Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorri la rotella per lo zoom.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Mappe e terreno](../systems/maps.md)  ·  [Tutorial del creatore](creator-tutorial.md)  ·  [Sviluppo plugin](plugins.md)
+
+</nav>
 
 ## Editor di mappe
 
@@ -40,8 +51,6 @@ Una mappa salvata conserva:
 - Edifici, Roccaforti nemiche, forzieri del tesoro e gli eroi e i mostri piazzati
 - Posizione del Castello
 - Dettagli della mappa, oro iniziale e condizione di vittoria
-
----
 
 ## Editor di campagne
 
@@ -81,8 +90,6 @@ Gli editor le elencano per nome, nella tua lingua.
 
 Una campagna conserva il suo nome, l'autore e la descrizione, le impostazioni di ogni livello e una mappa per ogni livello, tutto insieme in una cartella sua; il gestore mappe la esporta e la importa per intero.
 
----
-
 ## Condivisione dei contenuti personalizzati
 
 - Mappe e campagne si condividono con le funzioni di esportazione e importazione del gestore mappe
@@ -108,3 +115,10 @@ Aspetti gratuiti con la normale velocità della strada. Trascina e rilascia; can
 <!-- town-beautification:end -->
 
 Il pennello degli eroi permette di scegliere Corona, Amica, Neutrale o Ostile separatamente dalla classe; salvataggio, annullamento e ripristino conservano questa identità.
+
+## Continua a leggere
+
+- [Perché la meta è irraggiungibile?](../systems/maps.md)
+- [Come provo la prima missione?](creator-tutorial.md)
+- [Perché non vedo le modifiche?](plugins.md)
+- [Wayward Crown](../index.md)

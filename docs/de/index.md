@@ -1,45 +1,42 @@
 ---
 title: "Wayward Crown"
+description: "Wo braucht dein Reich Hilfe?"
 ---
 
-**Wayward Crown** ist ein Management-Simulationsspiel. Du spielst als Leiter von Wayward Crown und lenkst eine Gruppe eigenwilliger Abenteurer **indirekt** durch Aufträge, Gebäude und wirtschaftliche Anreize. Du kannst keinen Charakter direkt steuern — du kannst nur das Abenteurer-Ökosystem als Ganzes beobachten und beeinflussen.
+## Wo braucht dein Reich Hilfe?
 
----
+Baue zuerst eine Kaserne und setze eine Erkundungsflagge. Wähle unten die Frage, die zu deiner Lage passt.
 
-## Hauptmerkmale
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
-- **Indirekte Steuerung** — Abenteurer handeln eigenständig basierend auf Persönlichkeit und Bedürfnissen; du kannst sie nur durch Aufträge, Gebäude und Forschung beeinflussen
-- **Vielfältige Zufallsereignisse** — Über 50 Ereignistypen, von Blutmond-Invasionen bis Schatzregen, die jeden Durchlauf einzigartig machen
-- **Tiefgreifende Wirtschaft** — Balanciere Auftragsbelohnungen, Gebäudeinvestitionen, Marktsteuern und Abenteurerausgaben
-- **Großkämpfe** — Unterstützt Tausende von Abenteurern und Zehntausende von Feinden gleichzeitig auf dem Schlachtfeld
-- **Eigene Level** — Eingebauter Karteneditor und Kampagnen-Editor zum Erstellen und Teilen eigener Szenarien
-- **Plugin-System** — Ändere die eingebauten Klassen, Feinde und Gebäude und füge Sprachpakete hinzu, mit den eigenen Ersteller-Werkzeugen des Spiels
-- **15 Sprachen** — Englisch, Traditionelles Chinesisch, Vereinfachtes Chinesisch, Japanisch, Koreanisch, Russisch, Deutsch, Französisch und mehr
+[Erste Schritte](gameplay/getting-started.md)  ·  [Kampagnenmodus](systems/campaigns.md)  ·  [Auftragssystem](gameplay/bounties.md)
 
----
+</nav>
 
-## Spielmodi
+## Erste Schritte
 
-| Modus | Beschreibung |
-|-------|-------------|
-| **Tutorial** | Die erste Schaltfläche des Hauptmenüs: sechs Kapitel, die das Spiel Schritt für Schritt erklären |
-| **Sandkasten-Modus** | Ein freies Königreich, von Grund auf begonnen auf einer zufällig generierten großen Karte, mit einstellbarer Schwierigkeit und Kartengröße und einem optionalen Boss |
-| **Eigene Karte** | Lade mit dem Karteneditor erstellte Level |
-| **Kampagnen** | Mehrstufige Szenarien, enthält eine eingebaute Tutorial-Kampagne (6 Level) |
-| **Spiel laden** | Setze ein vorheriges Spiel fort |
+- **[Was baue ich zuerst?](gameplay/getting-started.md)** · Erste Schritte
+- **[Was verlangt die nächste Mission?](systems/campaigns.md)** · Kampagnenmodus
+- **[Warum ist das Ziel unerreichbar?](systems/maps.md)** · Karten und Gelände
+- **[Warum steht die Baustelle still?](gameplay/buildings.md)** · Gebäude
 
----
+## Auftragssystem
 
-## Schnellnavigation
+- **[Warum nimmt niemand den Auftrag an?](gameplay/bounties.md)** · Auftragssystem
+- **[Warum verlässt ein Held die Gruppe?](gameplay/adventurers.md)** · Abenteurer
+- **[Gibt es einen sicheren Rückweg?](systems/combat.md)** · Kampfsystem
+- **[Welcher Gegner ist gefährlich?](gameplay/enemies.md)** · Feinde
+- **[Wie stoppe ich die Überfälle?](systems/enemy-buildings.md)** · Feindliche Festungen
 
+## Ausrüstung und Läden
 
-- ⚔️ **[Erste Schritte](gameplay/getting-started.md)** — So startest du dein erstes Spiel
-- 👤 **[Abenteurer](gameplay/adventurers.md)** — Detaillierter Leitfaden zu allen 6 Klassen
-- 👹 **[Feinde](gameplay/enemies.md)** — Feindtypen und Gefahrenstufen
-- 🏠 **[Gebäude](gameplay/buildings.md)** — Alle Gebäudefunktionen und Upgrades
-- 🚩 **[Auftragssystem](gameplay/bounties.md)** — Effektiver Einsatz von Aufträgen
-- ⚡ **[Kampfsystem](systems/combat.md)** — Detaillierte Kampfmechaniken
-- 🎲 **[Zufallsereignisse](systems/events.md)** — Übersicht über 50+ Ereignistypen
-- 📚 **[Forschung & Fähigkeiten](systems/research.md)** — Bibliotheks-Fähigkeitenbaum
-- 💀 **[Feindliche Festungen](systems/enemy-buildings.md)** — Strategieleitfaden für Festungen
-- 🧩 **[Plugin-Entwicklung](development/plugins.md)** — Eigene Inhalte zum Spiel hinzufügen
+- **[Wann kommt das Geld aus den Läden an?](gameplay/equipment.md)** · Ausrüstung und Läden
+- **[Wo kaufe ich Forschung?](systems/research.md)** · Forschung und Fähigkeiten
+- **[Welche Entscheidung hat Zeit?](systems/events.md)** · Zufallsereignisse
+
+## Karten- und Kampagnen-Editor
+
+- **[Wie baue ich eine spielbare Karte?](development/editors.md)** · Karten- und Kampagnen-Editor
+- **[Wie teste ich meine erste Mission?](development/creator-tutorial.md)** · Ersteller-Tutorial
+- **[Warum sehe ich keine Änderungen?](development/plugins.md)** · Plugin-Entwicklung
+- **[Wie wechsle ich die Sprache?](development/i18n.md)** · Internationalisierung

@@ -1,229 +1,85 @@
 ---
 title: "Maceraperestler"
+description: "Kahraman gruptan neden ayrıldı?"
 ---
 
-Maceraperestler oyunun kalbidir. Özgür iradeye sahiptirler ve kişiliklerine, ihtiyaçlarına ve mevcut durumlarına göre kararlar alırlar.
+## Kahraman gruptan neden ayrıldı?
 
----
+1. Omuz omuza savaşan kahramanlar birbirini unutmaz. Bir kahramanın panelinden yoldaşlarını ve durumlarını görebilirsiniz; yoldaşlar birbirinin sırtını kollar.
+
+2. Bir kahraman loncasını kaybetti. Şato onu kısa süreliğine barındırır; sınıfına uygun boş yerli bir lonca sağlayın, yoksa ayrılır. Loncasız kahramanları görmek için Kayıtlar'ı (L) kontrol edin.
+
+3. Bir kahraman ayrılmayı düşünüyor. Paneli nedenini ve ne kadar bekleyeceğini gösterir; ayrılma uyarısı veren herkesi Kayıtlar'da (L) görebilirsiniz.
+
+<nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
+
+[Teçhizat ve Dükkanlar](equipment.md)  ·  [Savaş Sistemi](../systems/combat.md)  ·  [Araştırma ve Yetenekler](../systems/research.md)
+
+</nav>
 
 ## Sınıf Genel Bakışı
-
-| Sınıf | Ana Özellik | Saldırı Ölçekleme | Saldırı Menzili | İşe Alma Binası | Özellikler |
-|-------|-------------|-------------------|-----------------|-----------------|------------|
-| **Savaşçı** | STR | Güç | 3 | Kışla | Yüksek HP, yüksek saldırı, yakından savaşır |
-| **Büyücü** | INT | Zeka | 12 | Büyücü Kulesi | Uzun menzilli büyü saldırıları, düşük HP |
-| **Kolcu** | AGI | Çeviklik | 11 | Kolcu Kulübesi | Uzun menzilli ok saldırıları, yüksek merak |
-| **Muhafız** | STR | Güç | 3 | Muhafız Mevzisi | Kasabanın binalarında devriye gezer, kasabadan ayrılmaz |
-| **İnşaatçı** | AGI | — | 3 | İnşaatçılar Loncası | Binaları tamir eder; yalnızca kendisine saldıran canavarla savaşır |
-| **Hırsız** | AGI | Çeviklik | 3 | Hırsızlar Loncası | Açgözlü ve kaçamak, düşük HP |
-
-:::note[Saldırı menzili]
-Kolcu (oklar), Büyücü (ateş topları), İz Sürücü (ciritler), Yol Bekçisi (arbalet okları) ve Tılsım Ustası (ışık kıymıkları) mermilerle saldırır; her birinin mermisi kendine özgüdür. Savaşan diğer sınıflar yakın dövüşte savaşır: 3 karoya kadar uzaktan vurur ve iki kat hasar verirler.
-:::
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
 Oyundaki her kahraman sınıfı, oyunun verilerinden yazılmıştır: her krallığın topladığı altı sınıf ve bir şato yolunun kendi binalarının topladığı sınıflar.
 
 | Sınıf | Şato yolu | Toplandığı bina | Can | Saldırı | Saldırı menzili | Yetenekler |
 |---|---|---|---|---|---|---|
-| **Savaşçı** | — | Kışla | 70–150 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Savaş Narası |
-| **Büyücü** | — | Büyücü Kulesi | 25–65 | ZKA | 12 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Ateş Kasırgası |
-| **Kolcu** | — | Kolcu Kulübesi | 45–100 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Rüzgar Kıran |
-| **Muhafız** | — | Muhafız Mevzisi | 50–120 | GÜÇ | 3 | Teyakkuz, Tahkim, Kışkırtma, Kale, Yakın Koruma |
-| **İnşaatçı** | — | İnşaatçılar Loncası | 30–70 | — | 3 | Hızlı Onarım, Takviye, Usta Zanaat, Mimar, Acil Onarım |
-| **Hırsız** | — | Hırsızlar Loncası | 35–80 | ÇVK | 3 | Sırttan Bıçaklama, Kaçınma, Yankesici, Gölge Dansı, Sıvışma |
-| **Kalkan Şövalyesi** | Muhafız | Burç | 90–170 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Kale, Yemin Kalkanı, Vekil Yemini, İmdada Koşu |
-| **Hospitalye** | Muhafız | Sığınak Tapınağı | 50–100 | ZKA | 3 | Teyakkuz, Mana Kalkanı, Tahkim, Kale, Şifa Duası |
-| **İz Sürücü** | Yaban | Yaban kampı | 50–105 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Avcı İşareti |
-| **Hayvan Bekçisi** | Yaban | Hayvan Ocağı | 65–135 | GÜÇ | 3 | Güçlü Darbe, Kaçınma, Berserker, Kartal Gözü, Şahin Vuruşu, İz Sürme, Yoldaş Hayvan, Yoldaş Siperi, Şifalı Ot Yardımı |
-| **Mezar Şövalyesi** | Ölümsüz | Kemiklik | 95–175 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Kemik Zırh |
-| **Ölüm Büyücüsü** | Ölümsüz | Kripta | 40–90 | ZKA | 3 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Solduran Mühür, Kemik Muhafız, Ruh Borcu |
-| **Mareşal** | Düzen | Zabıta Konağı | 80–155 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Savaş Lordu, Kuşatma Düzeni, Toplanma Emri, Alarm Devriyesi |
-| **Yol Bekçisi** | Düzen | Geçiş Karakolu | 55–115 | ÇVK | 10 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Kervan Muhafızı |
-| **Yeminli Savaşçı** | Yiğitlik | Savaş Salonu | 85–165 | GÜÇ | 3 | Güçlü Darbe, Kaçınma, Berserker, Savaş Lordu, Yaran Darbe, Surlara Hücum, Kan Çılgınlığı |
-| **Sancaktar** | Yiğitlik | Levazım Deposu | 70–140 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Kışkırtma, Savaş Lordu, Yılmaz Nara |
-| **Büyü Kılıcı** | Gizem | Akademi | 60–125 | ZKA | 3 | Ateş Oku, Kaçınma, Zincir Şimşek, Baş Büyücü, Yaran Işık, Faz Adımı, Rün Karşılığı |
-| **Tılsım Ustası** | Gizem | Tınlayan Kule | 40–88 | ZKA | 11 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Rün Koruması |
-| **Refakatçi** | Ticaret | Tüccar Loncası | 80–150 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Kale, Yük Muhafızı, Cebri Yürüyüş, Kafile Görevi |
-| **Kervancı** | Ticaret | Kervan Deposu | 55–115 | ÇVK | 3 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Yol İşareti |
-| **Engizitör** | Zorbalık | Mahkeme | 65–130 | ZKA | 3 | Ateş Oku, Mana Kalkanı, Kışkırtma, Baş Büyücü, Dehşet Damgası, Demir Yemin |
-| **İnfazcı** | Zorbalık | Haraç Dairesi | 90–170 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Zincir Hükmü |
-| **Simyacı** | — | Simyacılar loncası | 45–85 | ZKA | 8 | Ölçülü İğneler, Saha Önlüğü, Hassas Karışım, Damıtma Ustası, Saha Simyası |
-| **Cüce** | — | Cüce Salonu | 90–150 | GÜÇ | 3 | Taştan Doğan, Demir Sakal, Çekiç Ritmi, Dağın Yüreği, Yer Yaran, Taş Deri |
-| **Druid** | — | Druid Korusu | 55–95 | ZKA | 8 | Kabuk Beden, Yaban Dinçliği, Yaprak Fırtınası, Ormanın Yüreği, Dolanan Kökler, Yenilenme, Diken Patlaması |
+| **Savaşçı** | — | Kışla | 56–120 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Savaş Narası |
+| **Büyücü** | — | Büyücü Kulesi | 20–52 | ZKA | 12 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Ateş Kasırgası |
+| **Kolcu** | — | Kolcu Kulübesi | 36–80 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Rüzgar Kıran |
+| **Muhafız** | — | Muhafız Mevzisi | 40–96 | GÜÇ | 3 | Teyakkuz, Tahkim, Kışkırtma, Kale, Yakın Koruma |
+| **İnşaatçı** | — | İnşaatçılar Loncası | 24–56 | — | 3 | Hızlı Onarım, Takviye, Usta Zanaat, Mimar, Acil Onarım |
+| **Hırsız** | — | Hırsızlar Loncası | 28–64 | ÇVK | 3 | Sırttan Bıçaklama, Kaçınma, Yankesici, Gölge Dansı, Sıvışma |
+| **Kalkan Şövalyesi** | Muhafız | Burç | 72–136 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Kale, Yemin Kalkanı, Vekil Yemini, İmdada Koşu |
+| **Hospitalye** | Muhafız | Sığınak Tapınağı | 40–80 | ZKA | 3 | Teyakkuz, Mana Kalkanı, Tahkim, Kale, Şifa Duası |
+| **İz Sürücü** | Yaban | Yaban kampı | 40–84 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Avcı İşareti |
+| **Hayvan Bekçisi** | Yaban | Hayvan Ocağı | 52–108 | GÜÇ | 3 | Güçlü Darbe, Kaçınma, Berserker, Kartal Gözü, Şahin Vuruşu, İz Sürme, Yoldaş Hayvan, Yoldaş Siperi, Şifalı Ot Yardımı |
+| **Mezar Şövalyesi** | Ölümsüz | Kemiklik | 76–140 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Kemik Zırh |
+| **Ölüm Büyücüsü** | Ölümsüz | Kripta | 32–72 | ZKA | 3 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Solduran Mühür, Kemik Muhafız, Ruh Borcu |
+| **Mareşal** | Düzen | Zabıta Konağı | 64–124 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Savaş Lordu, Kuşatma Düzeni, Toplanma Emri, Alarm Devriyesi |
+| **Yol Bekçisi** | Düzen | Geçiş Karakolu | 44–92 | ÇVK | 10 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Kervan Muhafızı |
+| **Yeminli Savaşçı** | Yiğitlik | Savaş Salonu | 68–132 | GÜÇ | 3 | Güçlü Darbe, Kaçınma, Berserker, Savaş Lordu, Yaran Darbe, Surlara Hücum, Kan Çılgınlığı |
+| **Sancaktar** | Yiğitlik | Levazım Deposu | 56–112 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Kışkırtma, Savaş Lordu, Yılmaz Nara |
+| **Büyü Kılıcı** | Gizem | Akademi | 48–100 | ZKA | 3 | Ateş Oku, Kaçınma, Zincir Şimşek, Baş Büyücü, Yaran Işık, Faz Adımı, Rün Karşılığı |
+| **Tılsım Ustası** | Gizem | Tınlayan Kule | 32–70 | ZKA | 11 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Rün Koruması |
+| **Refakatçi** | Ticaret | Tüccar Loncası | 64–120 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Kale, Yük Muhafızı, Cebri Yürüyüş, Kafile Görevi |
+| **Kervancı** | Ticaret | Kervan Deposu | 44–92 | ÇVK | 3 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Yol İşareti |
+| **Engizitör** | Zorbalık | Mahkeme | 52–104 | ZKA | 3 | Ateş Oku, Mana Kalkanı, Kışkırtma, Baş Büyücü, Dehşet Damgası, Demir Yemin |
+| **İnfazcı** | Zorbalık | Haraç Dairesi | 72–136 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Zincir Hükmü |
+| **Simyacı** | — | Simyacılar loncası | 36–68 | ZKA | 8 | Ölçülü İğneler, Saha Önlüğü, Hassas Karışım, Damıtma Ustası, Saha Simyası |
+| **Cüce** | — | Cüce Salonu | 72–120 | GÜÇ | 3 | Taştan Doğan, Demir Sakal, Çekiç Ritmi, Dağın Yüreği, Yer Yaran, Taş Deri |
+| **Druid** | — | Druid Korusu | 44–76 | ZKA | 8 | Kabuk Beden, Yaban Dinçliği, Yaprak Fırtınası, Ormanın Yüreği, Dolanan Kökler, Yenilenme, Diken Patlaması |
 <!-- hero-classes:end -->
-
----
 
 ## Ayrıntılı İstatistikler
 
-### Savaşçı
-
-| Özellik | Aralık |
-|---------|--------|
-| HP | 70 – 150 |
-| STR | 8 – 22 |
-| AGI | 3 – 12 |
-| INT | 1 – 8 |
-| LCK | 1 – 10 |
-
-**Kişilik Eğilimleri**: Yüksek Şan (0.5–1.0), orta Açgözlülük (0.2–0.8), düşük Merak (0.0–0.2)
-
-**Yetenek Ağacı**:
-
-| Seviye | Yetenek | Etki |
-|--------|---------|------|
-| 3 | Güçlü Darbe | Saldırı ×1.15 |
-| 6 | Kalkan Duvarı | Savunma +5 |
-| 10 | Berserker | Saldırı ×1.3, HP ×0.9 |
-| 15 | Savaş Lordu | Saldırı ×1.5, Savunma +8 |
-
-### Büyücü
-
-| Özellik | Aralık |
-|---------|--------|
-| HP | 25 – 65 |
-| STR | 1 – 3 |
-| AGI | 1 – 8 |
-| INT | 12 – 28 |
-| LCK | 3 – 14 |
-
-**Kişilik Eğilimleri**: Yüksek Güvenlik (0.3–0.9), orta Merak (0.1–0.3)
-
-**Yetenek Ağacı**:
-
-| Seviye | Yetenek | Etki |
-|--------|---------|------|
-| 3 | Ateş Oku | Saldırı +5 |
-| 6 | Mana Kalkanı | Savunma +4 |
-| 10 | Zincir Şimşek | Saldırı ×1.4 |
-| 15 | Baş Büyücü | Saldırı ×1.6, Saldırı +8 |
-
-### Kolcu
-
-| Özellik | Aralık |
-|---------|--------|
-| HP | 45 – 100 |
-| STR | 4 – 14 |
-| AGI | 8 – 20 |
-| INT | 3 – 12 |
-| LCK | 3 – 14 |
-
-**Kişilik Eğilimleri**: Çok yüksek Merak (0.7–1.0), düşük Güvenlik (0.0–0.4)
-
-**Yetenek Ağacı**:
-
-| Seviye | Yetenek | Etki |
-|--------|---------|------|
-| 3 | Hassas Atış | Saldırı +4 |
-| 6 | Kaçınma | Kaçınma oranı +%15 |
-| 10 | Çoklu Atış | Saldırı ×1.35 |
-| 15 | Kartal Gözü | Saldırı ×1.5, Kritik oranı +%20 |
-
-### Muhafız
-
-| Özellik | Aralık |
-|---------|--------|
-| HP | 50 – 120 |
-| STR | 3 – 10 |
-| AGI | 2 – 8 |
-| INT | 1 – 5 |
-| LCK | 1 – 6 |
-
-**Kişilik Eğilimleri**: Çok yüksek Güvenlik (0.5–1.0), Merak yok
-
-**Özel Davranış**: Otomatik olarak binaları devriye gezmeye atanır; uzaktaki düşmanları kovalamak için görev yerini terk etmez.
-
-**Yetenek Ağacı**:
-
-| Seviye | Yetenek | Etki |
-|--------|---------|------|
-| 3 | Teyakkuz | Savunma +3 |
-| 6 | Tahkim | HP ×1.2 |
-| 10 | Kışkırtma | Savunma +6, Saldırı +3 |
-| 15 | Kale | HP ×1.4, Savunma +10 |
-
-### İnşaatçı
-
-| Özellik | Aralık |
-|---------|--------|
-| HP | 30 – 70 |
-| STR | 1 – 6 |
-| AGI | 4 – 14 |
-| INT | 2 – 8 |
-| LCK | 2 – 10 |
-
-**Kişilik Eğilimleri**: Çok yüksek Güvenlik (0.8–1.0), Merak yok, Şan yok
-
-**Özel Davranış**: Kendiliğinden savaşmaz, yalnızca kendisine saldıran canavarla savaşır. Hasar görmüş binaları tamir etmek için otomatik olarak hareket eder.
-
-**Yetenek Ağacı**:
-
-| Seviye | Yetenek | Etki |
-|--------|---------|------|
-| 3 | Hızlı Onarım | Tamir hızı ×1.3 |
-| 6 | Takviye | Tamir hızı ×1.5 |
-| 10 | Usta Zanaat | Tamir hızı ×2.0 |
-| 15 | Mimar | Tamir hızı ×2.5, HP ×1.3 |
-
-### Hırsız
-
-| Özellik | Aralık |
-|---------|--------|
-| HP | 35 – 80 |
-| STR | 4 – 12 |
-| AGI | 12 – 30 |
-| INT | 3 – 12 |
-| LCK | 6 – 18 |
-
-**Kişilik Eğilimleri**: Çok yüksek Açgözlülük (0.75–1.0), yüksek Güvenlik (0.5–1.0), orta Merak (0.3–0.7), düşük Şan (0.0–0.3)
-
-**Özel Davranış**: Savunması HP değil kaçınmadır (%10 + AGI başına %1) ve açgözlülüğü onu en iyi ödeme yapan görevlere çeker.
-
-**Yetenek Ağacı**:
-
-| Seviye | Yetenek | Etki |
-|--------|---------|------|
-| 3 | Sırttan Bıçaklama | Kritik oranı +%12 |
-| 6 | Kaçınma | Kaçınma oranı +%10 |
-| 10 | Yankesici | Kritik oranı +%20, Saldırı ×1.15 |
-| 15 | Gölge Dansı | Kaçınma oranı +%18, Saldırı ×1.35 |
-
----
-
-## Durum Sistemi
-
-Bir kahramanın ayrıntıları ne yaptığını söyler. **Boşta** iken yola çıkar — **Ödüle gidiyor**, **Keşfediyor**, **Devriye** ya da **Onarıyor** (yalnızca İnşaatçı) — ya da **Savaşıyor** durumuna geçer; savaştan sonra eve **Dönüyor**, ardından **Dinleniyor** ve sonra yeniden **Boşta** olur.
-
----
-
-## Konaklama Sistemi
-
-- Canı azalan maceracılar yeri olan en yakın yerde dinlenip iyileşir: kendi loncaları (onları tutan ya da taşındıkları lonca), bir han ya da yaban kampı. Kale yalnızca loncası olmayan kahramanı barındırır; loncası dolu olan orada yatak bekler. Neredeyse aynı yakınlıktaki yerlerden önce kendi loncası gelir (8 kare daha yakın sayılır); canını kurtarmak için kaçan en yakını seçer
-- Konaklayan maceraperestler **Dinleniyor** durumuna girer: haritadan kaybolur ve hasar almazlar
-- Her bina en fazla **3** konuk barındırabilir
-- Bir bina yıkılırsa, içindeki tüm konuklar anında dışarı bırakılır
-- Maceraperestler HP tamamen yenilendiğinde otomatik olarak konaklamadan ayrılır
-
----
-
-## Seviye Atlama Sistemi
-
-| Öğe | Açıklama |
-|-----|----------|
-| Maksimum seviye | 20 |
-| Temel XP | 40 XP (Seviye 2'ye ulaşmak için) |
-| Sonraki seviye için XP | 40, ilk seviyeden sonraki her seviye için 1,6 ile çarpılır (1. seviyede 40, 2. seviyede 64, 3. seviyede yaklaşık 102) |
-| Öldürme XP | Düşman türüne göre değişir (10 – 160 XP) |
-| Savaş damlaması | Her vuruş, öldürme XP'sinin 1/5'ini verir |
-| Paylaşılan öldürme | Bir öldürmenin altını ve XP'si, üstüne bir şey eklenmeden paylaşılır: son darbeyi vuran kahraman, başkaları pay alıyorsa %60'ını tutar; kalanı 6 kare içinde savaşan ya da 10 kare içinde son 30 saniyede başka bir kahramanla ilgilenen en çok 3 kahramana eşit olarak gider |
-| Görev XP | Keşif 15 XP, Savunma 25 XP, Öldürme 30 XP |
-
-Seviye atlandığında ana ve yan özellikler ile HP artar.
-
-**Yetenek ağacı**: bir sınıfın yetenekleri sabit sayıda yuva değil, bir ağaçtır: her yeteneğin öğrenildiği bir seviye vardır ve önce başka yetenekler gerektirebilir; ağaç, sınıfının yeteneği olduğu kadar büyüktür. Bir kahraman, seviyesinin ve öğrendiklerinin izin verdiği her yeteneği öğrenir. Paneli ağacı gösterir: sahip olduğu kalın, henüz gelecek olan geleceği seviyeyle birlikte gri, her biri gerektirdiği yeteneğin altında. (etkin) işaretli yeteneği kahraman kendisi kullanır; diğerleri sayılarını kalıcı olarak değiştirir. Bir kale yolunun kahramanı (yolların binalarının topladığı on altı sınıf) ilk aktif yeteneğini 1. seviyeden kullanabilir ama daha zayıf: 3. seviyeye kadar yarı gücüyle, 4. seviyeden dörtte üçüyle, 7. seviyeden tam gücüyle; paneli şu anki gücünü gösterir. Toplanma çağrısı ve yavaşlatma süre olarak, diğer yetenekler etki olarak güçlenir.
-
----
+| Sınıf | HP | STR | AGI | INT | LCK |
+| --- | --- | --- | --- | --- | --- |
+| Savaşçı | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
+| Büyücü | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
+| Kolcu | 36–80 | 1–4 | 2–5 | 1–3 | 1–4 |
+| Muhafız | 40–96 | 1–3 | 1–2 | 1–2 | 1–2 |
+| İnşaatçı | 24–56 | 1–2 | 1–4 | 1–2 | 1–3 |
+| Hırsız | 28–64 | 1–3 | 2–6 | 1–3 | 2–5 |
+| Kalkan Şövalyesi | 72–136 | 2–5 | 1–2 | 1–2 | 1–2 |
+| Hospitalye | 40–80 | 1–3 | 1–3 | 2–5 | 1–3 |
+| İz Sürücü | 40–84 | 1–4 | 3–6 | 1–3 | 1–4 |
+| Hayvan Bekçisi | 52–108 | 2–5 | 2–4 | 1–2 | 1–3 |
+| Mezar Şövalyesi | 76–140 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Ölüm Büyücüsü | 32–72 | 1–2 | 1–3 | 3–6 | 1–3 |
+| Mareşal | 64–124 | 2–5 | 1–3 | 1–3 | 1–3 |
+| Yol Bekçisi | 44–92 | 2–4 | 2–5 | 1–3 | 1–3 |
+| Yeminli Savaşçı | 68–132 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Sancaktar | 56–112 | 2–5 | 2–4 | 1–3 | 1–3 |
+| Büyü Kılıcı | 48–100 | 2–4 | 2–4 | 2–5 | 1–3 |
+| Tılsım Ustası | 32–70 | 1–2 | 1–3 | 3–6 | 1–4 |
+| Refakatçi | 64–120 | 2–5 | 1–3 | 1–2 | 1–3 |
+| Kervancı | 44–92 | 2–4 | 2–5 | 1–3 | 2–4 |
+| Engizitör | 52–104 | 2–4 | 1–3 | 2–5 | 1–3 |
+| İnfazcı | 72–136 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Simyacı | 36–68 | 1–2 | 2–4 | 3–5 | 1–3 |
+| Cüce | 72–120 | 2–4 | 1–2 | 1–2 | 1–3 |
+| Druid | 44–76 | 1–2 | 2–3 | 2–5 | 1–3 |
 
 ## Kişilik Sistemi
 
@@ -251,7 +107,32 @@ Bir kahramanın ayrıntılarında her değer bir sözcükle yazılır: 0,35'in a
 - 8. seviyenin altındaki kahramanlar bir uyarı bölgesi içindeki görevleri reddeder
 - Bir maceraperest en yüksek puanlı görevi, puanı 0.1'in üzerindeyse alır
 
----
+## Durum Sistemi
+
+Bir kahramanın ayrıntıları ne yaptığını söyler. **Boşta** iken yola çıkar — **Ödüle gidiyor**, **Keşfediyor**, **Devriye** ya da **Onarıyor** (yalnızca İnşaatçı) — ya da **Savaşıyor** durumuna geçer; savaştan sonra eve **Dönüyor**, ardından **Dinleniyor** ve sonra yeniden **Boşta** olur.
+
+## Konaklama Sistemi
+
+- Canı azalan maceracılar yeri olan en yakın yerde dinlenip iyileşir: kendi loncaları (onları tutan ya da taşındıkları lonca), bir han ya da yaban kampı. Kale yalnızca loncası olmayan kahramanı barındırır; loncası dolu olan orada yatak bekler. Neredeyse aynı yakınlıktaki yerlerden önce kendi loncası gelir (8 kare daha yakın sayılır); canını kurtarmak için kaçan en yakını seçer
+- Konaklayan maceraperestler **Dinleniyor** durumuna girer: haritadan kaybolur ve hasar almazlar
+- Her bina en fazla **3** konuk barındırabilir
+- Bir bina yıkılırsa, içindeki tüm konuklar anında dışarı bırakılır
+- Maceraperestler HP tamamen yenilendiğinde otomatik olarak konaklamadan ayrılır
+
+## Seviye Atlama Sistemi
+
+| Öğe | Açıklama |
+|-----|----------|
+| Maksimum seviye | 20 |
+| Temel XP | 40 XP (Seviye 2'ye ulaşmak için) |
+| Sonraki seviye için XP | 40, ilk seviyeden sonraki her seviye için 1,6 ile çarpılır (1. seviyede 40, 2. seviyede 64, 3. seviyede yaklaşık 102) |
+| Savaş damlaması | Her vuruş, öldürme XP'sinin 1/5'ini verir |
+| Paylaşılan öldürme | Bir öldürmenin altını ve XP'si, üstüne bir şey eklenmeden paylaşılır: son darbeyi vuran kahraman, başkaları pay alıyorsa %60'ını tutar; kalanı 6 kare içinde savaşan ya da 10 kare içinde son 30 saniyede başka bir kahramanla ilgilenen en çok 3 kahramana eşit olarak gider |
+| Görev XP | Keşif 15 XP, Savunma 25 XP, Öldürme 30 XP |
+
+Seviye atlandığında ana ve yan özellikler ile HP artar.
+
+**Yetenek ağacı**: bir sınıfın yetenekleri sabit sayıda yuva değil, bir ağaçtır: her yeteneğin öğrenildiği bir seviye vardır ve önce başka yetenekler gerektirebilir; ağaç, sınıfının yeteneği olduğu kadar büyüktür. Bir kahraman, seviyesinin ve öğrendiklerinin izin verdiği her yeteneği öğrenir. Paneli ağacı gösterir: sahip olduğu kalın, henüz gelecek olan geleceği seviyeyle birlikte gri, her biri gerektirdiği yeteneğin altında. (etkin) işaretli yeteneği kahraman kendisi kullanır; diğerleri sayılarını kalıcı olarak değiştirir. Her sınıfın tüm aktif becerileri 1. seviyeden itibaren kullanılabilir. Etkileri başlangıçta %50, 4. seviyede %75 ve 7. seviyede %100 olur. Bekleme süreleri değişmez.
 
 ## Kahramanların kendi yaşamı
 
@@ -302,8 +183,8 @@ Kalkan ve şifa, ağır zırhı yarmak için yine de hasar veren kahramanlara mu
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Kalkan Şövalyesi ×2, Hospitalye ×2, Kolcu ×2, Büyücü ×2 | Burç, Sığınak Tapınağı, Büyücü Kulesi | Kalkan örgüsü, Şifa disiplini | 7000 | 143.6–319 | 8 | 12.9–26.28 | 0 / 3, 222 / 140 |
-| 2 | Savaşçı ×2, Büyücü ×2, Kolcu ×4 | Kışla, Büyücü Kulesi, Kolcu Kulübesi | Savaş Taktikleri, Arkan Yakınlık | 7000 | 124.6–198.6 | 8 | 19.5–28.37 | 0 / 0, 0 / 0 |
+| 1 | Kalkan Şövalyesi ×2, Hospitalye ×2, Kolcu ×2, Büyücü ×2 | Burç, Sığınak Tapınağı, Büyücü Kulesi | Kalkan örgüsü, Şifa disiplini | 7000 | 80.6–122 | 8 | 33.42–46.49 | 77 / 66, 0 / 90 |
+| 2 | Savaşçı ×2, Büyücü ×2, Kolcu ×4 | Kışla, Büyücü Kulesi, Kolcu Kulübesi | Savaş Taktikleri, Arkan Yakınlık | 7000 | 80–174.6 | 8 | 26.49–49.59 | 0 / 0, 0 / 0 |
 
 #### Zehir kontrolü
 
@@ -311,8 +192,8 @@ Zehir ücretli şişe tüketir; arınma ve dağınık hedeflere karşı değer k
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Simyacı ×2, Kalkan Şövalyesi ×2, Hospitalye ×2, Kolcu ×2 | Simyacılar loncası, Burç, Sığınak Tapınağı, Arınma Sunağı | Aşındırıcı reaktifler, Kalkan örgüsü, Arındırma menzili | 7000 | 118.6–140.6 | 8 | 19.76–21.5 | 201 / 0, 30 / 0 |
-| 2 | Büyücü ×3, Kolcu ×3, Savaşçı ×2 | Büyücü Kulesi, Kolcu Kulübesi, Arınma Sunağı | Arkan Yakınlık, Keskin Gözler, Arındırma menzili | 7000 | 91.6–106.6 | 8 | 25.98–27.67 | 0 / 0, 0 / 0 |
+| 1 | Simyacı ×2, Kalkan Şövalyesi ×2, Hospitalye ×2, Kolcu ×2 | Simyacılar loncası, Burç, Sığınak Tapınağı, Arınma Sunağı | Aşındırıcı reaktifler, Kalkan örgüsü, Arındırma menzili | 7000 | 84–134 | 8 | 25.01–35.1 | 0 / 67, 62 / 49 |
+| 2 | Büyücü ×3, Kolcu ×3, Savaşçı ×2 | Büyücü Kulesi, Kolcu Kulübesi, Arınma Sunağı | Arkan Yakınlık, Keskin Gözler, Arındırma menzili | 7000 | 92.6–104.6 | 8 | 29.16–31.97 | 0 / 0, 0 / 0 |
 
 #### Menzilli kuleler
 
@@ -320,8 +201,8 @@ Kuleler sabit alanı korur; avcılar ve lağımcılar açıkta kalan arka saflar
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Muhafız ×2, Kolcu ×4, Yol Bekçisi ×2 | Muhafız Mevzisi, Kolcu Kulübesi, Geçiş Karakolu, Ok Kulesi, Ok Kulesi, Ayaz Kulesi, İşaret Ateşi | Don kafesi, İşaret mercekleri, Keskin Gözler | 7000 | 35.6–104.6 | 8 | 12.88–35.51 | 0 / 0, 0 / 0 |
-| 2 | Savaşçı ×3, Büyücü ×2, Kolcu ×3 | Kışla, Büyücü Kulesi, Ok Kulesi, Ayaz Kulesi | Savaş Taktikleri, Don kafesi | 7000 | 57.6–83.6 | 7 | 14.63–22.29 | 0 / 0, 0 / 0 |
+| 1 | Muhafız ×2, Kolcu ×4, Yol Bekçisi ×2 | Muhafız Mevzisi, Kolcu Kulübesi, Geçiş Karakolu, Ok Kulesi, Ok Kulesi, Ayaz Kulesi, İşaret Ateşi | Don kafesi, İşaret mercekleri, Keskin Gözler | 7000 | 60.6–74 | 8 | 18.57–22.28 | 0 / 19, 0 / 0 |
+| 2 | Savaşçı ×3, Büyücü ×2, Kolcu ×3 | Kışla, Büyücü Kulesi, Ok Kulesi, Ayaz Kulesi | Savaş Taktikleri, Don kafesi | 7000 | 72.6–86 | 8 | 17.79–23.28 | 0 / 0, 0 / 0 |
 
 #### Hayvanlı sefer
 
@@ -329,8 +210,8 @@ Yoldaş hayvanlar yaşayan bekçilerine bağlıdır; sağlam ön saflar ani hasa
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Hayvan Bekçisi ×3, İz Sürücü ×3, Kolcu ×2 | Hayvan Ocağı, Yaban kampı, Kolcu Kulübesi | Sürü eğitimi, Canavar muhafızı, İsabetli uçuş | 7000 | 33.4–226.6 | 8 | 15.63–51.77 | 0 / 0, 0 / 0 |
-| 2 | Savaşçı ×2, Kolcu ×3, Büyücü ×3 | Kışla, Kolcu Kulübesi, Büyücü Kulesi | Keskin Gözler, Savaş Taktikleri | 7000 | 74.6–142.6 | 8 | 18.79–24.92 | 0 / 0, 0 / 0 |
+| 1 | Hayvan Bekçisi ×3, İz Sürücü ×3, Kolcu ×2 | Hayvan Ocağı, Yaban kampı, Kolcu Kulübesi | Sürü eğitimi, Canavar muhafızı, İsabetli uçuş | 7000 | 64–74 | 8 | 34.32–35.44 | 0 / 0, 0 / 0 |
+| 2 | Savaşçı ×2, Kolcu ×3, Büyücü ×3 | Kışla, Kolcu Kulübesi, Büyücü Kulesi | Keskin Gözler, Savaş Taktikleri | 7000 | 64–72.6 | 8 | 30.34–32.45 | 0 / 0, 0 / 0 |
 
 #### Yakın dövüş akını
 
@@ -338,8 +219,8 @@ Hızlı bir yakın dövüş hücumu zehir bulutlarına ve çapraz ateşe açıkt
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Yeminli Savaşçı ×4, Sancaktar ×2, Kolcu ×2 | Savaş Salonu, Levazım Deposu, Kolcu Kulübesi | Kan yemini, Sancak muhafızı | 7000 | 60.6–63.6 | 7 | 20.28–25.3 | 0 / 0, 0 / 0 |
-| 2 | Savaşçı ×4, Büyücü ×2, Kolcu ×2 | Kışla, Büyücü Kulesi, Kolcu Kulübesi | Savaş Taktikleri, Demir Deri | 7000 | 43.6–108.6 | 8 | 18.49–24.38 | 0 / 0, 0 / 0 |
+| 1 | Yeminli Savaşçı ×4, Sancaktar ×2, Kolcu ×2 | Savaş Salonu, Levazım Deposu, Kolcu Kulübesi | Kan yemini, Sancak muhafızı | 7000 | 58–66 | 8 | 18.27–22.66 | 0 / 0, 0 / 0 |
+| 2 | Savaşçı ×4, Büyücü ×2, Kolcu ×2 | Kışla, Büyücü Kulesi, Kolcu Kulübesi | Savaş Taktikleri, Demir Deri | 7000 | 58.6–62 | 8 | 19.45–21.06 | 0 / 0, 0 / 0 |
 
 #### Kuşatma yarma
 
@@ -347,7 +228,14 @@ Kuşatma ikmali sınırlıdır; ikmal hattını koru ve takviyeler gelmeden ini 
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Sancaktar ×2, Yeminli Savaşçı ×2, Kolcu ×4 | Levazım Deposu, Savaş Salonu, Kolcu Kulübesi | Kuşatma ikmali, Kan yemini | 7000 | 51.6–102 | 8 | 42.12–81.96 | 0 / 0, 0 / 0 |
-| 2 | Kolcu ×4, Savaşçı ×2, Büyücü ×2 | Kolcu Kulübesi, Kışla, Büyücü Kulesi | Keskin Gözler, Savaş Taktikleri | 7000 | 58.6–171 | 8 | 27.89–71.19 | 0 / 0, 0 / 0 |
+| 1 | Sancaktar ×2, Yeminli Savaşçı ×2, Kolcu ×4 | Levazım Deposu, Savaş Salonu, Kolcu Kulübesi | Kuşatma ikmali, Kan yemini | 7000 | 98–102 | 8 | 46.89–46.99 | 0 / 0, 0 / 0 |
+| 2 | Kolcu ×4, Savaşçı ×2, Büyücü ×2 | Kolcu Kulübesi, Kışla, Büyücü Kulesi | Keskin Gözler, Savaş Taktikleri | 7000 | 94–96.6 | 8 | 46.39–48.23 | 0 / 0, 0 / 0 |
 
 <!-- END COMBAT PAIRINGS -->
+
+## Sırada ne var?
+
+- [Gelir hazineye ne zaman ulaşır?](equipment.md)
+- [Geri çekilmek mümkün mü?](../systems/combat.md)
+- [Araştırmayı nereden satın alırım?](../systems/research.md)
+- [Wayward Crown](../index.md)

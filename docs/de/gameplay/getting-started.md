@@ -1,119 +1,23 @@
 ---
 title: "Erste Schritte"
+description: "Was baue ich zuerst?"
 ---
 
-## Deine Rolle
+## Was baue ich zuerst?
 
-Du bist der Verwalter von Wayward Crown. Du **kannst** die Bewegungen oder Angriffe von Abenteurern nicht direkt steuern — sie handeln autonom basierend auf ihrer Persönlichkeit, ihren Bedürfnissen und ihrem aktuellen Zustand.
+1. Helden kommen von selbst, sofern du ihnen ein Dach baust. Öffne links das Gebäudemenü (F1) und errichte nahe der Burg eine Gilde wie eine Kaserne, eine Waldläuferhütte oder einen Magierturm. Rekruten treffen automatisch ein.
 
-Was du tun kannst:
+2. Setze eine Auftragsfahne, um deinen Preis zu nennen. Öffne das Auftragsmenü, klicke auf „Auftrag setzen“ und dann auf ein Feld, einen Feind oder ein Lager auf der Karte. Helden entscheiden selbst, ob das Gold das Risiko lohnt; wähle die Fahne aus, um zu sehen, wer annimmt und warum der Rest ablehnt.
 
-- **Auftragsflaggen** platzieren, um Abenteurer mit Goldbelohnungen an bestimmte Orte zu locken
-- **Gebäude** errichten, um bestimmte Klassen zu rekrutieren und Ausrüstung sowie Rastplätze bereitzustellen
-- **Geländearbeiten** Feld für Feld auf der Seite „Gelände“ anordnen: Straßen, Berge, Graben unter der Erde, Gras, Bäume und Blumen, erledigt von Dorfbewohnern, Zwergen und Druiden
-- Fähigkeiten in der **Bibliothek** erforschen, um alle Abenteurer zu stärken
-- Die **Wirtschaft** verwalten, um Einnahmen und Ausgaben im Gleichgewicht zu halten, damit die Gilde funktionsfähig bleibt
+3. Helden geben ihr eigenes Gold in deinen Läden aus; der Anteil der Krone wartet in der jeweiligen Kasse, bis ein Steuereintreiber ihn heimträgt. Baue einen Markt nahe der Burg: Er erwirtschaftet zusätzlich eigenes Gold in seine Kasse.
 
----
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
-## Dein erstes Spiel
+[Gebäude](buildings.md)  ·  [Auftragssystem](bounties.md)  ·  [Kampagnenmodus](../systems/campaigns.md)
 
-Das Hauptmenü hat zwei Spalten. Jeder Eintrag ist eine Kachel: ein Bild mit einer kurzen Beschriftung darunter. Fährst du mit der Maus darüber, siehst du den vollen Namen und die Zifferntaste dazu. Vorn steht **Spielen**, aufgeteilt in drei Karten: **Erste Schritte** (Tutorial und Story-Kampagne), **Spielarten** (Herausforderungen, Kampfzusammenstellungen, Bosskämpfe, Expedition, Kampagnen und freies Spiel) und **Weiterspielen** (Laden). **Werkzeuge** hat eine eigene Karte mit den Editoren, den Plugins, dem Workshop und dem Asset-Betrachter. Einstellungen, Lizenzen und Beenden stehen unten in einer Reihe kleinerer Knöpfe. **Kampagnen** zeigt dir alle Kampagnen, die du hast; such dir eine aus, und sie öffnet sich auf ihrer Pergamentkarte. Mit der Tastatur gehst du mit den Pfeiltasten von Knopf zu Knopf, Enter öffnet, 1–9 öffnen die ersten neun, und Esc fragt wie der Knopf „Beenden“ nach, bevor das Spiel endet.
+</nav>
 
-### 1. Erste Bauphase
-
-Du startest das Spiel mit **1.500 Gold** und einer Burg. Baue in dieser Reihenfolge:
-
-1. **Kaserne** (150g) — Rekrutiert Krieger, deine grundlegendste Kampftruppe
-2. **Markt** (300g) — Liefert ein stetiges Steuereinkommen
-3. **Gasthaus** (120g) — Ermöglicht verletzten Abenteurern Rast und HP-Regeneration
-4. **Wachposten** (120g) — Rekrutiert Wachen, die Gebäude patrouillieren und schützen
-
-Im Baumenü (F1) ist jedes Gebäude eine kurze Zeile: Bild, Name und Preis. Fahr mit dem Mauszeiger darüber, um zu lesen, wofür es da ist, oder schalte **Details** neben der Suche ein, dann steht es unter jedem Namen.
-
-:::tip[Tipps zur Gebäudeplatzierung]
-Beim Platzieren von Gebäuden erscheint eine Bauplanvorschau: **Blau** bedeutet, der Standort ist gültig, **Rot** bedeutet, er ist es nicht. Gebäude brauchen erforschten, trockenen Boden, mindestens 14 Felder Abstand zur Burg und 3 Felder zu anderen Gebäuden.
-:::
-
-### 2. Aufträge veröffentlichen
-
-Öffne links die Seite „Aufträge“ (F2), um Flaggen auf der Karte zu platzieren:
-
-- **Erkundungsauftrag** — Enthüllt den Nebel des Krieges und entdeckt neue Gebiete
-- **Tötungsauftrag** — Schickt Abenteurer los, um ein bestimmtes Ziel zu eliminieren
-- **Verteidigungsauftrag** — Weist Abenteurer zu, eines deiner Gebäude oder die Burg zu patrouillieren und zu bewachen
-
-:::note[Auftragsbelohnungen]
-Je höher die Belohnung, desto mehr Abenteurer sind bereit, den Auftrag anzunehmen. Behalte aber dein Budget im Auge!
-:::
-
-### 3. Beobachten und Anpassen
-
-Abenteurer werden automatisch:
-
-- Tränke und Ausrüstung in Läden nahe der Burg kaufen
-- Aufträge annehmen, die zu ihrer Persönlichkeit passen
-- Feinde im Kampf angreifen, wenn sie auf sie treffen
-- Zur Rast zurückkehren, wenn ihre HP niedrig sind
-- Unbekannte Gebiete erkunden und Schatzkisten plündern
-
-### 4. Auf Bedrohungen reagieren
-
-Im Spielverlauf treten verschiedene Zufallsereignisse auf:
-
-- **Monsterinvasion**: Eine große Feindwelle greift die Burg an
-- **Blutmond**: Feindliche Angriffskraft steigt
-- **Drachennest**: Ein Drachennest erscheint in der Ferne und muss zerstört werden
-
-Stelle sicher, dass du genügend Kämpfer und Pfeiltürme zur Verteidigung hast!
-
----
-
-## Wirtschaftsmanagement
-
-### Einnahmequellen
-
-| Quelle | Betrag | Häufigkeit |
-|--------|--------|-----------|
-| Markteinkommen | 30g × Marktstufe | Alle 72 Sekunden Spielzeit |
-| Steuer | 20% dessen, was Abenteurer ausgeben oder verdienen | Wenn Abenteurer kaufen, studieren, töten oder Truhen öffnen |
-
-Steuern und Markteinkommen warten in der Kasse des Gebäudes, bis ein Steuereintreiber sie zur Burg trägt.
-
-### Hauptausgaben
-
-| Posten | Kosten |
-|--------|--------|
-| Gebäudebau | 0 – 300g (jedes weitere Exemplar eines Typs kostet 50% mehr) |
-| Gebäude-Upgrades | 140 – 600g |
-| Auftragsbelohnungen | Individuell (Standard 200g) |
-| Fähigkeitsforschung | 150 – 900g |
-| Geländearbeiten | 4 – 25 G pro Feld (alles zurück, wenn man vor der Arbeit zurücknimmt) |
-
-:::caution[Warnung]
-Die Gilde kann nicht funktionieren, wenn die Ausgaben die Einnahmen übersteigen. Priorisiere den Bau von Märkten, um einen stabilen Einkommensstrom zu sichern.
-:::
-
----
-
-## Schwierigkeitseinstellungen
-
-Du kannst folgende Einstellungen beim Start eines neuen Spiels anpassen:
-
-| Einstellung | Beschreibung | Standard |
-|-------------|-------------|---------|
-| Feindverhältnis | Anzahl der Feinde pro Abenteurer | 2 |
-| Feind-HP-Multiplikator | HP-Multiplikator der Feinde | 1.0x |
-| Gold-Multiplikator | Gold-Einnahmen-Multiplikator | 1.0x |
-| Feindliche Festungen | Anzahl feindlicher Festungen auf der Karte | 3 |
-| Kartengröße | Kantenlänge der Karte (250 – 1000) | 1000 |
-| Sandkasten-Festungsvolk | Beschränkt die erzeugten Festungen auf ein Volk | Beliebig |
-| Sandkasten-Schwierigkeit | Leicht, Normal oder Schwer: ein Angreifer weniger oder zwei mehr in jedem Raubzug eines Unterschlupfs | Normal |
-| Boss-Herausforderung | Häuptling Knirschzahn kommt einmal, nach 20 Minuten | Aus |
-
-Leicht und Schwer ändern nie die Lebenspunkte der Feinde: Leicht nimmt jedem Raubzug eines Unterschlupfs einen Angreifer, Schwer gibt ihm zwei mehr; in einem Kampagnenlevel, dessen Schwierigkeit im Missionsbildschirm gewählt wird, hat eine geskriptete Welle außerdem 75% oder 125% ihrer Größe, und das Level beginnt mit 125% oder 85% seines Goldes. Steht keine Gilde mehr und fehlt das Gold für eine neue, gleicht die Krone die Differenz aus (höchstens einmal alle fünf Minuten). Die Schwierigkeit legt auch fest, wie lange das Königreich Zeit hat, sich auf selbst verursachten Druck vorzubereiten, die ruhige Anfangszeit ebenso wie die Vorwarnung vor einem Rudel: 125 % der üblichen Zeit auf Leicht, 80 % auf Schwer. Die Warnung kommt immer.
-
----
+Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad drehen zum Zoomen.
 
 ## Steuerung
 
@@ -170,3 +74,27 @@ Leicht und Schwer ändern nie die Lebenspunkte der Feinde: Leicht nimmt jedem Ra
 Jede Taste oben außer Esc lässt sich unter Einstellungen > Tasten ändern; eine Taste, die zwei Aktionen hat, gilt für die erste in der Liste, und die Einstellungen sagen es; eine schon belegte Taste wird abgelehnt. Eine Ziffer des Ziffernblocks zählt als die Ziffer. Eine gehaltene Taste wirkt nur einmal.
 
 Ein kurzer Hinweis kommt, wenn zum ersten Mal etwas Neues möglich ist: eine Baustelle, eine zu leerende Kasse, ein Auftrag, den niemand annimmt, eine Burg, die ausgebaut werden kann, ein Weg zur Wahl, eine Spezialisierung zur Wahl, ein bereiter Zauber. Jeder kommt einmal, steht in der Chronik zum Nachlesen, die Ratgeber-Einstellung hält ihn aus den Meldungen, und Einstellungen > Hinweise erneut zeigen holt alle zurück. Spätere kommen mit den Systemen, zu denen sie gehören: die Kartenebenen, sobald ein Unterschlupf bekannt ist, die Reihenfolge der Arbeiten, wenn sich Arbeiten stauen, gebundenes Gold, selbst verursachter Druck, ein Held, dessen Gilde fort ist, ein Held, der ans Gehen denkt.
+
+## Schwierigkeitseinstellungen
+
+Du kannst folgende Einstellungen beim Start eines neuen Spiels anpassen:
+
+| Einstellung | Beschreibung | Standard |
+|-------------|-------------|---------|
+| Feindverhältnis | Anzahl der Feinde pro Abenteurer | 2 |
+| Feind-HP-Multiplikator | HP-Multiplikator der Feinde | 1.0x |
+| Gold-Multiplikator | Gold-Einnahmen-Multiplikator | 1.0x |
+| Feindliche Festungen | Anzahl feindlicher Festungen auf der Karte | 3 |
+| Kartengröße | Kantenlänge der Karte (250 – 1000) | 1000 |
+| Sandkasten-Festungsvolk | Beschränkt die erzeugten Festungen auf ein Volk | Beliebig |
+| Sandkasten-Schwierigkeit | Leicht, Normal oder Schwer: ein Angreifer weniger oder zwei mehr in jedem Raubzug eines Unterschlupfs | Normal |
+| Boss-Herausforderung | Häuptling Knirschzahn kommt einmal, nach 20 Minuten | Aus |
+
+Leicht und Schwer ändern nie die Lebenspunkte der Feinde: Leicht nimmt jedem Raubzug eines Unterschlupfs einen Angreifer, Schwer gibt ihm zwei mehr; in einem Kampagnenlevel, dessen Schwierigkeit im Missionsbildschirm gewählt wird, hat eine geskriptete Welle außerdem 75% oder 125% ihrer Größe, und das Level beginnt mit 125% oder 85% seines Goldes. Steht keine Gilde mehr und fehlt das Gold für eine neue, gleicht die Krone die Differenz aus (höchstens einmal alle fünf Minuten). Die Schwierigkeit legt auch fest, wie lange das Königreich Zeit hat, sich auf selbst verursachten Druck vorzubereiten, die ruhige Anfangszeit ebenso wie die Vorwarnung vor einem Rudel: 125 % der üblichen Zeit auf Leicht, 80 % auf Schwer. Die Warnung kommt immer.
+
+## Weiterlesen
+
+- [Warum steht die Baustelle still?](buildings.md)
+- [Warum nimmt niemand den Auftrag an?](bounties.md)
+- [Was verlangt die nächste Mission?](../systems/campaigns.md)
+- [Wayward Crown](../index.md)

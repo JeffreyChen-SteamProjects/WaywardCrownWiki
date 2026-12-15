@@ -10,3 +10,55 @@
   --sl-color-accent: #5e35b1;
   --sl-color-accent-high: #311b92;
 }
+
+/* A wider reading column fits class and encounter tables on desktop. */
+:root { --sl-content-width: 54rem; }
+.sl-markdown-content .guide-links {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .35rem .75rem;
+  padding: .65rem 1rem;
+  background: var(--sl-color-accent-low);
+  border-inline-start: .2rem solid var(--sl-color-accent);
+  border-radius: .3rem;
+}
+.sl-markdown-content .guide-links a {
+  color: var(--sl-color-accent-high);
+  margin: 0;
+  text-underline-offset: .2em;
+}
+.sl-markdown-content .table-search {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  max-width: 100%;
+  font-weight: 600;
+}
+.sl-markdown-content .table-search input {
+  margin: 0;
+  width: min(14rem, 42vw);
+  padding: .35rem .6rem;
+  border-radius: .4rem;
+  border: 1px solid var(--sl-color-gray-3);
+  background: var(--sl-color-bg);
+  font: inherit;
+  font-weight: 400;
+  color: var(--sl-color-white);
+}
+.table-search + output {
+  margin-inline-start: .75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--sl-color-gray-2);
+  white-space: nowrap;
+}
+.sl-markdown-content thead { background: var(--sl-color-bg-sidebar); }
+.sl-markdown-content tbody tr:nth-child(even of :not([hidden])) { background: var(--sl-color-bg-sidebar); }
+.sl-markdown-content tbody tr:hover { background: var(--sl-color-accent-low); }
+.sl-markdown-content td { vertical-align: top; }
+.sl-markdown-content td:has(strong) { min-width: 7rem; }
+.sl-markdown-content tr[hidden] { display: none; }
+@media print {
+  .table-search, .table-search + output { display: none !important; }
+  .sl-markdown-content tr[hidden] { display: table-row; }
+}

@@ -1,229 +1,85 @@
 ---
 title: "Avventurieri"
+description: "Perché un eroe lascia il gruppo?"
 ---
 
-Gli avventurieri sono il cuore del gioco. Hanno libero arbitrio e prendono decisioni in base alla loro personalità, ai bisogni e allo stato attuale.
+## Perché un eroe lascia il gruppo?
 
----
+1. Gli eroi che combattono fianco a fianco si ricordano l'uno dell'altro. Controlla il pannello di un eroe per vederne i compagni e lo stato; i compagni si guardano le spalle.
+
+2. Un eroe ha perso la propria gilda. Il castello lo ospita per breve tempo; offrigli una gilda della sua classe con un posto libero, oppure se ne andrà. Controlla i Registri (L) per vedere gli eroi senza tetto.
+
+3. Un eroe sta valutando di andarsene. Il suo pannello mostra il motivo e quanto attenderà; controlla i Registri (L) per elencare chiunque abbia dato il preavviso.
+
+<nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
+
+[Equipaggiamento e negozi](equipment.md)  ·  [Sistema di combattimento](../systems/combat.md)  ·  [Ricerche e abilità](../systems/research.md)
+
+</nav>
 
 ## Panoramica delle classi
-
-| Classe | Stat primaria | L'attacco scala con | Gittata d'attacco | Edificio di reclutamento | Caratteristiche |
-|--------|--------------|--------------------|--------------------|--------------------------|-----------------|
-| **Guerriero** | STR | Forza | 3 | Caserma | HP alti, attacco alto, combatte da vicino |
-| **Mago** | INT | Intelligenza | 12 | Torre del mago | Attacchi magici a distanza, HP bassi |
-| **Ranger** | AGI | Agilità | 11 | Capanna del ranger | Attacchi con arco a distanza, alta curiosità |
-| **Guardia** | STR | Forza | 3 | Posto di guardia | Pattuglia gli edifici della città, non lascia mai la città |
-| **Costruttore** | AGI | — | 3 | Gilda dei costruttori | Ripara gli edifici; combatte solo il mostro che lo attacca |
-| **Ladro** | AGI | Agilità | 3 | Gilda dei ladri | Avido ed elusivo, HP bassi |
-
-:::note[Gittata d'attacco]
-Il Ranger (frecce), il Mago (palle di fuoco), il Battistrada (giavellotti), la Guardia delle Strade (dardi di balestra) e l'Adepto (schegge di luce) attaccano con proiettili, ciascuno con il proprio. Le altre classi che combattono lo fanno in mischia: colpiscono fino a 3 caselle di distanza e infliggono danno doppio.
-:::
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
 Tutte le classi di eroi del gioco, scritte dai suoi dati: le sei che ogni regno recluta e quelle reclutate dagli edifici propri di una via del castello.
 
 | Classe | Via del castello | Reclutata in | Salute | Attacco | Portata d'attacco | Abilità |
 |---|---|---|---|---|---|---|
-| **Guerriero** | — | Caserma | 70–150 | FOR | 3 | Colpo potente, Muro di scudi, Berserker, Signore della guerra, Grido di guerra |
-| **Mago** | — | Torre del mago | 25–65 | INT | 12 | Dardo infuocato, Scudo di mana, Fulmine a catena, Arcimago, Tornado di fuoco |
-| **Ranger** | — | Capanna del ranger | 45–100 | AGI | 11 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Rompivento |
-| **Guardia** | — | Posto di guardia | 50–120 | FOR | 3 | Vigilanza, Fortifica, Provocazione, Bastione, Guardia ravvicinata |
-| **Costruttore** | — | Gilda dei costruttori | 30–70 | — | 3 | Riparazione rapida, Rinforzo, Maestria artigiana, Architetto, Riparazione d'emergenza |
-| **Ladro** | — | Gilda dei ladri | 35–80 | AGI | 3 | Pugnalata alle spalle, Evasione, Borseggiatore, Danza delle ombre, Dileguarsi |
-| **Cavaliere dello Scudo** | Guardiano | Bastione | 90–170 | FOR | 3 | Vigilanza, Muro di scudi, Provocazione, Bastione, Scudo del Giuramento, Giuramento del Sostituto, Alla Riscossa |
-| **Ospitaliere** | Guardiano | Santuario | 50–100 | INT | 3 | Vigilanza, Scudo di mana, Fortifica, Bastione, Preghiera Risanatrice |
-| **Battistrada** | Terre selvagge | Campo selvaggio | 50–105 | AGI | 11 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Marchio del Cacciatore |
-| **Custode delle Bestie** | Terre selvagge | Rifugio delle Bestie | 65–135 | FOR | 3 | Colpo potente, Evasione, Berserker, Occhio d'aquila, Assalto del Falco, Seguire la Pista, Compagno Animale, Copertura del Compagno, Soccorso alle Erbe |
-| **Cavaliere Sepolcrale** | Non morto | Ossario | 95–175 | FOR | 3 | Colpo potente, Muro di scudi, Berserker, Signore della guerra, Armatura d'Ossa |
-| **Negromante** | Non morto | Cripta | 40–90 | INT | 3 | Dardo infuocato, Scudo di mana, Fulmine a catena, Arcimago, Sigillo dell'Avvizzimento, Guardia d'Ossa, Debito d'Anima |
-| **Maresciallo** | Ordine | Gendarmeria | 80–155 | FOR | 3 | Vigilanza, Muro di scudi, Provocazione, Signore della guerra, Blocco, Ordine di Adunata, Ronda d'Allarme |
-| **Guardia delle Strade** | Ordine | Posto di Pedaggio | 55–115 | AGI | 10 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Scorta del Convoglio |
-| **Giurato** | Valore | Sala della Guerra | 85–165 | FOR | 3 | Colpo potente, Evasione, Berserker, Signore della guerra, Colpo Squarciante, Assalto alle Mura, Frenesia di Sangue |
-| **Alfiere** | Valore | Intendenza | 70–140 | FOR | 3 | Colpo potente, Muro di scudi, Provocazione, Signore della guerra, Ruggito Indomito |
-| **Lama Arcana** | Arcano | Accademia | 60–125 | INT | 3 | Dardo infuocato, Evasione, Fulmine a catena, Arcimago, Luce Lacerante, Passo di Fase, Risposta Runica |
-| **Adepto** | Arcano | Guglia | 40–88 | INT | 11 | Dardo infuocato, Scudo di mana, Fulmine a catena, Arcimago, Custodia Runica |
-| **Scorta** | Commercio | Gilda Mercantile | 80–150 | FOR | 3 | Vigilanza, Muro di scudi, Provocazione, Bastione, Guardia del Carico, Marcia Forzata, Servizio di Scorta |
-| **Carovaniere** | Commercio | Deposito | 55–115 | AGI | 3 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Segno di Rotta |
-| **Inquisitore** | Tirannia | Tribunale | 65–130 | INT | 3 | Dardo infuocato, Scudo di mana, Provocazione, Arcimago, Marchio del Terrore, Giuramento di Ferro |
-| **Esattore di Ferro** | Tirannia | Ufficio dei Tributi | 90–170 | FOR | 3 | Colpo potente, Muro di scudi, Berserker, Signore della guerra, Verdetto delle Catene |
-| **Alchimista** | — | Gilda degli alchimisti | 45–85 | INT | 8 | Dardi misurati, Grembiule da campo, Miscela precisa, Maestro distillatore, Alchimia da campo |
-| **Nano** | — | Sala dei nani | 90–150 | FOR | 3 | Nato dalla pietra, Barba di ferro, Ritmo del martello, Cuore della montagna, Spaccaterra, Pelle di pietra |
-| **Druido** | — | Bosco druidico | 55–95 | INT | 8 | Pelle di corteccia, Vigore selvaggio, Tempesta di foglie, Cuore del bosco, Radici avviluppanti, Rigenerazione, Scoppio di spine |
+| **Guerriero** | — | Caserma | 56–120 | FOR | 3 | Colpo potente, Muro di scudi, Berserker, Signore della guerra, Grido di guerra |
+| **Mago** | — | Torre del mago | 20–52 | INT | 12 | Dardo infuocato, Scudo di mana, Fulmine a catena, Arcimago, Tornado di fuoco |
+| **Ranger** | — | Capanna del ranger | 36–80 | AGI | 11 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Rompivento |
+| **Guardia** | — | Posto di guardia | 40–96 | FOR | 3 | Vigilanza, Fortifica, Provocazione, Bastione, Guardia ravvicinata |
+| **Costruttore** | — | Gilda dei costruttori | 24–56 | — | 3 | Riparazione rapida, Rinforzo, Maestria artigiana, Architetto, Riparazione d'emergenza |
+| **Ladro** | — | Gilda dei ladri | 28–64 | AGI | 3 | Pugnalata alle spalle, Evasione, Borseggiatore, Danza delle ombre, Dileguarsi |
+| **Cavaliere dello Scudo** | Guardiano | Bastione | 72–136 | FOR | 3 | Vigilanza, Muro di scudi, Provocazione, Bastione, Scudo del Giuramento, Giuramento del Sostituto, Alla Riscossa |
+| **Ospitaliere** | Guardiano | Santuario | 40–80 | INT | 3 | Vigilanza, Scudo di mana, Fortifica, Bastione, Preghiera Risanatrice |
+| **Battistrada** | Terre selvagge | Campo selvaggio | 40–84 | AGI | 11 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Marchio del Cacciatore |
+| **Custode delle Bestie** | Terre selvagge | Rifugio delle Bestie | 52–108 | FOR | 3 | Colpo potente, Evasione, Berserker, Occhio d'aquila, Assalto del Falco, Seguire la Pista, Compagno Animale, Copertura del Compagno, Soccorso alle Erbe |
+| **Cavaliere Sepolcrale** | Non morto | Ossario | 76–140 | FOR | 3 | Colpo potente, Muro di scudi, Berserker, Signore della guerra, Armatura d'Ossa |
+| **Negromante** | Non morto | Cripta | 32–72 | INT | 3 | Dardo infuocato, Scudo di mana, Fulmine a catena, Arcimago, Sigillo dell'Avvizzimento, Guardia d'Ossa, Debito d'Anima |
+| **Maresciallo** | Ordine | Gendarmeria | 64–124 | FOR | 3 | Vigilanza, Muro di scudi, Provocazione, Signore della guerra, Blocco, Ordine di Adunata, Ronda d'Allarme |
+| **Guardia delle Strade** | Ordine | Posto di Pedaggio | 44–92 | AGI | 10 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Scorta del Convoglio |
+| **Giurato** | Valore | Sala della Guerra | 68–132 | FOR | 3 | Colpo potente, Evasione, Berserker, Signore della guerra, Colpo Squarciante, Assalto alle Mura, Frenesia di Sangue |
+| **Alfiere** | Valore | Intendenza | 56–112 | FOR | 3 | Colpo potente, Muro di scudi, Provocazione, Signore della guerra, Ruggito Indomito |
+| **Lama Arcana** | Arcano | Accademia | 48–100 | INT | 3 | Dardo infuocato, Evasione, Fulmine a catena, Arcimago, Luce Lacerante, Passo di Fase, Risposta Runica |
+| **Adepto** | Arcano | Guglia | 32–70 | INT | 11 | Dardo infuocato, Scudo di mana, Fulmine a catena, Arcimago, Custodia Runica |
+| **Scorta** | Commercio | Gilda Mercantile | 64–120 | FOR | 3 | Vigilanza, Muro di scudi, Provocazione, Bastione, Guardia del Carico, Marcia Forzata, Servizio di Scorta |
+| **Carovaniere** | Commercio | Deposito | 44–92 | AGI | 3 | Tiro preciso, Evasione, Tiro multiplo, Occhio d'aquila, Segno di Rotta |
+| **Inquisitore** | Tirannia | Tribunale | 52–104 | INT | 3 | Dardo infuocato, Scudo di mana, Provocazione, Arcimago, Marchio del Terrore, Giuramento di Ferro |
+| **Esattore di Ferro** | Tirannia | Ufficio dei Tributi | 72–136 | FOR | 3 | Colpo potente, Muro di scudi, Berserker, Signore della guerra, Verdetto delle Catene |
+| **Alchimista** | — | Gilda degli alchimisti | 36–68 | INT | 8 | Dardi misurati, Grembiule da campo, Miscela precisa, Maestro distillatore, Alchimia da campo |
+| **Nano** | — | Sala dei nani | 72–120 | FOR | 3 | Nato dalla pietra, Barba di ferro, Ritmo del martello, Cuore della montagna, Spaccaterra, Pelle di pietra |
+| **Druido** | — | Bosco druidico | 44–76 | INT | 8 | Pelle di corteccia, Vigore selvaggio, Tempesta di foglie, Cuore del bosco, Radici avviluppanti, Rigenerazione, Scoppio di spine |
 <!-- hero-classes:end -->
-
----
 
 ## Statistiche dettagliate
 
-### Guerriero
-
-| Stat | Intervallo |
-|------|-----------|
-| HP | 70 – 150 |
-| STR | 8 – 22 |
-| AGI | 3 – 12 |
-| INT | 1 – 8 |
-| LCK | 1 – 10 |
-
-**Tendenze della personalità**: Gloria alta (0,5–1,0), Avidità moderata (0,2–0,8), Curiosità bassa (0,0–0,2)
-
-**Albero delle abilità**:
-
-| Livello | Abilità | Effetto |
-|---------|---------|---------|
-| 3 | Colpo potente | Attacco ×1,15 |
-| 6 | Muro di scudi | Difesa +5 |
-| 10 | Berserker | Attacco ×1,3, HP ×0,9 |
-| 15 | Signore della guerra | Attacco ×1,5, Difesa +8 |
-
-### Mago
-
-| Stat | Intervallo |
-|------|-----------|
-| HP | 25 – 65 |
-| STR | 1 – 3 |
-| AGI | 1 – 8 |
-| INT | 12 – 28 |
-| LCK | 3 – 14 |
-
-**Tendenze della personalità**: Sicurezza alta (0,3–0,9), Curiosità moderata (0,1–0,3)
-
-**Albero delle abilità**:
-
-| Livello | Abilità | Effetto |
-|---------|---------|---------|
-| 3 | Dardo infuocato | Attacco +5 |
-| 6 | Scudo di mana | Difesa +4 |
-| 10 | Fulmine a catena | Attacco ×1,4 |
-| 15 | Arcimago | Attacco ×1,6, Attacco +8 |
-
-### Ranger
-
-| Stat | Intervallo |
-|------|-----------|
-| HP | 45 – 100 |
-| STR | 4 – 14 |
-| AGI | 8 – 20 |
-| INT | 3 – 12 |
-| LCK | 3 – 14 |
-
-**Tendenze della personalità**: Curiosità molto alta (0,7–1,0), Sicurezza bassa (0,0–0,4)
-
-**Albero delle abilità**:
-
-| Livello | Abilità | Effetto |
-|---------|---------|---------|
-| 3 | Tiro preciso | Attacco +4 |
-| 6 | Evasione | Tasso di schivata +15% |
-| 10 | Tiro multiplo | Attacco ×1,35 |
-| 15 | Occhio d'aquila | Attacco ×1,5, Tasso critico +20% |
-
-### Guardia
-
-| Stat | Intervallo |
-|------|-----------|
-| HP | 50 – 120 |
-| STR | 3 – 10 |
-| AGI | 2 – 8 |
-| INT | 1 – 5 |
-| LCK | 1 – 6 |
-
-**Tendenze della personalità**: Sicurezza molto alta (0,5–1,0), nessuna Curiosità
-
-**Comportamento speciale**: Assegnata automaticamente a pattugliare gli edifici; non abbandonerà il proprio posto per inseguire nemici distanti.
-
-**Albero delle abilità**:
-
-| Livello | Abilità | Effetto |
-|---------|---------|---------|
-| 3 | Vigilanza | Difesa +3 |
-| 6 | Fortifica | HP ×1,2 |
-| 10 | Provocazione | Difesa +6, Attacco +3 |
-| 15 | Bastione | HP ×1,4, Difesa +10 |
-
-### Costruttore
-
-| Stat | Intervallo |
-|------|-----------|
-| HP | 30 – 70 |
-| STR | 1 – 6 |
-| AGI | 4 – 14 |
-| INT | 2 – 8 |
-| LCK | 2 – 10 |
-
-**Tendenze della personalità**: Sicurezza molto alta (0,8–1,0), nessuna Curiosità, nessuna Gloria
-
-**Comportamento speciale**: Non combatte mai di sua iniziativa, solo il mostro che lo attacca. Si reca automaticamente agli edifici danneggiati per ripararli.
-
-**Albero delle abilità**:
-
-| Livello | Abilità | Effetto |
-|---------|---------|---------|
-| 3 | Riparazione rapida | Velocità di riparazione ×1,3 |
-| 6 | Rinforzo | Velocità di riparazione ×1,5 |
-| 10 | Maestria artigiana | Velocità di riparazione ×2,0 |
-| 15 | Architetto | Velocità di riparazione ×2,5, HP ×1,3 |
-
-### Ladro
-
-| Stat | Intervallo |
-|------|-----------|
-| HP | 35 – 80 |
-| STR | 4 – 12 |
-| AGI | 12 – 30 |
-| INT | 3 – 12 |
-| LCK | 6 – 18 |
-
-**Tendenze della personalità**: Avidità molto alta (0,75–1,0), Sicurezza alta (0,5–1,0), Curiosità moderata (0,3–0,7), Gloria bassa (0,0–0,3)
-
-**Comportamento speciale**: La sua difesa è la schivata (10% + 1% per punto di AGI) anziché gli HP, e la sua avidità lo spinge verso le taglie meglio pagate.
-
-**Albero delle abilità**:
-
-| Livello | Abilità | Effetto |
-|---------|---------|---------|
-| 3 | Pugnalata alle spalle | Tasso critico +12% |
-| 6 | Evasione | Tasso di schivata +10% |
-| 10 | Borseggiatore | Tasso critico +20%, Attacco ×1,15 |
-| 15 | Danza delle ombre | Tasso di schivata +18%, Attacco ×1,35 |
-
----
-
-## Sistema di stati
-
-I dettagli di un eroe dicono che cosa sta facendo. Da **Inattivo** parte **In viaggio verso la taglia**, in **Esplorazione**, **In pattuglia** o in **Riparazione** (solo il Costruttore), oppure entra **In combattimento**; dopo uno scontro è **In ritorno** verso casa, poi **A riposo**, e infine di nuovo **Inattivo**.
-
----
-
-## Sistema di alloggio
-
-- Gli avventurieri vanno a riposare e curarsi con pochi PF nel luogo più vicino con posto: la loro gilda (quella che li ha reclutati o quella in cui si sono trasferiti), una locanda o un accampamento selvaggio. Il castello ospita solo un eroe senza gilda; chi ha la gilda piena vi aspetta un letto. Tra luoghi quasi ugualmente vicini viene prima la loro gilda (conta 8 caselle più vicina); chi fugge per salvarsi prende il più vicino
-- Gli avventurieri in alloggio risultano **A riposo**: scompaiono dalla mappa e diventano invulnerabili
-- Ogni edificio può ospitare fino a **3** alloggiati
-- Se un edificio viene distrutto, tutti gli alloggiati al suo interno vengono immediatamente rilasciati
-- Gli avventurieri lasciano automaticamente l'alloggio una volta che i loro HP sono completamente ripristinati
-
----
-
-## Sistema di livellamento
-
-| Voce | Descrizione |
-|------|-------------|
-| Livello massimo | 20 |
-| XP base | 40 XP (per raggiungere il Lv. 2) |
-| XP per il livello successivo | 40, moltiplicato per 1,6 per ogni livello oltre il primo (40 al livello 1, 64 al livello 2, circa 102 al livello 3) |
-| XP per uccisione | Varia in base al tipo di nemico (10 – 160 XP) |
-| XP a goccia | Ogni colpo concede 1/5 degli XP per uccisione |
-| Uccisione condivisa | L'oro e i PE di un'uccisione si dividono senza aggiungere nulla: l'eroe che ha dato l'ultimo colpo tiene il 60% quando altri partecipano, e il resto va in parti uguali a non più di 3 eroi che combattono entro 6 caselle o che, entro 10 caselle, hanno soccorso un altro eroe negli ultimi 30 secondi |
-| XP da taglia | Esplorazione 15 XP, Difesa 25 XP, Eliminazione 30 XP |
-
-Al passaggio di livello, le statistiche primarie e secondarie aumentano insieme agli HP.
-
-**Albero delle abilità**: le abilità di una classe sono un albero, non un numero fisso di caselle: ogni abilità ha il livello a cui si impara e può richiederne altre prima, e un albero è grande quanto le abilità della sua classe. Un eroe impara ogni abilità che il suo livello e ciò che ha già imparato permettono. Il suo pannello mostra l'albero: in grassetto ciò che ha, in grigio ciò che deve ancora venire con il livello a cui arriva, ognuna sotto l'abilità che richiede. Un'abilità segnata (attiva) è lanciata dall'eroe da sé; le altre cambiano i suoi numeri per sempre. Un eroe di un percorso del castello (le sedici classi che reclutano gli edifici dei percorsi) può lanciare la sua prima abilità attiva già dal livello 1, ma più debole: a metà della forza fino al livello 3, a tre quarti dal livello 4 e a piena forza dal livello 7; il suo pannello mostra quanto è forte ora. Un raduno o un rallentamento crescono in durata, ogni altra abilità nell'effetto.
-
----
+| Classe | HP | STR | AGI | INT | LCK |
+| --- | --- | --- | --- | --- | --- |
+| Guerriero | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
+| Mago | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
+| Ranger | 36–80 | 1–4 | 2–5 | 1–3 | 1–4 |
+| Guardia | 40–96 | 1–3 | 1–2 | 1–2 | 1–2 |
+| Costruttore | 24–56 | 1–2 | 1–4 | 1–2 | 1–3 |
+| Ladro | 28–64 | 1–3 | 2–6 | 1–3 | 2–5 |
+| Cavaliere dello Scudo | 72–136 | 2–5 | 1–2 | 1–2 | 1–2 |
+| Ospitaliere | 40–80 | 1–3 | 1–3 | 2–5 | 1–3 |
+| Battistrada | 40–84 | 1–4 | 3–6 | 1–3 | 1–4 |
+| Custode delle Bestie | 52–108 | 2–5 | 2–4 | 1–2 | 1–3 |
+| Cavaliere Sepolcrale | 76–140 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Negromante | 32–72 | 1–2 | 1–3 | 3–6 | 1–3 |
+| Maresciallo | 64–124 | 2–5 | 1–3 | 1–3 | 1–3 |
+| Guardia delle Strade | 44–92 | 2–4 | 2–5 | 1–3 | 1–3 |
+| Giurato | 68–132 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Alfiere | 56–112 | 2–5 | 2–4 | 1–3 | 1–3 |
+| Lama Arcana | 48–100 | 2–4 | 2–4 | 2–5 | 1–3 |
+| Adepto | 32–70 | 1–2 | 1–3 | 3–6 | 1–4 |
+| Scorta | 64–120 | 2–5 | 1–3 | 1–2 | 1–3 |
+| Carovaniere | 44–92 | 2–4 | 2–5 | 1–3 | 2–4 |
+| Inquisitore | 52–104 | 2–4 | 1–3 | 2–5 | 1–3 |
+| Esattore di Ferro | 72–136 | 3–6 | 1–3 | 1–2 | 1–3 |
+| Alchimista | 36–68 | 1–2 | 2–4 | 3–5 | 1–3 |
+| Nano | 72–120 | 2–4 | 1–2 | 1–2 | 1–3 |
+| Druido | 44–76 | 1–2 | 2–3 | 2–5 | 1–3 |
 
 ## Sistema di personalità
 
@@ -251,7 +107,32 @@ Nei dettagli di un eroe ogni valore è una parola: **bassa** sotto 0,35, **moder
 - Gli eroi sotto il livello 8 rifiutano le taglie all'interno di una zona di avviso
 - Un avventuriero accetta la taglia con il punteggio più alto, se supera 0,1
 
----
+## Sistema di stati
+
+I dettagli di un eroe dicono che cosa sta facendo. Da **Inattivo** parte **In viaggio verso la taglia**, in **Esplorazione**, **In pattuglia** o in **Riparazione** (solo il Costruttore), oppure entra **In combattimento**; dopo uno scontro è **In ritorno** verso casa, poi **A riposo**, e infine di nuovo **Inattivo**.
+
+## Sistema di alloggio
+
+- Gli avventurieri vanno a riposare e curarsi con pochi PF nel luogo più vicino con posto: la loro gilda (quella che li ha reclutati o quella in cui si sono trasferiti), una locanda o un accampamento selvaggio. Il castello ospita solo un eroe senza gilda; chi ha la gilda piena vi aspetta un letto. Tra luoghi quasi ugualmente vicini viene prima la loro gilda (conta 8 caselle più vicina); chi fugge per salvarsi prende il più vicino
+- Gli avventurieri in alloggio risultano **A riposo**: scompaiono dalla mappa e diventano invulnerabili
+- Ogni edificio può ospitare fino a **3** alloggiati
+- Se un edificio viene distrutto, tutti gli alloggiati al suo interno vengono immediatamente rilasciati
+- Gli avventurieri lasciano automaticamente l'alloggio una volta che i loro HP sono completamente ripristinati
+
+## Sistema di livellamento
+
+| Voce | Descrizione |
+|------|-------------|
+| Livello massimo | 20 |
+| XP base | 40 XP (per raggiungere il Lv. 2) |
+| XP per il livello successivo | 40, moltiplicato per 1,6 per ogni livello oltre il primo (40 al livello 1, 64 al livello 2, circa 102 al livello 3) |
+| XP a goccia | Ogni colpo concede 1/5 degli XP per uccisione |
+| Uccisione condivisa | L'oro e i PE di un'uccisione si dividono senza aggiungere nulla: l'eroe che ha dato l'ultimo colpo tiene il 60% quando altri partecipano, e il resto va in parti uguali a non più di 3 eroi che combattono entro 6 caselle o che, entro 10 caselle, hanno soccorso un altro eroe negli ultimi 30 secondi |
+| XP da taglia | Esplorazione 15 XP, Difesa 25 XP, Eliminazione 30 XP |
+
+Al passaggio di livello, le statistiche primarie e secondarie aumentano insieme agli HP.
+
+**Albero delle abilità**: le abilità di una classe sono un albero, non un numero fisso di caselle: ogni abilità ha il livello a cui si impara e può richiederne altre prima, e un albero è grande quanto le abilità della sua classe. Un eroe impara ogni abilità che il suo livello e ciò che ha già imparato permettono. Il suo pannello mostra l'albero: in grassetto ciò che ha, in grigio ciò che deve ancora venire con il livello a cui arriva, ognuna sotto l'abilità che richiede. Un'abilità segnata (attiva) è lanciata dall'eroe da sé; le altre cambiano i suoi numeri per sempre. Tutte le abilità attive di ogni classe sono disponibili dal livello 1. La loro efficacia passa dal 50% al 75% al livello 4 e al 100% al livello 7. I tempi di recupero restano invariati.
 
 ## La vita propria degli eroi
 
@@ -266,7 +147,7 @@ Un eroe senza nulla da fare valuta tutto ciò che può fare e sceglie il meglio:
 - **Ciò che mostra un eroe**: un eroe sussulta quando viene colpito, alza una mano quando la sua abilità si attiva, esulta quando sale di livello e si accascia dove cade prima che la polvere lo porti via. Con «Riduci il movimento» (Impostazioni) non fa nulla di tutto questo.
 - **Inclinazioni di classe**: ogni classe ha le sue abitudini. I guerrieri combattono finché non sono gravemente feriti e amano assaltare le roccaforti; i maghi restano vicino alla città, si ritirano presto e amano studiare; i ranger viaggiano lontano e preferiscono le taglie di esplorazione; i ladri puntano alla taglia meglio pagata e derubano le roccaforti; le guardie e i costruttori restano in città. La prudenza e la curiosità di ciascun eroe spostano un po' queste abitudini, e il suo pannello elenca le sue inclinazioni. Anche il raggio d'azione è proprio di ogni eroe: più è audace e curioso, più si allontana dal castello, così due eroi della stessa classe non restano sullo stesso terreno. Un eroe punta prima alle terre sconosciute nel suo raggio; quando non ne restano, si spinge un po' più in là e attraversa fino al lato opposto del suo raggio invece di girare intorno al villaggio.
 - **Rispondere ai colpi**: quando un mostro ha attaccato un eroe negli ultimi due secondi circa (un morso, un colpo, una freccia o un'abilità; conta anche un colpo schivato), l'eroe risponde: va prima di tutto contro quel mostro, prima di qualsiasi altra cosa (il suo viaggio, un furto, una commissione), ovunque si trovi; se tira da fuori della sua vista, l'eroe lo raggiunge a piedi, e lo combatte appena è a portata. Lo fanno tutte le classi, anche il Costruttore, che altrimenti non combatte mai e affronta solo il mostro che l'ha colpito. La risposta dura finché quel mostro vive e si può ancora trovare: in vista dell'eroe, o ancora visibile sulla mappa per aver colpito un eroe. Finisce quando il mostro cade o si perde di vista, o quando all'eroe manca il coraggio e decide di fuggire; allora l'eroe lascia l'inseguimento e decide di nuovo. Un eroe che sta tornando a casa o va a riposare non risponde. Il mostro che ha colpito un eroe resta visibile sulla mappa per 10 secondi, ovunque sia, così l'aggressore si vede subito.
-- **Fuggire da uno scontro**: sotto metà dei suoi HP, un eroe che combatte valuta se fuggire al 50%, 40%, 30%, 20% e 10% dei suoi HP, una volta a ogni soglia, e più è sceso in basso, più è probabile che fugga. Ogni volta mette a confronto la sua paura con il suo coraggio. La sua paura somma quella del mostro più feroce nei paraggi (ogni tipo di mostro ha la sua: ratto gigante 1, goblin 3, scheletro 6, troll 14, drago 18, e un mostro d'élite di più), quanto è profonda la sua ferita e quanto volentieri fugge la sua classe (il punto di ritirata della classe, dal 15% al 50% degli HP, che il desiderio di sicurezza dell'eroe sposta un po'; le classi che combattono fino alla morte, Cavaliere Sepolcrale, Giurato, Esattore di Ferro e Cavaliere dello Scudo, non aggiungono nulla). Il suo coraggio è il suo livello, quanto aggiunge un tratto audace (Coraggioso e Fanatico 4, Stoico e Prescelto 3, Robusto 2) e la saldezza che gli dà ciò che indossa. Più la sua paura supera il suo coraggio, più è probabile che fugga. Un eroe di livello 1 contro un mostro di paura 5 è già fuggito, quando uno scontro lo ha portato al 10%, circa l'83% delle volte se è Mago, il 64% se è Ranger, il 55% se è Guerriero e il 32% se è Giurato; al livello 20 sono il 62%, il 27%, il 12% e quasi mai, e contro un troll al livello 1 l'89%, il 76%, il 69% e il 51%. Un eroe a cui il mostro che ha colpito restituisce i colpi decide allo stesso modo. Quando non resta nessun mostro nei paraggi, un eroe sotto il punto di ritirata della sua classe va a curarsi.
+- Temperamento, velocità e vie di fuga influenzano la furia. Gli eroi furiosi non fuggono. Proteggi i novizi per decreto.
 - **Leggere un eroe**: il pannello di un eroe dice cosa sta facendo e perché, dove va, di cosa ha bisogno e come si pone verso ogni taglia aperta: in arrivo, occupato, oppure il motivo del rifiuto con la ricompensa che gli farebbe cambiare idea. Il pannello di una taglia raggruppa gli eroi per questi motivi, i più facili da convincere per primi. Il pannello termina con la storia dell'eroe, le sue ultime otto imprese con l'ora di gioco di ciascuna: l'equipaggiamento comprato e ciò che ha studiato, le taglie accettate e che cosa l'ha deciso (la paga, altri già impegnati o ciò che ricorda), quanto ha ricevuto e al fianco di chi, chi è venuto in suo aiuto quando era gravemente ferito e quando è tornato a casa.
 
 ## Avventurieri e fazioni
@@ -302,8 +183,8 @@ Scudi e cure hanno comunque bisogno di chi infligga danni per spaccare le armatu
 
 | # | Eroi | Edifici | Ricerca | Capitale | Tempo (s) | Vivi | Danni/s | Cure / assorbimento scudi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Cavaliere dello Scudo ×2, Ospitaliere ×2, Ranger ×2, Mago ×2 | Bastione, Santuario, Torre del mago | Tessitura protettiva, Disciplina curativa | 7000 | 143.6–319 | 8 | 12.9–26.28 | 0 / 3, 222 / 140 |
-| 2 | Guerriero ×2, Mago ×2, Ranger ×4 | Caserma, Torre del mago, Capanna del ranger | Tattiche di battaglia, Affinità arcana | 7000 | 124.6–198.6 | 8 | 19.5–28.37 | 0 / 0, 0 / 0 |
+| 1 | Cavaliere dello Scudo ×2, Ospitaliere ×2, Ranger ×2, Mago ×2 | Bastione, Santuario, Torre del mago | Tessitura protettiva, Disciplina curativa | 7000 | 80.6–122 | 8 | 33.42–46.49 | 77 / 66, 0 / 90 |
+| 2 | Guerriero ×2, Mago ×2, Ranger ×4 | Caserma, Torre del mago, Capanna del ranger | Tattiche di battaglia, Affinità arcana | 7000 | 80–174.6 | 8 | 26.49–49.59 | 0 / 0, 0 / 0 |
 
 #### Controllo velenoso
 
@@ -311,8 +192,8 @@ Il veleno consuma fiale a pagamento e perde efficacia contro purificazione o nem
 
 | # | Eroi | Edifici | Ricerca | Capitale | Tempo (s) | Vivi | Danni/s | Cure / assorbimento scudi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Alchimista ×2, Cavaliere dello Scudo ×2, Ospitaliere ×2, Ranger ×2 | Gilda degli alchimisti, Bastione, Santuario, Altare della purificazione | Reagenti caustici, Tessitura protettiva, Raggio purificante | 7000 | 118.6–140.6 | 8 | 19.76–21.5 | 201 / 0, 30 / 0 |
-| 2 | Mago ×3, Ranger ×3, Guerriero ×2 | Torre del mago, Capanna del ranger, Altare della purificazione | Affinità arcana, Occhio acuto, Raggio purificante | 7000 | 91.6–106.6 | 8 | 25.98–27.67 | 0 / 0, 0 / 0 |
+| 1 | Alchimista ×2, Cavaliere dello Scudo ×2, Ospitaliere ×2, Ranger ×2 | Gilda degli alchimisti, Bastione, Santuario, Altare della purificazione | Reagenti caustici, Tessitura protettiva, Raggio purificante | 7000 | 84–134 | 8 | 25.01–35.1 | 0 / 67, 62 / 49 |
+| 2 | Mago ×3, Ranger ×3, Guerriero ×2 | Torre del mago, Capanna del ranger, Altare della purificazione | Affinità arcana, Occhio acuto, Raggio purificante | 7000 | 92.6–104.6 | 8 | 29.16–31.97 | 0 / 0, 0 / 0 |
 
 #### Torri a distanza
 
@@ -320,8 +201,8 @@ Le torri presidiano terreno fisso; cacciatori e genieri puniscono le retrovie sc
 
 | # | Eroi | Edifici | Ricerca | Capitale | Tempo (s) | Vivi | Danni/s | Cure / assorbimento scudi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Guardia ×2, Ranger ×4, Guardia delle Strade ×2 | Posto di guardia, Capanna del ranger, Posto di Pedaggio, Torre di frecce, Torre di frecce, Torre del gelo, Fanale | Reticolo di gelo, Lenti del faro, Occhio acuto | 7000 | 35.6–104.6 | 8 | 12.88–35.51 | 0 / 0, 0 / 0 |
-| 2 | Guerriero ×3, Mago ×2, Ranger ×3 | Caserma, Torre del mago, Torre di frecce, Torre del gelo | Tattiche di battaglia, Reticolo di gelo | 7000 | 57.6–83.6 | 7 | 14.63–22.29 | 0 / 0, 0 / 0 |
+| 1 | Guardia ×2, Ranger ×4, Guardia delle Strade ×2 | Posto di guardia, Capanna del ranger, Posto di Pedaggio, Torre di frecce, Torre di frecce, Torre del gelo, Fanale | Reticolo di gelo, Lenti del faro, Occhio acuto | 7000 | 60.6–74 | 8 | 18.57–22.28 | 0 / 19, 0 / 0 |
+| 2 | Guerriero ×3, Mago ×2, Ranger ×3 | Caserma, Torre del mago, Torre di frecce, Torre del gelo | Tattiche di battaglia, Reticolo di gelo | 7000 | 72.6–86 | 8 | 17.79–23.28 | 0 / 0, 0 / 0 |
 
 #### Spedizione animale
 
@@ -329,8 +210,8 @@ I compagni animali dipendono da custodi vivi; prime linee solide ne smorzano lo 
 
 | # | Eroi | Edifici | Ricerca | Capitale | Tempo (s) | Vivi | Danni/s | Cure / assorbimento scudi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Custode delle Bestie ×3, Battistrada ×3, Ranger ×2 | Rifugio delle Bestie, Campo selvaggio, Capanna del ranger | Addestramento del branco, Guardia delle bestie, Volo sicuro | 7000 | 33.4–226.6 | 8 | 15.63–51.77 | 0 / 0, 0 / 0 |
-| 2 | Guerriero ×2, Ranger ×3, Mago ×3 | Caserma, Capanna del ranger, Torre del mago | Occhio acuto, Tattiche di battaglia | 7000 | 74.6–142.6 | 8 | 18.79–24.92 | 0 / 0, 0 / 0 |
+| 1 | Custode delle Bestie ×3, Battistrada ×3, Ranger ×2 | Rifugio delle Bestie, Campo selvaggio, Capanna del ranger | Addestramento del branco, Guardia delle bestie, Volo sicuro | 7000 | 64–74 | 8 | 34.32–35.44 | 0 / 0, 0 / 0 |
+| 2 | Guerriero ×2, Ranger ×3, Mago ×3 | Caserma, Capanna del ranger, Torre del mago | Occhio acuto, Tattiche di battaglia | 7000 | 64–72.6 | 8 | 30.34–32.45 | 0 / 0, 0 / 0 |
 
 #### Assalto ravvicinato
 
@@ -338,8 +219,8 @@ Una carica rapida in mischia è vulnerabile a nubi velenose e fuoco incrociato.
 
 | # | Eroi | Edifici | Ricerca | Capitale | Tempo (s) | Vivi | Danni/s | Cure / assorbimento scudi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Giurato ×4, Alfiere ×2, Ranger ×2 | Sala della Guerra, Intendenza, Capanna del ranger | Giuramento di sangue, Guardia dello stendardo | 7000 | 60.6–63.6 | 7 | 20.28–25.3 | 0 / 0, 0 / 0 |
-| 2 | Guerriero ×4, Mago ×2, Ranger ×2 | Caserma, Torre del mago, Capanna del ranger | Tattiche di battaglia, Pelle di ferro | 7000 | 43.6–108.6 | 8 | 18.49–24.38 | 0 / 0, 0 / 0 |
+| 1 | Giurato ×4, Alfiere ×2, Ranger ×2 | Sala della Guerra, Intendenza, Capanna del ranger | Giuramento di sangue, Guardia dello stendardo | 7000 | 58–66 | 8 | 18.27–22.66 | 0 / 0, 0 / 0 |
+| 2 | Guerriero ×4, Mago ×2, Ranger ×2 | Caserma, Torre del mago, Capanna del ranger | Tattiche di battaglia, Pelle di ferro | 7000 | 58.6–62 | 8 | 19.45–21.06 | 0 / 0, 0 / 0 |
 
 #### Breccia d’assedio
 
@@ -347,7 +228,14 @@ Le scorte d'assedio sono finite; difendi la linea di rifornimento e radi al suol
 
 | # | Eroi | Edifici | Ricerca | Capitale | Tempo (s) | Vivi | Danni/s | Cure / assorbimento scudi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Alfiere ×2, Giurato ×2, Ranger ×4 | Intendenza, Sala della Guerra, Capanna del ranger | Scorte d’assedio, Giuramento di sangue | 7000 | 51.6–102 | 8 | 42.12–81.96 | 0 / 0, 0 / 0 |
-| 2 | Ranger ×4, Guerriero ×2, Mago ×2 | Capanna del ranger, Caserma, Torre del mago | Occhio acuto, Tattiche di battaglia | 7000 | 58.6–171 | 8 | 27.89–71.19 | 0 / 0, 0 / 0 |
+| 1 | Alfiere ×2, Giurato ×2, Ranger ×4 | Intendenza, Sala della Guerra, Capanna del ranger | Scorte d’assedio, Giuramento di sangue | 7000 | 98–102 | 8 | 46.89–46.99 | 0 / 0, 0 / 0 |
+| 2 | Ranger ×4, Guerriero ×2, Mago ×2 | Capanna del ranger, Caserma, Torre del mago | Occhio acuto, Tattiche di battaglia | 7000 | 94–96.6 | 8 | 46.39–48.23 | 0 / 0, 0 / 0 |
 
 <!-- END COMBAT PAIRINGS -->
+
+## Continua a leggere
+
+- [Quando arrivano gli incassi al tesoro?](equipment.md)
+- [C’è una via di fuga?](../systems/combat.md)
+- [Dove compro una ricerca?](../systems/research.md)
+- [Wayward Crown](../index.md)

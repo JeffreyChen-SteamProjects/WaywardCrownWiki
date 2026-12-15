@@ -1,19 +1,40 @@
 ---
 title: "Karten und Gelände"
+description: "Warum ist das Ziel unerreichbar?"
 ---
 
-Die Karte wird schräg von oben gesehen, in rautenförmigen Feldern, und hat viele Geländearten.
+## Warum ist das Ziel unerreichbar?
 
----
+1. Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad drehen zum Zoomen.
 
-## Kartenspezifikationen
+2. Dunkles Gelände ist unerforscht. Helden lichten den Nebel im Vorbeigehen, und Waldläufer dringen am weitesten vor. Aufgedecktes Gelände bleibt sichtbar, Monster erscheinen jedoch nur dort, wo gerade ein Held hinsieht.
 
-| Eigenschaft | Wert |
-|-------------|------|
-| Standardgröße | 1000 × 1000 Felder |
-| Einstellbarer Bereich | 250 ~ 1000 Felder |
+3. Dein Königreich hat ein Nest gesichtet. Klicke auf „Ebenen“ (M), um Kartenüberlagerungen einzublenden: bekannte Bedrohungen, Versorgung, Gold unterwegs, Bauarbeiten und Zauberreichweite.
 
----
+<nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
+
+[Gebäude](../gameplay/buildings.md)  ·  [Feindliche Festungen](enemy-buildings.md)  ·  [Karten- und Kampagnen-Editor](../development/editors.md)
+
+</nav>
+
+## Geländearbeiten
+
+Markiere Felder auf der Karte, und die passenden Arbeiter erledigen den Rest. Das Gold wird beim Markieren gezahlt und bei Abbruch vor Arbeitsbeginn vollständig erstattet.
+
+Wähle ein Vorhaben, dann klicke ein Feld an oder ziehe über die Karte.
+
+| Name | Funktion |
+| --- | --- |
+| Straße | Dorfbewohner verlegen eine Straße auf offenem, unbebautem Boden. |
+| Gras | Druiden verwandeln Sand, Schnee, Schlamm, Wiese oder Wald in offenes Grasland zurück. |
+| Baum | Druiden lassen Bäume wachsen und machen das Feld zu Wald, der Bewegungen verlangsamt und die Sicht versperrt. |
+| Pflanzen | Druiden säen Wildblumen und Gesträuch auf offenem Boden. |
+| Berg | Zwerge türmen offenen Boden zu Bergen auf, über die man nur langsam kommt. Angrenzende Bergfelder wachsen gemeinsam höher. |
+| Graben | Zwerge graben sich durch Fels neben einem Stollen oder einem anderen markierten Feld. Zum Markieren in den Untergrund wechseln. |
+| Mine | Ein Berg liefert sechs Jahreszeiten lang je 20 Gold. |
+| Tunnel | Eine Straße durch ein Bergfeld schlagen. |
+| Passwehr | Pass pflastern. Posten und Türme verlangsamen Feinde. Leuchtfeuer erhöhen die Reichweite, Bastionen die Wirkung. |
+| Zugbrücke | Am Ufer 1–4 Wasserfelder überbrücken. In der Übersicht bedienen. Nach vier Jahreszeiten am selben Ufer reparieren. |
 
 ## Geländetypen
 
@@ -38,37 +59,22 @@ Die Karte wird schräg von oben gesehen, in rautenförmigen Feldern, und hat vie
 Niedrigere Werte bedeuten schnellere Bewegung. Straße und Stadt haben die niedrigsten Bewegungskosten (1), während Gebirge und Sumpf die höchsten haben (3). Guter Einsatz von Straßen kann die Reiseeffizienz der Abenteurer erheblich verbessern.
 :::
 
----
+## Schatztruhen
 
-## Kriegsnebel
+| Eigenschaft | Wert |
+|-------------|------|
+| Anfangsanzahl | 250 auf einer Karte von 1000 × 1000, auf einer kleineren im Verhältnis, mindestens 10 |
+| Goldbereich | 20 ~ 55g |
+| Standort | Begehbare Bereiche außerhalb von Städten |
 
-Die Karte hat drei Sichtbarkeitsstufen:
+Abenteurer sammeln Schatztruhen automatisch ein, wenn sie darüber laufen. Mit der Forschungsfähigkeit „Schatzgespür" wird das Gold um +50% erhöht. Eine geöffnete Truhe bleibt mit zurückgeklapptem Deckel zwei Minuten Spielzeit stehen und verschwindet dann. Sie blockiert keinen Bauplatz, und ein Gebäude, das über ihr errichtet wird, räumt sie weg.
 
-| Zustand | Aussehen | Beschreibung |
-|---------|------------|-------------|
-| **Unerforscht** | Vollständig dunkel | Wurde noch nie von einem Abenteurer oder Gebäude gesehen |
-| **Erforscht** | Abgedunkelt | Wurde zuvor gesehen, aber befindet sich nicht in aktueller Sichtlinie |
-| **Sichtbar** | Vollständig beleuchtet | Befindet sich aktuell in der Sichtlinie eines Abenteurers oder Gebäudes |
+## Kartenspezifikationen
 
-**Was wo gezeichnet wird.** Das Eigene wird immer gezeichnet: Gebäude, Helden, Dorfbewohner, Steuereintreiber, Karawanen und Kopfgeldflaggen, auch auf Boden, den niemand sieht. Ein Unterschlupf oder eine alte Ruine wird gezeichnet, sobald ein Teil davon gesehen wurde, und bleibt es. Von da an kennen auch die Helden den Unterschlupf und können ihn von sich aus angreifen. Monster werden nur gezeichnet, solange ein Held sie sieht. Die Portale eines Dimensionsrisses werden als Ringe aus violettem Licht gezeichnet, sobald ihr Boden gesehen wurde.
-
-### Sichtquellen
-
-| Quelle | Sichtweite |
-|--------|------------|
-| Burg | 30 Felder |
-| Abenteurer (Basis) | 8 Felder |
-| Magier (Fernkampf) | 12 Felder |
-| Waldläufer (Fernkampf) | 11 Felder |
-| Verteidigungsgebäude (Pfeilturm) | 16 Felder |
-| Reguläres Gebäude | 7 Felder |
-| Feindliche Festungsstruktur | 10 Felder |
-
-:::note[Sichtweite von Fernkämpfern]
-Magier und Waldläufer sehen genau so weit, wie sie angreifen können (12 und 11 Felder), damit Spieler die Ziele sehen, die sie angreifen.
-:::
-
----
+| Eigenschaft | Wert |
+|-------------|------|
+| Standardgröße | 1000 × 1000 Felder |
+| Einstellbarer Bereich | 250 ~ 1000 Felder |
 
 ## Kartengenerierung
 
@@ -80,14 +86,9 @@ Sandkasten-Karten entstehen jedes Mal zufällig:
 4. Schatztruhen werden über die Wildnis verstreut: 250 auf einer Karte von 1000 × 1000 Feldern, auf einer kleineren Karte im Verhältnis zu ihrer Fläche weniger, nie weniger als 10
 5. Feindliche Festungen werden weit von der Burg entfernt gesetzt
 
----
+## Weiterlesen
 
-## Schatztruhen
-
-| Eigenschaft | Wert |
-|-------------|------|
-| Anfangsanzahl | 250 auf einer Karte von 1000 × 1000, auf einer kleineren im Verhältnis, mindestens 10 |
-| Goldbereich | 20 ~ 55g |
-| Standort | Begehbare Bereiche außerhalb von Städten |
-
-Abenteurer sammeln Schatztruhen automatisch ein, wenn sie darüber laufen. Mit der Forschungsfähigkeit „Schatzgespür" wird das Gold um +50% erhöht. Eine geöffnete Truhe bleibt mit zurückgeklapptem Deckel zwei Minuten Spielzeit stehen und verschwindet dann. Sie blockiert keinen Bauplatz, und ein Gebäude, das über ihr errichtet wird, räumt sie weg.
+- [Warum steht die Baustelle still?](../gameplay/buildings.md)
+- [Wie stoppe ich die Überfälle?](enemy-buildings.md)
+- [Wie baue ich eine spielbare Karte?](../development/editors.md)
+- [Wayward Crown](../index.md)
