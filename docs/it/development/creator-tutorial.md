@@ -15,6 +15,8 @@ description: "Come provo la prima missione?"
 
 Controlla i file e la destinazione. Nulla viene inviato a Steam finché non clicchi Invia pubblicazione.
 
+Ogni modello parte da **Creatore e workshop su Steam** (menu principale, gestione mappe o gestione plugin) e segue lo stesso percorso da **Nuovo progetto** a un elemento privato del Workshop. Solo l'ultimo passo richiede Steam.
+
 ## I passi comuni
 
 1. **Nuovo progetto**: scegli un modello, un nome e una cartella. La finestra mostra dove andrà il progetto prima di scrivere qualcosa.

@@ -193,17 +193,21 @@ O conteúdo próprio de um caminho: seus edifícios só existem nesse caminho, c
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Embelezar a cidade
 
-Doze decorações custam 10, 25 ou 50 de ouro por peça, sem aumento por quantidade. Oito aparências de estrada são grátis. Mover, girar e recolorir é grátis; remover devolve metade do preço registrado, arredondada para baixo por objeto.
+Dezesseis decorações custam 10, 25 ou 50 de ouro cada, a preço fixo. Oito estilos de estrada são gratuitos. Mover, girar e recolorir não custa nada; remover devolve metade do preço pago, arredondado para baixo por item.
 
-Somente aparência: sem serviços, colisão, renda ou bônus de combate. Mover e girar é grátis.
+Apenas cosmético: sem serviços, colisão, renda ou bônus de combate. Mover e girar é grátis. Mesmo assim, cada decoração enxerga um pouco ao redor, conforme o tamanho (3 casas a pequena, 4 a média, 5 a grande): os monstros ali aparecem no mapa e a névoa some como em volta de um edifício. Na lista, o preço fica ao lado de cada nome.
 
-Fontes, jardins e campanários aparecem com ícone e preço real na mesma lista Embelezar a cidade → Decorações. A seleção usa a colocação normal de edifícios, mantendo funções, preços e restrições de desbloqueio. A estrada padrão está em Estradas gratuitas.
+Fontes, jardins e campanários aparecem com ícone e preço em Embelezamento da cidade → Decorações. Selecioná-los usa a colocação normal de edifícios e preserva efeitos, preço e regras de desbloqueio. A estrada padrão fica em Estradas gratuitas.
 
-Escolha uma decoração e clique no chão, ou arraste e solte um trecho de estrada. Selecionar → Mover edita um objeto existente. R gira, Esc cancela e Delete remove a decoração escolhida. Ctrl+Z / Ctrl+Y desfazem ou refazem a aparência da estrada; as novas estradas permanecem. O editor usa as mesmas ferramentas e as decorações do autor não têm valor de reembolso.
+Escolha uma decoração para posicioná-la, ou arraste e solte para pintar estradas. Use Selecionar → Mover para reposicionar objetos colocados. R gira, Esc cancela, Delete remove a decoração selecionada e Ctrl+Z / Ctrl+Y desfazem ou refazem estilos de estrada sem apagar estradas novas. O editor de mapas compartilha essas ferramentas; decorações colocadas no editor não têm reembolso.
 
-Aparências gratuitas com a velocidade normal da estrada. Arraste e solte para pintar; limpar preserva a estrada. A superfície das estradas acompanha as inclinações e os desníveis do terreno.
+Estilos gratuitos de estrada mantêm a velocidade padrão. Arraste e solte para pintar; limpar o estilo preserva a estrada. O piso acompanha declives e relevos do terreno.
 
-| Decorações | Custo:  ouro |
+O losango verde indica uma entrada ligada ao castelo por estrada. O amarelo indica acesso a pé. Um trecho contínuo fica verde se levar ao castelo.
+
+↺ Últimos 6 tipos construídos · ★ 6 tipos mais solicitados nesta partida
+
+| Decorações | Ouro |
 | --- | --- |
 | Gazebo (2×2) | 25 |
 | Pavilhão de observação (3×3) | 50 |
@@ -217,6 +221,10 @@ Aparências gratuitas com a velocidade normal da estrada. Arraste e solte para p
 | Pequeno santuário (1×1) | 10 |
 | Arco festivo (3×1) | 50 |
 | Vasos (1×1) | 10 |
+| Carroça de colheita (2×1) | 25 |
+| Esfera armilar de latão (2×2) | 25 |
+| Placa com lampião (1×1) | 10 |
+| Pombal do pátio (1×1) | 10 |
 
 Estradas gratuitas: Terra batida, Cascalho, Pedras arredondadas, Lajes, Tijolos vermelhos, Piso claro, Pedras com grama, Passarela de madeira.
 <!-- town-beautification:end -->

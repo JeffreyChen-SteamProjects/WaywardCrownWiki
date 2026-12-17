@@ -193,17 +193,21 @@ Le contenu propre à une voie : ses bâtiments ne se construisent que sur cette 
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Embellir la ville
 
-Douze décorations coûtent chacune 10, 25 ou 50 or, sans hausse selon la quantité. Huit aspects de route sont gratuits. Déplacement, rotation et changement de couleur sont gratuits ; le retrait rembourse la moitié du prix enregistré, arrondie à l’entier inférieur par objet.
+Seize décorations coûtent chacune 10, 25 ou 50 or à prix fixe. Huit styles de route sont gratuits. Déplacer, tourner et recolorer ne coûtent rien ; retirer rembourse la moitié du prix payé, arrondie à l'entier inférieur par objet.
 
-Aspect uniquement : ni services, collision, revenus ou bonus de combat. Déplacement et rotation gratuits.
+Pure décoration : aucun service, collision, revenu ou bonus de combat. Déplacement et rotation gratuits. Chaque décoration voit tout de même un peu autour d'elle selon sa taille (3 cases pour une petite, 4 pour une moyenne, 5 pour une grande) : les monstres proches apparaissent sur la carte et le brouillard se lève comme autour d'un bâtiment. Dans la liste, le prix est affiché à côté de chaque nom.
 
-Fontaines, jardins et beffrois figurent avec leur icône et leur prix réel dans la même liste Embellir la ville → Décorations. Leur sélection utilise le placement normal des bâtiments et conserve fonctions, prix et conditions de déblocage. La route standard est dans Routes gratuites.
+Fontaines, jardins et beffrois figurent avec leur icône et leur prix dans Embellir la ville → Décorations. Leur sélection suit le placement habituel des bâtiments et conserve leurs effets, leur prix et leurs conditions de déblocage. La route standard se trouve dans Routes gratuites.
 
-Choisissez une décoration puis cliquez au sol, ou tracez une route et relâchez. Sélectionner → Déplacer modifie un objet existant. R tourne, Échap quitte, Suppr retire la décoration sélectionnée. Ctrl+Z / Ctrl+Y annulent ou rétablissent l’aspect des routes ; les nouvelles routes restent. L’éditeur utilise les mêmes outils et les décorations de l’auteur n’ont aucune valeur de remboursement.
+Choisissez une décoration pour la placer, ou glissez puis relâchez pour peindre des routes. Utilisez Sélectionner → Déplacer pour repositionner un objet. R pivote, Échap annule, Suppr retire la décoration sélectionnée, et Ctrl+Z / Ctrl+Y annulent ou rétablissent les styles de route sans effacer les nouvelles routes. L'éditeur de cartes partage ces outils ; les décorations placées dans l'éditeur ne sont pas remboursées.
 
-Aspects de route gratuits, avec la vitesse habituelle. Faites glisser puis relâchez ; effacer conserve la route. La surface des routes suit les pentes et les différences de hauteur du terrain.
+Les styles de route gratuits conservent la vitesse normale. Glissez puis relâchez pour peindre ; effacer un style laisse la route intacte. Le revêtement épouse les pentes et le relief.
 
-| Décorations | Coût :  or |
+Un losange vert indique une entrée reliée au château par la route. En jaune, elle est accessible à pied. Un tronçon continu devient vert si la route rejoint le château.
+
+↺ 6 derniers types construits · ★ 6 types les plus demandés de la partie
+
+| Décorations | Or |
 | --- | --- |
 | Kiosque de jardin (2×2) | 25 |
 | Pavillon panoramique (3×3) | 50 |
@@ -217,6 +221,10 @@ Aspects de route gratuits, avec la vitesse habituelle. Faites glisser puis relâ
 | Petit sanctuaire (1×1) | 10 |
 | Arche festive (3×1) | 50 |
 | Pots de fleurs (1×1) | 10 |
+| Charrette de récolte (2×1) | 25 |
+| Sphère armillaire en laiton (2×2) | 25 |
+| Poteau à lanterne (1×1) | 10 |
+| Pigeonnier (1×1) | 10 |
 
 Routes gratuites: Terre battue, Gravier, Pavés, Dalles, Briques rouges, Pavés clairs, Pierres dans l’herbe, Promenade en bois.
 <!-- town-beautification:end -->

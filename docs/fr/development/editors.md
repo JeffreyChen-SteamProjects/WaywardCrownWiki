@@ -103,15 +103,15 @@ Une campagne garde ensemble, dans un dossier à elle, son nom, son auteur et sa 
 
 **Outils**
 
-Douze décorations coûtent chacune 10, 25 ou 50 or, sans hausse selon la quantité. Huit aspects de route sont gratuits. Déplacement, rotation et changement de couleur sont gratuits ; le retrait rembourse la moitié du prix enregistré, arrondie à l’entier inférieur par objet.
+Seize décorations coûtent chacune 10, 25 ou 50 or à prix fixe. Huit styles de route sont gratuits. Déplacer, tourner et recolorer ne coûtent rien ; retirer rembourse la moitié du prix payé, arrondie à l'entier inférieur par objet.
 
-Aspect uniquement : ni services, collision, revenus ou bonus de combat. Déplacement et rotation gratuits.
+Pure décoration : aucun service, collision, revenu ou bonus de combat. Déplacement et rotation gratuits.
 
-Fontaines, jardins et beffrois figurent avec leur icône et leur prix réel dans la même liste Embellir la ville → Décorations. Leur sélection utilise le placement normal des bâtiments et conserve fonctions, prix et conditions de déblocage. La route standard est dans Routes gratuites.
+Fontaines, jardins et beffrois figurent avec leur icône et leur prix dans Embellir la ville → Décorations. Leur sélection suit le placement habituel des bâtiments et conserve leurs effets, leur prix et leurs conditions de déblocage. La route standard se trouve dans Routes gratuites.
 
-Choisissez une décoration puis cliquez au sol, ou tracez une route et relâchez. Sélectionner → Déplacer modifie un objet existant. R tourne, Échap quitte, Suppr retire la décoration sélectionnée. Ctrl+Z / Ctrl+Y annulent ou rétablissent l’aspect des routes ; les nouvelles routes restent. L’éditeur utilise les mêmes outils et les décorations de l’auteur n’ont aucune valeur de remboursement.
+Choisissez une décoration pour la placer, ou glissez puis relâchez pour peindre des routes. Utilisez Sélectionner → Déplacer pour repositionner un objet. R pivote, Échap annule, Suppr retire la décoration sélectionnée, et Ctrl+Z / Ctrl+Y annulent ou rétablissent les styles de route sans effacer les nouvelles routes. L'éditeur de cartes partage ces outils ; les décorations placées dans l'éditeur ne sont pas remboursées.
 
-Aspects de route gratuits, avec la vitesse habituelle. Faites glisser puis relâchez ; effacer conserve la route. La surface des routes suit les pentes et les différences de hauteur du terrain.
+Les styles de route gratuits conservent la vitesse normale. Glissez puis relâchez pour peindre ; effacer un style laisse la route intacte. Le revêtement épouse les pentes et le relief.
 <!-- town-beautification:end -->
 
 Le pinceau de héros permet de choisir Couronne, Amicale, Neutre ou Hostile séparément de la classe ; la sauvegarde et les actions annuler/rétablir conservent cette identité.

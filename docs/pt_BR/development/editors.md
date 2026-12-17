@@ -103,15 +103,15 @@ Uma campanha guarda o nome, o autor e a descrição, as configurações de cada 
 
 **Ferramentas**
 
-Doze decorações custam 10, 25 ou 50 de ouro por peça, sem aumento por quantidade. Oito aparências de estrada são grátis. Mover, girar e recolorir é grátis; remover devolve metade do preço registrado, arredondada para baixo por objeto.
+Dezesseis decorações custam 10, 25 ou 50 de ouro cada, a preço fixo. Oito estilos de estrada são gratuitos. Mover, girar e recolorir não custa nada; remover devolve metade do preço pago, arredondado para baixo por item.
 
-Somente aparência: sem serviços, colisão, renda ou bônus de combate. Mover e girar é grátis.
+Apenas cosmético: sem serviços, colisão, renda ou bônus de combate. Mover e girar é grátis.
 
-Fontes, jardins e campanários aparecem com ícone e preço real na mesma lista Embelezar a cidade → Decorações. A seleção usa a colocação normal de edifícios, mantendo funções, preços e restrições de desbloqueio. A estrada padrão está em Estradas gratuitas.
+Fontes, jardins e campanários aparecem com ícone e preço em Embelezamento da cidade → Decorações. Selecioná-los usa a colocação normal de edifícios e preserva efeitos, preço e regras de desbloqueio. A estrada padrão fica em Estradas gratuitas.
 
-Escolha uma decoração e clique no chão, ou arraste e solte um trecho de estrada. Selecionar → Mover edita um objeto existente. R gira, Esc cancela e Delete remove a decoração escolhida. Ctrl+Z / Ctrl+Y desfazem ou refazem a aparência da estrada; as novas estradas permanecem. O editor usa as mesmas ferramentas e as decorações do autor não têm valor de reembolso.
+Escolha uma decoração para posicioná-la, ou arraste e solte para pintar estradas. Use Selecionar → Mover para reposicionar objetos colocados. R gira, Esc cancela, Delete remove a decoração selecionada e Ctrl+Z / Ctrl+Y desfazem ou refazem estilos de estrada sem apagar estradas novas. O editor de mapas compartilha essas ferramentas; decorações colocadas no editor não têm reembolso.
 
-Aparências gratuitas com a velocidade normal da estrada. Arraste e solte para pintar; limpar preserva a estrada. A superfície das estradas acompanha as inclinações e os desníveis do terreno.
+Estilos gratuitos de estrada mantêm a velocidade padrão. Arraste e solte para pintar; limpar o estilo preserva a estrada. O piso acompanha declives e relevos do terreno.
 <!-- town-beautification:end -->
 
 O pincel de heróis permite escolher Coroa, Amigável, Neutra ou Hostil separadamente da classe; salvar, desfazer e refazer preservam essa identidade.

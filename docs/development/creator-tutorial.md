@@ -17,6 +17,8 @@ Copy a sample and keep one victory condition. Try an action that should leave th
 
 Review the files and destination. Nothing is sent to Steam until you click Submit publication.
 
+Every template starts in **Creator & Steam Workshop** (main menu, Map Manager or Plugin Manager) and goes the same way from **New project** to a private Workshop item. Only the last step needs Steam.
+
 ## The common steps
 
 1. **New project**: pick a template, a name and a folder. The dialog shows where the project will go before it writes anything.

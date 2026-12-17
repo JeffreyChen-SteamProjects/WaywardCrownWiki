@@ -193,17 +193,21 @@ Bir yolun kendine özgü içeriği: binaları yalnızca o yolda kurulur, her bir
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Kasabayı güzelleştir
 
-On iki süsleme parça başına 10, 25 veya 50 altındır; sayıyla fiyat artmaz. Sekiz yol görünümü ücretsizdir. Taşıma, döndürme ve renk değiştirme ücretsizdir; kaldırma, kayıtlı bedelin yarısını nesne başına aşağı yuvarlayarak iade eder.
+On altı süsleme sabit fiyatla 10, 25 veya 50 altındır. Sekiz yol stili ücretsizdir. Taşıma, döndürme ve yeniden renklendirme ücretsizdir; kaldırma, ödenen bedelin yarısını öğe başına aşağı yuvarlayarak iade eder.
 
-Yalnızca görünüm: hizmet, çarpışma, gelir veya savaş yararı yoktur. Taşıma ve döndürme ücretsizdir.
+Yalnızca kozmetiktir: hizmet, çarpışma, gelir veya savaş bonusu sağlamaz. Taşımak ve döndürmek ücretsizdir. Yine de her süsleme boyutuna göre çevresini biraz görür (küçük 3 kare, orta 4, büyük 5): oradaki canavarlar haritada görünür ve sis, bir binanın çevresindeki gibi dağılır. Listede her adın hemen yanında fiyatı yazar.
 
-Çeşmeler, bahçeler ve çan kuleleri aynı Kasabayı güzelleştir → Süslemeler listesinde simge ve güncel fiyatla görünür. Seçim normal bina yerleştirmesini kullanır; işlevler, fiyatlar ve açılma koşulları korunur. Standart yol Ücretsiz yollar bölümündedir.
+Çeşmeler, bahçeler ve çan kuleleri Kasabayı güzelleştir → Süslemeler altında simge ve fiyatlarıyla yer alır. Bunları seçmek standart bina yerleştirmesini kullanır; etkilerini, bedellerini ve açılma kurallarını korur. Standart yol Ücretsiz yollar altındadır.
 
-Bir süsleme seçip yere tıkla veya yol çizgisini sürükleyip bırak. Seç → Taşı, mevcut nesneyi düzenler. R döndürür, Esc iptal eder, Delete seçili süslemeyi kaldırır. Ctrl+Z / Ctrl+Y yalnızca yol görünümünü geri alır veya yineler; yeni yollar kalır. Harita düzenleyici aynı araçları kullanır ve yazarın koyduğu süslemelerin iade değeri yoktur.
+Yerleştirmek için bir süsleme seçin veya yol boyamak için sürükleyip bırakın. Yerleştirilen nesneleri taşımak için Seç → Taşı'yı kullanın. R döndürür, Esc iptal eder, Delete seçili süslemeyi kaldırır ve Ctrl+Z / Ctrl+Y yeni yolları silmeden yol stillerini geri alır veya yineler. Harita düzenleyici aynı araçları paylaşır; editörde yerleştirilen süslemelerin iade değeri yoktur.
 
-Ücretsiz görünümler normal yol hızını kullanır. Sürükleyip bırak; temizlemek yolu korur. Yol yüzeyleri eğimleri ve arazi yükseklik farklarını takip eder.
+Ücretsiz yol stilleri standart yol hızını korur. Boyamak için sürükleyip bırakın; stili temizlemek yola dokunmaz. Yüzeyler eğimleri ve arazi yüksekliğini takip eder.
 
-| Süslemeler | Bedel:  altın |
+Yeşil baklava, girişin kale yoluna bağlı olduğunu gösterir. Sarı, yürüyerek ulaşılabildiği anlamına gelir. Kesintisiz yeni yol kaleye bağlanırsa yeşile döner.
+
+↺ Son inşa edilen 6 tür · ★ Bu oyunda en sık sipariş edilen 6 tür
+
+| Süslemeler | Altın |
 | --- | --- |
 | Kamelya (2×2) | 25 |
 | Seyir köşkü (3×3) | 50 |
@@ -217,6 +221,10 @@ Bir süsleme seçip yere tıkla veya yol çizgisini sürükleyip bırak. Seç �
 | Küçük tapınak (1×1) | 10 |
 | Şenlik kemeri (3×1) | 50 |
 | Saksı grubu (1×1) | 10 |
+| Hasat arabası (2×1) | 25 |
+| Pirinç gök küresi (2×2) | 25 |
+| Fenerli yön levhası (1×1) | 10 |
+| Avlu güvercinliği (1×1) | 10 |
 
 Ücretsiz yollar: Sıkıştırılmış toprak, Çakıl, Arnavut kaldırımı, Taş plakalar, Kırmızı tuğla, Açık renk döşeme, Çimli taşlar, Ahşap yürüyüş yolu.
 <!-- town-beautification:end -->

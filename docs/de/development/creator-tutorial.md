@@ -15,6 +15,8 @@ description: "Wie teste ich meine erste Mission?"
 
 Prüfe Dateien und Ziel. Erst mit einem Klick auf „Veröffentlichung einreichen“ wird etwas an Steam gesendet.
 
+Jede Vorlage beginnt in **Creator & Steam Workshop** (Hauptmenü, Kartenverwaltung oder Pluginverwaltung) und führt auf demselben Weg von **Neues Projekt** zu einem privaten Workshop-Artikel. Nur der letzte Schritt braucht Steam.
+
 ## Die gemeinsamen Schritte
 
 1. **Neues Projekt**: Wähle eine Vorlage, einen Namen und einen Ordner. Der Dialog zeigt, wohin das Projekt kommt, bevor er etwas schreibt.

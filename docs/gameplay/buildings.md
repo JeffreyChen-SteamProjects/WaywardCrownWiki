@@ -195,17 +195,21 @@ A path's own content: its buildings stand only on that path, each recruits a her
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Town beautification
 
-Twelve decorations cost 10, 25 or 50 gold each, without quantity increases. Eight road appearances are free. Moving, turning and recolouring are free; removal refunds half the saved purchase price, rounded down per object.
+Choose from 16 decorations at fixed prices of 10, 25 or 50 gold. A lantern signpost or courtyard dovecote costs 10 gold. A harvest cart or brass armillary sphere costs 25 gold. Each has four orientations. Eight road appearances are free. Moving, turning and recolouring are free. Removing an object refunds half its purchase price, rounded down.
 
-Visual only: no services, collision, income or combat benefits. Move and rotate for free.
+Visual only: no services, collision, income or combat benefits. Move and rotate for free. Each one still sees a little way round itself, by its size (3 tiles small, 4 medium, 5 large): monsters there show on the map and the fog lifts as round a building. The list shows each decoration's price beside its name.
 
 Fountains, gardens and belfries appear as icon-and-price entries in the same Town beautification → Decorations list. Selecting one uses normal building placement and retains its functions, prices and unlock restrictions. The standard road is in Free roads.
 
-Select a decoration to place it, or drag a road stroke and release to apply. Select → Move edits an existing object. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road appearance edits. New roads remain after undo. The map editor uses the same tools and saves authored decorations with no refund value.
+Select a decoration to place it, or drag a road stroke and release to apply. Hold the right mouse button and drag to pan without leaving the tool. Select → Move edits an existing object. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road appearance edits. New roads remain after undo. The map editor uses the same tools and saves authored decorations with no refund value.
 
 Free road appearances use ordinary road speed. Drag and release to paint; clearing keeps the road. Road surfaces follow slopes and changes in terrain height.
 
-| Decorations | Cost:  gold |
+A green diamond marks an entrance on the castle road. Amber means heroes can walk there. A continuous new road turns green if it connects to the castle.
+
+↺ Last 6 building types placed · ★ 6 most ordered building types this game
+
+| Decorations | Gold |
 | --- | --- |
 | Gazebo (2×2) | 25 |
 | View pavilion (3×3) | 50 |
@@ -219,6 +223,10 @@ Free road appearances use ordinary road speed. Drag and release to paint; cleari
 | Small shrine (1×1) | 10 |
 | Festival arch (3×1) | 50 |
 | Planter group (1×1) | 10 |
+| Harvest cart (2×1) | 25 |
+| Brass armillary sphere (2×2) | 25 |
+| Lantern signpost (1×1) | 10 |
+| Courtyard dovecote (1×1) | 10 |
 
 Free roads: Packed earth, Gravel, Cobblestone, Flagstone, Red brick, Pale pavers, Grass stones, Boardwalk.
 <!-- town-beautification:end -->

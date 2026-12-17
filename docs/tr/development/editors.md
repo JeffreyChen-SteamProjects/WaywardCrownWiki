@@ -103,15 +103,15 @@ Bir kampanya adını, yazarını ve açıklamasını, her seviyenin ayarlarını
 
 **Araçlar**
 
-On iki süsleme parça başına 10, 25 veya 50 altındır; sayıyla fiyat artmaz. Sekiz yol görünümü ücretsizdir. Taşıma, döndürme ve renk değiştirme ücretsizdir; kaldırma, kayıtlı bedelin yarısını nesne başına aşağı yuvarlayarak iade eder.
+On altı süsleme sabit fiyatla 10, 25 veya 50 altındır. Sekiz yol stili ücretsizdir. Taşıma, döndürme ve yeniden renklendirme ücretsizdir; kaldırma, ödenen bedelin yarısını öğe başına aşağı yuvarlayarak iade eder.
 
-Yalnızca görünüm: hizmet, çarpışma, gelir veya savaş yararı yoktur. Taşıma ve döndürme ücretsizdir.
+Yalnızca kozmetiktir: hizmet, çarpışma, gelir veya savaş bonusu sağlamaz. Taşımak ve döndürmek ücretsizdir.
 
-Çeşmeler, bahçeler ve çan kuleleri aynı Kasabayı güzelleştir → Süslemeler listesinde simge ve güncel fiyatla görünür. Seçim normal bina yerleştirmesini kullanır; işlevler, fiyatlar ve açılma koşulları korunur. Standart yol Ücretsiz yollar bölümündedir.
+Çeşmeler, bahçeler ve çan kuleleri Kasabayı güzelleştir → Süslemeler altında simge ve fiyatlarıyla yer alır. Bunları seçmek standart bina yerleştirmesini kullanır; etkilerini, bedellerini ve açılma kurallarını korur. Standart yol Ücretsiz yollar altındadır.
 
-Bir süsleme seçip yere tıkla veya yol çizgisini sürükleyip bırak. Seç → Taşı, mevcut nesneyi düzenler. R döndürür, Esc iptal eder, Delete seçili süslemeyi kaldırır. Ctrl+Z / Ctrl+Y yalnızca yol görünümünü geri alır veya yineler; yeni yollar kalır. Harita düzenleyici aynı araçları kullanır ve yazarın koyduğu süslemelerin iade değeri yoktur.
+Yerleştirmek için bir süsleme seçin veya yol boyamak için sürükleyip bırakın. Yerleştirilen nesneleri taşımak için Seç → Taşı'yı kullanın. R döndürür, Esc iptal eder, Delete seçili süslemeyi kaldırır ve Ctrl+Z / Ctrl+Y yeni yolları silmeden yol stillerini geri alır veya yineler. Harita düzenleyici aynı araçları paylaşır; editörde yerleştirilen süslemelerin iade değeri yoktur.
 
-Ücretsiz görünümler normal yol hızını kullanır. Sürükleyip bırak; temizlemek yolu korur. Yol yüzeyleri eğimleri ve arazi yükseklik farklarını takip eder.
+Ücretsiz yol stilleri standart yol hızını korur. Boyamak için sürükleyip bırakın; stili temizlemek yola dokunmaz. Yüzeyler eğimleri ve arazi yüksekliğini takip eder.
 <!-- town-beautification:end -->
 
 Kahraman fırçasında sınıftan ayrı olarak Taç, Dost, Tarafsız veya Düşman tarafı seçilebilir; harita kaydı ile geri alma/yineleme bu kimliği korur.

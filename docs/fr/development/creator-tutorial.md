@@ -15,6 +15,8 @@ description: "Comment tester ma première mission ?"
 
 Vérifiez les fichiers et la destination. Rien n'est envoyé à Steam tant que vous ne cliquez pas sur « Envoyer la publication ».
 
+Chaque modèle commence dans **Créateur et Atelier Steam** (menu principal, gestionnaire de cartes ou gestionnaire de plugins) et suit le même chemin de **Nouveau projet** jusqu'à un élément privé du Workshop. Seule la dernière étape demande Steam.
+
 ## Les étapes communes
 
 1. **Nouveau projet** : choisissez un modèle, un nom et un dossier. La fenêtre montre où ira le projet avant d'écrire quoi que ce soit.

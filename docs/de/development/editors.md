@@ -103,15 +103,15 @@ Eine Kampagne hält ihren Namen, Autor und ihre Beschreibung, die Einstellungen 
 
 **Werkzeuge**
 
-Zwölf Dekorationen kosten jeweils 10, 25 oder 50 Gold, ohne Mengenaufschlag. Acht Wegdarstellungen sind kostenlos. Verschieben, Drehen und Umfärben sind kostenlos; Entfernen erstattet die Hälfte des gespeicherten Kaufpreises, pro Objekt abgerundet.
+Sechzehn Dekorationen kosten pauschal 10, 25 oder 50 Gold pro Stück. Acht Straßenstile sind kostenlos. Verschieben, Drehen und Umfärben kosten nichts; beim Entfernen wird die Hälfte des Kaufpreises pro Objekt abgerundet erstattet.
 
-Nur Aussehen: keine Dienste, Kollision, Einnahmen oder Kampfboni. Verschieben und Drehen sind kostenlos.
+Rein kosmetisch: keine Dienste, Kollision, Einkünfte oder Kampfboni. Verschieben und Drehen sind kostenlos.
 
-Brunnen, Gärten und Glockentürme erscheinen mit Symbol und aktuellem Preis in derselben Liste Stadtverschönerung → Dekorationen. Die Auswahl nutzt die normale Gebäudeplatzierung und behält Funktionen, Preise und Freischaltbedingungen bei. Der Standardweg steht unter Kostenlose Wege.
+Brunnen, Gärten und Glockentürme erscheinen mit Symbol und Preis unter Stadtverschönerung → Dekorationen. Bei Auswahl gelten die normale Gebäudeplatzierung sowie bisherige Effekte, Preise und Freischaltregeln. Die Standardstraße findest du unter Kostenlose Straßen.
 
-Dekoration wählen und den Boden anklicken, oder einen Wegstrich ziehen und loslassen. Auswählen → Verschieben bearbeitet bestehende Objekte. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration. Ctrl+Z / Ctrl+Y ändern nur das Aussehen der Wege; neue Wege bleiben bestehen. Der Karteneditor nutzt dieselben Werkzeuge und vom Autor platzierte Dekorationen haben keinen Erstattungswert.
+Wähle eine Dekoration zum Platzieren oder ziehe und lasse los, um Straßen zu gestalten. Nutze Auswählen → Verschieben zum Umsetzen. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration, Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, ohne neue Straßen zu löschen. Der Karteneditor teilt diese Werkzeuge; dort gesetzte Dekorationen haben keinen Erstattungswert.
 
-Kostenlose Wegdarstellungen mit normaler Geschwindigkeit. Ziehen und loslassen; Löschen erhält den Weg. Straßenoberflächen folgen Hängen und Höhenunterschieden des Geländes.
+Kostenlose Straßenstile behalten das normale Straßentempo. Zum Bemalen ziehen und loslassen; das Entfernen eines Stils erhält die Straße. Oberflächen passen sich Hängen und Geländehöhen an.
 <!-- town-beautification:end -->
 
 Der Heldenpinsel wählt Krone, Freundlich, Neutral oder Feindlich getrennt von der Klasse; gespeicherte Karten und Rückgängig/Wiederholen behalten diese Zugehörigkeit.

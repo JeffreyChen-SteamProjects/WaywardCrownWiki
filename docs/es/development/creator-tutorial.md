@@ -15,6 +15,8 @@ description: "¿Cómo pruebo mi primera misión?"
 
 Revisa los archivos y el destino. Nada se envía a Steam hasta que pulses Enviar publicación.
 
+Cada plantilla empieza en **Creador y Taller de Steam** (menú principal, gestor de mapas o gestor de plugins) y sigue el mismo camino de **Nuevo proyecto** a un elemento privado del Workshop. Solo el último paso necesita Steam.
+
 ## Los pasos comunes
 
 1. **Nuevo proyecto**: elige una plantilla, un nombre y una carpeta. El diálogo muestra dónde irá el proyecto antes de escribir nada.

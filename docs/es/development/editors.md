@@ -103,15 +103,15 @@ Una campaña guarda su nombre, su autor y su descripción, los ajustes de cada n
 
 **Herramientas**
 
-Doce decoraciones cuestan 10, 25 o 50 de oro por pieza, sin aumentos por cantidad. Ocho aspectos de camino son gratuitos. Mover, girar y cambiar colores es gratis; retirar devuelve la mitad del precio guardado, redondeada hacia abajo por objeto.
+Dieciséis decoraciones cuestan 10, 25 o 50 de oro cada una a precio fijo. Ocho estilos de camino son gratuitos. Mover, girar y recolorear es gratis; retirar reembolsa la mitad de lo pagado, redondeado a la baja por objeto.
 
-Solo aspecto: sin servicios, colisión, ingresos ni ventajas de combate. Mover y girar es gratis.
+Solo estético: sin servicios, colisión, ingresos ni bonificaciones de combate. Mover y girar es gratis.
 
-Las fuentes, jardines y campanarios aparecen con icono y precio real en la misma lista Embellecer la ciudad → Decoraciones. Al seleccionarlos se usa la colocación normal de edificios, conservando funciones, precios y restricciones de desbloqueo. El camino normal está en Caminos gratuitos.
+Fuentes, jardines y campanarios aparecen con icono y precio en Embellecimiento → Decoraciones. Al seleccionarlos usan la colocación normal de edificios y conservan efectos, precio y reglas de desbloqueo. El camino estándar está en Caminos gratuitos.
 
-Elige una decoración y pulsa el terreno, o arrastra y suelta un tramo de camino. Seleccionar → Mover edita un objeto existente. R gira, Esc cancela y Delete retira la decoración elegida. Ctrl+Z / Ctrl+Y deshacen o rehacen el aspecto del camino; las nuevas carreteras permanecen. El editor usa las mismas herramientas y las decoraciones del autor no tienen valor de reembolso.
+Elige una decoración para colocarla, o arrastra y suelta para pintar caminos. Usa Seleccionar → Mover para reubicar objetos. R gira, Esc cancela, Supr elimina la decoración elegida, y Ctrl+Z / Ctrl+Y deshacen o rehacen estilos sin borrar caminos nuevos. El editor de mapas comparte estas herramientas; las decoraciones colocadas en él no dan reembolso.
 
-Aspectos de camino gratuitos con la velocidad habitual. Arrastra y suelta para pintar; borrar conserva el camino. La superficie de los caminos sigue las pendientes y los cambios de altura del terreno.
+Los estilos gratuitos mantienen la velocidad estándar del camino. Arrastra y suelta para pintar; borrar un estilo deja intacto el camino. La superficie se adapta a pendientes y desniveles.
 <!-- town-beautification:end -->
 
 El pincel de héroes permite elegir Corona, Amistosa, Neutral u Hostil además de la clase; guardar, deshacer y rehacer conservan esta identidad.

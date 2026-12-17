@@ -103,15 +103,15 @@ Kampania zachowuje razem, we własnym folderze, swoją nazwę, autora i opis, us
 
 **Narzędzia**
 
-Dwanaście dekoracji kosztuje po 10, 25 lub 50 złota, bez wzrostu ceny za liczbę. Osiem stylów dróg jest darmowych. Przenoszenie, obrót i zmiana koloru są darmowe; usunięcie zwraca połowę zapisanej ceny, zaokrągloną w dół dla każdego obiektu.
+Szesnaście dekoracji kosztuje po 10, 25 lub 50 zł. w stałej cenie. Osiem stylów dróg jest darmowych. Przenoszenie, obracanie i zmiana barwy są darmowe; usunięcie zwraca połowę zapłaconej ceny, zaokrąglonej w dół za każdą sztukę.
 
-Tylko wygląd: bez usług, kolizji, dochodu i premii bojowych. Przenoszenie i obracanie są darmowe.
+Wyłącznie ozdoba: bez usług, kolizji, dochodu ani premii bojowych. Darmowe przenoszenie i obracanie.
 
-Fontanny, ogrody i dzwonnice pojawiają się z ikoną i aktualną ceną na tej samej liście Upiększanie miasta → Dekoracje. Wybór korzysta ze zwykłego umieszczania budynków i zachowuje funkcje, ceny oraz warunki odblokowania. Zwykła droga znajduje się w Darmowych drogach.
+Fontanny, ogrody i dzwonnice wyświetlają się z ikonami i cenami w sekcji Upiększanie miasta → Dekoracje. Wybór jednej z nich używa zwykłego stawiania budynków i zachowuje jej działanie, cenę oraz zasady odblokowania. Zwykła droga znajduje się w sekcji Darmowe drogi.
 
-Wybierz dekorację i kliknij ziemię lub przeciągnij odcinek drogi i puść. Wybierz → Przenieś edytuje istniejący obiekt. R obraca, Esc anuluje, Delete usuwa wybraną dekorację. Ctrl+Z / Ctrl+Y zmieniają tylko wygląd dróg; nowe drogi pozostają. Edytor używa tych samych narzędzi, a dekoracje autora nie dają zwrotu pieniędzy.
+Wybierz dekorację, by ją postawić, albo przeciągnij i puść, by malować drogi. Użyj Zaznacz → Przenieś, by przestawić postawione obiekty. R obraca, Esc anuluje, Delete usuwa wybraną dekorację, a Ctrl+Z / Ctrl+Y cofa lub ponawia style dróg bez usuwania nowych dróg. Edytor map współdzieli te narzędzia; dekoracje z edytora nie podlegają zwrotowi.
 
-Darmowe style zachowują zwykłą prędkość drogi. Przeciągnij i puść; czyszczenie nie usuwa drogi. Nawierzchnia dróg dopasowuje się do zboczy i różnic wysokości terenu.
+Darmowe style dróg zachowują zwykłą prędkość drogi. Przeciągnij i puść, by malować; wyczyszczenie stylu zostawia drogę nienaruszoną. Nawierzchnie dopasowują się do zboczy i wysokości terenu.
 <!-- town-beautification:end -->
 
 Pędzel bohaterów pozwala wybrać Koronę, Przyjazną, Neutralną lub Wrogą frakcję niezależnie od klasy; zapis mapy oraz cofanie i ponawianie zachowują tę tożsamość.

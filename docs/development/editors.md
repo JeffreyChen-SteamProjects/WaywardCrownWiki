@@ -109,13 +109,13 @@ A campaign keeps its name, author and description, every level's settings and on
 
 **Tools**
 
-Twelve decorations cost 10, 25 or 50 gold each, without quantity increases. Eight road appearances are free. Moving, turning and recolouring are free; removal refunds half the saved purchase price, rounded down per object.
+Choose from 16 decorations at fixed prices of 10, 25 or 50 gold. A lantern signpost or courtyard dovecote costs 10 gold. A harvest cart or brass armillary sphere costs 25 gold. Each has four orientations. Eight road appearances are free. Moving, turning and recolouring are free. Removing an object refunds half its purchase price, rounded down.
 
 Visual only: no services, collision, income or combat benefits. Move and rotate for free.
 
 Fountains, gardens and belfries appear as icon-and-price entries in the same Town beautification → Decorations list. Selecting one uses normal building placement and retains its functions, prices and unlock restrictions. The standard road is in Free roads.
 
-Select a decoration to place it, or drag a road stroke and release to apply. Select → Move edits an existing object. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road appearance edits. New roads remain after undo. The map editor uses the same tools and saves authored decorations with no refund value.
+Select a decoration to place it, or drag a road stroke and release to apply. Hold the right mouse button and drag to pan without leaving the tool. Select → Move edits an existing object. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road appearance edits. New roads remain after undo. The map editor uses the same tools and saves authored decorations with no refund value.
 
 Free road appearances use ordinary road speed. Drag and release to paint; clearing keeps the road. Road surfaces follow slopes and changes in terrain height.
 <!-- town-beautification:end -->

@@ -193,17 +193,21 @@ I contenuti propri di una via: i suoi edifici sorgono solo su quella via, ciascu
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Abbellire la città
 
-Dodici decorazioni costano 10, 25 o 50 oro ciascuna, senza rincari per quantità. Otto aspetti delle strade sono gratuiti. Spostare, ruotare e cambiare colore è gratis; rimuovere restituisce metà del prezzo salvato, arrotondata per difetto per oggetto.
+Sedici decorazioni costano 10, 25 o 50 oro a prezzo fisso. Otto stili stradali sono gratuiti. Spostare, ruotare e cambiare colore è gratuito; la rimozione rimborsa metà del prezzo pagato, arrotondata per difetto per oggetto.
 
-Solo aspetto: nessun servizio, collisione, reddito o bonus in battaglia. Spostare e ruotare è gratis.
+Solo estetica: nessun servizio, collisione, reddito o bonus in battaglia. Spostamento e rotazione gratuiti. Ogni decorazione vede comunque un po' attorno a sé, in base alla taglia (3 caselle la piccola, 4 la media, 5 la grande): i mostri lì vicino compaiono sulla mappa e la nebbia si dirada come attorno a un edificio. Nell'elenco il prezzo è accanto a ogni nome.
 
-Fontane, giardini e campanili compaiono con icona e prezzo attuale nella stessa lista Abbellire la città → Decorazioni. La selezione usa il normale posizionamento degli edifici e conserva funzioni, prezzi e condizioni di sblocco. La strada normale è in Strade gratuite.
+Fontane, giardini e campanili compaiono con icone e prezzi in Abbellimento città → Decorazioni. Selezionarli usa il posizionamento standard degli edifici e ne mantiene effetti, prezzi e regole di sblocco. La strada standard si trova in Strade gratuite.
 
-Scegli una decorazione e clicca sul terreno, oppure trascina e rilascia un tratto di strada. Seleziona → Sposta modifica un oggetto esistente. R ruota, Esc annulla, Delete rimuove la decorazione scelta. Ctrl+Z / Ctrl+Y cambiano solo l’aspetto stradale; le nuove strade rimangono. L’editor usa gli stessi strumenti e le decorazioni dell’autore non hanno valore di rimborso.
+Scegli una decorazione per piazzarla, oppure trascina e rilascia per applicare stili alle strade. Usa Seleziona → Sposta per riposizionare gli oggetti. R ruota, Esc annulla, Canc rimuove la decorazione selezionata e Ctrl+Z / Ctrl+Y annullano o ripetono gli stili stradali senza eliminare le nuove strade. L'editor di mappe condivide questi strumenti; le decorazioni piazzate nell'editor non danno rimborso.
 
-Aspetti gratuiti con la normale velocità della strada. Trascina e rilascia; cancellare conserva la strada. La superficie delle strade segue le pendenze e i dislivelli del terreno.
+Gli stili stradali gratuiti mantengono la velocità standard. Trascina e rilascia per applicare; rimuovere uno stile lascia intatta la strada. Le superfici seguono pendenze e dislivelli del terreno.
 
-| Decorazioni | Costo:  oro |
+Il rombo verde indica un ingresso collegato al castello dalla strada. Il giallo indica un accesso a piedi. Una strada continua diventa verde se si collega al castello.
+
+↺ Ultimi 6 tipi costruiti · ★ 6 tipi più richiesti nella partita
+
+| Decorazioni | Oro |
 | --- | --- |
 | Gazebo (2×2) | 25 |
 | Padiglione panoramico (3×3) | 50 |
@@ -217,6 +221,10 @@ Aspetti gratuiti con la normale velocità della strada. Trascina e rilascia; can
 | Piccolo santuario (1×1) | 10 |
 | Arco festivo (3×1) | 50 |
 | Vasi (1×1) | 10 |
+| Carro del raccolto (2×1) | 25 |
+| Sfera armillare in ottone (2×2) | 25 |
+| Segnavia con lanterna (1×1) | 10 |
+| Colombaia (1×1) | 10 |
 
 Strade gratuite: Terra battuta, Ghiaia, Ciottoli, Lastre, Mattoni rossi, Pavimentazione chiara, Pietre nell’erba, Passerella in legno.
 <!-- town-beautification:end -->

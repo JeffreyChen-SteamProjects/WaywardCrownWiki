@@ -15,6 +15,8 @@ description: "Làm sao để thử nhiệm vụ đầu tiên?"
 
 Kiểm tra lại các tệp và đích đăng. Sẽ chưa có gì được gửi lên Steam cho đến khi bạn bấm Gửi bản đăng.
 
+Mọi mẫu đều bắt đầu ở **Creator & Steam Workshop** (menu chính, trình quản lý bản đồ hoặc trình quản lý plugin) và đi cùng một con đường từ **Dự án mới** tới một vật phẩm Workshop riêng tư. Chỉ bước cuối cần Steam.
+
 ## Các bước chung
 
 1. **Dự án mới**: chọn mẫu, tên và thư mục. Hộp thoại cho thấy dự án sẽ nằm ở đâu trước khi ghi bất cứ gì.

@@ -193,17 +193,21 @@ El contenido propio de una senda: sus edificios solo se levantan en esa senda, c
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Embellecer la ciudad
 
-Doce decoraciones cuestan 10, 25 o 50 de oro por pieza, sin aumentos por cantidad. Ocho aspectos de camino son gratuitos. Mover, girar y cambiar colores es gratis; retirar devuelve la mitad del precio guardado, redondeada hacia abajo por objeto.
+Dieciséis decoraciones cuestan 10, 25 o 50 de oro cada una a precio fijo. Ocho estilos de camino son gratuitos. Mover, girar y recolorear es gratis; retirar reembolsa la mitad de lo pagado, redondeado a la baja por objeto.
 
-Solo aspecto: sin servicios, colisión, ingresos ni ventajas de combate. Mover y girar es gratis.
+Solo estético: sin servicios, colisión, ingresos ni bonificaciones de combate. Mover y girar es gratis. Aun así, cada decoración ve un poco a su alrededor según su tamaño (3 casillas la pequeña, 4 la mediana, 5 la grande): los monstruos de esa zona aparecen en el mapa y la niebla se disipa como alrededor de un edificio. En la lista, el precio va junto a cada nombre.
 
-Las fuentes, jardines y campanarios aparecen con icono y precio real en la misma lista Embellecer la ciudad → Decoraciones. Al seleccionarlos se usa la colocación normal de edificios, conservando funciones, precios y restricciones de desbloqueo. El camino normal está en Caminos gratuitos.
+Fuentes, jardines y campanarios aparecen con icono y precio en Embellecimiento → Decoraciones. Al seleccionarlos usan la colocación normal de edificios y conservan efectos, precio y reglas de desbloqueo. El camino estándar está en Caminos gratuitos.
 
-Elige una decoración y pulsa el terreno, o arrastra y suelta un tramo de camino. Seleccionar → Mover edita un objeto existente. R gira, Esc cancela y Delete retira la decoración elegida. Ctrl+Z / Ctrl+Y deshacen o rehacen el aspecto del camino; las nuevas carreteras permanecen. El editor usa las mismas herramientas y las decoraciones del autor no tienen valor de reembolso.
+Elige una decoración para colocarla, o arrastra y suelta para pintar caminos. Usa Seleccionar → Mover para reubicar objetos. R gira, Esc cancela, Supr elimina la decoración elegida, y Ctrl+Z / Ctrl+Y deshacen o rehacen estilos sin borrar caminos nuevos. El editor de mapas comparte estas herramientas; las decoraciones colocadas en él no dan reembolso.
 
-Aspectos de camino gratuitos con la velocidad habitual. Arrastra y suelta para pintar; borrar conserva el camino. La superficie de los caminos sigue las pendientes y los cambios de altura del terreno.
+Los estilos gratuitos mantienen la velocidad estándar del camino. Arrastra y suelta para pintar; borrar un estilo deja intacto el camino. La superficie se adapta a pendientes y desniveles.
 
-| Decoraciones | Coste:  oro |
+El rombo verde indica una entrada conectada al castillo por carretera. El amarillo indica acceso a pie. Un tramo continuo se vuelve verde si conecta con el castillo.
+
+↺ Últimos 6 tipos construidos · ★ 6 tipos más pedidos en esta partida
+
+| Decoraciones | Oro |
 | --- | --- |
 | Cenador (2×2) | 25 |
 | Pabellón mirador (3×3) | 50 |
@@ -217,6 +221,10 @@ Aspectos de camino gratuitos con la velocidad habitual. Arrastra y suelta para p
 | Santuario pequeño (1×1) | 10 |
 | Arco festivo (3×1) | 50 |
 | Macetas (1×1) | 10 |
+| Carro de cosecha (2×1) | 25 |
+| Esfera armilar de latón (2×2) | 25 |
+| Poste con farol (1×1) | 10 |
+| Palomar de patio (1×1) | 10 |
 
 Caminos gratuitos: Tierra apisonada, Grava, Adoquines, Losas, Ladrillo rojo, Pavimento claro, Piedras con hierba, Pasarela de madera.
 <!-- town-beautification:end -->

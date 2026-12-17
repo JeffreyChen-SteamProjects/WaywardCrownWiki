@@ -15,6 +15,8 @@ description: "Jak sprawdzić pierwszą misję?"
 
 Przejrzyj pliki i miejsce docelowe. Nic nie zostanie wysłane do Steam, dopóki nie klikniesz Wyślij publikację.
 
+Każdy szablon zaczyna się w **Twórca i warsztat Steam** (menu główne, menedżer map lub menedżer wtyczek) i przechodzi tę samą drogę od **Nowy projekt** do prywatnego elementu Warsztatu. Tylko ostatni krok wymaga Steam.
+
 ## Wspólne kroki
 
 1. **Nowy projekt**: wybierz szablon, nazwę i folder. Okno pokazuje, gdzie trafi projekt, zanim cokolwiek zapisze.

@@ -15,6 +15,8 @@ description: "Como testar a primeira missão?"
 
 Revise os arquivos e o destino. Nada é enviado ao Steam até você clicar em Enviar publicação.
 
+Todo modelo começa em **Criador e Workshop Steam** (menu principal, gerenciador de mapas ou gerenciador de plugins) e segue o mesmo caminho de **Novo projeto** até um item privado da Oficina. Só o último passo precisa da Steam.
+
 ## Os passos comuns
 
 1. **Novo projeto**: escolha um modelo, um nome e uma pasta. A janela mostra onde o projeto vai ficar antes de gravar qualquer coisa.

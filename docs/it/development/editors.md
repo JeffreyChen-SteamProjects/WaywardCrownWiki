@@ -103,15 +103,15 @@ Una campagna conserva il suo nome, l'autore e la descrizione, le impostazioni di
 
 **Strumenti**
 
-Dodici decorazioni costano 10, 25 o 50 oro ciascuna, senza rincari per quantità. Otto aspetti delle strade sono gratuiti. Spostare, ruotare e cambiare colore è gratis; rimuovere restituisce metà del prezzo salvato, arrotondata per difetto per oggetto.
+Sedici decorazioni costano 10, 25 o 50 oro a prezzo fisso. Otto stili stradali sono gratuiti. Spostare, ruotare e cambiare colore è gratuito; la rimozione rimborsa metà del prezzo pagato, arrotondata per difetto per oggetto.
 
-Solo aspetto: nessun servizio, collisione, reddito o bonus in battaglia. Spostare e ruotare è gratis.
+Solo estetica: nessun servizio, collisione, reddito o bonus in battaglia. Spostamento e rotazione gratuiti.
 
-Fontane, giardini e campanili compaiono con icona e prezzo attuale nella stessa lista Abbellire la città → Decorazioni. La selezione usa il normale posizionamento degli edifici e conserva funzioni, prezzi e condizioni di sblocco. La strada normale è in Strade gratuite.
+Fontane, giardini e campanili compaiono con icone e prezzi in Abbellimento città → Decorazioni. Selezionarli usa il posizionamento standard degli edifici e ne mantiene effetti, prezzi e regole di sblocco. La strada standard si trova in Strade gratuite.
 
-Scegli una decorazione e clicca sul terreno, oppure trascina e rilascia un tratto di strada. Seleziona → Sposta modifica un oggetto esistente. R ruota, Esc annulla, Delete rimuove la decorazione scelta. Ctrl+Z / Ctrl+Y cambiano solo l’aspetto stradale; le nuove strade rimangono. L’editor usa gli stessi strumenti e le decorazioni dell’autore non hanno valore di rimborso.
+Scegli una decorazione per piazzarla, oppure trascina e rilascia per applicare stili alle strade. Usa Seleziona → Sposta per riposizionare gli oggetti. R ruota, Esc annulla, Canc rimuove la decorazione selezionata e Ctrl+Z / Ctrl+Y annullano o ripetono gli stili stradali senza eliminare le nuove strade. L'editor di mappe condivide questi strumenti; le decorazioni piazzate nell'editor non danno rimborso.
 
-Aspetti gratuiti con la normale velocità della strada. Trascina e rilascia; cancellare conserva la strada. La superficie delle strade segue le pendenze e i dislivelli del terreno.
+Gli stili stradali gratuiti mantengono la velocità standard. Trascina e rilascia per applicare; rimuovere uno stile lascia intatta la strada. Le superfici seguono pendenze e dislivelli del terreno.
 <!-- town-beautification:end -->
 
 Il pennello degli eroi permette di scegliere Corona, Amica, Neutrale o Ostile separatamente dalla classe; salvataggio, annullamento e ripristino conservano questa identità.

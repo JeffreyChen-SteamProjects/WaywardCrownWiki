@@ -15,6 +15,8 @@ description: "İlk görevimi nasıl denerim?"
 
 Dosyaları ve hedefi gözden geçirin. Yayını gönder'e tıklayana dek Steam'e hiçbir şey gönderilmez.
 
+Her şablon **Yaratıcı ve Steam Atölyesi** içinde (ana menü, harita yöneticisi ya da eklenti yöneticisi) başlar ve **Yeni proje** adımından özel bir Atölye öğesine aynı yoldan gider. Yalnızca son adım Steam ister.
+
 ## Ortak adımlar
 
 1. **Yeni proje**: bir şablon, bir ad ve bir klasör seçin. Pencere bir şey yazmadan önce projenin nereye gideceğini gösterir.

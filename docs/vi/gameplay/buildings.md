@@ -193,17 +193,21 @@ Nội dung riêng của mỗi con đường: các công trình của nó chỉ d
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Làm đẹp thị trấn
 
-Mười hai đồ trang trí có giá cố định 10, 25 hoặc 50 vàng mỗi món, không tăng theo số lượng. Tám kiểu đường miễn phí. Di chuyển, xoay và đổi màu miễn phí; gỡ bỏ hoàn nửa giá mua đã lưu, làm tròn xuống từng món.
+Mười sáu món trang trí đồng giá cố định 10, 25 hoặc 50 vàng mỗi món. Tám kiểu đường hoàn toàn miễn phí. Di chuyển, xoay và đổi màu đều miễn phí; tháo gỡ hoàn lại nửa giá đã mua, làm tròn xuống theo từng món.
 
-Chỉ trang trí: không có dịch vụ, va chạm, thu nhập hay lợi ích chiến đấu. Di chuyển và xoay miễn phí.
+Thuần trang trí: không có dịch vụ, va chạm, thu nhập hay thưởng chiến đấu. Di chuyển và xoay miễn phí. Dù vậy, mỗi món vẫn nhìn được một chút xung quanh tùy kích cỡ (nhỏ 3 ô, vừa 4 ô, lớn 5 ô): quái vật ở đó hiện trên bản đồ và sương mù tan đi như quanh một công trình. Trong danh sách, giá ghi ngay cạnh tên từng món.
 
-Đài phun nước, vườn và tháp chuông xuất hiện cùng biểu tượng và giá thực tế trong cùng danh sách Làm đẹp thị trấn → Đồ trang trí. Chọn một mục sẽ dùng cách đặt công trình thông thường, giữ nguyên chức năng, giá và điều kiện mở khóa. Đường thường nằm trong Đường miễn phí.
+Đài phun nước, Vườn và Tháp chuông hiện kèm biểu tượng và giá trong mục Làm đẹp thị trấn → Đồ trang trí. Chọn một món sẽ dùng cách đặt công trình tiêu chuẩn, giữ nguyên hiệu ứng, giá và điều kiện mở khóa. Đường chuẩn nằm trong mục Đường miễn phí.
 
-Chọn đồ trang trí rồi nhấp vào đất, hoặc kéo và thả một nét đường. Chọn → Di chuyển chỉnh món hiện có. R xoay, Esc hủy, Delete gỡ món đã chọn. Ctrl+Z / Ctrl+Y chỉ hoàn tác hoặc làm lại kiểu đường; đường mới vẫn còn. Trình sửa bản đồ dùng cùng công cụ; đồ do tác giả đặt không có tiền hoàn lại.
+Chọn đồ trang trí để đặt, hoặc kéo thả để tô kiểu đường. Dùng Chọn → Di chuyển để đổi vị trí món đã đặt. R để xoay, Esc để hủy, Delete để xóa món đang chọn, còn Ctrl+Z / Ctrl+Y hoàn tác hoặc làm lại kiểu đường mà không xóa đường mới lát. Trình biên tập bản đồ dùng chung bộ công cụ này; đồ trang trí đặt sẵn từ trình biên tập không có giá trị hoàn tiền.
 
-Kiểu đường miễn phí dùng tốc độ đường thường. Kéo rồi thả để vẽ; xóa kiểu vẫn giữ đường. Mặt đường nối theo độ dốc và chênh lệch độ cao của địa hình.
+Kiểu đường miễn phí giữ nguyên tốc độ đường chuẩn. Kéo rồi thả để tô; xóa kiểu vẫn giữ nguyên đường. Mặt đường tự ôm theo độ dốc và cao độ địa hình.
 
-| Đồ trang trí | Giá:  vàng |
+Hình thoi xanh lá đánh dấu lối vào nối với đường đến lâu đài. Màu vàng cho biết có thể đi bộ tới đó. Đoạn đường mới liền mạch sẽ chuyển sang xanh lá nếu nối với lâu đài.
+
+↺ 6 loại công trình xây gần đây · ★ 6 loại công trình được đặt xây nhiều nhất ván này
+
+| Đồ trang trí | Vàng |
 | --- | --- |
 | Chòi nghỉ (2×2) | 25 |
 | Đình ngắm cảnh (3×3) | 50 |
@@ -217,6 +221,10 @@ Kiểu đường miễn phí dùng tốc độ đường thường. Kéo rồi t
 | Miếu nhỏ (1×1) | 10 |
 | Cổng lễ hội (3×1) | 50 |
 | Nhóm chậu hoa (1×1) | 10 |
+| Xe chở nông sản (2×1) | 25 |
+| Thiên cầu đồng thau (2×2) | 25 |
+| Biển chỉ đường treo đèn (1×1) | 10 |
+| Chuồng bồ câu sân vườn (1×1) | 10 |
 
 Đường miễn phí: Đường đất nện, Đường sỏi, Đường đá cuội, Đường phiến đá, Đường gạch đỏ, Đường lát sáng, Lối đá xen cỏ, Lối ván gỗ.
 <!-- town-beautification:end -->
