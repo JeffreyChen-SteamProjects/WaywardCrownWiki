@@ -85,6 +85,7 @@ Os editores as listam pelo nome, no seu idioma.
 | **Derrotar um chefe nomeado** | Derrotar um chefe nomeado, colocado no mapa ou iniciado por um gatilho |
 | **Viagens de caravana e nenhuma estrutura inimiga restante** | Concluir um número de viagens de caravana e destruir todas as fortalezas inimigas |
 | **Voltar de uma masmorra com espólio** | Trazer um grupo de volta de uma masmorra com o espólio um número de vezes |
+| **Conclua todas as tarefas obrigatórias** | Vence quando cada tarefa que os gatilhos do nível dão estiver feita |
 
 ### O que uma Campanha Guarda
 

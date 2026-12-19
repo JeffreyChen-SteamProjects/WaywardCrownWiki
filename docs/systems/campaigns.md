@@ -96,6 +96,8 @@ Each campaign level can have one of the following victory conditions:
 | **Collect All Chests** | Open every treasure chest on the map |
 | **Secure the Trade Road** | A set number of caravan round trips are paid and every Enemy Stronghold on the map is destroyed |
 | **Clear a Dungeon** | A party comes back from a dungeon with its finds a set number of times (at least once) |
+| **Defeat a named boss** | Defeat a named boss, placed on the map or started by a trigger |
+| **Complete all required tasks** | Win once every task the level's triggers set is done |
 
 ## Expeditions
 

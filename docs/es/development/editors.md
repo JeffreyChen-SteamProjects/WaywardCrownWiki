@@ -85,6 +85,7 @@ Los editores las listan por su nombre, en tu idioma.
 | **Derrotar a un jefe con nombre** | Derrotar a un jefe con nombre, colocado en el mapa o iniciado por un disparador |
 | **Viajes de caravana y ninguna estructura enemiga en pie** | Conseguir un número de viajes de caravana completos y destruir todas las fortalezas enemigas |
 | **Volver de una mazmorra con botín** | Hacer que un grupo vuelva de una mazmorra con su botín un número de veces |
+| **Completa las tareas obligatorias** | Se gana cuando está hecha cada tarea que ponen los disparadores del nivel |
 
 ### Lo que Guarda una Campaña
 

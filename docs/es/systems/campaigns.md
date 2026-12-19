@@ -94,6 +94,8 @@ Cada nivel de campaña puede tener una de las siguientes condiciones de victoria
 | **Recoger Todos los Cofres** | Abrir todos los cofres del tesoro en el mapa |
 | **Asegurar la ruta comercial** | Se paga un número fijado de viajes de caravana y todas las fortalezas enemigas del mapa quedan destruidas |
 | **Limpiar una mazmorra** | Un grupo vuelve de una mazmorra con su botín un número fijado de veces (al menos una) |
+| **Derrotar a un jefe con nombre** | Derrota a un jefe con nombre, colocado en el mapa o traído por un disparador |
+| **Completa las tareas obligatorias** | Se gana cuando está hecha cada tarea que ponen los disparadores del nivel |
 
 ## Expediciones
 

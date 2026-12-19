@@ -85,6 +85,7 @@ Các trình chỉnh sửa liệt kê chúng theo tên, bằng ngôn ngữ của 
 | **Đánh bại một trùm có tên** | Đánh bại một trùm có tên, đặt trên bản đồ hoặc được khởi động bởi một trình kích hoạt |
 | **Số chuyến đoàn buôn và quét sạch công trình địch** | Để đoàn buôn hoàn thành một số chuyến khứ hồi và phá hủy tất cả tiền đồn kẻ thù |
 | **Trở về từ hầm ngục cùng chiến lợi phẩm** | Đưa một nhóm trở về từ hầm ngục cùng chiến lợi phẩm một số lần |
+| **Hoàn thành mọi nhiệm vụ bắt buộc** | Thắng khi mọi nhiệm vụ do kích hoạt của màn đặt ra đều xong |
 
 ### Những gì một chiến dịch lưu giữ
 

@@ -85,6 +85,7 @@ Die Editoren führen sie mit ihrem Namen in deiner Sprache auf.
 | **Einen benannten Boss besiegen** | Einen benannten Boss besiegen, der auf der Karte steht oder von einem Auslöser gestartet wird |
 | **Karawanen-Rundreisen abschließen und alle feindlichen Bauwerke zerstören** | Eine Anzahl Karawanenrunden gelingen lassen und alle feindlichen Festungen zerstören |
 | **Mit Beute aus einem Verlies zurückkehren** | Eine Gruppe eine Anzahl Male mit ihren Funden aus einem Verlies zurückbringen |
+| **Alle Pflichtaufgaben erfüllen** | Gewonnen, sobald jede Aufgabe erledigt ist, die die Auslöser des Levels stellen |
 
 ### Was eine Kampagne enthält
 

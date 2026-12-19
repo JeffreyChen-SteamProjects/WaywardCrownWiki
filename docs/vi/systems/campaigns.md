@@ -94,6 +94,8 @@ Mỗi màn chiến dịch có thể có một trong các điều kiện chiến 
 | **Thu thập tất cả rương** | Mở tất cả rương kho báu trên bản đồ |
 | **Giữ vững đường buôn** | Một số chuyến khứ hồi định sẵn của đoàn buôn được trả tiền và mọi cứ điểm kẻ thù trên bản đồ bị phá hủy |
 | **Dọn sạch hầm ngục** | Một nhóm trở về từ hầm ngục cùng chiến lợi phẩm một số lần định sẵn (ít nhất một lần) |
+| **Đánh bại một trùm có tên** | Hạ một trùm có tên, đặt sẵn trên bản đồ hoặc do kích hoạt gọi ra |
+| **Hoàn thành mọi nhiệm vụ bắt buộc** | Thắng khi mọi nhiệm vụ do kích hoạt của màn đặt ra đều xong |
 
 ## Viễn chinh
 

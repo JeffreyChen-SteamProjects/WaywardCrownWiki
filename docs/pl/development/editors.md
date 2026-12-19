@@ -85,6 +85,7 @@ Edytory pokazują je z nazwy, w twoim języku.
 | **Pokonać nazwanego bossa** | Pokonaj nazwanego bossa, ustawionego na mapie lub uruchomionego wyzwalaczem |
 | **Kursy karawan i brak wrogich budowli** | Doprowadź do określonej liczby opłaconych kursów karawany i zniszcz wszystkie twierdze wrogów |
 | **Wróć z lochu z łupem** | Sprowadź drużynę z lochu z łupami określoną liczbę razy |
+| **Wykonaj wszystkie wymagane zadania** | Wygrana, gdy wykonane jest każde zadanie, które dają wyzwalacze poziomu |
 
 ### Co zachowuje kampania
 

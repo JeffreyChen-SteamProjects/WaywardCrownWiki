@@ -94,6 +94,8 @@ Chaque niveau de campagne peut avoir l'une des conditions de victoire suivantes 
 | **Collecter tous les coffres** | Ouvrir tous les coffres au trésor sur la carte |
 | **Sécuriser la route commerciale** | Un nombre donné d'allers-retours de caravane sont payés et toutes les forteresses ennemies de la carte sont détruites |
 | **Vider un souterrain** | Un groupe revient d'un souterrain avec son butin un nombre donné de fois (au moins une) |
+| **Vaincre un boss nommé** | Vaincre un boss nommé, placé sur la carte ou amené par un déclencheur |
+| **Accomplir les tâches obligatoires** | Gagné dès que chaque tâche posée par les déclencheurs du niveau est faite |
 
 ## Expéditions
 

@@ -91,6 +91,7 @@ The editors list these by name, in your language.
 | **Defeat a named boss** | Defeat a named boss, placed on the map or started by a trigger |
 | **Caravan round trips and no enemy structures left** | See a number of caravan round trips paid and destroy all enemy outposts |
 | **Return from a dungeon with loot** | Bring a party back from a dungeon with its finds a number of times |
+| **Complete all required tasks** | Win once every task the level's triggers set is done |
 
 ### What a Campaign Keeps
 

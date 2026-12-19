@@ -94,6 +94,8 @@ Ogni livello di campagna può avere una delle seguenti condizioni di vittoria:
 | **Raccogli tutti i forzieri** | Apri tutti i forzieri del tesoro sulla mappa |
 | **Mettere in sicurezza la via commerciale** | Viene pagato un numero stabilito di giri di carovana e tutte le roccaforti nemiche della mappa sono distrutte |
 | **Ripulire un sotterraneo** | Una squadra torna da un sotterraneo con il suo bottino un numero stabilito di volte (almeno una) |
+| **Sconfiggere un boss con nome** | Sconfiggi un boss con nome, posto sulla mappa o fatto comparire da un trigger |
+| **Completa tutti i compiti obbligatori** | Si vince quando ogni compito posto dai trigger del livello è fatto |
 
 ## Spedizioni
 

@@ -85,6 +85,7 @@ Düzenleyiciler bunları kendi dilinizde, adlarıyla listeler.
 | **Adı olan bir boss'u yen** | Haritaya yerleştirilen ya da bir tetikleyiciyle başlatılan adı olan bir boss'u yenin |
 | **Kervan gidiş dönüşleri ve ayakta düşman yapısı kalmaması** | Belirli sayıda kervan turunu tamamlatın ve tüm düşman ileri karakollarını yok edin |
 | **Zindandan ganimetle dön** | Bir ekibi belirli sayıda zindandan ganimetiyle geri getirin |
+| **Tüm zorunlu görevleri tamamla** | Seviyenin tetikleyicilerinin verdiği her görev bitince kazanılır |
 
 ### Bir Kampanyanın Sakladıkları
 

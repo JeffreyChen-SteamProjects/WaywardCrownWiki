@@ -85,6 +85,7 @@ Gli editor le elencano per nome, nella tua lingua.
 | **Sconfiggere un boss con nome** | Sconfiggi un boss con nome, piazzato sulla mappa o avviato da un trigger |
 | **Giri di carovana e nessuna struttura nemica rimasta** | Porta a termine un numero di giri di carovana e distruggi tutte le roccaforti nemiche |
 | **Tornare da un sotterraneo con il bottino** | Riporta una squadra da un sotterraneo con il suo bottino un certo numero di volte |
+| **Completa tutti i compiti obbligatori** | Si vince quando ogni compito posto dai trigger del livello è fatto |
 
 ### Cosa conserva una campagna
 

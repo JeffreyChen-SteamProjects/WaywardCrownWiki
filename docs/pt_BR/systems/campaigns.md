@@ -94,6 +94,8 @@ Cada nível de campanha pode ter uma das seguintes condições de vitória:
 | **Coletar Todos os Baús** | Abra todos os baús de tesouro no mapa |
 | **Garantir a rota comercial** | Um número definido de viagens de caravana é pago e todas as fortalezas inimigas do mapa são destruídas |
 | **Limpar uma masmorra** | Um grupo volta de uma masmorra com o espólio um número definido de vezes (ao menos uma) |
+| **Derrotar um chefe nomeado** | Derrote um chefe nomeado, posto no mapa ou trazido por um gatilho |
+| **Conclua todas as tarefas obrigatórias** | Vence quando cada tarefa que os gatilhos do nível dão estiver feita |
 
 ## Expedições
 

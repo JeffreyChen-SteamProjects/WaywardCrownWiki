@@ -94,6 +94,8 @@ Her kampanya seviyesi aşağıdaki zafer koşullarından birine sahip olabilir:
 | **Tüm Sandıkları Topla** | Haritadaki her hazine sandığını açın |
 | **Ticaret yolunu güvenceye al** | Belirli sayıda kervan turu ödenir ve haritadaki tüm düşman kaleleri yok edilir |
 | **Bir zindanı temizle** | Bir ekip zindandan ganimetiyle belirli sayıda (en az bir kez) döner |
+| **Adı olan bir boss'u yen** | Haritaya konmuş ya da bir tetikleyiciyle çağrılmış adlı bir boss'u yen |
+| **Tüm zorunlu görevleri tamamla** | Seviyenin tetikleyicilerinin verdiği her görev bitince kazanılır |
 
 ## Seferler
 

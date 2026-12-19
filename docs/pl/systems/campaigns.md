@@ -94,6 +94,8 @@ Każdy poziom kampanii może mieć jeden z następujących warunków zwycięstwa
 | **Zbierz wszystkie skrzynie** | Otwórz każdą skrzynię ze skarbami na mapie |
 | **Zabezpiecz szlak handlowy** | Opłacono określoną liczbę kursów karawany i zniszczono wszystkie twierdze wroga na mapie |
 | **Oczyść loch** | Drużyna wraca z lochu z łupami określoną liczbę razy (co najmniej raz) |
+| **Pokonać nazwanego bossa** | Pokonaj nazwanego bossa, postawionego na mapie lub przywołanego przez wyzwalacz |
+| **Wykonaj wszystkie wymagane zadania** | Wygrana, gdy wykonane jest każde zadanie, które dają wyzwalacze poziomu |
 
 ## Wyprawy
 

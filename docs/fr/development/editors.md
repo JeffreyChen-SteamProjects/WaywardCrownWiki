@@ -85,6 +85,7 @@ Les éditeurs les listent par leur nom, dans votre langue.
 | **Vaincre un boss nommé** | Vaincre un boss nommé, placé sur la carte ou lancé par un déclencheur |
 | **Allers-retours de caravanes et aucune structure ennemie restante** | Faire aboutir un nombre d'allers-retours de caravane et détruire tous les avant-postes ennemis |
 | **Revenir d'un souterrain avec du butin** | Faire revenir un groupe d'un souterrain avec son butin un certain nombre de fois |
+| **Accomplir les tâches obligatoires** | Gagné dès que chaque tâche posée par les déclencheurs du niveau est faite |
 
 ### Ce que garde une campagne
 

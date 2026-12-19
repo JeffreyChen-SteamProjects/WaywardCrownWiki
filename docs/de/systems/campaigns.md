@@ -94,6 +94,8 @@ Jedes Kampagnen-Level kann eine der folgenden Siegbedingungen haben:
 | **Alle Truhen einsammeln** | Jede Schatztruhe auf der Karte öffnen |
 | **Handelsweg sichern** | Eine festgelegte Zahl von Karawanenrunden wurde bezahlt und jede feindliche Festung der Karte ist zerstört |
 | **Ein Verlies räumen** | Eine Gruppe kehrt eine festgelegte Zahl von Malen (mindestens einmal) mit ihren Funden aus einem Verlies zurück |
+| **Einen benannten Boss besiegen** | Einen benannten Boss besiegen, der auf der Karte steht oder von einem Auslöser gerufen wird |
+| **Alle Pflichtaufgaben erfüllen** | Gewonnen, sobald jede Aufgabe erledigt ist, die die Auslöser des Levels stellen |
 
 ## Expeditionen
 
