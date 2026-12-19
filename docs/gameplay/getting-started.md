@@ -37,7 +37,7 @@ Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to z
 | Space | Pause / resume |
 | 1 / 2 / 3 | Game speed (also resumes a paused game) |
 | Esc | Cancel building or bounty placement; otherwise open the crown's menu, which the **Crown** button at the right end of the top bar opens too (save, load, settings, restart level, leave to the main menu). The game waits while it is open, and leaving asks first if you've played on since your last save A page open over the right of the map (research, the castle paths, the results, the saves to load) is put away first. Settings is the pause menu: the game waits while it is open, its tabs are General, Display, Sound and Keys, and each row says whether a change takes effect right away or next time you start the game. |
-| Shift + left-click | Place a building and keep it selected |
+| Shift + left-click | Place a building and keep it selected (towers, walls and decorations stay selected anyway; a right click or Esc puts it down) |
 | Double-click the map | Post the bounty that fits what is there |
 | Ctrl+S / Ctrl+O | Save / load the game (the load menu also lists the last three autosaves, made every five minutes of play) |
 | Click the minimap | Jump to that location |

@@ -35,7 +35,7 @@ Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. K
 | Spacja | Pauza / wznowienie |
 | 1 / 2 / 3 | Szybkość gry (wznawia też spauzowaną grę) |
 | Esc | Anulowanie umieszczania budynku lub nagrody; w przeciwnym razie otwarcie menu korony, które otwiera też przycisk **Korona** na prawym końcu górnego paska (zapis, wczytanie, ustawienia, rozpoczęcie poziomu od nowa, powrót do menu głównego). Gra czeka, póki jest otwarte, a jeśli grałeś od ostatniego zapisu, przed wyjściem zapyta Najpierw zamyka stronę otwartą z prawej strony mapy (badania, ścieżki zamku, wyniki, zapisy do wczytania). Ustawienia to menu pauzy: gra czeka, dopóki są otwarte, karty to Ogólne, Obraz, Dźwięk i Klawisze, a każdy wiersz mówi, czy zmiana działa od razu, czy od następnego uruchomienia. |
-| Shift + lewy klik | Umieszczenie budynku z pozostawieniem go wybranym |
+| Shift + lewy klik | Umieszczenie budynku z pozostawieniem go wybranym (wieże, mury i ozdoby i tak zostają wybrane; prawy przycisk lub Esc go odkłada) |
 | Dwuklik na mapie | Wystawienie nagrody pasującej do tego, co tam jest |
 | Ctrl+S / Ctrl+O | Zapis / wczytanie gry (menu wczytywania pokazuje też trzy ostatnie autozapisy, robione co pięć minut gry) |
 | Kliknięcie w minimapę | Przeskocz do tej lokalizacji |

@@ -35,7 +35,7 @@ Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorr
 | Spazio | Pausa / riprendi |
 | 1 / 2 / 3 | Velocità di gioco (riprende anche una partita in pausa) |
 | Esc | Annulla il piazzamento di un edificio o di una taglia; altrimenti apre il menu della corona, che si apre anche col pulsante **Corona** a destra della barra in alto (salva, carica, impostazioni, ricomincia il livello, torna al menu principale). Il gioco aspetta finché è aperto, e se hai giocato dall'ultimo salvataggio ti chiede prima di uscire Prima chiude la pagina aperta sulla destra della mappa (ricerca, vie del castello, risultati, salvataggi da caricare). Le impostazioni sono il menu di pausa: il gioco aspetta finché restano aperte, le schede sono Generale, Grafica, Audio e Tasti, e ogni riga dice se una modifica vale subito o dal prossimo avvio. |
-| Maiusc + clic sinistro | Piazza un edificio e lo lascia selezionato |
+| Maiusc + clic sinistro | Piazza un edificio e lo lascia selezionato (torri, mura e decorazioni restano comunque selezionate; clic destro o Esc lo posa) |
 | Doppio clic sulla mappa | Pubblica la taglia adatta a ciò che c'è lì |
 | Ctrl+S / Ctrl+O | Salva / carica la partita (il menu di caricamento elenca anche gli ultimi tre salvataggi automatici, fatti ogni cinque minuti di gioco) |
 | Clic sulla minimappa | Salta a quella posizione |

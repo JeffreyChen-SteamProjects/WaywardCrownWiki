@@ -108,6 +108,7 @@ Jede Festung überfällt nach ihrer Art:
 | **Fledermaushöhle** | 8:00 | 5:00 | 3, bei jedem Raubzug einer mehr, höchstens 6 | die Stadt |
 
 - Jeder Raubzug wird 30 Sekunden vorher in der Chronik angekündigt, mit dem Ort des Unterschlupfs, sobald deine Helden ihn gesehen haben; ein ungesehener wird ohne Ort angekündigt, Erkunden lohnt sich also.
+- Ein zu ruhiges Königreich hört von seinem nächsten Lager: Wird binnen fünf Minuten kein gesichtetes Lager angreifen und steht kein Monster nahe der Burg, greift das nächste gesichtete Lager früher an, wie immer angekündigt.
 - Ein Raubzug bricht als ein Trupp neben dem Unterschlupf auf. Leicht schickt einen Angreifer weniger, schwer zwei mehr.
 - Jeder Unterschlupf hält bis zu 3 Wachen seiner Art, alle 30 Sekunden eine neue.
 - Die Zerstörung beendet die Raubzüge und bringt der Krone die Hälfte des verbliebenen Horts; was Helden vorher geplündert haben, gehört ihnen.

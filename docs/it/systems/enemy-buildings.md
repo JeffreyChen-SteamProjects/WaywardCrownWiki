@@ -108,6 +108,7 @@ Ogni roccaforte fa incursioni secondo il suo tipo:
 | **Grotta dei pipistrelli** | 8:00 | 5:00 | 3, uno in più a ogni incursione, 6 al massimo | la città |
 
 - Ogni incursione è annunciata 30 secondi prima nella cronaca, con la posizione del covo quando i tuoi eroi l'hanno visto; un covo mai visto è annunciato senza posizione, quindi esplorare paga.
+- Un regno troppo tranquillo riceve notizie dal covo più vicino: se nessun covo avvistato attaccherà entro cinque minuti e nessun mostro è vicino al castello, il covo avvistato più vicino attacca in anticipo, annunciato come sempre.
 - Un'incursione parte come un'unica squadra da accanto al covo. A facile un predone in meno, a difficile due in più.
 - Ogni covo mantiene fino a 3 guardie del suo tipo, una nuova ogni 30 secondi.
 - Radere al suolo un covo pone fine alle sue incursioni e dà alla corona metà di ciò che resta del suo tesoro; ciò che gli eroi hanno saccheggiato prima è loro.

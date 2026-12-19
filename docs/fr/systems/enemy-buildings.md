@@ -108,6 +108,7 @@ Chaque forteresse lance des raids selon sa nature :
 | **Grotte aux chauves-souris** | 8:00 | 5:00 | 3, un de plus à chaque raid, 6 au plus | la ville |
 
 - Chaque raid est annoncé 30 secondes à l'avance dans la chronique, avec l'emplacement du repaire dès que vos héros l'ont vu ; un repaire jamais vu est annoncé sans emplacement : explorer est payant.
+- Un royaume trop calme reçoit des nouvelles de son repaire le plus proche : si aucun repaire repéré ne doit attaquer dans les cinq minutes et qu'aucun monstre ne rôde près du château, le repaire repéré le plus proche attaque plus tôt, annoncé comme toujours.
 - Un raid part en une seule troupe depuis les abords du repaire. En facile, un pillard de moins ; en difficile, deux de plus.
 - Chaque repaire garde jusqu'à 3 gardes de son espèce, un nouveau toutes les 30 secondes.
 - Raser un repaire met fin à ses raids et rapporte à la couronne la moitié de ce qui reste de son butin ; ce que les héros ont pillé avant leur appartient.

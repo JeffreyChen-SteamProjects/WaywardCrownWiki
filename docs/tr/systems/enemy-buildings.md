@@ -108,6 +108,7 @@ Her kale türüne göre baskın yapar:
 | **Yarasa Mağarası** | 8:00 | 5:00 | 3, her baskında bir fazla, en çok 6 | kasaba |
 
 - Her baskın 30 saniye önce kronikte duyurulur; kahramanların ini gördüyse yeriyle birlikte, görmediyse yersiz. Yani keşif karşılığını verir.
+- Fazla sessiz kalan krallık en yakın inden haber alır: Görülmüş hiçbir in beş dakika içinde baskın yapmayacaksa ve şatonun yakınında canavar yoksa, görülmüş en yakın in her zamanki gibi duyurularak erken baskın yapar.
 - Bir baskın inin yanından tek bir birlik olarak yola çıkar. Kolayda bir akıncı az, zorda iki fazla.
 - Her in kendi türünden en çok 3 muhafız tutar, 30 saniyede bir yenisi gelir.
 - Bir ini yıkmak baskınlarını bitirir ve istifinden kalanın yarısını taca kazandırır; kahramanların daha önce yağmaladığı onlarındır.

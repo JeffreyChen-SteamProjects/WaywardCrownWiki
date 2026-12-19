@@ -35,7 +35,7 @@ Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chu
 | Space | Tạm dừng / tiếp tục |
 | 1 / 2 / 3 | Tốc độ trò chơi (đồng thời tiếp tục nếu đang tạm dừng) |
 | Esc | Hủy đặt công trình hoặc tiền thưởng; nếu không thì mở menu vương miện, nút **Vương miện** ở đầu phải thanh trên cùng cũng mở được (lưu, tải, cài đặt, chơi lại màn, về menu chính). Trò chơi chờ trong lúc menu mở, và nếu bạn đã chơi thêm từ lần lưu gần nhất thì sẽ hỏi trước khi rời đi Trước đó, trang đang mở bên phải bản đồ (nghiên cứu, các con đường của lâu đài, kết quả, bản lưu để tải) sẽ được đóng lại. Cài đặt là menu tạm dừng: mở ra là game đứng chờ, các thẻ gồm Chung, Hình ảnh, Âm thanh và Phím, và mỗi dòng ghi rõ thay đổi có hiệu lực ngay hay lần sau mở game. |
-| Shift + nhấp chuột trái | Đặt công trình và vẫn giữ nó được chọn |
+| Shift + nhấp chuột trái | Đặt công trình và vẫn giữ nó được chọn (tháp, tường thành và đồ trang trí vốn đã được giữ chọn; nhấp chuột phải hoặc Esc để thả xuống) |
 | Nhấp đúp lên bản đồ | Đăng tiền thưởng phù hợp với thứ ở đó |
 | Ctrl+S / Ctrl+O | Lưu / tải trò chơi (menu tải cũng liệt kê ba bản lưu tự động gần nhất, cứ năm phút chơi lưu một lần) |
 | Nhấp vào bản đồ thu nhỏ | Nhảy đến vị trí đó |

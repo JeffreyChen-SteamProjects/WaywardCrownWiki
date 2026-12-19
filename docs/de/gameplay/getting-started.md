@@ -35,7 +35,7 @@ Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad dreh
 | Leertaste | Pause / Fortsetzen |
 | 1 / 2 / 3 | Spielgeschwindigkeit (setzt ein pausiertes Spiel auch fort) |
 | Esc | Platzierung eines Gebäudes oder Kopfgelds abbrechen, sonst das Menü der Krone öffnen, das auch der Knopf **Krone** rechts in der oberen Leiste öffnet (Speichern, Laden, Einstellungen, Level neu starten, zurück zum Hauptmenü). Solange es offen ist, wartet das Spiel; wer seit dem letzten Speichern weitergespielt hat, wird vor dem Gehen gefragt Eine rechts über der Karte geöffnete Seite (Forschung, Burgpfade, Ergebnis, Spielstände zum Laden) wird vorher weggelegt. Die Einstellungen sind das Pausenmenü: Solange sie offen sind, wartet das Spiel; die Reiter heißen Allgemein, Grafik, Ton und Tasten, und jede Zeile sagt, ob eine Änderung sofort gilt oder erst beim nächsten Spielstart. |
-| Umschalt + Linksklick | Ein Gebäude platzieren und ausgewählt lassen |
+| Umschalt + Linksklick | Ein Gebäude platzieren und ausgewählt lassen (Türme, Mauern und Dekorationen bleiben ohnehin ausgewählt; Rechtsklick oder Esc legt es weg) |
 | Doppelklick auf die Karte | Das Kopfgeld aufgeben, das zu dem passt, was dort ist |
 | Strg+S / Strg+O | Spiel speichern / laden (das Lademenü listet auch die letzten drei automatischen Spielstände, alle fünf Spielminuten angelegt) |
 | Klick auf die Minikarte | Zu diesem Ort springen |

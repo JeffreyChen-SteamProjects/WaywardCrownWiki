@@ -108,6 +108,7 @@ Mỗi cứ điểm đi cướp theo loại của mình:
 | **Hang Dơi** | 8:00 | 5:00 | 3 tên, mỗi đợt thêm một, nhiều nhất 6 | thị trấn |
 
 - Mỗi đợt cướp được báo trước 30 giây trong biên niên sử, kèm vị trí sào huyệt nếu anh hùng của bạn đã thấy nó; sào huyệt chưa thấy thì báo không kèm vị trí, nên trinh sát rất đáng giá.
+- Vương quốc quá yên ắng sẽ nghe tin từ hang ổ gần nhất: nếu không hang ổ nào đã thấy sẽ tập kích trong năm phút tới và không có quái vật gần lâu đài, hang ổ đã thấy gần nhất sẽ tập kích sớm hơn, vẫn báo trước như thường lệ.
 - Một đợt cướp xuất phát thành một toán từ cạnh sào huyệt. Mức dễ ít hơn một tên, mức khó nhiều hơn hai tên.
 - Mỗi sào huyệt giữ tối đa 3 lính gác cùng loại, cứ 30 giây thêm một.
 - Phá hủy sào huyệt sẽ chấm dứt các đợt cướp và đem về cho hoàng gia một nửa phần còn lại trong kho của nó; những gì anh hùng đã cướp trước đó là của họ.

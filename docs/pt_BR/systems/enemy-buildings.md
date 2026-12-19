@@ -108,6 +108,7 @@ Cada fortaleza ataca conforme o seu tipo:
 | **Caverna de Morcegos** | 8:00 | 5:00 | 3, mais um a cada ataque, 6 no máximo | a cidade |
 
 - Cada ataque é anunciado 30 segundos antes na crônica, com o lugar do covil quando seus heróis já o viram; um covil nunca visto é anunciado sem lugar, então explorar compensa.
+- Um reino quieto demais ouve falar do covil mais próximo: se nenhum covil já visto for atacar em cinco minutos e não houver monstros perto do castelo, o covil visto mais próximo ataca antes, anunciado como sempre.
 - Um ataque parte como um único grupo de junto ao covil. No fácil, um saqueador a menos; no difícil, dois a mais.
 - Cada covil mantém até 3 guardas do seu tipo, um novo a cada 30 segundos.
 - Arrasar um covil encerra seus ataques e dá à coroa metade do que resta do seu tesouro; o que os heróis saquearam antes é deles.

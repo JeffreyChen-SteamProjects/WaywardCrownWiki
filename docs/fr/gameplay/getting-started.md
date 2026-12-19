@@ -35,7 +35,7 @@ Caméra : maintenez le bouton droit de la souris et faites glisser pour déplace
 | Espace | Pause / reprise |
 | 1 / 2 / 3 | Vitesse du jeu (reprend aussi une partie en pause) |
 | Échap | Annuler le placement d'un bâtiment ou d'une prime ; sinon ouvrir le menu de la couronne, que le bouton **Couronne** à droite de la barre du haut ouvre aussi (sauvegarder, charger, paramètres, recommencer le niveau, retour au menu principal). La partie attend tant qu'il est ouvert, et si tu as joué depuis ta dernière sauvegarde, il te demande avant de partir Une page ouverte sur la droite de la carte (recherche, voies du château, bilan, sauvegardes à charger) se range d'abord. Les réglages sont le menu de pause : le jeu attend tant qu'ils sont ouverts, leurs onglets sont Général, Affichage, Son et Touches, et chaque ligne dit si un changement s'applique tout de suite ou au prochain lancement. |
-| Maj + clic gauche | Placer un bâtiment et le garder sélectionné |
+| Maj + clic gauche | Placer un bâtiment et le garder sélectionné (les tours, les murs et les décorations restent sélectionnés de toute façon ; clic droit ou Échap le repose) |
 | Double-clic sur la carte | Poser la prime qui correspond à ce qui s'y trouve |
 | Ctrl+S / Ctrl+O | Sauvegarder / charger la partie (le menu de chargement liste aussi les trois dernières sauvegardes auto, faites toutes les cinq minutes de jeu) |
 | Clic sur la minicarte | Aller à cet emplacement |

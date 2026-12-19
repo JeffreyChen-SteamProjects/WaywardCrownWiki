@@ -35,7 +35,7 @@ Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaşt
 | Space | Duraklat / devam ettir |
 | 1 / 2 / 3 | Oyun hızı (duraklatılmış oyunu da sürdürür) |
 | Esc | Bina veya ödül yerleştirmeyi iptal et; yerleştirme yoksa tacın menüsünü aç; üst çubuğun sağ ucundaki **Taç** düğmesi de açar (kaydet, yükle, ayarlar, seviyeyi yeniden başlat, ana menüye dön). Menü açıkken oyun bekler, son kayıttan beri oynadıysan çıkmadan önce sorar Önce haritanın sağında açık olan sayfayı (araştırma, kale yolları, sonuçlar, yüklenecek kayıtlar) kapatır. Ayarlar duraklatma menüsüdür: açık kaldıkça oyun bekler; sekmeleri Genel, Görüntü, Ses ve Tuşlar'dır ve her satır bir değişikliğin hemen mi yoksa oyunu bir sonraki açışta mı geçerli olacağını söyler. |
-| Shift + sol tık | Bina yerleştir ve seçili bırak |
+| Shift + sol tık | Bina yerleştir ve seçili bırak (kuleler, surlar ve süslemeler zaten seçili kalır; sağ tık veya Esc bırakır) |
 | Haritaya çift tık | Oradakine uyan ödülü koy |
 | Ctrl+S / Ctrl+O | Oyunu kaydet / yükle (yükleme menüsü her beş dakikalık oyunda alınan son üç otomatik kaydı da listeler) |
 | Mini haritaya tık | O konuma atla |

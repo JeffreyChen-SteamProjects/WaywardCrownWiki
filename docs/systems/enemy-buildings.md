@@ -110,6 +110,7 @@ Each stronghold raids by its kind:
 | **Bat Cave** | 8:00 | 5:00 | 3, one more each raid, 6 at most | the town |
 
 - Every raid is announced 30 seconds ahead in the chronicle, with the lair's place once your heroes have seen it; an unseen lair is announced without one, so scouting pays.
+- A kingdom left quiet hears from its nearest lair: when no lair you have seen will raid within five minutes and no monster stands near the castle, the nearest lair you have seen raids early, announced as ever.
 - A raid sets out as one party from beside the lair. Easy sends one raider fewer, hard two more.
 - Each lair keeps up to 3 guards of its own kind, one new guard every 30 seconds.
 - Razing a lair ends its raids and brings the crown half of what is left of its hoard; what heroes plundered before is theirs.

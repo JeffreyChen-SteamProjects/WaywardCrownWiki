@@ -108,6 +108,7 @@ Cada fortaleza hace incursiones según su tipo:
 | **Cueva de Murciélagos** | 8:00 | 5:00 | 3, uno más en cada incursión, 6 como máximo | el pueblo |
 
 - Cada incursión se anuncia 30 segundos antes en la crónica, con el lugar de la guarida cuando tus héroes ya la han visto; una guarida no vista se anuncia sin lugar, así que explorar compensa.
+- Un reino demasiado tranquilo tendrá noticias de su guarida más cercana: si ninguna guarida vista va a atacar en cinco minutos y no hay monstruos cerca del castillo, la guarida vista más cercana ataca antes de tiempo, anunciada como siempre.
 - Una incursión sale como un solo grupo desde junto a la guarida. En fácil, un asaltante menos; en difícil, dos más.
 - Cada guarida mantiene hasta 3 guardias de su tipo, uno nuevo cada 30 segundos.
 - Arrasar una guarida acaba con sus incursiones y da a la corona la mitad de lo que queda de su botín; lo que los héroes saquearon antes es suyo.

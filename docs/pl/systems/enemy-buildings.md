@@ -108,6 +108,7 @@ Każda twierdza najeżdża według swojego rodzaju:
 | **Jaskinia nietoperzy** | 8:00 | 5:00 | 3, o jednego więcej przy każdym najeździe, najwyżej 6 | miasto |
 
 - Każdy najazd jest zapowiadany w kronice 30 sekund wcześniej, z miejscem leża, gdy twoi bohaterowie już je widzieli; niewidziane leże jest zapowiadane bez miejsca, więc zwiad się opłaca.
+- Zbyt spokojne królestwo usłyszy o swoim najbliższym legowisku: jeśli żadne wypatrzone legowisko nie zaatakuje w ciągu pięciu minut, a przy zamku nie ma potworów, najbliższe wypatrzone legowisko atakuje wcześniej, jak zawsze zapowiedziane.
 - Najazd wyrusza jako jeden oddział spod leża. Na łatwym o jednego najeźdźcę mniej, na trudnym o dwóch więcej.
 - Każde leże utrzymuje do 3 strażników swojego rodzaju, nowy co 30 sekund.
 - Zburzenie leża kończy jego najazdy i daje koronie połowę tego, co zostało z jego skarbu; to, co bohaterowie złupili wcześniej, jest ich.

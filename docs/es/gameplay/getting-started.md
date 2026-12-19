@@ -35,7 +35,7 @@ Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. G
 | Espacio | Pausar / reanudar |
 | 1 / 2 / 3 | Velocidad del juego (también reanuda una partida en pausa) |
 | Esc | Cancelar la colocación de un edificio o una recompensa; si no, abrir el menú de la corona, que también abre el botón **Corona** a la derecha de la barra superior (guardar, cargar, ajustes, reiniciar nivel, volver al menú principal). La partida espera mientras está abierto, y si has seguido jugando desde la última vez que guardaste, te pregunta antes de salir Antes se cierra la página abierta a la derecha del mapa (investigación, caminos del castillo, resultados, partidas para cargar). Los ajustes son el menú de pausa: el juego espera mientras están abiertos, sus pestañas son General, Pantalla, Sonido y Teclas, y cada fila dice si un cambio se aplica al instante o la próxima vez que abras el juego. |
-| Mayús + clic izquierdo | Colocar un edificio y mantenerlo seleccionado |
+| Mayús + clic izquierdo | Colocar un edificio y mantenerlo seleccionado (las torres, las murallas y los adornos siguen seleccionados igualmente; clic derecho o Esc lo suelta) |
 | Doble clic en el mapa | Publicar la recompensa que corresponde a lo que hay allí |
 | Ctrl+S / Ctrl+O | Guardar / cargar la partida (el menú de carga también muestra los tres últimos guardados automáticos, hechos cada cinco minutos de juego) |
 | Clic en el minimapa | Saltar a esa ubicación |

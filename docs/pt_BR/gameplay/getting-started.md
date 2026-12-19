@@ -35,7 +35,7 @@ Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a ro
 | Espaço | Pausar / retomar |
 | 1 / 2 / 3 | Velocidade do jogo (também retoma um jogo pausado) |
 | Esc | Cancelar o posicionamento de uma construção ou recompensa; caso contrário, abrir o menu da coroa, que o botão **Coroa** no canto direito da barra de cima também abre (salvar, carregar, configurações, reiniciar a fase, voltar ao menu principal). O jogo espera enquanto ele está aberto, e se você jogou desde o último save, ele pergunta antes de sair Antes, fecha a página aberta à direita do mapa (pesquisa, caminhos do castelo, resultados, jogos salvos para carregar). As configurações são o menu de pausa: o jogo espera enquanto estão abertas, as abas são Geral, Tela, Som e Teclas, e cada linha diz se a mudança vale na hora ou na próxima vez que você abrir o jogo. |
-| Shift + clique esquerdo | Posicionar uma construção e mantê-la selecionada |
+| Shift + clique esquerdo | Posicionar uma construção e mantê-la selecionada (torres, muralhas e decorações já continuam selecionadas; clique direito ou Esc a solta) |
 | Clique duplo no mapa | Publicar a recompensa adequada ao que está ali |
 | Ctrl+S / Ctrl+O | Salvar / carregar o jogo (o menu de carregar também lista os três últimos salvamentos automáticos, feitos a cada cinco minutos de jogo) |
 | Clique no minimapa | Pular para aquela localização |
