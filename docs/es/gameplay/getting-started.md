@@ -37,8 +37,15 @@ Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. G
 | Esc | Cancelar la colocación de un edificio o una recompensa; si no, abrir el menú de la corona, que también abre el botón **Corona** a la derecha de la barra superior (guardar, cargar, ajustes, reiniciar nivel, volver al menú principal). La partida espera mientras está abierto, y si has seguido jugando desde la última vez que guardaste, te pregunta antes de salir Antes se cierra la página abierta a la derecha del mapa (investigación, caminos del castillo, resultados, partidas para cargar). Los ajustes son el menú de pausa: el juego espera mientras están abiertos, sus pestañas son General, Pantalla, Sonido y Teclas, y cada fila dice si un cambio se aplica al instante o la próxima vez que abras el juego. |
 | Mayús + clic izquierdo | Colocar un edificio y mantenerlo seleccionado (las torres, las murallas y los adornos siguen seleccionados igualmente; clic derecho o Esc lo suelta) |
 | Doble clic en el mapa | Publicar la recompensa que corresponde a lo que hay allí |
-| Ctrl+S / Ctrl+O | Guardar / cargar la partida (el menú de carga también muestra los tres últimos guardados automáticos, hechos cada cinco minutos de juego) |
+| Ctrl+S / Ctrl+O | Guardar / cargar la partida (el menú de carga también muestra los tres últimos guardados automáticos, hechos cada cinco minutos de juego) F5 hace un guardado rápido y F10 lo carga; las listas de carga ofrecen también tus cinco últimas partidas, y la del menú principal empieza por *Continuar*, la más reciente. |
 | Clic en el minimapa | Saltar a esa ubicación |
+| Pasar el ratón por el minimapa | Su descripción explica las marcas: tus héroes son cuadrados, los monstruos a la vista cruces y un lugar atacado tiene un marco |
+| Clic en el cuadro de objetivos | Volver a leer el último mensaje del tutorial |
+| Tab hasta un icono de aviso, luego Intro / Supr | Leer sus avisos / descartar el más reciente, sin ratón |
+| F12 | Todas las teclas por grupos, en una página sobre la derecha del mapa (F12 otra vez la cierra) |
+| Ctrl+U / Ctrl+R / Supr | Mejorar / investigar en / demoler el edificio elegido (Supr dos veces: la primera solo lo prepara) |
+| W A S D | Mover la vista, si eliges la distribución W A S D en Ajustes > Teclas (las recompensas pasan a 4–8 y los hechizos reales a Q E R T G). En Ajustes > General también se puede mover la vista en los bordes del mapa y fijar su velocidad |
+| Tab hasta el minimapa, luego las flechas | Mover la vista una décima parte del mapa |
 | Inicio | Mostrar el castillo |
 | ← ↑ → ↓ | Mover la vista (mientras se mantiene) |
 | P | La ventana de sendas del castillo (en mapas con sendas) |

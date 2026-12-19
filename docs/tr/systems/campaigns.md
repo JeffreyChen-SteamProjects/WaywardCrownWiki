@@ -192,7 +192,7 @@ Oyundaki her eşya, oyunun verilerinden yazılmıştır. Eşyalar bir kahramana 
 | **Post Yelek** | 1 | zırh | canavarlar | +1 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Kuşanılıyken +15 azami can |
 | **Tavşan Ayağı** | 1 | takı | canavarlar | Sandıklardan ve öldürülen canavarlardan +%15 altın |
 | **Kemik Nazarlık** | 1 | takı | canavarlar | Kuşanılıyken +20 azami can |
-| **Slime İncisi** | 1 | takı | canavarlar | Her 5 saniyede 2 can yeniler |
+| **Slime İncisi** | 1 | takı | canavarlar | Her 5 sn içinde 2 can yeniler |
 | **Şifa Merhemi** | 1 | tüketilir (verilince harcanır) | canavarlar | Anında azami canın %50 kadarını yeniler |
 | **İksir Bohçası** | 1 | tüketilir (verilince harcanır) | canavarlar, inler | +2 taşınan iksir |
 | **Kurtboğan Bıçağı** | 2 | silah | canavarlar, inler | +1 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%8 kritik vuruş şansı |
@@ -219,7 +219,7 @@ Oyundaki her eşya, oyunun verilerinden yazılmıştır. Eşyalar bir kahramana 
 | **Cüce Zincir Zırhı** | 3 | zırh | cüce ocakları | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Alınan yakın dövüş hasarının %10 kadarını saldırgana yansıtır |
 | **Bilgin Monoklu** | 3 | takı | inler, zindanlar | +%25 kazanılan XP |
 | **Çevikayak Halhalı** | 3 | takı | inler | Engebeli arazide daha hızlı ilerler (+1)<br>+%6 kaçınma şansı |
-| **Yürektaşı** | 3 | takı | inler, zindanlar | Her 5 saniyede 6 can yeniler |
+| **Yürektaşı** | 3 | takı | inler, zindanlar | Her 5 sn içinde 6 can yeniler |
 | **Cüce Rün Yüzüğü** | 3 | takı | cüce ocakları | Panikleyip kaçma ihtimali %30 daha düşük<br>Kuşanılıyken +20 azami can |
 | **Yenilenme Özütü** | 3 | tüketilir (verilince harcanır) | inler, zindanlar | Anında azami canın %100 kadarını yeniler<br>+3 taşınan iksir |
 | **Ölüm Koruyucu Tılsım** | 3 | tüketilir (verilince harcanır) | inler, zindanlar | Anında bir ölüm koruyucusu verir |
@@ -230,7 +230,7 @@ Oyundaki her eşya, oyunun verilerinden yazılmıştır. Eşyalar bir kahramana 
 | **Kadim Kılıç** | 4 | silah | zindanlar | +2 silah kademesi (Demirci yükseltmeleriyle birikir)<br>+%6 kritik vuruş şansı |
 | **İkiz Diş Kılıçları** | 4 | silah | zindanlar | +2 silah kademesi (Demirci yükseltmeleriyle birikir)<br>%18 ihtimalle çift vuruş |
 | **Mezar Bekçisi Zırhı** | 4 | zırh | zindanlar | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Kuşanılıyken +30 azami can |
-| **Trol Postu Kaftan** | 4 | zırh | inler, zindanlar | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Her 5 saniyede 5 can yeniler |
+| **Trol Postu Kaftan** | 4 | zırh | inler, zindanlar | +2 zırh kademesi (Demirci yükseltmeleriyle birikir)<br>Her 5 sn içinde 5 can yeniler |
 | **Höyük Muskası** | 4 | takı | zindanlar | Kuşanılıyken +60 azami can |
 | **Aslanyürek Broşu** | 4 | takı | zindanlar | Panikleyip kaçma ihtimali %60 daha düşük<br>Kuşanılıyken +25 azami can |
 | **Ayna Siperi** | 4 | takı | zindanlar | Alınan yakın dövüş hasarının %25 kadarını saldırgana yansıtır<br>+%5 kaçınma şansı |

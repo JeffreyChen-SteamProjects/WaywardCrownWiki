@@ -39,8 +39,15 @@ Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to z
 | Esc | Cancel building or bounty placement; otherwise open the crown's menu, which the **Crown** button at the right end of the top bar opens too (save, load, settings, restart level, leave to the main menu). The game waits while it is open, and leaving asks first if you've played on since your last save A page open over the right of the map (research, the castle paths, the results, the saves to load) is put away first. Settings is the pause menu: the game waits while it is open, its tabs are General, Display, Sound and Keys, and each row says whether a change takes effect right away or next time you start the game. |
 | Shift + left-click | Place a building and keep it selected (towers, walls and decorations stay selected anyway; a right click or Esc puts it down) |
 | Double-click the map | Post the bounty that fits what is there |
-| Ctrl+S / Ctrl+O | Save / load the game (the load menu also lists the last three autosaves, made every five minutes of play) |
+| Ctrl+S / Ctrl+O | Save / load the game (the load menu also lists the last three autosaves, made every five minutes of play) F5 makes a quick save and F10 loads it; the load lists also offer your last five saves, and the main menu's starts with *Continue*, the newest save of all. |
 | Click the minimap | Jump to that location |
+| Hover over the minimap | Its tooltip says what its marks are: your heroes are squares, the monsters you see crosses, a place under attack has a ring round it |
+| Click the goals box | Read the tutorial's last message again |
+| Tab to a notice icon, then Enter / Delete | Read its notices / dismiss its newest, without the mouse |
+| F12 | All keys at a glance, in groups, as a page over the right of the map (F12 again puts it away) |
+| Ctrl+U / Ctrl+R / Delete | Upgrade / research at / demolish the building you picked (Delete twice: the first press only arms it) |
+| W A S D | Move the view, once you choose the W A S D layout under Settings > Keys (the bounty types move to 4 to 8 and the royal spells to Q E R T G). Settings > General can also move the view at the map's edges and set its speed |
+| Tab to the minimap, then the arrow keys | Move the view a tenth of the map that way |
 | Home | Show the castle |
 | ← ↑ → ↓ | Move the view (while held) |
 | P | The castle paths window (on maps with castle paths) |

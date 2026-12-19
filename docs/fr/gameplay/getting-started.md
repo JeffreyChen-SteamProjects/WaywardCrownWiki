@@ -37,8 +37,15 @@ Caméra : maintenez le bouton droit de la souris et faites glisser pour déplace
 | Échap | Annuler le placement d'un bâtiment ou d'une prime ; sinon ouvrir le menu de la couronne, que le bouton **Couronne** à droite de la barre du haut ouvre aussi (sauvegarder, charger, paramètres, recommencer le niveau, retour au menu principal). La partie attend tant qu'il est ouvert, et si tu as joué depuis ta dernière sauvegarde, il te demande avant de partir Une page ouverte sur la droite de la carte (recherche, voies du château, bilan, sauvegardes à charger) se range d'abord. Les réglages sont le menu de pause : le jeu attend tant qu'ils sont ouverts, leurs onglets sont Général, Affichage, Son et Touches, et chaque ligne dit si un changement s'applique tout de suite ou au prochain lancement. |
 | Maj + clic gauche | Placer un bâtiment et le garder sélectionné (les tours, les murs et les décorations restent sélectionnés de toute façon ; clic droit ou Échap le repose) |
 | Double-clic sur la carte | Poser la prime qui correspond à ce qui s'y trouve |
-| Ctrl+S / Ctrl+O | Sauvegarder / charger la partie (le menu de chargement liste aussi les trois dernières sauvegardes auto, faites toutes les cinq minutes de jeu) |
+| Ctrl+S / Ctrl+O | Sauvegarder / charger la partie (le menu de chargement liste aussi les trois dernières sauvegardes auto, faites toutes les cinq minutes de jeu) F5 fait une sauvegarde rapide et F10 la charge ; les listes de chargement proposent aussi vos cinq dernières sauvegardes, et celle du menu principal commence par *Continuer*, la plus récente. |
 | Clic sur la minicarte | Aller à cet emplacement |
+| Survoler la mini-carte | Son info-bulle explique les marques : vos héros sont des carrés, les monstres visibles des croix, un lieu attaqué est encadré |
+| Cliquer sur le cadre des objectifs | Relire le dernier message du tutoriel |
+| Tab jusqu'à une icône d'avis, puis Entrée / Suppr | Lire ses avis / écarter le plus récent, sans souris |
+| F12 | Toutes les touches par groupes, en une page à droite de la carte (F12 à nouveau la ferme) |
+| Ctrl+U / Ctrl+R / Suppr | Améliorer / rechercher dans / démolir le bâtiment choisi (Suppr deux fois : la première prépare seulement) |
+| W A S D | Déplacer la vue, une fois la disposition W A S D choisie dans Paramètres > Touches (les primes passent à 4–8 et les sorts royaux à Q E R T G). Paramètres > Général permet aussi de déplacer la vue aux bords de la carte et d'en régler la vitesse |
+| Tab jusqu'à la mini-carte, puis les flèches | Déplacer la vue d'un dixième de la carte |
 | Origine | Montrer le château |
 | ← ↑ → ↓ | Déplacer la vue (tant que maintenue) |
 | P | La fenêtre des voies du château (cartes avec voies) |

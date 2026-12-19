@@ -192,7 +192,7 @@ Tous les objets du jeu, écrits à partir de ses données. Ils attendent dans la
 | **Gilet de peau** | 1 | armure | monstres | +1 rangs d'armure (se cumule avec la Forge)<br>+15 PV max tant qu'équipé |
 | **Patte de lapin** | 1 | colifichet | monstres | +15 % d'or des coffres et des monstres tués |
 | **Grigri d'os** | 1 | colifichet | monstres | +20 PV max tant qu'équipé |
-| **Perle de slime** | 1 | colifichet | monstres | Rend 2 PV toutes les 5 secondes |
+| **Perle de slime** | 1 | colifichet | monstres | Rend 2 PV toutes les 5 s |
 | **Onguent de soin** | 1 | consommable (utilisé à l'attribution) | monstres | Rend immédiatement 50 % des PV max |
 | **Ballot de potions** | 1 | consommable (utilisé à l'attribution) | monstres, repaires | +2 potions portées |
 | **Couteau d'aconit** | 2 | arme | monstres, repaires | +1 rangs d'arme (se cumule avec la Forge)<br>+8 % de chances de coup critique |
@@ -219,7 +219,7 @@ Tous les objets du jeu, écrits à partir de ses données. Ils attendent dans la
 | **Mailles naines** | 3 | armure | forges naines | +2 rangs d'armure (se cumule avec la Forge)<br>Renvoie 10 % des dégâts de mêlée subis aux attaquants |
 | **Monocle du savant** | 3 | colifichet | repaires, souterrains | +25 % d'XP gagnée |
 | **Chaîne de cheville Pied-Léger** | 3 | colifichet | repaires | Traverse plus vite les terrains difficiles (+1)<br>+6 % de chances d'esquive |
-| **Pierre-de-cœur** | 3 | colifichet | repaires, souterrains | Rend 6 PV toutes les 5 secondes |
+| **Pierre-de-cœur** | 3 | colifichet | repaires, souterrains | Rend 6 PV toutes les 5 s |
 | **Anneau runique nain** | 3 | colifichet | forges naines | 30 % de risques en moins de paniquer et de fuir<br>+20 PV max tant qu'équipé |
 | **Breuvage de Renouveau** | 3 | consommable (utilisé à l'attribution) | repaires, souterrains | Rend immédiatement 100 % des PV max<br>+3 potions portées |
 | **Talisman anti-mort** | 3 | consommable (utilisé à l'attribution) | repaires, souterrains | Accorde immédiatement une sauvegarde contre la mort |
@@ -230,7 +230,7 @@ Tous les objets du jeu, écrits à partir de ses données. Ils attendent dans la
 | **Lame ancestrale** | 4 | arme | souterrains | +2 rangs d'arme (se cumule avec la Forge)<br>+6 % de chances de coup critique |
 | **Lames Crocs-Jumeaux** | 4 | arme | souterrains | +2 rangs d'arme (se cumule avec la Forge)<br>18 % de chances de frapper deux fois |
 | **Cotte du Gardien** | 4 | armure | souterrains | +2 rangs d'armure (se cumule avec la Forge)<br>+30 PV max tant qu'équipé |
-| **Manteau en peau de troll** | 4 | armure | repaires, souterrains | +2 rangs d'armure (se cumule avec la Forge)<br>Rend 5 PV toutes les 5 secondes |
+| **Manteau en peau de troll** | 4 | armure | repaires, souterrains | +2 rangs d'armure (se cumule avec la Forge)<br>Rend 5 PV toutes les 5 s |
 | **Amulette du Tertre** | 4 | colifichet | souterrains | +60 PV max tant qu'équipé |
 | **Broche Cœur-de-Lion** | 4 | colifichet | souterrains | 60 % de risques en moins de paniquer et de fuir<br>+25 PV max tant qu'équipé |
 | **Égide-miroir** | 4 | colifichet | souterrains | Renvoie 25 % des dégâts de mêlée subis aux attaquants<br>+5 % de chances d'esquive |

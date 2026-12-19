@@ -37,8 +37,15 @@ Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorr
 | Esc | Annulla il piazzamento di un edificio o di una taglia; altrimenti apre il menu della corona, che si apre anche col pulsante **Corona** a destra della barra in alto (salva, carica, impostazioni, ricomincia il livello, torna al menu principale). Il gioco aspetta finché è aperto, e se hai giocato dall'ultimo salvataggio ti chiede prima di uscire Prima chiude la pagina aperta sulla destra della mappa (ricerca, vie del castello, risultati, salvataggi da caricare). Le impostazioni sono il menu di pausa: il gioco aspetta finché restano aperte, le schede sono Generale, Grafica, Audio e Tasti, e ogni riga dice se una modifica vale subito o dal prossimo avvio. |
 | Maiusc + clic sinistro | Piazza un edificio e lo lascia selezionato (torri, mura e decorazioni restano comunque selezionate; clic destro o Esc lo posa) |
 | Doppio clic sulla mappa | Pubblica la taglia adatta a ciò che c'è lì |
-| Ctrl+S / Ctrl+O | Salva / carica la partita (il menu di caricamento elenca anche gli ultimi tre salvataggi automatici, fatti ogni cinque minuti di gioco) |
+| Ctrl+S / Ctrl+O | Salva / carica la partita (il menu di caricamento elenca anche gli ultimi tre salvataggi automatici, fatti ogni cinque minuti di gioco) F5 fa un salvataggio rapido e F10 lo carica; gli elenchi di caricamento offrono anche i tuoi ultimi cinque salvataggi, e quello del menu principale inizia con *Continua*, il più recente. |
 | Clic sulla minimappa | Salta a quella posizione |
+| Passare il mouse sulla minimappa | Il suggerimento spiega i segni: i tuoi eroi sono quadrati, i mostri visibili croci, un luogo sotto attacco ha una cornice |
+| Clic sul riquadro degli obiettivi | Rileggere l'ultimo messaggio del tutorial |
+| Tab fino a un'icona di avviso, poi Invio / Canc | Leggere gli avvisi / scartare il più recente, senza mouse |
+| F12 | Tutti i tasti per gruppi, in una pagina a destra della mappa (F12 di nuovo la chiude) |
+| Ctrl+U / Ctrl+R / Canc | Migliora / ricerca in / demolisci l'edificio scelto (Canc due volte: la prima prepara soltanto) |
+| W A S D | Sposta la vista, scelta la disposizione W A S D in Impostazioni > Tasti (le taglie passano a 4–8 e gli incantesimi reali a Q E R T G). In Impostazioni > Generale si può anche spostare la vista ai bordi della mappa e regolarne la velocità |
+| Tab fino alla minimappa, poi le frecce | Sposta la vista di un decimo della mappa |
 | Home | Mostra il castello |
 | ← ↑ → ↓ | Spostare la vista (finché tenuto premuto) |
 | P | La finestra delle vie del castello (mappe con vie) |

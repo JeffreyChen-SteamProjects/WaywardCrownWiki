@@ -37,8 +37,15 @@ Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. K
 | Esc | Anulowanie umieszczania budynku lub nagrody; w przeciwnym razie otwarcie menu korony, które otwiera też przycisk **Korona** na prawym końcu górnego paska (zapis, wczytanie, ustawienia, rozpoczęcie poziomu od nowa, powrót do menu głównego). Gra czeka, póki jest otwarte, a jeśli grałeś od ostatniego zapisu, przed wyjściem zapyta Najpierw zamyka stronę otwartą z prawej strony mapy (badania, ścieżki zamku, wyniki, zapisy do wczytania). Ustawienia to menu pauzy: gra czeka, dopóki są otwarte, karty to Ogólne, Obraz, Dźwięk i Klawisze, a każdy wiersz mówi, czy zmiana działa od razu, czy od następnego uruchomienia. |
 | Shift + lewy klik | Umieszczenie budynku z pozostawieniem go wybranym (wieże, mury i ozdoby i tak zostają wybrane; prawy przycisk lub Esc go odkłada) |
 | Dwuklik na mapie | Wystawienie nagrody pasującej do tego, co tam jest |
-| Ctrl+S / Ctrl+O | Zapis / wczytanie gry (menu wczytywania pokazuje też trzy ostatnie autozapisy, robione co pięć minut gry) |
+| Ctrl+S / Ctrl+O | Zapis / wczytanie gry (menu wczytywania pokazuje też trzy ostatnie autozapisy, robione co pięć minut gry) F5 robi szybki zapis, a F10 go wczytuje; listy wczytywania pokazują też pięć ostatnich zapisów, a lista menu głównego zaczyna się od *Kontynuuj*, najnowszego zapisu. |
 | Kliknięcie w minimapę | Przeskocz do tej lokalizacji |
+| Najedź na minimapę | Podpowiedź objaśnia znaczniki: twoi bohaterowie to kwadraty, widoczne potwory krzyżyki, atakowane miejsce ma ramkę |
+| Kliknij ramkę celów | Przeczytaj ponownie ostatnią wiadomość samouczka |
+| Tab do ikony powiadomienia, potem Enter / Delete | Czytaj powiadomienia / odrzuć najnowsze bez myszy |
+| F12 | Wszystkie klawisze w grupach, na stronie po prawej stronie mapy (F12 ponownie ją zamyka) |
+| Ctrl+U / Ctrl+R / Delete | Ulepsz / badaj w / zburz wybrany budynek (Delete dwa razy: pierwsze tylko przygotowuje) |
+| W A S D | Przesuwa widok po wybraniu układu W A S D w Ustawieniach > Klawisze (nagrody na 4–8, królewskie czary na Q E R T G). W Ustawieniach > Ogólne można też przesuwać widok przy krawędziach mapy i ustawić jego szybkość |
+| Tab do minimapy, potem strzałki | Przesuwa widok o dziesiątą część mapy |
 | Home | Pokaż zamek |
 | ← ↑ → ↓ | Przesuwanie widoku (póki wciśnięte) |
 | P | Okno dróg zamku (na mapach z drogami) |

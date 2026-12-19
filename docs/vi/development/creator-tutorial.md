@@ -31,7 +31,7 @@ Mọi mẫu đều bắt đầu ở **Creator & Steam Workshop** (menu chính, t
 Mẫu này là một ví dụ hoàn chỉnh để tháo ra xem: một gói nội dung gồm một lớp anh hùng (Vệ binh Băng giá), một quái vật (Yeti Sương muối), sảnh chiêu mộ lớp đó, hang ổ của quái vật, hai kỹ năng, một nghiên cứu và một trùm có tên, mỗi thứ có hình và âm thanh riêng, cùng một bản đồ yêu cầu gói này và thắng bằng cách hạ trùm. Cửa sổ đó cũng có sẵn một ví dụ hoàn chỉnh cho các danh mục Workshop khác, mỗi ví dụ mang tên **Mẫu: <danh mục>** (trong đó có một bản đồ, một chiến dịch, một cốt truyện, một bộ thử thách và các gói nghiên cứu, sự kiện, ngôn ngữ): nó được sao chép thành dự án của riêng bạn để chơi, mổ xẻ và chỉnh sửa.
 
 1. Mở bản đồ trong trình chỉnh sửa địa hình và nhấn **Đối tượng…** để xem mỗi định nghĩa dựa trên thứ nào của trò chơi; đổi một con số hoặc một cái tên, lưu lại rồi đặt kết quả lên bản đồ.
-2. Nhấn **Chơi thử** để chơi bản đồ chỉ với gói này, không kèm nội dung nào khác của bạn.
+2. Nhấn **Chơi thử** để chơi bản đồ chỉ với gói này, không kèm nội dung nào khác của bạn (nút này lưu bản đồ trước).
 3. Phát hành gói trước, rồi đến bản đồ: cửa sổ phát hành sẽ gợi ý vật phẩm Workshop của gói làm vật phẩm bắt buộc.
 
 ## Bản đồ

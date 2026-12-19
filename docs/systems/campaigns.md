@@ -194,7 +194,7 @@ Every item in the game, written from its data. Items wait in the vault until you
 | **Hide Vest** | 1 | armor | monsters | +1 armor tiers (stacks with Blacksmith upgrades)<br>+15 max HP while equipped |
 | **Rabbit's Foot** | 1 | trinket | monsters | +15% gold from chests and kills |
 | **Bone Charm** | 1 | trinket | monsters | +20 max HP while equipped |
-| **Slime Pearl** | 1 | trinket | monsters | Restores 2 HP every 5 seconds |
+| **Slime Pearl** | 1 | trinket | monsters | Restores 2 HP every 5s |
 | **Healing Salve** | 1 | consumable (used on bestowal) | monsters | Instantly restores 50% max HP |
 | **Bundle of Potions** | 1 | consumable (used on bestowal) | monsters, lairs | +2 potions carried |
 | **Wolfsbane Knife** | 2 | weapon | monsters, lairs | +1 weapon tiers (stacks with Blacksmith upgrades)<br>+8% critical hit chance |
@@ -221,7 +221,7 @@ Every item in the game, written from its data. Items wait in the vault until you
 | **Dwarf Mail** | 3 | armor | the dwarves' forges | +2 armor tiers (stacks with Blacksmith upgrades)<br>Reflects 10% of incoming melee damage back at attackers |
 | **Scholar's Monocle** | 3 | trinket | lairs, dungeons | +25% XP gained |
 | **Fleetfoot Anklet** | 3 | trinket | lairs | Moves faster over rough terrain (+1)<br>+6% dodge chance |
-| **Heartstone** | 3 | trinket | lairs, dungeons | Restores 6 HP every 5 seconds |
+| **Heartstone** | 3 | trinket | lairs, dungeons | Restores 6 HP every 5s |
 | **Dwarf Rune Ring** | 3 | trinket | the dwarves' forges | 30% less likely to panic and flee<br>+20 max HP while equipped |
 | **Draught of Renewal** | 3 | consumable (used on bestowal) | lairs, dungeons | Instantly restores 100% max HP<br>+3 potions carried |
 | **Warding Talisman** | 3 | consumable (used on bestowal) | lairs, dungeons | Grants a death ward immediately |
@@ -232,7 +232,7 @@ Every item in the game, written from its data. Items wait in the vault until you
 | **Ancient Blade** | 4 | weapon | dungeons | +2 weapon tiers (stacks with Blacksmith upgrades)<br>+6% critical hit chance |
 | **Twin Fang Blades** | 4 | weapon | dungeons | +2 weapon tiers (stacks with Blacksmith upgrades)<br>18% chance to strike twice |
 | **Warden's Mail** | 4 | armor | dungeons | +2 armor tiers (stacks with Blacksmith upgrades)<br>+30 max HP while equipped |
-| **Troll-Hide Coat** | 4 | armor | lairs, dungeons | +2 armor tiers (stacks with Blacksmith upgrades)<br>Restores 5 HP every 5 seconds |
+| **Troll-Hide Coat** | 4 | armor | lairs, dungeons | +2 armor tiers (stacks with Blacksmith upgrades)<br>Restores 5 HP every 5s |
 | **Barrow Amulet** | 4 | trinket | dungeons | +60 max HP while equipped |
 | **Lionheart Brooch** | 4 | trinket | dungeons | 60% less likely to panic and flee<br>+25 max HP while equipped |
 | **Mirror Ward** | 4 | trinket | dungeons | Reflects 25% of incoming melee damage back at attackers<br>+5% dodge chance |

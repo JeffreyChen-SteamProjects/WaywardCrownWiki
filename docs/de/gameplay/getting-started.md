@@ -37,8 +37,15 @@ Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad dreh
 | Esc | Platzierung eines Gebäudes oder Kopfgelds abbrechen, sonst das Menü der Krone öffnen, das auch der Knopf **Krone** rechts in der oberen Leiste öffnet (Speichern, Laden, Einstellungen, Level neu starten, zurück zum Hauptmenü). Solange es offen ist, wartet das Spiel; wer seit dem letzten Speichern weitergespielt hat, wird vor dem Gehen gefragt Eine rechts über der Karte geöffnete Seite (Forschung, Burgpfade, Ergebnis, Spielstände zum Laden) wird vorher weggelegt. Die Einstellungen sind das Pausenmenü: Solange sie offen sind, wartet das Spiel; die Reiter heißen Allgemein, Grafik, Ton und Tasten, und jede Zeile sagt, ob eine Änderung sofort gilt oder erst beim nächsten Spielstart. |
 | Umschalt + Linksklick | Ein Gebäude platzieren und ausgewählt lassen (Türme, Mauern und Dekorationen bleiben ohnehin ausgewählt; Rechtsklick oder Esc legt es weg) |
 | Doppelklick auf die Karte | Das Kopfgeld aufgeben, das zu dem passt, was dort ist |
-| Strg+S / Strg+O | Spiel speichern / laden (das Lademenü listet auch die letzten drei automatischen Spielstände, alle fünf Spielminuten angelegt) |
+| Strg+S / Strg+O | Spiel speichern / laden (das Lademenü listet auch die letzten drei automatischen Spielstände, alle fünf Spielminuten angelegt) F5 legt eine Schnellspeicherung an, F10 lädt sie; die Ladelisten bieten auch deine letzten fünf Spielstände, und die des Hauptmenüs beginnt mit *Weiterspielen*, dem neuesten Stand. |
 | Klick auf die Minikarte | Zu diesem Ort springen |
+| Mauszeiger über der Minikarte | Der Tooltip erklärt die Markierungen: deine Helden sind Quadrate, sichtbare Monster Kreuze, ein angegriffener Ort hat einen Rahmen |
+| Klick auf das Zielfeld | Die letzte Tutorial-Nachricht erneut lesen |
+| Mit Tab auf ein Benachrichtigungssymbol, dann Enter / Entf | Ohne Maus lesen / die neueste verwerfen |
+| F12 | Alle Tasten in Gruppen auf einen Blick, als Seite rechts über der Karte (F12 schließt sie wieder) |
+| Strg+U / Strg+R / Entf | Ausgewähltes Gebäude ausbauen / dort forschen / abreißen (Entf zweimal: der erste Druck macht nur bereit) |
+| W A S D | Bewegt die Ansicht, sobald unter Einstellungen > Tasten die Belegung W A S D gewählt ist (Kopfgelder auf 4 bis 8, königliche Zauber auf Q E R T G). Unter Einstellungen > Allgemein lässt sich auch das Bewegen am Kartenrand und das Tempo einstellen |
+| Mit Tab auf die Minikarte, dann Pfeiltasten | Bewegt die Ansicht um ein Zehntel der Karte |
 | Pos1 | Burg zeigen |
 | ← ↑ → ↓ | Ansicht bewegen (solange gehalten) |
 | P | Fenster der Burgwege (auf Karten mit Burgwegen) |

@@ -192,7 +192,7 @@ Jeder Gegenstand des Spiels, aus seinen Daten geschrieben. Gegenstände warten i
 | **Fellweste** | 1 | Rüstung | Monster | +1 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+15 max. LP, solange ausgerüstet |
 | **Hasenpfote** | 1 | Schmuckstück | Monster | +15 % Gold aus Truhen und von erlegten Monstern |
 | **Knochenfetisch** | 1 | Schmuckstück | Monster | +20 max. LP, solange ausgerüstet |
-| **Schleimperle** | 1 | Schmuckstück | Monster | Stellt alle 5 Sekunden 2 LP wieder her |
+| **Schleimperle** | 1 | Schmuckstück | Monster | Stellt alle 5 s 2 LP wieder her |
 | **Heilsalbe** | 1 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Monster | Stellt sofort 50 % der max. LP wieder her |
 | **Trankbündel** | 1 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Monster, Lager | +2 mitgeführte Tränke |
 | **Eisenhutmesser** | 2 | Waffe | Monster, Lager | +1 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+8 % kritische Trefferchance |
@@ -219,7 +219,7 @@ Jeder Gegenstand des Spiels, aus seinen Daten geschrieben. Gegenstände warten i
 | **Zwergisches Kettenhemd** | 3 | Rüstung | Zwergenessen | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>Wirft 10 % erlittenen Nahkampfschaden auf Angreifer zurück |
 | **Monokel des Gelehrten** | 3 | Schmuckstück | Lager, Verliese | +25 % gewonnene EP |
 | **Fußreif des Leichtfußes** | 3 | Schmuckstück | Lager | Bewegt sich schneller in unwegsamem Gelände (+1)<br>+6 % Ausweichchance |
-| **Herzstein** | 3 | Schmuckstück | Lager, Verliese | Stellt alle 5 Sekunden 6 LP wieder her |
+| **Herzstein** | 3 | Schmuckstück | Lager, Verliese | Stellt alle 5 s 6 LP wieder her |
 | **Zwergischer Runenring** | 3 | Schmuckstück | Zwergenessen | 30 % geringere Wahrscheinlichkeit für Panik und Flucht<br>+20 max. LP, solange ausgerüstet |
 | **Trunk der Erneuerung** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager, Verliese | Stellt sofort 100 % der max. LP wieder her<br>+3 mitgeführte Tränke |
 | **Todesabwehr-Talisman** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager, Verliese | Gewährt sofort einen Todesschutz |
@@ -230,7 +230,7 @@ Jeder Gegenstand des Spiels, aus seinen Daten geschrieben. Gegenstände warten i
 | **Uralte Klinge** | 4 | Waffe | Verliese | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+6 % kritische Trefferchance |
 | **Zwillingsfänge** | 4 | Waffe | Verliese | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>18 % Chance auf Doppelschlag |
 | **Panzer des Gruftwächters** | 4 | Rüstung | Verliese | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+30 max. LP, solange ausgerüstet |
-| **Trollhautmantel** | 4 | Rüstung | Lager, Verliese | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>Stellt alle 5 Sekunden 5 LP wieder her |
+| **Trollhautmantel** | 4 | Rüstung | Lager, Verliese | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>Stellt alle 5 s 5 LP wieder her |
 | **Hügelgrab-Amulett** | 4 | Schmuckstück | Verliese | +60 max. LP, solange ausgerüstet |
 | **Löwenherz-Brosche** | 4 | Schmuckstück | Verliese | 60 % geringere Wahrscheinlichkeit für Panik und Flucht<br>+25 max. LP, solange ausgerüstet |
 | **Spiegelbann** | 4 | Schmuckstück | Verliese | Wirft 25 % erlittenen Nahkampfschaden auf Angreifer zurück<br>+5 % Ausweichchance |

@@ -192,7 +192,7 @@ Todos los objetos del juego, escritos a partir de sus datos. Esperan en la cáma
 | **Chaleco de Pieles** | 1 | armadura | monstruos | +1 niveles de armadura (se acumula con mejoras de Herrería)<br>+15 PV máximos mientras está equipado |
 | **Pata de Conejo** | 1 | abalorio | monstruos | +15% de oro de cofres y presas |
 | **Fetiche de Hueso** | 1 | abalorio | monstruos | +20 PV máximos mientras está equipado |
-| **Perla de Limo** | 1 | abalorio | monstruos | Recupera 2 PV cada 5 segundos |
+| **Perla de Limo** | 1 | abalorio | monstruos | Recupera 2 PV cada 5 s |
 | **Ungüento Curativo** | 1 | consumible (se usa al otorgarlo) | monstruos | Restaura al instante el 50% de los PV máximos |
 | **Hatillo de Pociones** | 1 | consumible (se usa al otorgarlo) | monstruos, guaridas | +2 pociones portadas |
 | **Cuchillo de Acónito** | 2 | arma | monstruos, guaridas | +1 niveles de arma (se acumula con mejoras de Herrería)<br>+8% de probabilidad de crítico |
@@ -219,7 +219,7 @@ Todos los objetos del juego, escritos a partir de sus datos. Esperan en la cáma
 | **Malla enana** | 3 | armadura | forjas enanas | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>Devuelve el 10% del daño cuerpo a cuerpo recibido al atacante |
 | **Monóculo del Erudito** | 3 | abalorio | guaridas, mazmorras | +25% de EXP obtenida |
 | **Ajorca de Pies Ligeros** | 3 | abalorio | guaridas | Se mueve más rápido en terreno abrupto (+1)<br>+6% de probabilidad de esquiva |
-| **Piedracorazón** | 3 | abalorio | guaridas, mazmorras | Recupera 6 PV cada 5 segundos |
+| **Piedracorazón** | 3 | abalorio | guaridas, mazmorras | Recupera 6 PV cada 5 s |
 | **Anillo rúnico enano** | 3 | abalorio | forjas enanas | 30% menos probable que entre en pánico y huya<br>+20 PV máximos mientras está equipado |
 | **Brebaje de Renovación** | 3 | consumible (se usa al otorgarlo) | guaridas, mazmorras | Restaura al instante el 100% de los PV máximos<br>+3 pociones portadas |
 | **Talismán contra la Muerte** | 3 | consumible (se usa al otorgarlo) | guaridas, mazmorras | Otorga una salvaguarda mortal al instante |
@@ -230,7 +230,7 @@ Todos los objetos del juego, escritos a partir de sus datos. Esperan en la cáma
 | **Hoja ancestral** | 4 | arma | mazmorras | +2 niveles de arma (se acumula con mejoras de Herrería)<br>+6% de probabilidad de crítico |
 | **Colmillos Gemelos** | 4 | arma | mazmorras | +2 niveles de arma (se acumula con mejoras de Herrería)<br>18% de probabilidad de golpear dos veces |
 | **Cota del Guardián** | 4 | armadura | mazmorras | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>+30 PV máximos mientras está equipado |
-| **Abrigo de Piel de Trol** | 4 | armadura | guaridas, mazmorras | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>Recupera 5 PV cada 5 segundos |
+| **Abrigo de Piel de Trol** | 4 | armadura | guaridas, mazmorras | +2 niveles de armadura (se acumula con mejoras de Herrería)<br>Recupera 5 PV cada 5 s |
 | **Amuleto del Túmulo** | 4 | abalorio | mazmorras | +60 PV máximos mientras está equipado |
 | **Broche Corazón de León** | 4 | abalorio | mazmorras | 60% menos probable que entre en pánico y huya<br>+25 PV máximos mientras está equipado |
 | **Égida de Espejo** | 4 | abalorio | mazmorras | Devuelve el 25% del daño cuerpo a cuerpo recibido al atacante<br>+5% de probabilidad de esquiva |

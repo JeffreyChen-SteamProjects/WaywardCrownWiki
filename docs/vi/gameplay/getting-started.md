@@ -37,8 +37,15 @@ Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chu
 | Esc | Hủy đặt công trình hoặc tiền thưởng; nếu không thì mở menu vương miện, nút **Vương miện** ở đầu phải thanh trên cùng cũng mở được (lưu, tải, cài đặt, chơi lại màn, về menu chính). Trò chơi chờ trong lúc menu mở, và nếu bạn đã chơi thêm từ lần lưu gần nhất thì sẽ hỏi trước khi rời đi Trước đó, trang đang mở bên phải bản đồ (nghiên cứu, các con đường của lâu đài, kết quả, bản lưu để tải) sẽ được đóng lại. Cài đặt là menu tạm dừng: mở ra là game đứng chờ, các thẻ gồm Chung, Hình ảnh, Âm thanh và Phím, và mỗi dòng ghi rõ thay đổi có hiệu lực ngay hay lần sau mở game. |
 | Shift + nhấp chuột trái | Đặt công trình và vẫn giữ nó được chọn (tháp, tường thành và đồ trang trí vốn đã được giữ chọn; nhấp chuột phải hoặc Esc để thả xuống) |
 | Nhấp đúp lên bản đồ | Đăng tiền thưởng phù hợp với thứ ở đó |
-| Ctrl+S / Ctrl+O | Lưu / tải trò chơi (menu tải cũng liệt kê ba bản lưu tự động gần nhất, cứ năm phút chơi lưu một lần) |
+| Ctrl+S / Ctrl+O | Lưu / tải trò chơi (menu tải cũng liệt kê ba bản lưu tự động gần nhất, cứ năm phút chơi lưu một lần) F5 lưu nhanh, F10 tải lại; danh sách tải còn có năm bản lưu gần nhất của bạn, và danh sách ở menu chính bắt đầu bằng *Chơi tiếp*, bản lưu mới nhất. |
 | Nhấp vào bản đồ thu nhỏ | Nhảy đến vị trí đó |
+| Rê chuột lên bản đồ nhỏ | Chú thích giải nghĩa các dấu: anh hùng của bạn là ô vuông, quái vật thấy được là dấu cộng, nơi đang bị tấn công có khung |
+| Nhấp vào khung mục tiêu | Đọc lại tin nhắn hướng dẫn cuối cùng |
+| Tab tới biểu tượng thông báo, rồi Enter / Delete | Đọc thông báo / bỏ cái mới nhất mà không cần chuột |
+| F12 | Xem mọi phím theo nhóm, trong một trang bên phải bản đồ (nhấn F12 lần nữa để đóng) |
+| Ctrl+U / Ctrl+R / Delete | Nâng cấp / nghiên cứu tại / phá bỏ công trình đang chọn (Delete hai lần: lần đầu chỉ chuẩn bị) |
+| W A S D | Di chuyển góc nhìn khi chọn bố cục W A S D trong Cài đặt > Phím (tiền thưởng chuyển sang 4–8, phép hoàng gia sang Q E R T G). Cài đặt > Chung còn cho dời góc nhìn ở mép bản đồ và chỉnh tốc độ |
+| Tab tới bản đồ nhỏ, rồi các phím mũi tên | Dời góc nhìn một phần mười bản đồ |
 | Home | Hiện lâu đài |
 | ← ↑ → ↓ | Di chuyển góc nhìn (khi giữ phím) |
 | P | Cửa sổ con đường của lâu đài (bản đồ có con đường) |

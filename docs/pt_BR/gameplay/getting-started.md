@@ -37,8 +37,15 @@ Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a ro
 | Esc | Cancelar o posicionamento de uma construção ou recompensa; caso contrário, abrir o menu da coroa, que o botão **Coroa** no canto direito da barra de cima também abre (salvar, carregar, configurações, reiniciar a fase, voltar ao menu principal). O jogo espera enquanto ele está aberto, e se você jogou desde o último save, ele pergunta antes de sair Antes, fecha a página aberta à direita do mapa (pesquisa, caminhos do castelo, resultados, jogos salvos para carregar). As configurações são o menu de pausa: o jogo espera enquanto estão abertas, as abas são Geral, Tela, Som e Teclas, e cada linha diz se a mudança vale na hora ou na próxima vez que você abrir o jogo. |
 | Shift + clique esquerdo | Posicionar uma construção e mantê-la selecionada (torres, muralhas e decorações já continuam selecionadas; clique direito ou Esc a solta) |
 | Clique duplo no mapa | Publicar a recompensa adequada ao que está ali |
-| Ctrl+S / Ctrl+O | Salvar / carregar o jogo (o menu de carregar também lista os três últimos salvamentos automáticos, feitos a cada cinco minutos de jogo) |
+| Ctrl+S / Ctrl+O | Salvar / carregar o jogo (o menu de carregar também lista os três últimos salvamentos automáticos, feitos a cada cinco minutos de jogo) F5 faz um salvamento rápido e F10 o carrega; as listas de carregar também trazem seus cinco últimos jogos salvos, e a do menu principal começa com *Continuar*, o mais recente. |
 | Clique no minimapa | Pular para aquela localização |
+| Passar o mouse no minimapa | A dica explica as marcas: seus heróis são quadrados, monstros à vista são cruzes, um lugar sob ataque tem uma moldura |
+| Clicar na caixa de objetivos | Reler a última mensagem do tutorial |
+| Tab até um ícone de aviso, depois Enter / Delete | Ler os avisos / descartar o mais recente, sem mouse |
+| F12 | Todas as teclas em grupos, numa página à direita do mapa (F12 de novo a fecha) |
+| Ctrl+U / Ctrl+R / Delete | Melhorar / pesquisar em / demolir o edifício escolhido (Delete duas vezes: a primeira só prepara) |
+| W A S D | Mover a vista, ao escolher o layout W A S D em Configurações > Teclas (as recompensas vão para 4–8 e os feitiços reais para Q E R T G). Em Configurações > Geral também dá para mover a vista nas bordas do mapa e ajustar a velocidade |
+| Tab até o minimapa, depois as setas | Mover a vista um décimo do mapa |
 | Home | Mostrar o castelo |
 | ← ↑ → ↓ | Mover a visão (enquanto pressionada) |
 | P | A janela dos caminhos do castelo (mapas com caminhos) |

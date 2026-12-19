@@ -192,7 +192,7 @@ Tutti gli oggetti del gioco, scritti dai suoi dati. Aspettano nel deposito del b
 | **Gilet di Pelle Grezza** | 1 | armatura | mostri | +1 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+15 PV massimi mentre è equipaggiato |
 | **Zampa di Coniglio** | 1 | ninnolo | mostri | +15% d'oro da forzieri e uccisioni |
 | **Ciondolo d'Osso** | 1 | ninnolo | mostri | +20 PV massimi mentre è equipaggiato |
-| **Perla di Slime** | 1 | ninnolo | mostri | Ripristina 2 PV ogni 5 secondi |
+| **Perla di Slime** | 1 | ninnolo | mostri | Ripristina 2 PV ogni 5 s |
 | **Unguento Curativo** | 1 | consumabile (usato all'assegnazione) | mostri | Ripristina subito il 50% dei PV massimi |
 | **Fagotto di Pozioni** | 1 | consumabile (usato all'assegnazione) | mostri, covi | +2 pozioni trasportate |
 | **Coltello d'Aconito** | 2 | arma | mostri, covi | +1 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+8% probabilità di colpo critico |
@@ -219,7 +219,7 @@ Tutti gli oggetti del gioco, scritti dai suoi dati. Aspettano nel deposito del b
 | **Maglia nanica** | 3 | armatura | forge dei nani | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>Riflette il 10% dei danni in mischia subiti sugli attaccanti |
 | **Monocolo dell'Erudito** | 3 | ninnolo | covi, sotterranei | +25% XP guadagnati |
 | **Cavigliera Piè Veloce** | 3 | ninnolo | covi | Si muove più velocemente su terreno accidentato (+1)<br>+6% probabilità di schivata |
-| **Pietracuore** | 3 | ninnolo | covi, sotterranei | Ripristina 6 PV ogni 5 secondi |
+| **Pietracuore** | 3 | ninnolo | covi, sotterranei | Ripristina 6 PV ogni 5 s |
 | **Anello runico nanico** | 3 | ninnolo | forge dei nani | 30% meno incline a farsi prendere dal panico e fuggire<br>+20 PV massimi mentre è equipaggiato |
 | **Infuso del Rinnovo** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Ripristina subito il 100% dei PV massimi<br>+3 pozioni trasportate |
 | **Talismano Antimorte** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Concede subito una salvaguardia dalla morte |
@@ -230,7 +230,7 @@ Tutti gli oggetti del gioco, scritti dai suoi dati. Aspettano nel deposito del b
 | **Lama Ancestrale** | 4 | arma | sotterranei | +2 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+6% probabilità di colpo critico |
 | **Lame Zanne Gemelle** | 4 | arma | sotterranei | +2 gradi arma (si cumula con i potenziamenti del Fabbro)<br>18% di probabilità di colpire due volte |
 | **Cotta del Custode** | 4 | armatura | sotterranei | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+30 PV massimi mentre è equipaggiato |
-| **Cappotto di Pelle di Troll** | 4 | armatura | covi, sotterranei | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>Ripristina 5 PV ogni 5 secondi |
+| **Cappotto di Pelle di Troll** | 4 | armatura | covi, sotterranei | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>Ripristina 5 PV ogni 5 s |
 | **Amuleto del Tumulo** | 4 | ninnolo | sotterranei | +60 PV massimi mentre è equipaggiato |
 | **Spilla Cuor di Leone** | 4 | ninnolo | sotterranei | 60% meno incline a farsi prendere dal panico e fuggire<br>+25 PV massimi mentre è equipaggiato |
 | **Egida Specchiata** | 4 | ninnolo | sotterranei | Riflette il 25% dei danni in mischia subiti sugli attaccanti<br>+5% probabilità di schivata |

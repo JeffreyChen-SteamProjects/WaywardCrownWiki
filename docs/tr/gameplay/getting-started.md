@@ -37,8 +37,15 @@ Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaşt
 | Esc | Bina veya ödül yerleştirmeyi iptal et; yerleştirme yoksa tacın menüsünü aç; üst çubuğun sağ ucundaki **Taç** düğmesi de açar (kaydet, yükle, ayarlar, seviyeyi yeniden başlat, ana menüye dön). Menü açıkken oyun bekler, son kayıttan beri oynadıysan çıkmadan önce sorar Önce haritanın sağında açık olan sayfayı (araştırma, kale yolları, sonuçlar, yüklenecek kayıtlar) kapatır. Ayarlar duraklatma menüsüdür: açık kaldıkça oyun bekler; sekmeleri Genel, Görüntü, Ses ve Tuşlar'dır ve her satır bir değişikliğin hemen mi yoksa oyunu bir sonraki açışta mı geçerli olacağını söyler. |
 | Shift + sol tık | Bina yerleştir ve seçili bırak (kuleler, surlar ve süslemeler zaten seçili kalır; sağ tık veya Esc bırakır) |
 | Haritaya çift tık | Oradakine uyan ödülü koy |
-| Ctrl+S / Ctrl+O | Oyunu kaydet / yükle (yükleme menüsü her beş dakikalık oyunda alınan son üç otomatik kaydı da listeler) |
+| Ctrl+S / Ctrl+O | Oyunu kaydet / yükle (yükleme menüsü her beş dakikalık oyunda alınan son üç otomatik kaydı da listeler) F5 hızlı kayıt yapar, F10 yükler; yükleme listelerinde son beş kaydın da vardır ve ana menünün listesi en yeni kayıt olan *Devam et* ile başlar. |
 | Mini haritaya tık | O konuma atla |
+| Fareyi mini haritanın üstünde tut | İpucu işaretleri anlatır: kahramanların kare, görünen canavarlar artı, saldırı altındaki yer çerçeveli |
+| Hedef kutusuna tıkla | Eğitimin son mesajını yeniden oku |
+| Tab ile bir bildirim simgesine git, sonra Enter / Delete | Fare olmadan bildirimleri oku / en yenisini kapat |
+| F12 | Tüm tuşlar gruplar halinde, haritanın sağında bir sayfada (F12 yeniden kapatır) |
+| Ctrl+U / Ctrl+R / Delete | Seçili binayı yükselt / orada araştır / yık (Delete iki kez: ilk basış yalnızca hazırlar) |
+| W A S D | Ayarlar > Tuşlar'da W A S D düzeni seçilince görünümü kaydırır (ödüller 4–8'e, kraliyet büyüleri Q E R T G'ye geçer). Ayarlar > Genel'den harita kenarında görünüm kaydırma ve hız da ayarlanabilir |
+| Tab ile mini haritaya git, sonra ok tuşları | Görünümü haritanın onda biri kadar kaydır |
 | Home | Şatoyu göster |
 | ← ↑ → ↓ | Görünümü kaydır (basılı tutarken) |
 | P | Şato yolları penceresi (yolları olan haritalarda) |

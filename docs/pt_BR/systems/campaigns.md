@@ -192,7 +192,7 @@ Todos os itens do jogo, escritos a partir dos seus dados. Os itens esperam na c�
 | **Colete de Couro Cru** | 1 | armadura | monstros | +1 níveis de armadura (acumula com melhorias da Ferraria)<br>+15 de PV máximos enquanto equipado |
 | **Pé de Coelho** | 1 | adorno | monstros | +15% de ouro de baús e abates |
 | **Berloque de Osso** | 1 | adorno | monstros | +20 de PV máximos enquanto equipado |
-| **Pérola de Slime** | 1 | adorno | monstros | Recupera 2 PV a cada 5 segundos |
+| **Pérola de Slime** | 1 | adorno | monstros | Recupera 2 PV a cada 5s |
 | **Unguento Curativo** | 1 | consumível (usado ao conceder) | monstros | Restaura instantaneamente 50% dos PV máximos |
 | **Trouxa de Poções** | 1 | consumível (usado ao conceder) | monstros, covis | +2 poções carregadas |
 | **Faca de Acônito** | 2 | arma | monstros, covis | +1 níveis de arma (acumula com melhorias da Ferraria)<br>+8% de chance de acerto crítico |
@@ -219,7 +219,7 @@ Todos os itens do jogo, escritos a partir dos seus dados. Os itens esperam na c�
 | **Malha anã** | 3 | armadura | forjas anãs | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Devolve 10% do dano corpo a corpo recebido aos atacantes |
 | **Monóculo do Erudito** | 3 | adorno | covis, masmorras | +25% de XP ganho |
 | **Tornozeleira Pés-Ligeiros** | 3 | adorno | covis | Move-se mais rápido em terreno acidentado (+1)<br>+6% de chance de esquiva |
-| **Pedra-Coração** | 3 | adorno | covis, masmorras | Recupera 6 PV a cada 5 segundos |
+| **Pedra-Coração** | 3 | adorno | covis, masmorras | Recupera 6 PV a cada 5s |
 | **Anel rúnico anão** | 3 | adorno | forjas anãs | 30% menos chance de entrar em pânico e fugir<br>+20 de PV máximos enquanto equipado |
 | **Elixir da Renovação** | 3 | consumível (usado ao conceder) | covis, masmorras | Restaura instantaneamente 100% dos PV máximos<br>+3 poções carregadas |
 | **Talismã de Proteção contra Morte** | 3 | consumível (usado ao conceder) | covis, masmorras | Concede proteção contra a morte imediatamente |
@@ -230,7 +230,7 @@ Todos os itens do jogo, escritos a partir dos seus dados. Os itens esperam na c�
 | **Lâmina Ancestral** | 4 | arma | masmorras | +2 níveis de arma (acumula com melhorias da Ferraria)<br>+6% de chance de acerto crítico |
 | **Lâminas Presas Gêmeas** | 4 | arma | masmorras | +2 níveis de arma (acumula com melhorias da Ferraria)<br>18% de chance de golpear duas vezes |
 | **Cota do Guardião** | 4 | armadura | masmorras | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>+30 de PV máximos enquanto equipado |
-| **Casaco de Couro de Troll** | 4 | armadura | covis, masmorras | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Recupera 5 PV a cada 5 segundos |
+| **Casaco de Couro de Troll** | 4 | armadura | covis, masmorras | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Recupera 5 PV a cada 5s |
 | **Amuleto do Túmulo** | 4 | adorno | masmorras | +60 de PV máximos enquanto equipado |
 | **Broche Coração de Leão** | 4 | adorno | masmorras | 60% menos chance de entrar em pânico e fugir<br>+25 de PV máximos enquanto equipado |
 | **Égide Espelhada** | 4 | adorno | masmorras | Devolve 25% do dano corpo a corpo recebido aos atacantes<br>+5% de chance de esquiva |
