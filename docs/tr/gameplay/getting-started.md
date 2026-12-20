@@ -39,6 +39,7 @@ Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaşt
 | Haritaya çift tık | Oradakine uyan ödülü koy |
 | Ctrl+S / Ctrl+O | Oyunu kaydet / yükle (yükleme menüsü her beş dakikalık oyunda alınan son üç otomatik kaydı da listeler) F5 hızlı kayıt yapar, F10 yükler; yükleme listelerinde son beş kaydın da vardır ve ana menünün listesi en yeni kayıt olan *Devam et* ile başlar. |
 | Mini haritaya tık | O konuma atla |
+| Mini haritanın üstünde tekerleği çevir | Haritayı yakınlaştır ya da uzaklaştır |
 | Fareyi mini haritanın üstünde tut | İpucu işaretleri anlatır: kahramanların kare, görünen canavarlar artı, saldırı altındaki yer çerçeveli |
 | Hedef kutusuna tıkla | Eğitimin son mesajını yeniden oku |
 | Tab ile bir bildirim simgesine git, sonra Enter / Delete | Fare olmadan bildirimleri oku / en yenisini kapat |

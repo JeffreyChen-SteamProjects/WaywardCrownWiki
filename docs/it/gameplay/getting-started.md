@@ -39,6 +39,7 @@ Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorr
 | Doppio clic sulla mappa | Pubblica la taglia adatta a ciò che c'è lì |
 | Ctrl+S / Ctrl+O | Salva / carica la partita (il menu di caricamento elenca anche gli ultimi tre salvataggi automatici, fatti ogni cinque minuti di gioco) F5 fa un salvataggio rapido e F10 lo carica; gli elenchi di caricamento offrono anche i tuoi ultimi cinque salvataggi, e quello del menu principale inizia con *Continua*, il più recente. |
 | Clic sulla minimappa | Salta a quella posizione |
+| Rotellina sulla minimappa | Ingrandire o rimpicciolire la mappa |
 | Passare il mouse sulla minimappa | Il suggerimento spiega i segni: i tuoi eroi sono quadrati, i mostri visibili croci, un luogo sotto attacco ha una cornice |
 | Clic sul riquadro degli obiettivi | Rileggere l'ultimo messaggio del tutorial |
 | Tab fino a un'icona di avviso, poi Invio / Canc | Leggere gli avvisi / scartare il più recente, senza mouse |

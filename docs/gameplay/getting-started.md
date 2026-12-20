@@ -41,6 +41,7 @@ Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to z
 | Double-click the map | Post the bounty that fits what is there |
 | Ctrl+S / Ctrl+O | Save / load the game (the load menu also lists the last three autosaves, made every five minutes of play) F5 makes a quick save and F10 loads it; the load lists also offer your last five saves, and the main menu's starts with *Continue*, the newest save of all. |
 | Click the minimap | Jump to that location |
+| Scroll the wheel over the minimap | Zoom the map in or out |
 | Hover over the minimap | Its tooltip says what its marks are: your heroes are squares, the monsters you see crosses, a place under attack has a ring round it |
 | Click the goals box | Read the tutorial's last message again |
 | Tab to a notice icon, then Enter / Delete | Read its notices / dismiss its newest, without the mouse |

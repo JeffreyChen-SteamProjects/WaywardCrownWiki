@@ -40,6 +40,7 @@ Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chu
 | Ctrl+S / Ctrl+O | Lưu / tải trò chơi (menu tải cũng liệt kê ba bản lưu tự động gần nhất, cứ năm phút chơi lưu một lần) F5 lưu nhanh, F10 tải lại; danh sách tải còn có năm bản lưu gần nhất của bạn, và danh sách ở menu chính bắt đầu bằng *Chơi tiếp*, bản lưu mới nhất. |
 | Nhấp vào bản đồ thu nhỏ | Nhảy đến vị trí đó |
 | Rê chuột lên bản đồ nhỏ | Chú thích giải nghĩa các dấu: anh hùng của bạn là ô vuông, quái vật thấy được là dấu cộng, nơi đang bị tấn công có khung |
+| Lăn con lăn chuột trên bản đồ nhỏ | Phóng to hoặc thu nhỏ bản đồ |
 | Nhấp vào khung mục tiêu | Đọc lại tin nhắn hướng dẫn cuối cùng |
 | Tab tới biểu tượng thông báo, rồi Enter / Delete | Đọc thông báo / bỏ cái mới nhất mà không cần chuột |
 | F12 | Xem mọi phím theo nhóm, trong một trang bên phải bản đồ (nhấn F12 lần nữa để đóng) |

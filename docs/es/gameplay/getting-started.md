@@ -39,6 +39,7 @@ Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. G
 | Doble clic en el mapa | Publicar la recompensa que corresponde a lo que hay allí |
 | Ctrl+S / Ctrl+O | Guardar / cargar la partida (el menú de carga también muestra los tres últimos guardados automáticos, hechos cada cinco minutos de juego) F5 hace un guardado rápido y F10 lo carga; las listas de carga ofrecen también tus cinco últimas partidas, y la del menú principal empieza por *Continuar*, la más reciente. |
 | Clic en el minimapa | Saltar a esa ubicación |
+| Rueda del ratón sobre el minimapa | Acercar o alejar el mapa |
 | Pasar el ratón por el minimapa | Su descripción explica las marcas: tus héroes son cuadrados, los monstruos a la vista cruces y un lugar atacado tiene un marco |
 | Clic en el cuadro de objetivos | Volver a leer el último mensaje del tutorial |
 | Tab hasta un icono de aviso, luego Intro / Supr | Leer sus avisos / descartar el más reciente, sin ratón |

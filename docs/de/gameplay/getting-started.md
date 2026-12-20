@@ -39,6 +39,7 @@ Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad dreh
 | Doppelklick auf die Karte | Das Kopfgeld aufgeben, das zu dem passt, was dort ist |
 | Strg+S / Strg+O | Spiel speichern / laden (das Lademenü listet auch die letzten drei automatischen Spielstände, alle fünf Spielminuten angelegt) F5 legt eine Schnellspeicherung an, F10 lädt sie; die Ladelisten bieten auch deine letzten fünf Spielstände, und die des Hauptmenüs beginnt mit *Weiterspielen*, dem neuesten Stand. |
 | Klick auf die Minikarte | Zu diesem Ort springen |
+| Mausrad über der Minikarte | Karte heran- oder herauszoomen |
 | Mauszeiger über der Minikarte | Der Tooltip erklärt die Markierungen: deine Helden sind Quadrate, sichtbare Monster Kreuze, ein angegriffener Ort hat einen Rahmen |
 | Klick auf das Zielfeld | Die letzte Tutorial-Nachricht erneut lesen |
 | Mit Tab auf ein Benachrichtigungssymbol, dann Enter / Entf | Ohne Maus lesen / die neueste verwerfen |

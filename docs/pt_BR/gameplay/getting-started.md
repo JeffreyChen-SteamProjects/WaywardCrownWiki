@@ -39,6 +39,7 @@ Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a ro
 | Clique duplo no mapa | Publicar a recompensa adequada ao que está ali |
 | Ctrl+S / Ctrl+O | Salvar / carregar o jogo (o menu de carregar também lista os três últimos salvamentos automáticos, feitos a cada cinco minutos de jogo) F5 faz um salvamento rápido e F10 o carrega; as listas de carregar também trazem seus cinco últimos jogos salvos, e a do menu principal começa com *Continuar*, o mais recente. |
 | Clique no minimapa | Pular para aquela localização |
+| Rodinha do mouse sobre o minimapa | Aproximar ou afastar o mapa |
 | Passar o mouse no minimapa | A dica explica as marcas: seus heróis são quadrados, monstros à vista são cruzes, um lugar sob ataque tem uma moldura |
 | Clicar na caixa de objetivos | Reler a última mensagem do tutorial |
 | Tab até um ícone de aviso, depois Enter / Delete | Ler os avisos / descartar o mais recente, sem mouse |

@@ -39,6 +39,7 @@ Caméra : maintenez le bouton droit de la souris et faites glisser pour déplace
 | Double-clic sur la carte | Poser la prime qui correspond à ce qui s'y trouve |
 | Ctrl+S / Ctrl+O | Sauvegarder / charger la partie (le menu de chargement liste aussi les trois dernières sauvegardes auto, faites toutes les cinq minutes de jeu) F5 fait une sauvegarde rapide et F10 la charge ; les listes de chargement proposent aussi vos cinq dernières sauvegardes, et celle du menu principal commence par *Continuer*, la plus récente. |
 | Clic sur la minicarte | Aller à cet emplacement |
+| Molette sur la minicarte | Zoomer ou dézoomer la carte |
 | Survoler la mini-carte | Son info-bulle explique les marques : vos héros sont des carrés, les monstres visibles des croix, un lieu attaqué est encadré |
 | Cliquer sur le cadre des objectifs | Relire le dernier message du tutoriel |
 | Tab jusqu'à une icône d'avis, puis Entrée / Suppr | Lire ses avis / écarter le plus récent, sans souris |

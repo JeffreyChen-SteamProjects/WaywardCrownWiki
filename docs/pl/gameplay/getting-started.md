@@ -39,6 +39,7 @@ Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. K
 | Dwuklik na mapie | Wystawienie nagrody pasującej do tego, co tam jest |
 | Ctrl+S / Ctrl+O | Zapis / wczytanie gry (menu wczytywania pokazuje też trzy ostatnie autozapisy, robione co pięć minut gry) F5 robi szybki zapis, a F10 go wczytuje; listy wczytywania pokazują też pięć ostatnich zapisów, a lista menu głównego zaczyna się od *Kontynuuj*, najnowszego zapisu. |
 | Kliknięcie w minimapę | Przeskocz do tej lokalizacji |
+| Kółko myszy nad minimapą | Przybliżenie lub oddalenie mapy |
 | Najedź na minimapę | Podpowiedź objaśnia znaczniki: twoi bohaterowie to kwadraty, widoczne potwory krzyżyki, atakowane miejsce ma ramkę |
 | Kliknij ramkę celów | Przeczytaj ponownie ostatnią wiadomość samouczka |
 | Tab do ikony powiadomienia, potem Enter / Delete | Czytaj powiadomienia / odrzuć najnowsze bez myszy |
