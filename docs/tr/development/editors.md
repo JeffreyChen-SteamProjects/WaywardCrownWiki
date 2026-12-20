@@ -19,7 +19,7 @@ description: "Oynanabilir bir harita nasıl yapılır?"
 
 ## Harita Editörü
 
-Ana menüdeki **Editör Araç Seti** düğmesi editörü yeni bir haritayla açar. Kaydedilen haritalar, ana menüdeki **Kampanyalar** düğmesinin açtığı harita yöneticisinin **Haritalar** sekmesinde listelenir, oynanır, düzenlenir, içe ve dışa aktarılır.
+Ana menüdeki **Yaratıcı ve Steam Atölyesi** ekranının üstündeki **Harita Editörü** düğmesi editörü yeni bir haritayla açar; yanındaki düğmeler "Haritalar ve Kampanyalar" ile "Eklenti Yöneticisi" ekranlarını açar ve çalışma alanı Steam olmadan da çalışır. Kaydedilen haritalar, ana menüdeki **Kampanyalar** düğmesinin açtığı harita yöneticisinin **Haritalar** sekmesinde listelenir, oynanır, düzenlenir, içe ve dışa aktarılır.
 
 
 Bağımsız haritalar ve seferler hedefleri, yenilgi kurallarını, tetikleyicileri ve her biri dört koşullu en çok üç zafer planını paylaşır. Kaydetme ve yeniden açma kuralları, geri alma korunan hedef kimliklerini saklar. Eksik hedefler ve döngüsel dalga bağımlılıkları üzerine yazmayı engeller.

@@ -19,7 +19,7 @@ description: "Làm sao để tạo bản đồ chơi được?"
 
 ## Trình chỉnh sửa bản đồ
 
-Nút **Bộ công cụ chỉnh sửa** ở menu chính mở trình chỉnh sửa với một bản đồ mới. Các bản đồ đã lưu được liệt kê, chơi, chỉnh sửa, nhập và xuất ở thẻ **Bản đồ** của trình quản lý bản đồ, được mở bằng nút **Chiến dịch** ở menu chính.
+Nút **Trình chỉnh sửa bản đồ** ở đầu **Creator & Steam Workshop** (menu chính) mở trình chỉnh sửa với một bản đồ mới; các nút bên cạnh mở "Bản đồ & Chiến dịch" và "Quản lý Plugin", và không gian làm việc này vẫn dùng được khi không có Steam. Các bản đồ đã lưu được liệt kê, chơi, chỉnh sửa, nhập và xuất ở thẻ **Bản đồ** của trình quản lý bản đồ, được mở bằng nút **Chiến dịch** ở menu chính.
 
 
 Bản đồ độc lập và chiến dịch dùng chung mục tiêu, điều kiện thua, kích hoạt và tối đa ba kế hoạch thắng, mỗi kế hoạch bốn điều kiện. Lưu và mở lại giữ các quy tắc; hoàn tác giữ ID mục tiêu bảo vệ. Mục tiêu thiếu và vòng phụ thuộc đợt quân ngăn ghi đè.

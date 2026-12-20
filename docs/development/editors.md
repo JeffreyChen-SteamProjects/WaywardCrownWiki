@@ -21,7 +21,7 @@ Place the castle and leave a route from its gate to the goal. Save and play the 
 
 ## Map Editor
 
-The main menu's **Editor Toolkit** button opens the editor on a new map. Saved maps are listed, played, edited, imported and exported on the Maps tab of the map manager, which the main menu's **Campaigns** button opens.
+The **Map Editor** button at the top of **Creator & Steam Workshop** (main menu) opens the editor on a new map; the buttons beside it open the maps and campaigns and the plugin manager, and the workspace works without Steam. Saved maps are listed, played, edited, imported and exported on the Maps tab of the map manager, which the main menu's **Campaigns** button opens.
 
 
 Standalone maps and campaign levels share objectives, defeat rules, triggers and up to three alternative victory plans with four conditions each. The rules panel keeps them when saving or reopening. Protection targets retain their stable IDs through undo; missing targets and cyclic wave sources prevent overwriting the map.

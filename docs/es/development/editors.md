@@ -19,7 +19,7 @@ description: "¿Cómo creo un mapa jugable?"
 
 ## Editor de Mapas
 
-El botón **Kit de edición** del menú principal abre el editor con un mapa nuevo. Los mapas guardados se listan, juegan, editan, importan y exportan en la pestaña **Mapas** del gestor de mapas, que se abre con el botón **Campañas** del menú principal.
+El botón **Editor de mapas**, arriba en **Creador y Taller de Steam** (menú principal), abre el editor con un mapa nuevo; los botones de al lado abren «Mapas y campañas» y el «Gestor de plugins», y el espacio de trabajo funciona sin Steam. Los mapas guardados se listan, juegan, editan, importan y exportan en la pestaña **Mapas** del gestor de mapas, que se abre con el botón **Campañas** del menú principal.
 
 
 Los mapas independientes y las campañas comparten objetivos, derrotas, disparadores y hasta tres planes de victoria con cuatro condiciones cada uno. Guardar y reabrir conserva las reglas; deshacer conserva los ID de protección. Los objetivos ausentes y las dependencias cíclicas impiden sobrescribir.

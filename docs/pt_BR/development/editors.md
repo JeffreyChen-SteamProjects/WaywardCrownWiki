@@ -19,7 +19,7 @@ description: "Como criar um mapa jogável?"
 
 ## Editor de Mapas
 
-O botão **Kit de Edição** do menu principal abre o editor em um mapa novo. Os mapas salvos são listados, jogados, editados, importados e exportados na aba **Mapas** do gerenciador de mapas, que o botão **Campanhas** do menu principal abre.
+O botão **Editor de Mapas**, no topo de **Criador e Workshop Steam** (menu principal), abre o editor em um mapa novo; os botões ao lado abrem "Mapas e Campanhas" e o "Gerenciador de Plugins", e o espaço de trabalho funciona sem a Steam. Os mapas salvos são listados, jogados, editados, importados e exportados na aba **Mapas** do gerenciador de mapas, que o botão **Campanhas** do menu principal abre.
 
 
 Mapas independentes e campanhas compartilham objetivos, derrotas, gatilhos e até três planos de vitória com quatro condições cada. Salvar e reabrir preserva as regras; desfazer mantém os IDs protegidos. Alvos ausentes e dependências cíclicas de ondas impedem a sobrescrita.

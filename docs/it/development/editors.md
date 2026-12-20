@@ -19,7 +19,7 @@ description: "Come creo una mappa giocabile?"
 
 ## Editor di mappe
 
-Il pulsante **Kit di editor** del menu principale apre l'editor su una nuova mappa. Le mappe salvate si elencano, giocano, modificano, importano ed esportano nella scheda Mappe del gestore mappe, che si apre con il pulsante **Campagne** del menu principale.
+Il pulsante **Editor mappe**, in alto in **Creatore e workshop su Steam** (menu principale), apre l'editor su una nuova mappa; i pulsanti accanto aprono «Mappe e campagne» e il «Gestore plugin», e lo spazio di lavoro funziona anche senza Steam. Le mappe salvate si elencano, giocano, modificano, importano ed esportano nella scheda Mappe del gestore mappe, che si apre con il pulsante **Campagne** del menu principale.
 
 
 Mappe indipendenti e campagne condividono obiettivi, sconfitte, attivatori e fino a tre piani di vittoria con quattro condizioni ciascuno. Salvataggio e riapertura conservano le regole; annullare mantiene gli ID protetti. Bersagli mancanti e dipendenze cicliche delle ondate impediscono la sovrascrittura.

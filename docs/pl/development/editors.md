@@ -19,7 +19,7 @@ description: "Jak stworzyć grywalną mapę?"
 
 ## Edytor map
 
-Przycisk **Zestaw edytorów** w menu głównym otwiera edytor z nową mapą. Zapisane mapy są wyświetlane, uruchamiane, edytowane, importowane i eksportowane na karcie **Mapy** menedżera map, który otwiera przycisk **Kampanie** w menu głównym.
+Przycisk **Edytor map** u góry ekranu **Twórca i warsztat Steam** (menu główne) otwiera edytor z nową mapą; przyciski obok otwierają „Mapy i kampanie” oraz „Menedżer pluginów”, a obszar roboczy działa także bez Steama. Zapisane mapy są wyświetlane, uruchamiane, edytowane, importowane i eksportowane na karcie **Mapy** menedżera map, który otwiera przycisk **Kampanie** w menu głównym.
 
 
 Samodzielne mapy i kampanie współdzielą cele, porażki, wyzwalacze i do trzech planów zwycięstwa po cztery warunki. Zapis i ponowne otwarcie zachowują reguły; cofanie zachowuje ID chronionych celów. Brakujące cele i cykliczne zależności fal blokują nadpisanie.

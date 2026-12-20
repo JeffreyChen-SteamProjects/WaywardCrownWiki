@@ -19,7 +19,7 @@ description: "Wie baue ich eine spielbare Karte?"
 
 ## Karteneditor
 
-Die Schaltfläche **Editor-Toolkit** im Hauptmenü öffnet den Editor mit einer neuen Karte. Gespeicherte Karten werden im Tab „Karten“ der Kartenverwaltung aufgelistet, gespielt, bearbeitet, importiert und exportiert; die Kartenverwaltung öffnet die Schaltfläche **Kampagnen** im Hauptmenü.
+Die Schaltfläche **Karteneditor** oben in **Creator & Steam Workshop** (Hauptmenü) öffnet den Editor mit einer neuen Karte; die Schaltflächen daneben öffnen „Karten & Kampagnen“ und die „Plugin-Verwaltung“, und der Arbeitsbereich funktioniert auch ohne Steam. Gespeicherte Karten werden im Tab „Karten“ der Kartenverwaltung aufgelistet, gespielt, bearbeitet, importiert und exportiert; die Kartenverwaltung öffnet die Schaltfläche **Kampagnen** im Hauptmenü.
 
 
 Einzelkarten und Kampagnen teilen Ziele, Niederlagen, Auslöser und bis zu drei alternative Siegespläne mit je vier Bedingungen. Speichern und Öffnen bewahren die Regeln; Rückgängig erhält feste Schutzobjekt-IDs. Fehlende Ziele und zyklische Wellen verhindern das Überschreiben.

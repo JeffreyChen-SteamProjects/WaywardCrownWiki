@@ -19,7 +19,7 @@ description: "Comment créer une carte jouable ?"
 
 ## Éditeur de cartes
 
-Le bouton **Kit d'édition** du menu principal ouvre l'éditeur sur une nouvelle carte. Les cartes sauvegardées sont listées, jouées, modifiées, importées et exportées dans l'onglet Cartes du gestionnaire de cartes, qu'ouvre le bouton **Campagnes** du menu principal.
+Le bouton **Éditeur de cartes**, en haut de **Créateur et Atelier Steam** (menu principal), ouvre l'éditeur sur une nouvelle carte ; les boutons voisins ouvrent « Cartes et campagnes » et le « Gestionnaire de plugins », et l'espace de travail fonctionne sans Steam. Les cartes sauvegardées sont listées, jouées, modifiées, importées et exportées dans l'onglet Cartes du gestionnaire de cartes, qu'ouvre le bouton **Campagnes** du menu principal.
 
 
 Cartes indépendantes et campagnes partagent objectifs, défaites, déclencheurs et jusqu’à trois plans de victoire de quatre conditions chacun. Sauvegarder et rouvrir conserve ces règles ; annuler garde les identifiants des cibles protégées. Les cibles absentes et les vagues cycliques empêchent l’écrasement.
