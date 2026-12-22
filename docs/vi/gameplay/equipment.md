@@ -19,7 +19,7 @@ description: "Khi nào tiền về kho bạc?"
 
 ## Hành vi mua sắm
 
-Nhà phiêu lưu tự động mua sắm khi dừng lại trong phạm vi 7 ô quanh **Chợ** hoặc **Lò rèn**.
+Anh hùng tự động mua sắm khi dừng lại trong phạm vi 7 ô quanh **Chợ** hoặc **Lò rèn**.
 
 Tại Chợ, theo thứ tự:
 
@@ -33,12 +33,12 @@ Tại Lò rèn, họ mua bậc vũ khí **kế tiếp** và bậc giáp kế ti�
 **Chỉ cửa hàng mới bán.** Lâu đài, các hội và quán trọ không bán gì: anh hùng cần trang bị hay thuốc sẽ đi bộ tới Lò rèn hoặc Chợ (xem *Vàng của vương quốc* bên dưới).
 
 :::note[Thu nhập thuế]
-Mỗi khi nhà phiêu lưu tiêu vàng (trang bị, thuốc, học tập) hoặc kiếm vàng (tiêu diệt, rương), **20%** số tiền đó là thuế của ngân khố: 30% trong sự kiện Tăng thuế, không có gì trong sự kiện Chợ đen. Khoản thuế này chờ trong két của công trình nơi vàng được tiêu cho đến khi một người thu thuế mang nó về lâu đài.
+Mỗi khi anh hùng tiêu vàng (trang bị, thuốc, học tập) hoặc kiếm vàng (tiêu diệt, rương), **20%** số tiền đó là thuế của ngân khố: 30% trong sự kiện Tăng thuế, không có gì trong sự kiện Chợ đen. Khoản thuế này chờ trong két của công trình nơi vàng được tiêu cho đến khi một người thu thuế mang nó về lâu đài.
 :::
 
 ## Hệ thống trang bị
 
-Nhà phiêu lưu có thể mua vũ khí và giáp tại **Lò rèn**:
+Anh hùng có thể mua vũ khí và giáp tại **Lò rèn**:
 
 | Trang bị | Hiệu ứng mỗi cấp | Công thức giá | Cấp tối đa |
 |----------|-------------------|---------------|-------------|
@@ -46,7 +46,7 @@ Nhà phiêu lưu có thể mua vũ khí và giáp tại **Lò rèn**:
 | **Giáp** | +2 PHÒNG THỦ / cấp | 100g x cấp | 3 (yêu cầu Lò rèn cùng cấp) |
 
 :::note[Yêu cầu cấp Lò rèn]
-Lò rèn Cấp 1 chỉ có thể bán trang bị Cấp 1. Để cung cấp trang bị tốt hơn cho nhà phiêu lưu, bạn cần nâng cấp Lò rèn.
+Lò rèn Cấp 1 chỉ có thể bán trang bị Cấp 1. Để cung cấp trang bị tốt hơn cho anh hùng, bạn cần nâng cấp Lò rèn.
 :::
 
 ### Chỉ số trang bị tích lũy
@@ -65,7 +65,7 @@ Lò rèn Cấp 1 chỉ có thể bán trang bị Cấp 1. Để cung cấp trang
 |----------|-----|----------|
 | **Thuốc hồi máu** | 100g | Hồi phục 40 HP |
 
-- Nhà phiêu lưu có thể mang tối đa **3** lọ thuốc
+- Anh hùng có thể mang tối đa **3** lọ thuốc
 - Tự động bổ sung tại cửa hàng
 - Sử dụng khi HP giảm xuống dưới 50%
 
@@ -76,7 +76,7 @@ Lò rèn Cấp 1 chỉ có thể bán trang bị Cấp 1. Để cung cấp trang
 | **Thảo dược** | Miễn phí | Hồi phục 20 HP |
 
 - Dân làng trồng chúng cạnh Nhà dân của mình; anh hùng bước qua một cây thảo dược đã lớn là hái được
-- Nhà phiêu lưu mang được tối đa **3** cây thảo dược, ngoài số thuốc; bảng của anh hùng cho thấy số lượng mỗi loại
+- Anh hùng mang được tối đa **3** cây thảo dược, ngoài số thuốc; bảng của anh hùng cho thấy số lượng mỗi loại
 - Khi HP xuống dưới 50%, anh hùng nhai thảo dược trước và chỉ uống thuốc khi không còn thảo dược
 - Anh hùng không có cả thảo dược lẫn thuốc sẽ đi vòng tới 60 ô để hái một cây đã lớn; anh hùng đi mua thêm thuốc mà không mang thảo dược nào sẽ ghé hái dọc đường nếu cây không xa hơn chợ
 
@@ -86,7 +86,7 @@ Lò rèn Cấp 1 chỉ có thể bán trang bị Cấp 1. Để cung cấp trang
 |----------|-----|----------|
 | **Thuốc tăng tốc** | 200g | Tăng tốc độ di chuyển trong 12 giây |
 
-Chỉ được bán khi có một Chợ đạt Cấp 2; mỗi nhà phiêu lưu mang tối đa 2 lọ.
+Chỉ được bán khi có một Chợ đạt Cấp 2; mỗi anh hùng mang tối đa 2 lọ.
 
 ### Bùa hộ mệnh
 
@@ -133,7 +133,7 @@ Chi tiết viễn chinh dẫn đến tiệm thuốc và nơi nghỉ có thể t�
 
 Số liệu chuẩn bị cập nhật mỗi vài giây; thay đổi thành viên, hồi phục và xuất phát được cập nhật ngay.
 
-Trang bị ảnh hưởng đến sát thương mà nhà thám hiểm thù địch gây ra cho đoàn thương nhân, người thu thuế và thợ xây của hoàng gia.
+Trang bị ảnh hưởng đến sát thương mà anh hùng thù địch gây ra cho đoàn thương nhân, người thu thuế và thợ xây của hoàng gia.
 
 Vệ binh xương của pháp sư tử linh đi theo người triệu hồi khi họ di chuyển và quay lại bên cạnh sau giao tranh gần đó. Thông tin chi tiết cho biết đang đi theo ai. Vệ binh do công trình triệu hồi vẫn tuần tra công trình của mình.
 

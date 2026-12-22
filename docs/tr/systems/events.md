@@ -62,26 +62,26 @@ Bunlar süreleri boyunca oyuncuya baskı uygular ve aktif müdahale gerektirir.
 | Olay | Süre | Ağırlık | Etki |
 |------|------|---------|------|
 | **Canavar İstilası** | 50 sn | 2 | Düşmanlar şatoya doğru akıyor! |
-| **Veba** | 40 sn | 0 | Tüm maceracılar periyodik olarak hasar alır |
+| **Veba** | 40 sn | 0 | Tüm kahramanlar periyodik olarak hasar alır |
 | **Kan Ayı** | 70 sn | 2 | Düşmanlar daha güçlü ve saldırgan olur |
 | **Ölümsüz Saldırısı** | 60 sn | 2 | İskeletler ve zombiler şatonun yakınında belirir |
 | **Goblin Baskını** | 50 sn | 2 | Goblinler dükkanlara saldırıp altın çalar |
 | **Ejderha Yuvası Uyanışı** | 90 sn | 1 | Bir ejderha yuvası belirir ve ejderhalar doğurur. Yok et! |
 | **Lanetli Gece** | 60 sn | 2 | Düşmanlar daha hızlı ama öldürme TP'si 2x |
 | **Deprem** | Anlık | 1 | Binalar ve kale ağır hasar alır, yollar yok olur |
-| **Hain** | Anlık | 1 | Rastgele bir maceracı loncaya ihanet edip düşman olur! Hain, haritada Seçkin olarak işaretlenir. |
+| **Hain** | Anlık | 1 | Rastgele bir kahraman loncaya ihanet edip düşman olur! Hain, haritada Seçkin olarak işaretlenir. |
 | **Asi Lonca** | 80 sn | 2 | Düşman bir lonca belirir ve düşman doğurur. Yok et! |
 | **Enflasyon** | 70 sn | 1 | İksir ve ekipman fiyatları %50 artar |
 | **Mana Mührü** | 50 sn | 1 | Büyücüler tüm saldırı gücünü kaybeder |
 | **Kum Fırtınası** | 60 sn | 2 | Hareket hızı ve menzilli hasar yarılanır |
 | **Yoğun Sis** | 50 sn | 1 | Savaş sisi haritayı tekrar kaplar, görüş azalır |
-| **Casus Sızması** | 70 sn | 2 | Maceracı kılığındaki düşman dalgaları şatoya saldırır |
+| **Casus Sızması** | 70 sn | 2 | Kahraman kılığındaki düşman dalgaları şatoya saldırır |
 | **Aşındırıcı Yağmur** | 60 sn | 2 | Binalar sürekli CP kaybeder (yağmur boyunca azami CP'nin yaklaşık yarısı), onarım yarılanır |
-| **Ruh Laneti** | 60 sn | 1 | Düşen maceracılar zombi olarak tekrar yükselir! |
-| **Ekipman Çürümesi** | Anlık | 1 | Tüm maceracılar 1 ekipman kademesi kaybeder |
-| **Hafıza Silme** | Anlık | 1 | Tüm maceracılar 2 seviye kaybeder! |
-| **Firar** | Anlık | 1 | Maceracıların beşte biri (en az biri) loncayı terk eder! |
-| **Lanetli Silahlar** | 24 sn | 2 | Maceracılar saldırırken %30 kendilerine hasar verir |
+| **Ruh Laneti** | 60 sn | 1 | Düşen kahramanlar zombi olarak tekrar yükselir! |
+| **Ekipman Çürümesi** | Anlık | 1 | Tüm kahramanlar 1 ekipman kademesi kaybeder |
+| **Hafıza Silme** | Anlık | 1 | Tüm kahramanlar 2 seviye kaybeder! |
+| **Firar** | Anlık | 1 | Kahramanların beşte biri (en az biri) loncayı terk eder! |
+| **Lanetli Silahlar** | 24 sn | 2 | Kahramanlar saldırırken %30 kendilerine hasar verir |
 | **Şampiyonun Meydan Okuması** | Anlık | 2 | Topraklarınızda bir şampiyon canavar dolaşıyor. Tehlikeli ama çok kazançlı |
 | **Canavar Ayaklanması** | 70 sn | 2 | Şimdi çıkan her canavar en az kıdemli |
 
@@ -94,16 +94,16 @@ Bunlar oyuncuya avantajlar veya güç artışları sağlar.
 | **Hazine Yağmuru** | 30 sn | 1 | Haritada ekstra sandıklar belirir |
 | **Vergi Artışı** | 70 sn | 1 | Vergi oranı %30'a çıkarıldı |
 | **İnşa Çılgınlığı** | 60 sn | 1 | İnşa maliyetleri yarı, onarım hızı iki katı |
-| **Tapınağın Kutsaması** | 60 sn | 1 | Tüm maceracılar her yerde yavaşça iyileşir |
+| **Tapınağın Kutsaması** | 60 sn | 1 | Tüm kahramanlar her yerde yavaşça iyileşir |
 | **Çift TP** | 70 sn | 1 | Tüm TP kazançları iki katına çıkar |
 | **Toplama Dalgası** | 60 sn | 1 | Toplama hızı iki katı, bina kapasitesi +1 |
-| **Savaş Tanrısının İnişi** | 60 sn | 1 | Tüm maceracılar +%50 SLD kazanır |
+| **Savaş Tanrısının İnişi** | 60 sn | 1 | Tüm kahramanlar +%50 SLD kazanır |
 | **Demir Duvar** | 60 sn | 1 | Binalar ve şato yarı hasar alır |
-| **Yürüyüş Emri** | 50 sn | 1 | Tüm maceracılar daha hızlı hareket eder |
+| **Yürüyüş Emri** | 50 sn | 1 | Tüm kahramanlar daha hızlı hareket eder |
 | **Şanslı Yıldızlar** | 60 sn | 1 | Düşman altın ve TP düşüşleri iki katı |
 | **Karaborsa** | 60 sn | 1 | Vergi geliri yok, ama ekipman fiyatları %30 düşük |
 | **Müttefik Takviyeler** | 70 sn | 1 | Yüksek seviyeli geçici müttefikler savaşa katılır |
-| **Demirhanenin Kutsaması** | 60 sn | 1 | Tüm maceracıların ekipmanı +1 kademe |
+| **Demirhanenin Kutsaması** | 60 sn | 1 | Tüm kahramanların ekipmanı +1 kademe |
 | **Kutsal Engel** | 60 sn | 0 | Düşmanlar şatodan uzaklaştırılır |
 | **Paylaşılan Bilgelik** | 60 sn | 1 | Kazanılan TP'nin %30'u herkesle paylaşılır |
 | **Zaman Bükülmesi** | 60 sn | 1 | Tüm zamanlayıcılar 2x hızda çalışır — düşman doğuşları dahil! |
@@ -115,19 +115,19 @@ Süresi olmadan anında geçerli olur.
 | Olay | Ağırlık | Etki |
 |------|---------|------|
 | **Elit Mutasyon** | 1 | Rastgele bir düşman güçlü bir elit olarak mutasyona uğrar! Haritada Seçkin olarak işaretlenir. |
-| **Kayıp Maceracı** | 1 | Yüksek seviyeli bir maceracı vahşi diyarlardan katılır |
+| **Kayıp Kahraman** | 1 | Yüksek seviyeli bir kahraman vahşi diyarlardan katılır |
 | **Şans Çarkı** | 1 | Rastgele bir olay tetiklenir! |
-| **Kahraman Uyanışı** | 1 | Rastgele bir maceracı kalıcı olarak kahraman olarak uyanır! |
+| **Kahraman Uyanışı** | 1 | Rastgele bir kahraman kalıcı olarak kahraman olarak uyanır! |
 | **Hazine Haritası** | 1 | Gizli bir alanı açar ve değerli sandıklar belirir |
-| **Kader Bağı** | 1 | Rastgele iki maceracı tüm statlarını değiştirir |
-| **Kutsal Cephanelik** | 1 | Birkaç maceracı en yüksek kademede ekipman alır |
+| **Kader Bağı** | 1 | Rastgele iki kahraman tüm statlarını değiştirir |
+| **Kutsal Cephanelik** | 1 | Birkaç kahraman en yüksek kademede ekipman alır |
 | **Altın Çağ** | 1 | Bina sayısına göre altın al |
-| **Dağılma** | 1 | Tüm maceracılar rastgele yerlere ışınlanır |
+| **Dağılma** | 1 | Tüm kahramanlar rastgele yerlere ışınlanır |
 | **Tahkimat** | 1 | Tüm binalar tam iyileşir, maks CP +%20 |
-| **Yaşam Çeşmesi** | 1 | Tüm maceracılar tam iyileşir, maks CP +%10 |
-| **Stat Ruleti** | 1 | Her maceracının statları karıştırılır |
-| **Seviye Karıştırma** | 1 | Maceracı seviyeleri rastgele yeniden dağıtılır |
-| **Klon** | 1 | Rastgele bir maceracı kopyalanır! |
+| **Yaşam Çeşmesi** | 1 | Tüm kahramanlar tam iyileşir, maks CP +%10 |
+| **Stat Ruleti** | 1 | Her kahramanın statları karıştırılır |
+| **Seviye Karıştırma** | 1 | Kahraman seviyeleri rastgele yeniden dağıtılır |
+| **Klon** | 1 | Rastgele bir kahraman kopyalanır! |
 | **Kahraman Karşılaması** | 1 | Gezgin ozanlar loncanızı anlatıyor — itibar patlaması |
 
 ## Yapı Olayları
@@ -139,7 +139,7 @@ Kalıcı harita yapıları oluşturur.
 | **Ejderha Yuvası Uyanışı** | 90 sn | Bir ejderha yuvası belirir ve ejderhalar doğurur. Yok et! |
 | **Asi Lonca** | 80 sn | Düşman bir lonca belirir ve düşman doğurur. Yok et! |
 | **Antik Harabeler** | 90 sn | Haritada harabeler belirir. İlk ulaşan ödülleri kapar! |
-| **Boyutsal Yarık** | 60 sn | Portallar belirir ve maceracıları rastgele ışınlar |
+| **Boyutsal Yarık** | 60 sn | Portallar belirir ve kahramanları rastgele ışınlar |
 
 ## Olay havuzları
 
@@ -163,31 +163,31 @@ Bir harita, sefer ya da bölüm, düzenleyicide beş olay havuzundan istediğini
 
 “Ekonomi ve hizmetler” havuzu açıksa köy evlerinden birine bir hasat panayırı gelebilir. Açılmadan 20 saniye önce haber alırsın ve 120 saniye açık kalır. Kimseyi göndermene gerek yok: yaralı, iksiri azalmış ya da bir akşam eğlenmek isteyen kahramanlar, onları tutan başka bir şey yoksa (bir dövüş, bir bayrak, bekledikleri bir grup) kendileri gider. Aynı anda dört kişiye hizmet verir. Her konuk 5 saniye dinlenip bedavaya 40 can kazanır, eksik iksirlerini her zamanki fiyattan alır (panayır kaldığı süre boyunca toplam 24 tane getirir) ve isterse bir akşamlık eğlencenin parasını öder. Erken ayrılan kahraman hiçbir şey ödemez. Panayır açıkken bir kez, 150 altına 60 saniye daha açık tutabilirsin; iksirler yenilenmez. Kronik'in en üstündeki kartı ne zaman açılıp kapanacağını, tezgâhlarda kimin olduğunu ve kaç iksir kaldığını gösterir; yeri gördüysen Göster seni oraya götürür.
 
-## Maceracı öyküleri havuzu
+## Kahraman öyküleri havuzu
 
 ### Ziyaretçi rakip lonca
 
-“Maceracı öyküleri” havuzu açıksa yurt dışından küçük bir lonca, haritanın kenarında, şatondan 60 kareden uzakta kamp kurmak ve keşfedilmiş tek bir sandığın ya da düşman inin peşine düşmek için izin isteyebilir; hedef bir görev hedefi olmamalı ve üzerinde senin koyduğun bir ödül bulunmamalı. Cevap vermek için 30 saniyen var. Birinci seviyeden üç kahraman gelir: bir savaşçı, bir kolcu ve bir büyücü. Kendi masraflarını zaten karşılayan 600 altınlık bir bütçeleri vardır; yeni kimseyi almazlar ve 240 saniye kalırlar. Bağımsız girişe izin vermek ücretsizdir, aldıkları da onların olur. İşbirliği 150 altına mal olur; para loncalarına ödenir ve asla iade edilmez. Bunun karşılığında o hedefin ganimeti emeğe göre bölünür: hedeften ya da muhafızlarından düşürülen her can ve alınan her altın bir puan sayılır, kahramanlarının payı da hazinene gider. Reddetmek onları dışarıda tutar; sessiz kalırsan bağımsız olarak girerler. Süreleri dolunca, kampları düşünce ya da düşmanca davranmaya başlayınca sınıra geri yürürler. Kronik'in en üstündeki kartı payları gösterir.
+“Kahraman öyküleri” havuzu açıksa yurt dışından küçük bir lonca, haritanın kenarında, şatondan 60 kareden uzakta kamp kurmak ve keşfedilmiş tek bir sandığın ya da düşman inin peşine düşmek için izin isteyebilir; hedef bir görev hedefi olmamalı ve üzerinde senin koyduğun bir ödül bulunmamalı. Cevap vermek için 30 saniyen var. Birinci seviyeden üç kahraman gelir: bir savaşçı, bir kolcu ve bir büyücü. Kendi masraflarını zaten karşılayan 600 altınlık bir bütçeleri vardır; yeni kimseyi almazlar ve 240 saniye kalırlar. Bağımsız girişe izin vermek ücretsizdir, aldıkları da onların olur. İşbirliği 150 altına mal olur; para loncalarına ödenir ve asla iade edilmez. Bunun karşılığında o hedefin ganimeti emeğe göre bölünür: hedeften ya da muhafızlarından düşürülen her can ve alınan her altın bir puan sayılır, kahramanlarının payı da hazinene gider. Reddetmek onları dışarıda tutar; sessiz kalırsan bağımsız olarak girerler. Süreleri dolunca, kampları düşünce ya da düşmanca davranmaya başlayınca sınıra geri yürürler. Kronik'in en üstündeki kartı payları gösterir.
 
 ### Eski bir dost
 
-“Maceracı öyküleri” havuzu açıksa kahramanlarından biri, görev hedefi olmayan ve üzerinde ödül bulunmayan, keşfedilmiş bir düşman inini almak için aynı sınıftan eski bir dostunu çağırmak isteyebilir. Cevap vermek için 30 saniyen var. Desteklersen bu iş için 200 altın ayrılır. Dost sınırdan girer ve kahramanının durduğu yere yürür; buluştuklarında inin üzerine yalnızca bu ikisinin alabileceği 200 altınlık bir öldürme ödülü konur. Ödemenden itibaren 180 saniyeleri vardır ve gidip gitmeyeceklerine kendileri karar verir. İn düştüğünde her birine o 200'den, duvarlara ve muhafızlara verdikleri hasar ve öbürüne gerçekten yarayan iyileştirme için ödeme yapılır; ikisi de pay kazandıysa hazinene 100 gelir. Ardından 30 saniye boyunca, kendi sınıfının loncasında yer varsa dostu katılmaya davet edebilirsin; yoksa evine döner. Ödenmemiş para, dost ayrılınca ya da katılınca geri gelir. Reddetmek hiçbir şeye mal olmaz. Kartı Kronik'in en üstündedir.
+“Kahraman öyküleri” havuzu açıksa kahramanlarından biri, görev hedefi olmayan ve üzerinde ödül bulunmayan, keşfedilmiş bir düşman inini almak için aynı sınıftan eski bir dostunu çağırmak isteyebilir. Cevap vermek için 30 saniyen var. Desteklersen bu iş için 200 altın ayrılır. Dost sınırdan girer ve kahramanının durduğu yere yürür; buluştuklarında inin üzerine yalnızca bu ikisinin alabileceği 200 altınlık bir öldürme ödülü konur. Ödemenden itibaren 180 saniyeleri vardır ve gidip gitmeyeceklerine kendileri karar verir. İn düştüğünde her birine o 200'den, duvarlara ve muhafızlara verdikleri hasar ve öbürüne gerçekten yarayan iyileştirme için ödeme yapılır; ikisi de pay kazandıysa hazinene 100 gelir. Ardından 30 saniye boyunca, kendi sınıfının loncasında yer varsa dostu katılmaya davet edebilirsin; yoksa evine döner. Ödenmemiş para, dost ayrılınca ya da katılınca geri gelir. Reddetmek hiçbir şeye mal olmaz. Kartı Kronik'in en üstündedir.
 
 ### Çırak ziyareti
 
-“Maceracı öyküleri” havuzu açıksa, şatoda ya da bir handa iki yatak boşsa ve ustanın 24 karesi içinde keşfedilmiş iki sandık varsa, 4. seviye ya da üstü bir kahramandan iki çırak alması istenebilir. Cevap vermek için 30 saniyen var. Konaklama için 100 altın ödersin, hiçbir çırak yatağa varamazsa bu para iade edilir, ve ustanın sınıfından birinci seviye iki çırak sınırdan gelir. 180 saniyelik deneme süresinde işlerini kendileri seçer: o sandıkların her biri, açana 15 XP ve içindekileri verir. Ustanın yanında durmak hiçbir şey öğretmez, usta da her zamanki gibi kendi işine bakar. Deneme bitince Uygun çırakları kabul etmek için 30 saniyen olur: bunlar bir sandık açmış, hâlâ kalmak isteyen ve kendi sınıfının loncasında yer bulan çıraklardır. Geri kalan herkes evine döner; usta ölürse ya da konaklama kaybedilirse daha erken. Reddetmek ya da görmezden gelmek hiçbir şeye mal olmaz. Kronik'in en üstündeki kartı her çırağın işlerini ve XP'sini gösterir.
+“Kahraman öyküleri” havuzu açıksa, şatoda ya da bir handa iki yatak boşsa ve ustanın 24 karesi içinde keşfedilmiş iki sandık varsa, 4. seviye ya da üstü bir kahramandan iki çırak alması istenebilir. Cevap vermek için 30 saniyen var. Konaklama için 100 altın ödersin, hiçbir çırak yatağa varamazsa bu para iade edilir, ve ustanın sınıfından birinci seviye iki çırak sınırdan gelir. 180 saniyelik deneme süresinde işlerini kendileri seçer: o sandıkların her biri, açana 15 XP ve içindekileri verir. Ustanın yanında durmak hiçbir şey öğretmez, usta da her zamanki gibi kendi işine bakar. Deneme bitince Uygun çırakları kabul etmek için 30 saniyen olur: bunlar bir sandık açmış, hâlâ kalmak isteyen ve kendi sınıfının loncasında yer bulan çıraklardır. Geri kalan herkes evine döner; usta ölürse ya da konaklama kaybedilirse daha erken. Reddetmek ya da görmezden gelmek hiçbir şeye mal olmaz. Kronik'in en üstündeki kartı her çırağın işlerini ve XP'sini gösterir.
 
 ### Memleket Ziyareti
 
-“Maceracı öyküleri” havuzu açıksa krallığında evi olan bir kahraman ailesini ziyaret etmek isteyebilir; bunun için en az dört kahramanın evi olmalı ve aynı anda en fazla dörtte biri uzakta olabilir. Cevap vermek için 30 saniyen var. Ziyarete izin verirsen kahraman 20 saniye önceden haber verir, sonra sınıra yürümek için en fazla 180 saniyesi olur; dövüşler, bayraklar ve iyileşme önce gelir, canı %80'in altındayken de yola çıkmaz. Çıkamazsa ziyaret ücretsiz olarak iptal edilir. 120 saniye uzakta kalır; donanımını ve altınını korur ama hiçbir şey kazanmaz ve seviye atlamaz, sonra aynı geçitten ya da güvenli başka bir geçitten döner. Kalması için 150 altın teklifi bir kez yapılabilir; altın ancak kabul ederse kesesine girer, reddederse senden bir şey alınmaz ve yine izin verebilir ya da reddedebilirsin. Reddetmek ya da cevap vermemek onu ücretsiz olarak evde tutar. Kronik'in en üstündeki kartı o uzaktayken onu izler.
+“Kahraman öyküleri” havuzu açıksa krallığında evi olan bir kahraman ailesini ziyaret etmek isteyebilir; bunun için en az dört kahramanın evi olmalı ve aynı anda en fazla dörtte biri uzakta olabilir. Cevap vermek için 30 saniyen var. Ziyarete izin verirsen kahraman 20 saniye önceden haber verir, sonra sınıra yürümek için en fazla 180 saniyesi olur; dövüşler, bayraklar ve iyileşme önce gelir, canı %80'in altındayken de yola çıkmaz. Çıkamazsa ziyaret ücretsiz olarak iptal edilir. 120 saniye uzakta kalır; donanımını ve altınını korur ama hiçbir şey kazanmaz ve seviye atlamaz, sonra aynı geçitten ya da güvenli başka bir geçitten döner. Kalması için 150 altın teklifi bir kez yapılabilir; altın ancak kabul ederse kesesine girer, reddederse senden bir şey alınmaz ve yine izin verebilir ya da reddedebilirsin. Reddetmek ya da cevap vermemek onu ücretsiz olarak evde tutar. Kronik'in en üstündeki kartı o uzaktayken onu izler.
 
-### Maceracı turnuvası
+### Kahraman turnuvası
 
-“Maceracı öyküleri” havuzu açıksa kahramanlarından iki ila dördü (boşta, canı %75 ya da üstünde ve ödüle hevesli olanlar) bir köy evinin yanındaki keşfedilmiş bir açıklıkta turnuva düzenlemeyi teklif edebilir. Cevap vermek için 30 saniyen var. Desteklemek 300 altına mal olur: 100'ü mekân için, geri gelmez; 200'ü ödüller için ayrılır. Ödemenden sonraki 30 saniyede çiftler halinde yazılırlar, en fazla iki maç olur, ve oraya yürürler; turnuvanın tamamı için 120 saniye vardır. Her maç 30 saniye sürer. Darbeler kimseyi 1 canın altına indiremez ve savaş XP'si vermez: rakibini 1 cana indiren kazanır, yoksa daha çok canı kalan kazanır, eşitlik de berabere sayılır. Her kazanan kapanışta kendi kesesine 100 altın alır, kimsenin kazanmadığı ödül parası sana döner. O 30 saniye bittiğinde kimse yazılmamışsa 200 altın anında sana döner; bundan önce açıklığın yakınındaki bir canavar yazılmayı yalnızca erteler. Dışarıdan gelen gerçek bir saldırı turnuvayı hemen bitirir. Reddetmek hiçbir şeye mal olmaz. Kronik'in en üstündeki kartı maçları ve parayı listeler.
+“Kahraman öyküleri” havuzu açıksa kahramanlarından iki ila dördü (boşta, canı %75 ya da üstünde ve ödüle hevesli olanlar) bir köy evinin yanındaki keşfedilmiş bir açıklıkta turnuva düzenlemeyi teklif edebilir. Cevap vermek için 30 saniyen var. Desteklemek 300 altına mal olur: 100'ü mekân için, geri gelmez; 200'ü ödüller için ayrılır. Ödemenden sonraki 30 saniyede çiftler halinde yazılırlar, en fazla iki maç olur, ve oraya yürürler; turnuvanın tamamı için 120 saniye vardır. Her maç 30 saniye sürer. Darbeler kimseyi 1 canın altına indiremez ve savaş XP'si vermez: rakibini 1 cana indiren kazanır, yoksa daha çok canı kalan kazanır, eşitlik de berabere sayılır. Her kazanan kapanışta kendi kesesine 100 altın alır, kimsenin kazanmadığı ödül parası sana döner. O 30 saniye bittiğinde kimse yazılmamışsa 200 altın anında sana döner; bundan önce açıklığın yakınındaki bir canavar yazılmayı yalnızca erteler. Dışarıdan gelen gerçek bir saldırı turnuvayı hemen bitirir. Reddetmek hiçbir şeye mal olmaz. Kronik'in en üstündeki kartı maçları ve parayı listeler.
 
 ### Ozanın Siparişi
 
-“Maceracı öyküleri” havuzu açıksa bir ozan, kartta adı geçen en fazla üç kahramanın yapacağı bir işin şarkısını yazmayı teklif edebilir. İş şunlardan biridir: keşfettiğin bir düşman yapısını yıkmak (içlerinden biri ona hasar vermiş olmalı); çalışan bir ticaret yolundaki bir kervanın, sen kabul ettikten sonra yola çıkıp yükünü tamamen boşaltması; ya da içlerinden birinin yeni bir eşlik işi yaptığı ve ödeme anında orada bulunduğu bir kurtarma bayrağı. Cevap vermek için 30 saniyen var. Siparişi finanse etmek 150 altına mal olur; para hemen harcanır, asla iade edilmez ve 180 saniyelik bir süre başlar. Kimse emir almaz: kahramanlar işlerini kendileri seçer, kuşatma ödülü ise ayrıca para ister. İş yapılırsa ve adı geçen her kahraman hayattaysa itibarın bir kez 10 artar ve şarkı onların adlarıyla kroniğine girer. Biri ölürse, hedef kaybedilirse ya da süre dolarsa itibar yoktur. Siparişten vazgeçmek onu erken bitirir, yine iadesiz. Reddetmek hiçbir şeye mal olmaz. Kartı Kronik'in en üstündedir.
+“Kahraman öyküleri” havuzu açıksa bir ozan, kartta adı geçen en fazla üç kahramanın yapacağı bir işin şarkısını yazmayı teklif edebilir. İş şunlardan biridir: keşfettiğin bir düşman yapısını yıkmak (içlerinden biri ona hasar vermiş olmalı); çalışan bir ticaret yolundaki bir kervanın, sen kabul ettikten sonra yola çıkıp yükünü tamamen boşaltması; ya da içlerinden birinin yeni bir eşlik işi yaptığı ve ödeme anında orada bulunduğu bir kurtarma bayrağı. Cevap vermek için 30 saniyen var. Siparişi finanse etmek 150 altına mal olur; para hemen harcanır, asla iade edilmez ve 180 saniyelik bir süre başlar. Kimse emir almaz: kahramanlar işlerini kendileri seçer, kuşatma ödülü ise ayrıca para ister. İş yapılırsa ve adı geçen her kahraman hayattaysa itibarın bir kez 10 artar ve şarkı onların adlarıyla kroniğine girer. Biri ölürse, hedef kaybedilirse ya da süre dolarsa itibar yoktur. Siparişten vazgeçmek onu erken bitirir, yine iadesiz. Reddetmek hiçbir şeye mal olmaz. Kartı Kronik'in en üstündedir.
 
 ## Sınır işleri havuzu
 

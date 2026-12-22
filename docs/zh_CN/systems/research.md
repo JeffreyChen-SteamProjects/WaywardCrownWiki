@@ -13,7 +13,7 @@ description: "在哪里购买研究？"
 
 <nav class="guide-links" data-search="搜寻" aria-label="接着看">
 
-[建筑](../gameplay/buildings.md)  ·  [冒险者](../gameplay/adventurers.md)  ·  [装备与商店](../gameplay/equipment.md)
+[建筑](../gameplay/buildings.md)  ·  [英雄](../gameplay/adventurers.md)  ·  [装备与商店](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ description: "在哪里购买研究？"
 :::
 
 :::note[全职业技能]
-标记为「全职业」的技能对**所有**冒险者生效，性价比通常最高。
+标记为「全职业」的技能对**所有**英雄生效，性价比通常最高。
 :::
 
 ## 接着看

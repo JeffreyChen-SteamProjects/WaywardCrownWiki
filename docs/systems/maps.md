@@ -58,7 +58,7 @@ Choose a project, then click a tile or drag across the map.
 | **Prairie** | Yes | 1 | Level | Giant Rat, Bandit, Harpy |
 
 :::tip[Movement Cost]
-Lower numbers mean faster movement. Road and Town have the lowest movement cost (1), while Mountain and Swamp have the highest (3). Making good use of roads can greatly improve adventurer travel efficiency.
+Lower numbers mean faster movement. Road and Town have the lowest movement cost (1), while Mountain and Swamp have the highest (3). Making good use of roads can greatly improve hero travel efficiency.
 :::
 
 ## Treasure Chests
@@ -69,7 +69,7 @@ Lower numbers mean faster movement. Road and Town have the lowest movement cost 
 | Gold range | 20 ~ 55g |
 | Location | Passable areas outside of Towns |
 
-Adventurers automatically pick up treasure chests when they walk over them. With the "Treasure Sense" research skill, gold is increased by +50%. An opened chest stays where it was, lid thrown back, for two minutes of game time, then disappears. It does not hold a building site back, and a building placed over it takes it away.
+Heroes automatically pick up treasure chests when they walk over them. With the "Treasure Sense" research skill, gold is increased by +50%. An opened chest stays where it was, lid thrown back, for two minutes of game time, then disappears. It does not hold a building site back, and a building placed over it takes it away.
 
 ## Map Specifications
 

@@ -23,7 +23,7 @@ Commencez par une caserne et un drapeau d’exploration. Choisissez ensuite la q
 ## Système de primes
 
 - **[Pourquoi personne ne prend la prime ?](gameplay/bounties.md)** · Système de primes
-- **[Pourquoi un héros quitte-t-il le groupe ?](gameplay/adventurers.md)** · Aventuriers
+- **[Pourquoi un héros quitte-t-il le groupe ?](gameplay/adventurers.md)** · Héros
 - **[La retraite est-elle possible ?](systems/combat.md)** · Système de combat
 - **[Quel ennemi faut-il surveiller ?](gameplay/enemies.md)** · Ennemis
 - **[Comment arrêter les raids ?](systems/enemy-buildings.md)** · Forteresses ennemies

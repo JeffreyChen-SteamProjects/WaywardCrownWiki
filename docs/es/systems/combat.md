@@ -13,7 +13,7 @@ description: "¿Hay una salida segura?"
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Aventureros](../gameplay/adventurers.md)  ·  [Enemigos](../gameplay/enemies.md)  ·  [Sistema de Recompensas](../gameplay/bounties.md)
+[Héroes](../gameplay/adventurers.md)  ·  [Enemigos](../gameplay/enemies.md)  ·  [Sistema de Recompensas](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ Las Torres de arqueros atacan automáticamente al enemigo más cercano dentro de
 | Eliminar Dragón | 150 XP |
 
 :::note[XP por Goteo]
-Cada vez que un aventurero golpea a un enemigo — ya sea cuerpo a cuerpo o con proyectil — recibe 1/5 de la XP de eliminación de ese enemigo. Esto asegura que los aventureros ganen experiencia incluso sin asestar el golpe final.
+Cada vez que un héroe golpea a un enemigo — ya sea cuerpo a cuerpo o con proyectil — recibe 1/5 de la XP de eliminación de ese enemigo. Esto asegura que los héroes ganen experiencia incluso sin asestar el golpe final.
 :::
 
 ## IA de Combate
 
 ### Prioridad de Objetivos del Enemigo
 
-1. Aventureros en combate (no pacifistas)
+1. Héroes en combate (no pacifistas)
 2. Constructores (pacifistas)
 3. Edificios amenazantes como Torres de arqueros
 4. Castillo

@@ -13,7 +13,7 @@ description: "Pourquoi personne ne prend la prime ?"
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
-[Aventuriers](adventurers.md)  ·  [Forteresses ennemies](../systems/enemy-buildings.md)  ·  [Système de combat](../systems/combat.md)
+[Héros](adventurers.md)  ·  [Forteresses ennemies](../systems/enemy-buildings.md)  ·  [Système de combat](../systems/combat.md)
 
 </nav>
 
@@ -23,7 +23,7 @@ description: "Pourquoi personne ne prend la prime ?"
 
 | Type | Récompense par défaut | Danger | Gloire | Effet |
 |------|----------------------|--------|--------|--------|
-| **Explorer** | 200g | 0,2 | 0,3 | Les aventuriers se rendent à l'emplacement cible, révélant le brouillard de guerre en chemin ; le drapeau doit être sur un terrain qu'ils peuvent atteindre à pied |
+| **Explorer** | 200g | 0,2 | 0,3 | Les héros se rendent à l'emplacement cible, révélant le brouillard de guerre en chemin ; le drapeau doit être sur un terrain qu'ils peuvent atteindre à pied |
 | **Tuer** | 200g | 0,8 | 0,9 | Éliminer une cible désignée (ennemi ou forteresse ennemie) |
 | **Défendre** | 200g | 0,5 | 0,6 | Patrouiller autour du bâtiment cible jusqu'à expiration du délai |
 | **Avertissement** | 50g de frais | — | — | Marque un endroit comme interdit : jamais pris ni payé ; les héros de niveau inférieur à 8 se tiennent à l'écart de tout ce qui se trouve à moins de 25 cases |
@@ -38,13 +38,13 @@ description: "Pourquoi personne ne prend la prime ?"
 ## Conseils stratégiques
 
 1. **Commencez tôt avec les primes d'exploration** — vous devez dissiper le brouillard de guerre pour localiser ennemis et ressources
-2. **Placez des primes d'élimination près des forteresses ennemies** — guidez les aventuriers pour détruire les menaces
-3. **Placez des primes de défense près des bâtiments importants** — d'autres aventuriers les prennent ; les Gardes y patrouillent déjà sans prime
-4. **Ajustez les récompenses selon la personnalité des aventuriers** — vous n'avez pas besoin de surpayer chaque prime
+2. **Placez des primes d'élimination près des forteresses ennemies** — guidez les héros pour détruire les menaces
+3. **Placez des primes de défense près des bâtiments importants** — d'autres héros les prennent ; les Gardes y patrouillent déjà sans prime
+4. **Ajustez les récompenses selon la personnalité des héros** — vous n'avez pas besoin de surpayer chaque prime
 
-## Comment les aventuriers choisissent les primes
+## Comment les héros choisissent les primes
 
-Les aventuriers calculent l'attractivité en fonction de leur **personnalité** et des **attributs de la prime** :
+Les héros calculent l'attractivité en fonction de leur **personnalité** et des **attributs de la prime** :
 
 - **La récompense**, pondérée par la cupidité du héros
 - **La renommée**, pondérée par son goût de la gloire
@@ -53,24 +53,24 @@ Les aventuriers calculent l'attractivité en fonction de leur **personnalité** 
 - **La distance**, qui retranche
 - **Des points de vie bas**, qui retranchent
 
-La récompense et la distance sont pondérées par le niveau de l'aventurier, et certaines primes sont refusées d'emblée (une récompense inférieure à niveau × 20 pièces d'or, un marqueur Avertissement, ou une prime située dans une zone d'avertissement pour les héros de niveau inférieur à 8). Le poids de chaque élément est détaillé sur la page [Aventuriers](adventurers.md).
+La récompense et la distance sont pondérées par le niveau de le héros, et certaines primes sont refusées d'emblée (une récompense inférieure à niveau × 20 pièces d'or, un marqueur Avertissement, ou une prime située dans une zone d'avertissement pour les héros de niveau inférieur à 8). Le poids de chaque élément est détaillé sur la page [Héros](adventurers.md).
 
 :::tip[Conseils pratiques]
 - Les **Rôdeurs** ont une grande curiosité et sont les mieux adaptés aux primes d'exploration
 - Les **Guerriers** ont une grande gloire et sont les mieux adaptés aux primes d'élimination
 - Les **Gardes** ne prennent jamais de primes : ils patrouillent autour de vos bâtiments et accourent vers celui qui est attaqué
-- Augmenter la récompense peut persuader les aventuriers réticents d'accepter une prime
+- Augmenter la récompense peut persuader les héros réticents d'accepter une prime
 :::
 
 ## Mécaniques de la prime de défense
 
-Les primes de défense exigent que les aventuriers **patrouillent en continu** près de la cible :
+Les primes de défense exigent que les héros **patrouillent en continu** près de la cible :
 
 | Paramètre | Valeur |
 |-----------|--------|
 | Temps de patrouille requis | 12 secondes |
 
-Après avoir accepté une prime de défense, l'aventurier patrouille autour de la cible. Une fois suffisamment de temps de patrouille accumulé, la prime est complétée : les héros à leur poste se partagent la récompense, et chacun gagne 25 XP si un ennemi est arrivé en vue pendant la garde.
+Après avoir accepté une prime de défense, le héros patrouille autour de la cible. Une fois suffisamment de temps de patrouille accumulé, la prime est complétée : les héros à leur poste se partagent la récompense, et chacun gagne 25 XP si un ennemi est arrivé en vue pendant la garde.
 
 ## Mécaniques de la prime d'élimination
 
@@ -79,10 +79,10 @@ Les primes d'élimination désignent une **cible spécifique** :
 - Peut être un ennemi particulier
 - Peut être une forteresse ennemie
 
-Une fois la cible éliminée, la prime est automatiquement complétée. Les aventuriers ayant accepté la prime priorisent le déplacement vers l'emplacement de la cible.
+Une fois la cible éliminée, la prime est automatiquement complétée. Les héros ayant accepté la prime priorisent le déplacement vers l'emplacement de la cible.
 
 - La récompense est partagée à parts égales entre les héros qui tiennent la prime à moins de 20 cases de la cible, et chacun d'eux gagne 30 XP ; aucun trait ne l'augmente
-- Contre une forteresse ennemie, les aventuriers se rassemblent d'abord à environ 22 cases, du côté du Château, puis attaquent ensemble dès que 2 à 5 d'entre eux (selon la taille de la forteresse) sont arrivés, ou 24 secondes après que le premier aventurier a pris la prime
+- Contre une forteresse ennemie, les héros se rassemblent d'abord à environ 22 cases, du côté du Château, puis attaquent ensemble dès que 2 à 5 d'entre eux (selon la taille de la forteresse) sont arrivés, ou 24 secondes après que le premier héros a pris la prime
 
 ## Règles des primes
 

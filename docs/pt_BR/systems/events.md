@@ -27,7 +27,7 @@ description: "Qual decisão pode esperar?"
 :::
 
 :::tip[Aproveitamento de Benefícios]
-- Durante EXP em Dobro, faça seus aventureiros lutarem o máximo possível para subir de nível
+- Durante EXP em Dobro, faça seus heróis lutarem o máximo possível para subir de nível
 - Durante Frenesi de Construção, aproveite a oportunidade para expandir
 - Durante Onda de Recrutamento, certifique-se de ter construções de recrutamento suficientes disponíveis
 :::
@@ -62,26 +62,26 @@ Estes exercem pressão sobre o jogador durante sua duração e exigem uma respos
 | Evento | Duração | Peso | Efeito |
 |--------|---------|------|--------|
 | **Invasão de Monstros** | 50 s | 2 | Inimigos avançam em direção ao castelo! |
-| **Praga** | 40 s | 0 | Todos os aventureiros sofrem dano periódico |
+| **Praga** | 40 s | 0 | Todos os heróis sofrem dano periódico |
 | **Lua de Sangue** | 70 s | 2 | Inimigos ficam mais fortes e agressivos |
 | **Assalto dos Mortos-Vivos** | 60 s | 2 | Esqueletos e zumbis surgem perto do castelo |
 | **Ataque Goblin** | 50 s | 2 | Goblins atacam lojas e roubam ouro |
 | **Despertar do Ninho do Dragão** | 90 s | 1 | Um ninho de dragão surge e gera dragões. Destrua-o! |
 | **Noite Amaldiçoada** | 60 s | 2 | Inimigos mais rápidos, mas 2x EXP por abate |
 | **Terremoto** | Instantâneo | 1 | Construções e o castelo sofrem dano pesado e estradas são destruídas |
-| **Traidor** | Instantâneo | 1 | Um aventureiro aleatório trai a guilda e vira inimigo! O traidor fica marcado como de elite no mapa. |
+| **Traidor** | Instantâneo | 1 | Um herói aleatório trai a guilda e vira inimigo! O traidor fica marcado como de elite no mapa. |
 | **Guilda Rebelde** | 80 s | 2 | Uma guilda hostil aparece e gera inimigos. Destrua-a! |
 | **Inflação** | 70 s | 1 | Preços de poções e equipamentos sobem 50% |
 | **Selo de Mana** | 50 s | 1 | Magos perdem todo o poder de ataque |
 | **Tempestade de Areia** | 60 s | 2 | Velocidade e dano à distância reduzidos pela metade |
 | **Névoa Densa** | 50 s | 1 | A névoa de guerra reaparece no mapa; visão reduzida |
-| **Infiltração de Espiões** | 70 s | 2 | Ondas de inimigos disfarçados de aventureiros atacam o castelo |
+| **Infiltração de Espiões** | 70 s | 2 | Ondas de inimigos disfarçados de heróis atacam o castelo |
 | **Chuva Corrosiva** | 60 s | 2 | Construções perdem PV continuamente (cerca de metade do PV máximo ao longo da chuva), reparo pela metade |
-| **Maldição das Almas** | 60 s | 1 | Aventureiros caídos se erguem novamente como zumbis! |
-| **Deterioração de Equipamentos** | Instantâneo | 1 | Todos os aventureiros perdem 1 nível de equipamento |
-| **Apagar Memória** | Instantâneo | 1 | Todos os aventureiros perdem 2 níveis! |
-| **Deserção** | Instantâneo | 1 | Um quinto dos aventureiros (ao menos um) abandona a guilda! |
-| **Armas Amaldiçoadas** | 24 s | 2 | Aventureiros sofrem 30% de auto-dano ao atacar |
+| **Maldição das Almas** | 60 s | 1 | Heróis caídos se erguem novamente como zumbis! |
+| **Deterioração de Equipamentos** | Instantâneo | 1 | Todos os heróis perdem 1 nível de equipamento |
+| **Apagar Memória** | Instantâneo | 1 | Todos os heróis perdem 2 níveis! |
+| **Deserção** | Instantâneo | 1 | Um quinto dos heróis (ao menos um) abandona a guilda! |
+| **Armas Amaldiçoadas** | 24 s | 2 | Heróis sofrem 30% de auto-dano ao atacar |
 | **Desafio do campeão** | Instantâneo | 2 | Um monstro campeão ronda suas terras. Perigoso — e muito lucrativo |
 | **Revolta dos monstros** | 70 s | 2 | Todo monstro que surgir agora é veterano ou pior |
 
@@ -94,16 +94,16 @@ Estes concedem ao jogador benefícios ou melhorias.
 | **Chuva de Tesouros** | 30 s | 1 | Baús extras aparecem pelo mapa |
 | **Aumento de Impostos** | 70 s | 1 | Taxa de impostos aumentada para 30% |
 | **Frenesi de Construção** | 60 s | 1 | Custos de construção pela metade, reparo duplicado |
-| **Bênção do Templo** | 60 s | 1 | Todos os aventureiros se curam lentamente em qualquer lugar |
+| **Bênção do Templo** | 60 s | 1 | Todos os heróis se curam lentamente em qualquer lugar |
 | **EXP em Dobro** | 70 s | 1 | Todos os ganhos de EXP são dobrados |
 | **Onda de Recrutamento** | 60 s | 1 | Velocidade de recrutamento duplicada, capacidade +1 |
-| **Descida do Deus da Guerra** | 60 s | 1 | Todos os aventureiros ganham +50% de ATQ |
+| **Descida do Deus da Guerra** | 60 s | 1 | Todos os heróis ganham +50% de ATQ |
 | **Muralha de Ferro** | 60 s | 1 | Construções e castelo sofrem metade do dano |
-| **Ordem de Marcha** | 50 s | 1 | Todos os aventureiros se movem mais rápido |
+| **Ordem de Marcha** | 50 s | 1 | Todos os heróis se movem mais rápido |
 | **Estrelas da Sorte** | 60 s | 1 | Ouro e EXP dos inimigos dobrados |
 | **Mercado Negro** | 60 s | 1 | Sem renda de impostos, mas equipamentos 30% mais baratos |
 | **Reforços Aliados** | 70 s | 1 | Aliados temporários de alto nível entram na luta |
-| **Bênção da Forja** | 60 s | 1 | Equipamentos de todos os aventureiros +1 nível |
+| **Bênção da Forja** | 60 s | 1 | Equipamentos de todos os heróis +1 nível |
 | **Barreira Sagrada** | 60 s | 0 | Inimigos são empurrados para longe do castelo |
 | **Sabedoria Compartilhada** | 60 s | 1 | 30% da EXP ganha é compartilhada com todos |
 | **Distorção Temporal** | 60 s | 1 | Todos os temporizadores rodam em 2x — inclusive spawns de inimigos! |
@@ -115,19 +115,19 @@ Surtem efeito imediatamente sem duração.
 | Evento | Peso | Efeito |
 |--------|------|--------|
 | **Mutação de Elite** | 1 | Um inimigo aleatório evolui para uma elite poderosa! Ele fica marcado como de elite no mapa. |
-| **Aventureiro Perdido** | 1 | Um aventureiro de alto nível chega das terras selvagens |
+| **Herói Perdido** | 1 | Um herói de alto nível chega das terras selvagens |
 | **Roda da Fortuna** | 1 | Um evento aleatório é acionado! |
-| **Despertar do Herói** | 1 | Um aventureiro aleatório desperta permanentemente como herói! |
+| **Despertar do Herói** | 1 | Um herói aleatório desperta permanentemente como herói! |
 | **Mapa do Tesouro** | 1 | Revela uma área oculta e gera baús valiosos |
-| **Destinos Entrelaçados** | 1 | Dois aventureiros aleatórios trocam todos os atributos |
-| **Arsenal Divino** | 1 | Vários aventureiros recebem equipamentos de nível máximo |
+| **Destinos Entrelaçados** | 1 | Dois heróis aleatórios trocam todos os atributos |
+| **Arsenal Divino** | 1 | Vários heróis recebem equipamentos de nível máximo |
 | **Era de Ouro** | 1 | Receba ouro com base no número de construções |
-| **Dispersão** | 1 | Todos os aventureiros são teleportados para lugares aleatórios |
+| **Dispersão** | 1 | Todos os heróis são teleportados para lugares aleatórios |
 | **Fortificação** | 1 | Todas as construções totalmente curadas, PV máx +20% |
-| **Fonte da Vida** | 1 | Todos os aventureiros totalmente curados, PV máx +10% |
-| **Roleta de Atributos** | 1 | Os atributos de cada aventureiro são embaralhados |
-| **Embaralhar Níveis** | 1 | Os níveis dos aventureiros são redistribuídos aleatoriamente |
-| **Clone** | 1 | Um aventureiro aleatório é duplicado! |
+| **Fonte da Vida** | 1 | Todos os heróis totalmente curados, PV máx +10% |
+| **Roleta de Atributos** | 1 | Os atributos de cada herói são embaralhados |
+| **Embaralhar Níveis** | 1 | Os níveis dos heróis são redistribuídos aleatoriamente |
+| **Clone** | 1 | Um herói aleatório é duplicado! |
 | **Recepção de heróis** | 1 | Bardos cantam sobre sua guilda — uma onda de renome |
 
 ## Eventos de Estrutura
@@ -139,7 +139,7 @@ Geram estruturas persistentes no mapa.
 | **Despertar do Ninho do Dragão** | 90 s | Um ninho de dragão surge e gera dragões. Destrua-o! |
 | **Guilda Rebelde** | 80 s | Uma guilda hostil aparece e gera inimigos. Destrua-a! |
 | **Ruínas Antigas** | 90 s | Ruínas aparecem no mapa. Quem chegar primeiro ganha recompensas! |
-| **Fenda Dimensional** | 60 s | Portais aparecem e teleportam aventureiros aleatoriamente |
+| **Fenda Dimensional** | 60 s | Portais aparecem e teleportam heróis aleatoriamente |
 
 ## Grupos de eventos
 
@@ -163,31 +163,31 @@ Com o grupo “Economia e serviços” ligado, uma clínica itinerante pode se o
 
 Com o grupo “Economia e serviços” ligado, uma feira da colheita pode chegar a uma das suas casas de vila. Você fica sabendo 20 segundos antes, e ela fica aberta por 120 segundos. Não precisa mandar ninguém: heróis feridos, com poucas poções ou a fim de uma noite de folga vão por conta própria, desde que nada mais os prenda (uma luta, uma bandeira, um grupo que estão esperando). Ela atende quatro de cada vez. Cada cliente descansa 5 segundos e recupera 40 de vida de graça, compra as poções que faltam pelo preço de sempre (a feira traz 24 para toda a estadia) e paga uma noite de folga se quiser. Herói que sai antes não paga nada. Enquanto ela está aberta, dá para estender uma vez por 60 segundos, por 150 de ouro; as poções não são repostas. O cartão dela no topo da Crônica mostra quando abre e fecha, quem está nas barracas e quantas poções sobram, e Mostrar leva você até lá depois que você já viu o lugar.
 
-## Grupo “Histórias de aventureiros”
+## Grupo “Histórias de heróis”
 
 ### Guilda rival visitante
 
-Com o grupo “Histórias de aventureiros” ligado, uma pequena guilda estrangeira pode pedir para acampar na borda do mapa, a mais de 60 casas do seu castelo, e ir atrás de um baú explorado ou de um covil hostil que não seja objetivo da missão e não tenha recompensa sua. Você tem 30 segundos para responder. Vêm três heróis de nível 1, um guerreiro, um patrulheiro e um mago, com um orçamento de 600 de ouro que já cobre o custo deles; nunca recrutam mais ninguém e ficam 240 segundos. “Permitir entrada independente” é de graça, e eles ficam com o que pegarem. “Cooperar” custa 150 de ouro, pagos à guilda deles e nunca devolvidos: aí o saque desse alvo é dividido pelo trabalho, um ponto por ponto de vida tirado dele ou dos guardas e por moeda pega, e a parte dos seus heróis vai para o seu tesouro. Recusar os mantém fora; ficar calado deixa eles entrarem por conta própria. Quando o tempo deles acaba, o acampamento cai ou eles se tornam hostis, voltam a pé para a fronteira. O cartão no topo da Crônica mostra a divisão.
+Com o grupo “Histórias de heróis” ligado, uma pequena guilda estrangeira pode pedir para acampar na borda do mapa, a mais de 60 casas do seu castelo, e ir atrás de um baú explorado ou de um covil hostil que não seja objetivo da missão e não tenha recompensa sua. Você tem 30 segundos para responder. Vêm três heróis de nível 1, um guerreiro, um patrulheiro e um mago, com um orçamento de 600 de ouro que já cobre o custo deles; nunca recrutam mais ninguém e ficam 240 segundos. “Permitir entrada independente” é de graça, e eles ficam com o que pegarem. “Cooperar” custa 150 de ouro, pagos à guilda deles e nunca devolvidos: aí o saque desse alvo é dividido pelo trabalho, um ponto por ponto de vida tirado dele ou dos guardas e por moeda pega, e a parte dos seus heróis vai para o seu tesouro. Recusar os mantém fora; ficar calado deixa eles entrarem por conta própria. Quando o tempo deles acaba, o acampamento cai ou eles se tornam hostis, voltam a pé para a fronteira. O cartão no topo da Crônica mostra a divisão.
 
 ### Um velho amigo
 
-Com o grupo “Histórias de aventureiros” ligado, um dos seus heróis pode pedir para trazer um velho amigo da mesma classe para enfrentar um covil hostil explorado que não seja objetivo da missão e não tenha recompensa. Você tem 30 segundos para responder. “Patrocinar” reserva 200 de ouro para o serviço. O amigo entra pela fronteira e caminha até onde seu herói estava; quando os dois se encontram, aparece no covil uma recompensa de caça de 200 de ouro que só eles dois podem pegar. Eles têm 180 segundos a partir do seu pagamento e decidem sozinhos se vão. Quando o covil cai, cada um recebe dos 200 pelo dano às muralhas e aos guardas e pelas curas que realmente ajudaram o outro; se os dois fizeram por merecer, seu tesouro ganha 100. Depois, por 30 segundos, você pode convidar o amigo a ficar se uma guilda da classe dele tiver vaga; senão, ele volta para casa. O dinheiro não pago volta quando ele vai embora ou entra. Recusar não custa nada. O cartão fica no topo da Crônica.
+Com o grupo “Histórias de heróis” ligado, um dos seus heróis pode pedir para trazer um velho amigo da mesma classe para enfrentar um covil hostil explorado que não seja objetivo da missão e não tenha recompensa. Você tem 30 segundos para responder. “Patrocinar” reserva 200 de ouro para o serviço. O amigo entra pela fronteira e caminha até onde seu herói estava; quando os dois se encontram, aparece no covil uma recompensa de caça de 200 de ouro que só eles dois podem pegar. Eles têm 180 segundos a partir do seu pagamento e decidem sozinhos se vão. Quando o covil cai, cada um recebe dos 200 pelo dano às muralhas e aos guardas e pelas curas que realmente ajudaram o outro; se os dois fizeram por merecer, seu tesouro ganha 100. Depois, por 30 segundos, você pode convidar o amigo a ficar se uma guilda da classe dele tiver vaga; senão, ele volta para casa. O dinheiro não pago volta quando ele vai embora ou entra. Recusar não custa nada. O cartão fica no topo da Crônica.
 
 ### Visita de aprendizes
 
-Com o grupo “Histórias de aventureiros” ligado, um herói de nível 4 ou mais pode ser convidado a receber dois aprendizes, se houver duas camas livres no castelo ou numa estalagem e dois baús explorados a até 24 casas do mentor. Você tem 30 segundos para responder. Pague 100 de ouro de hospedagem, que voltam se nenhum aprendiz chegar à cama, e dois aprendizes de nível 1 da classe do mentor chegam pela fronteira. Durante os 180 segundos de estágio, eles escolhem o próprio trabalho: cada um desses baús dá a quem o abrir 15 XP e o que houver dentro. Ficar ao lado do mentor não ensina nada, e o mentor segue a vida normalmente. Quando o estágio acaba, você tem 30 segundos para “Admitir aprendizes aptos”: os que abriram um baú, ainda querem ficar e acham vaga numa guilda da sua classe. Os outros voltam para casa, mais cedo se o mentor morrer ou a hospedagem se perder. Recusar ou ignorar não custa nada. O cartão no topo da Crônica mostra os trabalhos e o XP de cada aprendiz.
+Com o grupo “Histórias de heróis” ligado, um herói de nível 4 ou mais pode ser convidado a receber dois aprendizes, se houver duas camas livres no castelo ou numa estalagem e dois baús explorados a até 24 casas do mentor. Você tem 30 segundos para responder. Pague 100 de ouro de hospedagem, que voltam se nenhum aprendiz chegar à cama, e dois aprendizes de nível 1 da classe do mentor chegam pela fronteira. Durante os 180 segundos de estágio, eles escolhem o próprio trabalho: cada um desses baús dá a quem o abrir 15 XP e o que houver dentro. Ficar ao lado do mentor não ensina nada, e o mentor segue a vida normalmente. Quando o estágio acaba, você tem 30 segundos para “Admitir aprendizes aptos”: os que abriram um baú, ainda querem ficar e acham vaga numa guilda da sua classe. Os outros voltam para casa, mais cedo se o mentor morrer ou a hospedagem se perder. Recusar ou ignorar não custa nada. O cartão no topo da Crônica mostra os trabalhos e o XP de cada aprendiz.
 
 ### Visita à terra natal
 
-Com o grupo “Histórias de aventureiros” ligado, um herói que tem casa no seu reino pode pedir para visitar a família, desde que pelo menos quatro heróis tenham casa e não mais de um quarto deles esteja fora ao mesmo tempo. Você tem 30 segundos para responder. “Permitir visita” dá 20 segundos de aviso e depois até 180 segundos para ele chegar a pé à fronteira; lutas, bandeiras e curas vêm primeiro, e ele não sai com menos de 80% de vida. Se não conseguir sair, a visita é cancelada de graça. Ele fica fora 120 segundos, mantém equipamento e ouro, mas não ganha nada nem sobe de nível, e volta pela mesma passagem ou por outra segura. “Oferecer 150 de ouro para ficar” pode ser usado uma vez; o ouro só vai para a bolsa dele se ele topar, e se recusar nada é cobrado e você ainda pode permitir ou recusar a visita. Recusar, ou não responder, mantém o herói em casa de graça. O cartão no topo da Crônica acompanha o herói enquanto ele está fora.
+Com o grupo “Histórias de heróis” ligado, um herói que tem casa no seu reino pode pedir para visitar a família, desde que pelo menos quatro heróis tenham casa e não mais de um quarto deles esteja fora ao mesmo tempo. Você tem 30 segundos para responder. “Permitir visita” dá 20 segundos de aviso e depois até 180 segundos para ele chegar a pé à fronteira; lutas, bandeiras e curas vêm primeiro, e ele não sai com menos de 80% de vida. Se não conseguir sair, a visita é cancelada de graça. Ele fica fora 120 segundos, mantém equipamento e ouro, mas não ganha nada nem sobe de nível, e volta pela mesma passagem ou por outra segura. “Oferecer 150 de ouro para ficar” pode ser usado uma vez; o ouro só vai para a bolsa dele se ele topar, e se recusar nada é cobrado e você ainda pode permitir ou recusar a visita. Recusar, ou não responder, mantém o herói em casa de graça. O cartão no topo da Crônica acompanha o herói enquanto ele está fora.
 
-### Torneio de aventureiros
+### Torneio de heróis
 
-Com o grupo “Histórias de aventureiros” ligado, de dois a quatro dos seus heróis (livres, com 75% de vida ou mais e de olho no prêmio) podem propor um torneio numa clareira explorada ao lado de uma casa de vila. Você tem 30 segundos para responder. Patrocinar custa 300 de ouro: 100 pelo local, que não voltam, e 200 reservados para os prêmios. Nos 30 segundos depois que você paga, eles se inscrevem em duplas, no máximo duas lutas, e vão até lá; o torneio inteiro tem 120 segundos. Cada luta dura 30 segundos. Os golpes não deixam ninguém abaixo de 1 de vida e não dão XP de combate: quem deixa o adversário com 1 de vida vence; senão, vence quem tiver mais vida, e se ficar igual é empate. Cada vencedor recebe 100 de ouro na própria bolsa no encerramento, e o prêmio que ninguém ganhou volta para você. Se ninguém tiver se inscrito quando esses 30 segundos acabarem, os 200 voltam para você imediatamente; antes disso, um monstro perto da clareira só adia as inscrições. Um ataque de verdade vindo de fora encerra tudo na hora. Recusar não custa nada. O cartão no topo da Crônica lista as lutas e o dinheiro.
+Com o grupo “Histórias de heróis” ligado, de dois a quatro dos seus heróis (livres, com 75% de vida ou mais e de olho no prêmio) podem propor um torneio numa clareira explorada ao lado de uma casa de vila. Você tem 30 segundos para responder. Patrocinar custa 300 de ouro: 100 pelo local, que não voltam, e 200 reservados para os prêmios. Nos 30 segundos depois que você paga, eles se inscrevem em duplas, no máximo duas lutas, e vão até lá; o torneio inteiro tem 120 segundos. Cada luta dura 30 segundos. Os golpes não deixam ninguém abaixo de 1 de vida e não dão XP de combate: quem deixa o adversário com 1 de vida vence; senão, vence quem tiver mais vida, e se ficar igual é empate. Cada vencedor recebe 100 de ouro na própria bolsa no encerramento, e o prêmio que ninguém ganhou volta para você. Se ninguém tiver se inscrito quando esses 30 segundos acabarem, os 200 voltam para você imediatamente; antes disso, um monstro perto da clareira só adia as inscrições. Um ataque de verdade vindo de fora encerra tudo na hora. Recusar não custa nada. O cartão no topo da Crônica lista as lutas e o dinheiro.
 
 ### A encomenda do bardo
 
-Com o grupo “Histórias de aventureiros” ligado, um bardo pode se oferecer para fazer uma canção sobre um feito de até três heróis citados no cartão: destruir uma estrutura hostil que você explorou, na qual um deles tem que causar dano; uma caravana de uma rota comercial em funcionamento que saia depois que você aceitar e descarregue por inteiro; ou uma bandeira de resgate em que um deles faça um novo trabalho de escolta e esteja lá na hora do pagamento. Você tem 30 segundos para responder. “Financiar encomenda” custa 150 de ouro, gastos na hora e nunca devolvidos, e abre um prazo de 180 segundos. Ninguém recebe ordens: os heróis escolhem o próprio trabalho, e uma recompensa de cerco custa à parte. Se o feito acontecer e todos os heróis citados estiverem vivos, seu renome sobe 10, uma vez só, e a canção entra na sua crônica com os nomes deles. Se um morrer, o alvo se perder ou o tempo acabar, não tem renome. “Retirar encomenda” encerra antes, também sem reembolso. Recusar não custa nada. O cartão fica no topo da Crônica.
+Com o grupo “Histórias de heróis” ligado, um bardo pode se oferecer para fazer uma canção sobre um feito de até três heróis citados no cartão: destruir uma estrutura hostil que você explorou, na qual um deles tem que causar dano; uma caravana de uma rota comercial em funcionamento que saia depois que você aceitar e descarregue por inteiro; ou uma bandeira de resgate em que um deles faça um novo trabalho de escolta e esteja lá na hora do pagamento. Você tem 30 segundos para responder. “Financiar encomenda” custa 150 de ouro, gastos na hora e nunca devolvidos, e abre um prazo de 180 segundos. Ninguém recebe ordens: os heróis escolhem o próprio trabalho, e uma recompensa de cerco custa à parte. Se o feito acontecer e todos os heróis citados estiverem vivos, seu renome sobe 10, uma vez só, e a canção entra na sua crônica com os nomes deles. Se um morrer, o alvo se perder ou o tempo acabar, não tem renome. “Retirar encomenda” encerra antes, também sem reembolso. Recusar não custa nada. O cartão fica no topo da Crônica.
 
 ## Grupo “Assuntos de fronteira”
 

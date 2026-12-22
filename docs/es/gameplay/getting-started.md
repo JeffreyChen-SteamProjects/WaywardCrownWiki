@@ -45,6 +45,9 @@ Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. G
 | Tab hasta un icono de aviso, luego Intro / Supr | Leer sus avisos / descartar el más reciente, sin ratón |
 | F12 | Todas las teclas por grupos, en una página sobre la derecha del mapa (F12 otra vez la cierra) |
 | Ctrl+U / Ctrl+R / Supr | Mejorar / investigar en / demoler el edificio elegido (Supr dos veces: la primera solo lo prepara) |
+| RePág / AvPág | Acercar / alejar la vista |
+| . | Llevar la vista a lo seleccionado |
+| Clic izquierdo en suelo vacío, o Esc | Soltar la selección (Esc otra vez abre el menú de la corona) |
 | W A S D | Mover la vista, si eliges la distribución W A S D en Ajustes > Teclas (las recompensas pasan a 4–8 y los hechizos reales a Q E R T G). En Ajustes > General también se puede mover la vista en los bordes del mapa y fijar su velocidad |
 | Tab hasta el minimapa, luego las flechas | Mover la vista una décima parte del mapa |
 | Inicio | Mostrar el castillo |
@@ -89,7 +92,7 @@ Puedes ajustar lo siguiente al iniciar una nueva partida:
 
 | Ajuste | Descripción | Por defecto |
 |--------|-------------|-------------|
-| Proporción de enemigos | Número de enemigos por aventurero | 2 |
+| Proporción de enemigos | Número de enemigos por héroe | 2 |
 | Multiplicador de HP enemigo | Multiplicador de HP de los enemigos | 1.0x |
 | Multiplicador de oro | Multiplicador de ganancias de oro | 1.0x |
 | Fortalezas enemigas | Número de fortalezas enemigas en el mapa | 3 |

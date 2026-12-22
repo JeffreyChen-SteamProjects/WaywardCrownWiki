@@ -13,7 +13,7 @@ description: "영웅이 무사히 돌아올 수 있을까요?"
 
 <nav class="guide-links" data-search="찾다" aria-label="이어서 읽기">
 
-[모험가](../gameplay/adventurers.md)  ·  [적](../gameplay/enemies.md)  ·  [현상금 시스템](../gameplay/bounties.md)
+[영웅](../gameplay/adventurers.md)  ·  [적](../gameplay/enemies.md)  ·  [현상금 시스템](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ description: "영웅이 무사히 돌아올 수 있을까요?"
 | 드래곤 처치 | 150 XP |
 
 :::note[드립 XP]
-모험가가 적을 타격할 때마다 — 근접이든 투사체든 — 해당 적의 처치 XP의 1/5을 받습니다. 이를 통해 최종 일격을 가하지 않아도 모험가가 경험치를 획득할 수 있습니다.
+영웅이 적을 타격할 때마다 — 근접이든 투사체든 — 해당 적의 처치 XP의 1/5을 받습니다. 이를 통해 최종 일격을 가하지 않아도 영웅이 경험치를 획득할 수 있습니다.
 :::
 
 ## 전투 AI
 
 ### 적의 타겟 우선순위
 
-1. 전투 중인 모험가 (비평화주의자)
+1. 전투 중인 영웅 (비평화주의자)
 2. 건축가 (평화주의자)
 3. 화살 탑 등 위협적인 건물
 4. 성

@@ -13,7 +13,7 @@ description: "Gdzie kupić badania?"
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
-[Budynki](../gameplay/buildings.md)  ·  [Poszukiwacze przygód](../gameplay/adventurers.md)  ·  [Wyposażenie i sklepy](../gameplay/equipment.md)
+[Budynki](../gameplay/buildings.md)  ·  [Bohaterowie](../gameplay/adventurers.md)  ·  [Wyposażenie i sklepy](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ Badania kupuje się w budynku, do którego należą: badania klasy w jej gildii,
 :::
 
 :::note[Umiejętności ogólnoklasowe]
-Umiejętności oznaczone jako „Wszystkie klasy” dotyczą **każdego** poszukiwacza przygód i zazwyczaj oferują najlepszy stosunek wartości do kosztu.
+Umiejętności oznaczone jako „Wszystkie klasy” dotyczą **każdego** bohatera i zazwyczaj oferują najlepszy stosunek wartości do kosztu.
 :::
 
 ## Czytaj dalej

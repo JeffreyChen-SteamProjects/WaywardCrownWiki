@@ -13,7 +13,7 @@ description: "Por que ninguém aceita a missão?"
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Aventureiros](adventurers.md)  ·  [Fortalezas Inimigas](../systems/enemy-buildings.md)  ·  [Sistema de Combate](../systems/combat.md)
+[Heróis](adventurers.md)  ·  [Fortalezas Inimigas](../systems/enemy-buildings.md)  ·  [Sistema de Combate](../systems/combat.md)
 
 </nav>
 
@@ -23,7 +23,7 @@ description: "Por que ninguém aceita a missão?"
 
 | Tipo | Recompensa Padrão | Perigo | Fama | Efeito |
 |------|-------------------|--------|------|--------|
-| **Exploração** | 200g | 0.2 | 0.3 | Os aventureiros viajam ao local alvo, revelando a névoa de guerra no caminho; a bandeira precisa estar num lugar a que eles consigam chegar a pé |
+| **Exploração** | 200g | 0.2 | 0.3 | Os heróis viajam ao local alvo, revelando a névoa de guerra no caminho; a bandeira precisa estar num lugar a que eles consigam chegar a pé |
 | **Eliminação** | 200g | 0.8 | 0.9 | Eliminar um alvo designado (inimigo ou Fortaleza Inimiga) |
 | **Defesa** | 200g | 0.5 | 0.6 | Patrulhar ao redor da construção alvo até o temporizador expirar |
 | **Aviso** | taxa de 50g | — | — | Marca um local como proibido: nunca é aceito nem pago; heróis abaixo do nível 8 ficam longe de tudo num raio de 25 tiles dele |
@@ -38,13 +38,13 @@ description: "Por que ninguém aceita a missão?"
 ## Dicas Estratégicas
 
 1. **Comece com Recompensas de Exploração no início** — você precisa limpar a névoa de guerra para localizar inimigos e recursos
-2. **Coloque Recompensas de Eliminação perto de Fortalezas Inimigas** — guie os aventureiros para destruir ameaças
-3. **Coloque Recompensas de Defesa perto de construções importantes** — outros aventureiros as aceitam; os Guardas já patrulham ali sem elas
-4. **Ajuste as recompensas com base na personalidade dos aventureiros** — você não precisa pagar demais por cada recompensa
+2. **Coloque Recompensas de Eliminação perto de Fortalezas Inimigas** — guie os heróis para destruir ameaças
+3. **Coloque Recompensas de Defesa perto de construções importantes** — outros heróis as aceitam; os Guardas já patrulham ali sem elas
+4. **Ajuste as recompensas com base na personalidade dos heróis** — você não precisa pagar demais por cada recompensa
 
-## Como os Aventureiros Escolhem Recompensas
+## Como os Heróis Escolhem Recompensas
 
-Os aventureiros calculam a atratividade com base em sua **personalidade** e nos **atributos da recompensa**:
+Os heróis calculam a atratividade com base em sua **personalidade** e nos **atributos da recompensa**:
 
 - **O valor**, pesado pela ganância do herói
 - **A fama**, pesada pela sua glória
@@ -53,24 +53,24 @@ Os aventureiros calculam a atratividade com base em sua **personalidade** e nos 
 - **A distância**, que subtrai
 - **A vida baixa**, que subtrai
 
-O valor e a distância são escalonados pelo nível do aventureiro, e algumas recompensas são recusadas de imediato (um valor abaixo de nível × 20 de ouro, um marcador de Aviso, ou uma recompensa dentro de uma zona de aviso para heróis abaixo do nível 8). Como cada parte conta está na página [Aventureiros](adventurers.md).
+O valor e a distância são escalonados pelo nível do herói, e algumas recompensas são recusadas de imediato (um valor abaixo de nível × 20 de ouro, um marcador de Aviso, ou uma recompensa dentro de uma zona de aviso para heróis abaixo do nível 8). Como cada parte conta está na página [Heróis](adventurers.md).
 
 :::tip[Dicas Práticas]
 - Os **Patrulheiros** têm alta curiosidade e são os mais adequados para Recompensas de Exploração
 - Os **Guerreiros** têm alta glória e são os mais adequados para Recompensas de Eliminação
 - Os **Guardas** nunca aceitam recompensas: patrulham suas construções e correm para qualquer uma que seja atacada
-- Aumentar a recompensa pode persuadir aventureiros relutantes a aceitá-la
+- Aumentar a recompensa pode persuadir heróis relutantes a aceitá-la
 :::
 
 ## Mecânicas de Recompensa de Defesa
 
-As Recompensas de Defesa exigem que os aventureiros **patrulhem continuamente** perto do alvo:
+As Recompensas de Defesa exigem que os heróis **patrulhem continuamente** perto do alvo:
 
 | Configuração | Valor |
 |--------------|-------|
 | Tempo de patrulha necessário | 12 segundos |
 
-Após aceitar uma Recompensa de Defesa, o aventureiro patrulha de ida e volta perto do alvo. Uma vez acumulado tempo de patrulha suficiente, a recompensa é concluída: os heróis que estão no posto dividem o valor, e cada um ganha 25 XP se um inimigo chegou à vista durante a vigia.
+Após aceitar uma Recompensa de Defesa, o herói patrulha de ida e volta perto do alvo. Uma vez acumulado tempo de patrulha suficiente, a recompensa é concluída: os heróis que estão no posto dividem o valor, e cada um ganha 25 XP se um inimigo chegou à vista durante a vigia.
 
 ## Mecânicas de Recompensa de Eliminação
 
@@ -79,10 +79,10 @@ As Recompensas de Eliminação designam um **alvo específico**:
 - Pode ser um inimigo em particular
 - Pode ser uma Fortaleza Inimiga
 
-Uma vez que o alvo é eliminado, a recompensa é automaticamente concluída. Os aventureiros que aceitaram a recompensa priorizarão viajar até a localização do alvo.
+Uma vez que o alvo é eliminado, a recompensa é automaticamente concluída. Os heróis que aceitaram a recompensa priorizarão viajar até a localização do alvo.
 
 - O valor é dividido igualmente entre os heróis que detêm a recompensa num raio de 20 tiles do alvo, e cada um deles ganha 30 XP; nenhum traço o aumenta
-- Contra uma Fortaleza Inimiga, os aventureiros primeiro se reúnem a cerca de 22 tiles de distância, do lado do Castelo, e atacam juntos quando 2–5 deles (conforme o tamanho da fortaleza) tiverem chegado, ou 24 segundos depois que o primeiro aventureiro aceitar a recompensa
+- Contra uma Fortaleza Inimiga, os heróis primeiro se reúnem a cerca de 22 tiles de distância, do lado do Castelo, e atacam juntos quando 2–5 deles (conforme o tamanho da fortaleza) tiverem chegado, ou 24 segundos depois que o primeiro herói aceitar a recompensa
 
 ## Regras das recompensas
 

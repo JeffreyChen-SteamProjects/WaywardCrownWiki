@@ -13,7 +13,7 @@ description: "¿Por qué nadie acepta el encargo?"
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Aventureros](adventurers.md)  ·  [Fortalezas Enemigas](../systems/enemy-buildings.md)  ·  [Sistema de Combate](../systems/combat.md)
+[Héroes](adventurers.md)  ·  [Fortalezas Enemigas](../systems/enemy-buildings.md)  ·  [Sistema de Combate](../systems/combat.md)
 
 </nav>
 
@@ -23,7 +23,7 @@ description: "¿Por qué nadie acepta el encargo?"
 
 | Tipo | Recompensa por Defecto | Peligro | Fama | Efecto |
 |------|------------------------|---------|------|--------|
-| **Exploración** | 200g | 0.2 | 0.3 | Los aventureros viajan a la ubicación objetivo, revelando la niebla de guerra en el camino; la bandera debe estar en un lugar al que puedan llegar a pie |
+| **Exploración** | 200g | 0.2 | 0.3 | Los héroes viajan a la ubicación objetivo, revelando la niebla de guerra en el camino; la bandera debe estar en un lugar al que puedan llegar a pie |
 | **Eliminación** | 200g | 0.8 | 0.9 | Eliminar un objetivo designado (enemigo o Fortaleza Enemiga) |
 | **Defensa** | 200g | 0.5 | 0.6 | Patrullar alrededor del edificio objetivo hasta que expire el temporizador |
 | **Advertencia** | 50g de tarifa | — | — | Marca un punto como zona vedada: nunca se acepta ni se paga; los héroes por debajo del nivel 8 se mantienen alejados de todo lo que esté a menos de 25 casillas de él |
@@ -38,13 +38,13 @@ description: "¿Por qué nadie acepta el encargo?"
 ## Consejos Estratégicos
 
 1. **Comienza con Recompensas de Exploración al principio** — necesitas despejar la niebla de guerra para localizar enemigos y recursos
-2. **Coloca Recompensas de Eliminación cerca de Fortalezas Enemigas** — guía a los aventureros para destruir amenazas
-3. **Coloca Recompensas de Defensa cerca de edificios importantes** — las aceptan otros aventureros; los Guardias ya patrullan allí sin ellas
-4. **Ajusta las recompensas según la personalidad de los aventureros** — no necesitas pagar de más por cada recompensa
+2. **Coloca Recompensas de Eliminación cerca de Fortalezas Enemigas** — guía a los héroes para destruir amenazas
+3. **Coloca Recompensas de Defensa cerca de edificios importantes** — las aceptan otros héroes; los Guardias ya patrullan allí sin ellas
+4. **Ajusta las recompensas según la personalidad de los héroes** — no necesitas pagar de más por cada recompensa
 
-## Cómo Eligen los Aventureros las Recompensas
+## Cómo Eligen los Héroes las Recompensas
 
-Los aventureros calculan el atractivo basándose en su **personalidad** y los **atributos de la recompensa**:
+Los héroes calculan el atractivo basándose en su **personalidad** y los **atributos de la recompensa**:
 
 - **El pago**, según la codicia del héroe
 - **La fama**, según su gloria
@@ -53,24 +53,24 @@ Los aventureros calculan el atractivo basándose en su **personalidad** y los **
 - **La distancia**, que resta
 - **La salud baja**, que resta
 
-Las recompensas y la distancia se escalan según el nivel del aventurero, y algunas recompensas se rechazan de entrada (una recompensa inferior a nivel × 20 de oro, un marcador de Advertencia o una recompensa dentro de una zona de advertencia para héroes por debajo del nivel 8). Cuánto cuenta cada parte está en la página de [Aventureros](adventurers.md).
+Las recompensas y la distancia se escalan según el nivel del héroe, y algunas recompensas se rechazan de entrada (una recompensa inferior a nivel × 20 de oro, un marcador de Advertencia o una recompensa dentro de una zona de advertencia para héroes por debajo del nivel 8). Cuánto cuenta cada parte está en la página de [Héroes](adventurers.md).
 
 :::tip[Consejos Prácticos]
 - Los **Exploradores** tienen alta curiosidad y son los más adecuados para Recompensas de Exploración
 - Los **Guerreros** tienen alta gloria y son los más adecuados para Recompensas de Eliminación
 - Los **Guardias** nunca aceptan recompensas: patrullan tus edificios y acuden a cualquiera que sea atacado
-- Aumentar la recompensa puede persuadir a aventureros reacios a aceptarla
+- Aumentar la recompensa puede persuadir a héroes reacios a aceptarla
 :::
 
 ## Mecánicas de Recompensa de Defensa
 
-Las Recompensas de Defensa requieren que los aventureros **patrullen continuamente** cerca del objetivo:
+Las Recompensas de Defensa requieren que los héroes **patrullen continuamente** cerca del objetivo:
 
 | Ajuste | Valor |
 |--------|-------|
 | Tiempo de patrulla requerido | 12 segundos |
 
-Después de aceptar una Recompensa de Defensa, el aventurero patrulla de ida y vuelta cerca del objetivo. Una vez acumulado suficiente tiempo de patrulla, la recompensa se completa: los héroes que están en su puesto se la reparten, y cada uno gana 25 XP si un enemigo llegó a la vista durante la guardia.
+Después de aceptar una Recompensa de Defensa, el héroe patrulla de ida y vuelta cerca del objetivo. Una vez acumulado suficiente tiempo de patrulla, la recompensa se completa: los héroes que están en su puesto se la reparten, y cada uno gana 25 XP si un enemigo llegó a la vista durante la guardia.
 
 ## Mecánicas de Recompensa de Eliminación
 
@@ -79,10 +79,10 @@ Las Recompensas de Eliminación designan un **objetivo específico**:
 - Puede ser un enemigo en particular
 - Puede ser una Fortaleza Enemiga
 
-Una vez que el objetivo es eliminado, la recompensa se completa automáticamente. Los aventureros que aceptaron la recompensa priorizarán viajar a la ubicación del objetivo.
+Una vez que el objetivo es eliminado, la recompensa se completa automáticamente. Los héroes que aceptaron la recompensa priorizarán viajar a la ubicación del objetivo.
 
 - La recompensa se reparte a partes iguales entre los héroes que la aceptaron y están a menos de 20 casillas del objetivo, y cada uno de ellos gana 30 XP; ningún rasgo la aumenta
-- Contra una Fortaleza Enemiga, los aventureros se reúnen primero a unas 22 casillas, del lado del Castillo, y atacan juntos cuando han llegado entre 2 y 5 de ellos (según el tamaño de la fortaleza), o 24 segundos después de que el primer aventurero acepte la recompensa
+- Contra una Fortaleza Enemiga, los héroes se reúnen primero a unas 22 casillas, del lado del Castillo, y atacan juntos cuando han llegado entre 2 y 5 de ellos (según el tamaño de la fortaleza), o 24 segundos después de que el primer héroe acepte la recompensa
 
 ## Reglas de las misiones
 

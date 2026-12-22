@@ -1,5 +1,5 @@
 ---
-title: "Nhà phiêu lưu"
+title: "Anh hùng"
 description: "Vì sao anh hùng rời nhóm?"
 ---
 
@@ -83,14 +83,14 @@ Mọi lớp anh hùng trong trò chơi, viết từ dữ liệu của nó: sáu 
 
 ## Hệ thống tính cách
 
-Mỗi nhà phiêu lưu có bốn giá trị tính cách (0.0 – 1.0) ảnh hưởng đến việc họ có nhận lệnh truy nã hay không:
+Mỗi anh hùng có bốn giá trị tính cách (0.0 – 1.0) ảnh hưởng đến việc họ có nhận lệnh truy nã hay không:
 
 | Đặc điểm | Hiệu ứng |
 |-----------|----------|
-| **Tham lam** | Giá trị cao nghĩa là nhà phiêu lưu quan tâm nhiều hơn đến phần thưởng |
-| **An toàn** | Giá trị cao nghĩa là nhà phiêu lưu tránh nguy hiểm |
-| **Vinh quang** | Giá trị cao nghĩa là nhà phiêu lưu thích nhiệm vụ chiến đấu |
-| **Ham khám phá** | Giá trị cao nghĩa là nhà phiêu lưu thích khám phá |
+| **Tham lam** | Giá trị cao nghĩa là anh hùng quan tâm nhiều hơn đến phần thưởng |
+| **An toàn** | Giá trị cao nghĩa là anh hùng tránh nguy hiểm |
+| **Vinh quang** | Giá trị cao nghĩa là anh hùng thích nhiệm vụ chiến đấu |
+| **Ham khám phá** | Giá trị cao nghĩa là anh hùng thích khám phá |
 
 Phần chi tiết của anh hùng ghi mỗi giá trị bằng một từ: dưới 0,35 là **thấp**, dưới 0,7 là **vừa**, từ 0,7 trở lên là **cao**.
 
@@ -105,7 +105,7 @@ Phần chi tiết của anh hùng ghi mỗi giá trị bằng một từ: dướ
 - Phần thưởng dưới **cấp × 20** vàng bị từ chối ngay
 - Vệ binh không bao giờ nhận truy nã: thay vào đó họ tuần tra thành
 - Anh hùng dưới cấp 8 từ chối các lệnh truy nã nằm trong vùng cảnh báo
-- Nhà phiêu lưu nhận lệnh truy nã có điểm cao nhất, nếu điểm đó trên 0.1
+- Anh hùng nhận lệnh truy nã có điểm cao nhất, nếu điểm đó trên 0.1
 
 ## Hệ thống trạng thái
 
@@ -113,11 +113,11 @@ Phần chi tiết của anh hùng cho biết nó đang làm gì. Từ **Rảnh r
 
 ## Hệ thống trọ
 
-- Khi máu thấp, nhà thám hiểm đi nghỉ và hồi phục ở nơi gần nhất còn chỗ: hội của chính mình (hội đã chiêu mộ họ, hoặc hội họ chuyển đến), quán trọ hoặc trại hoang. Lâu đài chỉ cho anh hùng không có hội ngủ lại; ai có hội đã đầy thì chờ giường ở đó. Giữa những nơi gần ngang nhau, hội của mình được chọn trước (tính như gần hơn 8 ô); kẻ chạy thoát thân thì đến nơi gần nhất
-- Nhà phiêu lưu đang nghỉ vào trạng thái **Đang nghỉ**: biến mất khỏi bản đồ và trở nên bất tử
+- Khi máu thấp, anh hùng đi nghỉ và hồi phục ở nơi gần nhất còn chỗ: hội của chính mình (hội đã chiêu mộ họ, hoặc hội họ chuyển đến), quán trọ hoặc trại hoang. Lâu đài chỉ cho anh hùng không có hội ngủ lại; ai có hội đã đầy thì chờ giường ở đó. Giữa những nơi gần ngang nhau, hội của mình được chọn trước (tính như gần hơn 8 ô); kẻ chạy thoát thân thì đến nơi gần nhất
+- Anh hùng đang nghỉ vào trạng thái **Đang nghỉ**: biến mất khỏi bản đồ và trở nên bất tử
 - Mỗi công trình có thể chứa tối đa **3** người trọ
 - Nếu công trình bị phá hủy, tất cả người trọ bên trong lập tức được thả ra
-- Nhà phiêu lưu tự động rời trọ khi HP hồi đầy
+- Anh hùng tự động rời trọ khi HP hồi đầy
 
 ## Hệ thống lên cấp
 
@@ -150,9 +150,9 @@ Một anh hùng không có việc gì làm sẽ cân nhắc mọi lựa chọn v
 - Tính cách, tốc độ và đường lui ảnh hưởng đến cơn thịnh nộ. Anh hùng nổi giận sẽ không chạy. Hãy bảo vệ tân binh bằng sắc lệnh.
 - **Đọc hiểu anh hùng**: bảng thông tin anh hùng cho biết họ đang làm gì và vì sao, đang đi đâu, cần gì, và thái độ với từng lệnh truy nã đang mở: đang trên đường, đang bận, hoặc lý do từ chối cùng mức thưởng sẽ khiến họ đổi ý. Bảng thông tin lệnh truy nã nhóm các anh hùng theo những lý do đó, người dễ thuyết phục nhất xếp trước. Cuối bảng là lịch sử của anh hùng, tám việc gần nhất kèm giờ trong trò chơi: trang bị đã mua và những gì đã học, các lệnh truy nã đã nhận và điều khiến nó quyết định (tiền công, đã có người khác nhận, hoặc những gì nó nhớ), được trả bao nhiêu và cùng với ai, ai đã tới giúp khi nó bị thương nặng, và khi nào nó quay về nhà.
 
-## Nhà thám hiểm và các phe
+## Anh hùng và các phe
 
-Thành viên hội nổi loạn, kẻ phản bội và gián điệp loài người dùng cùng nghề, kỹ năng đã học, trang bị và thuốc với nhà thám hiểm được tuyển. Họ chiến đấu và hỗ trợ theo quan hệ phe, dùng tiền và vật tư hữu hạn của hội mình, rồi hồi phục tại trại còn tồn tại. Kẻ phản bội giữ tên và lịch sử; phe của gián điệp chưa lộ diện được ghi là chưa rõ. Anh hùng bên ngoài không dùng chung nghiên cứu hay chỉ tiêu tuyển quân của vương quốc. Cọ anh hùng trong trình chỉnh sửa đặt được nhà thám hiểm của vương quốc, đồng minh, trung lập hoặc thù địch.
+Thành viên hội nổi loạn, kẻ phản bội và gián điệp loài người dùng cùng nghề, kỹ năng đã học, trang bị và thuốc với anh hùng được tuyển. Họ chiến đấu và hỗ trợ theo quan hệ phe, dùng tiền và vật tư hữu hạn của hội mình, rồi hồi phục tại trại còn tồn tại. Kẻ phản bội giữ tên và lịch sử; phe của gián điệp chưa lộ diện được ghi là chưa rõ. Anh hùng bên ngoài không dùng chung nghiên cứu hay chỉ tiêu tuyển quân của vương quốc. Cọ anh hùng trong trình chỉnh sửa đặt được anh hùng của vương quốc, đồng minh, trung lập hoặc thù địch.
 
 **Gấu nâu · Chim ưng săn mồi** — Gọi một chó săn. Từ cấp 8 chọn chim ưng linh hoạt khi gặp địch đánh xa, gấu khỏe khi gặp giáp nặng hoặc nhóm từ ba, còn lại chọn chó săn. Chung giới hạn 12 đơn vị triệu hồi trên bản đồ; theo chủ trên đất đi được, không tốn phí duy trì, không để lại chiến lợi phẩm và không sang nhiệm vụ mới.
 

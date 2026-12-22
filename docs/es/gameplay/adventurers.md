@@ -1,5 +1,5 @@
 ---
-title: "Aventureros"
+title: "Héroes"
 description: "¿Por qué se separa un héroe del grupo?"
 ---
 
@@ -83,14 +83,14 @@ Todas las clases de héroe del juego, escritas a partir de sus datos: las seis q
 
 ## Sistema de Personalidad
 
-Cada aventurero tiene cuatro valores de personalidad (0.0 – 1.0) que influyen en si aceptan recompensas:
+Cada héroe tiene cuatro valores de personalidad (0.0 – 1.0) que influyen en si aceptan recompensas:
 
 | Rasgo | Efecto |
 |-------|--------|
-| **Codicia** | Valores más altos significan que el aventurero se preocupa más por la recompensa |
-| **Seguridad** | Valores más altos significan que el aventurero evita el peligro |
-| **Gloria** | Valores más altos significan que el aventurero prefiere misiones de combate |
-| **Curiosidad** | Valores más altos significan que el aventurero prefiere la exploración |
+| **Codicia** | Valores más altos significan que el héroe se preocupa más por la recompensa |
+| **Seguridad** | Valores más altos significan que el héroe evita el peligro |
+| **Gloria** | Valores más altos significan que el héroe prefiere misiones de combate |
+| **Curiosidad** | Valores más altos significan que el héroe prefiere la exploración |
 
 Los detalles de un héroe muestran cada valor con una palabra: **baja** por debajo de 0,35, **moderada** hasta 0,7 y **alta** desde 0,7.
 
@@ -105,7 +105,7 @@ Los detalles de un héroe muestran cada valor con una palabra: **baja** por deba
 - Una recompensa inferior a **nivel × 20** de oro se rechaza de entrada
 - Los Guardias nunca aceptan recompensas: patrullan la ciudad en su lugar
 - Los héroes por debajo del nivel 8 rechazan las recompensas dentro de una zona de advertencia
-- Un aventurero acepta la recompensa con mayor puntuación, si esta supera 0.1
+- Un héroe acepta la recompensa con mayor puntuación, si esta supera 0.1
 
 ## Sistema de Estados
 
@@ -113,11 +113,11 @@ Los detalles de un héroe dicen qué está haciendo. Desde **Inactivo** sale **Y
 
 ## Sistema de Alojamiento
 
-- Los aventureros van a descansar y curarse con poca vida al lugar más cercano con sitio: su propio gremio (el que los reclutó o al que se mudaron), una posada o un campamento salvaje. El castillo solo acoge a un héroe sin gremio; el que tiene el gremio lleno espera allí una cama. Entre lugares casi igual de cerca, su propio gremio va primero (cuenta 8 casillas más cerca); el que huye para salvar la vida toma el más cercano
-- Los aventureros alojados aparecen como **Descansando**: desaparecen del mapa y se vuelven invulnerables
+- Los héroes van a descansar y curarse con poca vida al lugar más cercano con sitio: su propio gremio (el que los reclutó o al que se mudaron), una posada o un campamento salvaje. El castillo solo acoge a un héroe sin gremio; el que tiene el gremio lleno espera allí una cama. Entre lugares casi igual de cerca, su propio gremio va primero (cuenta 8 casillas más cerca); el que huye para salvar la vida toma el más cercano
+- Los héroes alojados aparecen como **Descansando**: desaparecen del mapa y se vuelven invulnerables
 - Cada edificio puede alojar hasta **3** huéspedes
 - Si un edificio es destruido, todos los huéspedes en su interior son liberados inmediatamente
-- Los aventureros abandonan el alojamiento automáticamente una vez que su HP se restaura por completo
+- Los héroes abandonan el alojamiento automáticamente una vez que su HP se restaura por completo
 
 ## Sistema de Nivelación
 
@@ -150,9 +150,9 @@ Un héroe sin nada que hacer compara todo lo que tiene a su alcance y elige lo m
 - El carácter, la velocidad y la huida influyen en la furia. Un héroe furioso no huye. Protege a los novatos por decreto.
 - **Leer a un héroe**: el panel de un héroe dice qué hace y por qué, adónde va, qué necesita y cuál es su postura ante cada misión abierta: en camino, ocupado o el motivo por el que la rechazó, con la recompensa que le haría cambiar de idea. El panel de una misión agrupa a los héroes por esos motivos, los más fáciles de convencer primero. El panel termina con el historial del héroe, sus ocho últimos hechos con la hora de juego de cada uno: el equipo que compró y lo que estudió, las misiones que aceptó y lo que lo decidió (la paga, otros que ya estaban en ella o lo que recuerda), lo que cobró y junto a quién, quién acudió en su ayuda cuando estaba malherido y cuándo volvió a casa.
 
-## Aventureros y facciones
+## Héroes y facciones
 
-Los rebeldes, traidores y espías humanos usan las mismas clases, habilidades aprendidas, equipo y pociones que los aventureros reclutados. Combaten y ayudan según las relaciones entre facciones, gastan el dinero y los suministros limitados de su propio gremio y se recuperan en un campamento que siga en pie. Los traidores conservan su nombre e historia; la facción de un espía no descubierto se muestra como desconocida. Los héroes externos no comparten las investigaciones ni los cupos de reclutamiento de la Corona. El pincel de héroes del editor permite colocar aventureros de la Corona, aliados, neutrales u hostiles.
+Los rebeldes, traidores y espías humanos usan las mismas clases, habilidades aprendidas, equipo y pociones que los héroes reclutados. Combaten y ayudan según las relaciones entre facciones, gastan el dinero y los suministros limitados de su propio gremio y se recuperan en un campamento que siga en pie. Los traidores conservan su nombre e historia; la facción de un espía no descubierto se muestra como desconocida. Los héroes externos no comparten las investigaciones ni los cupos de reclutamiento de la Corona. El pincel de héroes del editor permite colocar héroes de la Corona, aliados, neutrales u hostiles.
 
 **Oso pardo · Halcón cazador** — Llama a un sabueso. Desde nivel 8 elige un halcón ágil ante enemigos a distancia, un oso resistente ante armadura pesada o grupos de tres, y un sabueso en otros casos. Comparten el límite de 12 invocaciones del mapa, siguen al dueño por terreno transitable, no cuestan mantenimiento ni dan botín y no pasan a otra misión.
 
@@ -175,7 +175,7 @@ Los detalles del héroe muestran hasta tres compañeros, el origen del vínculo 
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Combinaciones de combate
 
-Cada prueba independiente empieza con ocho héroes de Nv. 8 y 7000 de oro de capital total que cubren edificios, mejoras necesarias, investigación, una poción por héroe, reactivos o suministros de asedio finitos y 200o por héroe (el resto queda en el tesoro). Los héroes se mueven y lanzan habilidades por su cuenta; guíalos con edificios y misiones. Cada enemigo es veterano o superior y marcha sin ser visto desde lejos; cada prueba dura hasta 20 minutos.
+Cada prueba independiente empieza con ocho héroes de Nv. 8 y 7000 de oro de capital total que cubren edificios, mejoras necesarias, investigación, una poción por héroe, reactivos o suministros de asedio finitos y 200 de oro por héroe (el resto queda en el tesoro). Los héroes se mueven y lanzan habilidades por su cuenta; guíalos con edificios y misiones. Cada enemigo es veterano o superior y marcha sin ser visto desde lejos; cada prueba dura hasta 20 minutos.
 
 #### Resistencia con escudos
 

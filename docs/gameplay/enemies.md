@@ -78,7 +78,7 @@ An enemy takes a turn every 0.8 seconds. Its speed gives it a step every 3 ÷ sp
 
 ### Ranks
 
-As your guild grows (adventurers plus Markets), some monsters spawn with a rank that multiplies their stats and rewards. At most a quarter of the living monsters are ranked, except during a Monster Uprising, when every spawn is at least a Veteran.
+As your guild grows (heroes plus Markets), some monsters spawn with a rank that multiplies their stats and rewards. At most a quarter of the living monsters are ranked, except during a Monster Uprising, when every spawn is at least a Veteran.
 
 | Rank | From a guild size of | Chance | HP | ATK | DEF | XP | Gold | Vision |
 |------|---------------------|--------|----|-----|-----|----|------|--------|
@@ -91,15 +91,15 @@ As your guild grows (adventurers plus Markets), some monsters spawn with a rank 
 ### Roaming
 
 - Enemies wander near their spawn point
-- They have a vision range and will actively chase adventurers they detect
+- They have a vision range and will actively chase heroes they detect
 - Each enemy decides afresh where to roam about every 0.8 seconds
 
 ### Target Priority
 
 Enemies attack targets in the following order:
 
-1. **Combat-ready adventurers** (non-pacifists)
-2. **Builders** (pacifist adventurers)
+1. **Combat-ready heroes** (non-pacifists)
+2. **Builders** (pacifist heroes)
 3. **Arrow towers** (threatening buildings)
 4. **Castle**
 5. **Other buildings**
@@ -112,8 +112,8 @@ When an invasion event triggers, enemies head straight for the player's castle a
 
 | Setting | Value |
 |---------|-------|
-| Spawn interval | 35 seconds of game time, 1 second less per adventurer or Market, at least 5 seconds (halved in Defend campaign levels) |
-| Maximum count | Twice the number of adventurers and Markets (adjustable in difficulty settings), shrinking as Enemy Strongholds are razed to as little as 25% |
+| Spawn interval | 35 seconds of game time, 1 second less per hero or Market, at least 5 seconds (halved in Defend campaign levels) |
+| Maximum count | Twice the number of heroes and Markets (adjustable in difficulty settings), shrinking as Enemy Strongholds are razed to as little as 25% |
 | Base minimum | At least 6 enemies |
 
 Enemies spawn based on **terrain type**:
@@ -128,14 +128,14 @@ Enemies spawn based on **terrain type**:
 - **Moss** — Cave Crawler, Spore Shambler, Mycelid Shaman
 
 :::note[Dragons]
-Dragons and Trolls are the most dangerous enemies (danger level 5). With an attack range of 16, 550 HP, and gouts of flame for projectiles, Dragons are best dealt with using ranged adventurers and arrow towers; the Troll has more HP and attack but must close in.
+Dragons and Trolls are the most dangerous enemies (danger level 5). With an attack range of 16, 550 HP, and gouts of flame for projectiles, Dragons are best dealt with using ranged heroes and arrow towers; the Troll has more HP and attack but must close in.
 :::
 
 ## Dragon Special Mechanics
 
 - **Ranged Attack**: Attack range of 16, breathes gouts of flame
 - **High Mobility**: Speed of 1.4, about two steps every 3 turns: as fast as Giant Rats, Giant Spiders and Bandits; only Harpies and Dire Wolves (a step every turn) are faster
-- **Wide Vision**: 32-tile vision range, able to spot adventurers from a great distance
+- **Wide Vision**: 32-tile vision range, able to spot heroes from a great distance
 - **Evasion**: All enemies have a base 5% dodge rate
 
 **Pressures**: three threats come of how the kingdom is kept, not of a lair. Each is announced a minute ahead in the chronicle and the overview, sends a pack of 3 (never more than 6 of its monsters alive, the same whatever your strength), and is called off when its cause is put right. *Squalor*: a town of 16 buildings with no fountain or garden draws giant rats; each fountain or garden answers for 6 buildings. *The restless dead*: 3 heroes lying dead with no temple rise as skeletons where the last fell; a temple, or reviving them, keeps them down, and a kingdom on the Undead path with an Ossuary takes them as guards instead. *The wilds*: a building more than 60 tiles from the castle with no arrow tower or guard post within 12 draws dire wolves; trading posts do not count, nor a Wilds kingdom's camps. Nothing presses a kingdom in its first 5 minutes, or in a level that does not allow the building that answers it. Orc Warcamps raid what is being built: the nearest site or upgrade under way.

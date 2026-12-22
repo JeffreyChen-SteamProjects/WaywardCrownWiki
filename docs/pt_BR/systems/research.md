@@ -13,7 +13,7 @@ description: "Onde comprar uma pesquisa?"
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Construções](../gameplay/buildings.md)  ·  [Aventureiros](../gameplay/adventurers.md)  ·  [Equipamentos e Lojas](../gameplay/equipment.md)
+[Construções](../gameplay/buildings.md)  ·  [Heróis](../gameplay/adventurers.md)  ·  [Equipamentos e Lojas](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ A pesquisa é comprada no edifício a que pertence: a de uma classe em sua guild
 :::
 
 :::note[Habilidades de Todas as Classes]
-Habilidades marcadas como "Todas as Classes" se aplicam a **todos** os aventureiros e geralmente oferecem o melhor custo-benefício.
+Habilidades marcadas como "Todas as Classes" se aplicam a **todos** os heróis e geralmente oferecem o melhor custo-benefício.
 :::
 
 ## Leia também

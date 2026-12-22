@@ -1,5 +1,5 @@
 ---
-title: "Abenteurer"
+title: "Helden"
 description: "Warum verlässt ein Held die Gruppe?"
 ---
 
@@ -83,14 +83,14 @@ Jede Heldenklasse des Spiels, aus seinen Daten geschrieben: die sechs, die jedes
 
 ## Persönlichkeitssystem
 
-Jeder Abenteurer hat vier Persönlichkeitswerte (0,0 – 1,0), die beeinflussen, ob er Aufträge annimmt:
+Jeder Held hat vier Persönlichkeitswerte (0,0 – 1,0), die beeinflussen, ob er Aufträge annimmt:
 
 | Eigenschaft | Effekt |
 |-------------|--------|
-| **Gier** | Höhere Werte bedeuten, dass der Abenteurer mehr Wert auf die Belohnung legt |
-| **Sicherheit** | Höhere Werte bedeuten, dass der Abenteurer Gefahren meidet |
-| **Ruhm** | Höhere Werte bedeuten, dass der Abenteurer Kampfmissionen bevorzugt |
-| **Neugier** | Höhere Werte bedeuten, dass der Abenteurer Erkundung bevorzugt |
+| **Gier** | Höhere Werte bedeuten, dass der Held mehr Wert auf die Belohnung legt |
+| **Sicherheit** | Höhere Werte bedeuten, dass der Held Gefahren meidet |
+| **Ruhm** | Höhere Werte bedeuten, dass der Held Kampfmissionen bevorzugt |
+| **Neugier** | Höhere Werte bedeuten, dass der Held Erkundung bevorzugt |
 
 In den Details eines Helden steht jeder Wert als Wort: **schwach** unter 0,35, **mäßig** bis 0,7, **stark** ab 0,7.
 
@@ -105,7 +105,7 @@ In den Details eines Helden steht jeder Wert als Wort: **schwach** unter 0,35, *
 - Eine Belohnung unter **Stufe × 20** Gold wird von vornherein abgelehnt
 - Wachen nehmen nie Aufträge an, sie patrouillieren stattdessen in der Stadt
 - Helden unter Stufe 8 lehnen Aufträge innerhalb einer Warnzone ab
-- Ein Abenteurer nimmt den Auftrag mit dem höchsten Wert an, sofern dieser über 0,1 liegt
+- Ein Held nimmt den Auftrag mit dem höchsten Wert an, sofern dieser über 0,1 liegt
 
 ## Zustandssystem
 
@@ -113,11 +113,11 @@ Die Details eines Helden sagen, was er gerade tut. Aus **Untätig** bricht er au
 
 ## Unterkunftssystem
 
-- Abenteurer ruhen und heilen sich bei niedrigen LP am nächsten Ort mit Platz aus: in ihrer eigenen Gilde (der, die sie angeworben hat, oder der, in die sie umgezogen sind), einem Gasthaus oder einem Wildlager. Die Burg nimmt nur Helden ohne Gilde auf; wessen Gilde voll ist, wartet dort auf ein Bett. Von etwa gleich nahen Orten kommt die eigene Gilde zuerst (sie zählt 8 Felder näher); wer um sein Leben läuft, nimmt den nächsten
-- Untergebrachte Abenteurer wechseln in den Zustand **Rastet**: Sie verschwinden von der Karte und werden unverwundbar
+- Helden ruhen und heilen sich bei niedrigen LP am nächsten Ort mit Platz aus: in ihrer eigenen Gilde (der, die sie angeworben hat, oder der, in die sie umgezogen sind), einem Gasthaus oder einem Wildlager. Die Burg nimmt nur Helden ohne Gilde auf; wessen Gilde voll ist, wartet dort auf ein Bett. Von etwa gleich nahen Orten kommt die eigene Gilde zuerst (sie zählt 8 Felder näher); wer um sein Leben läuft, nimmt den nächsten
+- Untergebrachte Helden wechseln in den Zustand **Rastet**: Sie verschwinden von der Karte und werden unverwundbar
 - Jedes Gebäude kann bis zu **3** Gäste beherbergen
 - Wenn ein Gebäude zerstört wird, werden alle Gäste darin sofort freigelassen
-- Abenteurer verlassen die Unterkunft automatisch, sobald ihre HP vollständig wiederhergestellt sind
+- Helden verlassen die Unterkunft automatisch, sobald ihre HP vollständig wiederhergestellt sind
 
 ## Stufensystem
 
@@ -150,9 +150,9 @@ Ein Held ohne Aufgabe wägt alles ab, was ihm offensteht, und nimmt das Beste: e
 - Charakter, Tempo und Fluchtwege beeinflussen die Wut. Wütende Helden fliehen nicht. Schütze Anfänger per Erlass.
 - **Einen Helden lesen**: Das Panel eines Helden sagt, was er gerade tut und warum, wohin er geht, was er braucht und wie er zu jedem offenen Auftrag steht: unterwegs, beschäftigt oder der Grund, aus dem er ablehnte, samt der Belohnung, die ihn umstimmen würde. Das Panel eines Auftrags listet die Helden nach diesen Gründen, die am leichtesten zu gewinnenden zuerst. Das Panel endet mit dem Werdegang des Helden, seinen letzten acht Taten samt Spielzeit: die gekaufte Ausrüstung und das Studium, die angenommenen Aufträge und was den Ausschlag gab (der Lohn, andere, die schon dabei waren, oder seine Erinnerungen), was er erhielt und an wessen Seite, wer ihm schwer verwundet zu Hilfe kam und wann er umkehrte.
 
-## Abenteurer und Fraktionen
+## Helden und Fraktionen
 
-Rebellen, Überläufer und menschliche Spione nutzen dieselben Klassen, erlernten Fähigkeiten, Ausrüstung und Tränke wie rekrutierte Abenteurer. Ihre Fraktionsbeziehungen bestimmen Kampf und Unterstützung. Sie verbrauchen das begrenzte Geld und die Vorräte ihrer eigenen Gilde und erholen sich in einem bestehenden Lager. Überläufer behalten Namen und Geschichte; bei unenttarnten Spionen bleibt die Fraktion unbekannt. Fremde Helden teilen weder Forschung noch Rekrutierungsplätze der Krone. Der Heldenpinsel im Editor setzt königliche, verbündete, neutrale oder feindliche Abenteurer.
+Rebellen, Überläufer und menschliche Spione nutzen dieselben Klassen, erlernten Fähigkeiten, Ausrüstung und Tränke wie rekrutierte Helden. Ihre Fraktionsbeziehungen bestimmen Kampf und Unterstützung. Sie verbrauchen das begrenzte Geld und die Vorräte ihrer eigenen Gilde und erholen sich in einem bestehenden Lager. Überläufer behalten Namen und Geschichte; bei unenttarnten Spionen bleibt die Fraktion unbekannt. Fremde Helden teilen weder Forschung noch Rekrutierungsplätze der Krone. Der Heldenpinsel im Editor setzt königliche, verbündete, neutrale oder feindliche Helden.
 
 **Braunbär · Jagdfalke** — Ruft einen Hund. Ab Stufe 8 wird gegen Fernkämpfer ein wendiger Falke, gegen schwere Rüstung oder Gruppen ab drei ein kräftiger Bär gewählt, sonst ein Hund. Alle teilen das Kartenlimit von 12 Beschworenen, folgen auf begehbarem Boden, kosten keinen Unterhalt, geben keine Beute und bleiben beim Missionswechsel zurück.
 

@@ -65,7 +65,7 @@ Kampagnen werden im Tab „Kampagnen“ der Kartenverwaltung (Schaltfläche **Ka
 - **Siegbedingungen** — Siegbedingungen für jedes Level festlegen, einschließlich des Festungstyps für *Jedes Bauwerk einer Art zerstören*
 - **Handlungstext** — Einleitungs- und Abschlusstext festlegen
 - **Startressourcen** — Das Anfangsgold für jedes Level festlegen
-- **Übernahme** — Gold, Abenteurer und Forschung aus dem vorherigen Level behalten
+- **Übernahme** — Gold, Helden und Forschung aus dem vorherigen Level behalten
 - **Gebäudebeschränkungen** — Einschränken, welche Gebäudetypen der Spieler nutzen darf
 - **Auslöser** — Skriptnachrichten und Gebäudefreischaltungen für ein Level
 - **Königreichsfelder** — Burgstufe des Levels zu Beginn, Zeitlimit, der Rat der Besprechung und bis zu zwei optionale Funde
@@ -109,7 +109,7 @@ Eine Kampagne hält ihren Namen, Autor und ihre Beschreibung, die Einstellungen 
 
 Sechzehn Dekorationen kosten pauschal 10, 25 oder 50 Gold pro Stück. Acht Straßenstile sind kostenlos. Verschieben, Drehen und Umfärben kosten nichts; beim Entfernen wird die Hälfte des Kaufpreises pro Objekt abgerundet erstattet.
 
-Rein kosmetisch: keine Dienste, Kollision, Einkünfte oder Kampfboni. Verschieben und Drehen sind kostenlos.
+Dekoration: keine Dienste, Kollision, Einkünfte oder Kampfboni, aber jedes Stück sieht ein wenig um sich herum. Verschieben und Drehen sind kostenlos.
 
 Brunnen, Gärten und Glockentürme erscheinen mit Symbol und Preis unter Stadtverschönerung → Dekorationen. Bei Auswahl gelten die normale Gebäudeplatzierung sowie bisherige Effekte, Preise und Freischaltregeln. Die Standardstraße findest du unter Kostenlose Straßen.
 

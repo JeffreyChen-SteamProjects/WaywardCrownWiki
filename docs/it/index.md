@@ -23,7 +23,7 @@ Inizia con una caserma e una bandiera di esplorazione. Scegli la domanda più vi
 ## Sistema di taglie
 
 - **[Perché nessuno accetta la taglia?](gameplay/bounties.md)** · Sistema di taglie
-- **[Perché un eroe lascia il gruppo?](gameplay/adventurers.md)** · Avventurieri
+- **[Perché un eroe lascia il gruppo?](gameplay/adventurers.md)** · Eroi
 - **[C’è una via di fuga?](systems/combat.md)** · Sistema di combattimento
 - **[Quale nemico è più pericoloso?](gameplay/enemies.md)** · Nemici
 - **[Come fermo le incursioni?](systems/enemy-buildings.md)** · Roccaforti nemiche

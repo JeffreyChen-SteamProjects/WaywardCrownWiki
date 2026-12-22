@@ -1,5 +1,5 @@
 ---
-title: "Poszukiwacze przygód"
+title: "Bohaterowie"
 description: "Dlaczego bohater opuszcza grupę?"
 ---
 
@@ -83,14 +83,14 @@ Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje
 
 ## System osobowości
 
-Każdy poszukiwacz przygód ma cztery wartości osobowości (0,0 – 1,0), które wpływają na przyjmowanie zleceń:
+Każdy bohater ma cztery wartości osobowości (0,0 – 1,0), które wpływają na przyjmowanie zleceń:
 
 | Cecha | Efekt |
 |-------|-------|
-| **Chciwość** | Wyższe wartości oznaczają, że poszukiwacz przygód bardziej interesuje się nagrodą |
-| **Bezpieczeństwo** | Wyższe wartości oznaczają, że poszukiwacz przygód unika niebezpieczeństwa |
-| **Chwała** | Wyższe wartości oznaczają, że poszukiwacz przygód preferuje misje bojowe |
-| **Ciekawość** | Wyższe wartości oznaczają, że poszukiwacz przygód preferuje eksplorację |
+| **Chciwość** | Wyższe wartości oznaczają, że bohater bardziej interesuje się nagrodą |
+| **Bezpieczeństwo** | Wyższe wartości oznaczają, że bohater unika niebezpieczeństwa |
+| **Chwała** | Wyższe wartości oznaczają, że bohater preferuje misje bojowe |
+| **Ciekawość** | Wyższe wartości oznaczają, że bohater preferuje eksplorację |
 
 Szczegóły bohatera podają każdą wartość słowem: **niska** poniżej 0,35, **umiarkowana** do 0,7, **wysoka** od 0,7.
 
@@ -113,11 +113,11 @@ Szczegóły bohatera mówią, co właśnie robi. Ze stanu **Bezczynny** wyrusza:
 
 ## System kwater
 
-- Przy niskim zdrowiu poszukiwacze przygód odpoczywają i leczą się w najbliższym miejscu z wolnym łóżkiem: we własnej gildii (tej, która ich zwerbowała, albo tej, do której się przenieśli), w gospodzie lub w dzikim obozie. Zamek przyjmuje tylko bohatera bez gildii; ten, czyja gildia jest pełna, czeka tam na łóżko. Spośród miejsc niemal równie bliskich najpierw jest własna gildia (liczy się jako 8 pól bliżej); uciekający, by ratować życie, bierze najbliższe
-- Poszukiwacze przygód w kwaterach wchodzą w stan **Odpoczywa**: znikają z mapy i stają się nietykalni
+- Przy niskim zdrowiu bohaterowie odpoczywają i leczą się w najbliższym miejscu z wolnym łóżkiem: we własnej gildii (tej, która ich zwerbowała, albo tej, do której się przenieśli), w gospodzie lub w dzikim obozie. Zamek przyjmuje tylko bohatera bez gildii; ten, czyja gildia jest pełna, czeka tam na łóżko. Spośród miejsc niemal równie bliskich najpierw jest własna gildia (liczy się jako 8 pól bliżej); uciekający, by ratować życie, bierze najbliższe
+- Bohaterowie w kwaterach wchodzą w stan **Odpoczywa**: znikają z mapy i stają się nietykalni
 - Każdy budynek może pomieścić do **3** gości
 - Jeśli budynek zostanie zniszczony, wszyscy goście w środku są natychmiast uwalniani
-- Poszukiwacze przygód automatycznie opuszczają kwatery, gdy ich HP zostanie w pełni odzyskane
+- Bohaterowie automatycznie opuszczają kwatery, gdy ich HP zostanie w pełni odzyskane
 
 ## System poziomów
 
@@ -150,7 +150,7 @@ Bohater, który nie ma nic do roboty, porównuje wszystko, co może zrobić, i w
 - Charakter, szybkość i droga ucieczki wpływają na szał. Rozwścieczony bohater nie ucieka. Chroń nowicjuszy dekretem.
 - **Czytanie bohatera**: panel bohatera mówi, co robi i dlaczego, dokąd idzie, czego potrzebuje i jak odnosi się do każdego otwartego zlecenia: w drodze, zajęty albo powód odmowy wraz z nagrodą, która zmieniłaby jego zdanie. Panel zlecenia grupuje bohaterów według tych powodów, najłatwiejszych do przekonania na początku. Panel kończą dzieje bohatera, osiem ostatnich czynów z czasem gry każdego: kupiony ekwipunek i nauka, przyjęte zlecenia i to, co przeważyło (zapłata, inni, którzy już się go podjęli, albo to, co pamięta), ile dostał i u czyjego boku, kto przyszedł mu z pomocą, gdy był ciężko ranny, i kiedy zawrócił do domu.
 
-## Poszukiwacze przygód i frakcje
+## Bohaterowie i frakcje
 
 Buntownicy, zdrajcy i ludzcy szpiedzy używają tych samych klas, poznanych umiejętności, wyposażenia i mikstur co zwerbowani bohaterowie. Walczą i wspierają zgodnie z relacjami frakcji, korzystają z ograniczonych funduszy i zapasów swojej gildii oraz odpoczywają w ocalałym obozie. Zdrajca zachowuje imię i historię; frakcja nierozpoznanego szpiega pozostaje nieznana. Obcy bohaterowie nie korzystają z badań ani miejsc rekrutacji Korony. Pędzel bohaterów w edytorze pozwala umieszczać bohaterów Korony, przyjaznych, neutralnych lub wrogich.
 

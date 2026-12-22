@@ -23,7 +23,7 @@ description: "王国で何が起きていますか？"
 ## 依頼システム
 
 - **[依頼を誰も受けないのはなぜ？](gameplay/bounties.md)** · 依頼システム
-- **[仲間と離れた理由は？](gameplay/adventurers.md)** · 冒険者
+- **[仲間と離れた理由は？](gameplay/adventurers.md)** · 英雄
 - **[この戦いから逃げ切れる？](systems/combat.md)** · 戦闘システム
 - **[どの敵が危険？](gameplay/enemies.md)** · 敵
 - **[襲撃を止めるには？](systems/enemy-buildings.md)** · 敵の拠点

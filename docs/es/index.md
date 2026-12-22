@@ -23,7 +23,7 @@ Empieza con un cuartel y una bandera de exploración. Busca la pregunta que mejo
 ## Sistema de Recompensas
 
 - **[¿Por qué nadie acepta el encargo?](gameplay/bounties.md)** · Sistema de Recompensas
-- **[¿Por qué se separa un héroe del grupo?](gameplay/adventurers.md)** · Aventureros
+- **[¿Por qué se separa un héroe del grupo?](gameplay/adventurers.md)** · Héroes
 - **[¿Hay una salida segura?](systems/combat.md)** · Sistema de Combate
 - **[¿Qué enemigo es más peligroso?](gameplay/enemies.md)** · Enemigos
 - **[¿Cómo detengo los asaltos?](systems/enemy-buildings.md)** · Fortalezas Enemigas

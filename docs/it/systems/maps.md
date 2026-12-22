@@ -56,7 +56,7 @@ Scegli un lavoro, poi clicca una casella o trascina sulla mappa.
 | **Steppa erbosa** | Sì | 1 | In piano | Ratto gigante, Bandito, Arpia |
 
 :::tip[Costo di movimento]
-Numeri più bassi significano movimento più rapido. Strada e Città hanno il costo di movimento più basso (1), mentre Montagna e Palude hanno il più alto (3). Sfruttare bene le strade può migliorare notevolmente l'efficienza degli spostamenti degli avventurieri.
+Numeri più bassi significano movimento più rapido. Strada e Città hanno il costo di movimento più basso (1), mentre Montagna e Palude hanno il più alto (3). Sfruttare bene le strade può migliorare notevolmente l'efficienza degli spostamenti degli eroi.
 :::
 
 ## Forzieri del tesoro
@@ -67,7 +67,7 @@ Numeri più bassi significano movimento più rapido. Strada e Città hanno il co
 | Intervallo d'oro | 20 ~ 55o |
 | Posizione | Aree percorribili al di fuori delle Città |
 
-Gli avventurieri raccolgono automaticamente i forzieri del tesoro quando ci camminano sopra. Con l'abilità di ricerca "Senso del tesoro", l'oro è aumentato del +50%. Un forziere aperto resta dov'era, col coperchio rovesciato, per due minuti di gioco, poi scompare. Non impedisce di costruire, e l'edificio che vi viene posto sopra lo toglie.
+Gli eroi raccolgono automaticamente i forzieri del tesoro quando ci camminano sopra. Con l'abilità di ricerca "Senso del tesoro", l'oro è aumentato del +50%. Un forziere aperto resta dov'era, col coperchio rovesciato, per due minuti di gioco, poi scompare. Non impedisce di costruire, e l'edificio che vi viene posto sopra lo toglie.
 
 ## Specifiche della mappa
 

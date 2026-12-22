@@ -19,7 +19,7 @@ description: "¿Cuándo llega el dinero al tesoro?"
 
 ## Comportamiento de Compra
 
-Los aventureros compran automáticamente cuando se detienen a menos de 7 casillas de un **Mercado** o una **Herrería**.
+Los héroes compran automáticamente cuando se detienen a menos de 7 casillas de un **Mercado** o una **Herrería**.
 
 En un Mercado, en este orden:
 
@@ -33,12 +33,12 @@ En una Herrería, compran el **siguiente** nivel de arma y el siguiente nivel de
 **Solo las tiendas venden.** El castillo, los gremios y las posadas no venden nada: un héroe que necesita equipo o pociones camina hasta una Herrería o un Mercado (véase *El oro del reino* más abajo).
 
 :::note[Ingresos por Impuestos]
-Siempre que los aventureros gastan oro (equipamiento, pociones, estudio) o lo ganan (eliminaciones, cofres), el **20%** de la cantidad es el impuesto del tesoro: el 30% durante una Subida de impuestos y nada durante un Mercado negro. Espera en la caja del edificio donde se gastó hasta que un recaudador lo lleva al castillo.
+Siempre que los héroes gastan oro (equipamiento, pociones, estudio) o lo ganan (eliminaciones, cofres), el **20%** de la cantidad es el impuesto del tesoro: el 30% durante una Subida de impuestos y nada durante un Mercado negro. Espera en la caja del edificio donde se gastó hasta que un recaudador lo lleva al castillo.
 :::
 
 ## Sistema de Equipamiento
 
-Los aventureros pueden comprar armas y armaduras en la **Herrería**:
+Los héroes pueden comprar armas y armaduras en la **Herrería**:
 
 | Equipamiento | Efecto por Nivel | Fórmula de Precio | Nivel Máx |
 |--------------|------------------|--------------------|-----------|
@@ -46,7 +46,7 @@ Los aventureros pueden comprar armas y armaduras en la **Herrería**:
 | **Armadura** | +2 DEF / nivel | 100g × nivel | 3 (requiere Herrería del mismo nivel) |
 
 :::note[Requisito de Nivel de Herrería]
-Una Herrería Nv.1 solo puede vender equipamiento Nv.1. Para dar mejor equipamiento a tus aventureros, necesitas mejorar la Herrería.
+Una Herrería Nv.1 solo puede vender equipamiento Nv.1. Para dar mejor equipamiento a tus héroes, necesitas mejorar la Herrería.
 :::
 
 ### Estadísticas Acumulativas de Equipamiento
@@ -65,7 +65,7 @@ Una Herrería Nv.1 solo puede vender equipamiento Nv.1. Para dar mejor equipamie
 |--------|--------|--------|
 | **Poción de Curación** | 100g | Restaura 40 HP |
 
-- Los aventureros pueden llevar hasta **3** pociones
+- Los héroes pueden llevar hasta **3** pociones
 - Se reabastecen automáticamente en las tiendas
 - Se usan cuando el HP cae por debajo del 50%
 
@@ -76,7 +76,7 @@ Una Herrería Nv.1 solo puede vender equipamiento Nv.1. Para dar mejor equipamie
 | **Hierba** | Gratis | Restaura 20 HP |
 
 - Los aldeanos las cultivan junto a sus Casas de aldea; un héroe recoge una hierba crecida al pasar por encima
-- Los aventureros pueden llevar hasta **3** hierbas, además de sus pociones; el panel del héroe muestra cuántas lleva de cada una
+- Los héroes pueden llevar hasta **3** hierbas, además de sus pociones; el panel del héroe muestra cuántas lleva de cada una
 - Por debajo del 50% de HP, el héroe mastica primero una hierba y solo bebe una poción si no le queda ninguna
 - Un héroe sin hierbas ni pociones se desvía hasta 60 casillas por una hierba crecida; uno que va a reponer pociones sin llevar hierbas recoge una por el camino si no está más lejos que el mercado
 
@@ -86,7 +86,7 @@ Una Herrería Nv.1 solo puede vender equipamiento Nv.1. Para dar mejor equipamie
 |--------|--------|--------|
 | **Poción de Velocidad** | 200g | Aumenta la velocidad de movimiento durante 12 segundos |
 
-Solo se vende cuando un Mercado alcanza Nv.2; un aventurero lleva como máximo 2.
+Solo se vende cuando un Mercado alcanza Nv.2; un héroe lleva como máximo 2.
 
 ### Protección contra la Muerte
 
@@ -133,7 +133,7 @@ Los detalles de expedición enlazan tiendas de pociones y descansos accesibles e
 
 Los valores de preparación se actualizan cada pocos segundos; los cambios de miembros, recuperación y salida aparecen de inmediato.
 
-El equipo influye en el daño que los aventureros hostiles causan a las caravanas, los recaudadores y los obreros de la Corona.
+El equipo influye en el daño que los héroes hostiles causan a las caravanas, los recaudadores y los obreros de la Corona.
 
 La Guardia Ósea del Nigromante sigue a su invocador cuando se mueve y vuelve a su lado tras el combate cercano. Sus detalles indican a quién sigue. Los guardias invocados por edificios siguen patrullando su edificio.
 

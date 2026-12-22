@@ -13,7 +13,7 @@ description: "Wo kaufe ich Forschung?"
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
-[Gebäude](../gameplay/buildings.md)  ·  [Abenteurer](../gameplay/adventurers.md)  ·  [Ausrüstung und Läden](../gameplay/equipment.md)
+[Gebäude](../gameplay/buildings.md)  ·  [Helden](../gameplay/adventurers.md)  ·  [Ausrüstung und Läden](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ Forschung wird in dem Gebäude gekauft, zu dem sie gehört: die einer Klasse in 
 :::
 
 :::note[Fähigkeiten für alle Klassen]
-Fähigkeiten mit der Kennzeichnung „Alle Klassen" gelten für **jeden** Abenteurer und bieten in der Regel das beste Preis-Leistungs-Verhältnis.
+Fähigkeiten mit der Kennzeichnung „Alle Klassen" gelten für **jeden** Helden und bieten in der Regel das beste Preis-Leistungs-Verhältnis.
 :::
 
 ## Weiterlesen

@@ -113,9 +113,9 @@ A campaign keeps its name, author and description, every level's settings and on
 
 **Tools**
 
-Choose from 16 decorations at fixed prices of 10, 25 or 50 gold. A lantern signpost or courtyard dovecote costs 10 gold. A harvest cart or brass armillary sphere costs 25 gold. Each has four orientations. Eight road appearances are free. Moving, turning and recolouring are free. Removing an object refunds half its purchase price, rounded down.
+Choose from 16 decorations at fixed prices of 10, 25 or 50g. A lantern signpost or courtyard dovecote costs 10g. A harvest cart or brass armillary sphere costs 25g. Each has four orientations. Eight road appearances are free. Moving, turning and recolouring are free. Removing an object refunds half its purchase price, rounded down.
 
-Visual only: no services, collision, income or combat benefits. Move and rotate for free.
+Decorations: no services, collision, income or combat benefits, but each one sees a little way around it. Move and rotate for free.
 
 Fountains, gardens and belfries appear as icon-and-price entries in the same Town beautification → Decorations list. Selecting one uses normal building placement and retains its functions, prices and unlock restrictions. The standard road is in Free roads.
 

@@ -45,6 +45,9 @@ Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. K
 | Tab do ikony powiadomienia, potem Enter / Delete | Czytaj powiadomienia / odrzuć najnowsze bez myszy |
 | F12 | Wszystkie klawisze w grupach, na stronie po prawej stronie mapy (F12 ponownie ją zamyka) |
 | Ctrl+U / Ctrl+R / Delete | Ulepsz / badaj w / zburz wybrany budynek (Delete dwa razy: pierwsze tylko przygotowuje) |
+| PgUp / PgDown | Przybliż / oddal widok |
+| . | Przenieś widok na zaznaczenie |
+| Lewy klik w puste pole lub Esc | Odznacz (Esc jeszcze raz otwiera menu korony) |
 | W A S D | Przesuwa widok po wybraniu układu W A S D w Ustawieniach > Klawisze (nagrody na 4–8, królewskie czary na Q E R T G). W Ustawieniach > Ogólne można też przesuwać widok przy krawędziach mapy i ustawić jego szybkość |
 | Tab do minimapy, potem strzałki | Przesuwa widok o dziesiątą część mapy |
 | Home | Pokaż zamek |
@@ -89,7 +92,7 @@ Możesz dostosować poniższe parametry, rozpoczynając nową grę:
 
 | Ustawienie | Opis | Domyślnie |
 |-----------|------|-----------|
-| Współczynnik wrogów | Liczba wrogów na poszukiwacza przygód | 2 |
+| Współczynnik wrogów | Liczba wrogów na bohatera | 2 |
 | Mnożnik HP wrogów | Mnożnik HP wrogów | 1.0x |
 | Mnożnik złota | Mnożnik zarobków złota | 1.0x |
 | Twierdze wrogów | Liczba twierdz wrogów na mapie | 3 |

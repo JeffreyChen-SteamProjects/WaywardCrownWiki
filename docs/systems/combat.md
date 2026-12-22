@@ -9,7 +9,7 @@ Compare the enemy’s reach and speed with the route home. A second group on tha
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
-[Adventurers](../gameplay/adventurers.md)  ·  [Enemies](../gameplay/enemies.md)  ·  [Bounty System](../gameplay/bounties.md)
+[Heroes](../gameplay/adventurers.md)  ·  [Enemies](../gameplay/enemies.md)  ·  [Bounty System](../gameplay/bounties.md)
 
 </nav>
 
@@ -66,14 +66,14 @@ Arrow Towers automatically attack the nearest enemy within range.
 | Kill Dragon | 150 XP |
 
 :::note[Drip XP]
-Every time an adventurer hits an enemy — whether by melee or projectile — they receive 1/5 of that enemy's kill XP. This ensures adventurers earn experience even without landing the killing blow.
+Every time a hero hits an enemy — whether by melee or projectile — they receive 1/5 of that enemy's kill XP. This ensures heroes earn experience even without landing the killing blow.
 :::
 
 ## Combat AI
 
 ### Enemy Target Priority
 
-1. Adventurers in combat (non-pacifists)
+1. Heroes in combat (non-pacifists)
 2. Builders (pacifists)
 3. Threatening buildings such as Arrow Towers
 4. Castle

@@ -23,7 +23,7 @@ Hãy xây doanh trại và cắm cờ thám hiểm trước. Chọn câu hỏi p
 ## Hệ thống truy nã
 
 - **[Sao không ai nhận nhiệm vụ?](gameplay/bounties.md)** · Hệ thống truy nã
-- **[Vì sao anh hùng rời nhóm?](gameplay/adventurers.md)** · Nhà phiêu lưu
+- **[Vì sao anh hùng rời nhóm?](gameplay/adventurers.md)** · Anh hùng
 - **[Có đường rút lui không?](systems/combat.md)** · Hệ thống chiến đấu
 - **[Kẻ địch nào nguy hiểm hơn?](gameplay/enemies.md)** · Kẻ thù
 - **[Làm sao để ngăn các đợt tập kích?](systems/enemy-buildings.md)** · Căn cứ kẻ thù

@@ -13,7 +13,7 @@ description: "Gibt es einen sicheren Rückweg?"
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
-[Abenteurer](../gameplay/adventurers.md)  ·  [Feinde](../gameplay/enemies.md)  ·  [Auftragssystem](../gameplay/bounties.md)
+[Helden](../gameplay/adventurers.md)  ·  [Feinde](../gameplay/enemies.md)  ·  [Auftragssystem](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ Pfeiltürme greifen automatisch den nächsten Feind in Reichweite an.
 | Drache besiegen | 150 XP |
 
 :::note[Tropf-XP]
-Jedes Mal, wenn ein Abenteurer einen Feind trifft — ob im Nahkampf oder mit einem Projektil — erhält er 1/5 der Kill-XP dieses Feindes. So verdienen Abenteurer auch ohne den letzten Schlag Erfahrung.
+Jedes Mal, wenn ein Held einen Feind trifft — ob im Nahkampf oder mit einem Projektil — erhält er 1/5 der Kill-XP dieses Feindes. So verdienen Helden auch ohne den letzten Schlag Erfahrung.
 :::
 
 ## Kampf-KI
 
 ### Zielpriorität der Feinde
 
-1. Abenteurer im Kampf (Nicht-Pazifisten)
+1. Helden im Kampf (Nicht-Pazifisten)
 2. Baumeister (Pazifisten)
 3. Bedrohliche Gebäude wie Pfeiltürme
 4. Burg

@@ -21,7 +21,7 @@ description: "Jak powstrzymać najazdy?"
 
 ### Sekwencja ataku
 
-1. Poszukiwacze przygód docierają w pobliże twierdzy
+1. Bohaterowie docierają w pobliże twierdzy
 2. Najpierw walczą ze **strażnikami** (do 3); strażnicy ruszają też na każdego, kto okrada skarbiec lub atakuje mury, nawet z daleka
 3. Przebywając w pobliżu twierdzy, mogą **kraść złoto**, ale nie w trakcie walki: kradzież czeka, aż walka się skończy
 4. Gdy złoto się wyczerpie, mogą **atakować mury**
@@ -31,7 +31,7 @@ description: "Jak powstrzymać najazdy?"
 
 :::tip[Jak skutecznie niszczyć twierdze]
 1. Umieść **zlecenie** (z wysoką nagrodą) w pobliżu twierdzy
-2. Upewnij się, że masz wystarczająco dużo poszukiwaczy przygód dystansowych (Magowie / Łowcy)
+2. Upewnij się, że masz wystarczająco dużo bohaterów dystansowych (Magowie / Łowcy)
 3. Magowie (zasięg ataku 12) i Łowcy (zasięg ataku 11) mogą strzelać z bezpiecznej odległości
 4. Weź ze sobą Strażników, aby chronili jednostki dystansowe
 5. Przygotuj Budowniczych do naprawy uszkodzonych budynków

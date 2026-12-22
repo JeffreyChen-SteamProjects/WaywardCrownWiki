@@ -21,7 +21,7 @@ description: "¿Cómo detengo los asaltos?"
 
 ### Secuencia de Ataque
 
-1. Los aventureros llegan a las cercanías de la fortaleza
+1. Los héroes llegan a las cercanías de la fortaleza
 2. Primero enfrentan a los **enemigos guardianes** (hasta 3); los guardianes también van a por quien robe el tesoro o golpee los muros, aunque sea desde lejos
 3. Mientras están cerca de la fortaleza, pueden **robar oro**, pero no en mitad de un combate: el robo espera a que termine la pelea
 4. Una vez que el oro se agota, pueden **atacar las murallas**
@@ -31,7 +31,7 @@ description: "¿Cómo detengo los asaltos?"
 
 :::tip[Cómo Destruir Fortalezas de Forma Efectiva]
 1. Coloca una **recompensa** (con una recompensa alta) cerca de la fortaleza
-2. Asegúrate de tener suficientes aventureros a distancia (Magos / Exploradores)
+2. Asegúrate de tener suficientes héroes a distancia (Magos / Exploradores)
 3. Los Magos (alcance de ataque 12) y los Exploradores (alcance de ataque 11) pueden disparar desde una distancia segura
 4. Lleva Guardias para proteger a tus unidades a distancia
 5. Ten Constructores listos para reparar cualquier edificio dañado

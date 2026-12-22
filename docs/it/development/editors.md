@@ -65,7 +65,7 @@ Le campagne si creano, aprono, importano ed esportano nella scheda Campagne del 
 - **Condizioni di vittoria** — Imposta le condizioni di vittoria per ogni livello, incluso il tipo di roccaforte per *Distruggere ogni struttura di un tipo*
 - **Testo narrativo** — Imposta il testo introduttivo e di completamento
 - **Risorse iniziali** — Imposta l'oro iniziale per ogni livello
-- **Continuità** — Mantieni oro, avventurieri e ricerche del livello precedente
+- **Continuità** — Mantieni oro, eroi e ricerche del livello precedente
 - **Restrizioni sugli edifici** — Limita i tipi di edifici utilizzabili dal giocatore
 - **Trigger** — Messaggi scriptati e sblocchi di edifici per un livello
 - **Campi del regno** — Il livello iniziale del castello, il limite di tempo, il consiglio del briefing e fino a due scoperte facoltative
@@ -109,7 +109,7 @@ Una campagna conserva il suo nome, l'autore e la descrizione, le impostazioni di
 
 Sedici decorazioni costano 10, 25 o 50 oro a prezzo fisso. Otto stili stradali sono gratuiti. Spostare, ruotare e cambiare colore è gratuito; la rimozione rimborsa metà del prezzo pagato, arrotondata per difetto per oggetto.
 
-Solo estetica: nessun servizio, collisione, reddito o bonus in battaglia. Spostamento e rotazione gratuiti.
+Decorazione: nessun servizio, collisione, reddito o bonus in battaglia, ma ogni pezzo vede un po' attorno a sé. Spostamento e rotazione gratuiti.
 
 Fontane, giardini e campanili compaiono con icone e prezzi in Abbellimento città → Decorazioni. Selezionarli usa il posizionamento standard degli edifici e ne mantiene effetti, prezzi e regole di sblocco. La strada standard si trova in Strade gratuite.
 

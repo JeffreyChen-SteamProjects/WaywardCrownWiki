@@ -39,7 +39,7 @@ description: "Görevi neden kimse almıyor?"
 
 1. **Oyunun başlarında Keşif Görevleri ile başlayın** — düşmanları ve kaynakları bulmak için savaş sisini dağıtmanız gerekir
 2. **Düşman Kaleleri yakınına Öldürme Görevleri yerleştirin** — maceraperestleri tehditleri yok etmeye yönlendirin
-3. **Önemli binaların yakınına Savunma Görevleri yerleştirin** — bunları diğer maceracılar alır; Muhafızlar zaten orada devriye gezer
+3. **Önemli binaların yakınına Savunma Görevleri yerleştirin** — bunları diğer kahramanlar alır; Muhafızlar zaten orada devriye gezer
 4. **Ödülleri maceraperest kişiliğine göre ayarlayın** — her görev için fazla ödeme yapmanız gerekmez
 
 ## Maceraperestler Görevleri Nasıl Seçer

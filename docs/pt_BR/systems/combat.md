@@ -13,7 +13,7 @@ description: "Há uma rota de fuga?"
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Aventureiros](../gameplay/adventurers.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Sistema de Recompensas](../gameplay/bounties.md)
+[Heróis](../gameplay/adventurers.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Sistema de Recompensas](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ As Torres de Flechas atacam automaticamente o inimigo mais próximo dentro de se
 | Eliminar Dragão | 150 XP |
 
 :::note[XP por Gotejamento]
-Cada vez que um aventureiro acerta um inimigo — seja corpo a corpo ou com projétil — ele recebe 1/5 da XP de eliminação daquele inimigo. Isso garante que os aventureiros ganhem experiência mesmo sem desferir o golpe final.
+Cada vez que um herói acerta um inimigo — seja corpo a corpo ou com projétil — ele recebe 1/5 da XP de eliminação daquele inimigo. Isso garante que os heróis ganhem experiência mesmo sem desferir o golpe final.
 :::
 
 ## IA de Combate
 
 ### Prioridade de Alvos do Inimigo
 
-1. Aventureiros em combate (não pacifistas)
+1. Heróis em combate (não pacifistas)
 2. Construtores (pacifistas)
 3. Construções ameaçadoras como Torres de Flechas
 4. Castelo

@@ -56,7 +56,7 @@ Wybierz projekt, a następnie kliknij pole lub przeciągnij po mapie.
 | **Preria** | Tak | 1 | Płasko | Olbrzymi szczur, Bandyta, Harpia |
 
 :::tip[Koszt ruchu]
-Niższe wartości oznaczają szybsze poruszanie się. Droga i Miasto mają najniższy koszt ruchu (1), podczas gdy Góry i Bagno mają najwyższy (3). Dobre wykorzystanie dróg może znacznie poprawić efektywność podróżowania poszukiwaczy przygód.
+Niższe wartości oznaczają szybsze poruszanie się. Droga i Miasto mają najniższy koszt ruchu (1), podczas gdy Góry i Bagno mają najwyższy (3). Dobre wykorzystanie dróg może znacznie poprawić efektywność podróżowania bohaterów.
 :::
 
 ## Skrzynie ze skarbami
@@ -67,7 +67,7 @@ Niższe wartości oznaczają szybsze poruszanie się. Droga i Miasto mają najni
 | Zakres złota | 20 ~ 55 szt. złota |
 | Lokalizacja | Przejezdne obszary poza Miastami |
 
-Poszukiwacze przygód automatycznie podnoszą skrzynie ze skarbami, gdy po nich przechodzą. Dzięki umiejętności badawczej „Zmysł skarbów” ilość złota jest zwiększona o +50%. Otwarta skrzynia zostaje na miejscu z odchylonym wiekiem przez dwie minuty czasu gry, a potem znika. Nie blokuje placu budowy, a postawiony na niej budynek ją usuwa.
+Bohaterowie automatycznie podnoszą skrzynie ze skarbami, gdy po nich przechodzą. Dzięki umiejętności badawczej „Zmysł skarbów” ilość złota jest zwiększona o +50%. Otwarta skrzynia zostaje na miejscu z odchylonym wiekiem przez dwie minuty czasu gry, a potem znika. Nie blokuje placu budowy, a postawiony na niej budynek ją usuwa.
 
 ## Specyfikacja mapy
 

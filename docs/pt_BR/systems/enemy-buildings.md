@@ -21,7 +21,7 @@ description: "Como impedir novos ataques?"
 
 ### Sequência de Ataque
 
-1. Os aventureiros chegam às proximidades da fortaleza
+1. Os heróis chegam às proximidades da fortaleza
 2. Primeiro enfrentam os **inimigos guardiões** (até 3); os guardiões também vão atrás de quem rouba o cofre ou ataca as muralhas, mesmo de longe
 3. Enquanto estão perto da fortaleza, podem **roubar ouro**, mas não no meio de uma luta: o roubo espera a luta acabar
 4. Quando o ouro se esgota, podem **atacar as muralhas**
@@ -31,7 +31,7 @@ description: "Como impedir novos ataques?"
 
 :::tip[Como Destruir Fortalezas de Forma Eficaz]
 1. Coloque uma **recompensa** (com uma recompensa alta) perto da fortaleza
-2. Certifique-se de ter aventureiros à distância suficientes (Magos / Patrulheiros)
+2. Certifique-se de ter heróis à distância suficientes (Magos / Patrulheiros)
 3. Magos (alcance de ataque 12) e Patrulheiros (alcance de ataque 11) podem atacar a uma distância segura
 4. Leve Guardas junto para proteger suas unidades à distância
 5. Tenha Construtores prontos para reparar construções danificadas

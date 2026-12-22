@@ -65,7 +65,7 @@ Las campañas se crean, abren, importan y exportan en la pestaña **Campañas** 
 - **Condiciones de Victoria** — Establece condiciones de victoria para cada nivel, incluido el tipo de fortaleza para *Destruir toda estructura de un tipo*
 - **Texto Narrativo** — Establece texto de introducción y finalización
 - **Recursos Iniciales** — Establece el oro inicial para cada nivel
-- **Arrastre** — Conserva el oro, los aventureros y la investigación del nivel anterior
+- **Arrastre** — Conserva el oro, los héroes y la investigación del nivel anterior
 - **Restricciones de Edificios** — Restringe qué tipos de edificios puede usar el jugador
 - **Disparadores** — Mensajes de script y desbloqueos de edificios para un nivel
 - **Campos de reino** — El nivel de castillo con el que empieza el nivel, el límite de tiempo, el consejo del informe y hasta dos hallazgos opcionales
@@ -109,7 +109,7 @@ Una campaña guarda su nombre, su autor y su descripción, los ajustes de cada n
 
 Dieciséis decoraciones cuestan 10, 25 o 50 de oro cada una a precio fijo. Ocho estilos de camino son gratuitos. Mover, girar y recolorear es gratis; retirar reembolsa la mitad de lo pagado, redondeado a la baja por objeto.
 
-Solo estético: sin servicios, colisión, ingresos ni bonificaciones de combate. Mover y girar es gratis.
+Decoración: sin servicios, colisión, ingresos ni bonificaciones de combate, pero cada pieza ve un poco a su alrededor. Mover y girar es gratis.
 
 Fuentes, jardines y campanarios aparecen con icono y precio en Embellecimiento → Decoraciones. Al seleccionarlos usan la colocación normal de edificios y conservan efectos, precio y reglas de desbloqueo. El camino estándar está en Caminos gratuitos.
 

@@ -13,7 +13,7 @@ description: "Dove compro una ricerca?"
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
-[Edifici](../gameplay/buildings.md)  ·  [Avventurieri](../gameplay/adventurers.md)  ·  [Equipaggiamento e negozi](../gameplay/equipment.md)
+[Edifici](../gameplay/buildings.md)  ·  [Eroi](../gameplay/adventurers.md)  ·  [Equipaggiamento e negozi](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ La ricerca si compra nell'edificio a cui appartiene: quella di una classe nella 
 :::
 
 :::note[Abilità per tutte le classi]
-Le abilità contrassegnate come "Tutte le classi" si applicano a **ogni** avventuriero e generalmente offrono il miglior rapporto qualità-prezzo.
+Le abilità contrassegnate come "Tutte le classi" si applicano a **ogni** eroe e generalmente offrono il miglior rapporto qualità-prezzo.
 :::
 
 ## Continua a leggere

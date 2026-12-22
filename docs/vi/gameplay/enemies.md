@@ -76,7 +76,7 @@ Kẻ địch đến lượt một lần mỗi 0,8 giây. Tốc độ cho nó m�
 
 ### Cấp bậc
 
-Khi phường hội của bạn lớn lên (số nhà phiêu lưu cộng số Chợ), một số quái vật xuất hiện với cấp bậc nhân chỉ số và phần thưởng của chúng. Tối đa một phần tư số quái vật đang sống có cấp bậc, trừ khi đang có sự kiện Quái vật nổi dậy, lúc đó mọi quái vật sinh ra đều ít nhất là Lão luyện.
+Khi phường hội của bạn lớn lên (số anh hùng cộng số Chợ), một số quái vật xuất hiện với cấp bậc nhân chỉ số và phần thưởng của chúng. Tối đa một phần tư số quái vật đang sống có cấp bậc, trừ khi đang có sự kiện Quái vật nổi dậy, lúc đó mọi quái vật sinh ra đều ít nhất là Lão luyện.
 
 | Cấp bậc | Từ quy mô phường hội | Tỷ lệ | HP | ATK | DEF | XP | Vàng | Tầm nhìn |
 |---------|----------------------|-------|----|-----|-----|----|------|----------|
@@ -89,15 +89,15 @@ Khi phường hội của bạn lớn lên (số nhà phiêu lưu cộng số Ch
 ### Lang thang
 
 - Kẻ thù đi lang thang gần điểm sinh của chúng
-- Chúng có tầm nhìn và sẽ chủ động đuổi theo nhà phiêu lưu khi phát hiện
+- Chúng có tầm nhìn và sẽ chủ động đuổi theo anh hùng khi phát hiện
 - Mỗi kẻ thù quyết định lại nơi sẽ lang thang khoảng mỗi 0,8 giây
 
 ### Ưu tiên mục tiêu
 
 Kẻ thù tấn công mục tiêu theo thứ tự sau:
 
-1. **Nhà phiêu lưu sẵn sàng chiến đấu** (không phải hòa bình)
-2. **Thợ xây** (nhà phiêu lưu hòa bình)
+1. **Anh hùng sẵn sàng chiến đấu** (không phải hòa bình)
+2. **Thợ xây** (anh hùng hòa bình)
 3. **Tháp bắn tên** (công trình đe dọa)
 4. **Lâu đài**
 5. **Công trình khác**
@@ -110,8 +110,8 @@ Khi sự kiện xâm lăng kích hoạt, kẻ thù đi thẳng đến lâu đài
 
 | Cài đặt | Giá trị |
 |---------|---------|
-| Khoảng cách sinh | 35 giây thời gian trong game, bớt 1 giây cho mỗi nhà phiêu lưu hoặc Chợ, tối thiểu 5 giây (giảm một nửa ở các màn chiến dịch Phòng thủ) |
-| Số lượng tối đa | Gấp đôi tổng số nhà phiêu lưu và Chợ (điều chỉnh trong cài đặt độ khó), giảm dần khi các Căn cứ kẻ thù bị san bằng, xuống thấp nhất 25% |
+| Khoảng cách sinh | 35 giây thời gian trong game, bớt 1 giây cho mỗi anh hùng hoặc Chợ, tối thiểu 5 giây (giảm một nửa ở các màn chiến dịch Phòng thủ) |
+| Số lượng tối đa | Gấp đôi tổng số anh hùng và Chợ (điều chỉnh trong cài đặt độ khó), giảm dần khi các Căn cứ kẻ thù bị san bằng, xuống thấp nhất 25% |
 | Tối thiểu cơ bản | Ít nhất 6 con |
 
 Kẻ thù sinh dựa trên **loại địa hình**:
@@ -126,14 +126,14 @@ Kẻ thù sinh dựa trên **loại địa hình**:
 - **Đất rêu** — Rết hang, Xác bào tử, Pháp sư sợi nấm
 
 :::note[Rồng]
-Rồng và Troll là những kẻ thù nguy hiểm nhất (mức nguy hiểm 5). Với tầm tấn công 16, 550 HP và luồng lửa làm đạn, cách tốt nhất để đối phó với Rồng là dùng nhà phiêu lưu tầm xa và tháp bắn tên; Troll có nhiều HP và sức tấn công hơn nhưng phải áp sát mới đánh được.
+Rồng và Troll là những kẻ thù nguy hiểm nhất (mức nguy hiểm 5). Với tầm tấn công 16, 550 HP và luồng lửa làm đạn, cách tốt nhất để đối phó với Rồng là dùng anh hùng tầm xa và tháp bắn tên; Troll có nhiều HP và sức tấn công hơn nhưng phải áp sát mới đánh được.
 :::
 
 ## Cơ chế đặc biệt của Rồng
 
 - **Tấn công tầm xa**: Tầm tấn công 16, phun luồng lửa
 - **Cơ động cao**: Tốc độ 1.4, khoảng hai bước trong 3 lượt: nhanh bằng Chuột khổng lồ, Nhện khổng lồ và Thổ phỉ; chỉ Harpy và Sói dữ (mỗi lượt một bước) là nhanh hơn
-- **Tầm nhìn rộng**: Tầm nhìn 32 ô, có thể phát hiện nhà phiêu lưu từ rất xa
+- **Tầm nhìn rộng**: Tầm nhìn 32 ô, có thể phát hiện anh hùng từ rất xa
 - **Né tránh**: Tất cả kẻ thù có tỷ lệ né cơ bản 5%
 
 **Áp lực**: ba mối đe dọa sinh ra từ cách cai quản vương quốc chứ không phải từ hang ổ. Mỗi mối được báo trước một phút trong biên niên sử và tổng quan, gửi một bầy 3 con (không bao giờ quá 6 quái vật của nó còn sống, như nhau dù bạn mạnh đến đâu), và bị hủy khi nguyên nhân được khắc phục. *Bẩn thỉu*: thị trấn 16 công trình không có đài phun nước hay khu vườn sẽ kéo chuột khổng lồ tới; mỗi đài phun nước hoặc khu vườn lo được 6 công trình. *Người chết không yên*: 3 anh hùng nằm chết mà không có đền thờ sẽ trỗi dậy thành bộ xương nơi người cuối cùng ngã xuống; đền thờ hoặc việc hồi sinh họ sẽ giữ chúng nằm yên, còn vương quốc theo con đường Xác sống có Nhà Hài Cốt sẽ nhận chúng làm lính gác. *Hoang dã*: công trình cách lâu đài hơn 60 ô mà không có tháp tên hay trạm gác trong vòng 12 ô sẽ kéo sói dữ tới; trạm giao thương không tính, trại của vương quốc Hoang dã cũng không. Không gì gây áp lực trong 5 phút đầu, hay trong màn chơi không cho xây công trình đối phó. Trại chiến orc cướp phá những gì đang xây: công trường hoặc lần nâng cấp đang làm gần nhất.

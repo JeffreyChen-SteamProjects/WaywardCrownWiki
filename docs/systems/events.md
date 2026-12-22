@@ -29,7 +29,7 @@ Pause and open the pending events. Compare deadlines and the consequences of ign
 :::
 
 :::tip[Making Use of Buffs]
-- During Double EXP, have your adventurers fight as much as possible to level up
+- During Double EXP, have your heroes fight as much as possible to level up
 - During Building Frenzy, take the opportunity to expand
 - During Recruitment Wave, make sure you have enough recruitment buildings in place
 :::
@@ -64,26 +64,26 @@ These apply pressure on the player for their duration and require an active resp
 | Event | Duration | Weight | Effect |
 |-------|----------|--------|--------|
 | **Monster Invasion** | 50 s | 2 | Enemies swarm toward the castle! |
-| **Plague** | 40 s | 0 | All adventurers take periodic damage |
+| **Plague** | 40 s | 0 | All heroes take periodic damage |
 | **Blood Moon** | 70 s | 2 | Enemies become stronger and more aggressive |
 | **Undead Assault** | 60 s | 2 | Skeletons and zombies spawn near the castle |
 | **Goblin Raid** | 50 s | 2 | Goblins attack shops and steal gold |
 | **Dragon Nest Awakening** | 90 s | 1 | A dragon nest appears and spawns dragons. Destroy it! |
 | **Cursed Night** | 60 s | 2 | Enemies move faster, but kill XP is doubled |
 | **Earthquake** | Instant | 1 | Buildings and the castle take heavy damage, and roads are destroyed |
-| **Traitor** | Instant | 1 | A random adventurer betrays the guild and becomes an enemy! The turncoat is marked as an Elite on the map. |
+| **Traitor** | Instant | 1 | A random hero betrays the guild and becomes an enemy! The turncoat is marked as an Elite on the map. |
 | **Rebel Guild** | 80 s | 2 | A hostile guild appears and spawns enemies. Destroy it! |
 | **Inflation** | 70 s | 1 | Potion and equipment prices increase by 50% |
 | **Mana Seal** | 50 s | 1 | Mages lose all attack power |
 | **Sandstorm** | 60 s | 2 | Move speed and ranged damage halved |
 | **Dense Fog** | 50 s | 1 | Fog of war re-covers the map, vision reduced |
-| **Spy Infiltration** | 70 s | 2 | Waves of enemies disguised as adventurers rush the castle |
+| **Spy Infiltration** | 70 s | 2 | Waves of enemies disguised as heroes rush the castle |
 | **Corrosive Rain** | 60 s | 2 | Buildings lose HP steadily (about half their max HP over the whole rain), repair speed halved |
-| **Soul Curse** | 60 s | 1 | Fallen adventurers rise again as zombies! |
-| **Equipment Decay** | Instant | 1 | All adventurers lose 1 equipment tier |
-| **Memory Wipe** | Instant | 1 | All adventurers lose 2 levels! |
-| **Desertion** | Instant | 1 | A fifth of the adventurers (at least one) abandon the guild! |
-| **Cursed Arms** | 24 s | 2 | Adventurers take 30% self-damage when attacking |
+| **Soul Curse** | 60 s | 1 | Fallen heroes rise again as zombies! |
+| **Equipment Decay** | Instant | 1 | All heroes lose 1 equipment tier |
+| **Memory Wipe** | Instant | 1 | All heroes lose 2 levels! |
+| **Desertion** | Instant | 1 | A fifth of the heroes (at least one) abandon the guild! |
+| **Cursed Arms** | 24 s | 2 | Heroes take 30% self-damage when attacking |
 | **Champion's Challenge** | Instant | 2 | A champion monster stalks your lands. Dangerous — and worth a fortune |
 | **Monster Uprising** | 70 s | 2 | Every monster that appears now is a veteran or worse |
 
@@ -96,18 +96,18 @@ These grant the player benefits or power-ups.
 | **Treasure Rain** | 30 s | 1 | Bonus treasure chests appear across the map |
 | **Tax Boost** | 70 s | 1 | Tax rate increased to 30% |
 | **Building Frenzy** | 60 s | 1 | Building costs halved, repair speed doubled |
-| **Temple Blessing** | 60 s | 1 | All adventurers slowly heal everywhere |
+| **Temple Blessing** | 60 s | 1 | All heroes slowly heal everywhere |
 | **Double XP** | 70 s | 1 | All XP gains are doubled |
 | **Recruitment Wave** | 60 s | 1 | Recruit speed doubled, building capacity +1 |
-| **War God's Descent** | 60 s | 1 | All adventurers gain +50% ATK |
+| **War God's Descent** | 60 s | 1 | All heroes gain +50% ATK |
 | **Iron Wall** | 60 s | 1 | Buildings and castle take half damage |
-| **March Order** | 50 s | 1 | All adventurers move faster |
+| **March Order** | 50 s | 1 | All heroes move faster |
 | **Lucky Stars** | 60 s | 1 | Enemy gold and XP drops doubled |
 | **Black Market** | 60 s | 1 | No tax income, but equipment prices reduced by 30% |
 | **Allied Reinforcements** | 70 s | 1 | Temporary high-level allies join the fight |
-| **Forge Blessing** | 60 s | 1 | All adventurers' equipment tier +1 |
+| **Forge Blessing** | 60 s | 1 | All heroes' equipment tier +1 |
 | **Holy Barrier** | 60 s | 0 | Enemies are pushed away from the castle |
-| **Shared Wisdom** | 60 s | 1 | 30% of XP gained is shared with all adventurers |
+| **Shared Wisdom** | 60 s | 1 | 30% of XP gained is shared with all heroes |
 | **Time Warp** | 60 s | 1 | All timers run at 2x speed — including enemy spawns! |
 
 ## Instant Events
@@ -117,19 +117,19 @@ Take effect immediately with no duration.
 | Event | Weight | Effect |
 |-------|--------|--------|
 | **Elite Mutation** | 1 | A random enemy mutates into a powerful elite! It is marked as an Elite on the map. |
-| **Lost Adventurer** | 1 | A high-level adventurer joins from the wilds |
+| **Lost Hero** | 1 | A high-level hero joins from the wilds |
 | **Wheel of Fortune** | 1 | A random event is triggered! |
-| **Hero Awakening** | 1 | A random adventurer permanently awakens as a hero! |
+| **Hero Awakening** | 1 | A random hero permanently awakens! |
 | **Treasure Map** | 1 | Reveals a hidden area and spawns valuable chests |
-| **Fate Intertwine** | 1 | Two random adventurers swap all their stats |
-| **Divine Arsenal** | 1 | Several adventurers receive max-tier equipment |
+| **Fate Intertwine** | 1 | Two random heroes swap all their stats |
+| **Divine Arsenal** | 1 | Several heroes receive max-tier equipment |
 | **Golden Age** | 1 | Receive gold based on the number of buildings |
-| **Scatter** | 1 | All adventurers are teleported to random locations |
+| **Scatter** | 1 | All heroes are teleported to random locations |
 | **Fortification** | 1 | All buildings fully healed, max HP +20% |
-| **Fountain of Life** | 1 | All adventurers fully healed, max HP +10% |
-| **Stat Roulette** | 1 | Each adventurer's stats are randomly shuffled |
-| **Level Shuffle** | 1 | All adventurer levels are randomly redistributed |
-| **Clone** | 1 | A random adventurer is duplicated! |
+| **Fountain of Life** | 1 | All heroes fully healed, max HP +10% |
+| **Stat Roulette** | 1 | Each hero's stats are randomly shuffled |
+| **Level Shuffle** | 1 | All hero levels are randomly redistributed |
+| **Clone** | 1 | A random hero is duplicated! |
 | **Heroes' Welcome** | 1 | Travelling bards sing of your guild — a windfall of renown |
 
 ## Structure Events
@@ -141,7 +141,7 @@ Spawn persistent map structures.
 | **Dragon Nest Awakening** | 90 s | A dragon nest appears and spawns dragons. Destroy it! |
 | **Rebel Guild** | 80 s | A hostile guild appears and spawns enemies. Destroy it! |
 | **Ancient Ruins** | 90 s | Ruins appear on the map. First to arrive gets rewards! |
-| **Dimensional Rift** | 60 s | Portals appear and randomly teleport adventurers |
+| **Dimensional Rift** | 60 s | Portals appear and randomly teleport heroes |
 
 ## Event Pools
 
@@ -165,31 +165,31 @@ With the Economy and services pool on, a travelling clinic can offer to set up b
 
 With the Economy and services pool on, a harvest fair can come to one of your village houses. You hear about it 20 seconds ahead, and it stays open for 120 seconds. You don't send anyone: heroes who are hurt, short of potions or after an evening off walk over on their own, as long as nothing else holds them (a fight, a flag, a party they're waiting for). It serves four at a time. Each guest rests for 5 seconds and gets 40 HP back for free, buys the potions it's missing at the usual price (the fair brings 24 for its whole stay) and pays for an evening off if it wants one. A hero that leaves early pays nothing. While the fair is open, you can keep it open 60 seconds longer once, for 150 gold; the potions aren't restocked. Its card at the top of the Chronicle shows when it opens and closes, who's at the stalls and how many potions are left, and Show takes you there once you've seen the spot.
 
-## Adventurer Stories Pool
+## Hero Stories Pool
 
 ### Visiting Rival Guild
 
-With the Adventurer stories pool on, a small guild from abroad can ask to camp at the edge of the map, more than 60 tiles from your castle, and go after one explored chest or hostile lair that isn't a mission goal and has no bounty of yours. You have 30 seconds to answer. Three level-one heroes come, a warrior, a ranger and a mage, on a 600-gold budget that already pays for them; they never recruit more, and they stay 240 seconds. Allow independent entry is free, and they keep what they take. Cooperate costs 150 gold, paid to their guild and never refunded: that target's loot is then split by work, a point per HP taken off it or its guards and per coin taken, and your heroes' part goes to your treasury. Decline keeps them out; silence lets them in independently. When their time is up, their camp falls or they turn hostile, they walk back to the border. Its card at the top of the Chronicle shows the shares.
+With the Hero stories pool on, a small guild from abroad can ask to camp at the edge of the map, more than 60 tiles from your castle, and go after one explored chest or hostile lair that isn't a mission goal and has no bounty of yours. You have 30 seconds to answer. Three level-one heroes come, a warrior, a ranger and a mage, on a 600-gold budget that already pays for them; they never recruit more, and they stay 240 seconds. Allow independent entry is free, and they keep what they take. Cooperate costs 150 gold, paid to their guild and never refunded: that target's loot is then split by work, a point per HP taken off it or its guards and per coin taken, and your heroes' part goes to your treasury. Decline keeps them out; silence lets them in independently. When their time is up, their camp falls or they turn hostile, they walk back to the border. Its card at the top of the Chronicle shows the shares.
 
 ### An Old Friend
 
-With the Adventurer stories pool on, one of your heroes can ask to bring in an old friend of the same class to take on an explored hostile lair that isn't a mission goal and has no bounty on it. You have 30 seconds to answer. Sponsor holds 200 gold for the job. The friend comes in at the border and walks to where your hero stood; once they meet, a 200-gold kill flag only those two can take goes up on the lair. They have 180 seconds from your payment and choose for themselves whether to go. When the lair falls, each is paid from the 200 for wall and guard damage and for healing that really helped the other; if both earned a share, your treasury gets 100. Then, for 30 seconds, you can invite the friend to join if a guild of their class has room; otherwise they walk home. Unpaid money returns when they leave or join. Declining costs nothing. The card is at the top of the Chronicle.
+With the Hero stories pool on, one of your heroes can ask to bring in an old friend of the same class to take on an explored hostile lair that isn't a mission goal and has no bounty on it. You have 30 seconds to answer. Sponsor holds 200 gold for the job. The friend comes in at the border and walks to where your hero stood; once they meet, a 200-gold kill flag only those two can take goes up on the lair. They have 180 seconds from your payment and choose for themselves whether to go. When the lair falls, each is paid from the 200 for wall and guard damage and for healing that really helped the other; if both earned a share, your treasury gets 100. Then, for 30 seconds, you can invite the friend to join if a guild of their class has room; otherwise they walk home. Unpaid money returns when they leave or join. Declining costs nothing. The card is at the top of the Chronicle.
 
 ### Apprentice Visit
 
-With the Adventurer stories pool on, a hero of level 4 or higher can be asked to take on two apprentices, if two beds are free at the castle or an inn and two explored chests lie within 24 tiles of the mentor. You have 30 seconds to answer. Pay 100 gold for lodging (returned if no trainee ever reaches the bed), and two level-one trainees of the mentor's class come in from the border. During the 180-second trial they pick their own work: each of those chests gives whoever opens it 15 XP and its contents. Standing beside the mentor teaches nothing, and the mentor goes on as usual. When the trial ends, you get 30 seconds to Admit eligible trainees: those who opened a chest, still want to stay and find room in a guild of their class. Everyone else walks home, early if the mentor dies or the lodging is lost. Declining or ignoring costs nothing. The card at the top of the Chronicle shows each trainee's jobs and XP.
+With the Hero stories pool on, a hero of level 4 or higher can be asked to take on two apprentices, if two beds are free at the castle or an inn and two explored chests lie within 24 tiles of the mentor. You have 30 seconds to answer. Pay 100 gold for lodging (returned if no trainee ever reaches the bed), and two level-one trainees of the mentor's class come in from the border. During the 180-second trial they pick their own work: each of those chests gives whoever opens it 15 XP and its contents. Standing beside the mentor teaches nothing, and the mentor goes on as usual. When the trial ends, you get 30 seconds to Admit eligible trainees: those who opened a chest, still want to stay and find room in a guild of their class. Everyone else walks home, early if the mentor dies or the lodging is lost. Declining or ignoring costs nothing. The card at the top of the Chronicle shows each trainee's jobs and XP.
 
 ### Home Visit
 
-With the Adventurer stories pool on, a hero with a home in your kingdom can ask to visit family, as long as at least four heroes have homes and no more than a quarter are away at once. You have 30 seconds to answer. Allow visit gives 20 seconds' notice, then up to 180 seconds to walk to the border; fights, flags and healing come first, and they won't set off below 80% health. If they don't make it out, the visit is called off for free. They're away 120 seconds, keeping gear and gold but earning nothing and gaining no levels, and return through the same crossing or another safe one. Offer 150 gold to stay can be made once; the gold goes into their purse only if they agree, and if they refuse nothing is charged and you can still allow or decline. Declining, or not answering, keeps them home for free. The card at the top of the Chronicle follows them while they're away.
+With the Hero stories pool on, a hero with a home in your kingdom can ask to visit family, as long as at least four heroes have homes and no more than a quarter are away at once. You have 30 seconds to answer. Allow visit gives 20 seconds' notice, then up to 180 seconds to walk to the border; fights, flags and healing come first, and they won't set off below 80% health. If they don't make it out, the visit is called off for free. They're away 120 seconds, keeping gear and gold but earning nothing and gaining no levels, and return through the same crossing or another safe one. Offer 150 gold to stay can be made once; the gold goes into their purse only if they agree, and if they refuse nothing is charged and you can still allow or decline. Declining, or not answering, keeps them home for free. The card at the top of the Chronicle follows them while they're away.
 
-### Adventurer Tournament
+### Hero Tournament
 
-With the Adventurer stories pool on, two to four of your heroes (free, at 75% health or more, and keen on the prize) can offer to hold a tournament on an explored clearing beside a village house. You have 30 seconds to answer. Sponsor costs 300 gold: 100 for the venue, kept, and 200 held for prizes. In the 30 seconds after you pay, they sign up in pairs, at most two matches, and walk over; the whole tournament has 120 seconds. Each match lasts 30 seconds. Its blows can't take anyone below 1 HP and give no combat XP: knocking your opponent to 1 HP wins, otherwise more health left wins, and a tie is a draw. Each winner gets 100 gold in their own purse at the close, and prize money nobody won comes back to you. If nobody has signed up when those 30 seconds end, the 200 comes back at once; a monster near the clearing before then only holds the signing up off. A real attack from outside ends it at once. Declining costs nothing. The card at the top of the Chronicle lists the matches and the money.
+With the Hero stories pool on, two to four of your heroes (free, at 75% health or more, and keen on the prize) can offer to hold a tournament on an explored clearing beside a village house. You have 30 seconds to answer. Sponsor costs 300 gold: 100 for the venue, kept, and 200 held for prizes. In the 30 seconds after you pay, they sign up in pairs, at most two matches, and walk over; the whole tournament has 120 seconds. Each match lasts 30 seconds. Its blows can't take anyone below 1 HP and give no combat XP: knocking your opponent to 1 HP wins, otherwise more health left wins, and a tie is a draw. Each winner gets 100 gold in their own purse at the close, and prize money nobody won comes back to you. If nobody has signed up when those 30 seconds end, the 200 comes back at once; a monster near the clearing before then only holds the signing up off. A real attack from outside ends it at once. Declining costs nothing. The card at the top of the Chronicle lists the matches and the money.
 
 ### Bard’s Commission
 
-With the Adventurer stories pool on, a bard can offer to make a song of a deed by up to three heroes named on the card: destroying a hostile structure you've explored, which one of them must damage; a caravan on a working trade route setting out after you accept and fully unloading; or a rescue flag where one of them does new escort work and is there when it pays. You have 30 seconds to answer. Fund commission costs 150 gold, spent at once and never refunded, and opens a 180-second window. Nobody gets orders: heroes choose their own work, and a siege bounty costs extra. If the deed is done and every named hero is alive, your renown rises by 10, once, and the song goes into your chronicle with their names. If one dies, the target is lost or time runs out, there's no renown. Withdraw commission ends it early, still without refund. Declining costs nothing. The card is at the top of the Chronicle.
+With the Hero stories pool on, a bard can offer to make a song of a deed by up to three heroes named on the card: destroying a hostile structure you've explored, which one of them must damage; a caravan on a working trade route setting out after you accept and fully unloading; or a rescue flag where one of them does new escort work and is there when it pays. You have 30 seconds to answer. Fund commission costs 150 gold, spent at once and never refunded, and opens a 180-second window. Nobody gets orders: heroes choose their own work, and a siege bounty costs extra. If the deed is done and every named hero is alive, your renown rises by 10, once, and the song goes into your chronicle with their names. If one dies, the target is lost or time runs out, there's no renown. Withdraw commission ends it early, still without refund. Declining costs nothing. The card is at the top of the Chronicle.
 
 ## Border Affairs Pool
 

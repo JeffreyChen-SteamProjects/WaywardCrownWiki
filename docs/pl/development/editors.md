@@ -65,7 +65,7 @@ Kampanie są tworzone, otwierane, importowane i eksportowane na karcie **Kampani
 - **Warunki zwycięstwa** — Ustaw warunki zwycięstwa dla każdego poziomu, w tym typ twierdzy dla *Zniszczyć każdą budowlę jednego rodzaju*
 - **Teksty fabularne** — Ustaw tekst wstępny i tekst ukończenia
 - **Zasoby początkowe** — Ustaw początkowe złoto dla każdego poziomu
-- **Przeniesienie** — Zachowaj złoto, poszukiwaczy przygód i badania z poprzedniego poziomu
+- **Przeniesienie** — Zachowaj złoto, bohaterów i badania z poprzedniego poziomu
 - **Ograniczenia budynków** — Ogranicz typy budynków dostępnych dla gracza
 - **Wyzwalacze** — Skryptowe komunikaty i odblokowania budynków dla poziomu
 - **Pola królestwa** — Początkowy poziom zamku na danym poziomie, limit czasu, rada z odprawy i do dwóch opcjonalnych znalezisk
@@ -109,7 +109,7 @@ Kampania zachowuje razem, we własnym folderze, swoją nazwę, autora i opis, us
 
 Szesnaście dekoracji kosztuje po 10, 25 lub 50 zł. w stałej cenie. Osiem stylów dróg jest darmowych. Przenoszenie, obracanie i zmiana barwy są darmowe; usunięcie zwraca połowę zapłaconej ceny, zaokrąglonej w dół za każdą sztukę.
 
-Wyłącznie ozdoba: bez usług, kolizji, dochodu ani premii bojowych. Darmowe przenoszenie i obracanie.
+Ozdoba: bez usług, kolizji, dochodu ani premii bojowych, ale każda widzi trochę wokół siebie. Darmowe przenoszenie i obracanie.
 
 Fontanny, ogrody i dzwonnice wyświetlają się z ikonami i cenami w sekcji Upiększanie miasta → Dekoracje. Wybór jednej z nich używa zwykłego stawiania budynków i zachowuje jej działanie, cenę oraz zasady odblokowania. Zwykła droga znajduje się w sekcji Darmowe drogi.
 

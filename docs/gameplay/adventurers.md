@@ -1,5 +1,5 @@
 ---
-title: "Adventurers"
+title: "Heroes"
 description: "Why did a hero leave the group?"
 ---
 
@@ -85,14 +85,14 @@ Every hero class in the game, written from its data: the six that any kingdom re
 
 ## Personality System
 
-Each adventurer has four personality values (0.0 – 1.0) that influence whether they accept bounties:
+Each hero has four personality values (0.0 – 1.0) that influence whether they accept bounties:
 
 | Trait | Effect |
 |-------|--------|
-| **Greed** | Higher values mean the adventurer cares more about the reward |
-| **Safety** | Higher values mean the adventurer avoids danger |
-| **Glory** | Higher values mean the adventurer prefers combat missions |
-| **Curiosity** | Higher values mean the adventurer prefers exploration |
+| **Greed** | Higher values mean the hero cares more about the reward |
+| **Safety** | Higher values mean the hero avoids danger |
+| **Glory** | Higher values mean the hero prefers combat missions |
+| **Curiosity** | Higher values mean the hero prefers exploration |
 
 A hero's details show each value as a word: **low** under 0.35, **moderate** up to 0.7, **high** from 0.7.
 
@@ -107,7 +107,7 @@ A hero's details show each value as a word: **low** under 0.35, **moderate** up 
 - A reward below **level × 20** gold is refused outright
 - Guards never take bounties: they patrol the town instead
 - Heroes below level 8 refuse bounties inside a warning zone
-- An adventurer takes the highest-scoring bounty, if it scores above 0.1
+- A hero takes the highest-scoring bounty, if it scores above 0.1
 
 ## State System
 
@@ -115,11 +115,11 @@ A hero's details say what it is doing. From **Idle** it sets out **Moving to Bou
 
 ## Lodging System
 
-- Adventurers go to rest and heal when HP is low, at the nearest place with room: their own guild (the one that recruited them, or the one they moved into), an inn or a wild camp. The castle beds only a hero without a guild; a hero whose guild is full waits at it for a bed. Of places about as near, their own guild comes first (it counts 8 tiles nearer); one running for its life takes whatever is nearest
-- Lodging adventurers are shown as **Lodging**: they disappear from the map and become invulnerable
+- Heroes go to rest and heal when HP is low, at the nearest place with room: their own guild (the one that recruited them, or the one they moved into), an inn or a wild camp. The castle beds only a hero without a guild; a hero whose guild is full waits at it for a bed. Of places about as near, their own guild comes first (it counts 8 tiles nearer); one running for its life takes whatever is nearest
+- Lodging heroes are shown as **Lodging**: they disappear from the map and become invulnerable
 - Each building can house up to **3** lodgers
 - If a building is destroyed, all lodgers inside are immediately released
-- Adventurers leave lodging automatically once their HP is fully restored
+- Heroes leave lodging automatically once their HP is fully restored
 
 ## Leveling System
 
@@ -152,9 +152,9 @@ A hero with nothing to do weighs everything open to it and takes the best: a bou
 - Temperament, speed and escape routes affect fury. A furious hero drinks potions but will not retreat. Heroes also stand fast when their home is attacked. Protect novices by decree in Kingdom.
 - **Reading a hero**: a hero's panel says what it is doing and why, where it is going, what it needs, and where it stands on each open bounty: on the way, busy, or the reason it turned the bounty down, with the reward that would change its mind. A bounty's panel lists the heroes by those reasons, the cheapest to win over first. The panel ends with the hero's history, its last eight deeds with the game time of each: the gear it bought and what it studied, the bounties it took and what tipped it (the pay, others already on it, or what it remembers), what it was paid and beside whom, who came to its aid when it was badly hurt, and when it turned for home.
 
-## Adventurers and factions
+## Heroes and factions
 
-Rebel guild members, turncoats and human spies use the same classes, learned skills, equipment and potions as recruited adventurers. They fight and support according to faction relations, use their own guild’s limited money and supplies, and recover at a surviving camp. A turncoat keeps the same name and history. An unrevealed spy’s faction is shown as unknown. Foreign heroes do not share the crown’s research or recruitment capacity. The editor’s hero brush can place crown, friendly, neutral or hostile adventurers.
+Rebel guild members, turncoats and human spies use the same classes, learned skills, equipment and potions as recruited heroes. They fight and support according to faction relations, use their own guild’s limited money and supplies, and recover at a surviving camp. A turncoat keeps the same name and history. An unrevealed spy’s faction is shown as unknown. Foreign heroes do not share the crown’s research or recruitment capacity. The editor’s hero brush can place crown, friendly, neutral or hostile heroes.
 
 **Brown bear · Hunting hawk** — Calls one hound. From level 8, chooses a nimble hawk against ranged foes, a sturdy bear against heavy armor or packs of three, otherwise a hound. Shares the 12-summon map cap; all follow their owner on walkable ground, cost no upkeep, leave no loot and stay behind on a new mission.
 
@@ -177,7 +177,7 @@ Hero details show up to three companions, why they matter and whether they are w
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Battle pairings
 
-Each standalone trial starts with eight Lv.8 heroes and 7000 gold of total capital covering buildings, required upgrades, research, one potion per hero, finite reagents or siege supplies, and 200g per hero (the remainder sits in the treasury). Heroes move and cast on their own; guide them with buildings and bounties. Every foe is veteran-grade or stronger, marching unseen from afar; each trial runs up to 20 minutes.
+Each standalone trial starts with eight Lv.8 heroes and 7000g of total capital covering buildings, required upgrades, research, one potion per hero, finite reagents or siege supplies, and 200g per hero (the remainder sits in the treasury). Heroes move and cast on their own; guide them with buildings and bounties. Every foe is veteran-grade or stronger, marching unseen from afar; each trial runs up to 20 minutes.
 
 #### Shield sustain
 

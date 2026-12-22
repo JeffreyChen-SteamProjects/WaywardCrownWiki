@@ -21,7 +21,7 @@ description: "Wie stoppe ich die Überfälle?"
 
 ### Angriffsablauf
 
-1. Abenteurer erreichen die Umgebung der Festung
+1. Helden erreichen die Umgebung der Festung
 2. Zuerst bekämpfen sie die **Wächterfeinde** (bis zu 3); die Wächter gehen auch auf jeden los, der den Schatz plündert oder die Mauern angreift, selbst aus der Ferne
 3. In der Nähe der Festung können sie **Gold stehlen**, aber nicht mitten im Kampf: Der Diebstahl wartet, bis der Kampf vorbei ist
 4. Sobald das Gold aufgebraucht ist, können sie die **Mauern angreifen**
@@ -31,7 +31,7 @@ description: "Wie stoppe ich die Überfälle?"
 
 :::tip[Festungen effektiv zerstören]
 1. Platziere einen **Auftrag** (mit hoher Belohnung) in der Nähe der Festung
-2. Stelle sicher, dass du genug Fernkampf-Abenteurer hast (Magier / Waldläufer)
+2. Stelle sicher, dass du genug Fernkampf-Helden hast (Magier / Waldläufer)
 3. Magier (Angriffsreichweite 12) und Waldläufer (Angriffsreichweite 11) können aus sicherer Entfernung angreifen
 4. Nimm Wachen mit, um deine Fernkämpfer zu schützen
 5. Halte Baumeister bereit, um beschädigte Gebäude zu reparieren

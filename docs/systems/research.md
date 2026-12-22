@@ -9,7 +9,7 @@ Find the building in the first column and open its research list. Check the buil
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
-[Buildings](../gameplay/buildings.md)  ·  [Adventurers](../gameplay/adventurers.md)  ·  [Equipment and Shops](../gameplay/equipment.md)
+[Buildings](../gameplay/buildings.md)  ·  [Heroes](../gameplay/adventurers.md)  ·  [Equipment and Shops](../gameplay/equipment.md)
 
 </nav>
 
@@ -127,7 +127,7 @@ Research is bought at the building it belongs to: a class's at its guild, faith'
 :::
 
 :::note[All-Class Skills]
-Skills marked as "All Classes" apply to **every** adventurer and typically offer the best value for their cost.
+Skills marked as "All Classes" apply to **every** hero and typically offer the best value for their cost.
 :::
 
 ## Read next

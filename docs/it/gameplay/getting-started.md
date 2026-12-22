@@ -45,6 +45,9 @@ Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorr
 | Tab fino a un'icona di avviso, poi Invio / Canc | Leggere gli avvisi / scartare il più recente, senza mouse |
 | F12 | Tutti i tasti per gruppi, in una pagina a destra della mappa (F12 di nuovo la chiude) |
 | Ctrl+U / Ctrl+R / Canc | Migliora / ricerca in / demolisci l'edificio scelto (Canc due volte: la prima prepara soltanto) |
+| PagSu / PagGiù | Ingrandisci / riduci la visuale |
+| . | Porta la visuale sulla selezione |
+| Clic sinistro su terreno vuoto, o Esc | Annulla la selezione (Esc di nuovo apre il menu della corona) |
 | W A S D | Sposta la vista, scelta la disposizione W A S D in Impostazioni > Tasti (le taglie passano a 4–8 e gli incantesimi reali a Q E R T G). In Impostazioni > Generale si può anche spostare la vista ai bordi della mappa e regolarne la velocità |
 | Tab fino alla minimappa, poi le frecce | Sposta la vista di un decimo della mappa |
 | Home | Mostra il castello |
@@ -89,7 +92,7 @@ Puoi regolare le seguenti opzioni quando inizi una nuova partita:
 
 | Impostazione | Descrizione | Predefinito |
 |-------------|-------------|-------------|
-| Rapporto nemici | Numero di nemici per avventuriero | 2 |
+| Rapporto nemici | Numero di nemici per eroe | 2 |
 | Moltiplicatore HP nemici | Moltiplicatore degli HP dei nemici | 1.0x |
 | Moltiplicatore oro | Moltiplicatore del guadagno in oro | 1.0x |
 | Roccaforti nemiche | Numero di roccaforti nemiche sulla mappa | 3 |

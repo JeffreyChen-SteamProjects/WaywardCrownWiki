@@ -13,7 +13,7 @@ description: "¿Dónde compro una investigación?"
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Edificios](../gameplay/buildings.md)  ·  [Aventureros](../gameplay/adventurers.md)  ·  [Equipamiento y Tiendas](../gameplay/equipment.md)
+[Edificios](../gameplay/buildings.md)  ·  [Héroes](../gameplay/adventurers.md)  ·  [Equipamiento y Tiendas](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ La investigación se compra en el edificio al que pertenece: la de una clase en 
 :::
 
 :::note[Habilidades para Todas las Clases]
-Las habilidades marcadas como "Todas las Clases" se aplican a **todos** los aventureros y típicamente ofrecen la mejor relación calidad-precio.
+Las habilidades marcadas como "Todas las Clases" se aplican a **todos** los héroes y típicamente ofrecen la mejor relación calidad-precio.
 :::
 
 ## Sigue leyendo

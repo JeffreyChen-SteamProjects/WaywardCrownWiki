@@ -13,7 +13,7 @@ description: "Dlaczego nikt nie przyjmuje zlecenia?"
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
-[Poszukiwacze przygód](adventurers.md)  ·  [Twierdze wrogów](../systems/enemy-buildings.md)  ·  [System walki](../systems/combat.md)
+[Bohaterowie](adventurers.md)  ·  [Twierdze wrogów](../systems/enemy-buildings.md)  ·  [System walki](../systems/combat.md)
 
 </nav>
 
@@ -23,7 +23,7 @@ description: "Dlaczego nikt nie przyjmuje zlecenia?"
 
 | Typ | Domyślna nagroda | Niebezpieczeństwo | Sława | Efekt |
 |-----|-----------------|-------------------|-------|-------|
-| **Eksploracja** | 200g | 0,2 | 0,3 | Poszukiwacze przygód podróżują do lokalizacji celu, odsłaniając mgłę wojny po drodze; flaga musi stać w miejscu, do którego da się dojść |
+| **Eksploracja** | 200g | 0,2 | 0,3 | Bohaterowie podróżują do lokalizacji celu, odsłaniając mgłę wojny po drodze; flaga musi stać w miejscu, do którego da się dojść |
 | **Eliminacja** | 200g | 0,8 | 0,9 | Wyeliminuj wyznaczony cel (wroga lub Twierdzę wrogów) |
 | **Obrona** | 200g | 0,5 | 0,6 | Patroluj wokół docelowego budynku do wygaśnięcia timera |
 | **Ostrzeżenie** | opłata 50g | — | — | Oznacza miejsce jako zakazane: nigdy nie jest podejmowane ani wypłacane; bohaterowie poniżej 8. poziomu trzymają się z dala od wszystkiego w promieniu 25 pól od niego |
@@ -38,13 +38,13 @@ description: "Dlaczego nikt nie przyjmuje zlecenia?"
 ## Wskazówki strategiczne
 
 1. **Na początku stawiaj zlecenia eksploracyjne** — musisz odsłonić mgłę wojny, aby zlokalizować wrogów i zasoby
-2. **Umieszczaj zlecenia eliminacyjne w pobliżu Twierdz wrogów** — kieruj poszukiwaczy przygód do niszczenia zagrożeń
-3. **Umieszczaj zlecenia obronne w pobliżu ważnych budynków** — podejmują je inni poszukiwacze przygód; Strażnicy i tak tam patrolują
-4. **Dostosowuj nagrody do osobowości poszukiwaczy przygód** — nie musisz przepłacać za każde zlecenie
+2. **Umieszczaj zlecenia eliminacyjne w pobliżu Twierdz wrogów** — kieruj bohaterów do niszczenia zagrożeń
+3. **Umieszczaj zlecenia obronne w pobliżu ważnych budynków** — podejmują je inni bohaterowie; Strażnicy i tak tam patrolują
+4. **Dostosowuj nagrody do osobowości bohaterów** — nie musisz przepłacać za każde zlecenie
 
-## Jak poszukiwacze przygód wybierają zlecenia
+## Jak bohaterowie wybierają zlecenia
 
-Poszukiwacze przygód obliczają atrakcyjność na podstawie swojej **osobowości** i **atrybutów zlecenia**:
+Bohaterowie obliczają atrakcyjność na podstawie swojej **osobowości** i **atrybutów zlecenia**:
 
 - **Nagroda**, ważona chciwością bohatera
 - **Sława**, ważona jego żądzą chwały
@@ -53,24 +53,24 @@ Poszukiwacze przygód obliczają atrakcyjność na podstawie swojej **osobowośc
 - **Odległość**, która odejmuje
 - **Niskie zdrowie**, które odejmuje
 
-Nagroda i odległość są skalowane poziomem poszukiwacza przygód, a niektóre zlecenia są od razu odrzucane (nagroda poniżej poziom × 20 złota, znacznik Ostrzeżenie lub zlecenie w strefie ostrzeżenia dla bohaterów poniżej 8. poziomu). Jak liczy się każda część, opisuje strona [Poszukiwacze przygód](adventurers.md).
+Nagroda i odległość są skalowane poziomem bohatera, a niektóre zlecenia są od razu odrzucane (nagroda poniżej poziom × 20 złota, znacznik Ostrzeżenie lub zlecenie w strefie ostrzeżenia dla bohaterów poniżej 8. poziomu). Jak liczy się każda część, opisuje strona [Bohaterowie](adventurers.md).
 
 :::tip[Praktyczne wskazówki]
 - **Łowcy** mają wysoką ciekawość i najlepiej nadają się do zleceń eksploracyjnych
 - **Wojownicy** mają wysoką chwałę i najlepiej nadają się do zleceń eliminacyjnych
 - **Strażnicy** nigdy nie podejmują zleceń: patrolują twoje budynki i biegną do każdego, który zostanie zaatakowany
-- Zwiększenie nagrody może przekonać niechętnych poszukiwaczy przygód do przyjęcia zlecenia
+- Zwiększenie nagrody może przekonać niechętnych bohaterów do przyjęcia zlecenia
 :::
 
 ## Mechanika zlecenia obronnego
 
-Zlecenia obronne wymagają od poszukiwaczy przygód **ciągłego patrolowania** w pobliżu celu:
+Zlecenia obronne wymagają od bohaterów **ciągłego patrolowania** w pobliżu celu:
 
 | Ustawienie | Wartość |
 |-----------|---------|
 | Wymagany czas patrolowania | 12 sekund |
 
-Po przyjęciu zlecenia obronnego poszukiwacz przygód patroluje w tę i z powrotem w pobliżu celu. Po nagromadzeniu wystarczającej ilości czasu patrolowania zlecenie zostaje ukończone: bohaterowie na posterunku dzielą się nagrodą, a każdy z nich otrzymuje 25 XP, jeśli podczas warty wróg pojawił się w zasięgu wzroku.
+Po przyjęciu zlecenia obronnego bohater patroluje w tę i z powrotem w pobliżu celu. Po nagromadzeniu wystarczającej ilości czasu patrolowania zlecenie zostaje ukończone: bohaterowie na posterunku dzielą się nagrodą, a każdy z nich otrzymuje 25 XP, jeśli podczas warty wróg pojawił się w zasięgu wzroku.
 
 ## Mechanika zlecenia eliminacyjnego
 
@@ -79,10 +79,10 @@ Zlecenia eliminacyjne wyznaczają **konkretny cel**:
 - Może to być konkretny wróg
 - Może to być Twierdza wrogów
 
-Po wyeliminowaniu celu zlecenie zostaje automatycznie ukończone. Poszukiwacze przygód, którzy przyjęli zlecenie, priorytetowo podróżują do lokalizacji celu.
+Po wyeliminowaniu celu zlecenie zostaje automatycznie ukończone. Bohaterowie, którzy przyjęli zlecenie, priorytetowo podróżują do lokalizacji celu.
 
 - Nagroda jest dzielona po równo między bohaterów, którzy przyjęli zlecenie i są w promieniu 20 pól od celu, a każdy z nich otrzymuje 30 XP; żadna cecha jej nie zwiększa
-- Przeciwko Twierdzy wrogów poszukiwacze przygód najpierw zbierają się około 22 pól od niej po stronie Zamku i atakują razem, gdy dotrze ich 2–5 (zależnie od wielkości twierdzy) lub 24 sekundy po tym, jak pierwszy poszukiwacz przygód przyjmie nagrodę
+- Przeciwko Twierdzy wrogów bohaterowie najpierw zbierają się około 22 pól od niej po stronie Zamku i atakują razem, gdy dotrze ich 2–5 (zależnie od wielkości twierdzy) lub 24 sekundy po tym, jak pierwszy bohater przyjmie nagrodę
 
 ## Zasady zleceń
 

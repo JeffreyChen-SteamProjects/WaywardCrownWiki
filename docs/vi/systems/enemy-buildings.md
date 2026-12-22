@@ -21,7 +21,7 @@ description: "Làm sao để ngăn các đợt tập kích?"
 
 ### Trình tự tấn công
 
-1. Nhà phiêu lưu đến gần căn cứ
+1. Anh hùng đến gần căn cứ
 2. Họ đầu tiên giao chiến với **lính canh** (tối đa 3); ai cướp kho hay đánh vào tường, dù đứng xa, lính canh cũng lao tới
 3. Khi ở gần căn cứ, họ có thể **cướp vàng**, nhưng không phải lúc đang đánh nhau: vụ cướp đợi đến khi trận đánh kết thúc
 4. Khi vàng cạn kiệt, họ có thể **tấn công tường thành**
@@ -31,7 +31,7 @@ description: "Làm sao để ngăn các đợt tập kích?"
 
 :::tip[Cách phá hủy căn cứ hiệu quả]
 1. Đặt một **lệnh truy nã** (với phần thưởng cao) gần căn cứ
-2. Đảm bảo bạn có đủ nhà phiêu lưu tầm xa (Pháp sư / Xạ thủ)
+2. Đảm bảo bạn có đủ anh hùng tầm xa (Pháp sư / Xạ thủ)
 3. Pháp sư (tầm tấn công 12) và Xạ thủ (tầm tấn công 11) có thể bắn từ khoảng cách an toàn
 4. Mang theo Vệ binh để bảo vệ đơn vị tầm xa
 5. Chuẩn bị sẵn Thợ xây để sửa chữa công trình bị hư hại

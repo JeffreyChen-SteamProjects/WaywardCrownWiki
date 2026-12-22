@@ -13,7 +13,7 @@ description: "Mua nghiên cứu ở đâu?"
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Công trình](../gameplay/buildings.md)  ·  [Nhà phiêu lưu](../gameplay/adventurers.md)  ·  [Trang bị và cửa hàng](../gameplay/equipment.md)
+[Công trình](../gameplay/buildings.md)  ·  [Anh hùng](../gameplay/adventurers.md)  ·  [Trang bị và cửa hàng](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ Nghiên cứu được mua ở công trình mà nó thuộc về: của một l�
 :::
 
 :::note[Kỹ năng toàn lớp]
-Kỹ năng được đánh dấu "Tất cả lớp" áp dụng cho **mọi** nhà phiêu lưu và thường mang lại giá trị tốt nhất so với chi phí.
+Kỹ năng được đánh dấu "Tất cả lớp" áp dụng cho **mọi** anh hùng và thường mang lại giá trị tốt nhất so với chi phí.
 :::
 
 ## Đọc tiếp

@@ -13,7 +13,7 @@ description: "Sao không ai nhận nhiệm vụ?"
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Nhà phiêu lưu](adventurers.md)  ·  [Căn cứ kẻ thù](../systems/enemy-buildings.md)  ·  [Hệ thống chiến đấu](../systems/combat.md)
+[Anh hùng](adventurers.md)  ·  [Căn cứ kẻ thù](../systems/enemy-buildings.md)  ·  [Hệ thống chiến đấu](../systems/combat.md)
 
 </nav>
 
@@ -23,7 +23,7 @@ description: "Sao không ai nhận nhiệm vụ?"
 
 | Loại | Phần thưởng mặc định | Nguy hiểm | Danh tiếng | Hiệu ứng |
 |------|----------------------|-----------|------------|----------|
-| **Khám phá** | 200g | 0.2 | 0.3 | Nhà phiêu lưu di chuyển đến vị trí mục tiêu, mở sương mù chiến tranh dọc đường; cờ phải đặt ở chỗ họ đi bộ tới được |
+| **Khám phá** | 200g | 0.2 | 0.3 | Anh hùng di chuyển đến vị trí mục tiêu, mở sương mù chiến tranh dọc đường; cờ phải đặt ở chỗ họ đi bộ tới được |
 | **Tiêu diệt** | 200g | 0.8 | 0.9 | Loại bỏ mục tiêu được chỉ định (kẻ thù hoặc Căn cứ kẻ thù) |
 | **Phòng thủ** | 200g | 0.5 | 0.6 | Tuần tra xung quanh công trình mục tiêu cho đến khi hết thời gian |
 | **Cảnh báo** | Phí 50g | — | — | Đánh dấu một điểm là vùng cấm: không bao giờ được nhận hay trả thưởng; anh hùng dưới cấp 8 tránh xa mọi thứ trong phạm vi 25 ô quanh nó |
@@ -38,13 +38,13 @@ description: "Sao không ai nhận nhiệm vụ?"
 ## Mẹo chiến thuật
 
 1. **Bắt đầu với Truy nã Khám phá sớm** — bạn cần mở sương mù chiến tranh để xác định vị trí kẻ thù và tài nguyên
-2. **Đặt Truy nã Tiêu diệt gần Căn cứ kẻ thù** — hướng dẫn nhà phiêu lưu phá hủy mối đe dọa
-3. **Đặt Truy nã Phòng thủ gần các công trình quan trọng** — những nhà thám hiểm khác sẽ nhận; Vệ binh vẫn tuần tra ở đó dù không có truy nã
-4. **Điều chỉnh phần thưởng dựa trên tính cách nhà phiêu lưu** — bạn không cần trả quá nhiều cho mỗi lệnh truy nã
+2. **Đặt Truy nã Tiêu diệt gần Căn cứ kẻ thù** — hướng dẫn anh hùng phá hủy mối đe dọa
+3. **Đặt Truy nã Phòng thủ gần các công trình quan trọng** — những anh hùng khác sẽ nhận; Vệ binh vẫn tuần tra ở đó dù không có truy nã
+4. **Điều chỉnh phần thưởng dựa trên tính cách anh hùng** — bạn không cần trả quá nhiều cho mỗi lệnh truy nã
 
-## Cách nhà phiêu lưu chọn lệnh truy nã
+## Cách anh hùng chọn lệnh truy nã
 
-Nhà phiêu lưu tính toán mức độ hấp dẫn dựa trên **tính cách** của họ và **thuộc tính của lệnh truy nã**:
+Anh hùng tính toán mức độ hấp dẫn dựa trên **tính cách** của họ và **thuộc tính của lệnh truy nã**:
 
 - **Phần thưởng**, được cân theo lòng tham của anh hùng
 - **Danh tiếng**, được cân theo khát khao vinh quang của nó
@@ -53,24 +53,24 @@ Nhà phiêu lưu tính toán mức độ hấp dẫn dựa trên **tính cách**
 - **Khoảng cách**, bị trừ đi
 - **Máu thấp**, bị trừ đi
 
-Phần thưởng và khoảng cách được điều chỉnh theo cấp của nhà phiêu lưu, và một số lệnh truy nã bị từ chối ngay (phần thưởng dưới cấp × 20 vàng, dấu Cảnh báo, hoặc lệnh truy nã nằm trong vùng cảnh báo đối với anh hùng dưới cấp 8). Cách mỗi phần được tính nằm ở trang [Nhà phiêu lưu](adventurers.md).
+Phần thưởng và khoảng cách được điều chỉnh theo cấp của anh hùng, và một số lệnh truy nã bị từ chối ngay (phần thưởng dưới cấp × 20 vàng, dấu Cảnh báo, hoặc lệnh truy nã nằm trong vùng cảnh báo đối với anh hùng dưới cấp 8). Cách mỗi phần được tính nằm ở trang [Anh hùng](adventurers.md).
 
 :::tip[Mẹo thực tế]
 - **Xạ thủ** có tính tò mò cao và phù hợp nhất với Truy nã Khám phá
 - **Chiến binh** có tính vinh quang cao và phù hợp nhất với Truy nã Tiêu diệt
 - **Vệ binh** không bao giờ nhận truy nã: họ tuần tra quanh công trình của bạn và lao tới công trình nào bị tấn công
-- Tăng phần thưởng có thể thuyết phục những nhà phiêu lưu do dự chấp nhận lệnh truy nã
+- Tăng phần thưởng có thể thuyết phục những anh hùng do dự chấp nhận lệnh truy nã
 :::
 
 ## Cơ chế Truy nã Phòng thủ
 
-Truy nã Phòng thủ yêu cầu nhà phiêu lưu **tuần tra liên tục** gần mục tiêu:
+Truy nã Phòng thủ yêu cầu anh hùng **tuần tra liên tục** gần mục tiêu:
 
 | Thiết lập | Giá trị |
 |-----------|---------|
 | Thời gian tuần tra yêu cầu | 12 giây |
 
-Sau khi chấp nhận Truy nã Phòng thủ, nhà phiêu lưu tuần tra qua lại gần mục tiêu. Khi đã tích lũy đủ thời gian tuần tra, lệnh truy nã hoàn thành: các anh hùng đang ở vị trí gác chia nhau phần thưởng, và mỗi người nhận 25 XP nếu có kẻ địch lọt vào tầm nhìn trong ca gác.
+Sau khi chấp nhận Truy nã Phòng thủ, anh hùng tuần tra qua lại gần mục tiêu. Khi đã tích lũy đủ thời gian tuần tra, lệnh truy nã hoàn thành: các anh hùng đang ở vị trí gác chia nhau phần thưởng, và mỗi người nhận 25 XP nếu có kẻ địch lọt vào tầm nhìn trong ca gác.
 
 ## Cơ chế Truy nã Tiêu diệt
 
@@ -79,10 +79,10 @@ Truy nã Tiêu diệt chỉ định một **mục tiêu cụ thể**:
 - Có thể là một kẻ thù cụ thể
 - Có thể là một Căn cứ kẻ thù
 
-Khi mục tiêu bị loại bỏ, lệnh truy nã tự động hoàn thành. Nhà phiêu lưu đã chấp nhận lệnh truy nã sẽ ưu tiên di chuyển đến vị trí của mục tiêu.
+Khi mục tiêu bị loại bỏ, lệnh truy nã tự động hoàn thành. Anh hùng đã chấp nhận lệnh truy nã sẽ ưu tiên di chuyển đến vị trí của mục tiêu.
 
 - Phần thưởng được chia đều cho các anh hùng đang giữ lệnh truy nã trong phạm vi 20 ô quanh mục tiêu, và mỗi người trong số họ nhận 30 XP; không đặc điểm nào làm tăng phần thưởng
-- Khi đánh Căn cứ kẻ thù, nhà phiêu lưu trước tiên tập hợp cách đó khoảng 22 ô về phía Lâu đài và cùng tấn công khi đã có 2–5 người đến (tùy kích thước căn cứ), hoặc 24 giây sau khi nhà phiêu lưu đầu tiên nhận tiền thưởng
+- Khi đánh Căn cứ kẻ thù, anh hùng trước tiên tập hợp cách đó khoảng 22 ô về phía Lâu đài và cùng tấn công khi đã có 2–5 người đến (tùy kích thước căn cứ), hoặc 24 giây sau khi anh hùng đầu tiên nhận tiền thưởng
 
 ## Quy tắc lệnh truy nã
 

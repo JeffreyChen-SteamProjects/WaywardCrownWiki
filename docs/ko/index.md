@@ -23,7 +23,7 @@ description: "왕국에 어떤 문제가 생겼나요?"
 ## 현상금 시스템
 
 - **[아무도 의뢰를 받지 않나요?](gameplay/bounties.md)** · 현상금 시스템
-- **[영웅은 왜 일행을 떠났나요?](gameplay/adventurers.md)** · 모험가
+- **[영웅은 왜 일행을 떠났나요?](gameplay/adventurers.md)** · 영웅
 - **[영웅이 무사히 돌아올 수 있을까요?](systems/combat.md)** · 전투 시스템
 - **[어떤 적이 위험한가요?](gameplay/enemies.md)** · 적
 - **[계속되는 습격을 막으려면?](systems/enemy-buildings.md)** · 적 거점

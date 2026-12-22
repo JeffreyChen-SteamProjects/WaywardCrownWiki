@@ -47,6 +47,9 @@ Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to z
 | Tab to a notice icon, then Enter / Delete | Read its notices / dismiss its newest, without the mouse |
 | F12 | All keys at a glance, in groups, as a page over the right of the map (F12 again puts it away) |
 | Ctrl+U / Ctrl+R / Delete | Upgrade / research at / demolish the building you picked (Delete twice: the first press only arms it) |
+| PgUp / PgDown | Zoom the view in / out |
+| . | Bring the view to what you picked |
+| Left-click empty ground, or Esc | Let go of what you picked (Esc then opens the crown's menu) |
 | W A S D | Move the view, once you choose the W A S D layout under Settings > Keys (the bounty types move to 4 to 8 and the royal spells to Q E R T G). Settings > General can also move the view at the map's edges and set its speed |
 | Tab to the minimap, then the arrow keys | Move the view a tenth of the map that way |
 | Home | Show the castle |
@@ -91,7 +94,7 @@ You can adjust the following when starting a new game:
 
 | Setting | Description | Default |
 |---------|-------------|---------|
-| Enemy ratio | Number of enemies per adventurer | 2 |
+| Enemy ratio | Number of enemies per hero | 2 |
 | Enemy HP multiplier | Enemy HP multiplier | 1.0x |
 | Gold multiplier | Gold earning multiplier | 1.0x |
 | Enemy strongholds | Number of enemy strongholds on the map | 3 |

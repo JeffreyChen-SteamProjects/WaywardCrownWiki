@@ -125,22 +125,22 @@ export const sidebar = [
         "slug": "gameplay/getting-started"
       },
       {
-        "label": "Adventurers",
+        "label": "Heroes",
         "translations": {
-          "zh-TW": "冒險者",
-          "zh": "冒险者",
-          "ja": "冒険者",
-          "ko": "모험가",
-          "de": "Abenteurer",
-          "fr": "Aventuriers",
-          "es": "Aventureros",
-          "it": "Avventurieri",
-          "pt-BR": "Aventureiros",
-          "ru": "Искатели приключений",
-          "pl": "Poszukiwacze przygód",
-          "tr": "Maceracılar",
-          "th": "นักผจญภัย",
-          "vi": "Nhà phiêu lưu"
+          "zh-TW": "英雄",
+          "zh": "英雄",
+          "ja": "英雄",
+          "ko": "영웅",
+          "de": "Helden",
+          "fr": "Héros",
+          "es": "Héroes",
+          "it": "Eroi",
+          "pt-BR": "Heróis",
+          "ru": "Герои",
+          "pl": "Bohaterowie",
+          "tr": "Kahramanlar",
+          "th": "ฮีโร่",
+          "vi": "Anh hùng"
         },
         "slug": "gameplay/adventurers"
       },

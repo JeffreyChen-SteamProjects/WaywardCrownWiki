@@ -56,7 +56,7 @@ Choisissez un ouvrage, puis cliquez sur une case ou glissez sur la carte.
 | **Hautes herbes** | Oui | 1 | Plat | Rat géant, Bandit, Harpie |
 
 :::tip[Coût de déplacement]
-Plus le nombre est bas, plus le déplacement est rapide. La Route et la Ville ont le coût de déplacement le plus bas (1), tandis que la Montagne et le Marécage ont le plus élevé (3). Bien utiliser les routes peut considérablement améliorer l'efficacité des déplacements des aventuriers.
+Plus le nombre est bas, plus le déplacement est rapide. La Route et la Ville ont le coût de déplacement le plus bas (1), tandis que la Montagne et le Marécage ont le plus élevé (3). Bien utiliser les routes peut considérablement améliorer l'efficacité des déplacements des héros.
 :::
 
 ## Coffres au trésor
@@ -67,7 +67,7 @@ Plus le nombre est bas, plus le déplacement est rapide. La Route et la Ville on
 | Plage d'or | 20 ~ 55 po |
 | Emplacement | Zones praticables en dehors des Villes |
 
-Les aventuriers ramassent automatiquement les coffres au trésor lorsqu'ils marchent dessus. Avec la compétence de recherche « Sens du trésor », l'or est augmenté de +50 %. Un coffre ouvert reste en place, couvercle rabattu, pendant deux minutes de jeu, puis disparaît. Il ne gêne aucun chantier, et le bâtiment posé dessus le fait disparaître.
+Les héros ramassent automatiquement les coffres au trésor lorsqu'ils marchent dessus. Avec la compétence de recherche « Sens du trésor », l'or est augmenté de +50 %. Un coffre ouvert reste en place, couvercle rabattu, pendant deux minutes de jeu, puis disparaît. Il ne gêne aucun chantier, et le bâtiment posé dessus le fait disparaître.
 
 ## Spécifications de la carte
 

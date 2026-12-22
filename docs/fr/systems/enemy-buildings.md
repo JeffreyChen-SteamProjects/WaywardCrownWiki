@@ -21,7 +21,7 @@ description: "Comment arrêter les raids ?"
 
 ### Séquence d'attaque
 
-1. Les aventuriers atteignent les environs de la forteresse
+1. Les héros atteignent les environs de la forteresse
 2. Ils affrontent d'abord les **ennemis gardes** (jusqu'à 3) ; les gardes s'en prennent aussi à quiconque pille le trésor ou frappe les murs, même de loin
 3. À proximité de la forteresse, ils peuvent **voler de l'or**, mais pas en plein combat : le vol attend la fin du combat
 4. Une fois l'or épuisé, ils peuvent **attaquer les murs**
@@ -31,7 +31,7 @@ description: "Comment arrêter les raids ?"
 
 :::tip[Comment détruire efficacement les forteresses]
 1. Placez une **prime** (avec une récompense élevée) près de la forteresse
-2. Assurez-vous d'avoir suffisamment d'aventuriers à distance (Mages / Rôdeurs)
+2. Assurez-vous d'avoir suffisamment de héros à distance (Mages / Rôdeurs)
 3. Les Mages (portée d'attaque 12) et les Rôdeurs (portée d'attaque 11) peuvent tirer à distance de sécurité
 4. Emmenez des Gardes pour protéger vos unités à distance
 5. Ayez des Bâtisseurs prêts à réparer les bâtiments endommagés

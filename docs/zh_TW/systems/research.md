@@ -9,7 +9,7 @@ description: "研究按鈕在哪裡？"
 
 <nav class="guide-links" data-search="搜尋" aria-label="接著看">
 
-[建築](../gameplay/buildings.md)  ·  [冒險者](../gameplay/adventurers.md)  ·  [裝備與商店](../gameplay/equipment.md)
+[建築](../gameplay/buildings.md)  ·  [英雄](../gameplay/adventurers.md)  ·  [裝備與商店](../gameplay/equipment.md)
 
 </nav>
 
@@ -127,7 +127,7 @@ description: "研究按鈕在哪裡？"
 :::
 
 :::note[全職業技能]
-標記為「全職業」的技能對**所有**冒險者生效，性價比通常最高。
+標記為「全職業」的技能對**所有**英雄生效，性價比通常最高。
 :::
 
 ## 接著看

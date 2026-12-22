@@ -27,7 +27,7 @@ description: "Quelle décision peut attendre ?"
 :::
 
 :::tip[Tirer parti des événements bénéfiques]
-- Pendant l'XP doublée, faites combattre vos aventuriers autant que possible pour monter en niveau
+- Pendant l'XP doublée, faites combattre vos héros autant que possible pour monter en niveau
 - Pendant la Frénésie de construction, profitez-en pour vous étendre
 - Pendant la Vague de recrutement, assurez-vous d'avoir suffisamment de bâtiments de recrutement en place
 :::
@@ -62,26 +62,26 @@ Ces événements exercent une pression sur le joueur pendant leur durée et néc
 | Événement | Durée | Poids | Effet |
 |-----------|-------|-------|-------|
 | **Invasion de monstres** | 50 s | 2 | Les ennemis déferlent sur le château ! |
-| **Peste** | 40 s | 0 | Tous les aventuriers subissent des dégâts périodiques |
+| **Peste** | 40 s | 0 | Tous les héros subissent des dégâts périodiques |
 | **Lune de sang** | 70 s | 2 | Les ennemis deviennent plus forts et plus agressifs |
 | **Assaut des morts-vivants** | 60 s | 2 | Squelettes et zombies apparaissent près du château |
 | **Raid gobelin** | 50 s | 2 | Les gobelins attaquent les boutiques et volent de l'or |
 | **Réveil du nid de dragons** | 90 s | 1 | Un nid de dragons apparaît et engendre des dragons. Détruisez-le ! |
 | **Nuit maudite** | 60 s | 2 | Ennemis plus rapides, mais 2x XP par kill |
 | **Tremblement de terre** | Instantané | 1 | Les bâtiments et le château subissent de lourds dégâts et les routes sont détruites |
-| **Traître** | Instantané | 1 | Un aventurier trahit la guilde et devient ennemi ! Le traître est marqué comme d'élite sur la carte. |
+| **Traître** | Instantané | 1 | Un héros trahit la guilde et devient ennemi ! Le traître est marqué comme d'élite sur la carte. |
 | **Guilde rebelle** | 80 s | 2 | Une guilde hostile apparaît et génère des ennemis. Détruisez-la ! |
 | **Inflation** | 70 s | 1 | Prix des potions et équipements augmentés de 50 % |
 | **Sceau de mana** | 50 s | 1 | Les mages perdent toute leur puissance d'attaque |
 | **Tempête de sable** | 60 s | 2 | Vitesse et dégâts à distance réduits de moitié |
 | **Brouillard épais** | 50 s | 1 | Le brouillard de guerre recouvre la carte, vision réduite |
-| **Infiltration d'espions** | 70 s | 2 | Des vagues d'ennemis déguisés en aventuriers attaquent le château |
+| **Infiltration d'espions** | 70 s | 2 | Des vagues d'ennemis déguisés en héros attaquent le château |
 | **Pluie corrosive** | 60 s | 2 | Les bâtiments perdent des PV en continu (environ la moitié de leurs PV max sur toute la pluie), réparation divisée par deux |
-| **Malédiction des âmes** | 60 s | 1 | Les aventuriers tombés se relèvent en zombies ! |
-| **Usure de l'équipement** | Instantané | 1 | Tous les aventuriers perdent 1 palier d'équipement |
-| **Effacement de mémoire** | Instantané | 1 | Tous les aventuriers perdent 2 niveaux ! |
-| **Désertion** | Instantané | 1 | Un cinquième des aventuriers (au moins un) abandonne la guilde ! |
-| **Armes maudites** | 24 s | 2 | Les aventuriers subissent 30 % de dégâts en s'attaquant |
+| **Malédiction des âmes** | 60 s | 1 | Les héros tombés se relèvent en zombies ! |
+| **Usure de l'équipement** | Instantané | 1 | Tous les héros perdent 1 palier d'équipement |
+| **Effacement de mémoire** | Instantané | 1 | Tous les héros perdent 2 niveaux ! |
+| **Désertion** | Instantané | 1 | Un cinquième des héros (au moins un) abandonne la guilde ! |
+| **Armes maudites** | 24 s | 2 | Les héros subissent 30 % de dégâts en s'attaquant |
 | **Défi du champion** | Instantané | 2 | Un monstre champion rôde sur vos terres. Dangereux — et très lucratif |
 | **Soulèvement des monstres** | 70 s | 2 | Tout monstre qui apparaît est désormais vétéran ou pire |
 
@@ -94,16 +94,16 @@ Ces événements accordent des avantages ou des bonus au joueur.
 | **Pluie de trésors** | 30 s | 1 | Des coffres supplémentaires apparaissent sur la carte |
 | **Hausse d'impôts** | 70 s | 1 | Le taux d'imposition passe à 30 % |
 | **Frénésie de construction** | 60 s | 1 | Coûts de construction divisés par deux, réparation doublée |
-| **Bénédiction du temple** | 60 s | 1 | Tous les aventuriers se soignent lentement partout |
+| **Bénédiction du temple** | 60 s | 1 | Tous les héros se soignent lentement partout |
 | **XP doublée** | 70 s | 1 | Tous les gains d'XP sont doublés |
 | **Vague de recrutement** | 60 s | 1 | Recrutement doublé, capacité des bâtiments +1 |
-| **Descente du dieu de la guerre** | 60 s | 1 | Tous les aventuriers gagnent +50 % ATQ |
+| **Descente du dieu de la guerre** | 60 s | 1 | Tous les héros gagnent +50 % ATQ |
 | **Mur de fer** | 60 s | 1 | Les bâtiments et le château subissent la moitié des dégâts |
-| **Ordre de marche** | 50 s | 1 | Tous les aventuriers se déplacent plus vite |
+| **Ordre de marche** | 50 s | 1 | Tous les héros se déplacent plus vite |
 | **Étoiles porte-bonheur** | 60 s | 1 | Or et XP des ennemis doublés |
 | **Marché noir** | 60 s | 1 | Pas d'impôts, mais équipements -30 % |
 | **Renforts alliés** | 70 s | 1 | Des alliés temporaires de haut niveau rejoignent la lutte |
-| **Bénédiction de la forge** | 60 s | 1 | Équipement de tous les aventuriers +1 palier |
+| **Bénédiction de la forge** | 60 s | 1 | Équipement de tous les héros +1 palier |
 | **Barrière sacrée** | 60 s | 0 | Les ennemis sont repoussés loin du château |
 | **Sagesse partagée** | 60 s | 1 | 30 % de l'XP gagnée est partagée avec tous |
 | **Distorsion temporelle** | 60 s | 1 | Tous les minuteurs tournent à 2x — y compris les spawns ennemis ! |
@@ -115,19 +115,19 @@ Prennent effet immédiatement, sans durée.
 | Événement | Poids | Effet |
 |-----------|-------|-------|
 | **Mutation d'élite** | 1 | Un ennemi aléatoire mute en puissante élite ! Il est marqué comme d'élite sur la carte. |
-| **Aventurier égaré** | 1 | Un aventurier de haut niveau arrive depuis les terres sauvages |
+| **Héros égaré** | 1 | Un héros de haut niveau arrive depuis les terres sauvages |
 | **Roue de la fortune** | 1 | Un événement aléatoire se déclenche ! |
-| **Éveil du héros** | 1 | Un aventurier aléatoire s'éveille en héros de façon permanente ! |
+| **Éveil du héros** | 1 | Un héros aléatoire s'éveille en héros de façon permanente ! |
 | **Carte au trésor** | 1 | Révèle une zone cachée et génère des coffres précieux |
-| **Destins entrelacés** | 1 | Deux aventuriers aléatoires échangent toutes leurs stats |
-| **Arsenal divin** | 1 | Plusieurs aventuriers reçoivent de l'équipement de palier maximum |
+| **Destins entrelacés** | 1 | Deux héros aléatoires échangent toutes leurs stats |
+| **Arsenal divin** | 1 | Plusieurs héros reçoivent de l'équipement de palier maximum |
 | **Âge d'or** | 1 | Recevez de l'or en fonction du nombre de bâtiments |
-| **Dispersion** | 1 | Tous les aventuriers sont téléportés à des endroits aléatoires |
+| **Dispersion** | 1 | Tous les héros sont téléportés à des endroits aléatoires |
 | **Fortification** | 1 | Tous les bâtiments entièrement soignés, PV max +20 % |
-| **Fontaine de vie** | 1 | Tous les aventuriers entièrement soignés, PV max +10 % |
-| **Roulette des stats** | 1 | Les stats de chaque aventurier sont mélangées |
-| **Brassage des niveaux** | 1 | Les niveaux des aventuriers sont redistribués aléatoirement |
-| **Clone** | 1 | Un aventurier aléatoire est dupliqué ! |
+| **Fontaine de vie** | 1 | Tous les héros entièrement soignés, PV max +10 % |
+| **Roulette des stats** | 1 | Les stats de chaque héros sont mélangées |
+| **Brassage des niveaux** | 1 | Les niveaux des héros sont redistribués aléatoirement |
+| **Clone** | 1 | Un héros aléatoire est dupliqué ! |
 | **Accueil des héros** | 1 | Les bardes chantent votre guilde — un afflux de renommée |
 
 ## Événements de structure
@@ -139,7 +139,7 @@ Font apparaître des structures persistantes sur la carte.
 | **Réveil du nid de dragons** | 90 s | Un nid de dragons apparaît et engendre des dragons. Détruisez-le ! |
 | **Guilde rebelle** | 80 s | Une guilde hostile apparaît et génère des ennemis. Détruisez-la ! |
 | **Ruines antiques** | 90 s | Des ruines apparaissent. Le premier arrivé remporte les récompenses ! |
-| **Faille dimensionnelle** | 60 s | Des portails apparaissent et téléportent aléatoirement les aventuriers |
+| **Faille dimensionnelle** | 60 s | Des portails apparaissent et téléportent aléatoirement les héros |
 
 ## Groupes d'événements
 
@@ -163,31 +163,31 @@ Avec le groupe « Économie et services » activé, une clinique itinérante peu
 
 Avec le groupe « Économie et services » activé, une foire des moissons peut s'installer près d'une de tes maisons de village. Tu es prévenu 20 secondes avant, et elle reste ouverte 120 secondes. Inutile d'envoyer qui que ce soit : les héros blessés, à court de potions ou qui ont envie d'une soirée de détente y vont d'eux-mêmes, tant que rien d'autre ne les retient (un combat, un drapeau, un groupe qu'ils attendent). Elle sert quatre héros à la fois. Chacun se repose 5 secondes et récupère 40 PV gratuitement, achète les potions qui lui manquent au prix habituel (la foire en apporte 24 pour tout son séjour) et paie une soirée de détente s'il en a envie. Un héros qui part avant ne paie rien. Pendant qu'elle est ouverte, tu peux la prolonger une fois de 60 secondes pour 150 or ; les potions ne sont pas réapprovisionnées. Sa carte en haut de la Chronique indique quand elle ouvre et ferme, qui est aux étals et combien de potions il reste, et Afficher t'y emmène une fois l'endroit découvert.
 
-## Groupe Histoires d'aventuriers
+## Groupe Histoires de héros
 
 ### Guilde rivale en visite
 
-Avec le groupe « Histoires d'aventuriers » activé, une petite guilde étrangère peut demander à camper au bord de la carte, à plus de 60 cases de ton château, pour s'attaquer à un coffre exploré ou à un repaire hostile qui n'est pas un objectif de mission et sur lequel tu n'as posé aucune prime. Tu as 30 secondes pour répondre. Trois héros de niveau 1 arrivent, un guerrier, un rôdeur et un mage, avec un budget de 600 or qui couvre déjà leurs frais ; ils ne recrutent jamais personne d'autre et restent 240 secondes. Autoriser l'entrée indépendante est gratuit, et ils gardent ce qu'ils prennent. Coopérer coûte 150 or, versés à leur guilde et jamais remboursés : le butin de cette cible est alors partagé selon le travail, un point par PV retiré à la cible ou à ses gardes et par pièce prise, et la part de tes héros va dans ton trésor. Refuser les tient dehors ; si tu ne réponds pas, ils entrent de façon indépendante. Quand leur temps est écoulé, que leur camp tombe ou qu'ils deviennent hostiles, ils repartent vers la frontière. Sa carte en haut de la Chronique indique les parts.
+Avec le groupe « Histoires de héros » activé, une petite guilde étrangère peut demander à camper au bord de la carte, à plus de 60 cases de ton château, pour s'attaquer à un coffre exploré ou à un repaire hostile qui n'est pas un objectif de mission et sur lequel tu n'as posé aucune prime. Tu as 30 secondes pour répondre. Trois héros de niveau 1 arrivent, un guerrier, un rôdeur et un mage, avec un budget de 600 or qui couvre déjà leurs frais ; ils ne recrutent jamais personne d'autre et restent 240 secondes. Autoriser l'entrée indépendante est gratuit, et ils gardent ce qu'ils prennent. Coopérer coûte 150 or, versés à leur guilde et jamais remboursés : le butin de cette cible est alors partagé selon le travail, un point par PV retiré à la cible ou à ses gardes et par pièce prise, et la part de tes héros va dans ton trésor. Refuser les tient dehors ; si tu ne réponds pas, ils entrent de façon indépendante. Quand leur temps est écoulé, que leur camp tombe ou qu'ils deviennent hostiles, ils repartent vers la frontière. Sa carte en haut de la Chronique indique les parts.
 
 ### Un vieil ami
 
-Avec le groupe « Histoires d'aventuriers » activé, un de tes héros peut demander à faire venir un vieil ami de la même classe pour s'attaquer à un repaire hostile exploré qui n'est pas un objectif de mission et n'a pas de prime. Tu as 30 secondes pour répondre. Financer réserve 200 or pour l'affaire. L'ami entre par la frontière et marche jusqu'à l'endroit où se trouvait ton héros ; une fois qu'ils se retrouvent, une prime « Tuer » de 200 or, que seuls ces deux-là peuvent prendre, est posée sur le repaire. Ils ont 180 secondes à partir de ton paiement et décident eux-mêmes d'y aller ou non. Quand le repaire tombe, chacun est payé sur les 200 or pour les dégâts infligés aux murs et aux gardes et pour les soins qui ont vraiment aidé l'autre ; si les deux ont gagné une part, ton trésor reçoit 100 or. Ensuite, pendant 30 secondes, tu peux inviter l'ami à rejoindre une guilde de sa classe si elle a de la place ; sinon, il rentre chez lui. L'argent non versé revient quand il repart ou rejoint la guilde. Refuser ne coûte rien. La carte se trouve en haut de la Chronique.
+Avec le groupe « Histoires de héros » activé, un de tes héros peut demander à faire venir un vieil ami de la même classe pour s'attaquer à un repaire hostile exploré qui n'est pas un objectif de mission et n'a pas de prime. Tu as 30 secondes pour répondre. Financer réserve 200 or pour l'affaire. L'ami entre par la frontière et marche jusqu'à l'endroit où se trouvait ton héros ; une fois qu'ils se retrouvent, une prime « Tuer » de 200 or, que seuls ces deux-là peuvent prendre, est posée sur le repaire. Ils ont 180 secondes à partir de ton paiement et décident eux-mêmes d'y aller ou non. Quand le repaire tombe, chacun est payé sur les 200 or pour les dégâts infligés aux murs et aux gardes et pour les soins qui ont vraiment aidé l'autre ; si les deux ont gagné une part, ton trésor reçoit 100 or. Ensuite, pendant 30 secondes, tu peux inviter l'ami à rejoindre une guilde de sa classe si elle a de la place ; sinon, il rentre chez lui. L'argent non versé revient quand il repart ou rejoint la guilde. Refuser ne coûte rien. La carte se trouve en haut de la Chronique.
 
 ### Visite d’apprentis
 
-Avec le groupe « Histoires d'aventuriers » activé, un héros de niveau 4 ou plus peut se voir demander de prendre deux apprentis, s'il reste deux lits libres au château ou dans une auberge et que deux coffres explorés se trouvent à 24 cases ou moins du mentor. Tu as 30 secondes pour répondre. Paie 100 or pour le logement, remboursés si aucun apprenti n'atteint jamais son lit, et deux apprentis de niveau 1 de la classe du mentor arrivent par la frontière. Pendant les 180 secondes de l'essai, ils choisissent eux-mêmes leur travail : chacun de ces coffres donne 15 XP et son contenu à celui qui l'ouvre. Rester à côté du mentor n'apprend rien, et le mentor continue comme d'habitude. À la fin de l'essai, tu as 30 secondes pour « Admettre les apprentis éligibles » : ceux qui ont ouvert un coffre, veulent toujours rester et trouvent une place dans une guilde de leur classe. Tous les autres rentrent chez eux, plus tôt si le mentor meurt ou si le logement est perdu. Refuser ou ignorer ne coûte rien. La carte en haut de la Chronique indique les tâches et l'XP de chaque apprenti.
+Avec le groupe « Histoires de héros » activé, un héros de niveau 4 ou plus peut se voir demander de prendre deux apprentis, s'il reste deux lits libres au château ou dans une auberge et que deux coffres explorés se trouvent à 24 cases ou moins du mentor. Tu as 30 secondes pour répondre. Paie 100 or pour le logement, remboursés si aucun apprenti n'atteint jamais son lit, et deux apprentis de niveau 1 de la classe du mentor arrivent par la frontière. Pendant les 180 secondes de l'essai, ils choisissent eux-mêmes leur travail : chacun de ces coffres donne 15 XP et son contenu à celui qui l'ouvre. Rester à côté du mentor n'apprend rien, et le mentor continue comme d'habitude. À la fin de l'essai, tu as 30 secondes pour « Admettre les apprentis éligibles » : ceux qui ont ouvert un coffre, veulent toujours rester et trouvent une place dans une guilde de leur classe. Tous les autres rentrent chez eux, plus tôt si le mentor meurt ou si le logement est perdu. Refuser ou ignorer ne coûte rien. La carte en haut de la Chronique indique les tâches et l'XP de chaque apprenti.
 
 ### Visite au pays
 
-Avec le groupe « Histoires d'aventuriers » activé, un héros qui a un foyer dans ton royaume peut demander à rendre visite à sa famille, à condition qu'au moins quatre héros aient un foyer et que pas plus d'un quart soient absents en même temps. Tu as 30 secondes pour répondre. « Autoriser la visite » lui laisse 20 secondes de préavis, puis jusqu'à 180 secondes pour rejoindre la frontière ; les combats, les drapeaux et les soins passent d'abord, et il ne part pas sous 80 % de santé. S'il n'arrive pas à sortir, la visite est annulée sans frais. Il s'absente 120 secondes, garde son équipement et son or mais ne gagne rien et ne prend pas de niveau, puis revient par le même passage ou par un autre passage sûr. Tu peux « Offrir 150 or pour rester » une seule fois ; l'or ne va dans sa bourse que s'il accepte, et s'il refuse, rien n'est prélevé et tu peux encore autoriser ou refuser la visite. Refuser, ou ne pas répondre, le garde à la maison gratuitement. La carte en haut de la Chronique le suit pendant son absence.
+Avec le groupe « Histoires de héros » activé, un héros qui a un foyer dans ton royaume peut demander à rendre visite à sa famille, à condition qu'au moins quatre héros aient un foyer et que pas plus d'un quart soient absents en même temps. Tu as 30 secondes pour répondre. « Autoriser la visite » lui laisse 20 secondes de préavis, puis jusqu'à 180 secondes pour rejoindre la frontière ; les combats, les drapeaux et les soins passent d'abord, et il ne part pas sous 80 % de santé. S'il n'arrive pas à sortir, la visite est annulée sans frais. Il s'absente 120 secondes, garde son équipement et son or mais ne gagne rien et ne prend pas de niveau, puis revient par le même passage ou par un autre passage sûr. Tu peux « Offrir 150 or pour rester » une seule fois ; l'or ne va dans sa bourse que s'il accepte, et s'il refuse, rien n'est prélevé et tu peux encore autoriser ou refuser la visite. Refuser, ou ne pas répondre, le garde à la maison gratuitement. La carte en haut de la Chronique le suit pendant son absence.
 
-### Tournoi des aventuriers
+### Tournoi des héros
 
-Avec le groupe « Histoires d'aventuriers » activé, deux à quatre de tes héros (libres, à 75 % de santé ou plus, et attirés par le prix) peuvent proposer d'organiser un tournoi dans une clairière explorée près d'une maison de village. Tu as 30 secondes pour répondre. Le financer coûte 300 or : 100 pour le lieu, qui ne reviennent pas, et 200 réservés aux prix. Dans les 30 secondes qui suivent ton paiement, ils s'inscrivent par paires, deux combats au plus, et s'y rendent ; le tournoi entier dispose de 120 secondes. Chaque combat dure 30 secondes. Ses coups ne peuvent faire descendre personne sous 1 PV et ne donnent pas d'XP de combat : amener l'adversaire à 1 PV fait gagner, sinon c'est celui à qui il reste le plus de santé qui l'emporte, et une égalité donne un match nul. Chaque vainqueur reçoit 100 or dans sa propre bourse à la clôture, et l'argent des prix que personne n'a gagné te revient. Si personne ne s'est inscrit à la fin de ces 30 secondes, les 200 te reviennent tout de suite ; avant cela, un monstre près de la clairière ne fait que retarder les inscriptions. Une vraie attaque venue de l'extérieur y met fin aussitôt. Refuser ne coûte rien. La carte en haut de la Chronique liste les combats et l'argent.
+Avec le groupe « Histoires de héros » activé, deux à quatre de tes héros (libres, à 75 % de santé ou plus, et attirés par le prix) peuvent proposer d'organiser un tournoi dans une clairière explorée près d'une maison de village. Tu as 30 secondes pour répondre. Le financer coûte 300 or : 100 pour le lieu, qui ne reviennent pas, et 200 réservés aux prix. Dans les 30 secondes qui suivent ton paiement, ils s'inscrivent par paires, deux combats au plus, et s'y rendent ; le tournoi entier dispose de 120 secondes. Chaque combat dure 30 secondes. Ses coups ne peuvent faire descendre personne sous 1 PV et ne donnent pas d'XP de combat : amener l'adversaire à 1 PV fait gagner, sinon c'est celui à qui il reste le plus de santé qui l'emporte, et une égalité donne un match nul. Chaque vainqueur reçoit 100 or dans sa propre bourse à la clôture, et l'argent des prix que personne n'a gagné te revient. Si personne ne s'est inscrit à la fin de ces 30 secondes, les 200 te reviennent tout de suite ; avant cela, un monstre près de la clairière ne fait que retarder les inscriptions. Une vraie attaque venue de l'extérieur y met fin aussitôt. Refuser ne coûte rien. La carte en haut de la Chronique liste les combats et l'argent.
 
 ### La commande du barde
 
-Avec le groupe « Histoires d'aventuriers » activé, un barde peut proposer de chanter un exploit accompli par jusqu'à trois héros nommés sur la carte : détruire une structure hostile que tu as explorée, à laquelle l'un d'eux doit infliger des dégâts ; une caravane sur une route commerciale active qui part après ton accord et décharge entièrement ; ou un drapeau de sauvetage pour lequel l'un d'eux fait un nouveau travail d'escorte et se trouve là au moment du paiement. Tu as 30 secondes pour répondre. Financer la commande coûte 150 or, dépensés tout de suite et jamais remboursés, et ouvre une fenêtre de 180 secondes. Personne ne reçoit d'ordres : les héros choisissent leur travail, et une prime de siège coûte en plus. Si l'exploit est accompli et que tous les héros nommés sont en vie, ta renommée augmente de 10, une seule fois, et la chanson entre dans ta chronique avec leurs noms. Si l'un d'eux meurt, si la cible est perdue ou si le temps s'écoule, pas de renommée. Retirer la commande y met fin plus tôt, toujours sans remboursement. Refuser ne coûte rien. La carte se trouve en haut de la Chronique.
+Avec le groupe « Histoires de héros » activé, un barde peut proposer de chanter un exploit accompli par jusqu'à trois héros nommés sur la carte : détruire une structure hostile que tu as explorée, à laquelle l'un d'eux doit infliger des dégâts ; une caravane sur une route commerciale active qui part après ton accord et décharge entièrement ; ou un drapeau de sauvetage pour lequel l'un d'eux fait un nouveau travail d'escorte et se trouve là au moment du paiement. Tu as 30 secondes pour répondre. Financer la commande coûte 150 or, dépensés tout de suite et jamais remboursés, et ouvre une fenêtre de 180 secondes. Personne ne reçoit d'ordres : les héros choisissent leur travail, et une prime de siège coûte en plus. Si l'exploit est accompli et que tous les héros nommés sont en vie, ta renommée augmente de 10, une seule fois, et la chanson entre dans ta chronique avec leurs noms. Si l'un d'eux meurt, si la cible est perdue ou si le temps s'écoule, pas de renommée. Retirer la commande y met fin plus tôt, toujours sans remboursement. Refuser ne coûte rien. La carte se trouve en haut de la Chronique.
 
 ## Groupe Affaires frontalières
 

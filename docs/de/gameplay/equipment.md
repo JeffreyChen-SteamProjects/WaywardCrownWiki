@@ -19,7 +19,7 @@ description: "Wann kommt das Geld aus den Läden an?"
 
 ## Einkaufsverhalten
 
-Abenteurer kaufen automatisch ein, wenn sie innerhalb von 7 Feldern um einen **Markt** oder eine **Schmiede** anhalten.
+Helden kaufen automatisch ein, wenn sie innerhalb von 7 Feldern um einen **Markt** oder eine **Schmiede** anhalten.
 
 Am Markt, in dieser Reihenfolge:
 
@@ -33,12 +33,12 @@ In der Schmiede kaufen sie die **nächste** Waffenstufe und die nächste Rüstun
 **Nur Läden verkaufen.** Burg, Gilden und Gasthäuser verkaufen nichts: Ein Held, der Ausrüstung oder Tränke braucht, geht zu einer Schmiede oder einem Markt (siehe *Das Gold des Königreichs* unten).
 
 :::note[Steuereinnahmen]
-Immer wenn Abenteurer Gold ausgeben (Ausrüstung, Tränke, Studium) oder verdienen (Tötungen, Truhen), sind **20%** des Betrags die Steuer der Schatzkammer: 30% während einer Steuererhöhung, nichts während eines Schwarzmarkts. Sie wartet in der Kasse des Gebäudes, in dem das Gold ausgegeben wurde, bis ein Steuereintreiber sie zur Burg trägt.
+Immer wenn Helden Gold ausgeben (Ausrüstung, Tränke, Studium) oder verdienen (Tötungen, Truhen), sind **20%** des Betrags die Steuer der Schatzkammer: 30% während einer Steuererhöhung, nichts während eines Schwarzmarkts. Sie wartet in der Kasse des Gebäudes, in dem das Gold ausgegeben wurde, bis ein Steuereintreiber sie zur Burg trägt.
 :::
 
 ## Ausrüstungssystem
 
-Abenteurer können Waffen und Rüstungen in der **Schmiede** kaufen:
+Helden können Waffen und Rüstungen in der **Schmiede** kaufen:
 
 | Ausrüstung | Effekt pro Stufe | Preisformel | Max. Stufe |
 |------------|-----------------|-------------|-----------|
@@ -46,7 +46,7 @@ Abenteurer können Waffen und Rüstungen in der **Schmiede** kaufen:
 | **Rüstung** | +2 DEF / Stufe | 100g × Stufe | 3 (erfordert Schmiede der gleichen Stufe) |
 
 :::note[Schmiede-Stufenanforderung]
-Eine Stufe-1-Schmiede kann nur Stufe-1-Ausrüstung verkaufen. Um deinen Abenteurern bessere Ausrüstung zu geben, musst du die Schmiede aufwerten.
+Eine Stufe-1-Schmiede kann nur Stufe-1-Ausrüstung verkaufen. Um deinen Heldenn bessere Ausrüstung zu geben, musst du die Schmiede aufwerten.
 :::
 
 ### Kumulative Ausrüstungswerte
@@ -65,7 +65,7 @@ Eine Stufe-1-Schmiede kann nur Stufe-1-Ausrüstung verkaufen. Um deinen Abenteur
 |------------|-------|--------|
 | **Heiltrank** | 100g | Stellt 40 HP wieder her |
 
-- Abenteurer können bis zu **3** Tränke tragen
+- Helden können bis zu **3** Tränke tragen
 - Automatisch in Läden aufgefüllt
 - Wird verwendet, wenn HP unter 50% fallen
 
@@ -76,7 +76,7 @@ Eine Stufe-1-Schmiede kann nur Stufe-1-Ausrüstung verkaufen. Um deinen Abenteur
 | **Kraut** | Kostenlos | Stellt 20 HP wieder her |
 
 - Dorfbewohner ziehen sie neben ihren Dorfhäusern; ein Held pflückt ein ausgewachsenes Kraut, indem er darüber läuft
-- Abenteurer können zusätzlich zu ihren Tränken bis zu **3** Kräuter tragen; das Panel des Helden zeigt, wie viele von beidem
+- Helden können zusätzlich zu ihren Tränken bis zu **3** Kräuter tragen; das Panel des Helden zeigt, wie viele von beidem
 - Unter 50% HP kaut ein Held zuerst ein Kraut und trinkt einen Trank nur, wenn er kein Kraut mehr hat
 - Ein Held ohne Kräuter und Tränke macht für ein ausgewachsenes Kraut einen Umweg von bis zu 60 Feldern; wer Tränke nachkaufen geht und kein Kraut dabeihat, holt sich unterwegs eines, wenn es nicht weiter weg ist als der Markt
 
@@ -86,7 +86,7 @@ Eine Stufe-1-Schmiede kann nur Stufe-1-Ausrüstung verkaufen. Um deinen Abenteur
 |------------|-------|--------|
 | **Geschwindigkeitstrank** | 200g | Erhöht die Bewegungsgeschwindigkeit für 12 Sekunden |
 
-Wird erst verkauft, sobald ein Markt Stufe 2 erreicht; ein Abenteurer trägt höchstens 2.
+Wird erst verkauft, sobald ein Markt Stufe 2 erreicht; ein Held trägt höchstens 2.
 
 ### Todesschutz
 
@@ -133,7 +133,7 @@ Expeditionsdetails verlinken erreichbare Trankläden und Ruheplätze und zählen
 
 Vorbereitungswerte werden alle paar Sekunden aktualisiert; Änderungen bei Mitgliedern, Erholung und Aufbruch erscheinen sofort.
 
-Die Ausrüstung beeinflusst den Schaden feindlicher Abenteurer an Karawanen, Steuereintreibern und Bauarbeitern der Krone.
+Die Ausrüstung beeinflusst den Schaden feindlicher Helden an Karawanen, Steuereintreibern und Bauarbeitern der Krone.
 
 Die Knochenwache des Nekromanten folgt ihrem Beschwörer und kehrt nach Kämpfen in der Nähe zu ihm zurück. Ihre Details nennen den Beschwörer. Von Gebäuden beschworene Wachen patrouillieren weiterhin an ihrem Gebäude.
 

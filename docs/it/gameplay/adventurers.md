@@ -1,5 +1,5 @@
 ---
-title: "Avventurieri"
+title: "Eroi"
 description: "Perché un eroe lascia il gruppo?"
 ---
 
@@ -83,14 +83,14 @@ Tutte le classi di eroi del gioco, scritte dai suoi dati: le sei che ogni regno 
 
 ## Sistema di personalità
 
-Ogni avventuriero ha quattro valori di personalità (0,0 – 1,0) che influenzano l'accettazione delle taglie:
+Ogni eroe ha quattro valori di personalità (0,0 – 1,0) che influenzano l'accettazione delle taglie:
 
 | Tratto | Effetto |
 |--------|---------|
-| **Avidità** | Valori più alti significano che l'avventuriero si interessa di più alla ricompensa |
-| **Sicurezza** | Valori più alti significano che l'avventuriero evita il pericolo |
-| **Gloria** | Valori più alti significano che l'avventuriero preferisce missioni di combattimento |
-| **Curiosità** | Valori più alti significano che l'avventuriero preferisce l'esplorazione |
+| **Avidità** | Valori più alti significano che l'eroe si interessa di più alla ricompensa |
+| **Sicurezza** | Valori più alti significano che l'eroe evita il pericolo |
+| **Gloria** | Valori più alti significano che l'eroe preferisce missioni di combattimento |
+| **Curiosità** | Valori più alti significano che l'eroe preferisce l'esplorazione |
 
 Nei dettagli di un eroe ogni valore è una parola: **bassa** sotto 0,35, **moderata** fino a 0,7, **alta** da 0,7.
 
@@ -105,7 +105,7 @@ Nei dettagli di un eroe ogni valore è una parola: **bassa** sotto 0,35, **moder
 - Una ricompensa inferiore a **livello × 20** oro viene rifiutata subito
 - Le Guardie non accettano mai taglie: pattugliano invece la città
 - Gli eroi sotto il livello 8 rifiutano le taglie all'interno di una zona di avviso
-- Un avventuriero accetta la taglia con il punteggio più alto, se supera 0,1
+- Un eroe accetta la taglia con il punteggio più alto, se supera 0,1
 
 ## Sistema di stati
 
@@ -113,11 +113,11 @@ I dettagli di un eroe dicono che cosa sta facendo. Da **Inattivo** parte **In vi
 
 ## Sistema di alloggio
 
-- Gli avventurieri vanno a riposare e curarsi con pochi PF nel luogo più vicino con posto: la loro gilda (quella che li ha reclutati o quella in cui si sono trasferiti), una locanda o un accampamento selvaggio. Il castello ospita solo un eroe senza gilda; chi ha la gilda piena vi aspetta un letto. Tra luoghi quasi ugualmente vicini viene prima la loro gilda (conta 8 caselle più vicina); chi fugge per salvarsi prende il più vicino
-- Gli avventurieri in alloggio risultano **A riposo**: scompaiono dalla mappa e diventano invulnerabili
+- Gli eroi vanno a riposare e curarsi con pochi PF nel luogo più vicino con posto: la loro gilda (quella che li ha reclutati o quella in cui si sono trasferiti), una locanda o un accampamento selvaggio. Il castello ospita solo un eroe senza gilda; chi ha la gilda piena vi aspetta un letto. Tra luoghi quasi ugualmente vicini viene prima la loro gilda (conta 8 caselle più vicina); chi fugge per salvarsi prende il più vicino
+- Gli eroi in alloggio risultano **A riposo**: scompaiono dalla mappa e diventano invulnerabili
 - Ogni edificio può ospitare fino a **3** alloggiati
 - Se un edificio viene distrutto, tutti gli alloggiati al suo interno vengono immediatamente rilasciati
-- Gli avventurieri lasciano automaticamente l'alloggio una volta che i loro HP sono completamente ripristinati
+- Gli eroi lasciano automaticamente l'alloggio una volta che i loro HP sono completamente ripristinati
 
 ## Sistema di livellamento
 
@@ -150,9 +150,9 @@ Un eroe senza nulla da fare valuta tutto ciò che può fare e sceglie il meglio:
 - Temperamento, velocità e vie di fuga influenzano la furia. Gli eroi furiosi non fuggono. Proteggi i novizi per decreto.
 - **Leggere un eroe**: il pannello di un eroe dice cosa sta facendo e perché, dove va, di cosa ha bisogno e come si pone verso ogni taglia aperta: in arrivo, occupato, oppure il motivo del rifiuto con la ricompensa che gli farebbe cambiare idea. Il pannello di una taglia raggruppa gli eroi per questi motivi, i più facili da convincere per primi. Il pannello termina con la storia dell'eroe, le sue ultime otto imprese con l'ora di gioco di ciascuna: l'equipaggiamento comprato e ciò che ha studiato, le taglie accettate e che cosa l'ha deciso (la paga, altri già impegnati o ciò che ricorda), quanto ha ricevuto e al fianco di chi, chi è venuto in suo aiuto quando era gravemente ferito e quando è tornato a casa.
 
-## Avventurieri e fazioni
+## Eroi e fazioni
 
-Ribelli, traditori e spie umane usano le stesse classi, abilità apprese, attrezzature e pozioni degli avventurieri reclutati. Combattono e aiutano in base alle relazioni fra fazioni, consumano il denaro e le scorte limitate della propria gilda e si riprendono in un accampamento ancora esistente. I traditori conservano nome e storia; la fazione delle spie non scoperte resta sconosciuta. Gli eroi esterni non condividono ricerche né posti di reclutamento della Corona. Il pennello degli eroi nell’editor può collocare avventurieri della Corona, alleati, neutrali o ostili.
+Ribelli, traditori e spie umane usano le stesse classi, abilità apprese, attrezzature e pozioni degli eroi reclutati. Combattono e aiutano in base alle relazioni fra fazioni, consumano il denaro e le scorte limitate della propria gilda e si riprendono in un accampamento ancora esistente. I traditori conservano nome e storia; la fazione delle spie non scoperte resta sconosciuta. Gli eroi esterni non condividono ricerche né posti di reclutamento della Corona. Il pennello degli eroi nell’editor può collocare eroi della Corona, alleati, neutrali o ostili.
 
 **Orso bruno · Falco da caccia** — Chiama un segugio. Dal livello 8 sceglie un falco agile contro nemici a distanza, un orso robusto contro armature pesanti o gruppi di tre, altrimenti un segugio. Condividono il limite di 12 evocazioni sulla mappa, seguono il padrone su terreno percorribile, senza mantenimento né bottino, e restano nella missione precedente.
 

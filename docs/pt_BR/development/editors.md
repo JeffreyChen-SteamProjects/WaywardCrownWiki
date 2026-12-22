@@ -65,7 +65,7 @@ As campanhas são criadas, abertas, importadas e exportadas na aba **Campanhas**
 - **Condições de Vitória** — Defina condições de vitória para cada nível, incluindo o tipo de fortaleza para *Destruir todas as estruturas de um tipo*
 - **Texto da História** — Defina textos de introdução e conclusão
 - **Recursos Iniciais** — Defina o ouro inicial para cada nível
-- **Transferência** — Mantenha ouro, aventureiros e pesquisas do nível anterior
+- **Transferência** — Mantenha ouro, heróis e pesquisas do nível anterior
 - **Restrições de Construções** — Restrinja quais tipos de construções o jogador pode usar
 - **Gatilhos** — Mensagens por script e desbloqueios de construções para um nível
 - **Campos de reino** — O nível inicial do castelo da fase, o limite de tempo, o conselho das instruções e até dois achados opcionais
@@ -109,7 +109,7 @@ Uma campanha guarda o nome, o autor e a descrição, as configurações de cada 
 
 Dezesseis decorações custam 10, 25 ou 50 de ouro cada, a preço fixo. Oito estilos de estrada são gratuitos. Mover, girar e recolorir não custa nada; remover devolve metade do preço pago, arredondado para baixo por item.
 
-Apenas cosmético: sem serviços, colisão, renda ou bônus de combate. Mover e girar é grátis.
+Decoração: sem serviços, colisão, renda ou bônus de combate, mas cada peça enxerga um pouco ao redor. Mover e girar é grátis.
 
 Fontes, jardins e campanários aparecem com ícone e preço em Embelezamento da cidade → Decorações. Selecioná-los usa a colocação normal de edifícios e preserva efeitos, preço e regras de desbloqueio. A estrada padrão fica em Estradas gratuitas.
 

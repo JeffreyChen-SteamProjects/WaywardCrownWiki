@@ -13,7 +13,7 @@ description: "C’è una via di fuga?"
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
-[Avventurieri](../gameplay/adventurers.md)  ·  [Nemici](../gameplay/enemies.md)  ·  [Sistema di taglie](../gameplay/bounties.md)
+[Eroi](../gameplay/adventurers.md)  ·  [Nemici](../gameplay/enemies.md)  ·  [Sistema di taglie](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ Le Torri di frecce attaccano automaticamente il nemico più vicino nel raggio d'
 | Uccisione Drago | 150 XP |
 
 :::note[XP a goccia]
-Ogni volta che un avventuriero colpisce un nemico — sia in mischia che con un proiettile — riceve 1/5 degli XP per uccisione di quel nemico. Questo garantisce che gli avventurieri guadagnino esperienza anche senza sferrare il colpo finale.
+Ogni volta che un eroe colpisce un nemico — sia in mischia che con un proiettile — riceve 1/5 degli XP per uccisione di quel nemico. Questo garantisce che gli eroi guadagnino esperienza anche senza sferrare il colpo finale.
 :::
 
 ## IA di combattimento
 
 ### Priorità dei bersagli nemici
 
-1. Avventurieri in combattimento (non pacifisti)
+1. Eroi in combattimento (non pacifisti)
 2. Costruttori (pacifisti)
 3. Edifici minacciosi come le Torri di frecce
 4. Castello

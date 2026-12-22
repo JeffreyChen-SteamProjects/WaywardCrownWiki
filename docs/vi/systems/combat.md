@@ -13,7 +13,7 @@ description: "Có đường rút lui không?"
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Nhà phiêu lưu](../gameplay/adventurers.md)  ·  [Kẻ thù](../gameplay/enemies.md)  ·  [Hệ thống truy nã](../gameplay/bounties.md)
+[Anh hùng](../gameplay/adventurers.md)  ·  [Kẻ thù](../gameplay/enemies.md)  ·  [Hệ thống truy nã](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ Tháp bắn tên tự động tấn công kẻ thù gần nhất trong tầm.
 | Tiêu diệt Rồng | 150 XP |
 
 :::note[XP nhỏ giọt]
-Mỗi lần nhà phiêu lưu đánh trúng kẻ thù — dù bằng cận chiến hay đạn — họ nhận được 1/5 XP tiêu diệt của kẻ thù đó. Điều này đảm bảo nhà phiêu lưu kiếm được kinh nghiệm ngay cả khi không giết được mục tiêu.
+Mỗi lần anh hùng đánh trúng kẻ thù — dù bằng cận chiến hay đạn — họ nhận được 1/5 XP tiêu diệt của kẻ thù đó. Điều này đảm bảo anh hùng kiếm được kinh nghiệm ngay cả khi không giết được mục tiêu.
 :::
 
 ## AI chiến đấu
 
 ### Ưu tiên mục tiêu của kẻ thù
 
-1. Nhà phiêu lưu đang chiến đấu (không hòa bình)
+1. Anh hùng đang chiến đấu (không hòa bình)
 2. Thợ xây (hòa bình)
 3. Công trình đe dọa như Tháp bắn tên
 4. Lâu đài

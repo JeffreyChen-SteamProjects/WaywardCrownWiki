@@ -5,7 +5,7 @@ description: "王國出了狀況，先從哪裡查？"
 
 ## 王國出了狀況，先從哪裡查？
 
-你管的是王國，冒險者自己決定往哪裡走。剛開始玩就跟著教學蓋第一座兵營。有了城鎮以後，從下方找出你眼前的問題。
+你管的是王國，英雄自己決定往哪裡走。剛開始玩就跟著教學蓋第一座兵營。有了城鎮以後，從下方找出你眼前的問題。
 
 <nav class="guide-links" data-search="搜尋" aria-label="接著看">
 
@@ -23,7 +23,7 @@ description: "王國出了狀況，先從哪裡查？"
 ## 懸賞系統
 
 - **[旗子插了，怎麼沒人去？](gameplay/bounties.md)** · 懸賞系統
-- **[英雄為什麼離開隊伍？](gameplay/adventurers.md)** · 冒險者
+- **[英雄為什麼離開隊伍？](gameplay/adventurers.md)** · 英雄
 - **[這一仗值得打嗎？](systems/combat.md)** · 戰鬥系統
 - **[遇到新怪物要看哪些數字？](gameplay/enemies.md)** · 敵人
 - **[為什麼守住一波又來一波？](systems/enemy-buildings.md)** · 敵方據點

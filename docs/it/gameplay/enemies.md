@@ -76,7 +76,7 @@ Un nemico ha un turno ogni 0,8 secondi. La sua velocità gli dà un passo ogni 3
 
 ### Gradi
 
-Man mano che la tua gilda cresce (avventurieri più Mercati), alcuni mostri appaiono con un grado che moltiplica le loro statistiche e ricompense. Al massimo un quarto dei mostri vivi ha un grado, tranne durante una Rivolta dei mostri, quando ogni mostro che appare è almeno veterano.
+Man mano che la tua gilda cresce (eroi più Mercati), alcuni mostri appaiono con un grado che moltiplica le loro statistiche e ricompense. Al massimo un quarto dei mostri vivi ha un grado, tranne durante una Rivolta dei mostri, quando ogni mostro che appare è almeno veterano.
 
 | Grado | Da una dimensione della gilda di | Probabilità | HP | ATK | DEF | XP | Oro | Visione |
 |-------|----------------------------------|-------------|----|-----|-----|----|-----|---------|
@@ -89,15 +89,15 @@ Man mano che la tua gilda cresce (avventurieri più Mercati), alcuni mostri appa
 ### Vagabondaggio
 
 - I nemici vagano vicino al loro punto di comparsa
-- Hanno un raggio visivo e inseguono attivamente gli avventurieri che rilevano
+- Hanno un raggio visivo e inseguono attivamente gli eroi che rilevano
 - Ogni nemico decide di nuovo dove vagare all'incirca ogni 0,8 secondi
 
 ### Priorità dei bersagli
 
 I nemici attaccano i bersagli nel seguente ordine:
 
-1. **Avventurieri pronti al combattimento** (non pacifisti)
-2. **Costruttori** (avventurieri pacifisti)
+1. **Eroi pronti al combattimento** (non pacifisti)
+2. **Costruttori** (eroi pacifisti)
 3. **Torri di frecce** (edifici minacciosi)
 4. **Castello**
 5. **Altri edifici**
@@ -110,8 +110,8 @@ Quando si attiva un evento di invasione, i nemici si dirigono direttamente verso
 
 | Impostazione | Valore |
 |-------------|--------|
-| Intervallo di comparsa | 35 secondi di tempo di gioco, 1 secondo in meno per ogni avventuriero o Mercato, almeno 5 secondi (dimezzato nei livelli di campagna Difendi il Castello) |
-| Conteggio massimo | Il doppio del numero di avventurieri e Mercati (regolabile nelle impostazioni di difficoltà), che si riduce fino al 25% man mano che le Roccaforti nemiche vengono rase al suolo |
+| Intervallo di comparsa | 35 secondi di tempo di gioco, 1 secondo in meno per ogni eroe o Mercato, almeno 5 secondi (dimezzato nei livelli di campagna Difendi il Castello) |
+| Conteggio massimo | Il doppio del numero di eroi e Mercati (regolabile nelle impostazioni di difficoltà), che si riduce fino al 25% man mano che le Roccaforti nemiche vengono rase al suolo |
 | Minimo base | Almeno 6 nemici |
 
 I nemici appaiono in base al **tipo di terreno**:
@@ -126,14 +126,14 @@ I nemici appaiono in base al **tipo di terreno**:
 - **Muschio** — Strisciante delle grotte, Errante delle spore, Sciamano micelide
 
 :::note[Draghi]
-Draghi e Troll sono i nemici più pericolosi (livello di pericolo 5). Con una gittata d'attacco di 16, 550 HP e vampate di fuoco come proiettili, è meglio affrontare i Draghi con avventurieri a distanza e torri di frecce; il Troll ha più HP e attacco, ma deve avvicinarsi.
+Draghi e Troll sono i nemici più pericolosi (livello di pericolo 5). Con una gittata d'attacco di 16, 550 HP e vampate di fuoco come proiettili, è meglio affrontare i Draghi con eroi a distanza e torri di frecce; il Troll ha più HP e attacco, ma deve avvicinarsi.
 :::
 
 ## Meccaniche speciali del drago
 
 - **Attacco a distanza**: Gittata d'attacco di 16, sputa vampate di fuoco
 - **Alta mobilità**: Velocità di 1,4, circa due passi ogni 3 turni: veloce quanto Ratti giganti, Ragni giganti e Banditi; solo Arpie e Lupi crudeli (un passo a ogni turno) sono più veloci
-- **Visione ampia**: Raggio visivo di 32 caselle, in grado di avvistare avventurieri a grande distanza
+- **Visione ampia**: Raggio visivo di 32 caselle, in grado di avvistare eroi a grande distanza
 - **Evasione**: Tutti i nemici hanno un tasso base di schivata del 5%
 
 **Pressioni**: tre minacce nascono da come è tenuto il regno, non da una tana. Ognuna è annunciata un minuto prima nella cronaca e nella panoramica, manda un branco di 3 (mai più di 6 dei suoi mostri vivi, qualunque sia la vostra forza) ed è annullata quando la sua causa è rimossa. *Sporcizia*: una città di 16 edifici senza fontana né giardino attira ratti giganti; ogni fontana o giardino risponde di 6 edifici. *I morti senza pace*: 3 eroi che giacciono morti senza tempio si levano come scheletri dove è caduto l'ultimo; un tempio, o rianimarli, li tiene a terra, e un regno sulla via dei Non morti con un Ossario li prende come guardie. *La natura selvaggia*: un edificio a più di 60 caselle dal castello senza torre di frecce né posto di guardia entro 12 attira lupi feroci; gli empori non contano, né gli accampamenti di un regno Selvaggio. Nulla preme su un regno nei suoi primi 5 minuti, né in un livello che non consente l'edificio che vi rimedia. Gli accampamenti da guerra degli orchi colpiscono ciò che si costruisce: il cantiere o il miglioramento in corso più vicino.

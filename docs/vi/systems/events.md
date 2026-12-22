@@ -27,7 +27,7 @@ description: "Quyết định nào có thể chờ?"
 :::
 
 :::tip[Tận dụng sự kiện tăng cường]
-- Trong XP gấp đôi, cho nhà phiêu lưu chiến đấu nhiều nhất có thể để lên cấp
+- Trong XP gấp đôi, cho anh hùng chiến đấu nhiều nhất có thể để lên cấp
 - Trong Cơn sốt xây dựng, tận dụng cơ hội để mở rộng
 - Trong Làn sóng tuyển mộ, đảm bảo bạn có đủ công trình tuyển mộ
 :::
@@ -62,26 +62,26 @@ Gây áp lực lên người chơi trong thời gian diễn ra và yêu cầu ph
 | Sự kiện | Thời lượng | Trọng số | Hiệu ứng |
 |---------|-----------|----------|----------|
 | **Quái vật xâm lược** | 50 giây | 2 | Kẻ thù ùa về phía lâu đài! |
-| **Dịch bệnh** | 40 giây | 0 | Tất cả nhà phiêu lưu chịu sát thương định kỳ |
+| **Dịch bệnh** | 40 giây | 0 | Tất cả anh hùng chịu sát thương định kỳ |
 | **Trăng máu** | 70 giây | 2 | Kẻ thù mạnh hơn và hung dữ hơn |
 | **Tấn công vong linh** | 60 giây | 2 | Bộ xương và zombie xuất hiện gần lâu đài |
 | **Đột kích Goblin** | 50 giây | 2 | Goblin tấn công cửa hàng và cướp vàng |
 | **Tổ rồng thức tỉnh** | 90 giây | 1 | Tổ rồng xuất hiện và sinh ra rồng. Phá hủy nó! |
 | **Đêm bị nguyền** | 60 giây | 2 | Kẻ thù nhanh hơn, nhưng XP tiêu diệt x2 |
 | **Động đất** | Tức thì | 1 | Công trình và lâu đài bị hư hại nặng, đường bị phá hủy |
-| **Kẻ phản bội** | Tức thì | 1 | Một nhà phiêu lưu ngẫu nhiên phản bội phường hội và trở thành kẻ thù! Kẻ phản bội được đánh dấu là tinh nhuệ trên bản đồ. |
+| **Kẻ phản bội** | Tức thì | 1 | Một anh hùng ngẫu nhiên phản bội phường hội và trở thành kẻ thù! Kẻ phản bội được đánh dấu là tinh nhuệ trên bản đồ. |
 | **Phường hội nổi loạn** | 80 giây | 2 | Một phường hội thù địch xuất hiện và sinh ra kẻ thù. Phá hủy nó! |
 | **Lạm phát** | 70 giây | 1 | Giá thuốc và trang bị tăng 50% |
 | **Phong ấn mana** | 50 giây | 1 | Pháp sư mất hết sức tấn công |
 | **Bão cát** | 60 giây | 2 | Tốc độ di chuyển và sát thương tầm xa giảm một nửa |
 | **Sương mù dày đặc** | 50 giây | 1 | Sương mù chiến tranh bao phủ lại bản đồ, tầm nhìn giảm |
-| **Gián điệp xâm nhập** | 70 giây | 2 | Từng đợt kẻ thù giả dạng nhà phiêu lưu xông vào lâu đài |
+| **Gián điệp xâm nhập** | 70 giây | 2 | Từng đợt kẻ thù giả dạng anh hùng xông vào lâu đài |
 | **Mưa ăn mòn** | 60 giây | 2 | Công trình liên tục mất HP (cả trận mưa khoảng một nửa HP tối đa), tốc độ sửa chữa giảm một nửa |
-| **Lời nguyền linh hồn** | 60 giây | 1 | Nhà phiêu lưu đã ngã sống lại thành zombie! |
-| **Trang bị mục nát** | Tức thì | 1 | Tất cả nhà phiêu lưu mất 1 cấp trang bị |
-| **Xóa ký ức** | Tức thì | 1 | Tất cả nhà phiêu lưu mất 2 cấp độ! |
-| **Đào ngũ** | Tức thì | 1 | Một phần năm nhà phiêu lưu (ít nhất một người) rời bỏ phường hội! |
-| **Vũ khí bị nguyền** | 24 giây | 2 | Nhà phiêu lưu chịu 30% sát thương tự gây khi tấn công |
+| **Lời nguyền linh hồn** | 60 giây | 1 | Anh hùng đã ngã sống lại thành zombie! |
+| **Trang bị mục nát** | Tức thì | 1 | Tất cả anh hùng mất 1 cấp trang bị |
+| **Xóa ký ức** | Tức thì | 1 | Tất cả anh hùng mất 2 cấp độ! |
+| **Đào ngũ** | Tức thì | 1 | Một phần năm anh hùng (ít nhất một người) rời bỏ phường hội! |
+| **Vũ khí bị nguyền** | 24 giây | 2 | Anh hùng chịu 30% sát thương tự gây khi tấn công |
 | **Thách đấu quán quân** | Tức thì | 2 | Một quái vật quán quân lảng vảng trong lãnh địa. Nguy hiểm — nhưng đáng giá |
 | **Quái vật nổi dậy** | 70 giây | 2 | Mọi quái vật xuất hiện lúc này đều từ lão luyện trở lên |
 
@@ -94,18 +94,18 @@ Mang lại lợi ích hoặc sức mạnh cho người chơi.
 | **Mưa kho báu** | 30 giây | 1 | Rương kho báu bổ sung xuất hiện khắp bản đồ |
 | **Tăng thuế** | 70 giây | 1 | Thuế suất tăng lên 30% |
 | **Cơn sốt xây dựng** | 60 giây | 1 | Chi phí xây dựng giảm một nửa, tốc độ sửa chữa gấp đôi |
-| **Phước lành đền thờ** | 60 giây | 1 | Tất cả nhà phiêu lưu hồi máu chậm ở mọi nơi |
+| **Phước lành đền thờ** | 60 giây | 1 | Tất cả anh hùng hồi máu chậm ở mọi nơi |
 | **XP gấp đôi** | 70 giây | 1 | Tất cả XP nhận được gấp đôi |
 | **Làn sóng tuyển mộ** | 60 giây | 1 | Tốc độ tuyển mộ gấp đôi, sức chứa công trình +1 |
-| **Thần chiến tranh giáng lâm** | 60 giây | 1 | Tất cả nhà phiêu lưu được ATK +50% |
+| **Thần chiến tranh giáng lâm** | 60 giây | 1 | Tất cả anh hùng được ATK +50% |
 | **Tường sắt** | 60 giây | 1 | Công trình và lâu đài chỉ chịu nửa sát thương |
-| **Lệnh hành quân** | 50 giây | 1 | Tất cả nhà phiêu lưu di chuyển nhanh hơn |
+| **Lệnh hành quân** | 50 giây | 1 | Tất cả anh hùng di chuyển nhanh hơn |
 | **Ngôi sao may mắn** | 60 giây | 1 | Vàng và XP rơi từ kẻ thù gấp đôi |
 | **Chợ đen** | 60 giây | 1 | Không có thu nhập thuế, nhưng giá trang bị giảm 30% |
 | **Viện binh đồng minh** | 70 giây | 1 | Đồng minh cấp cao tạm thời tham gia chiến đấu |
-| **Phước lành lò rèn** | 60 giây | 1 | Trang bị của tất cả nhà phiêu lưu +1 cấp |
+| **Phước lành lò rèn** | 60 giây | 1 | Trang bị của tất cả anh hùng +1 cấp |
 | **Rào chắn thần thánh** | 60 giây | 0 | Kẻ thù bị đẩy lùi khỏi lâu đài |
-| **Trí tuệ chia sẻ** | 60 giây | 1 | 30% XP kiếm được chia sẻ cho tất cả nhà phiêu lưu |
+| **Trí tuệ chia sẻ** | 60 giây | 1 | 30% XP kiếm được chia sẻ cho tất cả anh hùng |
 | **Bẻ cong thời gian** | 60 giây | 1 | Tất cả bộ đếm chạy gấp 2 lần — bao gồm cả sinh quái! |
 
 ## Sự kiện tức thì
@@ -115,19 +115,19 @@ Có hiệu lực ngay lập tức, không có thời lượng.
 | Sự kiện | Trọng số | Hiệu ứng |
 |---------|----------|----------|
 | **Đột biến tinh anh** | 1 | Một kẻ thù ngẫu nhiên đột biến thành tinh anh mạnh mẽ! Nó được đánh dấu là tinh nhuệ trên bản đồ. |
-| **Nhà phiêu lưu lạc đường** | 1 | Một nhà phiêu lưu cấp cao gia nhập từ hoang dã |
+| **Anh hùng lạc đường** | 1 | Một anh hùng cấp cao gia nhập từ hoang dã |
 | **Bánh xe vận mệnh** | 1 | Một sự kiện ngẫu nhiên được kích hoạt! |
-| **Anh hùng thức tỉnh** | 1 | Một nhà phiêu lưu ngẫu nhiên thức tỉnh vĩnh viễn thành anh hùng! |
+| **Anh hùng thức tỉnh** | 1 | Một anh hùng ngẫu nhiên thức tỉnh vĩnh viễn! |
 | **Bản đồ kho báu** | 1 | Hé lộ khu vực ẩn và sinh ra rương quý |
-| **Số phận đan xen** | 1 | Hai nhà phiêu lưu ngẫu nhiên hoán đổi toàn bộ chỉ số |
-| **Kho vũ khí thần thánh** | 1 | Nhiều nhà phiêu lưu nhận trang bị cấp tối đa |
+| **Số phận đan xen** | 1 | Hai anh hùng ngẫu nhiên hoán đổi toàn bộ chỉ số |
+| **Kho vũ khí thần thánh** | 1 | Nhiều anh hùng nhận trang bị cấp tối đa |
 | **Thời đại vàng** | 1 | Nhận vàng dựa trên số công trình |
-| **Phân tán** | 1 | Tất cả nhà phiêu lưu bị dịch chuyển đến vị trí ngẫu nhiên |
+| **Phân tán** | 1 | Tất cả anh hùng bị dịch chuyển đến vị trí ngẫu nhiên |
 | **Gia cố** | 1 | Tất cả công trình hồi đầy máu, HP tối đa +20% |
-| **Suối nguồn sự sống** | 1 | Tất cả nhà phiêu lưu hồi đầy máu, HP tối đa +10% |
-| **Roulette chỉ số** | 1 | Chỉ số của mỗi nhà phiêu lưu bị xáo trộn ngẫu nhiên |
-| **Xáo trộn cấp độ** | 1 | Cấp độ của tất cả nhà phiêu lưu bị phân bổ lại ngẫu nhiên |
-| **Nhân bản** | 1 | Một nhà phiêu lưu ngẫu nhiên bị nhân đôi! |
+| **Suối nguồn sự sống** | 1 | Tất cả anh hùng hồi đầy máu, HP tối đa +10% |
+| **Roulette chỉ số** | 1 | Chỉ số của mỗi anh hùng bị xáo trộn ngẫu nhiên |
+| **Xáo trộn cấp độ** | 1 | Cấp độ của tất cả anh hùng bị phân bổ lại ngẫu nhiên |
+| **Nhân bản** | 1 | Một anh hùng ngẫu nhiên bị nhân đôi! |
 | **Nghênh đón anh hùng** | 1 | Các thi nhân lang thang ca ngợi hội của bạn — danh tiếng tăng vọt |
 
 ## Sự kiện cấu trúc
@@ -139,7 +139,7 @@ Tạo ra các cấu trúc bản đồ lâu dài.
 | **Tổ rồng thức tỉnh** | 90 giây | Tổ rồng xuất hiện và sinh ra rồng. Phá hủy nó! |
 | **Phường hội nổi loạn** | 80 giây | Một phường hội thù địch xuất hiện và sinh ra kẻ thù. Phá hủy nó! |
 | **Tàn tích cổ đại** | 90 giây | Tàn tích xuất hiện trên bản đồ. Ai đến trước nhận thưởng! |
-| **Khe nứt chiều không** | 60 giây | Cổng dịch chuyển xuất hiện và dịch chuyển nhà phiêu lưu ngẫu nhiên |
+| **Khe nứt chiều không** | 60 giây | Cổng dịch chuyển xuất hiện và dịch chuyển anh hùng ngẫu nhiên |
 
 ## Nhóm sự kiện
 
@@ -163,31 +163,31 @@ Khi bật nhóm “Kinh tế và dịch vụ”, một phòng khám lưu động
 
 Khi bật nhóm “Kinh tế và dịch vụ”, một hội chợ mùa màng có thể đến một ngôi nhà trong làng của bạn. Bạn được báo trước 20 giây và hội chợ mở trong 120 giây. Bạn không cần phái ai đi: anh hùng bị thương, thiếu thuốc hay muốn có một tối thư giãn sẽ tự đến, miễn là không bị việc khác giữ chân (một trận đánh, một lá cờ, một nhóm đang chờ). Mỗi lần phục vụ bốn người. Mỗi vị khách nghỉ 5 giây, được hồi 40 máu miễn phí, mua thuốc còn thiếu với giá thường (cả hội chợ chỉ mang 24 lọ) và trả tiền một tối thư giãn nếu muốn. Anh hùng rời đi sớm không phải trả gì. Khi hội chợ đang mở, bạn có thể gia hạn thêm 60 giây một lần với giá 150 vàng; thuốc không được bổ sung. Thẻ của hội chợ ở đầu Biên niên sử cho biết khi nào mở và đóng, ai đang ở các sạp và còn bao nhiêu lọ thuốc; khi đã thấy địa điểm, nút Hiển thị sẽ đưa bạn đến đó.
 
-## Nhóm Chuyện nhà thám hiểm
+## Nhóm Chuyện anh hùng
 
 ### Hội đối thủ đến thăm
 
-Khi bật nhóm “Chuyện nhà thám hiểm”, một hội nhỏ từ nước ngoài có thể xin cắm trại ở rìa bản đồ, cách lâu đài của bạn hơn 60 ô, để nhắm vào một mục tiêu: một rương hoặc một hang ổ kẻ thù đã khám phá, không phải mục tiêu nhiệm vụ và không có lệnh truy nã nào của bạn. Bạn có 30 giây để trả lời. Ba anh hùng cấp một kéo đến, một chiến binh, một xạ thủ và một pháp sư, với ngân sách 600 vàng đã bao gồm tiền thuê họ; họ không tuyển thêm ai và ở lại 240 giây. Cho nhập cảnh độc lập thì miễn phí, và họ giữ những gì lấy được. Hợp tác tốn 150 vàng, trả cho hội của họ và không hoàn lại: khi đó chiến lợi phẩm của mục tiêu được chia theo công sức, mỗi điểm máu gây mất cho mục tiêu hay lính gác của nó và mỗi đồng vàng nhặt được tính một điểm, và phần của anh hùng bạn vào ngân khố. Từ chối thì họ không vào; im lặng thì họ vào theo kiểu độc lập. Khi hết thời gian, trại của họ bị phá hoặc họ trở mặt thành thù, họ đi bộ về biên giới. Thẻ của nó ở đầu Biên niên sử cho biết các phần chia.
+Khi bật nhóm “Chuyện anh hùng”, một hội nhỏ từ nước ngoài có thể xin cắm trại ở rìa bản đồ, cách lâu đài của bạn hơn 60 ô, để nhắm vào một mục tiêu: một rương hoặc một hang ổ kẻ thù đã khám phá, không phải mục tiêu nhiệm vụ và không có lệnh truy nã nào của bạn. Bạn có 30 giây để trả lời. Ba anh hùng cấp một kéo đến, một chiến binh, một xạ thủ và một pháp sư, với ngân sách 600 vàng đã bao gồm tiền thuê họ; họ không tuyển thêm ai và ở lại 240 giây. Cho nhập cảnh độc lập thì miễn phí, và họ giữ những gì lấy được. Hợp tác tốn 150 vàng, trả cho hội của họ và không hoàn lại: khi đó chiến lợi phẩm của mục tiêu được chia theo công sức, mỗi điểm máu gây mất cho mục tiêu hay lính gác của nó và mỗi đồng vàng nhặt được tính một điểm, và phần của anh hùng bạn vào ngân khố. Từ chối thì họ không vào; im lặng thì họ vào theo kiểu độc lập. Khi hết thời gian, trại của họ bị phá hoặc họ trở mặt thành thù, họ đi bộ về biên giới. Thẻ của nó ở đầu Biên niên sử cho biết các phần chia.
 
 ### Người bạn cũ
 
-Khi bật nhóm “Chuyện nhà thám hiểm”, một anh hùng của bạn có thể xin gọi một người bạn cũ cùng nghề đến để cùng đánh một hang ổ kẻ thù đã khám phá, không phải mục tiêu nhiệm vụ và chưa có lệnh truy nã. Bạn có 30 giây để trả lời. Tài trợ sẽ giữ 200 vàng cho việc này. Người bạn vào từ biên giới và đi tới chỗ anh hùng của bạn đứng; khi hai người gặp nhau, một lệnh truy nã tiêu diệt 200 vàng mà chỉ hai người họ nhận được sẽ được cắm lên hang ổ. Họ có 180 giây kể từ lúc bạn trả tiền và tự quyết có đi hay không. Khi hang ổ sụp, mỗi người được trả từ 200 vàng đó theo sát thương gây lên tường và lính gác, và theo lượng hồi máu thật sự giúp được người kia; nếu cả hai đều có phần, ngân khố của bạn nhận 100. Sau đó, trong 30 giây, bạn có thể mời người bạn gia nhập nếu hội cùng nghề của họ còn chỗ; không thì họ đi về nhà. Tiền chưa chi được hoàn lại khi họ rời đi hoặc gia nhập. Từ chối không tốn gì. Thẻ nằm ở đầu Biên niên sử.
+Khi bật nhóm “Chuyện anh hùng”, một anh hùng của bạn có thể xin gọi một người bạn cũ cùng nghề đến để cùng đánh một hang ổ kẻ thù đã khám phá, không phải mục tiêu nhiệm vụ và chưa có lệnh truy nã. Bạn có 30 giây để trả lời. Tài trợ sẽ giữ 200 vàng cho việc này. Người bạn vào từ biên giới và đi tới chỗ anh hùng của bạn đứng; khi hai người gặp nhau, một lệnh truy nã tiêu diệt 200 vàng mà chỉ hai người họ nhận được sẽ được cắm lên hang ổ. Họ có 180 giây kể từ lúc bạn trả tiền và tự quyết có đi hay không. Khi hang ổ sụp, mỗi người được trả từ 200 vàng đó theo sát thương gây lên tường và lính gác, và theo lượng hồi máu thật sự giúp được người kia; nếu cả hai đều có phần, ngân khố của bạn nhận 100. Sau đó, trong 30 giây, bạn có thể mời người bạn gia nhập nếu hội cùng nghề của họ còn chỗ; không thì họ đi về nhà. Tiền chưa chi được hoàn lại khi họ rời đi hoặc gia nhập. Từ chối không tốn gì. Thẻ nằm ở đầu Biên niên sử.
 
 ### Học việc ghé thăm
 
-Khi bật nhóm “Chuyện nhà thám hiểm”, một anh hùng từ cấp 4 trở lên có thể được nhờ nhận hai người học việc, nếu lâu đài hoặc một quán trọ còn hai giường trống và có hai rương đã khám phá nằm trong vòng 24 ô quanh người thầy. Bạn có 30 giây để trả lời. Trả 100 vàng tiền chỗ ở, được hoàn lại nếu không học viên nào tới được giường, và hai học viên cấp một cùng nghề với người thầy sẽ vào từ biên giới. Trong 180 giây thử việc, họ tự chọn việc: mỗi rương kia cho người mở nó 15 XP cùng đồ bên trong. Đứng cạnh người thầy chẳng học được gì, và người thầy vẫn làm việc như thường. Khi hết thử việc, bạn có 30 giây để bấm Nhận học việc đủ điều kiện: những ai đã mở được rương, vẫn muốn ở lại và còn chỗ trong hội cùng nghề. Những người còn lại đi về nhà, sớm hơn nếu người thầy chết hoặc mất chỗ ở. Từ chối hay bỏ qua không tốn gì. Thẻ ở đầu Biên niên sử cho biết công việc và XP của từng học viên.
+Khi bật nhóm “Chuyện anh hùng”, một anh hùng từ cấp 4 trở lên có thể được nhờ nhận hai người học việc, nếu lâu đài hoặc một quán trọ còn hai giường trống và có hai rương đã khám phá nằm trong vòng 24 ô quanh người thầy. Bạn có 30 giây để trả lời. Trả 100 vàng tiền chỗ ở, được hoàn lại nếu không học viên nào tới được giường, và hai học viên cấp một cùng nghề với người thầy sẽ vào từ biên giới. Trong 180 giây thử việc, họ tự chọn việc: mỗi rương kia cho người mở nó 15 XP cùng đồ bên trong. Đứng cạnh người thầy chẳng học được gì, và người thầy vẫn làm việc như thường. Khi hết thử việc, bạn có 30 giây để bấm Nhận học việc đủ điều kiện: những ai đã mở được rương, vẫn muốn ở lại và còn chỗ trong hội cùng nghề. Những người còn lại đi về nhà, sớm hơn nếu người thầy chết hoặc mất chỗ ở. Từ chối hay bỏ qua không tốn gì. Thẻ ở đầu Biên niên sử cho biết công việc và XP của từng học viên.
 
 ### Về thăm quê
 
-Khi bật nhóm “Chuyện nhà thám hiểm”, một anh hùng có nhà trong vương quốc của bạn có thể xin về thăm gia đình, miễn là có ít nhất bốn anh hùng có nhà và không quá một phần tư trong số đó vắng mặt cùng lúc. Bạn có 30 giây để trả lời. Cho phép thăm quê sẽ báo trước 20 giây, rồi cho tối đa 180 giây để đi tới biên giới; trận đánh, cờ và việc chữa trị được ưu tiên trước, và họ không lên đường khi máu dưới 80%. Nếu không ra kịp, chuyến thăm bị hủy mà không tốn gì. Họ vắng mặt 120 giây, giữ nguyên trang bị và vàng nhưng không kiếm được gì và không lên cấp, rồi quay về qua cửa khẩu cũ hoặc một cửa khẩu an toàn khác. Đề nghị 150 vàng để ở lại chỉ dùng được một lần; vàng chỉ vào túi họ nếu họ đồng ý, còn nếu họ từ chối thì bạn không mất gì và vẫn có thể cho phép hoặc từ chối. Từ chối, hoặc không trả lời, giữ họ ở nhà mà không tốn gì. Thẻ ở đầu Biên niên sử theo dõi họ trong lúc vắng mặt.
+Khi bật nhóm “Chuyện anh hùng”, một anh hùng có nhà trong vương quốc của bạn có thể xin về thăm gia đình, miễn là có ít nhất bốn anh hùng có nhà và không quá một phần tư trong số đó vắng mặt cùng lúc. Bạn có 30 giây để trả lời. Cho phép thăm quê sẽ báo trước 20 giây, rồi cho tối đa 180 giây để đi tới biên giới; trận đánh, cờ và việc chữa trị được ưu tiên trước, và họ không lên đường khi máu dưới 80%. Nếu không ra kịp, chuyến thăm bị hủy mà không tốn gì. Họ vắng mặt 120 giây, giữ nguyên trang bị và vàng nhưng không kiếm được gì và không lên cấp, rồi quay về qua cửa khẩu cũ hoặc một cửa khẩu an toàn khác. Đề nghị 150 vàng để ở lại chỉ dùng được một lần; vàng chỉ vào túi họ nếu họ đồng ý, còn nếu họ từ chối thì bạn không mất gì và vẫn có thể cho phép hoặc từ chối. Từ chối, hoặc không trả lời, giữ họ ở nhà mà không tốn gì. Thẻ ở đầu Biên niên sử theo dõi họ trong lúc vắng mặt.
 
-### Giải đấu mạo hiểm giả
+### Giải đấu anh hùng
 
-Khi bật nhóm “Chuyện nhà thám hiểm”, hai đến bốn anh hùng của bạn (đang rảnh, còn từ 75% máu trở lên và muốn giành giải) có thể đề nghị tổ chức một giải đấu trên bãi trống đã khám phá cạnh một ngôi nhà trong làng. Bạn có 30 giây để trả lời. Tài trợ tốn 300 vàng: 100 cho sân đấu, không hoàn lại, và 200 giữ làm tiền thưởng. Trong 30 giây sau khi bạn trả tiền, họ đăng ký theo cặp, tối đa hai trận, rồi đi tới sân; cả giải có 120 giây. Mỗi trận kéo dài 30 giây. Đòn đánh trong trận không thể làm ai xuống dưới 1 máu và không cho XP chiến đấu: hạ đối thủ còn 1 máu là thắng, không thì ai còn nhiều máu hơn thắng, bằng nhau là hòa. Mỗi người thắng nhận 100 vàng vào túi riêng khi giải kết thúc, và tiền thưởng không ai giành được sẽ về lại với bạn. Nếu hết 30 giây đó mà chưa ai đăng ký, 200 vàng sẽ về lại với bạn lập tức; trước lúc đó, quái vật ở gần bãi trống chỉ làm việc đăng ký bị hoãn lại. Một đòn tấn công thật từ bên ngoài sẽ kết thúc giải ngay. Từ chối không tốn gì. Thẻ ở đầu Biên niên sử liệt kê các trận và tiền.
+Khi bật nhóm “Chuyện anh hùng”, hai đến bốn anh hùng của bạn (đang rảnh, còn từ 75% máu trở lên và muốn giành giải) có thể đề nghị tổ chức một giải đấu trên bãi trống đã khám phá cạnh một ngôi nhà trong làng. Bạn có 30 giây để trả lời. Tài trợ tốn 300 vàng: 100 cho sân đấu, không hoàn lại, và 200 giữ làm tiền thưởng. Trong 30 giây sau khi bạn trả tiền, họ đăng ký theo cặp, tối đa hai trận, rồi đi tới sân; cả giải có 120 giây. Mỗi trận kéo dài 30 giây. Đòn đánh trong trận không thể làm ai xuống dưới 1 máu và không cho XP chiến đấu: hạ đối thủ còn 1 máu là thắng, không thì ai còn nhiều máu hơn thắng, bằng nhau là hòa. Mỗi người thắng nhận 100 vàng vào túi riêng khi giải kết thúc, và tiền thưởng không ai giành được sẽ về lại với bạn. Nếu hết 30 giây đó mà chưa ai đăng ký, 200 vàng sẽ về lại với bạn lập tức; trước lúc đó, quái vật ở gần bãi trống chỉ làm việc đăng ký bị hoãn lại. Một đòn tấn công thật từ bên ngoài sẽ kết thúc giải ngay. Từ chối không tốn gì. Thẻ ở đầu Biên niên sử liệt kê các trận và tiền.
 
 ### Ủy thác của thi sĩ
 
-Khi bật nhóm “Chuyện nhà thám hiểm”, một thi sĩ có thể đề nghị sáng tác một bài ca về chiến công của tối đa ba anh hùng có tên trên thẻ: phá hủy một công trình kẻ thù bạn đã khám phá, mà một trong số họ phải gây sát thương lên nó; một đoàn buôn trên tuyến buôn đang chạy xuất phát sau khi bạn nhận lời và dỡ hết hàng; hoặc một cờ cứu hộ mà một trong số họ làm thêm việc hộ tống thật và có mặt lúc cờ trả thưởng. Bạn có 30 giây để trả lời. Tài trợ ủy thác tốn 150 vàng, chi ngay và không hoàn lại, và mở ra 180 giây. Không ai bị ra lệnh: anh hùng tự chọn việc, và lệnh truy nã công thành phải trả thêm. Nếu chiến công hoàn thành và mọi anh hùng có tên đều còn sống, danh tiếng của bạn tăng 10, một lần, và bài ca được ghi vào biên niên sử cùng tên họ. Nếu có người chết, mất mục tiêu hoặc hết giờ, bạn không được danh tiếng. Rút lại ủy thác sẽ kết thúc sớm, vẫn không hoàn tiền. Từ chối không tốn gì. Thẻ nằm ở đầu Biên niên sử.
+Khi bật nhóm “Chuyện anh hùng”, một thi sĩ có thể đề nghị sáng tác một bài ca về chiến công của tối đa ba anh hùng có tên trên thẻ: phá hủy một công trình kẻ thù bạn đã khám phá, mà một trong số họ phải gây sát thương lên nó; một đoàn buôn trên tuyến buôn đang chạy xuất phát sau khi bạn nhận lời và dỡ hết hàng; hoặc một cờ cứu hộ mà một trong số họ làm thêm việc hộ tống thật và có mặt lúc cờ trả thưởng. Bạn có 30 giây để trả lời. Tài trợ ủy thác tốn 150 vàng, chi ngay và không hoàn lại, và mở ra 180 giây. Không ai bị ra lệnh: anh hùng tự chọn việc, và lệnh truy nã công thành phải trả thêm. Nếu chiến công hoàn thành và mọi anh hùng có tên đều còn sống, danh tiếng của bạn tăng 10, một lần, và bài ca được ghi vào biên niên sử cùng tên họ. Nếu có người chết, mất mục tiêu hoặc hết giờ, bạn không được danh tiếng. Rút lại ủy thác sẽ kết thúc sớm, vẫn không hoàn tiền. Từ chối không tốn gì. Thẻ nằm ở đầu Biên niên sử.
 
 ## Nhóm Công việc biên giới
 

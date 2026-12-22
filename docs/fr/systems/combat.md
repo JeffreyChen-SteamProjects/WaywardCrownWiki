@@ -13,7 +13,7 @@ description: "La retraite est-elle possible ?"
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
-[Aventuriers](../gameplay/adventurers.md)  ·  [Ennemis](../gameplay/enemies.md)  ·  [Système de primes](../gameplay/bounties.md)
+[Héros](../gameplay/adventurers.md)  ·  [Ennemis](../gameplay/enemies.md)  ·  [Système de primes](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ Les Tours à flèches attaquent automatiquement l'ennemi le plus proche à port�
 | Tuer un Dragon | 150 XP |
 
 :::note[XP progressive]
-Chaque fois qu'un aventurier frappe un ennemi -- que ce soit en mêlée ou par projectile -- il reçoit 1/5 de l'XP de mise à mort de cet ennemi. Cela garantit que les aventuriers gagnent de l'expérience même sans porter le coup fatal.
+Chaque fois qu'un héros frappe un ennemi -- que ce soit en mêlée ou par projectile -- il reçoit 1/5 de l'XP de mise à mort de cet ennemi. Cela garantit que les héros gagnent de l'expérience même sans porter le coup fatal.
 :::
 
 ## IA de combat
 
 ### Priorité de ciblage des ennemis
 
-1. Aventuriers en combat (non-pacifistes)
+1. Héros en combat (non-pacifistes)
 2. Bâtisseurs (pacifistes)
 3. Bâtiments menaçants comme les Tours à flèches
 4. Château

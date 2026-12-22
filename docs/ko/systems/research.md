@@ -13,7 +13,7 @@ description: "연구는 어디서 하나요?"
 
 <nav class="guide-links" data-search="찾다" aria-label="이어서 읽기">
 
-[건물](../gameplay/buildings.md)  ·  [모험가](../gameplay/adventurers.md)  ·  [장비와 상점](../gameplay/equipment.md)
+[건물](../gameplay/buildings.md)  ·  [영웅](../gameplay/adventurers.md)  ·  [장비와 상점](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ description: "연구는 어디서 하나요?"
 :::
 
 :::note[전 클래스 스킬]
-"전 클래스"로 표시된 스킬은 **모든** 모험가에게 적용되며, 일반적으로 비용 대비 가장 높은 가치를 제공합니다.
+"전 클래스"로 표시된 스킬은 **모든** 영웅에게 적용되며, 일반적으로 비용 대비 가장 높은 가치를 제공합니다.
 :::
 
 ## 이어서 읽기

@@ -19,7 +19,7 @@ description: "Quando a receita chega ao tesouro?"
 
 ## Comportamento de Compra
 
-Os aventureiros compram automaticamente quando param a até 7 tiles de um **Mercado** ou **Ferraria**.
+Os heróis compram automaticamente quando param a até 7 tiles de um **Mercado** ou **Ferraria**.
 
 Em um Mercado, nesta ordem:
 
@@ -33,12 +33,12 @@ Em uma Ferraria, compram o **próximo** nível de arma e o próximo nível de ar
 **Só as lojas vendem.** O castelo, as guildas e as estalagens não vendem nada: um herói que precisa de equipamento ou poções caminha até uma Ferraria ou um Mercado (veja *O ouro do reino* abaixo).
 
 :::note[Receita de Impostos]
-Sempre que os aventureiros gastam ouro (equipamentos, poções, estudo) ou o ganham (abates, baús), **20%** do valor é o imposto do tesouro: 30% durante um Aumento de Impostos, nada durante um Mercado Negro. Ele espera no caixa da construção onde o ouro foi gasto até que um coletor de impostos o leve ao castelo.
+Sempre que os heróis gastam ouro (equipamentos, poções, estudo) ou o ganham (abates, baús), **20%** do valor é o imposto do tesouro: 30% durante um Aumento de Impostos, nada durante um Mercado Negro. Ele espera no caixa da construção onde o ouro foi gasto até que um coletor de impostos o leve ao castelo.
 :::
 
 ## Sistema de Equipamentos
 
-Os aventureiros podem comprar armas e armaduras na **Ferraria**:
+Os heróis podem comprar armas e armaduras na **Ferraria**:
 
 | Equipamento | Efeito por Nível | Fórmula de Preço | Nível Máx |
 |-------------|------------------|-------------------|-----------|
@@ -46,7 +46,7 @@ Os aventureiros podem comprar armas e armaduras na **Ferraria**:
 | **Armadura** | +2 DEF / nível | 100g × nível | 3 (requer Ferraria do mesmo nível) |
 
 :::note[Requisito de Nível da Ferraria]
-Uma Ferraria Nv.1 só pode vender equipamentos Nv.1. Para dar equipamentos melhores aos seus aventureiros, você precisa melhorar a Ferraria.
+Uma Ferraria Nv.1 só pode vender equipamentos Nv.1. Para dar equipamentos melhores aos seus heróis, você precisa melhorar a Ferraria.
 :::
 
 ### Estatísticas Cumulativas de Equipamentos
@@ -65,7 +65,7 @@ Uma Ferraria Nv.1 só pode vender equipamentos Nv.1. Para dar equipamentos melho
 |------|-------|--------|
 | **Poção de Cura** | 100g | Restaura 40 HP |
 
-- Os aventureiros podem carregar até **3** poções
+- Os heróis podem carregar até **3** poções
 - Reabastecidas automaticamente nas lojas
 - Usadas quando o HP cai abaixo de 50%
 
@@ -76,7 +76,7 @@ Uma Ferraria Nv.1 só pode vender equipamentos Nv.1. Para dar equipamentos melho
 | **Erva** | Grátis | Restaura 20 HP |
 
 - Os aldeões as cultivam ao lado das Casas da vila; um herói colhe uma erva crescida ao passar por cima dela
-- Os aventureiros podem carregar até **3** ervas, além das poções; o painel do herói mostra quantas de cada ele leva
+- Os heróis podem carregar até **3** ervas, além das poções; o painel do herói mostra quantas de cada ele leva
 - Abaixo de 50% do HP, o herói mastiga primeiro uma erva e só bebe uma poção quando não tem mais ervas
 - Um herói sem ervas nem poções desvia até 60 casas por uma erva crescida; quem vai repor poções sem levar nenhuma erva colhe uma no caminho se ela não estiver mais longe que o mercado
 
@@ -86,7 +86,7 @@ Uma Ferraria Nv.1 só pode vender equipamentos Nv.1. Para dar equipamentos melho
 |------|-------|--------|
 | **Poção de Velocidade** | 200g | Aumenta a velocidade de movimento por 12 segundos |
 
-Vendida apenas quando um Mercado chega ao Nv.2; um aventureiro carrega no máximo 2.
+Vendida apenas quando um Mercado chega ao Nv.2; um herói carrega no máximo 2.
 
 ### Proteção contra a Morte
 
@@ -133,7 +133,7 @@ Os detalhes da expedição indicam lojas de poções e descansos acessíveis, al
 
 Os valores de preparação são atualizados a cada poucos segundos; mudanças de integrantes, recuperação e partida aparecem imediatamente.
 
-O equipamento influencia o dano que aventureiros hostis causam às caravanas, aos coletores de impostos e aos operários da Coroa.
+O equipamento influencia o dano que heróis hostis causam às caravanas, aos coletores de impostos e aos operários da Coroa.
 
 O Guarda Ósseo do Necromante acompanha seu invocador e volta para perto dele após combates próximos. Os detalhes mostram quem ele segue. Guardas invocados por edifícios continuam patrulhando seu edifício.
 

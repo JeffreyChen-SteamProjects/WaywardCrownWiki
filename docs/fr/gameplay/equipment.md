@@ -19,7 +19,7 @@ description: "Quand les recettes arrivent-elles au trésor ?"
 
 ## Comportement d'achat
 
-Les aventuriers font automatiquement leurs achats lorsqu'ils s'arrêtent à moins de 7 cases d'un **Marché** ou d'une **Forge**.
+Les héros font automatiquement leurs achats lorsqu'ils s'arrêtent à moins de 7 cases d'un **Marché** ou d'une **Forge**.
 
 Au Marché, dans cet ordre :
 
@@ -33,12 +33,12 @@ Au Marché, dans cet ordre :
 **Seules les boutiques vendent.** Le château, les guildes et les auberges ne vendent rien : un héros qui a besoin d'équipement ou de potions se rend à une Forge ou à un Marché (voir *L'or du royaume* ci-dessous).
 
 :::note[Revenus fiscaux]
-Chaque fois que les aventuriers dépensent de l'or (équipement, potions, études) ou en gagnent (éliminations, coffres), **20%** du montant est la taxe du trésor : 30% pendant une Hausse d'impôts, rien pendant un Marché noir. Elle attend dans la caisse du bâtiment où l'or a été dépensé jusqu'à ce qu'un percepteur la porte au château.
+Chaque fois que les héros dépensent de l'or (équipement, potions, études) ou en gagnent (éliminations, coffres), **20%** du montant est la taxe du trésor : 30% pendant une Hausse d'impôts, rien pendant un Marché noir. Elle attend dans la caisse du bâtiment où l'or a été dépensé jusqu'à ce qu'un percepteur la porte au château.
 :::
 
 ## Système d'équipement
 
-Les aventuriers peuvent acheter des armes et des armures à la **Forge** :
+Les héros peuvent acheter des armes et des armures à la **Forge** :
 
 | Équipement | Effet par niveau | Formule de prix | Niveau max. |
 |------------|-----------------|----------------|------------|
@@ -46,7 +46,7 @@ Les aventuriers peuvent acheter des armes et des armures à la **Forge** :
 | **Armure** | +2 DEF / niveau | 100g × niveau | 3 (nécessite une Forge du même niveau) |
 
 :::note[Exigence de niveau de la Forge]
-Une Forge Nv. 1 ne peut vendre que de l'équipement Nv. 1. Pour donner de meilleur équipement à vos aventuriers, vous devez améliorer la Forge.
+Une Forge Nv. 1 ne peut vendre que de l'équipement Nv. 1. Pour donner de meilleur équipement à vos héros, vous devez améliorer la Forge.
 :::
 
 ### Statistiques d'équipement cumulées
@@ -65,7 +65,7 @@ Une Forge Nv. 1 ne peut vendre que de l'équipement Nv. 1. Pour donner de meille
 |-------|------|--------|
 | **Potion de soin** | 100g | Restaure 40 HP |
 
-- Les aventuriers peuvent transporter jusqu'à **3** potions
+- Les héros peuvent transporter jusqu'à **3** potions
 - Automatiquement réapprovisionnées dans les boutiques
 - Utilisée lorsque les HP tombent en dessous de 50%
 
@@ -76,7 +76,7 @@ Une Forge Nv. 1 ne peut vendre que de l'équipement Nv. 1. Pour donner de meille
 | **Herbe** | Gratuit | Restaure 20 HP |
 
 - Les villageois les font pousser près de leurs Maisons de village ; un héros cueille une herbe adulte en marchant dessus
-- Les aventuriers peuvent porter jusqu'à **3** herbes en plus de leurs potions ; le panneau du héros indique combien il a de chaque
+- Les héros peuvent porter jusqu'à **3** herbes en plus de leurs potions ; le panneau du héros indique combien il a de chaque
 - Sous 50% de HP, un héros mâche d'abord une herbe et ne boit une potion que s'il n'a plus d'herbe
 - Un héros sans herbe ni potion fait un détour de 60 cases au plus pour une herbe adulte ; celui qui part racheter des potions sans herbe sur lui en cueille une en chemin si elle n'est pas plus loin que le marché
 
@@ -86,7 +86,7 @@ Une Forge Nv. 1 ne peut vendre que de l'équipement Nv. 1. Pour donner de meille
 |-------|------|--------|
 | **Potion de vitesse** | 200g | Augmente la vitesse de déplacement pendant 12 secondes |
 
-Vendue uniquement lorsqu'un Marché atteint le Nv. 2 ; un aventurier en porte 2 au maximum.
+Vendue uniquement lorsqu'un Marché atteint le Nv. 2 ; un héros en porte 2 au maximum.
 
 ### Protection contre la mort
 
@@ -133,7 +133,7 @@ Les détails des expéditions indiquent les boutiques de potions et les repos ac
 
 Les valeurs de préparation sont actualisées toutes les quelques secondes ; les changements de membres, de récupération et de départ sont immédiats.
 
-L’équipement influe sur les dégâts que les aventuriers hostiles infligent aux caravanes, aux percepteurs et aux ouvriers de la Couronne.
+L’équipement influe sur les dégâts que les héros hostiles infligent aux caravanes, aux percepteurs et aux ouvriers de la Couronne.
 
 Le garde d’os du Nécromancien suit les déplacements de son invocateur et revient à ses côtés après un combat proche. Ses détails indiquent qui il suit. Les gardes invoqués par des bâtiments continuent de patrouiller autour de leur bâtiment.
 

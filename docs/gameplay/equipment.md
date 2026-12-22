@@ -21,7 +21,7 @@ Check the shop till, then look for gold in transit in the kingdom overview. Hero
 
 ## Shopping Behavior
 
-Adventurers automatically shop when they stop within 7 tiles of a **Market** or **Blacksmith**.
+Heroes automatically shop when they stop within 7 tiles of a **Market** or **Blacksmith**.
 
 At a Market, in this order:
 
@@ -35,12 +35,12 @@ At a Blacksmith, they buy the **next** weapon tier and the next armor tier they 
 **Only shops sell.** The castle, guilds and inns sell nothing: a hero who needs gear or potions walks to a Blacksmith or a Market (see *The Kingdom's Gold* below).
 
 :::note[Tax Revenue]
-Whenever adventurers spend gold (equipment, potions, study) or earn it (kills, chests), **20%** of the amount is the treasury's tax: 30% during a Tax Boost, nothing during a Black Market. It waits in the till of the building where it was spent until a tax collector carries it to the castle.
+Whenever heroes spend gold (equipment, potions, study) or earn it (kills, chests), **20%** of the amount is the treasury's tax: 30% during a Tax Boost, nothing during a Black Market. It waits in the till of the building where it was spent until a tax collector carries it to the castle.
 :::
 
 ## Equipment System
 
-Adventurers can buy weapons and armor at the **Blacksmith**:
+Heroes can buy weapons and armor at the **Blacksmith**:
 
 | Equipment | Effect per Level | Price Formula | Max Level |
 |-----------|-----------------|---------------|-----------|
@@ -48,7 +48,7 @@ Adventurers can buy weapons and armor at the **Blacksmith**:
 | **Armor** | +2 DEF / level | 100g × level | 3 (requires Blacksmith of the same level) |
 
 :::note[Blacksmith Level Requirement]
-A Lv.1 Blacksmith can only sell Lv.1 equipment. To give your adventurers better gear, you need to upgrade the Blacksmith.
+A Lv.1 Blacksmith can only sell Lv.1 equipment. To give your heroes better gear, you need to upgrade the Blacksmith.
 :::
 
 ### Cumulative Equipment Stats
@@ -67,7 +67,7 @@ A Lv.1 Blacksmith can only sell Lv.1 equipment. To give your adventurers better 
 |------|-------|--------|
 | **Healing Potion** | 100g | Restores 40 HP |
 
-- Adventurers can carry up to **3** potions
+- Heroes can carry up to **3** potions
 - Automatically restocked at shops
 - Used when HP drops below 50%
 
@@ -78,7 +78,7 @@ A Lv.1 Blacksmith can only sell Lv.1 equipment. To give your adventurers better 
 | **Herb** | Free | Restores 20 HP |
 
 - Villagers grow them beside their Village Houses; a hero picks a grown herb by walking onto it
-- Adventurers can carry up to **3** herbs on top of their potions; the hero's panel shows how many of each
+- Heroes can carry up to **3** herbs on top of their potions; the hero's panel shows how many of each
 - Below 50% HP a hero chews an herb first and drinks a potion only when it has no herb left
 - A hero with neither herbs nor potions walks up to 60 tiles out of its way for a grown herb; one off to restock potions picks one up on the way when it carries none and the herb is no further than the market
 
@@ -88,7 +88,7 @@ A Lv.1 Blacksmith can only sell Lv.1 equipment. To give your adventurers better 
 |------|-------|--------|
 | **Speed Potion** | 200g | Increases movement speed for 12 seconds |
 
-Sold only once a Market reaches Lv.2; an adventurer carries at most 2.
+Sold only once a Market reaches Lv.2; a hero carries at most 2.
 
 ### Death Ward
 
@@ -135,7 +135,7 @@ Expedition details link to reachable potion shops and rest, and count learnt hea
 
 Preparation numbers refresh every few seconds; membership, recovery and departure changes refresh immediately.
 
-Equipment affects the damage hostile adventurers deal to caravans, tax collectors and the crown’s construction workers.
+Equipment affects the damage hostile heroes deal to caravans, tax collectors and the crown’s construction workers.
 
 A Necromancer’s Bone Guard follows its summoner as they move and returns after nearby combat. Its details name the summoner it is following. Guards raised by buildings keep their building patrols.
 

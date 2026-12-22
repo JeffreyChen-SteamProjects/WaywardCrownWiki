@@ -45,6 +45,9 @@ Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chu
 | Tab tới biểu tượng thông báo, rồi Enter / Delete | Đọc thông báo / bỏ cái mới nhất mà không cần chuột |
 | F12 | Xem mọi phím theo nhóm, trong một trang bên phải bản đồ (nhấn F12 lần nữa để đóng) |
 | Ctrl+U / Ctrl+R / Delete | Nâng cấp / nghiên cứu tại / phá bỏ công trình đang chọn (Delete hai lần: lần đầu chỉ chuẩn bị) |
+| PgUp / PgDown | Phóng to / thu nhỏ góc nhìn |
+| . | Đưa góc nhìn tới đối tượng đã chọn |
+| Nhấp trái vào nền trống, hoặc Esc | Bỏ chọn (nhấn Esc lần nữa để mở menu vương miện) |
 | W A S D | Di chuyển góc nhìn khi chọn bố cục W A S D trong Cài đặt > Phím (tiền thưởng chuyển sang 4–8, phép hoàng gia sang Q E R T G). Cài đặt > Chung còn cho dời góc nhìn ở mép bản đồ và chỉnh tốc độ |
 | Tab tới bản đồ nhỏ, rồi các phím mũi tên | Dời góc nhìn một phần mười bản đồ |
 | Home | Hiện lâu đài |
@@ -89,7 +92,7 @@ Bạn có thể điều chỉnh các mục sau khi bắt đầu ván mới:
 
 | Cài đặt | Mô tả | Mặc định |
 |---------|-------|----------|
-| Tỷ lệ kẻ thù | Số kẻ thù trên mỗi nhà phiêu lưu | 2 |
+| Tỷ lệ kẻ thù | Số kẻ thù trên mỗi anh hùng | 2 |
 | Hệ số HP kẻ thù | Hệ số nhân HP kẻ thù | 1.0x |
 | Hệ số vàng | Hệ số nhân thu nhập vàng | 1.0x |
 | Căn cứ kẻ thù | Số căn cứ kẻ thù trên bản đồ | 3 |

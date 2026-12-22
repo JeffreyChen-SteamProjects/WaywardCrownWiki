@@ -45,6 +45,9 @@ Caméra : maintenez le bouton droit de la souris et faites glisser pour déplace
 | Tab jusqu'à une icône d'avis, puis Entrée / Suppr | Lire ses avis / écarter le plus récent, sans souris |
 | F12 | Toutes les touches par groupes, en une page à droite de la carte (F12 à nouveau la ferme) |
 | Ctrl+U / Ctrl+R / Suppr | Améliorer / rechercher dans / démolir le bâtiment choisi (Suppr deux fois : la première prépare seulement) |
+| Pg préc. / Pg suiv. | Zoom avant / arrière |
+| . | Amener la vue sur la sélection |
+| Clic gauche sur un sol vide, ou Échap | Annuler la sélection (Échap ensuite ouvre le menu de la couronne) |
 | W A S D | Déplacer la vue, une fois la disposition W A S D choisie dans Paramètres > Touches (les primes passent à 4–8 et les sorts royaux à Q E R T G). Paramètres > Général permet aussi de déplacer la vue aux bords de la carte et d'en régler la vitesse |
 | Tab jusqu'à la mini-carte, puis les flèches | Déplacer la vue d'un dixième de la carte |
 | Origine | Montrer le château |
@@ -89,7 +92,7 @@ Vous pouvez ajuster les paramètres suivants au lancement d'une nouvelle partie 
 
 | Paramètre | Description | Par défaut |
 |-----------|-------------|---------|
-| Ratio d'ennemis | Nombre d'ennemis par aventurier | 2 |
+| Ratio d'ennemis | Nombre d'ennemis par héros | 2 |
 | Multiplicateur HP des ennemis | Multiplicateur de HP des ennemis | 1.0x |
 | Multiplicateur d'or | Multiplicateur de gains en or | 1.0x |
 | Forteresses ennemies | Nombre de forteresses ennemies sur la carte | 3 |

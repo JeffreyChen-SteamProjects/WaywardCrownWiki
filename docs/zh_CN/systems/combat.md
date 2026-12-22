@@ -13,7 +13,7 @@ description: "英雄能安全撤退吗？"
 
 <nav class="guide-links" data-search="搜寻" aria-label="接着看">
 
-[冒险者](../gameplay/adventurers.md)  ·  [敌人](../gameplay/enemies.md)  ·  [悬赏系统](../gameplay/bounties.md)
+[英雄](../gameplay/adventurers.md)  ·  [敌人](../gameplay/enemies.md)  ·  [悬赏系统](../gameplay/bounties.md)
 
 </nav>
 
@@ -71,7 +71,7 @@ description: "英雄能安全撤退吗？"
 
 ### 敌人攻击优先顺序
 
-1. 战斗中的冒险者（非和平主义者）
+1. 战斗中的英雄（非和平主义者）
 2. 建筑工人（和平主义者）
 3. 箭塔等威胁建筑
 4. 城堡

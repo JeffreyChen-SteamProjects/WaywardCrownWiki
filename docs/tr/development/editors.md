@@ -109,7 +109,7 @@ Bir kampanya adını, yazarını ve açıklamasını, her seviyenin ayarlarını
 
 On altı süsleme sabit fiyatla 10, 25 veya 50 altındır. Sekiz yol stili ücretsizdir. Taşıma, döndürme ve yeniden renklendirme ücretsizdir; kaldırma, ödenen bedelin yarısını öğe başına aşağı yuvarlayarak iade eder.
 
-Yalnızca kozmetiktir: hizmet, çarpışma, gelir veya savaş bonusu sağlamaz. Taşımak ve döndürmek ücretsizdir.
+Süsleme: hizmet, çarpışma, gelir veya savaş bonusu sağlamaz ama her biri çevresini biraz görür. Taşımak ve döndürmek ücretsizdir.
 
 Çeşmeler, bahçeler ve çan kuleleri Kasabayı güzelleştir → Süslemeler altında simge ve fiyatlarıyla yer alır. Bunları seçmek standart bina yerleştirmesini kullanır; etkilerini, bedellerini ve açılma kurallarını korur. Standart yol Ücretsiz yollar altındadır.
 

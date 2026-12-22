@@ -13,7 +13,7 @@ description: "Perché nessuno accetta la taglia?"
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
-[Avventurieri](adventurers.md)  ·  [Roccaforti nemiche](../systems/enemy-buildings.md)  ·  [Sistema di combattimento](../systems/combat.md)
+[Eroi](adventurers.md)  ·  [Roccaforti nemiche](../systems/enemy-buildings.md)  ·  [Sistema di combattimento](../systems/combat.md)
 
 </nav>
 
@@ -23,7 +23,7 @@ description: "Perché nessuno accetta la taglia?"
 
 | Tipo | Ricompensa predefinita | Pericolo | Fama | Effetto |
 |------|----------------------|----------|------|---------|
-| **Esplorazione** | 200g | 0,2 | 0,3 | Gli avventurieri viaggiano verso la posizione obiettivo, rivelando la nebbia di guerra lungo il percorso; la bandiera deve trovarsi in un punto raggiungibile a piedi |
+| **Esplorazione** | 200g | 0,2 | 0,3 | Gli eroi viaggiano verso la posizione obiettivo, rivelando la nebbia di guerra lungo il percorso; la bandiera deve trovarsi in un punto raggiungibile a piedi |
 | **Eliminazione** | 200g | 0,8 | 0,9 | Elimina un bersaglio designato (nemico o Roccaforte nemica) |
 | **Difesa** | 200g | 0,5 | 0,6 | Pattuglia intorno all'edificio obiettivo fino allo scadere del timer |
 | **Avviso** | Costo di 50g | — | — | Segna un punto come zona vietata: non viene mai accettato né pagato; gli eroi sotto il livello 8 si tengono lontani da tutto ciò che si trova entro 25 caselle |
@@ -38,13 +38,13 @@ description: "Perché nessuno accetta la taglia?"
 ## Consigli strategici
 
 1. **Inizia con le taglie di esplorazione** — devi dissipare la nebbia di guerra per localizzare nemici e risorse
-2. **Piazza taglie di eliminazione vicino alle Roccaforti nemiche** — guida gli avventurieri a distruggere le minacce
-3. **Piazza taglie di difesa vicino agli edifici importanti** — le accettano gli altri avventurieri; le Guardie vi pattugliano già senza taglia
-4. **Regola le ricompense in base alla personalità degli avventurieri** — non devi pagare troppo per ogni taglia
+2. **Piazza taglie di eliminazione vicino alle Roccaforti nemiche** — guida gli eroi a distruggere le minacce
+3. **Piazza taglie di difesa vicino agli edifici importanti** — le accettano gli altri eroi; le Guardie vi pattugliano già senza taglia
+4. **Regola le ricompense in base alla personalità degli eroi** — non devi pagare troppo per ogni taglia
 
-## Come gli avventurieri scelgono le taglie
+## Come gli eroi scelgono le taglie
 
-Gli avventurieri calcolano l'attrattiva in base alla loro **personalità** e agli **attributi della taglia**:
+Gli eroi calcolano l'attrattiva in base alla loro **personalità** e agli **attributi della taglia**:
 
 - **La ricompensa**, pesata dall'avidità dell'eroe
 - **La fama**, pesata dalla sua gloria
@@ -53,24 +53,24 @@ Gli avventurieri calcolano l'attrattiva in base alla loro **personalità** e agl
 - **La distanza**, che sottrae
 - **La salute bassa**, che sottrae
 
-Ricompense e distanza sono scalate in base al livello dell'avventuriero, e alcune taglie vengono rifiutate subito (una ricompensa inferiore a livello × 20 oro, un segnalino Avviso o una taglia all'interno di una zona di avviso per gli eroi sotto il livello 8). Quanto conta ciascuna parte si trova nella pagina [Avventurieri](adventurers.md).
+Ricompense e distanza sono scalate in base al livello dell'eroe, e alcune taglie vengono rifiutate subito (una ricompensa inferiore a livello × 20 oro, un segnalino Avviso o una taglia all'interno di una zona di avviso per gli eroi sotto il livello 8). Quanto conta ciascuna parte si trova nella pagina [Eroi](adventurers.md).
 
 :::tip[Consigli pratici]
 - I **Ranger** hanno alta curiosità e sono i più adatti per le taglie di esplorazione
 - I **Guerrieri** hanno alta gloria e sono i più adatti per le taglie di eliminazione
 - Le **Guardie** non accettano mai taglie: pattugliano i tuoi edifici e accorrono verso quello attaccato
-- Aumentare la ricompensa può persuadere gli avventurieri riluttanti ad accettare una taglia
+- Aumentare la ricompensa può persuadere gli eroi riluttanti ad accettare una taglia
 :::
 
 ## Meccaniche della taglia di difesa
 
-Le taglie di difesa richiedono agli avventurieri di **pattugliare continuamente** vicino al bersaglio:
+Le taglie di difesa richiedono agli eroi di **pattugliare continuamente** vicino al bersaglio:
 
 | Impostazione | Valore |
 |-------------|--------|
 | Tempo di pattuglia richiesto | 12 secondi |
 
-Dopo aver accettato una taglia di difesa, l'avventuriero pattuglia avanti e indietro vicino al bersaglio. Una volta accumulato abbastanza tempo di pattuglia, la taglia viene completata: gli eroi al loro posto si dividono la ricompensa, e ciascuno guadagna 25 XP se durante la guardia un nemico è arrivato a vista.
+Dopo aver accettato una taglia di difesa, l'eroe pattuglia avanti e indietro vicino al bersaglio. Una volta accumulato abbastanza tempo di pattuglia, la taglia viene completata: gli eroi al loro posto si dividono la ricompensa, e ciascuno guadagna 25 XP se durante la guardia un nemico è arrivato a vista.
 
 ## Meccaniche della taglia di eliminazione
 
@@ -79,10 +79,10 @@ Le taglie di eliminazione designano un **bersaglio specifico**:
 - Può essere un nemico specifico
 - Può essere una Roccaforte nemica
 
-Una volta eliminato il bersaglio, la taglia viene completata automaticamente. Gli avventurieri che hanno accettato la taglia daranno priorità al viaggio verso la posizione del bersaglio.
+Una volta eliminato il bersaglio, la taglia viene completata automaticamente. Gli eroi che hanno accettato la taglia daranno priorità al viaggio verso la posizione del bersaglio.
 
 - La ricompensa viene divisa equamente tra gli eroi che detengono la taglia entro 20 caselle dal bersaglio, e ciascuno di loro guadagna 30 XP; nessun tratto la aumenta
-- Contro una Roccaforte nemica, gli avventurieri si radunano prima a circa 22 caselle di distanza sul lato del Castello e attaccano insieme quando ne sono arrivati 2–5 (in base alla dimensione della roccaforte), oppure 24 secondi dopo che il primo avventuriero ha accettato la taglia
+- Contro una Roccaforte nemica, gli eroi si radunano prima a circa 22 caselle di distanza sul lato del Castello e attaccano insieme quando ne sono arrivati 2–5 (in base alla dimensione della roccaforte), oppure 24 secondi dopo che il primo eroe ha accettato la taglia
 
 ## Regole delle taglie
 

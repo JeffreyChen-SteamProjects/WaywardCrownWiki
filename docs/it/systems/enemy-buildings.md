@@ -21,7 +21,7 @@ description: "Come fermo le incursioni?"
 
 ### Sequenza d'attacco
 
-1. Gli avventurieri raggiungono le vicinanze della roccaforte
+1. Gli eroi raggiungono le vicinanze della roccaforte
 2. Prima affrontano le **guardie nemiche** (fino a 3); le guardie vanno anche contro chiunque saccheggi il tesoro o colpisca le mura, anche da lontano
 3. Mentre si trovano vicino alla roccaforte, possono **rubare oro**, ma non nel mezzo di un combattimento: il furto aspetta che lo scontro finisca
 4. Una volta esaurito l'oro, possono **attaccare le mura**
@@ -31,7 +31,7 @@ description: "Come fermo le incursioni?"
 
 :::tip[Come distruggere le roccaforti efficacemente]
 1. Posiziona una **taglia** (con una ricompensa alta) vicino alla roccaforte
-2. Assicurati di avere abbastanza avventurieri a distanza (Maghi / Ranger)
+2. Assicurati di avere abbastanza eroi a distanza (Maghi / Ranger)
 3. I Maghi (raggio d'attacco 12) e i Ranger (raggio d'attacco 11) possono colpire da distanza di sicurezza
 4. Porta delle Guardie per proteggere le tue unità a distanza
 5. Tieni pronti dei Costruttori per riparare gli edifici danneggiati

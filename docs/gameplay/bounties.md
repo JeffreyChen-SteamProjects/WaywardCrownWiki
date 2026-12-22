@@ -9,7 +9,7 @@ Select the flag and read the objections. Raise the reward if the pay is too low.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
-[Adventurers](adventurers.md)  ·  [Enemy Strongholds](../systems/enemy-buildings.md)  ·  [Combat System](../systems/combat.md)
+[Heroes](adventurers.md)  ·  [Enemy Strongholds](../systems/enemy-buildings.md)  ·  [Combat System](../systems/combat.md)
 
 </nav>
 
@@ -25,7 +25,7 @@ Select the flag and read the objections. Raise the reward if the pay is too low.
 
 | Type | Default Reward | Danger | Fame | Effect |
 |------|---------------|--------|------|--------|
-| **Explore** | 200g | 0.2 | 0.3 | Adventurers travel to the target location, revealing fog of war along the way; the flag must be on ground they can walk to |
+| **Explore** | 200g | 0.2 | 0.3 | Heroes travel to the target location, revealing fog of war along the way; the flag must be on ground they can walk to |
 | **Kill** | 200g | 0.8 | 0.9 | Eliminate a designated target (enemy or Enemy Stronghold) |
 | **Defend** | 200g | 0.5 | 0.6 | Patrol around the target building until the timer expires |
 | **Warn** | 50g fee | — | — | Marks a spot as off-limits: never taken or paid out; heroes below level 8 keep clear of everything within 25 tiles of it |
@@ -39,13 +39,13 @@ Select the flag and read the objections. Raise the reward if the pay is too low.
 ## Strategy Tips
 
 1. **Start with Explore Bounties early on** — you need to clear the fog of war to locate enemies and resources
-2. **Place Kill Bounties near Enemy Strongholds** — guide adventurers to destroy threats
-3. **Place Defend Bounties near important buildings** — other adventurers take them; Guards already patrol there without one
-4. **Adjust rewards based on adventurer personality** — you don't need to overpay for every bounty
+2. **Place Kill Bounties near Enemy Strongholds** — guide heroes to destroy threats
+3. **Place Defend Bounties near important buildings** — other heroes take them; Guards already patrol there without one
+4. **Adjust rewards based on hero personality** — you don't need to overpay for every bounty
 
-## How Adventurers Choose Bounties
+## How Heroes Choose Bounties
 
-Adventurers calculate attractiveness based on their **personality** and the **bounty's attributes**:
+Heroes calculate attractiveness based on their **personality** and the **bounty's attributes**:
 
 - **The reward**, weighed by the hero's greed
 - **The fame**, weighed by its glory
@@ -54,24 +54,24 @@ Adventurers calculate attractiveness based on their **personality** and the **bo
 - **The distance**, which takes away
 - **Low health**, which takes away
 
-Rewards and distance are scaled by the adventurer's level, and some bounties are refused outright (a reward below level × 20 gold, a Warn marker, or a bounty inside a warning zone for heroes below level 8). How each part counts is on the [Adventurers](adventurers.md) page.
+Rewards and distance are scaled by the hero's level, and some bounties are refused outright (a reward below level × 20 gold, a Warn marker, or a bounty inside a warning zone for heroes below level 8). How each part counts is on the [Heroes](adventurers.md) page.
 
 :::tip[Practical Tips]
 - **Rangers** have high curiosity and are best suited for Explore Bounties
 - **Warriors** have high glory and are best suited for Kill Bounties
 - **Guards** never take bounties: they patrol your buildings and rush to any that comes under attack
-- Increasing the reward can persuade reluctant adventurers to accept a bounty
+- Increasing the reward can persuade reluctant heroes to accept a bounty
 :::
 
 ## Defend Bounty Mechanics
 
-Defend Bounties require adventurers to **continuously patrol** near the target:
+Defend Bounties require heroes to **continuously patrol** near the target:
 
 | Setting | Value |
 |---------|-------|
 | Required patrol time | 12 seconds |
 
-After accepting a Defend Bounty, the adventurer patrols back and forth near the target. Once enough patrol time has been accumulated, the bounty is completed: the heroes on station split the reward, and each gains 25 XP if an enemy came within sight during the watch.
+After accepting a Defend Bounty, the hero patrols back and forth near the target. Once enough patrol time has been accumulated, the bounty is completed: the heroes on station split the reward, and each gains 25 XP if an enemy came within sight during the watch.
 
 ## Kill Bounty Mechanics
 
@@ -80,10 +80,10 @@ Kill Bounties designate a **specific target**:
 - Can be a particular enemy
 - Can be an Enemy Stronghold
 
-Once the target is eliminated, the bounty is automatically completed. Adventurers who accepted the bounty will prioritize traveling to the target's location.
+Once the target is eliminated, the bounty is automatically completed. Heroes who accepted the bounty will prioritize traveling to the target's location.
 
 - The reward is split evenly among the heroes holding the bounty within 20 tiles of the target, and each of them gains 30 XP; no trait raises it
-- Against an Enemy Stronghold, adventurers first gather about 22 tiles out on the Castle side and attack together once 2–5 of them (by the stronghold's size) have arrived, or 24 seconds after the first adventurer takes the bounty
+- Against an Enemy Stronghold, heroes first gather about 22 tiles out on the Castle side and attack together once 2–5 of them (by the stronghold's size) have arrived, or 24 seconds after the first hero takes the bounty
 
 ## Bounty Rules
 

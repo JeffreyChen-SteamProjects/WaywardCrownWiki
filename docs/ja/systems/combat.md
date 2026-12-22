@@ -13,7 +13,7 @@ description: "この戦いから逃げ切れる？"
 
 <nav class="guide-links" data-search="検索" aria-label="次に読む">
 
-[冒険者](../gameplay/adventurers.md)  ·  [敵](../gameplay/enemies.md)  ·  [依頼システム](../gameplay/bounties.md)
+[英雄](../gameplay/adventurers.md)  ·  [敵](../gameplay/enemies.md)  ·  [依頼システム](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ description: "この戦いから逃げ切れる？"
 | ドラゴン撃破 | 150 XP |
 
 :::note[ドリップXP]
-冒険者が敵に攻撃を当てるたびに（近接でも投射物でも）、その敵のキルXPの1/5を獲得します。これにより、トドメを刺さなくても冒険者が経験値を得られるようになっています。
+英雄が敵に攻撃を当てるたびに（近接でも投射物でも）、その敵のキルXPの1/5を獲得します。これにより、トドメを刺さなくても英雄が経験値を得られるようになっています。
 :::
 
 ## 戦闘AI
 
 ### 敵のターゲット優先順位
 
-1. 戦闘中の冒険者（非平和主義者）
+1. 戦闘中の英雄（非平和主義者）
 2. 建築者（平和主義者）
 3. 矢の塔などの脅威的な建物
 4. 城

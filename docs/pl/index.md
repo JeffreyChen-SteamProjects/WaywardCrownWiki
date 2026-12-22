@@ -23,7 +23,7 @@ Na początek zbuduj koszary i ustaw flagę zwiadu. Wybierz pytanie pasujące do 
 ## System zleceń
 
 - **[Dlaczego nikt nie przyjmuje zlecenia?](gameplay/bounties.md)** · System zleceń
-- **[Dlaczego bohater opuszcza grupę?](gameplay/adventurers.md)** · Poszukiwacze przygód
+- **[Dlaczego bohater opuszcza grupę?](gameplay/adventurers.md)** · Bohaterowie
 - **[Czy jest droga odwrotu?](systems/combat.md)** · System walki
 - **[Który wróg jest groźniejszy?](gameplay/enemies.md)** · Wrogowie
 - **[Jak powstrzymać najazdy?](systems/enemy-buildings.md)** · Twierdze wrogów

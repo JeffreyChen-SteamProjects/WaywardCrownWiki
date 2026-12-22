@@ -13,7 +13,7 @@ description: "Warum nimmt niemand den Auftrag an?"
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
-[Abenteurer](adventurers.md)  ·  [Feindliche Festungen](../systems/enemy-buildings.md)  ·  [Kampfsystem](../systems/combat.md)
+[Helden](adventurers.md)  ·  [Feindliche Festungen](../systems/enemy-buildings.md)  ·  [Kampfsystem](../systems/combat.md)
 
 </nav>
 
@@ -23,7 +23,7 @@ description: "Warum nimmt niemand den Auftrag an?"
 
 | Typ | Standardbelohnung | Gefahr | Ruhm | Effekt |
 |-----|-------------------|--------|------|--------|
-| **Erkunden** | 200g | 0,2 | 0,3 | Abenteurer reisen zum Zielort und enthüllen dabei den Nebel des Krieges; die Flagge muss auf Boden stehen, den sie zu Fuß erreichen |
+| **Erkunden** | 200g | 0,2 | 0,3 | Helden reisen zum Zielort und enthüllen dabei den Nebel des Krieges; die Flagge muss auf Boden stehen, den sie zu Fuß erreichen |
 | **Töten** | 200g | 0,8 | 0,9 | Eliminiere ein bestimmtes Ziel (Feind oder feindliche Festung) |
 | **Verteidigen** | 200g | 0,5 | 0,6 | Patrouilliere um das Zielgebäude, bis der Timer abläuft |
 | **Warnung** | 50g Gebühr | — | — | Markiert eine Stelle als Sperrgebiet: wird nie angenommen oder ausgezahlt; Helden unter Stufe 8 halten sich von allem im Umkreis von 25 Feldern fern |
@@ -38,13 +38,13 @@ description: "Warum nimmt niemand den Auftrag an?"
 ## Strategietipps
 
 1. **Beginne früh mit Erkundungsaufträgen** — du musst den Nebel des Krieges lichten, um Feinde und Ressourcen zu finden
-2. **Platziere Tötungsaufträge nahe feindlicher Festungen** — leite Abenteurer zur Zerstörung von Bedrohungen
-3. **Platziere Verteidigungsaufträge nahe wichtiger Gebäude** — andere Abenteurer nehmen sie an; Wachen patrouillieren dort ohnehin
-4. **Passe Belohnungen an die Abenteurerpersönlichkeit an** — du musst nicht für jeden Auftrag zu viel bezahlen
+2. **Platziere Tötungsaufträge nahe feindlicher Festungen** — leite Helden zur Zerstörung von Bedrohungen
+3. **Platziere Verteidigungsaufträge nahe wichtiger Gebäude** — andere Helden nehmen sie an; Wachen patrouillieren dort ohnehin
+4. **Passe Belohnungen an die Heldenpersönlichkeit an** — du musst nicht für jeden Auftrag zu viel bezahlen
 
-## Wie Abenteurer Aufträge wählen
+## Wie Helden Aufträge wählen
 
-Abenteurer berechnen die Attraktivität basierend auf ihrer **Persönlichkeit** und den **Auftragsattributen**:
+Helden berechnen die Attraktivität basierend auf ihrer **Persönlichkeit** und den **Auftragsattributen**:
 
 - **Die Belohnung**, gewichtet nach der Gier des Helden
 - **Der Ruhm**, gewichtet nach seinem Ruhmstreben
@@ -53,24 +53,24 @@ Abenteurer berechnen die Attraktivität basierend auf ihrer **Persönlichkeit** 
 - **Die Entfernung**, die abzieht
 - **Niedrige Lebenspunkte**, die abziehen
 
-Belohnung und Entfernung werden mit der Stufe des Abenteurers skaliert, und manche Aufträge werden von vornherein abgelehnt (eine Belohnung unter Stufe × 20 Gold, eine Warnung-Markierung oder ein Auftrag in einer Warnzone für Helden unter Stufe 8). Wie jeder Teil zählt, steht auf der Seite [Abenteurer](adventurers.md).
+Belohnung und Entfernung werden mit der Stufe des Heldens skaliert, und manche Aufträge werden von vornherein abgelehnt (eine Belohnung unter Stufe × 20 Gold, eine Warnung-Markierung oder ein Auftrag in einer Warnzone für Helden unter Stufe 8). Wie jeder Teil zählt, steht auf der Seite [Helden](adventurers.md).
 
 :::tip[Praktische Tipps]
 - **Waldläufer** haben hohe Neugier und eignen sich am besten für Erkundungsaufträge
 - **Krieger** haben hohen Ruhm und eignen sich am besten für Tötungsaufträge
 - **Wachen** nehmen nie Aufträge an: Sie patrouillieren an deinen Gebäuden und eilen zu jedem, das angegriffen wird
-- Das Erhöhen der Belohnung kann zögerliche Abenteurer überzeugen, einen Auftrag anzunehmen
+- Das Erhöhen der Belohnung kann zögerliche Helden überzeugen, einen Auftrag anzunehmen
 :::
 
 ## Verteidigungsauftrag-Mechanik
 
-Verteidigungsaufträge erfordern, dass Abenteurer **kontinuierlich** in der Nähe des Ziels patrouillieren:
+Verteidigungsaufträge erfordern, dass Helden **kontinuierlich** in der Nähe des Ziels patrouillieren:
 
 | Einstellung | Wert |
 |-------------|------|
 | Erforderliche Patrouillenzeit | 12 Sekunden |
 
-Nach der Annahme eines Verteidigungsauftrags patrouilliert der Abenteurer in der Nähe des Ziels hin und her. Sobald genügend Patrouillenzeit angesammelt wurde, ist der Auftrag abgeschlossen: Die Helden auf Posten teilen sich die Belohnung, und jeder erhält 25 XP, wenn während der Wache ein Feind in Sicht kam.
+Nach der Annahme eines Verteidigungsauftrags patrouilliert der Held in der Nähe des Ziels hin und her. Sobald genügend Patrouillenzeit angesammelt wurde, ist der Auftrag abgeschlossen: Die Helden auf Posten teilen sich die Belohnung, und jeder erhält 25 XP, wenn während der Wache ein Feind in Sicht kam.
 
 ## Tötungsauftrag-Mechanik
 
@@ -79,10 +79,10 @@ Tötungsaufträge bestimmen ein **bestimmtes Ziel**:
 - Kann ein bestimmter Feind sein
 - Kann eine feindliche Festung sein
 
-Sobald das Ziel eliminiert ist, wird der Auftrag automatisch abgeschlossen. Abenteurer, die den Auftrag angenommen haben, priorisieren die Reise zum Standort des Ziels.
+Sobald das Ziel eliminiert ist, wird der Auftrag automatisch abgeschlossen. Helden, die den Auftrag angenommen haben, priorisieren die Reise zum Standort des Ziels.
 
 - Die Belohnung wird gleichmäßig unter den Helden aufgeteilt, die den Auftrag haben und im Umkreis von 20 Feldern um das Ziel stehen, und jeder von ihnen erhält 30 XP; keine Eigenschaft erhöht sie
-- Gegen eine feindliche Festung sammeln sich die Abenteurer zuerst etwa 22 Felder entfernt auf der Seite der Burg und greifen gemeinsam an, sobald 2–5 von ihnen (je nach Größe der Festung) eingetroffen sind, oder 24 Sekunden, nachdem der erste Abenteurer das Kopfgeld angenommen hat
+- Gegen eine feindliche Festung sammeln sich die Helden zuerst etwa 22 Felder entfernt auf der Seite der Burg und greifen gemeinsam an, sobald 2–5 von ihnen (je nach Größe der Festung) eingetroffen sind, oder 24 Sekunden, nachdem der erste Helden das Kopfgeld angenommen hat
 
 ## Auftragsregeln
 

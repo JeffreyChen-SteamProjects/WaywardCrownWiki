@@ -76,7 +76,7 @@ Ein Gegner ist alle 0,8 Sekunden einmal am Zug. Seine Geschwindigkeit gibt ihm a
 
 ### Ränge
 
-Wenn deine Gilde wächst (Abenteurer plus Märkte), erscheinen manche Monster mit einem Rang, der ihre Werte und Belohnungen vervielfacht. Höchstens ein Viertel der lebenden Monster hat einen Rang, außer während eines Monsteraufstands, bei dem jedes erscheinende Monster mindestens ein Veteran ist.
+Wenn deine Gilde wächst (Helden plus Märkte), erscheinen manche Monster mit einem Rang, der ihre Werte und Belohnungen vervielfacht. Höchstens ein Viertel der lebenden Monster hat einen Rang, außer während eines Monsteraufstands, bei dem jedes erscheinende Monster mindestens ein Veteran ist.
 
 | Rang | Ab einer Gildengröße von | Chance | HP | ATK | DEF | XP | Gold | Sicht |
 |------|-------------------------|--------|----|-----|-----|----|------|-------|
@@ -89,15 +89,15 @@ Wenn deine Gilde wächst (Abenteurer plus Märkte), erscheinen manche Monster mi
 ### Umherwandern
 
 - Feinde wandern in der Nähe ihres Erscheinungspunkts umher
-- Sie haben eine Sichtweite und verfolgen aktiv erkannte Abenteurer
+- Sie haben eine Sichtweite und verfolgen aktiv erkannte Helden
 - Jeder Feind entscheidet etwa alle 0,8 Sekunden neu, wohin er streift
 
 ### Zielpriorität
 
 Feinde greifen Ziele in folgender Reihenfolge an:
 
-1. **Kampfbereite Abenteurer** (Nicht-Pazifisten)
-2. **Baumeister** (pazifistische Abenteurer)
+1. **Kampfbereite Helden** (Nicht-Pazifisten)
+2. **Baumeister** (pazifistische Helden)
 3. **Pfeiltürme** (bedrohliche Gebäude)
 4. **Burg**
 5. **Andere Gebäude**
@@ -110,8 +110,8 @@ Wenn ein Invasionsereignis ausgelöst wird, marschieren Feinde auf dem kürzeste
 
 | Einstellung | Wert |
 |-------------|------|
-| Erscheinungsintervall | 35 Sekunden Spielzeit, 1 Sekunde weniger pro Abenteurer oder Markt, mindestens 5 Sekunden (halbiert in Verteidigungs-Kampagnenleveln) |
-| Maximale Anzahl | Doppelt so viele wie Abenteurer und Märkte zusammen (in Schwierigkeitseinstellungen anpassbar), sinkt mit jeder zerstörten feindlichen Festung auf bis zu 25% |
+| Erscheinungsintervall | 35 Sekunden Spielzeit, 1 Sekunde weniger pro Held oder Markt, mindestens 5 Sekunden (halbiert in Verteidigungs-Kampagnenleveln) |
+| Maximale Anzahl | Doppelt so viele wie Helden und Märkte zusammen (in Schwierigkeitseinstellungen anpassbar), sinkt mit jeder zerstörten feindlichen Festung auf bis zu 25% |
 | Basisminimum | Mindestens 6 Feinde |
 
 Feinde erscheinen basierend auf dem **Geländetyp**:
@@ -126,14 +126,14 @@ Feinde erscheinen basierend auf dem **Geländetyp**:
 - **Moos** — Höhlenkriecher, Sporenwanderer, Myzel-Schamane
 
 :::note[Drachen]
-Drachen und Trolle sind die gefährlichsten Feinde (Gefahrenstufe 5). Mit einer Angriffsreichweite von 16, 550 HP und Flammenstößen als Projektilen werden Drachen am besten mit Fernkampf-Abenteurern und Pfeiltürmen bekämpft; der Troll hat mehr HP und Angriff, muss aber nahe herankommen.
+Drachen und Trolle sind die gefährlichsten Feinde (Gefahrenstufe 5). Mit einer Angriffsreichweite von 16, 550 HP und Flammenstößen als Projektilen werden Drachen am besten mit Fernkampf-Heldenn und Pfeiltürmen bekämpft; der Troll hat mehr HP und Angriff, muss aber nahe herankommen.
 :::
 
 ## Spezielle Drachenmechaniken
 
 - **Fernkampfangriff**: Angriffsreichweite von 16, speit Flammenstöße
 - **Hohe Mobilität**: Geschwindigkeit von 1,4, etwa zwei Schritte in 3 Zügen: so schnell wie Riesenratten, Riesenspinnen und Banditen; nur Harpyien und Schattenwölfe (ein Schritt pro Zug) sind schneller
-- **Weite Sicht**: 32 Felder Sichtweite, kann Abenteurer aus großer Entfernung entdecken
+- **Weite Sicht**: 32 Felder Sichtweite, kann Helden aus großer Entfernung entdecken
 - **Ausweichen**: Alle Feinde haben eine Basis-Ausweichrate von 5%
 
 **Belastungen**: Drei Bedrohungen entstehen daraus, wie das Königreich geführt wird, nicht aus einem Lager. Jede wird eine Minute vorher in Chronik und Übersicht angekündigt, schickt ein Rudel von 3 (nie mehr als 6 ihrer Monster zugleich, gleich wie stark ihr seid) und wird abgesagt, sobald ihre Ursache behoben ist. *Verwahrlosung*: Eine Stadt mit 16 Gebäuden ohne Brunnen oder Garten lockt Riesenratten an; jeder Brunnen oder Garten sorgt für 6 Gebäude. *Die ruhelosen Toten*: 3 tot liegende Helden ohne Tempel erheben sich als Skelette, wo der letzte fiel; ein Tempel oder ihre Wiederbelebung hält sie unten, und ein Königreich auf dem Weg der Untoten mit einem Beinhaus nimmt sie stattdessen als Wachen. *Die Wildnis*: Ein Gebäude mehr als 60 Felder von der Burg ohne Pfeilturm oder Wachposten im Umkreis von 12 lockt Schreckenswölfe an; Handelsposten zählen nicht, ebenso wenig die Lager eines Wildnis-Königreichs. In den ersten 5 Minuten und in einem Level, das das abhelfende Gebäude nicht erlaubt, belastet nichts das Königreich. Ork-Kriegslager überfallen, was gebaut wird: die nächste Baustelle oder den nächsten laufenden Ausbau.

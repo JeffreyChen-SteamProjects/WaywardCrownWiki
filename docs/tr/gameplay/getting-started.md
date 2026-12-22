@@ -45,6 +45,9 @@ Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaşt
 | Tab ile bir bildirim simgesine git, sonra Enter / Delete | Fare olmadan bildirimleri oku / en yenisini kapat |
 | F12 | Tüm tuşlar gruplar halinde, haritanın sağında bir sayfada (F12 yeniden kapatır) |
 | Ctrl+U / Ctrl+R / Delete | Seçili binayı yükselt / orada araştır / yık (Delete iki kez: ilk basış yalnızca hazırlar) |
+| PgUp / PgDown | Görünümü yakınlaştır / uzaklaştır |
+| . | Görünümü seçilene götür |
+| Boş zemine sol tık ya da Esc | Seçimi bırak (Esc yeniden taç menüsünü açar) |
 | W A S D | Ayarlar > Tuşlar'da W A S D düzeni seçilince görünümü kaydırır (ödüller 4–8'e, kraliyet büyüleri Q E R T G'ye geçer). Ayarlar > Genel'den harita kenarında görünüm kaydırma ve hız da ayarlanabilir |
 | Tab ile mini haritaya git, sonra ok tuşları | Görünümü haritanın onda biri kadar kaydır |
 | Home | Şatoyu göster |

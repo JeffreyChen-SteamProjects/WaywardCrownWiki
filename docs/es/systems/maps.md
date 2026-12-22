@@ -56,7 +56,7 @@ Elige una obra y haz clic en una casilla o arrastra por el mapa.
 | **Pastizal** | Sí | 1 | A nivel | Rata gigante, Bandido, Arpía |
 
 :::tip[Coste de Movimiento]
-Los números más bajos significan movimiento más rápido. Camino y Pueblo tienen el menor coste de movimiento (1), mientras que Montaña y Pantano tienen el mayor (3). Hacer buen uso de los caminos puede mejorar enormemente la eficiencia de desplazamiento de los aventureros.
+Los números más bajos significan movimiento más rápido. Camino y Pueblo tienen el menor coste de movimiento (1), mientras que Montaña y Pantano tienen el mayor (3). Hacer buen uso de los caminos puede mejorar enormemente la eficiencia de desplazamiento de los héroes.
 :::
 
 ## Cofres del Tesoro
@@ -67,7 +67,7 @@ Los números más bajos significan movimiento más rápido. Camino y Pueblo tien
 | Rango de oro | 20 ~ 55o |
 | Ubicación | Áreas transitables fuera de los Pueblos |
 
-Los aventureros recogen automáticamente los cofres del tesoro al pasar sobre ellos. Con la habilidad de investigación "Sentido del tesoro", el oro se incrementa en un +50%. Un cofre abierto se queda donde estaba, con la tapa echada hacia atrás, durante dos minutos de juego y luego desaparece. No impide construir, y el edificio que se coloca encima lo retira.
+Los héroes recogen automáticamente los cofres del tesoro al pasar sobre ellos. Con la habilidad de investigación "Sentido del tesoro", el oro se incrementa en un +50%. Un cofre abierto se queda donde estaba, con la tapa echada hacia atrás, durante dos minutos de juego y luego desaparece. No impide construir, y el edificio que se coloca encima lo retira.
 
 ## Especificaciones del Mapa
 

@@ -76,7 +76,7 @@ A un enemigo le toca un turno cada 0,8 segundos. Su velocidad le da un paso cada
 
 ### Rangos
 
-A medida que crece tu gremio (aventureros más Mercados), algunos monstruos aparecen con un rango que multiplica sus estadísticas y recompensas. Como máximo una cuarta parte de los monstruos vivos tiene rango, salvo durante un Alzamiento monstruoso, en el que todos los que aparecen son al menos veteranos.
+A medida que crece tu gremio (héroes más Mercados), algunos monstruos aparecen con un rango que multiplica sus estadísticas y recompensas. Como máximo una cuarta parte de los monstruos vivos tiene rango, salvo durante un Alzamiento monstruoso, en el que todos los que aparecen son al menos veteranos.
 
 | Rango | Desde un tamaño de gremio de | Probabilidad | HP | ATK | DEF | XP | Oro | Visión |
 |-------|------------------------------|--------------|----|-----|-----|----|-----|--------|
@@ -89,15 +89,15 @@ A medida que crece tu gremio (aventureros más Mercados), algunos monstruos apar
 ### Merodeo
 
 - Los enemigos deambulan cerca de su punto de aparición
-- Tienen un rango de visión y perseguirán activamente a los aventureros que detecten
+- Tienen un rango de visión y perseguirán activamente a los héroes que detecten
 - Cada enemigo vuelve a decidir por dónde merodear más o menos cada 0,8 segundos
 
 ### Prioridad de Objetivos
 
 Los enemigos atacan objetivos en el siguiente orden:
 
-1. **Aventureros listos para combate** (no pacifistas)
-2. **Constructores** (aventureros pacifistas)
+1. **Héroes listos para combate** (no pacifistas)
+2. **Constructores** (héroes pacifistas)
 3. **Torres de arqueros** (edificios amenazantes)
 4. **Castillo**
 5. **Otros edificios**
@@ -110,8 +110,8 @@ Cuando se activa un evento de invasión, los enemigos se dirigen directamente al
 
 | Ajuste | Valor |
 |--------|-------|
-| Intervalo de aparición | 35 segundos de tiempo de juego, 1 segundo menos por cada aventurero o Mercado, como mínimo 5 segundos (la mitad en los niveles de campaña de Defensa) |
-| Cantidad máxima | El doble del número de aventureros y Mercados (ajustable en configuración de dificultad), que se reduce a medida que se arrasan Fortalezas Enemigas, hasta un mínimo del 25% |
+| Intervalo de aparición | 35 segundos de tiempo de juego, 1 segundo menos por cada héroe o Mercado, como mínimo 5 segundos (la mitad en los niveles de campaña de Defensa) |
+| Cantidad máxima | El doble del número de héroes y Mercados (ajustable en configuración de dificultad), que se reduce a medida que se arrasan Fortalezas Enemigas, hasta un mínimo del 25% |
 | Mínimo base | Al menos 6 enemigos |
 
 Los enemigos aparecen según el **tipo de terreno**:
@@ -126,14 +126,14 @@ Los enemigos aparecen según el **tipo de terreno**:
 - **Musgo** — Reptador de cueva, Errante de esporas, Chamán micélido
 
 :::note[Dragones]
-Los dragones y los troles son los enemigos más peligrosos (nivel de peligro 5). Con un rango de ataque de 16, 550 HP y llamaradas como proyectiles, lo mejor es enfrentar a los dragones con aventureros a distancia y torres de arqueros; el Trol tiene más HP y ataque, pero debe acercarse.
+Los dragones y los troles son los enemigos más peligrosos (nivel de peligro 5). Con un rango de ataque de 16, 550 HP y llamaradas como proyectiles, lo mejor es enfrentar a los dragones con héroes a distancia y torres de arqueros; el Trol tiene más HP y ataque, pero debe acercarse.
 :::
 
 ## Mecánicas Especiales del Dragón
 
 - **Ataque a Distancia**: Rango de ataque de 16, escupe llamaradas
 - **Alta Movilidad**: Velocidad de 1.4, unos dos pasos cada 3 turnos: tan rápido como las Ratas gigantes, las Arañas gigantes y los Bandidos; solo las Arpías y los Lobos huargos (un paso por turno) son más rápidos
-- **Visión Amplia**: Rango de visión de 32 casillas, capaz de detectar aventureros desde gran distancia
+- **Visión Amplia**: Rango de visión de 32 casillas, capaz de detectar héroes desde gran distancia
 - **Evasión**: Todos los enemigos tienen una tasa de esquiva base del 5%
 
 **Presiones**: tres amenazas nacen de cómo se lleva el reino, no de una guarida. Cada una se anuncia un minuto antes en la crónica y en el resumen, envía una manada de 3 (nunca más de 6 de sus monstruos vivos, sea cual sea vuestra fuerza) y se cancela cuando se corrige su causa. *Suciedad*: un pueblo de 16 edificios sin fuente ni jardín atrae ratas gigantes; cada fuente o jardín responde por 6 edificios. *Los muertos sin reposo*: 3 héroes muertos sin templo se alzan como esqueletos donde cayó el último; un templo, o revivirlos, los mantiene en tierra, y un reino de la senda de los No muertos con un Osario los toma como guardias. *Lo salvaje*: un edificio a más de 60 casillas del castillo sin torre de flechas ni puesto de guardia a 12 atrae lobos terribles; los puestos comerciales no cuentan, ni los campamentos de un reino Salvaje. Nada presiona a un reino en sus primeros 5 minutos, ni en un nivel que no permite el edificio que lo remedia. Los campamentos de guerra orcos atacan lo que se construye: la obra o mejora en curso más cercana.

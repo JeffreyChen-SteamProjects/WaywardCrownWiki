@@ -9,7 +9,7 @@ description: "這一仗值得打嗎？"
 
 <nav class="guide-links" data-search="搜尋" aria-label="接著看">
 
-[冒險者](../gameplay/adventurers.md)  ·  [敵人](../gameplay/enemies.md)  ·  [懸賞系統](../gameplay/bounties.md)
+[英雄](../gameplay/adventurers.md)  ·  [敵人](../gameplay/enemies.md)  ·  [懸賞系統](../gameplay/bounties.md)
 
 </nav>
 
@@ -73,7 +73,7 @@ description: "這一仗值得打嗎？"
 
 ### 敵人攻擊優先順序
 
-1. 戰鬥中的冒險者（非和平主義者）
+1. 戰鬥中的英雄（非和平主義者）
 2. 建築工人（和平主義者）
 3. 箭塔等威脅建築
 4. 城堡

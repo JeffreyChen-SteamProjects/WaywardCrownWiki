@@ -1,5 +1,5 @@
 ---
-title: "Aventuriers"
+title: "Héros"
 description: "Pourquoi un héros quitte-t-il le groupe ?"
 ---
 
@@ -83,14 +83,14 @@ Toutes les classes de héros du jeu, écrites à partir de ses données : les si
 
 ## Système de personnalité
 
-Chaque aventurier possède quatre valeurs de personnalité (0,0 – 1,0) qui influencent l'acceptation des primes :
+Chaque héros possède quatre valeurs de personnalité (0,0 – 1,0) qui influencent l'acceptation des primes :
 
 | Trait | Effet |
 |-------|--------|
-| **Cupidité** | Des valeurs élevées signifient que l'aventurier accorde plus d'importance à la récompense |
-| **Sécurité** | Des valeurs élevées signifient que l'aventurier évite le danger |
-| **Gloire** | Des valeurs élevées signifient que l'aventurier préfère les missions de combat |
-| **Curiosité** | Des valeurs élevées signifient que l'aventurier préfère l'exploration |
+| **Cupidité** | Des valeurs élevées signifient que le héros accorde plus d'importance à la récompense |
+| **Sécurité** | Des valeurs élevées signifient que le héros évite le danger |
+| **Gloire** | Des valeurs élevées signifient que le héros préfère les missions de combat |
+| **Curiosité** | Des valeurs élevées signifient que le héros préfère l'exploration |
 
 Les détails d'un héros donnent chaque valeur en un mot : **faible** sous 0,35, **modérée** jusqu'à 0,7, **forte** à partir de 0,7.
 
@@ -105,7 +105,7 @@ Les détails d'un héros donnent chaque valeur en un mot : **faible** sous 0,35,
 - Une récompense inférieure à **niveau × 20** pièces d'or est refusée d'emblée
 - Les Gardes ne prennent jamais de primes : ils patrouillent la ville à la place
 - Les héros de niveau inférieur à 8 refusent les primes situées dans une zone d'avertissement
-- Un aventurier prend la prime au score le plus élevé, si ce score dépasse 0,1
+- Un héros prend la prime au score le plus élevé, si ce score dépasse 0,1
 
 ## Système d'états
 
@@ -113,11 +113,11 @@ Les détails d'un héros disent ce qu'il fait. Depuis **Inactif**, il part – *
 
 ## Système d'hébergement
 
-- Les aventuriers vont se reposer et se soigner quand leurs PV sont bas, au lieu le plus proche qui a de la place : leur propre guilde (celle qui les a recrutés, ou celle où ils ont emménagé), une auberge ou un camp sauvage. Le château n'héberge qu'un héros sans guilde ; celui dont la guilde est pleine y attend un lit. Entre lieux presque aussi proches, leur guilde passe en premier (elle compte 8 cases plus près) ; celui qui fuit pour sa vie prend le plus proche
-- Les aventuriers hébergés entrent dans l'état **Au repos** : ils disparaissent de la carte et deviennent invulnérables
+- Les héros vont se reposer et se soigner quand leurs PV sont bas, au lieu le plus proche qui a de la place : leur propre guilde (celle qui les a recrutés, ou celle où ils ont emménagé), une auberge ou un camp sauvage. Le château n'héberge qu'un héros sans guilde ; celui dont la guilde est pleine y attend un lit. Entre lieux presque aussi proches, leur guilde passe en premier (elle compte 8 cases plus près) ; celui qui fuit pour sa vie prend le plus proche
+- Les héros hébergés entrent dans l'état **Au repos** : ils disparaissent de la carte et deviennent invulnérables
 - Chaque bâtiment peut héberger jusqu'à **3** occupants
 - Si un bâtiment est détruit, tous les occupants à l'intérieur sont immédiatement libérés
-- Les aventuriers quittent l'hébergement automatiquement une fois leurs HP entièrement restaurés
+- Les héros quittent l'hébergement automatiquement une fois leurs HP entièrement restaurés
 
 ## Système de niveaux
 
@@ -150,9 +150,9 @@ Un héros désœuvré compare tout ce qui s'offre à lui et choisit le mieux : u
 - Tempérament, vitesse et issues influencent la fureur. Un héros furieux ne fuit pas. Protège les novices par décret.
 - **Lire un héros** : le panneau d'un héros indique ce qu'il fait et pourquoi, où il va, ce dont il a besoin et sa position sur chaque prime ouverte : en route, occupé, ou la raison de son refus avec la prime qui le ferait changer d'avis. Le panneau d'une prime classe les héros selon ces raisons, les plus faciles à convaincre en premier. Le panneau se termine par le parcours du héros, ses huit derniers faits avec l'heure de jeu de chacun : l'équipement acheté et ce qu'il a étudié, les primes qu'il a prises et ce qui l'a décidé (la paie, d'autres déjà dessus ou ses souvenirs), ce qu'il a touché et aux côtés de qui, qui est venu à son aide quand il était gravement blessé, et quand il est rentré.
 
-## Aventuriers et factions
+## Héros et factions
 
-Les rebelles, traîtres et espions humains utilisent les mêmes classes, compétences apprises, équipements et potions que les aventuriers recrutés. Ils combattent et soutiennent selon les relations entre factions, dépensent les fonds et provisions limités de leur propre guilde et récupèrent dans un camp encore debout. Un traître conserve son nom et son histoire ; la faction d’un espion non démasqué reste inconnue. Les héros étrangers ne partagent ni les recherches ni les places de recrutement de la Couronne. Le pinceau de héros de l’éditeur permet de placer des aventuriers royaux, alliés, neutres ou hostiles.
+Les rebelles, traîtres et espions humains utilisent les mêmes classes, compétences apprises, équipements et potions que les héros recrutés. Ils combattent et soutiennent selon les relations entre factions, dépensent les fonds et provisions limités de leur propre guilde et récupèrent dans un camp encore debout. Un traître conserve son nom et son histoire ; la faction d’un espion non démasqué reste inconnue. Les héros étrangers ne partagent ni les recherches ni les places de recrutement de la Couronne. Le pinceau de héros de l’éditeur permet de placer des héros royaux, alliés, neutres ou hostiles.
 
 **Ours brun · Faucon de chasse** — Appelle un chien. Dès le niveau 8, choisit un faucon agile contre les tireurs, un ours robuste contre les armures lourdes ou groupes de trois, sinon un chien. Limite commune de 12 invocations sur la carte. Suit le maître sur terrain praticable, sans entretien ni butin, et reste lors du changement de mission.
 

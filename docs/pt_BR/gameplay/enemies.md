@@ -76,7 +76,7 @@ Um inimigo tem a sua vez a cada 0,8 segundo. A velocidade lhe dá um passo a cad
 
 ### Patentes
 
-Conforme sua guilda cresce (aventureiros mais Mercados), alguns monstros surgem com uma patente que multiplica seus atributos e recompensas. No máximo um quarto dos monstros vivos tem patente, exceto durante uma Revolta dos monstros, quando todo monstro que surge é pelo menos Veterano.
+Conforme sua guilda cresce (heróis mais Mercados), alguns monstros surgem com uma patente que multiplica seus atributos e recompensas. No máximo um quarto dos monstros vivos tem patente, exceto durante uma Revolta dos monstros, quando todo monstro que surge é pelo menos Veterano.
 
 | Patente | A partir de um tamanho de guilda de | Chance | HP | ATK | DEF | XP | Ouro | Visão |
 |---------|-------------------------------------|--------|----|-----|-----|----|------|-------|
@@ -89,15 +89,15 @@ Conforme sua guilda cresce (aventureiros mais Mercados), alguns monstros surgem 
 ### Perambulação
 
 - Os inimigos vagam perto de seu ponto de surgimento
-- Eles têm um alcance de visão e perseguirão ativamente aventureiros que detectarem
+- Eles têm um alcance de visão e perseguirão ativamente heróis que detectarem
 - Cada inimigo decide de novo para onde perambular a cada 0,8 segundo, aproximadamente
 
 ### Prioridade de Alvos
 
 Os inimigos atacam alvos na seguinte ordem:
 
-1. **Aventureiros prontos para combate** (não pacifistas)
-2. **Construtores** (aventureiros pacifistas)
+1. **Heróis prontos para combate** (não pacifistas)
+2. **Construtores** (heróis pacifistas)
 3. **Torres de flechas** (construções ameaçadoras)
 4. **Castelo**
 5. **Outras construções**
@@ -110,8 +110,8 @@ Quando um evento de invasão é acionado, os inimigos seguem direto para o caste
 
 | Configuração | Valor |
 |--------------|-------|
-| Intervalo de surgimento | 35 segundos de tempo de jogo, 1 segundo a menos por aventureiro ou Mercado, no mínimo 5 segundos (pela metade nos níveis de campanha de Defesa) |
-| Quantidade máxima | O dobro do número de aventureiros e Mercados (ajustável nas configurações de dificuldade), diminuindo conforme Fortalezas Inimigas são destruídas, até apenas 25% |
+| Intervalo de surgimento | 35 segundos de tempo de jogo, 1 segundo a menos por herói ou Mercado, no mínimo 5 segundos (pela metade nos níveis de campanha de Defesa) |
+| Quantidade máxima | O dobro do número de heróis e Mercados (ajustável nas configurações de dificuldade), diminuindo conforme Fortalezas Inimigas são destruídas, até apenas 25% |
 | Mínimo base | Pelo menos 6 inimigos |
 
 Os inimigos surgem com base no **tipo de terreno**:
@@ -126,14 +126,14 @@ Os inimigos surgem com base no **tipo de terreno**:
 - **Musgo** — Rastejador da caverna, Errante de esporos, Xamã micélido
 
 :::note[Dragões]
-Os dragões e os trolls são os inimigos mais perigosos (nível de perigo 5). Com alcance de ataque de 16, 550 HP e jatos de chamas como projéteis, a melhor forma de enfrentar os dragões é com aventureiros de longo alcance e torres de flechas; o Troll tem mais HP e ataque, mas precisa se aproximar.
+Os dragões e os trolls são os inimigos mais perigosos (nível de perigo 5). Com alcance de ataque de 16, 550 HP e jatos de chamas como projéteis, a melhor forma de enfrentar os dragões é com heróis de longo alcance e torres de flechas; o Troll tem mais HP e ataque, mas precisa se aproximar.
 :::
 
 ## Mecânicas Especiais do Dragão
 
 - **Ataque à Distância**: Alcance de ataque de 16, cospe jatos de chamas
 - **Alta Mobilidade**: Velocidade de 1.4, cerca de dois passos a cada 3 turnos: tão rápido quanto Ratos gigantes, Aranhas gigantes e Bandidos; só Harpias e Lobos atrozes (um passo por turno) são mais rápidos
-- **Visão Ampla**: Alcance de visão de 32 tiles, capaz de detectar aventureiros a grande distância
+- **Visão Ampla**: Alcance de visão de 32 tiles, capaz de detectar heróis a grande distância
 - **Evasão**: Todos os inimigos têm uma taxa de esquiva base de 5%
 
 **Pressões**: três ameaças nascem de como o reino é mantido, não de um covil. Cada uma é anunciada um minuto antes na crônica e no resumo, envia um bando de 3 (nunca mais de 6 de seus monstros vivos, seja qual for a sua força) e é cancelada quando sua causa é corrigida. *Imundície*: uma cidade de 16 prédios sem fonte nem jardim atrai ratos gigantes; cada fonte ou jardim responde por 6 prédios. *Os mortos sem descanso*: 3 heróis mortos sem templo se erguem como esqueletos onde o último caiu; um templo, ou revivê-los, os mantém no chão, e um reino no caminho dos Mortos-vivos com um Ossuário os toma como guardas. *O ermo*: um prédio a mais de 60 casas do castelo sem torre de flechas nem posto de guarda a até 12 atrai lobos atrozes; entrepostos não contam, nem os acampamentos de um reino Selvagem. Nada pressiona um reino em seus primeiros 5 minutos, nem em uma fase que não permite o prédio que responde a isso. Acampamentos de guerra orcs atacam o que está sendo construído: a obra ou melhoria em andamento mais próxima.

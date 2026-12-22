@@ -19,7 +19,7 @@ description: "Kiedy dochód trafi do skarbca?"
 
 ## Zachowanie zakupowe
 
-Poszukiwacze przygód automatycznie robią zakupy, gdy zatrzymają się w promieniu 7 kafelków od **Targu** lub **Kuźni**.
+Bohaterowie automatycznie robią zakupy, gdy zatrzymają się w promieniu 7 kafelków od **Targu** lub **Kuźni**.
 
 Na Targu, w tej kolejności:
 
@@ -33,12 +33,12 @@ W Kuźni kupują **następny** poziom broni i następny poziom zbroi, na który 
 **Sprzedają tylko sklepy.** Zamek, gildie i karczmy niczego nie sprzedają: bohater, który potrzebuje ekwipunku lub mikstur, idzie do Kuźni albo na Targ (zob. *Złoto królestwa* poniżej).
 
 :::note[Dochód podatkowy]
-Za każdym razem, gdy poszukiwacze przygód wydają złoto (wyposażenie, mikstury, nauka) lub je zdobywają (zabójstwa, skrzynie), **20%** kwoty to podatek dla skarbca: 30% podczas wydarzenia Podwyżka podatków, nic podczas wydarzenia Czarny rynek. Czeka on w kasie budynku, w którym wydano złoto, aż poborca podatków zaniesie go do zamku.
+Za każdym razem, gdy bohaterowie wydają złoto (wyposażenie, mikstury, nauka) lub je zdobywają (zabójstwa, skrzynie), **20%** kwoty to podatek dla skarbca: 30% podczas wydarzenia Podwyżka podatków, nic podczas wydarzenia Czarny rynek. Czeka on w kasie budynku, w którym wydano złoto, aż poborca podatków zaniesie go do zamku.
 :::
 
 ## System wyposażenia
 
-Poszukiwacze przygód mogą kupować broń i zbroje w **Kuźni**:
+Bohaterowie mogą kupować broń i zbroje w **Kuźni**:
 
 | Wyposażenie | Efekt na poziom | Formuła ceny | Maks. poziom |
 |-------------|----------------|-------------|-------------|
@@ -46,7 +46,7 @@ Poszukiwacze przygód mogą kupować broń i zbroje w **Kuźni**:
 | **Zbroja** | +2 DEF / poziom | 100g × poziom | 3 (wymaga Kuźni tego samego poziomu) |
 
 :::note[Wymaganie poziomu Kuźni]
-Kuźnia Lv.1 może sprzedawać tylko wyposażenie Lv.1. Aby dać swoim poszukiwaczom przygód lepszy sprzęt, musisz ulepszyć Kuźnię.
+Kuźnia Lv.1 może sprzedawać tylko wyposażenie Lv.1. Aby dać swoim bohaterom przygód lepszy sprzęt, musisz ulepszyć Kuźnię.
 :::
 
 ### Skumulowane statystyki wyposażenia
@@ -65,7 +65,7 @@ Kuźnia Lv.1 może sprzedawać tylko wyposażenie Lv.1. Aby dać swoim poszukiwa
 |-----------|------|-------|
 | **Mikstura lecznicza** | 100g | Przywraca 40 HP |
 
-- Poszukiwacze przygód mogą nosić do **3** mikstur
+- Bohaterowie mogą nosić do **3** mikstur
 - Automatycznie uzupełniane w sklepach
 - Używane, gdy HP spadnie poniżej 50%
 
@@ -76,7 +76,7 @@ Kuźnia Lv.1 może sprzedawać tylko wyposażenie Lv.1. Aby dać swoim poszukiwa
 | **Zioło** | Za darmo | Przywraca 20 HP |
 
 - Wieśniacy hodują je przy swoich Domach wiejskich; bohater zrywa wyrośnięte zioło, wchodząc na nie
-- Poszukiwacze przygód mogą nosić do **3** ziół oprócz mikstur; panel bohatera pokazuje, ile ma jednych i drugich
+- Bohaterowie mogą nosić do **3** ziół oprócz mikstur; panel bohatera pokazuje, ile ma jednych i drugich
 - Poniżej 50% HP bohater najpierw żuje zioło, a miksturę pije tylko wtedy, gdy nie ma już ziół
 - Bohater bez ziół i mikstur zboczy z drogi nawet o 60 pól po wyrośnięte zioło; ten, kto idzie uzupełnić mikstury i nie ma przy sobie zioła, zrywa je po drodze, jeśli nie jest dalej niż rynek
 
@@ -86,7 +86,7 @@ Kuźnia Lv.1 może sprzedawać tylko wyposażenie Lv.1. Aby dać swoim poszukiwa
 |-----------|------|-------|
 | **Mikstura szybkości** | 200g | Zwiększa szybkość ruchu na 12 sekund |
 
-Sprzedawana dopiero, gdy Targ osiągnie Lv.2; poszukiwacz przygód nosi najwyżej 2.
+Sprzedawana dopiero, gdy Targ osiągnie Lv.2; bohater nosi najwyżej 2.
 
 ### Ochrona przed śmiercią
 
@@ -133,7 +133,7 @@ Szczegóły wyprawy prowadzą do dostępnych sklepów z miksturami i odpoczynkó
 
 Wartości przygotowania odświeżają się co kilka sekund; zmiany uczestników, odpoczynku i wyruszenia pojawiają się od razu.
 
-Wyposażenie wpływa na obrażenia zadawane przez wrogich poszukiwaczy przygód karawanom, poborcom podatków i budowniczym Korony.
+Wyposażenie wpływa na obrażenia zadawane przez wrogich bohaterów karawanom, poborcom podatków i budowniczym Korony.
 
 Kościany strażnik nekromanty podąża za swoim przywoływaczem i wraca do niego po pobliskiej walce. Szczegóły pokazują, za kim podąża. Strażnicy przywołani przez budynki nadal patrolują swój budynek.
 

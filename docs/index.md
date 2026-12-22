@@ -23,7 +23,7 @@ You run the town. Heroes decide where to go. Start with a barracks and one explo
 ## Bounty System
 
 - **[Why is nobody taking my bounty?](gameplay/bounties.md)** · Bounty System
-- **[Why did a hero leave the group?](gameplay/adventurers.md)** · Adventurers
+- **[Why did a hero leave the group?](gameplay/adventurers.md)** · Heroes
 - **[Can my heroes survive this fight?](systems/combat.md)** · Combat System
 - **[Which enemy stats matter first?](gameplay/enemies.md)** · Enemies
 - **[Why do the raids keep coming?](systems/enemy-buildings.md)** · Enemy Strongholds

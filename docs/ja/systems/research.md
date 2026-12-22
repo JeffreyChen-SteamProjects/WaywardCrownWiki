@@ -13,7 +13,7 @@ description: "研究はどこで買える？"
 
 <nav class="guide-links" data-search="検索" aria-label="次に読む">
 
-[建物](../gameplay/buildings.md)  ·  [冒険者](../gameplay/adventurers.md)  ·  [装備とショップ](../gameplay/equipment.md)
+[建物](../gameplay/buildings.md)  ·  [英雄](../gameplay/adventurers.md)  ·  [装備とショップ](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ description: "研究はどこで買える？"
 :::
 
 :::note[全クラススキル]
-「全クラス」と記載されたスキルは**すべて**の冒険者に適用され、通常コストに対して最も高い価値を提供します。
+「全クラス」と記載されたスキルは**すべて**の英雄に適用され、通常コストに対して最も高い価値を提供します。
 :::
 
 ## 次に読む

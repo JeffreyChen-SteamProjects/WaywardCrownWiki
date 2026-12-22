@@ -1,5 +1,5 @@
 ---
-title: "Aventureiros"
+title: "Heróis"
 description: "Por que o herói saiu do grupo?"
 ---
 
@@ -83,14 +83,14 @@ Todas as classes de herói do jogo, escritas a partir dos seus dados: as seis qu
 
 ## Sistema de Personalidade
 
-Cada aventureiro tem quatro valores de personalidade (0.0 – 1.0) que influenciam se aceitam recompensas:
+Cada herói tem quatro valores de personalidade (0.0 – 1.0) que influenciam se aceitam recompensas:
 
 | Traço | Efeito |
 |-------|--------|
-| **Ganância** | Valores mais altos significam que o aventureiro se importa mais com a recompensa |
-| **Segurança** | Valores mais altos significam que o aventureiro evita perigo |
-| **Glória** | Valores mais altos significam que o aventureiro prefere missões de combate |
-| **Curiosidade** | Valores mais altos significam que o aventureiro prefere exploração |
+| **Ganância** | Valores mais altos significam que o herói se importa mais com a recompensa |
+| **Segurança** | Valores mais altos significam que o herói evita perigo |
+| **Glória** | Valores mais altos significam que o herói prefere missões de combate |
+| **Curiosidade** | Valores mais altos significam que o herói prefere exploração |
 
 Os detalhes de um herói mostram cada valor em uma palavra: **baixa** abaixo de 0,35, **moderada** até 0,7 e **alta** a partir de 0,7.
 
@@ -105,7 +105,7 @@ Os detalhes de um herói mostram cada valor em uma palavra: **baixa** abaixo de 
 - Uma recompensa abaixo de **nível × 20** de ouro é recusada de imediato
 - Os Guardas nunca aceitam recompensas: patrulham a cidade em vez disso
 - Heróis abaixo do nível 8 recusam recompensas dentro de uma zona de aviso
-- Um aventureiro aceita a recompensa de maior pontuação, se ela pontuar acima de 0.1
+- Um herói aceita a recompensa de maior pontuação, se ela pontuar acima de 0.1
 
 ## Sistema de Estados
 
@@ -113,11 +113,11 @@ Os detalhes de um herói dizem o que ele está fazendo. De **Ocioso** ele parte 
 
 ## Sistema de Hospedagem
 
-- Com pouca vida, os aventureiros vão descansar e se curar no lugar mais próximo com vaga: a própria guilda (a que os recrutou ou a para onde se mudaram), uma estalagem ou um acampamento selvagem. O castelo só abriga um herói sem guilda; quem tem a guilda cheia espera lá por uma cama. Entre lugares quase tão próximos, a própria guilda vem primeiro (conta 8 casas mais perto); quem foge para salvar a vida pega o mais próximo
-- Aventureiros hospedados entram no estado **Descansando**: desaparecem do mapa e ficam invulneráveis
+- Com pouca vida, os heróis vão descansar e se curar no lugar mais próximo com vaga: a própria guilda (a que os recrutou ou a para onde se mudaram), uma estalagem ou um acampamento selvagem. O castelo só abriga um herói sem guilda; quem tem a guilda cheia espera lá por uma cama. Entre lugares quase tão próximos, a própria guilda vem primeiro (conta 8 casas mais perto); quem foge para salvar a vida pega o mais próximo
+- Heróis hospedados entram no estado **Descansando**: desaparecem do mapa e ficam invulneráveis
 - Cada construção pode hospedar até **3** hóspedes
 - Se uma construção for destruída, todos os hóspedes dentro dela são liberados imediatamente
-- Os aventureiros saem da hospedagem automaticamente quando seu HP é totalmente restaurado
+- Os heróis saem da hospedagem automaticamente quando seu HP é totalmente restaurado
 
 ## Sistema de Nivelamento
 
@@ -150,9 +150,9 @@ Um herói sem nada para fazer compara tudo o que está ao seu alcance e escolhe 
 - Personalidade, velocidade e rotas de fuga influenciam a fúria. Heróis furiosos não fogem. Proteja os novatos por decreto.
 - **Lendo um herói**: o painel de um herói diz o que ele está fazendo e por quê, para onde vai, do que precisa e como está em relação a cada recompensa aberta: a caminho, ocupado ou o motivo da recusa, com a recompensa que o faria mudar de ideia. O painel de uma recompensa agrupa os heróis por esses motivos, os mais fáceis de convencer primeiro. O painel termina com o histórico do herói, seus últimos oito feitos com a hora de jogo de cada um: o equipamento que comprou e o que estudou, as recompensas que aceitou e o que o decidiu (o pagamento, outros que já estavam nela ou o que ele lembra), quanto recebeu e ao lado de quem, quem veio em seu socorro quando estava gravemente ferido e quando voltou para casa.
 
-## Aventureiros e facções
+## Heróis e facções
 
-Rebeldes, traidores e espiões humanos usam as mesmas classes, habilidades aprendidas, equipamentos e poções dos aventureiros recrutados. Lutam e ajudam conforme as relações entre facções, gastam o dinheiro e os suprimentos limitados da própria guilda e se recuperam em um acampamento que ainda exista. Traidores mantêm nome e histórico; a facção de um espião não revelado aparece como desconhecida. Heróis externos não compartilham pesquisas nem vagas de recrutamento da Coroa. O pincel de heróis do editor permite colocar aventureiros da Coroa, aliados, neutros ou hostis.
+Rebeldes, traidores e espiões humanos usam as mesmas classes, habilidades aprendidas, equipamentos e poções dos heróis recrutados. Lutam e ajudam conforme as relações entre facções, gastam o dinheiro e os suprimentos limitados da própria guilda e se recuperam em um acampamento que ainda exista. Traidores mantêm nome e histórico; a facção de um espião não revelado aparece como desconhecida. Heróis externos não compartilham pesquisas nem vagas de recrutamento da Coroa. O pincel de heróis do editor permite colocar heróis da Coroa, aliados, neutros ou hostis.
 
 **Urso pardo · Falcão de caça** — Chama um cão. Do nível 8 em diante, escolhe um falcão ágil contra inimigos à distância, um urso resistente contra armadura pesada ou grupos de três, e um cão nos demais casos. Compartilham o limite de 12 invocações no mapa, seguem o dono em terreno transitável, não custam manutenção nem dão saque e ficam para trás na próxima missão.
 
@@ -175,7 +175,7 @@ Os detalhes do herói mostram até três companheiros, a origem do vínculo e se
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Combinações de combate
 
-Cada prova independente começa com oito heróis Nv.8 e 7000 de ouro de capital total cobrindo edifícios, melhorias necessárias, pesquisas, uma poção por herói, reagentes ou suprimentos de cerco finitos e 200o por herói (o restante fica no tesouro). Os heróis se movem e conjuram por conta própria; guie-os com edifícios e recompensas. Todo inimigo é veterano ou mais forte e marcha de longe sem ser visto; cada prova dura até 20 minutos.
+Cada prova independente começa com oito heróis Nv.8 e 7000 de ouro de capital total cobrindo edifícios, melhorias necessárias, pesquisas, uma poção por herói, reagentes ou suprimentos de cerco finitos e 200 de ouro por herói (o restante fica no tesouro). Os heróis se movem e conjuram por conta própria; guie-os com edifícios e recompensas. Todo inimigo é veterano ou mais forte e marcha de longe sem ser visto; cada prova dura até 20 minutos.
 
 #### Sustentação com escudos
 

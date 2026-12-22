@@ -23,7 +23,7 @@ description: "王国遇到麻烦，先查哪里？"
 ## 悬赏系统
 
 - **[插了旗却没人接任务？](gameplay/bounties.md)** · 悬赏系统
-- **[英雄为什么离开队伍？](gameplay/adventurers.md)** · 冒险者
+- **[英雄为什么离开队伍？](gameplay/adventurers.md)** · 英雄
 - **[英雄能安全撤退吗？](systems/combat.md)** · 战斗系统
 - **[哪些敌人最危险？](gameplay/enemies.md)** · 敌人
 - **[怎么阻止连续袭击？](systems/enemy-buildings.md)** · 敌方据点

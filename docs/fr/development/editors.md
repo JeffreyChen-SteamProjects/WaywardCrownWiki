@@ -65,7 +65,7 @@ Les campagnes sont créées, ouvertes, importées et exportées dans l'onglet Ca
 - **Conditions de victoire** — Définissez les conditions de victoire pour chaque niveau, y compris le type de forteresse pour *Détruire chaque structure d'un type*
 - **Texte narratif** — Définissez le texte d'introduction et de fin
 - **Ressources de départ** — Définissez l'or initial pour chaque niveau
-- **Report** — Conservez l'or, les aventuriers et les recherches du niveau précédent
+- **Report** — Conservez l'or, les héros et les recherches du niveau précédent
 - **Restrictions de bâtiments** — Limitez les types de bâtiments disponibles pour le joueur
 - **Déclencheurs** — Messages scriptés et déblocages de bâtiments pour un niveau
 - **Champs de royaume** — Le niveau de château au départ, la limite de temps, le conseil du briefing et jusqu'à deux découvertes facultatives
@@ -109,7 +109,7 @@ Une campagne garde ensemble, dans un dossier à elle, son nom, son auteur et sa 
 
 Seize décorations coûtent chacune 10, 25 ou 50 or à prix fixe. Huit styles de route sont gratuits. Déplacer, tourner et recolorer ne coûtent rien ; retirer rembourse la moitié du prix payé, arrondie à l'entier inférieur par objet.
 
-Pure décoration : aucun service, collision, revenu ou bonus de combat. Déplacement et rotation gratuits.
+Décoration : aucun service, collision, revenu ou bonus de combat, mais chaque pièce voit un peu autour d'elle. Déplacement et rotation gratuits.
 
 Fontaines, jardins et beffrois figurent avec leur icône et leur prix dans Embellir la ville → Décorations. Leur sélection suit le placement habituel des bâtiments et conserve leurs effets, leur prix et leurs conditions de déblocage. La route standard se trouve dans Routes gratuites.
 

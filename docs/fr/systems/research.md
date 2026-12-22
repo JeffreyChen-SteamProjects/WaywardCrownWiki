@@ -13,7 +13,7 @@ description: "Où acheter une recherche ?"
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
-[Bâtiments](../gameplay/buildings.md)  ·  [Aventuriers](../gameplay/adventurers.md)  ·  [Équipement et boutiques](../gameplay/equipment.md)
+[Bâtiments](../gameplay/buildings.md)  ·  [Héros](../gameplay/adventurers.md)  ·  [Équipement et boutiques](../gameplay/equipment.md)
 
 </nav>
 
@@ -125,7 +125,7 @@ La recherche s'achète dans le bâtiment auquel elle appartient : celle d'une cl
 :::
 
 :::note[Compétences toutes classes]
-Les compétences marquées « Toutes les classes » s'appliquent à **tous** les aventuriers et offrent généralement le meilleur rapport qualité-prix.
+Les compétences marquées « Toutes les classes » s'appliquent à **tous** les héros et offrent généralement le meilleur rapport qualité-prix.
 :::
 
 ## À lire ensuite

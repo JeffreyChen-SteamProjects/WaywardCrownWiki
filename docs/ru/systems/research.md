@@ -13,7 +13,7 @@ description: "Где купить исследование?"
 
 <nav class="guide-links" data-search="Поиск" aria-label="Читайте также">
 
-[Здания](../gameplay/buildings.md)  ·  [Искатели приключений](../gameplay/adventurers.md)  ·  [Снаряжение и магазины](../gameplay/equipment.md)
+[Здания](../gameplay/buildings.md)  ·  [Герои](../gameplay/adventurers.md)  ·  [Снаряжение и магазины](../gameplay/equipment.md)
 
 </nav>
 

@@ -56,7 +56,7 @@ Chọn hạng mục, rồi nhấp vào một ô hoặc kéo qua bản đồ.
 | **Thảo nguyên** | Có | 1 | Bằng phẳng | Chuột khổng lồ, Thổ phỉ, Harpy |
 
 :::tip[Chi phí di chuyển]
-Số thấp hơn có nghĩa là di chuyển nhanh hơn. Đường và Thị trấn có chi phí di chuyển thấp nhất (1), trong khi Núi và Đầm lầy có chi phí cao nhất (3). Sử dụng đường đi tốt có thể cải thiện đáng kể hiệu quả di chuyển của nhà phiêu lưu.
+Số thấp hơn có nghĩa là di chuyển nhanh hơn. Đường và Thị trấn có chi phí di chuyển thấp nhất (1), trong khi Núi và Đầm lầy có chi phí cao nhất (3). Sử dụng đường đi tốt có thể cải thiện đáng kể hiệu quả di chuyển của anh hùng.
 :::
 
 ## Rương kho báu
@@ -67,7 +67,7 @@ Số thấp hơn có nghĩa là di chuyển nhanh hơn. Đường và Thị tr�
 | Phạm vi vàng | 20 ~ 55g |
 | Vị trí | Khu vực đi qua được bên ngoài Thị trấn |
 
-Nhà phiêu lưu tự động nhặt rương kho báu khi đi qua. Với kỹ năng nghiên cứu "Giác quan kho báu", số vàng được tăng thêm +50%. Rương đã mở vẫn nằm tại chỗ với nắp bật ra sau trong hai phút thời gian trò chơi, rồi biến mất. Nó không cản việc xây dựng, và công trình đặt đè lên sẽ dọn nó đi.
+Anh hùng tự động nhặt rương kho báu khi đi qua. Với kỹ năng nghiên cứu "Giác quan kho báu", số vàng được tăng thêm +50%. Rương đã mở vẫn nằm tại chỗ với nắp bật ra sau trong hai phút thời gian trò chơi, rồi biến mất. Nó không cản việc xây dựng, và công trình đặt đè lên sẽ dọn nó đi.
 
 ## Thông số bản đồ
 

@@ -13,7 +13,7 @@ description: "Czy jest droga odwrotu?"
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
-[Poszukiwacze przygód](../gameplay/adventurers.md)  ·  [Wrogowie](../gameplay/enemies.md)  ·  [System zleceń](../gameplay/bounties.md)
+[Bohaterowie](../gameplay/adventurers.md)  ·  [Wrogowie](../gameplay/enemies.md)  ·  [System zleceń](../gameplay/bounties.md)
 
 </nav>
 
@@ -64,14 +64,14 @@ Wieże strzelnicze automatycznie atakują najbliższego wroga w zasięgu.
 | Zabicie Smoka | 150 XP |
 
 :::note[Kroplowe XP]
-Za każdym razem, gdy poszukiwacz przygód trafia wroga — czy to wręcz, czy pociskiem — otrzymuje 1/5 XP za zabójstwo tego wroga. Dzięki temu poszukiwacze przygód zdobywają doświadczenie nawet bez zadania ostatecznego ciosu.
+Za każdym razem, gdy bohater trafia wroga — czy to wręcz, czy pociskiem — otrzymuje 1/5 XP za zabójstwo tego wroga. Dzięki temu bohaterowie zdobywają doświadczenie nawet bez zadania ostatecznego ciosu.
 :::
 
 ## AI walki
 
 ### Priorytet celów wroga
 
-1. Poszukiwacze przygód w walce (nie-pacyfiści)
+1. Bohaterowie w walce (nie-pacyfiści)
 2. Budowniczowie (pacyfiści)
 3. Groźne budynki, takie jak Wieże strzelnicze
 4. Zamek

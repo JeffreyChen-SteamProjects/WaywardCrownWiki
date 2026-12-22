@@ -17,7 +17,7 @@ Sprawdź zapasy, miejsca odpoczynku, cele i warunki porażki. Wybierz jednostkę
 
 | № | Poziomy | Rada |
 | --- | --- | --- |
-| 1 | **Rozdział: Spal obozy** | Namioty goblinów gniją w zasięgu wzroku z murów, a mieszczanie znikają po zmroku. Postaw siedziby poszukiwaczy przygód, by najemnicy sami zaczęli ściągać, a potem puść z dymem każdą wrogą budowlę na mapie. Wskazówka: rzuć flagę zlecenia na obóz, by ściągnąć bezczynnych bohaterów prosto na niego. |
+| 1 | **Rozdział: Spal obozy** | Namioty goblinów gniją w zasięgu wzroku z murów, a mieszczanie znikają po zmroku. Postaw siedziby bohaterów, by najemnicy sami zaczęli ściągać, a potem puść z dymem każdą wrogą budowlę na mapie. Wskazówka: rzuć flagę zlecenia na obóz, by ściągnąć bezczynnych bohaterów prosto na niego. |
 | 2 | **Rozdział: Złoto wśród kości** | Twoi zwiadowcy wrócili w mniejszym składzie, biali jak łój. W lesie leżą stare skrzynie, każda otoczona niczyimi kośćmi. Otwórz każdą skrzynię na mapie; kto na nią wejdzie, zgarnia jej monetę. Wskazówka: łowcy zapuszczają się w mrok najdalej. Postaw Chatę łowcy, by przyspieszyć poszukiwania. |
 | 3 | **Rozdział: Księga i trakt** | Rada królewska ma w pogardzie odwagę, która nie potrafi zamknąć bilansu. Twoje miasto już stoi: utrzymuj bohaterów przy życiu, a monetę w drodze do twierdzy. Wskazówka: Targ zarabia złoto sam z siebie, bohaterowie płacą podatki przy zakupach, a poborcy znoszą je z kas. Pilnuj traktów i pamiętaj, że każda wydana moneta musi się najpierw zwrócić. |
 | 4 | **Królewskie ekipy** | Prace budowlane czekają w kolejce. Ekipa wykonuje jedno zadanie naraz: otwórz kartę Królestwo (K), by ustawić priorytet między nowymi budowami, naprawami i ulepszeniami, lub wskaż dowolny plac do budowy w pierwszej kolejności. Wykonaj wszystkie wymagane zadania |
@@ -252,7 +252,7 @@ Poniżej domyślne warunki grobowca i stacji. Wybierz odkryte miejsce, aby zobac
 
 Sekcja opcjonalna kroniki śledzi odkryte relikty, wybraną gałąź, postęp, przeszkody, pozostały pierwotny termin i rzeczywiste wyniki. Pokaż wskazuje pierwotne miejsce bez przyjmowania wyboru ani wydawania złota. Relikt, który pojawia się w zasięgu wzroku, to wiadomość, podobnie jak przyjęte prace, które stają w połowie, kończą się niepowodzeniem lub zostają ukończone; wycofanie, które wybierzesz, zapisuje się jako wiersz dziennika. Miejsce pokazuje swój stan: ruina, dopóki nie przyjmiesz pracy, rusztowania i ułożone materiały, gdy korona tam pracuje, to, co zostawia ukończony wybór (zapalona lub rozebrana latarnia, zapieczętowany lub otwarty grobowiec, odbudowana stacja), albo gruzy, gdy praca się nie powiodła. To, co wstrzymuje prace, jest podane dokładnie: brak bohatera, który by się ich podjął, powód odmowy bohaterów, potwory przy miejscu, inna praca ekipy najpierw (wraz z miejscem w kolejce) albo woda, urwiska lub budynki zamykające miejsce.
 
-Liczba opcjonalnych reliktów: 0 wyłącza generowanie. Do dwóch różnych reliktów na dostępnym otwartym terenie poza bezpieczną strefą zamku; drogi i trasy pozostają wolne. Bez płatności ani prac przed przyjęciem wyboru. Miejsca leżą 21–80 pól od zamku i muszą przejść sprawdzenie zwykłej trasy robotników.
+**Miejsca z reliktami**: Ile miejsc z reliktami jest na mapie; 0 oznacza brak. Płacisz dopiero, gdy wybierzesz, co z nimi zrobić. Leżą 21–80 pól od zamku.
 
 Reguły mapy i poziomy korzystają z edytora do dwóch pierwotnych miejsc, stałych opcji oraz ograniczonych kosztów, nagród, pracy i terminów. Anuluj zachowuje szkic; Zastosuj sprawdza źródła bez uruchamiania gry. Poziom, który nie ustawia własnych reliktów, bierze relikty mapy, a może też relikty mapy wyłączyć. Wyczyszczenie reliktów mapy usuwa je przy zapisie.
 
@@ -271,9 +271,9 @@ Reguły mapy i poziomy korzystają z edytora do dwóch pierwotnych miejsc, stał
 
 Demo i pełna gra mają wszystkie cztery; każde włącza się tylko tam, gdzie prosi o to mapa, poziom lub ustawienie, a stare zapisy, mapy i wtyczki nie włączają ich same.
 
-- **Rozrost legowisk**: kurierzy zaopatrzenia, placówki i ograniczone ofensywy goblińskiego namiotu. Włącza je mapa lub poziom (a poziom może wyłączyć te z mapy); w wolnej grze *Rozbudowa goblinów z ograniczonym zaopatrzeniem* (domyślnie włączony).
+- **Rozrost legowisk**: kurierzy zaopatrzenia, placówki i ograniczone ofensywy goblińskiego namiotu. Włącza je mapa lub poziom (a poziom może wyłączyć te z mapy); w wolnej grze *Gobliny budują posterunki* (domyślnie włączony).
 - **Więzi bohaterów**: relacje, zaproszenia, wspólne wędrówki i rozstania, lista i panel powodów. Włączone, chyba że poziom zaznacza *Wyłącz więzi bohaterów*; w wolnej grze *Więzi bohaterów* (domyślnie włączone).
-- **Ruiny**: pradawna latarnia, zapieczętowany grobowiec i zaginiona stacja, każda z dwoma głównymi wyborami. Stawia je mapa lub poziom (a poziom może wyłączyć te z mapy); w wolnej grze *Liczba opcjonalnych reliktów* (domyślnie 0).
+- **Ruiny**: pradawna latarnia, zapieczętowany grobowiec i zaginiona stacja, każda z dwoma głównymi wyborami. Stawia je mapa lub poziom (a poziom może wyłączyć te z mapy); w wolnej grze *Miejsca z reliktami* (domyślnie 0).
 - **Wyprawy**: rundy, trasy, lista przechodząca z mapy na mapę, ponowne próby i *Wyprawa pograniczna* z sześciu map i czterech tras; trasa, której brakuje poziomu albo czegoś, czego to wydanie gry nie ma, mówi czego i nie jest oferowana na pół gotowa.
 
 Nie w tej wersji: rozrost innych ras wrogów, więcej ruin, dłuższe wyprawy i losowe trasy.

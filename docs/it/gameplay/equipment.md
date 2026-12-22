@@ -19,7 +19,7 @@ description: "Quando arrivano gli incassi al tesoro?"
 
 ## Comportamento d'acquisto
 
-Gli avventurieri fanno acquisti automaticamente quando si fermano entro 7 caselle da un **Mercato** o **Fabbro**.
+Gli eroi fanno acquisti automaticamente quando si fermano entro 7 caselle da un **Mercato** o **Fabbro**.
 
 Al Mercato, in quest'ordine:
 
@@ -33,12 +33,12 @@ Al Fabbro comprano il livello di arma **successivo** e il livello di armatura su
 **Solo i negozi vendono.** Il castello, le gilde e le locande non vendono nulla: un eroe che ha bisogno di equipaggiamento o pozioni va a piedi da un Fabbro o a un Mercato (vedi *L'oro del regno* più sotto).
 
 :::note[Entrate fiscali]
-Ogni volta che gli avventurieri spendono oro (equipaggiamento, pozioni, studio) o lo guadagnano (uccisioni, forzieri), il **20%** dell'importo è la tassa del tesoro: il 30% durante un Aumento delle tasse, niente durante un Mercato nero. Attende nella cassa dell'edificio in cui l'oro è stato speso finché un esattore non la porta al castello.
+Ogni volta che gli eroi spendono oro (equipaggiamento, pozioni, studio) o lo guadagnano (uccisioni, forzieri), il **20%** dell'importo è la tassa del tesoro: il 30% durante un Aumento delle tasse, niente durante un Mercato nero. Attende nella cassa dell'edificio in cui l'oro è stato speso finché un esattore non la porta al castello.
 :::
 
 ## Sistema di equipaggiamento
 
-Gli avventurieri possono comprare armi e armature dal **Fabbro**:
+Gli eroi possono comprare armi e armature dal **Fabbro**:
 
 | Equipaggiamento | Effetto per livello | Formula del prezzo | Livello max |
 |-----------------|--------------------|--------------------|-------------|
@@ -46,7 +46,7 @@ Gli avventurieri possono comprare armi e armature dal **Fabbro**:
 | **Armatura** | +2 DEF / livello | 100g × livello | 3 (richiede un Fabbro dello stesso livello) |
 
 :::note[Requisito di livello del Fabbro]
-Un Fabbro Lv.1 può vendere solo equipaggiamento Lv.1. Per dare ai tuoi avventurieri equipaggiamento migliore, devi potenziare il Fabbro.
+Un Fabbro Lv.1 può vendere solo equipaggiamento Lv.1. Per dare ai tuoi eroi equipaggiamento migliore, devi potenziare il Fabbro.
 :::
 
 ### Statistiche cumulative dell'equipaggiamento
@@ -65,7 +65,7 @@ Un Fabbro Lv.1 può vendere solo equipaggiamento Lv.1. Per dare ai tuoi avventur
 |---------|--------|---------|
 | **Pozione curativa** | 100g | Ripristina 40 HP |
 
-- Gli avventurieri possono portare fino a **3** pozioni
+- Gli eroi possono portare fino a **3** pozioni
 - Rifornite automaticamente nei negozi
 - Usate quando gli HP scendono sotto il 50%
 
@@ -76,7 +76,7 @@ Un Fabbro Lv.1 può vendere solo equipaggiamento Lv.1. Per dare ai tuoi avventur
 | **Erba** | Gratis | Ripristina 20 HP |
 
 - Gli abitanti le coltivano accanto alle loro Case del villaggio; un eroe raccoglie un'erba cresciuta passandoci sopra
-- Gli avventurieri possono portare fino a **3** erbe oltre alle pozioni; il pannello dell'eroe mostra quante ne ha di ciascuna
+- Gli eroi possono portare fino a **3** erbe oltre alle pozioni; il pannello dell'eroe mostra quante ne ha di ciascuna
 - Sotto il 50% degli HP un eroe mastica prima un'erba e beve una pozione solo se non ha più erbe
 - Un eroe senza erbe né pozioni devia fino a 60 caselle per un'erba cresciuta; chi va a rifornirsi di pozioni senza erbe con sé ne raccoglie una lungo la strada se non è più lontana del mercato
 
@@ -86,7 +86,7 @@ Un Fabbro Lv.1 può vendere solo equipaggiamento Lv.1. Per dare ai tuoi avventur
 |---------|--------|---------|
 | **Pozione di velocità** | 200g | Aumenta la velocità di movimento per 12 secondi |
 
-In vendita solo quando un Mercato raggiunge il Lv.2; un avventuriero ne porta al massimo 2.
+In vendita solo quando un Mercato raggiunge il Lv.2; un eroe ne porta al massimo 2.
 
 ### Anello antimorte
 
@@ -133,7 +133,7 @@ I dettagli della spedizione collegano negozi di pozioni e riposi raggiungibili e
 
 I valori di preparazione si aggiornano ogni pochi secondi; i cambiamenti di membri, recupero e partenza sono immediati.
 
-L’equipaggiamento influisce sui danni che gli avventurieri ostili infliggono alle carovane, agli esattori e agli operai della Corona.
+L’equipaggiamento influisce sui danni che gli eroi ostili infliggono alle carovane, agli esattori e agli operai della Corona.
 
 La Guardia d’Ossa del Necromante segue il suo evocatore e torna al suo fianco dopo gli scontri vicini. I dettagli indicano chi segue. Le guardie evocate dagli edifici continuano a pattugliare il proprio edificio.
 

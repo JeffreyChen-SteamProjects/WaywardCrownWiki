@@ -56,7 +56,7 @@ Escolha uma obra e clique numa casa ou arraste pelo mapa.
 | **Pradaria** | Sim | 1 | Plano | Rato gigante, Bandido, Harpia |
 
 :::tip[Custo de Movimento]
-Números menores significam movimento mais rápido. Estrada e Cidade têm o menor custo de movimento (1), enquanto Montanha e Pântano têm o maior (3). Fazer bom uso das estradas pode melhorar significativamente a eficiência de deslocamento dos aventureiros.
+Números menores significam movimento mais rápido. Estrada e Cidade têm o menor custo de movimento (1), enquanto Montanha e Pântano têm o maior (3). Fazer bom uso das estradas pode melhorar significativamente a eficiência de deslocamento dos heróis.
 :::
 
 ## Baús de Tesouro
@@ -67,7 +67,7 @@ Números menores significam movimento mais rápido. Estrada e Cidade têm o meno
 | Faixa de ouro | 20 ~ 55g |
 | Localização | Áreas transitáveis fora das Cidades |
 
-Os aventureiros coletam automaticamente os baús de tesouro ao passar por eles. Com a habilidade de pesquisa "Sentido para Tesouros", o ouro é aumentado em +50%. Um baú aberto fica onde estava, com a tampa jogada para trás, por dois minutos de jogo e depois some. Ele não impede a construção, e o edifício colocado sobre ele o remove.
+Os heróis coletam automaticamente os baús de tesouro ao passar por eles. Com a habilidade de pesquisa "Sentido para Tesouros", o ouro é aumentado em +50%. Um baú aberto fica onde estava, com a tampa jogada para trás, por dois minutos de jogo e depois some. Ele não impede a construção, e o edifício colocado sobre ele o remove.
 
 ## Especificações do Mapa
 

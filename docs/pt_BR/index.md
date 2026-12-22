@@ -23,7 +23,7 @@ Comece com um quartel e uma bandeira de exploração. Escolha a pergunta que com
 ## Sistema de Recompensas
 
 - **[Por que ninguém aceita a missão?](gameplay/bounties.md)** · Sistema de Recompensas
-- **[Por que o herói saiu do grupo?](gameplay/adventurers.md)** · Aventureiros
+- **[Por que o herói saiu do grupo?](gameplay/adventurers.md)** · Heróis
 - **[Há uma rota de fuga?](systems/combat.md)** · Sistema de Combate
 - **[Qual inimigo é mais perigoso?](gameplay/enemies.md)** · Inimigos
 - **[Como impedir novos ataques?](systems/enemy-buildings.md)** · Fortalezas Inimigas

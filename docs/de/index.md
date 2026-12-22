@@ -23,7 +23,7 @@ Baue zuerst eine Kaserne und setze eine Erkundungsflagge. Wähle unten die Frage
 ## Auftragssystem
 
 - **[Warum nimmt niemand den Auftrag an?](gameplay/bounties.md)** · Auftragssystem
-- **[Warum verlässt ein Held die Gruppe?](gameplay/adventurers.md)** · Abenteurer
+- **[Warum verlässt ein Held die Gruppe?](gameplay/adventurers.md)** · Helden
 - **[Gibt es einen sicheren Rückweg?](systems/combat.md)** · Kampfsystem
 - **[Welcher Gegner ist gefährlich?](gameplay/enemies.md)** · Feinde
 - **[Wie stoppe ich die Überfälle?](systems/enemy-buildings.md)** · Feindliche Festungen

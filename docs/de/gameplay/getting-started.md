@@ -45,6 +45,9 @@ Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad dreh
 | Mit Tab auf ein Benachrichtigungssymbol, dann Enter / Entf | Ohne Maus lesen / die neueste verwerfen |
 | F12 | Alle Tasten in Gruppen auf einen Blick, als Seite rechts über der Karte (F12 schließt sie wieder) |
 | Strg+U / Strg+R / Entf | Ausgewähltes Gebäude ausbauen / dort forschen / abreißen (Entf zweimal: der erste Druck macht nur bereit) |
+| Bild auf / Bild ab | Ansicht vergrößern / verkleinern |
+| . | Ansicht zur Auswahl bringen |
+| Linksklick auf leeren Boden oder Esc | Auswahl aufheben (Esc danach öffnet das Kronenmenü) |
 | W A S D | Bewegt die Ansicht, sobald unter Einstellungen > Tasten die Belegung W A S D gewählt ist (Kopfgelder auf 4 bis 8, königliche Zauber auf Q E R T G). Unter Einstellungen > Allgemein lässt sich auch das Bewegen am Kartenrand und das Tempo einstellen |
 | Mit Tab auf die Minikarte, dann Pfeiltasten | Bewegt die Ansicht um ein Zehntel der Karte |
 | Pos1 | Burg zeigen |
@@ -89,7 +92,7 @@ Du kannst folgende Einstellungen beim Start eines neuen Spiels anpassen:
 
 | Einstellung | Beschreibung | Standard |
 |-------------|-------------|---------|
-| Feindverhältnis | Anzahl der Feinde pro Abenteurer | 2 |
+| Feindverhältnis | Anzahl der Feinde pro Held | 2 |
 | Feind-HP-Multiplikator | HP-Multiplikator der Feinde | 1.0x |
 | Gold-Multiplikator | Gold-Einnahmen-Multiplikator | 1.0x |
 | Feindliche Festungen | Anzahl feindlicher Festungen auf der Karte | 3 |

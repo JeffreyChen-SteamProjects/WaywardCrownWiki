@@ -56,7 +56,7 @@ Wähle ein Vorhaben, dann klicke ein Feld an oder ziehe über die Karte.
 | **Prärie** | Ja | 1 | Eben | Riesenratte, Bandit, Harpyie |
 
 :::tip[Bewegungskosten]
-Niedrigere Werte bedeuten schnellere Bewegung. Straße und Stadt haben die niedrigsten Bewegungskosten (1), während Gebirge und Sumpf die höchsten haben (3). Guter Einsatz von Straßen kann die Reiseeffizienz der Abenteurer erheblich verbessern.
+Niedrigere Werte bedeuten schnellere Bewegung. Straße und Stadt haben die niedrigsten Bewegungskosten (1), während Gebirge und Sumpf die höchsten haben (3). Guter Einsatz von Straßen kann die Reiseeffizienz der Helden erheblich verbessern.
 :::
 
 ## Schatztruhen
@@ -67,7 +67,7 @@ Niedrigere Werte bedeuten schnellere Bewegung. Straße und Stadt haben die niedr
 | Goldbereich | 20 ~ 55g |
 | Standort | Begehbare Bereiche außerhalb von Städten |
 
-Abenteurer sammeln Schatztruhen automatisch ein, wenn sie darüber laufen. Mit der Forschungsfähigkeit „Schatzgespür" wird das Gold um +50% erhöht. Eine geöffnete Truhe bleibt mit zurückgeklapptem Deckel zwei Minuten Spielzeit stehen und verschwindet dann. Sie blockiert keinen Bauplatz, und ein Gebäude, das über ihr errichtet wird, räumt sie weg.
+Helden sammeln Schatztruhen automatisch ein, wenn sie darüber laufen. Mit der Forschungsfähigkeit „Schatzgespür" wird das Gold um +50% erhöht. Eine geöffnete Truhe bleibt mit zurückgeklapptem Deckel zwei Minuten Spielzeit stehen und verschwindet dann. Sie blockiert keinen Bauplatz, und ein Gebäude, das über ihr errichtet wird, räumt sie weg.
 
 ## Kartenspezifikationen
 

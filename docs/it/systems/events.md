@@ -27,7 +27,7 @@ description: "Quale decisione può aspettare?"
 :::
 
 :::tip[Sfruttare i potenziamenti]
-- Durante XP doppia, fai combattere i tuoi avventurieri il più possibile per salire di livello
+- Durante XP doppia, fai combattere i tuoi eroi il più possibile per salire di livello
 - Durante Frenesia edilizia, cogli l'occasione per espanderti
 - Durante Ondata di reclutamento, assicurati di avere abbastanza edifici di reclutamento attivi
 :::
@@ -62,26 +62,26 @@ Esercitano pressione sul giocatore per la loro durata e richiedono una risposta 
 | Evento | Durata | Peso | Effetto |
 |--------|--------|------|---------|
 | **Invasione di mostri** | 50 s | 2 | I nemici avanzano verso il castello! |
-| **Peste** | 40 s | 0 | Tutti gli avventurieri subiscono danni periodici |
+| **Peste** | 40 s | 0 | Tutti gli eroi subiscono danni periodici |
 | **Luna di sangue** | 70 s | 2 | I nemici diventano più forti e aggressivi |
 | **Assalto dei non-morti** | 60 s | 2 | Scheletri e zombie appaiono vicino al castello |
 | **Razzia goblin** | 50 s | 2 | I goblin attaccano i negozi e rubano oro |
 | **Risveglio del nido di draghi** | 90 s | 1 | Appare un nido di draghi che genera draghi. Distruggilo! |
 | **Notte maledetta** | 60 s | 2 | Nemici più veloci, ma 2x XP per uccisione |
 | **Terremoto** | Istantaneo | 1 | Gli edifici e il castello subiscono gravi danni e le strade vengono distrutte |
-| **Traditore** | Istantaneo | 1 | Un avventuriero casuale tradisce la gilda e diventa un nemico! Sulla mappa il traditore è contrassegnato come d'élite. |
+| **Traditore** | Istantaneo | 1 | Un eroe casuale tradisce la gilda e diventa un nemico! Sulla mappa il traditore è contrassegnato come d'élite. |
 | **Gilda ribelle** | 80 s | 2 | Appare una gilda ostile che genera nemici. Distruggila! |
 | **Inflazione** | 70 s | 1 | Prezzi di pozioni ed equipaggiamento aumentati del 50% |
 | **Sigillo del mana** | 50 s | 1 | I maghi perdono tutta la potenza d'attacco |
 | **Tempesta di sabbia** | 60 s | 2 | Velocità e danni a distanza dimezzati |
 | **Nebbia densa** | 50 s | 1 | La nebbia di guerra ricopre la mappa, visione ridotta |
-| **Infiltrazione di spie** | 70 s | 2 | Ondate di nemici travestiti da avventurieri assaltano il castello |
+| **Infiltrazione di spie** | 70 s | 2 | Ondate di nemici travestiti da eroi assaltano il castello |
 | **Pioggia corrosiva** | 60 s | 2 | Gli edifici perdono PV di continuo (circa metà dei PV massimi per tutta la pioggia), riparazioni dimezzate |
-| **Maledizione delle anime** | 60 s | 1 | Gli avventurieri caduti si rialzano come zombie! |
-| **Decadimento equipaggiamento** | Istantaneo | 1 | Tutti gli avventurieri perdono 1 livello di equipaggiamento |
-| **Cancellazione della memoria** | Istantaneo | 1 | Tutti gli avventurieri perdono 2 livelli! |
-| **Diserzione** | Istantaneo | 1 | Un quinto degli avventurieri (almeno uno) abbandona la gilda! |
-| **Armi maledette** | 24 s | 2 | Gli avventurieri subiscono il 30% di autodanno quando attaccano |
+| **Maledizione delle anime** | 60 s | 1 | Gli eroi caduti si rialzano come zombie! |
+| **Decadimento equipaggiamento** | Istantaneo | 1 | Tutti gli eroi perdono 1 livello di equipaggiamento |
+| **Cancellazione della memoria** | Istantaneo | 1 | Tutti gli eroi perdono 2 livelli! |
+| **Diserzione** | Istantaneo | 1 | Un quinto degli eroi (almeno uno) abbandona la gilda! |
+| **Armi maledette** | 24 s | 2 | Gli eroi subiscono il 30% di autodanno quando attaccano |
 | **Sfida del campione** | Istantaneo | 2 | Un mostro campione si aggira nelle tue terre. Pericoloso e assai redditizio |
 | **Rivolta dei mostri** | 70 s | 2 | Ogni mostro che appare ora è veterano o peggio |
 
@@ -94,16 +94,16 @@ Concedono al giocatore benefici o potenziamenti.
 | **Pioggia di tesori** | 30 s | 1 | Forzieri extra appaiono sulla mappa |
 | **Aumento delle tasse** | 70 s | 1 | Aliquota fiscale aumentata al 30% |
 | **Frenesia edilizia** | 60 s | 1 | Costi di costruzione dimezzati, riparazioni raddoppiate |
-| **Benedizione del tempio** | 60 s | 1 | Tutti gli avventurieri si curano lentamente ovunque |
+| **Benedizione del tempio** | 60 s | 1 | Tutti gli eroi si curano lentamente ovunque |
 | **XP doppia** | 70 s | 1 | Tutti i guadagni di XP sono raddoppiati |
 | **Ondata di reclutamento** | 60 s | 1 | Velocità di reclutamento raddoppiata, capacità +1 |
-| **Discesa del dio della guerra** | 60 s | 1 | Tutti gli avventurieri guadagnano +50% ATT |
+| **Discesa del dio della guerra** | 60 s | 1 | Tutti gli eroi guadagnano +50% ATT |
 | **Muraglia di ferro** | 60 s | 1 | Edifici e castello subiscono metà dei danni |
-| **Ordine di marcia** | 50 s | 1 | Tutti gli avventurieri si muovono più velocemente |
+| **Ordine di marcia** | 50 s | 1 | Tutti gli eroi si muovono più velocemente |
 | **Stelle fortunate** | 60 s | 1 | Oro e XP dai nemici raddoppiati |
 | **Mercato nero** | 60 s | 1 | Nessun reddito dalle tasse, ma equipaggiamento -30% |
 | **Rinforzi alleati** | 70 s | 1 | Alleati temporanei di alto livello si uniscono alla lotta |
-| **Benedizione della forgia** | 60 s | 1 | Equipaggiamento di tutti gli avventurieri +1 livello |
+| **Benedizione della forgia** | 60 s | 1 | Equipaggiamento di tutti gli eroi +1 livello |
 | **Barriera sacra** | 60 s | 0 | I nemici vengono respinti lontano dal castello |
 | **Saggezza condivisa** | 60 s | 1 | Il 30% dell'XP guadagnata è condivisa con tutti |
 | **Distorsione temporale** | 60 s | 1 | Tutti i timer vanno a 2x — inclusi gli spawn nemici! |
@@ -115,19 +115,19 @@ Hanno effetto immediato senza durata.
 | Evento | Peso | Effetto |
 |--------|------|---------|
 | **Mutazione élite** | 1 | Un nemico casuale muta in una potente élite! Sulla mappa è contrassegnato come d'élite. |
-| **Avventuriero smarrito** | 1 | Un avventuriero di alto livello arriva dalle terre selvagge |
+| **Eroe smarrito** | 1 | Un eroe di alto livello arriva dalle terre selvagge |
 | **Ruota della fortuna** | 1 | Viene attivato un evento casuale! |
-| **Risveglio dell'eroe** | 1 | Un avventuriero casuale si risveglia permanentemente come eroe! |
+| **Risveglio dell'eroe** | 1 | Un eroe casuale si risveglia permanentemente come eroe! |
 | **Mappa del tesoro** | 1 | Rivela un'area nascosta e genera forzieri preziosi |
-| **Destini intrecciati** | 1 | Due avventurieri casuali si scambiano tutte le statistiche |
-| **Arsenale divino** | 1 | Diversi avventurieri ricevono equipaggiamento di livello massimo |
+| **Destini intrecciati** | 1 | Due eroi casuali si scambiano tutte le statistiche |
+| **Arsenale divino** | 1 | Diversi eroi ricevono equipaggiamento di livello massimo |
 | **Età dell'oro** | 1 | Ricevi oro in base al numero di edifici |
-| **Dispersione** | 1 | Tutti gli avventurieri vengono teletrasportati in luoghi casuali |
+| **Dispersione** | 1 | Tutti gli eroi vengono teletrasportati in luoghi casuali |
 | **Fortificazione** | 1 | Tutti gli edifici curati del tutto, PV max +20% |
-| **Fontana della vita** | 1 | Tutti gli avventurieri curati del tutto, PV max +10% |
-| **Roulette delle statistiche** | 1 | Le statistiche di ogni avventuriero vengono mescolate |
-| **Mescolamento livelli** | 1 | I livelli degli avventurieri vengono ridistribuiti casualmente |
-| **Clone** | 1 | Un avventuriero casuale viene duplicato! |
+| **Fontana della vita** | 1 | Tutti gli eroi curati del tutto, PV max +10% |
+| **Roulette delle statistiche** | 1 | Le statistiche di ogni eroe vengono mescolate |
+| **Mescolamento livelli** | 1 | I livelli degli eroi vengono ridistribuiti casualmente |
+| **Clone** | 1 | Un eroe casuale viene duplicato! |
 | **Accoglienza degli eroi** | 1 | I bardi cantano della tua gilda: un'ondata di fama |
 
 ## Eventi strutturali
@@ -139,7 +139,7 @@ Generano strutture persistenti sulla mappa.
 | **Risveglio del nido di draghi** | 90 s | Appare un nido di draghi che genera draghi. Distruggilo! |
 | **Gilda ribelle** | 80 s | Appare una gilda ostile che genera nemici. Distruggila! |
 | **Rovine antiche** | 90 s | Appaiono rovine sulla mappa. Chi arriva per primo ottiene ricompense! |
-| **Squarcio dimensionale** | 60 s | Appaiono portali che teletrasportano gli avventurieri a caso |
+| **Squarcio dimensionale** | 60 s | Appaiono portali che teletrasportano gli eroi a caso |
 
 ## Gruppi di eventi
 
@@ -163,31 +163,31 @@ Con il gruppo «Economia e servizi» attivo, una clinica itinerante può offrirs
 
 Con il gruppo «Economia e servizi» attivo, una fiera del raccolto può arrivare in una delle tue case del villaggio. Lo sai 20 secondi prima e resta aperta 120 secondi. Non devi mandare nessuno: gli eroi feriti, a corto di pozioni o con voglia di una serata libera ci vanno da soli, purché nient'altro li trattenga (uno scontro, una bandiera, un gruppo che aspettano). Serve quattro eroi alla volta. Ogni cliente riposa 5 secondi e recupera 40 PS gratis, compra le pozioni che gli mancano al solito prezzo (la fiera ne porta 24 per tutta la permanenza) e paga una serata libera se ne ha voglia. Chi se ne va prima non paga niente. Finché è aperta puoi tenerla aperta 60 secondi in più, una volta sola, per 150 oro; le pozioni non vengono rifornite. La sua scheda in cima alla Cronaca mostra quando apre e chiude, chi c'è alle bancarelle e quante pozioni restano, e Mostra ti porta lì dopo che hai visto il posto.
 
-## Gruppo Storie di avventurieri
+## Gruppo Storie di eroi
 
 ### Gilda rivale in visita
 
-Con il gruppo «Storie di avventurieri» attivo, una piccola gilda straniera può chiedere di accamparsi al margine della mappa, a più di 60 caselle dal tuo castello, per puntare a un forziere esplorato o a una tana ostile che non sia un obiettivo di missione e su cui non hai messo taglie. Hai 30 secondi per rispondere. Arrivano tre eroi di livello 1, un guerriero, un ranger e un mago, con un budget di 600 oro che li paga già; non reclutano mai nessun altro e restano 240 secondi. Consentire l'ingresso indipendente è gratis, e tengono quello che prendono. Cooperare costa 150 oro, pagati alla loro gilda e mai rimborsati: il bottino di quel bersaglio viene allora diviso in base al lavoro, un punto per ogni PS tolto al bersaglio o alle sue guardie e per ogni moneta presa, e la parte dei tuoi eroi va nel tuo tesoro. Rifiutare li tiene fuori; se non rispondi, entrano per conto loro. Quando il loro tempo finisce, il loro campo cade o diventano ostili, tornano a piedi verso il confine. La sua scheda in cima alla Cronaca mostra le quote.
+Con il gruppo «Storie di eroi» attivo, una piccola gilda straniera può chiedere di accamparsi al margine della mappa, a più di 60 caselle dal tuo castello, per puntare a un forziere esplorato o a una tana ostile che non sia un obiettivo di missione e su cui non hai messo taglie. Hai 30 secondi per rispondere. Arrivano tre eroi di livello 1, un guerriero, un ranger e un mago, con un budget di 600 oro che li paga già; non reclutano mai nessun altro e restano 240 secondi. Consentire l'ingresso indipendente è gratis, e tengono quello che prendono. Cooperare costa 150 oro, pagati alla loro gilda e mai rimborsati: il bottino di quel bersaglio viene allora diviso in base al lavoro, un punto per ogni PS tolto al bersaglio o alle sue guardie e per ogni moneta presa, e la parte dei tuoi eroi va nel tuo tesoro. Rifiutare li tiene fuori; se non rispondi, entrano per conto loro. Quando il loro tempo finisce, il loro campo cade o diventano ostili, tornano a piedi verso il confine. La sua scheda in cima alla Cronaca mostra le quote.
 
 ### Un vecchio amico
 
-Con il gruppo «Storie di avventurieri» attivo, uno dei tuoi eroi può chiedere di far venire un vecchio amico della stessa classe per affrontare una tana ostile esplorata che non sia un obiettivo di missione e non abbia taglie. Hai 30 secondi per rispondere. Sostenerli tiene da parte 200 oro per l'impresa. L'amico entra dal confine e cammina fino al punto in cui si trovava il tuo eroe; quando si incontrano, sulla tana compare una taglia «Uccidi» da 200 oro che solo loro due possono prendere. Hanno 180 secondi dal tuo pagamento e decidono da soli se andare. Quando la tana cade, ciascuno viene pagato con quei 200 oro per i danni a mura e guardie e per le cure che hanno davvero aiutato l'altro; se tutti e due hanno guadagnato una quota, il tuo tesoro riceve 100 oro. Poi, per 30 secondi, puoi invitare l'amico a unirsi se una gilda della sua classe ha posto; altrimenti torna a casa. I soldi non pagati tornano quando se ne va o si unisce. Rifiutare non costa nulla. La scheda è in cima alla Cronaca.
+Con il gruppo «Storie di eroi» attivo, uno dei tuoi eroi può chiedere di far venire un vecchio amico della stessa classe per affrontare una tana ostile esplorata che non sia un obiettivo di missione e non abbia taglie. Hai 30 secondi per rispondere. Sostenerli tiene da parte 200 oro per l'impresa. L'amico entra dal confine e cammina fino al punto in cui si trovava il tuo eroe; quando si incontrano, sulla tana compare una taglia «Uccidi» da 200 oro che solo loro due possono prendere. Hanno 180 secondi dal tuo pagamento e decidono da soli se andare. Quando la tana cade, ciascuno viene pagato con quei 200 oro per i danni a mura e guardie e per le cure che hanno davvero aiutato l'altro; se tutti e due hanno guadagnato una quota, il tuo tesoro riceve 100 oro. Poi, per 30 secondi, puoi invitare l'amico a unirsi se una gilda della sua classe ha posto; altrimenti torna a casa. I soldi non pagati tornano quando se ne va o si unisce. Rifiutare non costa nulla. La scheda è in cima alla Cronaca.
 
 ### Visita degli apprendisti
 
-Con il gruppo «Storie di avventurieri» attivo, a un eroe di livello 4 o superiore si può chiedere di prendere con sé due apprendisti, se ci sono due letti liberi al castello o in una locanda e due forzieri esplorati entro 24 caselle dal mentore. Hai 30 secondi per rispondere. Paga 100 oro per l'alloggio, rimborsati se nessun apprendista arriva mai al letto, e due apprendisti di livello 1 della classe del mentore arrivano dal confine. Durante i 180 secondi di prova scelgono da soli cosa fare: ognuno di quei forzieri dà 15 XP e il suo contenuto a chi lo apre. Stare accanto al mentore non insegna niente, e il mentore continua come sempre. Alla fine della prova hai 30 secondi per ammettere gli apprendisti idonei («Ammetti apprendisti idonei»): quelli che hanno aperto un forziere, vogliono ancora restare e trovano posto in una gilda della loro classe. Tutti gli altri tornano a casa, anche prima se il mentore muore o l'alloggio va perduto. Rifiutare o ignorare non costa nulla. La scheda in cima alla Cronaca mostra i lavori e gli XP di ogni apprendista.
+Con il gruppo «Storie di eroi» attivo, a un eroe di livello 4 o superiore si può chiedere di prendere con sé due apprendisti, se ci sono due letti liberi al castello o in una locanda e due forzieri esplorati entro 24 caselle dal mentore. Hai 30 secondi per rispondere. Paga 100 oro per l'alloggio, rimborsati se nessun apprendista arriva mai al letto, e due apprendisti di livello 1 della classe del mentore arrivano dal confine. Durante i 180 secondi di prova scelgono da soli cosa fare: ognuno di quei forzieri dà 15 XP e il suo contenuto a chi lo apre. Stare accanto al mentore non insegna niente, e il mentore continua come sempre. Alla fine della prova hai 30 secondi per ammettere gli apprendisti idonei («Ammetti apprendisti idonei»): quelli che hanno aperto un forziere, vogliono ancora restare e trovano posto in una gilda della loro classe. Tutti gli altri tornano a casa, anche prima se il mentore muore o l'alloggio va perduto. Rifiutare o ignorare non costa nulla. La scheda in cima alla Cronaca mostra i lavori e gli XP di ogni apprendista.
 
 ### Visita a casa
 
-Con il gruppo «Storie di avventurieri» attivo, un eroe che ha una casa nel tuo regno può chiedere di andare a trovare la famiglia, purché almeno quattro eroi abbiano una casa e non più di un quarto sia via nello stesso momento. Hai 30 secondi per rispondere. «Consenti visita» gli dà 20 secondi di preavviso, poi fino a 180 secondi per raggiungere il confine; scontri, bandiere e cure vengono prima, e non parte se ha meno dell'80% di salute. Se non riesce a uscire, la visita salta senza costi. Resta via 120 secondi, tiene equipaggiamento e oro ma non guadagna niente e non sale di livello, e torna dallo stesso passaggio o da un altro sicuro. «Offri 150 oro per restare» si può fare una volta sola; l'oro va nella sua borsa solo se accetta, e se rifiuta non paghi niente e puoi ancora consentire o rifiutare la visita. Rifiutare, o non rispondere, lo tiene a casa gratis. La scheda in cima alla Cronaca lo segue mentre è via.
+Con il gruppo «Storie di eroi» attivo, un eroe che ha una casa nel tuo regno può chiedere di andare a trovare la famiglia, purché almeno quattro eroi abbiano una casa e non più di un quarto sia via nello stesso momento. Hai 30 secondi per rispondere. «Consenti visita» gli dà 20 secondi di preavviso, poi fino a 180 secondi per raggiungere il confine; scontri, bandiere e cure vengono prima, e non parte se ha meno dell'80% di salute. Se non riesce a uscire, la visita salta senza costi. Resta via 120 secondi, tiene equipaggiamento e oro ma non guadagna niente e non sale di livello, e torna dallo stesso passaggio o da un altro sicuro. «Offri 150 oro per restare» si può fare una volta sola; l'oro va nella sua borsa solo se accetta, e se rifiuta non paghi niente e puoi ancora consentire o rifiutare la visita. Rifiutare, o non rispondere, lo tiene a casa gratis. La scheda in cima alla Cronaca lo segue mentre è via.
 
-### Torneo degli avventurieri
+### Torneo degli eroi
 
-Con il gruppo «Storie di avventurieri» attivo, da due a quattro dei tuoi eroi (liberi, con almeno il 75% di salute e interessati al premio) possono proporre un torneo in una radura esplorata accanto a una casa del villaggio. Hai 30 secondi per rispondere. Finanziarlo costa 300 oro: 100 per il luogo, che non tornano, e 200 tenuti da parte per i premi. Nei 30 secondi dopo il tuo pagamento si iscrivono a coppie, al massimo due incontri, e si avviano; il torneo intero ha 120 secondi. Ogni incontro dura 30 secondi. I colpi non possono portare nessuno sotto 1 PS e non danno XP di combattimento: chi porta l'avversario a 1 PS vince, altrimenti vince chi ha più salute, e a parità è pareggio. Ogni vincitore riceve 100 oro nella propria borsa alla chiusura, e i premi che nessuno ha vinto tornano a te. Se allo scadere di quei 30 secondi nessuno si è iscritto, i 200 tornano a te all'istante; prima di allora, un mostro vicino alla radura rimanda soltanto le iscrizioni. Un vero attacco dall'esterno lo interrompe subito. Rifiutare non costa nulla. La scheda in cima alla Cronaca elenca gli incontri e i soldi.
+Con il gruppo «Storie di eroi» attivo, da due a quattro dei tuoi eroi (liberi, con almeno il 75% di salute e interessati al premio) possono proporre un torneo in una radura esplorata accanto a una casa del villaggio. Hai 30 secondi per rispondere. Finanziarlo costa 300 oro: 100 per il luogo, che non tornano, e 200 tenuti da parte per i premi. Nei 30 secondi dopo il tuo pagamento si iscrivono a coppie, al massimo due incontri, e si avviano; il torneo intero ha 120 secondi. Ogni incontro dura 30 secondi. I colpi non possono portare nessuno sotto 1 PS e non danno XP di combattimento: chi porta l'avversario a 1 PS vince, altrimenti vince chi ha più salute, e a parità è pareggio. Ogni vincitore riceve 100 oro nella propria borsa alla chiusura, e i premi che nessuno ha vinto tornano a te. Se allo scadere di quei 30 secondi nessuno si è iscritto, i 200 tornano a te all'istante; prima di allora, un mostro vicino alla radura rimanda soltanto le iscrizioni. Un vero attacco dall'esterno lo interrompe subito. Rifiutare non costa nulla. La scheda in cima alla Cronaca elenca gli incontri e i soldi.
 
 ### L'incarico del bardo
 
-Con il gruppo «Storie di avventurieri» attivo, un bardo può offrirsi di comporre una canzone su un'impresa di al massimo tre eroi indicati nella scheda: distruggere una struttura ostile che hai esplorato, a cui uno di loro deve fare danni; una carovana su una via commerciale attiva che parte dopo che hai accettato e scarica del tutto; oppure una bandiera di soccorso in cui uno di loro fa un nuovo lavoro di scorta ed è presente al pagamento. Hai 30 secondi per rispondere. «Finanzia l'incarico» costa 150 oro, spesi subito e mai rimborsati, e apre una finestra di 180 secondi. Nessuno riceve ordini: gli eroi scelgono da soli cosa fare, e una taglia d'assedio costa a parte. Se l'impresa riesce e tutti gli eroi indicati sono vivi, la tua fama sale di 10, una volta sola, e la canzone entra nella tua cronaca con i loro nomi. Se uno muore, il bersaglio va perduto o il tempo scade, niente fama. «Ritira l'incarico» lo chiude prima, sempre senza rimborso. Rifiutare non costa nulla. La scheda è in cima alla Cronaca.
+Con il gruppo «Storie di eroi» attivo, un bardo può offrirsi di comporre una canzone su un'impresa di al massimo tre eroi indicati nella scheda: distruggere una struttura ostile che hai esplorato, a cui uno di loro deve fare danni; una carovana su una via commerciale attiva che parte dopo che hai accettato e scarica del tutto; oppure una bandiera di soccorso in cui uno di loro fa un nuovo lavoro di scorta ed è presente al pagamento. Hai 30 secondi per rispondere. «Finanzia l'incarico» costa 150 oro, spesi subito e mai rimborsati, e apre una finestra di 180 secondi. Nessuno riceve ordini: gli eroi scelgono da soli cosa fare, e una taglia d'assedio costa a parte. Se l'impresa riesce e tutti gli eroi indicati sono vivi, la tua fama sale di 10, una volta sola, e la canzone entra nella tua cronaca con i loro nomi. Se uno muore, il bersaglio va perduto o il tempo scade, niente fama. «Ritira l'incarico» lo chiude prima, sempre senza rimborso. Rifiutare non costa nulla. La scheda è in cima alla Cronaca.
 
 ## Gruppo Affari di confine
 

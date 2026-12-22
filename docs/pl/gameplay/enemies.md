@@ -76,7 +76,7 @@ Wróg ma swoją turę co 0,8 sekundy. Jego szybkość daje mu krok co 3 ÷ szybk
 
 ### Rangi
 
-Wraz z rozwojem twojej gildii (poszukiwacze przygód plus Targi) niektóre potwory pojawiają się z rangą, która mnoży ich statystyki i nagrody. Rangę może mieć najwyżej ćwierć żyjących potworów, z wyjątkiem wydarzenia Powstanie potworów, podczas którego każdy nowy potwór jest co najmniej Weteranem.
+Wraz z rozwojem twojej gildii (bohaterowie plus Targi) niektóre potwory pojawiają się z rangą, która mnoży ich statystyki i nagrody. Rangę może mieć najwyżej ćwierć żyjących potworów, z wyjątkiem wydarzenia Powstanie potworów, podczas którego każdy nowy potwór jest co najmniej Weteranem.
 
 | Ranga | Od wielkości gildii | Szansa | HP | ATK | DEF | XP | Złoto | Wizja |
 |-------|--------------------|--------|----|-----|-----|----|-------|-------|
@@ -89,15 +89,15 @@ Wraz z rozwojem twojej gildii (poszukiwacze przygód plus Targi) niektóre potwo
 ### Wędrowanie
 
 - Wrogowie wędrują w pobliżu swojego punktu pojawienia
-- Mają zasięg widzenia i aktywnie gonią wykrytych poszukiwaczy przygód
+- Mają zasięg widzenia i aktywnie gonią wykrytych bohaterów
 - Każdy wróg na nowo decyduje, dokąd wędrować, mniej więcej co 0,8 sekundy
 
 ### Priorytet celów
 
 Wrogowie atakują cele w następującej kolejności:
 
-1. **Poszukiwacze przygód gotowi do walki** (nie-pacyfiści)
-2. **Budowniczowie** (pacyfistyczni poszukiwacze przygód)
+1. **Bohaterowie gotowi do walki** (nie-pacyfiści)
+2. **Budowniczowie** (pacyfistyczni bohaterowie)
 3. **Wieże strzelnicze** (groźne budynki)
 4. **Zamek**
 5. **Inne budynki**
@@ -110,8 +110,8 @@ Gdy wydarzenie inwazji się uruchomi, wrogowie kierują się prosto do zamku gra
 
 | Ustawienie | Wartość |
 |-----------|---------|
-| Interwał pojawiania | 35 sekund czasu gry, o 1 sekundę mniej na każdego poszukiwacza przygód lub Targ, co najmniej 5 sekund (o połowę krócej w poziomach kampanii typu Obrona) |
-| Maksymalna liczba | Dwukrotność liczby poszukiwaczy przygód i targów (regulowane w ustawieniach trudności), maleje wraz z niszczeniem Twierdz wrogów, nawet do 25% |
+| Interwał pojawiania | 35 sekund czasu gry, o 1 sekundę mniej na każdego bohatera lub Targ, co najmniej 5 sekund (o połowę krócej w poziomach kampanii typu Obrona) |
+| Maksymalna liczba | Dwukrotność liczby bohaterów i targów (regulowane w ustawieniach trudności), maleje wraz z niszczeniem Twierdz wrogów, nawet do 25% |
 | Bazowe minimum | Co najmniej 6 wrogów |
 
 Wrogowie pojawiają się na podstawie **typu terenu**:
@@ -126,14 +126,14 @@ Wrogowie pojawiają się na podstawie **typu terenu**:
 - **Mech** — Jaskiniowy pełzacz, Zarodnikowy truposz, Grzybni szaman
 
 :::note[Smoki]
-Smoki i Trolle to najgroźniejsi wrogowie (poziom zagrożenia 5). Ze Smokami, które mają zasięg ataku 16, 550 HP i strugi ognia jako pociski, najlepiej radzić sobie za pomocą poszukiwaczy przygód dystansowych i wież strzelniczych; Troll ma więcej HP i ataku, ale musi podejść blisko.
+Smoki i Trolle to najgroźniejsi wrogowie (poziom zagrożenia 5). Ze Smokami, które mają zasięg ataku 16, 550 HP i strugi ognia jako pociski, najlepiej radzić sobie za pomocą bohaterów dystansowych i wież strzelniczych; Troll ma więcej HP i ataku, ale musi podejść blisko.
 :::
 
 ## Specjalne mechaniki smoka
 
 - **Atak dystansowy**: Zasięg ataku 16, zionie strugami ognia
 - **Wysoka mobilność**: Szybkość 1,4, około dwóch kroków na 3 tury: tak szybko jak Olbrzymie szczury, Olbrzymie pająki i Bandyci; szybsze są tylko Harpie i Wilkory (krok w każdej turze)
-- **Szeroka wizja**: Zasięg widzenia 32 kafelki, zdolny do wykrycia poszukiwaczy przygód z dużej odległości
+- **Szeroka wizja**: Zasięg widzenia 32 kafelki, zdolny do wykrycia bohaterów z dużej odległości
 - **Unik**: Wszyscy wrogowie mają bazową 5% szansę na unik
 
 **Naciski**: trzy zagrożenia biorą się z tego, jak prowadzone jest królestwo, a nie z leża. Każde jest zapowiadane minutę wcześniej w kronice i przeglądzie, wysyła stado 3 (nigdy więcej niż 6 jego potworów naraz, niezależnie od waszej siły) i jest odwoływane, gdy usunie się jego przyczynę. *Brud*: miasto z 16 budynkami bez fontanny i ogrodu ściąga olbrzymie szczury; każda fontanna lub ogród dba o 6 budynków. *Niespokojni umarli*: 3 bohaterów leżących martwych bez świątyni powstaje jako szkielety tam, gdzie padł ostatni; świątynia albo ich wskrzeszenie zatrzyma ich w ziemi, a królestwo na drodze Nieumarłych z Ossuarium bierze ich na strażników. *Dzicz*: budynek dalej niż 60 pól od zamku bez wieży strzelniczej lub posterunku w promieniu 12 ściąga straszne wilki; faktorie się nie liczą, podobnie obozy królestwa Dziczy. Nic nie naciska na królestwo przez pierwsze 5 minut ani na poziomie, który nie pozwala na budynek będący odpowiedzią. Orcze obozy wojenne napadają na to, co się buduje: najbliższą budowę lub trwające ulepszenie.

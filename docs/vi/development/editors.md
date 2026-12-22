@@ -65,7 +65,7 @@ Chiến dịch được tạo, mở, nhập và xuất ở thẻ **Chiến dịc
 - **Điều kiện chiến thắng** — Đặt điều kiện chiến thắng cho từng màn, bao gồm loại căn cứ cho *Phá hủy mọi công trình thuộc một loại*
 - **Văn bản câu chuyện** — Đặt văn bản mở đầu và kết thúc
 - **Tài nguyên khởi đầu** — Đặt số vàng ban đầu cho từng màn
-- **Chuyển tiếp** — Giữ lại vàng, nhà phiêu lưu và nghiên cứu từ màn trước
+- **Chuyển tiếp** — Giữ lại vàng, anh hùng và nghiên cứu từ màn trước
 - **Giới hạn công trình** — Giới hạn loại công trình mà người chơi có thể sử dụng
 - **Kích hoạt** — Tin nhắn kịch bản và mở khóa công trình cho một màn
 - **Trường vương quốc** — Cấp lâu đài khởi đầu của màn, giới hạn thời gian, lời khuyên trong tóm tắt và tối đa hai phát hiện tùy chọn
@@ -109,7 +109,7 @@ Một chiến dịch giữ tên, tác giả và mô tả của nó, thiết lậ
 
 Mười sáu món trang trí đồng giá cố định 10, 25 hoặc 50 vàng mỗi món. Tám kiểu đường hoàn toàn miễn phí. Di chuyển, xoay và đổi màu đều miễn phí; tháo gỡ hoàn lại nửa giá đã mua, làm tròn xuống theo từng món.
 
-Thuần trang trí: không có dịch vụ, va chạm, thu nhập hay thưởng chiến đấu. Di chuyển và xoay miễn phí.
+Đồ trang trí: không có dịch vụ, va chạm, thu nhập hay thưởng chiến đấu, nhưng mỗi món nhìn được một chút xung quanh. Di chuyển và xoay miễn phí.
 
 Đài phun nước, Vườn và Tháp chuông hiện kèm biểu tượng và giá trong mục Làm đẹp thị trấn → Đồ trang trí. Chọn một món sẽ dùng cách đặt công trình tiêu chuẩn, giữ nguyên hiệu ứng, giá và điều kiện mở khóa. Đường chuẩn nằm trong mục Đường miễn phí.
 

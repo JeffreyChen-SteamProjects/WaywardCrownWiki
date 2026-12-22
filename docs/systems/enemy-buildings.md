@@ -23,7 +23,7 @@ Scout back along the attackers’ route. Keep guards at home and put a Kill boun
 
 ### Attack Sequence
 
-1. Adventurers reach the vicinity of the stronghold
+1. Heroes reach the vicinity of the stronghold
 2. They first engage the **guard enemies** (up to 3); the guards also come for anyone who robs the vault or strikes the walls, even from a distance
 3. While near the stronghold, they can **steal gold**, but not in the middle of a fight: the theft waits until the fight is over
 4. Once the gold is depleted, they can **attack the walls**
@@ -33,7 +33,7 @@ Scout back along the attackers’ route. Keep guards at home and put a Kill boun
 
 :::tip[How to Destroy Strongholds Effectively]
 1. Place a **bounty quest** (with a high reward) near the stronghold
-2. Make sure you have enough ranged adventurers (Mages / Rangers)
+2. Make sure you have enough ranged heroes (Mages / Rangers)
 3. Mages (attack range 12) and Rangers (attack range 11) can fire from a safe distance
 4. Bring Guards along to protect your ranged units
 5. Have Builders ready to repair any damaged buildings
