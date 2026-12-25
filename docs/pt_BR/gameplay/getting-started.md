@@ -134,7 +134,7 @@ Só no jogo livre. O rei nunca aparece: ele dá ordens e respostas.
 - **Nomear cavaleiro (20 de renome)**: Um cavaleiro recebe 8 de ouro do tesouro por minuto e aceita melhor as bandeiras de defesa, mas ainda decide sozinho. Heróis da mesma classe neste nível ou acima: agravo +20. O castelo tem lugar para um cavaleiro por nível.
 - **Decreto real**: A primeira mudança de lei é grátis; cada uma das seguintes custa 15 de renome. Uma lei só vale depois que o arauto a lê na praça.
 - **Arauto real**: Leva à praça as novas leis e os cavaleiros nomeados pelo rei e lê tudo em voz alta. Volta ao castelo se houver monstros por perto.
-- **Alguém pede para ver o rei**: De dia, a cada 5 minutos mais ou menos, um morador vai até o castelo pedir algo e espera sua resposta por 2 minutos. O jogo não para, e não responder não custa nada. Os nomes da tabela são exemplos. Responda na página “Reino” ou selecione o morador no mapa.
+- **Alguém pede para ver o rei**: De dia, às vezes, um morador vai até o castelo pedir algo e espera sua resposta por 2 minutos. O jogo não para, e não responder não custa nada. Os nomes da tabela são exemplos. Responda na página “Reino” ou selecione o morador no mapa.
 
 | O morador pergunta | Suas três respostas |
 | --- | --- |
@@ -151,8 +151,9 @@ Só no jogo livre. O rei nunca aparece: ele dá ordens e respostas.
 <!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
 ### Cartas ao rei
 
-A primeira carta chega depois de uns 6 minutos, e depois uma a cada 4 a 5 minutos. Cada uma espera sua resposta por 2 minutos, e não responder não custa nada. Enquanto inimigos atacam seu castelo ou suas construções, nenhuma carta nova chega e o tempo para. No máximo 3 assuntos esperam ao mesmo tempo. O botão embaixo do seu ouro mostra quantas esperam; clique nele para ler e responder na página “Decisões”. Se quiser que o jogo pare quando chegar uma, ative “Pausar quando chegar uma carta ou pedido” nas configurações.
+O primeiro assunto chega uns 4 a 6 minutos depois do início. Cartas, moradores e convites chegam um de cada vez: quando um assunto termina, nada novo chega por pelo menos 6 minutos. Cada um espera sua resposta por 2 minutos, e não responder não custa nada. Enquanto inimigos atacam seu castelo ou suas construções, nenhuma carta nova chega e o tempo para. O botão embaixo do seu ouro mostra quantas esperam; clique nele para ler e responder na página “Decisões”. Se quiser que o jogo pare quando chegar uma, ative “Pausar quando chegar uma carta ou pedido” nas configurações.
 
+- Quando algo acaba de acontecer, alguém escreve primeiro sobre isso: um ataque que foi vencido, um herói morto, um covil destruído, uma caravana roubada, um tesouro quase vazio ou várias construções muito danificadas. Essa carta entra no lugar da próxima; não é uma carta a mais.
 - Dois reinos vizinhos, Pedra Cinzenta e Água Clara, também escrevem e lembram das suas respostas. Se gostam de você, oferecem comércio e depois emprestam soldados. Se não gostam, pedem ouro. Eles nunca atacam você.
 - O enviado deles leva a carta a pé até o seu castelo, e os seus 2 minutos começam quando ele chega. Se monstros matarem o enviado no caminho, a carta não chega e você não perde nada.
 - No jogo livre, estes eventos chegam como cartas: Pedido de empréstimo real, Pedido estrangeiro, Clínica itinerante, Feira da colheita, Guilda rival visitante, Um velho amigo, Visita à terra natal, Torneio de heróis, A encomenda do bardo, A última expedição de um veterano, Brasão de família perdido, Disputa de ideais da guilda, Mestre visitante, Emissário do duelo.
@@ -171,11 +172,44 @@ A primeira carta chega depois de uns 6 minutos, e depois uma a cada 4 a 5 minuto
 | **A direção das guildas**: As bandeiras pagam pouco, e os heróis não querem ir. | **Pagar mais por cada bandeira**: 2 bandeiras pagam 30 de ouro a mais cada, 60 de ouro no total<br>**Dar um bônus uma vez**: o tesouro divide 20 de ouro entre todos os heróis · agravo de todos os heróis −6<br>**Sem mais ouro**: agravo de todos os heróis +5 |
 | **Direção de duas guildas (Quartel, Guilda Mercantil)**: Nossas duas guildas querem atacar juntas: Acampamento Goblin. Coloque a recompensa, por favor. | **O tesouro paga toda a recompensa**: Acampamento Goblin: Bandeira de Matar (180 de ouro) · Quartel: agravo dos seus heróis −6 · Guilda Mercantil: agravo dos seus heróis −6<br>**O tesouro paga metade**: Acampamento Goblin: Bandeira de Matar (90 de ouro)<br>**Sem ouro para isso**: nada a ganhar nem a perder |
 | **Direção da guilda (Quartel)**: Mira venceu muitos monstros. Pedimos o título de cavaleiro para Mira. | **Eu prometo**: nomear Mira cavaleiro em 5 minutos (20 de renome). Cumprido: agravo de todos os heróis −10. Não cumprido: agravo de Mira +25<br>**Dar um bônus em vez disso**: ouro −60 · Mira recebe 60 de ouro · agravo de Mira −8<br>**Não**: agravo de Mira +5 |
+| **A direção das guildas**: Defendemos a cidade e todos estão cansados. Vai ter uma recompensa? | **Dar um bônus a todos**: o tesouro divide 120 de ouro entre todos os heróis · agravo de todos os heróis −8<br>**Pagar o tratamento dos feridos**: ouro −50 · os heróis feridos recuperam 100% da vida<br>**Só agradecer**: nada a ganhar nem a perder |
+| **Direção da guilda (Quartel)**: Mira morreu em combate. Queremos fazer uma cerimônia de homenagem. | **O tesouro paga**: ouro −80 · renome +6 · Quartel: agravo dos seus heróis −10<br>**A guilda paga**: Quartel: agravo dos seus heróis −3<br>**Sem cerimônia por enquanto**: nada a ganhar nem a perder |
+| **Os comerciantes do mercado**: Os heróis destruíram um covil (Acampamento Goblin). Uma parte das mercadorias que eles trouxeram tinha sido roubada de nós. | **Devolver tudo a eles**: renome +8<br>**Devolver metade**: ouro +60 · renome +3<br>**O reino fica com tudo**: ouro +120 · renome −4 |
+| **Os comerciantes do mercado**: Monstros assaltaram nossa caravana e levaram as mercadorias para o covil deles: Acampamento Goblin. Ajude a gente, por favor. | **Oferecer uma recompensa para destruir esse covil**: Acampamento Goblin: Bandeira de Matar (100 de ouro)<br>**Pagar metade do que eles perderam**: ouro −60 · Guilda Mercantil: apoio +1 (rival: Quartel)<br>**O prejuízo fica com eles**: renome −2 |
+| **O tesouro real**: O tesouro está quase vazio. O que vamos fazer? | **Pegar ouro emprestado do mercado**: ouro +300 · devolver 360 de ouro em 6 minutos<br>**Cobrar os impostos antes**: 200 de ouro em impostos entram na hora · renda do mercado −25% por 3 minutos<br>**Gastar menos por enquanto**: nada a ganhar nem a perder |
+| **Guilda dos Construtores**: Há construções muito danificadas: 3. Vamos consertar agora mesmo? | **Consertar todas agora**: ouro −180 · construções consertadas na hora: 3<br>**Consertar agora só a pior**: ouro −60 · construções consertadas na hora: 1<br>**Consertar no ritmo de sempre**: nada a ganhar nem a perder |
 | **Água Clara**: Enviamos algumas poções. Queremos que nossos reinos se deem bem. | **Aceitar e enviar um presente**: ouro −60 · cada herói recebe 1 poção a mais · amizade com Água Clara +2<br>**Aceitar**: cada herói recebe 1 poção a mais<br>**Devolver**: amizade com Água Clara −1 |
 | **Água Clara**: Vimos um covil de monstros perto do seu castelo. Quer saber onde fica? | **Pagar para saber**: ouro −50 · o covil aparece no mapa<br>**Só agradecer**: amizade com Água Clara +1<br>**Não ligar**: nada a ganhar nem a perder |
 | **Água Clara**: Queremos fazer negócio com você. Você paga uma quantia agora e nós pagamos em partes. | **Aceitar**: ouro −100 · Água Clara paga 40 de ouro a cada 2 minutos, 5 vezes · amizade com Água Clara +1<br>**Pedir que paguem mais**: ouro −100 · Água Clara paga 60 de ouro a cada 2 minutos, 5 vezes · amizade com Água Clara −2<br>**Recusar**: amizade com Água Clara −1 |
 | **Pedra Cinzenta**: Estamos com pouco ouro. Dê um pouco para nós, por favor. | **Dar tudo o que pedem**: ouro −160 · amizade com Pedra Cinzenta +3<br>**Dar metade**: ouro −80 · amizade com Pedra Cinzenta +1<br>**Não dar nada**: renome +5 · amizade com Pedra Cinzenta −1 |
 | **Água Clara**: Podemos enviar soldados para ajudar você. Você só paga a viagem. | **Pedir 3 soldados**: ouro −90 · Água Clara envia 3 soldados para ajudar por 5 minutos<br>**Pedir 1 soldado**: ouro −30 · Água Clara envia 1 soldados para ajudar por 5 minutos<br>**Não, obrigado**: nada a ganhar nem a perder |
+
+Alguns assuntos levam várias cartas. Sua resposta decide o que diz a próxima carta, que chega uns dois minutos depois. Esses assuntos aparecem de novo durante todo o jogo, cada vez com outros detalhes. Se você não responder, o assunto simplesmente acaba e não custa nada.
+
+| Assunto | Do que se trata |
+| --- | --- |
+| **As moedas falsas** | Alguém está pagando com moedas falsas. Pague para investigarem, leia o que uma testemunha viu e decida quem foi. |
+| **A mina de prata** | Os dois reinos vizinhos dizem que uma mina de prata é deles. Apoie um dos dois, ou pague para que conversem e ache um jeito de dividir a mina. |
+| **Uma escola para a cidade** | A cidade quer uma escola. Decida quanto pagar e o que ela ensina; o que ela ensina ajuda até o fim do jogo. |
+| **A água ruim** | A água do poço está com gosto ruim. Descubra por quê e escolha o que vai ajudar de verdade. |
+| **A carta suspeita** | Alguém pede ouro em nome de um reino vizinho. Veja se o que a carta diz sobre o seu reino é verdade, e você saberá se a carta é verdadeira. |
+| **O pão caro** | O pão está cada vez mais caro. Proíba preços altos, pague uma parte ou deixe o mercado decidir; cada escolha custa alguma coisa a alguém. |
+| **A competição das guildas** | Duas guildas querem saber qual é a melhor. Por alguns minutos, contam-se os monstros que cada uma vence. |
+| **O telhado do castelo** | Três construtores se oferecem para consertar o telhado do castelo. Leia o que se diz de cada um; o mais barato nem sempre é honesto. |
+| **Impostos mais altos ou mais baixos** | Impostos altos trazem ouro na hora; impostos baixos trazem mais comerciantes. Veja o que acontece e decida de novo. |
+| **O casamento da princesa** | A princesa de um reino vizinho vai se casar. Leia do que ela gosta e escolha um presente. |
+| **O velho livro de contas** | Um livro velho diz que uma guilda deve ouro ao reino. A guilda mostra um recibo; compare os anos. |
+
+Você também pode escrever cartas: clique em “Escrever uma carta” na página “Decisões”. O arauto leva a carta e traz a resposta um ou dois minutos depois. Antes de enviar, você vê quanto custa e se vão aceitar. Só pode haver uma carta a caminho por vez.
+
+| Para quem | Carta | O que faz | Quando aceitam |
+| --- | --- | --- | --- |
+| Um reino vizinho | **Enviar um presente** | ouro −80 · amizade com Pedra Cinzenta +2 | Sempre |
+| Um reino vizinho | **Pedir ouro emprestado** | ouro +250 · devolver 300 de ouro em 8 minutos | Com amizade +1 ou mais |
+| Um reino vizinho | **Fazer um negócio juntos** | ouro −120 · 170 de ouro voltam em 4 minutos | Com amizade 0 ou mais |
+| Um reino vizinho | **Pedir soldados** | ouro −60 · Pedra Cinzenta envia 2 soldados para ajudar por 5 minutos · amizade com Pedra Cinzenta −1 | Com amizade +4 ou mais |
+| Uma guilda | **Pagar para animar os heróis** | ouro −100 · Quartel: agravo dos seus heróis −10 | Sempre |
+| Os comerciantes do mercado | **Cobrar os impostos antes** | 200 de ouro em impostos entram na hora · renda do mercado −25% por 4 minutos | Sempre |
 <!-- letters:end -->
 
 ## Leia também

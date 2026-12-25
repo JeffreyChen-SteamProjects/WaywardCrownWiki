@@ -134,7 +134,7 @@ Solo nel gioco libero. Il re non si vede mai: dà ordini e risposte.
 - **Nomina cavaliere (20 fama)**: Un cavaliere riceve 8 oro dal tesoro ogni minuto e accetta più volentieri le bandiere di difesa, ma decide sempre da solo. Gli eroi della stessa classe a questo livello o superiore: rancore +20. Il castello ha un posto da cavaliere per ogni livello.
 - **Decreto reale**: Il primo cambio di legge è gratis; ognuno dei successivi costa 15 fama. Una legge entra in vigore quando l'araldo l'ha letta in piazza.
 - **Araldo reale**: Porta in piazza le nuove leggi e le investiture del re e le legge ad alta voce. Torna al castello se ci sono mostri vicini.
-- **Qualcuno chiede di vedere il re**: Di giorno, ogni 5 minuti circa, un abitante cammina fino al castello per chiedere qualcosa e aspetta la tua risposta per 2 minuti. Il gioco non si ferma e non rispondere non costa nulla. I nomi nella tabella sono esempi. Rispondi nella pagina «Regno» o seleziona l'abitante sulla mappa.
+- **Qualcuno chiede di vedere il re**: Di giorno a volte un abitante cammina fino al castello per chiedere qualcosa e aspetta la tua risposta per 2 minuti. Il gioco non si ferma e non rispondere non costa nulla. I nomi nella tabella sono esempi. Rispondi nella pagina «Regno» o seleziona l'abitante sulla mappa.
 
 | L'abitante chiede | Le tue tre risposte |
 | --- | --- |
@@ -151,8 +151,9 @@ Solo nel gioco libero. Il re non si vede mai: dà ordini e risposte.
 <!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
 ### Lettere al re
 
-La prima lettera arriva dopo circa 6 minuti, poi una ogni 4-5 minuti. Ognuna aspetta la tua risposta per 2 minuti, e non rispondere non costa nulla. Mentre i nemici attaccano il castello o i tuoi edifici non arrivano nuove lettere e il tempo si ferma. Al massimo 3 questioni ti aspettano insieme. Il pulsante sotto il tuo oro mostra quante aspettano; premilo per leggerle e rispondere nella pagina «Decisioni». Se vuoi che il gioco si fermi quando ne arriva una, attiva «Pausa quando arriva una lettera o richiesta» nelle impostazioni.
+La prima questione arriva circa 4-6 minuti dopo l'inizio. Lettere, abitanti e inviti arrivano uno alla volta: quando una questione è finita, non arriva nulla di nuovo per almeno 6 minuti. Ognuna aspetta la tua risposta per 2 minuti, e non rispondere non costa nulla. Mentre i nemici attaccano il castello o i tuoi edifici non arrivano nuove lettere e il tempo si ferma. Il pulsante sotto il tuo oro mostra quante aspettano; premilo per leggerle e rispondere nella pagina «Decisioni». Se vuoi che il gioco si fermi quando ne arriva una, attiva «Pausa quando arriva una lettera o richiesta» nelle impostazioni.
 
+- Quando è appena successo qualcosa, la prima lettera che arriva parla di quello: un attacco respinto, un eroe morto, una tana distrutta, una carovana derubata, un tesoro quasi vuoto o vari edifici molto danneggiati. Questa lettera prende il posto della prossima; non si aggiunge.
 - Anche due regni vicini, Pietragrigia e Acquachiara, scrivono e ricordano le tue risposte. Se gli piaci, offrono commerci e più avanti ti prestano soldati. Se no, ti chiedono oro. Non ti attaccano mai.
 - Il loro inviato porta la lettera a piedi fino al castello, e i tuoi 2 minuti partono dal suo arrivo. Se i mostri uccidono l'inviato per strada, la lettera non arriva e non perdi nulla.
 - Nel gioco libero questi eventi arrivano come lettere: Richiesta di prestito reale, Ordine estero, Clinica itinerante, Fiera del raccolto, Gilda rivale in visita, Un vecchio amico, Visita a casa, Torneo degli eroi, L'incarico del bardo, L'ultima spedizione di un veterano, Stemma di famiglia perduto, Disputa sugli ideali della gilda, Maestro in visita, Emissario del duello.
@@ -171,11 +172,44 @@ La prima lettera arriva dopo circa 6 minuti, poi una ogni 4-5 minuti. Ognuna asp
 | **Le guide delle gilde**: Le bandiere pagano troppo poco e gli eroi non vogliono andare. | **Pagare di più per ogni bandiera**: 2 bandiere pagano 30 oro in più ciascuna, 60 oro in tutto<br>**Dare un premio una volta**: il tesoro divide 20 oro tra tutti gli eroi · rancore di tutti gli eroi −6<br>**Niente altro oro**: rancore di tutti gli eroi +5 |
 | **Guida di due gilde (Caserma, Gilda Mercantile)**: Le nostre due gilde vogliono attaccare insieme: Accampamento goblin. Metti tu la ricompensa. | **Il tesoro paga tutta la ricompensa**: Accampamento goblin: Bandiera Uccidi (180 oro) · Caserma: rancore dei suoi eroi −6 · Gilda Mercantile: rancore dei suoi eroi −6<br>**Il tesoro paga metà**: Accampamento goblin: Bandiera Uccidi (90 oro)<br>**Niente oro per questo**: niente da guadagnare o da perdere |
 | **Guida della gilda (Caserma)**: Mira ha sconfitto molti mostri. Ti chiediamo il titolo di cavaliere per Mira. | **Lo prometto**: nominare cavaliere Mira entro 5 minuti (20 fama). Fatto: rancore di tutti gli eroi −10. Non fatto: rancore di Mira +25<br>**Meglio un premio in oro**: oro −60 · Mira riceve 60 oro · rancore di Mira −8<br>**No**: rancore di Mira +5 |
+| **Le guide delle gilde**: Abbiamo difeso la città e sono tutti stanchi. Ci sarà una ricompensa? | **Dare un premio a tutti**: il tesoro divide 120 oro tra tutti gli eroi · rancore di tutti gli eroi −8<br>**Pagare le cure dei feriti**: oro −50 · gli eroi feriti recuperano il 100% della salute<br>**Ringraziare e basta**: niente da guadagnare o da perdere |
+| **Guida della gilda (Caserma)**: Mira ha perso la vita in battaglia. Vorremmo fare una cerimonia in suo ricordo. | **La paga il tesoro**: oro −80 · fama +6 · Caserma: rancore dei suoi eroi −10<br>**La paga la gilda**: Caserma: rancore dei suoi eroi −3<br>**Per ora niente cerimonia**: niente da guadagnare o da perdere |
+| **I mercanti del mercato**: Gli eroi hanno distrutto una tana (Accampamento goblin). Una parte della merce che hanno portato era stata rubata a noi. | **Restituire tutto**: fama +8<br>**Restituire metà**: oro +60 · fama +3<br>**Tiene tutto il regno**: oro +120 · fama −4 |
+| **I mercanti del mercato**: I mostri hanno derubato la nostra carovana e hanno portato la merce nella loro tana: Accampamento goblin. Aiutaci, per favore. | **Offrire una ricompensa a chi distrugge quella tana**: Accampamento goblin: Bandiera Uccidi (100 oro)<br>**Pagare metà di quello che hanno perso**: oro −60 · Gilda Mercantile: sostegno +1 (rivale: Caserma)<br>**La perdita resta a loro**: fama −2 |
+| **Il tesoro reale**: Il tesoro è quasi vuoto. Che cosa facciamo? | **Chiedere un prestito al mercato**: oro +300 · 360 oro da restituire tra 6 minuti<br>**Riscuotere prima le tasse**: entrano subito 200 oro di tasse · guadagni del mercato −25% per 3 minuti<br>**Spendere meno per ora**: niente da guadagnare o da perdere |
+| **Gilda dei costruttori**: Ci sono edifici molto danneggiati: 3. Li ripariamo subito? | **Ripararli tutti adesso**: oro −180 · edifici riparati subito: 3<br>**Riparare adesso solo il peggiore**: oro −60 · edifici riparati subito: 1<br>**Ripararli al solito ritmo**: niente da guadagnare o da perdere |
 | **Acquachiara**: Ti mandiamo alcune pozioni. Vogliamo che i nostri regni vadano d'accordo. | **Accettarle e mandare un regalo**: oro −60 · ogni eroe riceve 1 pozione in più · amicizia con Acquachiara +2<br>**Accettarle**: ogni eroe riceve 1 pozione in più<br>**Rimandarle indietro**: amicizia con Acquachiara −1 |
 | **Acquachiara**: Abbiamo visto una tana di mostri vicino al tuo castello. Vuoi sapere dove? | **Pagare per saperlo**: oro −50 · la tana appare sulla mappa<br>**Ringraziare e basta**: amicizia con Acquachiara +1<br>**Non farci caso**: niente da guadagnare o da perdere |
 | **Acquachiara**: Vogliamo commerciare con te. Tu paghi una somma adesso e noi ti paghiamo a rate. | **Accettare**: oro −100 · Acquachiara paga 40 oro ogni 2 minuti, 5 volte · amicizia con Acquachiara +1<br>**Chiedere di più**: oro −100 · Acquachiara paga 60 oro ogni 2 minuti, 5 volte · amicizia con Acquachiara −2<br>**Rifiutare**: amicizia con Acquachiara −1 |
 | **Pietragrigia**: Ci manca l'oro. Per favore, daccene un po'. | **Dare tutto**: oro −160 · amicizia con Pietragrigia +3<br>**Dare metà**: oro −80 · amicizia con Pietragrigia +1<br>**Non dare niente**: fama +5 · amicizia con Pietragrigia −1 |
 | **Acquachiara**: Possiamo mandarti dei soldati in aiuto. Tu paghi solo il viaggio. | **Chiedere 3 soldati**: oro −90 · Acquachiara manda 3 soldati ad aiutare per 5 minuti<br>**Chiedere 1 soldato**: oro −30 · Acquachiara manda 1 soldati ad aiutare per 5 minuti<br>**No, grazie**: niente da guadagnare o da perdere |
+
+Alcune questioni richiedono più lettere. La tua risposta decide che cosa dice la lettera successiva, che arriva circa due minuti dopo. Queste questioni tornano per tutta la partita, ogni volta con altri dettagli. Se non rispondi, la questione finisce lì e non costa niente.
+
+| Questione | Di che cosa si tratta |
+| --- | --- |
+| **Le monete false** | Qualcuno paga con monete false. Paga qualcuno per indagare, leggi che cosa ha visto un testimone e decidi chi è stato. |
+| **La miniera d'argento** | I due regni vicini dicono entrambi che una miniera d'argento è loro. Sostieni uno dei due, oppure paga perché si parlino e trova un modo per dividerla. |
+| **Una scuola per la città** | La città vuole una scuola. Decidi quanto pagare e che cosa insegna; quello che insegna aiuta per il resto della partita. |
+| **L'acqua cattiva** | L'acqua del pozzo ha un cattivo sapore. Scopri perché e scegli quello che aiuta davvero. |
+| **La lettera sospetta** | Qualcuno chiede oro a nome di un regno vicino. Controlla se quello che la lettera dice del tuo regno è giusto: così sai se la lettera è vera. |
+| **Il pane caro** | Il pane costa sempre di più. Vieta i prezzi alti, pagane una parte o lascia decidere al mercato; ogni scelta costa qualcosa a qualcuno. |
+| **La gara delle gilde** | Due gilde vogliono sapere quale è la migliore. Per qualche minuto si contano i mostri che ognuna sconfigge. |
+| **Il tetto del castello** | Tre costruttori si offrono di riparare il tetto del castello. Leggi che cosa si dice di ognuno; il più economico non è sempre onesto. |
+| **Tasse più alte o più basse** | Le tasse alte portano subito oro, quelle basse portano più mercanti. Guarda che cosa succede e decidi di nuovo. |
+| **Le nozze della principessa** | La principessa di un regno vicino si sposa. Leggi che cosa le piace e scegli un regalo. |
+| **Il vecchio libro dei conti** | Un vecchio libro dice che una gilda deve oro al regno. La gilda mostra una ricevuta; confronta gli anni. |
+
+Anche tu puoi scrivere lettere: premi «Scrivi una lettera» nella pagina «Decisioni». L'araldo porta la lettera e torna con la risposta dopo un minuto o due. Prima di mandarla vedi quanto costa e se accetteranno. Può essere in viaggio una sola lettera alla volta.
+
+| A chi | Lettera | Che cosa fa | Quando accettano |
+| --- | --- | --- | --- |
+| Un regno vicino | **Mandare un regalo** | oro −80 · amicizia con Pietragrigia +2 | Sempre |
+| Un regno vicino | **Chiedere oro in prestito** | oro +250 · 300 oro da restituire tra 8 minuti | Con amicizia +1 o più |
+| Un regno vicino | **Fare un affare insieme** | oro −120 · 170 oro tornano tra 4 minuti | Con amicizia 0 o più |
+| Un regno vicino | **Chiedere soldati** | oro −60 · Pietragrigia manda 2 soldati ad aiutare per 5 minuti · amicizia con Pietragrigia −1 | Con amicizia +4 o più |
+| Una gilda | **Pagare per tirare su il morale agli eroi** | oro −100 · Caserma: rancore dei suoi eroi −10 | Sempre |
+| I mercanti del mercato | **Riscuotere prima le tasse** | entrano subito 200 oro di tasse · guadagni del mercato −25% per 4 minuti | Sempre |
 <!-- letters:end -->
 
 ## Continua a leggere

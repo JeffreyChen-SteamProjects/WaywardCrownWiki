@@ -134,7 +134,7 @@ Nur im freien Spiel. Der König ist nie zu sehen: Er gibt Befehle und Antworten.
 - **Zum Ritter schlagen (20 Ansehen)**: Ein Ritter erhält jede Minute 8 Gold aus der Schatzkammer und übernimmt eher Verteidigungsflaggen, entscheidet aber weiter selbst. Helden derselben Klasse auf dieser oder höherer Stufe: Groll +20. Die Burg hat pro Stufe Platz für einen Ritter.
 - **Königserlass**: Die erste Gesetzesänderung ist kostenlos, jede weitere kostet 15 Ansehen. Ein Gesetz gilt erst, wenn der Herold es auf dem Platz verlesen hat.
 - **Königlicher Herold**: Bringt neue Gesetze und Ritterschläge des Königs auf den Platz und verliest sie. Kehrt zur Burg um, wenn Monster nahe sind.
-- **Jemand möchte den König sprechen**: Tagsüber kommt etwa alle 5 Minuten ein Bewohner zur Burg, bittet um etwas und wartet 2 Minuten auf deine Antwort. Das Spiel hält nicht an, und keine Antwort kostet nichts. Die Namen in der Tabelle sind Beispiele. Antworte auf der Seite „Königreich“ oder wähle den Bewohner auf der Karte aus.
+- **Jemand möchte den König sprechen**: Tagsüber kommt manchmal ein Bewohner zur Burg, bittet um etwas und wartet 2 Minuten auf deine Antwort. Das Spiel hält nicht an, und keine Antwort kostet nichts. Die Namen in der Tabelle sind Beispiele. Antworte auf der Seite „Königreich“ oder wähle den Bewohner auf der Karte aus.
 
 | Der Bewohner fragt | Deine drei Antworten |
 | --- | --- |
@@ -151,8 +151,9 @@ Nur im freien Spiel. Der König ist nie zu sehen: Er gibt Befehle und Antworten.
 <!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
 ### Briefe an den König
 
-Der erste Brief kommt nach etwa 6 Minuten, danach alle 4 bis 5 Minuten einer. Jeder wartet 2 Minuten auf deine Antwort, und nicht zu antworten kostet nichts. Solange Feinde deine Burg oder deine Gebäude angreifen, kommt kein neuer Brief, und die Zeit steht still. Höchstens 3 Dinge warten gleichzeitig auf dich. Der Knopf unter deinem Gold zeigt, wie viele warten; ein Klick öffnet sie auf der Seite „Entscheidungen“, wo du antwortest. Soll das Spiel anhalten, wenn ein Brief kommt, schalte in den Einstellungen „Pausieren, wenn ein Brief oder eine Bitte kommt“ ein.
+Das erste Anliegen kommt etwa 4 bis 6 Minuten nach dem Start. Briefe, Bewohner und Einladungen kommen einzeln: Ist ein Anliegen erledigt, kommt mindestens 6 Minuten lang nichts Neues. Jedes wartet 2 Minuten auf deine Antwort, und nicht zu antworten kostet nichts. Solange Feinde deine Burg oder deine Gebäude angreifen, kommt kein neuer Brief, und die Zeit steht still. Der Knopf unter deinem Gold zeigt, wie viele warten; ein Klick öffnet sie auf der Seite „Entscheidungen“, wo du antwortest. Soll das Spiel anhalten, wenn ein Brief kommt, schalte in den Einstellungen „Pausieren, wenn ein Brief oder eine Bitte kommt“ ein.
 
+- Wenn gerade etwas geschehen ist, schreibt zuerst jemand darüber: ein abgewehrter Überfall, der Tod eines Helden, ein zerstörter Hort, eine ausgeraubte Karawane, eine fast leere Schatzkammer oder stark beschädigte Gebäude. Ein solcher Brief kommt anstelle des nächsten Briefs, nicht zusätzlich.
 - Zwei Nachbarreiche, Graustein und Klarwasser, schreiben ebenfalls und merken sich deine Antworten. Mögen sie dich, bieten sie Handel an und leihen dir später Soldaten. Mögen sie dich nicht, bitten sie um Gold. Sie greifen dich nie an.
 - Ihr Gesandter bringt den Brief zu Fuß zur Burg, und deine 2 Minuten beginnen erst mit der Ankunft. Töten Monster den Gesandten unterwegs, kommt der Brief nicht an, und du verlierst nichts.
 - Im freien Spiel kommen diese Ereignisse als Briefe zu dir: Königliche Kreditanfrage, Ausländischer Auftrag, Wanderklinik, Erntemarkt, Besuchende Konkurrenzgilde, Ein alter Freund, Heimatbesuch, Heldenturnier, Auftrag des Barden, Die letzte Expedition eines Veteranen, Verlorenes Familienwappen, Streit um Gildenideale, Lehrmeister zu Besuch, Duellgesandter.
@@ -171,11 +172,44 @@ Der erste Brief kommt nach etwa 6 Minuten, danach alle 4 bis 5 Minuten einer. Je
 | **Die Gildenleitungen**: Die Flaggen zahlen zu wenig, und die Helden wollen nicht losziehen. | **Für jede Flagge mehr zahlen**: 2 Flaggen zahlen je 30 Gold mehr, zusammen 60 Gold<br>**Einmal eine Zulage zahlen**: die Schatzkammer verteilt 20 Gold an alle Helden · Groll aller Helden −6<br>**Nicht mehr Gold**: Groll aller Helden +5 |
 | **Leitung zweier Gilden (Kaserne, Handelsgilde)**: Unsere zwei Gilden wollen gemeinsam angreifen: Goblinlager. Bitte stelle die Belohnung. | **Die Schatzkammer zahlt die ganze Belohnung**: Goblinlager: Töten-Flagge (180 Gold) · Kaserne: Groll der Helden −6 · Handelsgilde: Groll der Helden −6<br>**Die Schatzkammer zahlt die Hälfte**: Goblinlager: Töten-Flagge (90 Gold)<br>**Kein Gold dafür**: kein Gewinn, kein Verlust |
 | **Leitung der Gilde (Kaserne)**: Mira hat viele Monster besiegt. Bitte schlage Mira zum Ritter. | **Versprochen**: Mira in 5 Minuten zum Ritter schlagen (20 Ansehen). Gehalten: Groll aller Helden −10. Nicht gehalten: Groll von Mira +25<br>**Lieber eine Zulage zahlen**: Gold −60 · Mira erhält 60 Gold · Groll von Mira −8<br>**Nein**: Groll von Mira +5 |
+| **Die Gildenleitungen**: Wir haben die Stadt verteidigt, und alle sind müde. Gibt es eine Belohnung? | **Allen eine Zulage zahlen**: die Schatzkammer verteilt 120 Gold an alle Helden · Groll aller Helden −8<br>**Die Behandlung der Verwundeten bezahlen**: Gold −50 · verwundete Helden erhalten 100 % ihrer Gesundheit zurück<br>**Nur danken**: kein Gewinn, kein Verlust |
+| **Leitung der Gilde (Kaserne)**: Mira ist im Kampf gestorben. Wir möchten eine Gedenkfeier halten. | **Die Schatzkammer bezahlt sie**: Gold −80 · Ansehen +6 · Kaserne: Groll der Helden −10<br>**Die Gilde bezahlt sie**: Kaserne: Groll der Helden −3<br>**Vorerst keine Gedenkfeier**: kein Gewinn, kein Verlust |
+| **Die Händler des Marktes**: Die Helden haben einen Hort zerstört (Goblinlager). Ein Teil der mitgebrachten Waren war uns gestohlen worden. | **Ihnen alles zurückgeben**: Ansehen +8<br>**Ihnen die Hälfte zurückgeben**: Gold +60 · Ansehen +3<br>**Das Königreich behält alles**: Gold +120 · Ansehen −4 |
+| **Die Händler des Marktes**: Monster haben unsere Karawane überfallen und die Waren in ihren Hort gebracht: Goblinlager. Bitte hilf uns. | **Eine Belohnung auf den Hort aussetzen**: Goblinlager: Töten-Flagge (100 Gold)<br>**Ihnen den halben Verlust ersetzen**: Gold −60 · Handelsgilde: Rückhalt +1 (Rivale: Kaserne)<br>**Den Verlust müssen sie selbst tragen**: Ansehen −2 |
+| **Das Schatzamt**: Die Schatzkammer ist fast leer. Was sollen wir tun? | **Beim Markt Gold leihen**: Gold +300 · in 6 Min. sind 360 Gold zurückzuzahlen<br>**Die Steuern früher einziehen**: sofort kommen 200 Gold Steuern herein · Einnahmen des Marktes −25 %, 3 Min. lang<br>**Vorerst weniger ausgeben**: kein Gewinn, kein Verlust |
+| **Baumeistergilde**: Stark beschädigte Gebäude: 3. Sollen wir sofort alles reparieren? | **Alle sofort reparieren**: Gold −180 · sofort reparierte Gebäude: 3<br>**Nur das schlimmste sofort reparieren**: Gold −60 · sofort reparierte Gebäude: 1<br>**Wie üblich nach und nach reparieren**: kein Gewinn, kein Verlust |
 | **Klarwasser**: Wir schicken dir einige Tränke. Wir möchten, dass sich unsere Königreiche gut verstehen. | **Annehmen und ein Geschenk zurückschicken**: Gold −60 · jeder Held erhält 1 Trank mehr · Freundschaft mit Klarwasser +2<br>**Annehmen**: jeder Held erhält 1 Trank mehr<br>**Zurückschicken**: Freundschaft mit Klarwasser −1 |
 | **Klarwasser**: Wir haben nahe deiner Burg einen Monsterhort gesehen. Willst du wissen, wo? | **Bezahlen und es erfahren**: Gold −50 · der Hort wird auf der Karte gezeigt<br>**Nur danken**: Freundschaft mit Klarwasser +1<br>**Nicht beachten**: kein Gewinn, kein Verlust |
 | **Klarwasser**: Wir möchten mit dir handeln. Du zahlst jetzt eine Summe, und wir zahlen in Teilen zurück. | **Zustimmen**: Gold −100 · Klarwasser zahlt alle 2 Minuten 40 Gold, 5-mal · Freundschaft mit Klarwasser +1<br>**Mehr verlangen**: Gold −100 · Klarwasser zahlt alle 2 Minuten 60 Gold, 5-mal · Freundschaft mit Klarwasser −2<br>**Ablehnen**: Freundschaft mit Klarwasser −1 |
 | **Graustein**: Uns fehlt gerade Gold. Bitte gib uns etwas. | **Alles geben**: Gold −160 · Freundschaft mit Graustein +3<br>**Die Hälfte geben**: Gold −80 · Freundschaft mit Graustein +1<br>**Nichts geben**: Ansehen +5 · Freundschaft mit Graustein −1 |
 | **Klarwasser**: Wir können dir Soldaten zur Hilfe schicken. Du zahlst nur ihre Reise. | **Um 3 Soldaten bitten**: Gold −90 · Klarwasser schickt 3 Soldaten, die 5 Minuten helfen<br>**Um 1 Soldaten bitten**: Gold −30 · Klarwasser schickt 1 Soldaten, die 5 Minuten helfen<br>**Nein, danke**: kein Gewinn, kein Verlust |
+
+Manche Angelegenheiten brauchen mehrere Briefe. Deine Antwort entscheidet, was im nächsten Brief steht, und der kommt etwa zwei Minuten später. Solche Angelegenheiten beginnen das ganze Spiel über immer wieder, jedes Mal mit anderen Einzelheiten. Wenn du nicht antwortest, endet die Sache einfach und kostet nichts.
+
+| Angelegenheit | Worum es geht |
+| --- | --- |
+| **Das Falschgeld** | Jemand zahlt mit falschen Münzen. Bezahle jemanden, der nachforscht, lies, was ein Zeuge gesehen hat, und entscheide, wer es war. |
+| **Die Silbermine** | Beide Nachbarn sagen, eine Silbermine gehöre ihnen. Unterstütze einen von ihnen, oder bezahle Gespräche und finde einen Weg, die Mine zu teilen. |
+| **Eine Schule für die Stadt** | Die Stadt möchte eine Schule. Entscheide, wie viel du zahlst und was die Kinder lernen; was sie lernen, hilft dir bis zum Ende des Spiels. |
+| **Das schlechte Wasser** | Das Wasser im Brunnen schmeckt schlecht. Finde heraus, warum, und wähle, was wirklich hilft. |
+| **Der verdächtige Brief** | Jemand bittet im Namen eines Nachbarn um Gold. Prüfe, ob stimmt, was der Brief über dein Königreich sagt. |
+| **Teures Brot** | Das Brot wird teuer. Verbiete hohe Preise, zahle einen Teil davon oder überlass es dem Markt; jede Wahl kostet irgendjemanden etwas. |
+| **Der Wettkampf der Gilden** | Zwei Gilden wollen wissen, welche besser ist. Ein paar Minuten lang wird gezählt, wie viele Monster jede von ihnen besiegt. |
+| **Das Dach der Burg** | Drei Handwerker bieten an, das Dach der Burg zu reparieren. Lies, was über jeden gesagt wird; der billigste ist nicht immer ehrlich. |
+| **Höhere oder niedrigere Steuern** | Hohe Steuern bringen sofort Gold, niedrige Steuern bringen mehr Händler. Sieh, was geschieht, und entscheide noch einmal. |
+| **Die Hochzeit der Prinzessin** | Die Prinzessin eines Nachbarn heiratet. Lies, was sie mag, und wähle ein Geschenk. |
+| **Das alte Kassenbuch** | In einem alten Buch steht, dass eine Gilde dem Königreich Gold schuldet. Die Gilde zeigt eine Quittung; vergleiche die Jahre. |
+
+Du kannst auch selbst Briefe schreiben: Klicke auf der Seite „Entscheidungen“ auf „Brief schreiben“. Der Herold bringt den Brief hin und kommt nach ein bis zwei Minuten mit der Antwort zurück. Vor dem Abschicken siehst du, was es kostet und ob sie zustimmen werden. Es kann immer nur ein Brief unterwegs sein.
+
+| An | Brief | Was er bewirkt | Wann sie zustimmen |
+| --- | --- | --- | --- |
+| Ein Nachbar | **Ein Geschenk schicken** | Gold −80 · Freundschaft mit Graustein +2 | Immer |
+| Ein Nachbar | **Darum bitten, uns Gold zu leihen** | Gold +250 · in 8 Min. sind 300 Gold zurückzuzahlen | Ab Freundschaft +1 |
+| Ein Nachbar | **Gemeinsam ein Geschäft machen** | Gold −120 · in 4 Minuten kommen 170 Gold zurück | Ab Freundschaft 0 |
+| Ein Nachbar | **Um Soldaten bitten** | Gold −60 · Graustein schickt 2 Soldaten, die 5 Minuten helfen · Freundschaft mit Graustein −1 | Ab Freundschaft +4 |
+| Eine Gilde | **Gold zahlen, um die Helden zu trösten** | Gold −100 · Kaserne: Groll der Helden −10 | Immer |
+| Die Händler des Marktes | **Die Steuern früher einziehen** | sofort kommen 200 Gold Steuern herein · Einnahmen des Marktes −25 %, 4 Min. lang | Immer |
 <!-- letters:end -->
 
 ## Weiterlesen

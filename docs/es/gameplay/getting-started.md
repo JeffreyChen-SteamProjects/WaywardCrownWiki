@@ -134,7 +134,7 @@ Solo en el juego libre. El rey nunca aparece: da órdenes y respuestas.
 - **Nombrar caballero (20 de renombre)**: Un caballero cobra 8 de oro del tesoro cada minuto y acepta mejor las banderas de defensa, pero sigue decidiendo solo. Los héroes de su clase con su nivel o más: agravio +20. El castillo admite un caballero por cada nivel.
 - **Decreto real**: El primer cambio de ley es gratis; cada uno de los siguientes cuesta 15 de renombre. Una ley entra en vigor cuando el heraldo la lee en la plaza.
 - **Heraldo real**: Lleva a la plaza las nuevas leyes y los caballeros nombrados por el rey y los anuncia. Vuelve al castillo si hay monstruos cerca.
-- **Alguien pide ver al rey**: De día, cada 5 minutos más o menos, un vecino camina hasta el castillo para pedir algo y espera tu respuesta 2 minutos. El juego no se detiene y no responder no cuesta nada. Los nombres de la tabla son ejemplos. Responde en la página «Reino» o selecciona al vecino en el mapa.
+- **Alguien pide ver al rey**: De día, a veces, un vecino camina hasta el castillo para pedir algo y espera tu respuesta 2 minutos. El juego no se detiene y no responder no cuesta nada. Los nombres de la tabla son ejemplos. Responde en la página «Reino» o selecciona al vecino en el mapa.
 
 | El vecino pregunta | Tus tres respuestas |
 | --- | --- |
@@ -151,8 +151,9 @@ Solo en el juego libre. El rey nunca aparece: da órdenes y respuestas.
 <!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
 ### Cartas al rey
 
-La primera carta llega a los 6 minutos más o menos, y después una cada 4 a 5 minutos. Cada una espera tu respuesta 2 minutos, y no responder no cuesta nada. Mientras los enemigos atacan tu castillo o tus edificios no llega ninguna carta nueva y el tiempo se detiene. Como mucho te esperan 3 asuntos a la vez. El botón bajo tu oro muestra cuántas esperan; púlsalo para leerlas y responder en la página «Decisiones». Si quieres que el juego se detenga cuando llega una, activa «Pausar cuando llegue una carta o petición» en los ajustes.
+El primer asunto llega entre 4 y 6 minutos después de empezar. Las cartas, los vecinos y las invitaciones llegan de uno en uno: cuando un asunto termina, no llega nada nuevo durante al menos 6 minutos. Cada uno espera tu respuesta 2 minutos, y no responder no cuesta nada. Mientras los enemigos atacan tu castillo o tus edificios no llega ninguna carta nueva y el tiempo se detiene. El botón bajo tu oro muestra cuántas esperan; púlsalo para leerlas y responder en la página «Decisiones». Si quieres que el juego se detenga cuando llega una, activa «Pausar cuando llegue una carta o petición» en los ajustes.
 
+- Cuando acaba de pasar algo, alguien te escribe primero sobre eso: un ataque rechazado, un héroe muerto, una guarida destruida, una caravana robada, un tesoro casi vacío o varios edificios muy dañados. Esa carta ocupa el lugar de la siguiente; no se suma a ella.
 - Dos reinos vecinos, Piedragrís y Aguaclara, también escriben y recuerdan tus respuestas. Si les caes bien, te ofrecen comerciar y más tarde te prestan soldados. Si no, te piden oro. Nunca te atacan.
 - Su enviado lleva la carta a pie hasta tu castillo, y tus 2 minutos empiezan cuando llega. Si los monstruos matan al enviado en el camino, la carta no llega y no pierdes nada.
 - En el juego libre, estos eventos te llegan como cartas: Solicitud de préstamo real, Pedido extranjero, Clínica itinerante, Feria de la cosecha, Gremio rival visitante, Un viejo amigo, Visita al hogar, Torneo de héroes, El encargo del bardo, La última expedición de un veterano, Blasón familiar perdido, Disputa de ideales del gremio, Maestro visitante, Emisario del duelo.
@@ -171,11 +172,44 @@ La primera carta llega a los 6 minutos más o menos, y después una cada 4 a 5 m
 | **La dirección de los gremios**: Las banderas pagan muy poco y los héroes no quieren ir. | **Pagar más por cada bandera**: 2 banderas pagan 30 de oro más cada una, 60 de oro en total<br>**Dar una prima una vez**: el tesoro reparte 20 de oro entre todos los héroes · agravio de todos los héroes −6<br>**No dar más oro**: agravio de todos los héroes +5 |
 | **Dirección de dos gremios (Cuartel, Gremio Mercantil)**: Nuestros dos gremios quieren atacar juntos: Campamento Goblin. Pon tú la recompensa. | **El tesoro paga toda la recompensa**: Campamento Goblin: Bandera de Matar (180 de oro) · Cuartel: agravio de sus héroes −6 · Gremio Mercantil: agravio de sus héroes −6<br>**El tesoro paga la mitad**: Campamento Goblin: Bandera de Matar (90 de oro)<br>**No hay oro para eso**: no se gana ni se pierde nada |
 | **Dirección del gremio (Cuartel)**: Mira ha vencido a muchos monstruos. Te pedimos que lo reconozcas con el título de caballero. | **Lo prometo**: nombrar caballero a Mira en 5 minutos (20 de renombre). Cumplido: agravio de todos los héroes −10. Sin cumplir: agravio de Mira +25<br>**Mejor dar una prima**: oro −60 · Mira recibe 60 de oro · agravio de Mira −8<br>**No**: agravio de Mira +5 |
+| **La dirección de los gremios**: Hemos defendido la ciudad y todos están cansados. ¿Habrá una recompensa? | **Dar una prima a todos**: el tesoro reparte 120 de oro entre todos los héroes · agravio de todos los héroes −8<br>**Pagar la cura de los heridos**: oro −50 · los héroes heridos recuperan el 100 % de la salud<br>**Solo dar las gracias**: no se gana ni se pierde nada |
+| **Dirección del gremio (Cuartel)**: Mira ha muerto en combate. Queremos hacer una ceremonia en su recuerdo. | **La paga el tesoro**: oro −80 · renombre +6 · Cuartel: agravio de sus héroes −10<br>**La paga el gremio**: Cuartel: agravio de sus héroes −3<br>**Por ahora, sin ceremonia**: no se gana ni se pierde nada |
+| **Los mercaderes del mercado**: Los héroes han destruido una guarida (Campamento Goblin). Una parte de la mercancía que trajeron nos la habían robado a nosotros. | **Devolverles todo**: renombre +8<br>**Devolverles la mitad**: oro +60 · renombre +3<br>**El reino se lo queda**: oro +120 · renombre −4 |
+| **Los mercaderes del mercado**: Los monstruos han robado a nuestra caravana y se han llevado la mercancía a su guarida: Campamento Goblin. Ayúdanos, por favor. | **Ofrecer una recompensa por destruir esa guarida**: Campamento Goblin: Bandera de Matar (100 de oro)<br>**Pagarles la mitad de lo que perdieron**: oro −60 · Gremio Mercantil: apoyo +1 (rival: Cuartel)<br>**La pérdida es cosa suya**: renombre −2 |
+| **El tesoro real**: El tesoro está casi vacío. ¿Qué hacemos? | **Pedir oro prestado al mercado**: oro +300 · hay que devolver 360 de oro en 6 minutos<br>**Cobrar antes los impuestos**: entran al momento 200 de oro en impuestos · ingresos del mercado −25 % durante 3 minutos<br>**Gastar menos por ahora**: no se gana ni se pierde nada |
+| **Gremio de Constructores**: Hay edificios muy dañados: 3. ¿Los reparamos enseguida? | **Repararlos todos ahora**: oro −180 · edificios reparados al momento: 3<br>**Reparar ahora solo el peor**: oro −60 · edificios reparados al momento: 1<br>**Repararlos al ritmo de siempre**: no se gana ni se pierde nada |
 | **Aguaclara**: Te enviamos unas pociones. Queremos que nuestros reinos se lleven bien. | **Aceptarlas y enviar un regalo**: oro −60 · cada héroe recibe 1 poción más · amistad con Aguaclara +2<br>**Aceptarlas**: cada héroe recibe 1 poción más<br>**Devolverlas**: amistad con Aguaclara −1 |
 | **Aguaclara**: Hemos visto una guarida de monstruos cerca de tu castillo. ¿Quieres saber dónde está? | **Pagar para saberlo**: oro −50 · la guarida se muestra en el mapa<br>**Solo dar las gracias**: amistad con Aguaclara +1<br>**No hacer caso**: no se gana ni se pierde nada |
 | **Aguaclara**: Queremos comerciar contigo. Tú pagas una suma ahora y nosotros te pagamos por partes. | **Aceptar**: oro −100 · Aguaclara paga 40 de oro cada 2 minutos, 5 veces · amistad con Aguaclara +1<br>**Pedir que paguen más**: oro −100 · Aguaclara paga 60 de oro cada 2 minutos, 5 veces · amistad con Aguaclara −2<br>**Rechazar**: amistad con Aguaclara −1 |
 | **Piedragrís**: Nos falta oro. Danos un poco, por favor. | **Dar todo lo que piden**: oro −160 · amistad con Piedragrís +3<br>**Dar la mitad**: oro −80 · amistad con Piedragrís +1<br>**No dar nada**: renombre +5 · amistad con Piedragrís −1 |
 | **Aguaclara**: Podemos enviarte soldados para ayudarte. Tú solo pagas el viaje. | **Pedir 3 soldados**: oro −90 · Aguaclara envía 3 soldados para ayudar durante 5 minutos<br>**Pedir 1 soldado**: oro −30 · Aguaclara envía 1 soldados para ayudar durante 5 minutos<br>**No, gracias**: no se gana ni se pierde nada |
+
+Algunos asuntos llevan varias cartas. Tu respuesta decide qué dice la carta siguiente, que llega unos dos minutos después. Estos asuntos aparecen una y otra vez durante toda la partida, cada vez con otros detalles. Si no respondes, el asunto simplemente termina y no cuesta nada.
+
+| Asunto | De qué trata |
+| --- | --- |
+| **Las monedas falsas** | Alguien paga con monedas falsas. Paga para que lo investiguen, lee lo que vio un testigo y decide quién lo hizo. |
+| **La mina de plata** | Los dos reinos vecinos dicen que una mina de plata es suya. Apoya a uno de ellos, o paga para que hablen y busca cómo repartirla. |
+| **Una escuela para la ciudad** | La ciudad quiere una escuela. Decide cuánto pagar y qué se enseña; lo que se enseña ayuda durante el resto de la partida. |
+| **El agua mala** | El agua del pozo sabe mal. Averigua por qué y elige lo que de verdad ayude. |
+| **La carta sospechosa** | Alguien pide oro en nombre de un reino vecino. Mira si lo que dice la carta sobre tu reino es cierto y sabrás si la carta es verdadera. |
+| **El pan caro** | El pan está cada vez más caro. Prohíbe los precios altos, paga una parte o deja que decida el mercado; cada opción le cuesta algo a alguien. |
+| **La competición de los gremios** | Dos gremios quieren saber cuál es mejor. Durante unos minutos se cuentan los monstruos que vence cada uno. |
+| **El tejado del castillo** | Tres constructores se ofrecen a reparar el tejado del castillo. Lee lo que se dice de cada uno; el más barato no siempre es honrado. |
+| **Subir o bajar los impuestos** | Los impuestos altos traen oro enseguida; los bajos traen más mercaderes. Mira lo que pasa y decide otra vez. |
+| **La boda de la princesa** | Se casa la princesa de un reino vecino. Lee lo que le gusta y elige un regalo. |
+| **El viejo libro de cuentas** | Un libro viejo dice que un gremio debe oro al reino. El gremio enseña un recibo; compara los años. |
+
+Tú también puedes escribir cartas: pulsa «Escribir una carta» en la página «Decisiones». El heraldo lleva la carta y vuelve con la respuesta uno o dos minutos después. Antes de enviarla ves cuánto cuesta y si van a aceptar. Solo puede haber una carta en camino a la vez.
+
+| Para quién | Carta | Qué hace | Cuándo aceptan |
+| --- | --- | --- | --- |
+| Un reino vecino | **Enviar un regalo** | oro −80 · amistad con Piedragrís +2 | Siempre |
+| Un reino vecino | **Pedir oro prestado** | oro +250 · hay que devolver 300 de oro en 8 minutos | Con amistad +1 o más |
+| Un reino vecino | **Hacer un negocio juntos** | oro −120 · vuelven 170 de oro en 4 minutos | Con amistad 0 o más |
+| Un reino vecino | **Pedir soldados** | oro −60 · Piedragrís envía 2 soldados para ayudar durante 5 minutos · amistad con Piedragrís −1 | Con amistad +4 o más |
+| Un gremio | **Pagar para animar a los héroes** | oro −100 · Cuartel: agravio de sus héroes −10 | Siempre |
+| Los mercaderes del mercado | **Cobrar antes los impuestos** | entran al momento 200 de oro en impuestos · ingresos del mercado −25 % durante 4 minutos | Siempre |
 <!-- letters:end -->
 
 ## Sigue leyendo

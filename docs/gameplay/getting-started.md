@@ -136,7 +136,7 @@ In free play only. The king is never seen: he gives orders and answers.
 - **Knight this hero (20 renown)**: A knight draws 8g from the treasury each minute and is more willing to take Defend flags, but still decides alone. Heroes of the same class at this level or above get +20 grievance. The castle has room for one knight per castle level.
 - **Royal decree**: The first change of the law is free; each later one costs 15 renown. A law takes effect once the herald has read it in the square.
 - **Royal herald**: Carries the king's new laws and knighthoods to the square and reads them out. Turns back to the castle when monsters are near.
-- **Someone asks to see the king**: Every 5 minutes or so, by day, a resident walks to the castle to ask for something and waits 2 minutes for your answer. The game does not stop, and sending no answer costs nothing. The names in the table are examples. Answer on the Kingdom page, or select the resident on the map.
+- **Someone asks to see the king**: By day a resident sometimes walks to the castle to ask for something and waits 2 minutes for your answer. The game does not stop, and sending no answer costs nothing. The names in the table are examples. Answer on the Kingdom page, or select the resident on the map.
 
 | The resident asks | Your three answers |
 | --- | --- |
@@ -153,8 +153,9 @@ In free play only. The king is never seen: he gives orders and answers.
 <!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
 ### Letters to the king
 
-The first letter comes after about 6 minutes, then one every 4 to 5 minutes. Each waits 2 minutes for your answer, and not answering costs nothing. While enemies attack your castle or your buildings, no new letter comes and the time stands still. At most 3 matters wait for you at once. The button under your gold shows how many are waiting; press it to read and answer them on the Decisions page. To have the game stop when one comes, turn on “Pause when a letter or request arrives” in the settings.
+The first matter comes about 4 to 6 minutes after the start. Letters, residents and invitations come one at a time: once a matter is over, nothing new comes for at least 6 minutes. Each waits 2 minutes for your answer, and not answering costs nothing. While enemies attack your castle or your buildings, no new letter comes and the time stands still. The button under your gold shows how many are waiting; press it to read and answer them on the Decisions page. To have the game stop when one comes, turn on “Pause when a letter or request arrives” in the settings.
 
+- When something has just happened, somebody writes about it first: a raid beaten off, a hero lost, a lair destroyed, a caravan robbed, a treasury nearly empty, or badly damaged buildings. Such a letter takes the place of the next one; it does not come on top of it.
 - Two neighbour kingdoms, Greystone and Clearwater, write too, and they remember your answers. If they like you, they offer trade and later lend you soldiers. If they do not, they ask you for gold. They never attack you.
 - Their envoy walks to your castle with the letter, and your 2 minutes start when it arrives. If monsters kill the envoy on the way, the letter does not come and you lose nothing.
 - In free play these events come to you as letters: Royal loan invitation, Foreign order, Traveling clinic, Harvest fair, Visiting rival guild, An old friend, Home Visit, Hero tournament, Bard's Commission, A veteran's last expedition, Lost family crest, Guild ideals in dispute, Visiting teacher, Duel envoy.
@@ -173,11 +174,44 @@ The first letter comes after about 6 minutes, then one every 4 to 5 minutes. Eac
 | **The guild masters**: The flags pay too little, and the heroes do not want to go. | **Pay more for every flag**: 2 flags pay 30 gold more each, 60 gold in all<br>**Pay a bonus once**: the treasury shares 20 gold among all heroes · every hero's grievance −6<br>**No more gold**: every hero's grievance +5 |
 | **The masters of the Barracks and the Trade Guild**: Our two guilds want to attack this lair together: Goblin Tent. Please put up the reward. | **The treasury pays the whole reward**: Goblin Tent: Kill flag (180g) · Barracks heroes' grievance −6 · Trade Guild heroes' grievance −6<br>**The treasury pays half**: Goblin Tent: Kill flag (90g)<br>**No gold for that**: nothing gained or lost |
 | **The master of the Barracks**: Mira has beaten many monsters. Please make this hero a knight. | **I promise**: knight Mira within 5 minutes (20 renown). Kept: every hero's grievance −10. Not kept: Mira's grievance +25<br>**Pay a bonus instead**: gold −60 · Mira gets 60 gold · Mira's grievance −8<br>**No**: Mira's grievance +5 |
+| **The guild masters**: We held the town, and everybody is tired. Will there be a reward? | **Pay everybody a bonus**: the treasury shares 120 gold among all heroes · every hero's grievance −8<br>**Pay for treating the wounded**: gold −50 · wounded heroes regain 100% of their health<br>**Just say thank you**: nothing gained or lost |
+| **The master of the Barracks**: Mira has died in battle. We would like to hold a memorial. | **The treasury pays for it**: gold −80 · renown +6 · Barracks heroes' grievance −10<br>**The guild pays for it**: Barracks heroes' grievance −3<br>**No memorial for now**: nothing gained or lost |
+| **The market's merchants**: The heroes destroyed a lair (Goblin Tent). Some of the goods they brought back were stolen from us. | **Give everything back to them**: renown +8<br>**Give half of it back**: gold +60 · renown +3<br>**The kingdom keeps it**: gold +120 · renown −4 |
+| **The market's merchants**: Monsters robbed our caravan and took the goods to their lair: Goblin Tent. Please help us. | **Offer a reward for destroying that lair**: Goblin Tent: Kill flag (100g)<br>**Pay for half of what they lost**: gold −60 · Trade Guild support +1 (rival: Barracks)<br>**They must bear the loss themselves**: renown −2 |
+| **The treasurer**: The treasury is almost empty. What shall we do? | **Borrow from the market**: gold +300 · pay back 360 gold in 6 minutes<br>**Collect the taxes early**: 200 gold in taxes comes in at once · the market's income −25% for 3 minutes<br>**Spend less for now**: nothing gained or lost |
+| **Builder's Guild**: 3 buildings are badly damaged. Shall we repair them at once? | **Repair all of them now**: gold −180 · buildings repaired at once: 3<br>**Repair only the worst one now**: gold −60 · buildings repaired at once: 1<br>**Repair them at the usual pace**: nothing gained or lost |
 | **Clearwater**: We have sent you some potions. We would like our kingdoms to get along. | **Take them and send a gift back**: gold −60 · every hero gets 1 more potion · friendship with Clearwater +2<br>**Take them**: every hero gets 1 more potion<br>**Send them back**: friendship with Clearwater −1 |
 | **Clearwater**: We have seen a monster lair near your castle. Do you want to know where? | **Pay to find out**: gold −50 · the lair is shown on the map<br>**Just say thank you**: friendship with Clearwater +1<br>**Ignore it**: nothing gained or lost |
 | **Clearwater**: We want to trade with you. You pay a sum now, and we pay you back in parts. | **Agree**: gold −100 · Clearwater pays 40 gold every 2 minutes, 5 times · friendship with Clearwater +1<br>**Ask them to pay more**: gold −100 · Clearwater pays 60 gold every 2 minutes, 5 times · friendship with Clearwater −2<br>**Refuse**: friendship with Clearwater −1 |
 | **Greystone**: We are short of gold. Please give us some. | **Give all they ask**: gold −160 · friendship with Greystone +3<br>**Give half**: gold −80 · friendship with Greystone +1<br>**Give nothing**: renown +5 · friendship with Greystone −1 |
 | **Clearwater**: We can send soldiers to help you. You only pay for their journey. | **Ask for 3 soldiers**: gold −90 · Clearwater sends 3 soldiers to help for 5 minutes<br>**Ask for 1 soldier**: gold −30 · Clearwater sends 1 soldiers to help for 5 minutes<br>**No, thank you**: nothing gained or lost |
+
+Some matters take several letters. Your answer decides what the next letter says, and it comes about two minutes later. Such matters begin again and again through the whole game, with other details each time. If you do not answer, the matter just ends and costs nothing.
+
+| Matter | What it is about |
+| --- | --- |
+| **The false coins** | Somebody pays with false coins. Pay to have it looked into, read what a witness saw, and decide who did it. |
+| **The silver mine** | Both neighbours say a silver mine is theirs. Support one of them, or pay for talks and find a way to share it. |
+| **A school for the town** | The town wants a school. Decide how much to pay and what it teaches; what it teaches helps for the rest of the game. |
+| **The bad water** | The water in the well tastes bad. Find out why, and choose what will really help. |
+| **The suspicious letter** | Somebody asks for gold in a neighbour's name. Check whether what the letter says of your kingdom is true. |
+| **Dear bread** | Bread is getting dear. Forbid high prices, pay a part of it, or leave it to the market; each choice costs somebody something. |
+| **The guilds' contest** | Two guilds want to know which is better. For a few minutes the monsters each of them beats are counted. |
+| **The castle's roof** | Three builders offer to repair the castle's roof. Read what is said of each of them; the cheapest is not always honest. |
+| **Higher or lower taxes** | High taxes bring gold at once, low taxes bring more merchants. See what happens and decide again. |
+| **The princess's wedding** | A neighbour's princess is getting married. Read what she likes and choose a gift. |
+| **The old account book** | An old book says a guild owes the kingdom gold. The guild shows a receipt; compare the years. |
+
+You can write letters too: press “Write a letter” on the Decisions page. The herald carries the letter out and brings back the answer after a minute or two. Before you send it, you see what it costs and whether they will agree. Only one letter can be on its way at a time.
+
+| To | Letter | What it does | When they agree |
+| --- | --- | --- | --- |
+| A neighbour | **Send a gift** | gold −80 · friendship with Greystone +2 | Always |
+| A neighbour | **Ask to borrow gold** | gold +250 · pay back 300 gold in 8 minutes | From friendship +1 on |
+| A neighbour | **Do business together** | gold −120 · 170 gold back in 4 minutes | From friendship 0 on |
+| A neighbour | **Ask for soldiers** | gold −60 · Greystone sends 2 soldiers to help for 5 minutes · friendship with Greystone −1 | From friendship +4 on |
+| A guild | **Pay to comfort the heroes** | gold −100 · Barracks heroes' grievance −10 | Always |
+| The market's merchants | **Collect the taxes early** | 200 gold in taxes comes in at once · the market's income −25% for 4 minutes | Always |
 <!-- letters:end -->
 
 ## Read next
