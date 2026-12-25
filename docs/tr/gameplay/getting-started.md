@@ -39,6 +39,7 @@ Bir Kışla kur ve ilk Savaşçıyı bekle. Sonra sisin kenarına bir Keşfet ba
 | Haritaya çift tık | Oradakine uygun ödülü koyar |
 | Mini haritaya tık | Oraya atlar |
 | Fareyi mini haritanın üstünde tutmak | İşaretleri açıklar: kahramanlar kare, canavarlar artı, saldırı altındaki yer çerçeveli |
+| Fareyi bir binanın, kahramanın ya da canavarın üstünde tutmak | Açıklamasını gösterir; fare orada durdukça kalır |
 | Altına tık | Krallık özetini açar |
 | Hedef kutusuna tık | Eğitimin son mesajını yeniden gösterir |
 | Sol ya da sağ kenardaki bir simgeye tık | O sayfayı açar, yeniden tıklayınca kapatır |
@@ -172,6 +173,8 @@ Yeni bir oyuna başlarken bunları değiştirebilirsin:
 | Kılıcın Okulu | Kahramanlar öldürmelerden %50 daha fazla TP alır. | Bütün oyunda yalnızca 6 araştırma alabilirsin. |
 | Alçak Çatılar | Aynı binadan ne kadar kurarsan kur fiyatı artmaz. | Binalar yükseltilemez, şato yükseltilebilir. |
 <!-- opening-edicts:end -->
+
+Seçtiğin ferman “Oyna” düğmesinin yanında yazar. Seçmediysen “Ferman yok” yazar.
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Kral olarak yönetmek

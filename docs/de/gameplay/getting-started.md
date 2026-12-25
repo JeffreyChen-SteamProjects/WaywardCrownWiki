@@ -39,6 +39,7 @@ Baue eine Kaserne und warte auf den ersten Krieger. Setze dann eine Erkundungsfl
 | Doppelklick auf die Karte | Den Auftrag setzen, der dort passt |
 | Klick auf die Minikarte | Dorthin springen |
 | Mauszeiger auf die Minikarte halten | Erklärt die Zeichen: Helden sind Quadrate, Monster Kreuze, ein Rahmen zeigt einen angegriffenen Ort |
+| Mauszeiger auf ein Gebäude, einen Helden oder ein Monster halten | Zeigt eine Erklärung; sie bleibt, solange der Zeiger dort ist |
 | Klick auf das Gold | Königreichsübersicht öffnen |
 | Klick auf den Zielkasten | Die letzte Tutorial-Nachricht noch einmal lesen |
 | Klick auf ein Symbol am linken oder rechten Rand | Seite öffnen, noch ein Klick schließt sie |
@@ -172,6 +173,8 @@ Drei Erlasse werden gezogen. Nimm einen oder keinen. Er gilt das ganze Spiel.
 | Lehre des Schwertes | Helden bekommen 50 % mehr EP für getötete Feinde. | Im ganzen Spiel kannst du nur 6 Forschungen kaufen. |
 | Niedrige Dächer | Mehr Gebäude derselben Art werden nicht teurer. | Gebäude lassen sich nicht ausbauen, die Burg schon. |
 <!-- opening-edicts:end -->
+
+Der gewählte Erlass steht neben „Spielen“. Ohne Wahl steht dort „Kein Erlass“.
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Als König regieren

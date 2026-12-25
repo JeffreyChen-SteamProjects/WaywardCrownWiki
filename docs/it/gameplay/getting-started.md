@@ -39,6 +39,7 @@ Costruisci una Caserma e aspetta il primo Guerriero. Poi piazza una bandiera «E
 | Doppio clic sulla mappa | Mette la taglia adatta a quel punto |
 | Clic sulla minimappa | Va in quel punto |
 | Puntatore fermo sulla minimappa | Spiega i segni: gli eroi sono quadrati, i mostri croci, una cornice indica un luogo sotto attacco |
+| Puntatore fermo su un edificio, un eroe o un mostro | Mostra la spiegazione; resta finché il puntatore è lì |
 | Clic sull'oro | Apre la panoramica del regno |
 | Clic sul riquadro degli obiettivi | Mostra di nuovo l'ultimo messaggio del tutorial |
 | Clic su un'icona del bordo sinistro o destro | Apre quella pagina; un altro clic la chiude |
@@ -172,6 +173,8 @@ Vengono estratti tre editti. Scegline uno o nessuno. Vale per tutta la partita.
 | La scuola della spada | Gli eroi ottengono il 50% di XP in più dalle uccisioni. | In tutta la partita puoi comprare solo 6 ricerche. |
 | Tetti bassi | Costruire altri edifici dello stesso tipo non costa più di prima. | Gli edifici non si possono migliorare. Il castello sì. |
 <!-- opening-edicts:end -->
+
+L'editto scelto è scritto accanto a «Gioca». Se non ne scegli uno, c'è scritto «Nessun editto».
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Regnare come il re

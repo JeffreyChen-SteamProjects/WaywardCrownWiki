@@ -39,6 +39,7 @@ Xây một Doanh trại và chờ Chiến binh đầu tiên. Sau đó cắm cờ
 | Nhấp đúp lên bản đồ | Đặt loại lệnh treo thưởng hợp với chỗ đó |
 | Nhấp vào bản đồ nhỏ | Nhảy tới chỗ đó |
 | Rê chuột lên bản đồ nhỏ | Xem giải thích các dấu: ô vuông là anh hùng, dấu cộng là quái vật, có khung là nơi đang bị tấn công |
+| Rê chuột lên công trình, anh hùng hoặc quái vật | Xem giải thích; còn để chuột ở đó thì còn hiện |
 | Nhấp vào số vàng | Mở tổng quan vương quốc |
 | Nhấp vào khung mục tiêu | Đọc lại tin nhắn hướng dẫn cuối cùng |
 | Nhấp vào biểu tượng ở mép trái hoặc phải | Mở trang đó, nhấp lần nữa để đóng |
@@ -172,6 +173,8 @@ Rút ba chiếu chỉ. Chọn một hoặc không chọn. Chiếu chỉ có hi�
 | Học từ lưỡi kiếm | Anh hùng được thêm 50% XP khi giết địch. | Cả ván chỉ mua được 6 nghiên cứu. |
 | Mái thấp | Xây thêm công trình cùng loại không bị đắt lên. | Công trình không nâng cấp được, lâu đài thì vẫn được. |
 <!-- opening-edicts:end -->
+
+Chiếu chỉ bạn chọn được ghi bên cạnh nút “Chơi”. Nếu không chọn, ở đó ghi “Không ban chiếu”.
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Việc của nhà vua

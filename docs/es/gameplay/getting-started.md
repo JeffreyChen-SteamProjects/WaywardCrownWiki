@@ -39,6 +39,7 @@ Construye un Cuartel y espera al primer Guerrero. Luego pon una bandera de explo
 | Doble clic en el mapa | Poner la misión que encaja con lo que hay allí |
 | Clic en el minimapa | Ir a ese lugar |
 | Pasar el ratón por el minimapa | Ver qué significan las marcas: los héroes son cuadrados, los monstruos son cruces y un marco es un lugar atacado |
+| Pasar el ratón por un edificio, un héroe o un monstruo | Ver su explicación; se queda mientras el ratón siga ahí |
 | Clic en el oro | Abrir el resumen del reino |
 | Clic en el cuadro de objetivos | Volver a leer el último mensaje del tutorial |
 | Clic en un icono del borde izquierdo o derecho | Abrir esa página; otro clic la cierra |
@@ -172,6 +173,8 @@ Se sacan tres edictos. Elige uno o ninguno. Vale para toda la partida.
 | La escuela de la espada | Los héroes ganan un 50% más de EXP al matar. | Solo puedes comprar 6 investigaciones en toda la partida. |
 | Tejados bajos | Construir más del mismo tipo ya no sube el precio. | Los edificios no se pueden mejorar. El castillo sí. |
 <!-- opening-edicts:end -->
+
+El edicto elegido aparece junto a «Jugar». Si no eliges ninguno, pone «Sin edicto».
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Reinar como el rey

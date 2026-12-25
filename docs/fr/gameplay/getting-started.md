@@ -39,6 +39,7 @@ Construisez une Caserne et attendez le premier Guerrier. Placez ensuite un drape
 | Double-clic sur la carte | Poser la prime qui convient à cet endroit |
 | Clic sur la mini-carte | Aller à cet endroit |
 | Survoler la mini-carte | Voir ce que veulent dire les marques : les héros sont des carrés, les monstres des croix, un cadre est un lieu attaqué |
+| Survoler un bâtiment, un héros ou un monstre | Voir son explication ; elle reste tant que la souris y est |
 | Clic sur l'or | Ouvrir la vue d'ensemble du royaume |
 | Clic sur le cadre des objectifs | Relire le dernier message du tutoriel |
 | Clic sur une icône du bord gauche ou droit | Ouvrir cette page ; un autre clic la ferme |
@@ -172,6 +173,8 @@ Trois édits sont tirés. Prenez-en un ou aucun. Il vaut pour toute la partie.
 | L'école de l'épée | Les héros gagnent 50 % d'XP en plus en tuant. | Vous ne pouvez acheter que 6 recherches dans toute la partie. |
 | Toits bas | Construire plusieurs bâtiments du même type n'augmente plus leur prix. | Les bâtiments ne peuvent pas être améliorés. Le château, si. |
 <!-- opening-edicts:end -->
+
+L'édit choisi est écrit à côté de « Jouer ». Sans choix, il y est écrit « Aucun édit ».
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Régner en roi

@@ -39,6 +39,7 @@ Build a Barracks and wait for the first Warrior. Then place an Explore flag at t
 | Double-click the map | Post the bounty that fits what is there |
 | Click the minimap | Jump there |
 | Hover over the minimap | See its marks explained: heroes are squares, monsters are crosses, a ring is a place under attack |
+| Hover over a building, a hero or a monster | See its tip; it stays while the mouse does |
 | Click the gold | Open the kingdom overview |
 | Click the goals box | Read the tutorial's last message again |
 | Click an icon on the left or right edge | Open that page; click it again to close it |
@@ -172,6 +173,8 @@ Three edicts are drawn. Take one or none. It lasts the whole game.
 | Taught by the Sword | Heroes get 50% more XP from kills. | You can buy only 6 studies in the whole game. |
 | Low Roofs | Building more of the same kind no longer costs more. | Buildings can't be upgraded. The castle still can. |
 <!-- opening-edicts:end -->
+
+The edict you took is written next to **Play**. If you took none, it says “No edict”.
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Ruling as the king

@@ -39,6 +39,7 @@ Construa um Quartel e espere o primeiro Guerreiro. Depois ponha uma bandeira “
 | Clique duplo no mapa | Colocar a recompensa que combina com o que está ali |
 | Clique no minimapa | Ir para aquele lugar |
 | Passar o mouse sobre o minimapa | Ver o que as marcas significam: heróis são quadrados, monstros são cruzes, uma moldura é um lugar sob ataque |
+| Passar o mouse sobre um prédio, um herói ou um monstro | Ver a explicação; ela fica enquanto o mouse estiver ali |
 | Clique no ouro | Abrir a visão geral do reino |
 | Clique na caixa de objetivos | Reler a última mensagem do tutorial |
 | Clique em um ícone da borda esquerda ou direita | Abrir aquela página; outro clique fecha |
@@ -172,6 +173,8 @@ Três éditos são sorteados. Escolha um ou nenhum. Vale para a partida toda.
 | A escola da espada | Os heróis ganham 50% mais XP por abates. | Você só pode comprar 6 pesquisas na partida toda. |
 | Telhados baixos | Construir mais do mesmo tipo não fica mais caro. | As construções não podem ser melhoradas. O castelo, sim. |
 <!-- opening-edicts:end -->
+
+O édito escolhido aparece ao lado de “Jogar”. Se você não escolher nenhum, aparece “Sem édito”.
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Reinar como o rei

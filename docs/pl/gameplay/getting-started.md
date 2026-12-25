@@ -39,6 +39,7 @@ Zbuduj Koszary i poczekaj na pierwszego Wojownika. Potem postaw flagę „Zbadaj
 | Dwuklik na mapie | Wystawia zlecenie pasujące do tego miejsca |
 | Klik na minimapę | Przenosi widok w to miejsce |
 | Kursor nad minimapą | Objaśnia znaki: kwadraty to bohaterowie, krzyżyki to potwory, a kółko to atakowane miejsce |
+| Kursor nad budynkiem, bohaterem lub potworem | Pokazuje opis; zostaje, dopóki kursor tam jest |
 | Klik na złoto | Otwiera przegląd królestwa |
 | Klik na ramkę celów | Pokazuje jeszcze raz ostatnią wiadomość samouczka |
 | Klik na ikonę przy lewej lub prawej krawędzi | Otwiera stronę, drugi klik ją zamyka |
@@ -172,6 +173,8 @@ Losowane są trzy edykty. Wybierz jeden albo żaden. Działa przez całą grę.
 | Szkoła miecza | Bohaterowie dostają o 50% więcej PD za zabite potwory. | Badań w całej grze: najwyżej 6. |
 | Niskie dachy | Kolejne budynki tego samego rodzaju nie drożeją. | Budynków nie można ulepszać. Zamek nadal można. |
 <!-- opening-edicts:end -->
+
+Wybrany edykt jest zapisany obok przycisku „Graj”. Bez wyboru widać tam „Bez edyktu”.
 
 <!-- court:begin (written by tools/court_docs.py; do not edit) -->
 ### Rządy króla
