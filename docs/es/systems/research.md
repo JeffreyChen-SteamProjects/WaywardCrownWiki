@@ -57,9 +57,9 @@ La investigación se compra en el edificio al que pertenece: la de una clase en 
 | Refugio de Bestias | 1 | **Saber de Sendas** | Todas las clases | 300 | Los héroes exploran un 15% más lejos del castillo. |
 | Refugio de Bestias | 1 | **Remedios de Hierbas** | Todas las clases | 350 | Las posadas y el templo vuelven a curar a velocidad completa. |
 | Refugio de Bestias | 1 | **Pieles de bestia** | Guardián de Bestias | 300 | Guardián de Bestias: +3 de DEF. |
-| Refugio de Bestias | 1 | **Adiestramiento de manada** | Guardián de Bestias | 450 | Los sabuesos, osos y halcones vivos del Guardián de Bestias ganan +2 ATQ mientras su amo viva. Sin invocaciones extra ni cambio de mantenimiento. |
+| Refugio de Bestias | 1 | **Adiestramiento de manada** | Guardián de Bestias | 450 | Los sabuesos, osos y halcones vivos del Guardián de Bestias ganan +2 ATQ mientras su amo viva. Sin invocaciones extra. |
 | Refugio de Bestias | 1 | **Guardia de bestias** | Guardián de Bestias | 300 | Guardián de Bestias: +3 DEF. |
-| Cripta | 1 | **Pacto Sepulcral** | Todas las clases | 350 | El mantenimiento de los guardias invocados se reduce a la mitad. |
+| Cripta | 1 | **Pacto Sepulcral** | Todas las clases | 350 | Los esqueletos se alzan con un 25% más de salud. |
 | Cripta | 1 | **Atadura de Médula** | Todas las clases | 400 | Cada Osario mantiene 1 guardia adicional. |
 | Cripta | 1 | **Tomos prohibidos** | Nigromante | 300 | Nigromante: +5 de ATQ. |
 | Alguacilazgo | 1 | **Padrón Fiscal** | Todas las clases | 300 | Las cajas de los edificios guardan un 50% más de oro. |

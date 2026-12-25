@@ -56,7 +56,7 @@ Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad dreh
 | K / C | Königreichsübersicht / Chronik |
 | L | Die Verzeichnisse: jeder Held, der Bautrupp, jede Gilde, jede Arbeit und die Einnahmen jedes Gebäudes, mit Filtern |
 | I | Ausgewählt: was du angeklickt hast, wie es steht, was ihm fehlt und was du damit tun kannst (*Details zeigen* klappt alle Werte auf) |
-| N | Die Chronik bei den Ereignissen im Königreich |
+| N | Entscheidungen: was auf deine Antwort wartet |
 | V | Beutekammer |
 | J | Die Chronik beim Ereignisprotokoll |
 | X | Gefallene Helden |
@@ -102,6 +102,81 @@ Du kannst folgende Einstellungen beim Start eines neuen Spiels anpassen:
 | Boss-Herausforderung | Häuptling Knirschzahn kommt einmal, nach 20 Minuten | Aus |
 
 Leicht und Schwer ändern nie die Lebenspunkte der Feinde: Leicht nimmt jedem Raubzug eines Unterschlupfs einen Angreifer, Schwer gibt ihm zwei mehr; in einem Kampagnenlevel, dessen Schwierigkeit im Missionsbildschirm gewählt wird, hat eine geskriptete Welle außerdem 75% oder 125% ihrer Größe, und das Level beginnt mit 125% oder 85% seines Goldes. Steht keine Gilde mehr und fehlt das Gold für eine neue, gleicht die Krone die Differenz aus (höchstens einmal alle fünf Minuten). Die Schwierigkeit legt auch fest, wie lange das Königreich Zeit hat, sich auf selbst verursachten Druck vorzubereiten, die ruhige Anfangszeit ebenso wie die Vorwarnung vor einem Rudel: 125 % der üblichen Zeit auf Leicht, 80 % auf Schwer. Die Warnung kommt immer.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Erlass zu Beginn
+
+Drei Erlasse werden gezogen. Wähle einen oder keinen. Er gilt für das ganze Spiel.
+
+| Erlass zu Beginn | + | − |
+| --- | --- | --- |
+| Offene Stadt | Helden schlagen 20 % härter zu. | Wälle und Tore können nicht gebaut werden. |
+| Ummauerte Stadt | Wälle und Tore kosten 50 % weniger und haben 2-mal so viele TP. | Pfeiltürme, Frosttürme und königliche Magietürme können nicht gebaut werden. |
+| Freier Markt | Märkte und Karawanen bringen 2.5-mal so viel Gold ein. | Die Krone erhebt keine Steuern. |
+| Eine Halle | Jede Gilde fasst 2 Helden mehr. | Von jeder Gildenart darf nur eine stehen. |
+| Enge Stadt | Gebäude kosten 25 % weniger. | Gebäude müssen höchstens 36 Felder von der Burg stehen, Handelsposten ausgenommen. |
+| Magie der Krone | Königliche Zauber kosten 50 % weniger und laden in 50 % weniger Zeit auf. | Tempel heilen keine Helden. |
+| Nachtjagd | Helden schlagen nachts 40 % härter zu. | Helden schlagen tagsüber 15 % schwächer zu. |
+| Königliche Ersparnisse | Jede Minute wächst der Schatz um 4 % seines Goldes, höchstens um 120. | Gebäude kosten 30 % mehr. |
+| Kriegsbeute | Ein zerstörtes Lager bringt 3-mal so viel Gold. | Steuern und Märkte bringen 50 % weniger ein. |
+| Wenige Flaggen | Helden schätzen die Belohnung eines Auftrags auf das 1.5-Fache. | Höchstens 2 Aufträge dürfen zugleich ausstehen. |
+| Nur Veteranen | Helden treten mit Stufe 3 bei. | Gilden brauchen 2-mal so lange zum Anwerben. |
+| Lehre des Schwertes | Helden erhalten 50 % mehr Erfahrung für Tötungen. | Im ganzen Spiel können nur 6 Forschungen gekauft werden. |
+| Niedrige Dächer | Weitere Gebäude derselben Art werden nicht teurer. | Gebäude können nicht ausgebaut werden, die Burg schon. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Als König regieren
+
+Nur im freien Spiel. Der König ist nie zu sehen: Er gibt Befehle und Antworten.
+
+- **Dein Königreich**: Vor dem Spiel gibst du dem Königreich einen Namen und eine Flagge; alle Flaggen der Stadt tragen diese Farbe. Meldungen, Spielstände und die Auswertung verwenden diesen Namen.
+- **Zum Ritter schlagen (20 Ansehen)**: Ein Ritter erhält jede Minute 8 Gold aus der Schatzkammer und übernimmt eher Verteidigungsflaggen, entscheidet aber weiter selbst. Helden derselben Klasse auf dieser oder höherer Stufe: Groll +20. Die Burg hat pro Stufe Platz für einen Ritter.
+- **Königserlass**: Die erste Gesetzesänderung ist kostenlos, jede weitere kostet 15 Ansehen. Ein Gesetz gilt erst, wenn der Herold es auf dem Platz verlesen hat.
+- **Königlicher Herold**: Bringt neue Gesetze und Ritterschläge des Königs auf den Platz und verliest sie. Kehrt zur Burg um, wenn Monster nahe sind.
+- **Jemand möchte den König sprechen**: Tagsüber kommt etwa alle 5 Minuten ein Bewohner zur Burg, bittet um etwas und wartet 2 Minuten auf deine Antwort. Das Spiel hält nicht an, und keine Antwort kostet nichts. Die Namen in der Tabelle sind Beispiele. Antworte auf der Seite „Königreich“ oder wähle den Bewohner auf der Karte aus.
+
+| Der Bewohner fragt | Deine drei Antworten |
+| --- | --- |
+| Kaserne und Handelsgilde wollen dasselbe Geld. Wer soll es bekommen? | **Das Geld geht an: Kaserne**: Gold −120 · Kaserne: Rückhalt +2 (Rivale: Handelsgilde) · Handelsgilde: Groll der Helden +10<br>**Das Geld geht an: Handelsgilde**: Gold −120 · Handelsgilde: Rückhalt +2 (Rivale: Kaserne) · Kaserne: Groll der Helden +10<br>**Keiner bekommt es**: Kaserne: Groll der Helden +5 · Handelsgilde: Groll der Helden +5 |
+| Auf dem Markt läuft es schlecht. Können wir diesmal weniger Steuern zahlen? | **Diesmal keine Steuern**: Handelsgilde: Rückhalt +2 (Rivale: Kaserne)<br>**Diesmal die halben Steuern**: Handelsgilde: Rückhalt +1 (Rivale: Kaserne)<br>**Die Steuern bleiben**: Ansehen −3 |
+| Goblinlager ist zu nah an unseren Häusern. Nachts traut sich niemand hinaus. | **Ich verspreche, es zu zerstören**: Goblinlager muss in 10 Minuten zerstört sein. Gehalten: Ansehen +20. Gebrochen: Ansehen −15, Groll aller Helden +10<br>**Ich bezahle sofort Helden dafür**: Goblinlager: Töten-Flagge (100 Gold)<br>**Jetzt nicht**: Ansehen −3 |
+| Manche in der Stadt hungern. Der Tempel will Brot verteilen, hat aber zu wenig Geld. | **Viel geben**: Gold −150 · Ansehen +12 · Tempel: Rückhalt +2 (Rivale: Magierturm)<br>**Etwas geben**: Gold −60 · Ansehen +5 · Tempel: Rückhalt +1 (Rivale: Magierturm)<br>**Dafür ist kein Geld da**: Ansehen −3 |
+| Die Maurer wollen jetzt Geld für Steine. Die nächsten Gebäude werden dafür billiger. | **Eine große Summe zahlen**: Gold −200 · die nächsten Gebäude kosten insgesamt 300 Gold weniger<br>**Eine kleine Summe zahlen**: Gold −100 · die nächsten Gebäude kosten insgesamt 140 Gold weniger<br>**Nein, danke**: kein Gewinn, kein Verlust |
+| Ein fremder Händler möchte auf dem Markt handeln. Was sagt der König? | **Alle seine Tränke kaufen**: Gold −100 · jeder Held erhält 1 Trank mehr<br>**Sein Geld nehmen und ihn handeln lassen**: Gold +90 · Groll aller Helden +6<br>**Ihn wegschicken**: kein Gewinn, kein Verlust |
+| Alle sind müde. Der Wirt möchte ein Fest geben. | **Ein großes Fest geben**: Gold −120 · Groll aller Helden −20 · die Stadt feiert 3 Min.<br>**Ein kleines Fest geben**: Gold −50 · Groll aller Helden −8 · die Stadt feiert 1 Min.<br>**Jetzt ist nicht die Zeit dafür**: kein Gewinn, kein Verlust |
+| Wir haben einen Dieb gefasst. Was soll mit ihm geschehen? | **Er zahlt eine Strafe**: Gold +60 · Ansehen −3<br>**Er arbeitet auf den Baustellen**: die nächsten Gebäude kosten insgesamt 50 Gold weniger<br>**Den Schaden ersetzen und ihn gehen lassen**: Gold −40 · Ansehen +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Briefe an den König
+
+Der erste Brief kommt nach etwa 6 Minuten, danach alle 4 bis 5 Minuten einer. Jeder wartet 2 Minuten auf deine Antwort, und nicht zu antworten kostet nichts. Solange Feinde deine Burg oder deine Gebäude angreifen, kommt kein neuer Brief, und die Zeit steht still. Höchstens 3 Dinge warten gleichzeitig auf dich. Der Knopf unter deinem Gold zeigt, wie viele warten; ein Klick öffnet sie auf der Seite „Entscheidungen“, wo du antwortest. Soll das Spiel anhalten, wenn ein Brief kommt, schalte in den Einstellungen „Pausieren, wenn ein Brief oder eine Bitte kommt“ ein.
+
+- Zwei Nachbarreiche, Graustein und Klarwasser, schreiben ebenfalls und merken sich deine Antworten. Mögen sie dich, bieten sie Handel an und leihen dir später Soldaten. Mögen sie dich nicht, bitten sie um Gold. Sie greifen dich nie an.
+- Ihr Gesandter bringt den Brief zu Fuß zur Burg, und deine 2 Minuten beginnen erst mit der Ankunft. Töten Monster den Gesandten unterwegs, kommt der Brief nicht an, und du verlierst nichts.
+- Im freien Spiel kommen diese Ereignisse als Briefe zu dir: Königliche Kreditanfrage, Ausländischer Auftrag, Wanderklinik, Erntemarkt, Besuchende Konkurrenzgilde, Ein alter Freund, Heimatbesuch, Heldenturnier, Auftrag des Barden, Die letzte Expedition eines Veteranen, Verlorenes Familienwappen, Streit um Gildenideale, Lehrmeister zu Besuch, Duellgesandter.
+- Im Tutorial kannst du im Kapitel „Stadtgestaltung und Briefe“ üben, einen Brief zu beantworten.
+- Die Summen unten sind Beispiele für eine Burg der Stufe 1; mit einer größeren Burg steigen sie.
+
+| Wer schreibt und worum es geht | Deine drei Antworten |
+| --- | --- |
+| **Das Schatzamt**: Ein Händler hat lange keine Steuern gezahlt. Sollen wir der Sache nachgehen? | **Jemanden bezahlen, der nachforscht**: Gold −50 · in 3 Minuten kommen 170 Gold zurück<br>**Gleich eine Geldstrafe**: Gold +80 · Ansehen −4<br>**Diesmal nicht**: Ansehen +5 |
+| **Das Schatzamt**: In der Schatzkammer liegt viel Gold. Sollen wir etwas davon verwenden? | **An die Helden verteilen**: die Schatzkammer verteilt 250 Gold an alle Helden · Groll aller Helden −12<br>**Dem Markt leihen**: Gold −300 · in 6 Minuten kommen 390 Gold zurück<br>**Vorerst behalten**: kein Gewinn, kein Verlust |
+| **Die Händler des Marktes**: Die Geschäfte laufen schlecht. Dürfen wir jetzt weniger Steuern zahlen und es später nachholen? | **Diesmal gar nichts zahlen**: der Markt zahlt 200 Gold weniger Steuern · in 5 Minuten kommen 260 Gold zurück<br>**Jetzt die Hälfte zahlen**: der Markt zahlt 100 Gold weniger Steuern · in 5 Minuten kommen 130 Gold zurück<br>**Zahlen wie immer**: Ansehen −3 |
+| **Tempel**: 2 Helden sind verwundet, und dem Tempel fehlt Medizin. | **Die Schatzkammer zahlt alles**: Gold −50 · verwundete Helden erhalten 100 % ihrer Gesundheit zurück<br>**Die Schatzkammer zahlt die Hälfte**: Gold −24 · verwundete Helden erhalten 50 % ihrer Gesundheit zurück<br>**Jetzt kein Gold dafür**: kein Gewinn, kein Verlust |
+| **Schmiede**: Viele Helden haben alte Waffen und Rüstungen. Sollen wir neue machen? | **Neue für alle**: Gold −360 · 6 Helden bekommen eine bessere Waffe oder Rüstung<br>**Nur für die mit den ältesten**: Gold −120 · 2 Helden bekommen eine bessere Waffe oder Rüstung<br>**Jetzt nicht**: kein Gewinn, kein Verlust |
+| **Bibliothek**: In der Bibliothek möchte man eine Forschung früher beenden und bittet den König, sie zu bezahlen: Verstärkte Mauern. | **Jetzt bezahlen**: Gold −187 · Forschung in 3 Minuten fertig: Verstärkte Mauern<br>**Bezahlen, wenn sie fertig ist**: Forschung in 6 Minuten fertig: Verstärkte Mauern; dann 225 Gold zahlen<br>**Nein, danke**: kein Gewinn, kein Verlust |
+| **Leitung der Gilde (Kaserne)**: Mira und Theo sagen beide, die Beute gehöre ihnen. Bitte entscheide. | **Mira soll sie bekommen**: Mira erhält 60 Gold · Groll von Theo +12<br>**Jedem die Hälfte**: Mira erhält 30 Gold · Theo erhält 30 Gold<br>**Beide bekommen sie, die Schatzkammer zahlt**: Gold −60 · Mira erhält 60 Gold · Theo erhält 60 Gold · Groll von Mira −10 · Groll von Theo −10 |
+| **Die Gildenleitungen**: Die Flaggen zahlen zu wenig, und die Helden wollen nicht losziehen. | **Für jede Flagge mehr zahlen**: 2 Flaggen zahlen je 30 Gold mehr, zusammen 60 Gold<br>**Einmal eine Zulage zahlen**: die Schatzkammer verteilt 20 Gold an alle Helden · Groll aller Helden −6<br>**Nicht mehr Gold**: Groll aller Helden +5 |
+| **Leitung zweier Gilden (Kaserne, Handelsgilde)**: Unsere zwei Gilden wollen gemeinsam angreifen: Goblinlager. Bitte stelle die Belohnung. | **Die Schatzkammer zahlt die ganze Belohnung**: Goblinlager: Töten-Flagge (180 Gold) · Kaserne: Groll der Helden −6 · Handelsgilde: Groll der Helden −6<br>**Die Schatzkammer zahlt die Hälfte**: Goblinlager: Töten-Flagge (90 Gold)<br>**Kein Gold dafür**: kein Gewinn, kein Verlust |
+| **Leitung der Gilde (Kaserne)**: Mira hat viele Monster besiegt. Bitte schlage Mira zum Ritter. | **Versprochen**: Mira in 5 Minuten zum Ritter schlagen (20 Ansehen). Gehalten: Groll aller Helden −10. Nicht gehalten: Groll von Mira +25<br>**Lieber eine Zulage zahlen**: Gold −60 · Mira erhält 60 Gold · Groll von Mira −8<br>**Nein**: Groll von Mira +5 |
+| **Klarwasser**: Wir schicken dir einige Tränke. Wir möchten, dass sich unsere Königreiche gut verstehen. | **Annehmen und ein Geschenk zurückschicken**: Gold −60 · jeder Held erhält 1 Trank mehr · Freundschaft mit Klarwasser +2<br>**Annehmen**: jeder Held erhält 1 Trank mehr<br>**Zurückschicken**: Freundschaft mit Klarwasser −1 |
+| **Klarwasser**: Wir haben nahe deiner Burg einen Monsterhort gesehen. Willst du wissen, wo? | **Bezahlen und es erfahren**: Gold −50 · der Hort wird auf der Karte gezeigt<br>**Nur danken**: Freundschaft mit Klarwasser +1<br>**Nicht beachten**: kein Gewinn, kein Verlust |
+| **Klarwasser**: Wir möchten mit dir handeln. Du zahlst jetzt eine Summe, und wir zahlen in Teilen zurück. | **Zustimmen**: Gold −100 · Klarwasser zahlt alle 2 Minuten 40 Gold, 5-mal · Freundschaft mit Klarwasser +1<br>**Mehr verlangen**: Gold −100 · Klarwasser zahlt alle 2 Minuten 60 Gold, 5-mal · Freundschaft mit Klarwasser −2<br>**Ablehnen**: Freundschaft mit Klarwasser −1 |
+| **Graustein**: Uns fehlt gerade Gold. Bitte gib uns etwas. | **Alles geben**: Gold −160 · Freundschaft mit Graustein +3<br>**Die Hälfte geben**: Gold −80 · Freundschaft mit Graustein +1<br>**Nichts geben**: Ansehen +5 · Freundschaft mit Graustein −1 |
+| **Klarwasser**: Wir können dir Soldaten zur Hilfe schicken. Du zahlst nur ihre Reise. | **Um 3 Soldaten bitten**: Gold −90 · Klarwasser schickt 3 Soldaten, die 5 Minuten helfen<br>**Um 1 Soldaten bitten**: Gold −30 · Klarwasser schickt 1 Soldaten, die 5 Minuten helfen<br>**Nein, danke**: kein Gewinn, kein Verlust |
+<!-- letters:end -->
 
 ## Weiterlesen
 

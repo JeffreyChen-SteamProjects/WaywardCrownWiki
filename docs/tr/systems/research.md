@@ -57,9 +57,9 @@ Araştırma ait olduğu binada satın alınır: bir sınıfınki loncasında, in
 | Hayvan Ocağı | 1 | **İz Bilgisi** | Tüm Sınıflar | 300 | Kahramanlar şatodan %15 daha uzağı keşfeder. |
 | Hayvan Ocağı | 1 | **Şifalı Otlar** | Tüm Sınıflar | 350 | Hanlar ve tapınak yeniden tam hızda iyileştirir. |
 | Hayvan Ocağı | 1 | **Canavar postları** | Hayvan Bekçisi | 300 | Hayvan Bekçisi: +3 Savunma. |
-| Hayvan Ocağı | 1 | **Sürü eğitimi** | Hayvan Bekçisi | 450 | Hayvan Bekçisi hayattayken yaşayan köpekleri, ayıları ve şahinleri +2 saldırı kazanır. Ek çağrı ya da bakım değişikliği yok. |
+| Hayvan Ocağı | 1 | **Sürü eğitimi** | Hayvan Bekçisi | 450 | Hayvan Bekçisi hayattayken yaşayan köpekleri, ayıları ve şahinleri +2 saldırı kazanır. Ek çağrı yok. |
 | Hayvan Ocağı | 1 | **Canavar muhafızı** | Hayvan Bekçisi | 300 | Hayvan Bekçisi: +3 savunma. |
-| Kripta | 1 | **Mezar Antlaşması** | Tüm Sınıflar | 350 | Çağrılmış muhafızların bakım masrafı yarıya iner. |
+| Kripta | 1 | **Mezar Antlaşması** | Tüm Sınıflar | 350 | İskeletler %25 daha fazla canla kalkar. |
 | Kripta | 1 | **İlik Bağı** | Tüm Sınıflar | 400 | Her Kemiklik 1 ek muhafız daha destekler. |
 | Kripta | 1 | **Yasak kitaplar** | Ölüm Büyücüsü | 300 | Ölüm Büyücüsü: +5 Saldırı. |
 | Zabıta Konağı | 1 | **Vergi Defterleri** | Tüm Sınıflar | 300 | Bina kasaları %50 daha fazla altın tutar. |

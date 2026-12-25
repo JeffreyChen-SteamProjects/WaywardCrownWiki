@@ -134,6 +134,19 @@ Przy awansie na wyższy poziom rosną statystyki główne i poboczne oraz HP.
 
 **Drzewko umiejętności**: umiejętności klasy tworzą drzewko, a nie stałą liczbę miejsc: każda umiejętność ma poziom, na którym się jej uczy, i może wymagać wcześniej innych, a drzewko jest tak duże, ile umiejętności ma jego klasa. Bohater uczy się każdej umiejętności, na którą pozwalają jego poziom i to, czego już się nauczył. Jego panel pokazuje drzewko: pogrubione to, co ma, szare to, co dopiero przyjdzie, z poziomem, na którym przyjdzie, każda pod umiejętnością, której wymaga. Umiejętności oznaczonej (aktywna) bohater używa sam; pozostałe zmieniają jego liczby na stałe. Wszystkie umiejętności aktywne każdej klasy są dostępne od poziomu 1. Ich skuteczność rośnie z 50% do 75% na poziomie 4 i do 100% na poziomie 7. Czas odnowienia się nie zmienia.
 
+## Wydawanie renomy
+
+Tabliczka w lewym górnym rogu pokazuje renomę, którą możesz wydać, i twoją rangę. Ranga zależy od całej zdobytej renomy, więc wydawanie nigdy jej nie obniża. Kupić można cztery rzeczy:
+
+| Co | Cena | Działanie |
+|----|------|-----------|
+| **Wezwij weterana** | 40 renomy | Bohater od razu dołącza do gildii, 2 poziomy poniżej twojego najlepszego bohatera (co najmniej poziom 3, najwyżej poziom 10). Gildia musi mieć wolne miejsce. |
+| **Wybierz cechę następnego rekruta** | 20 renomy | Losuje 3 cechy, z których wybierasz jedną dla następnego rekruta gildii. Dopóki nie wybierzesz, gildia nikogo nie przyjmuje, a na raz może czekać tylko jeden wybór. |
+| **Królewskie wezwanie** | 15 renomy | Zlecenie mocniej przyciąga bohaterów aż do końca, raz na zlecenie. Bohaterowie nadal decydują sami: nie wezmą zbyt niebezpiecznego ani zbyt słabo płatnego. |
+| **Wskrzeszenie za renomę** | 25 renomy + 500 zł | Przywraca poległego bohatera za połowę zwykłej ceny w złocie. |
+
+Wybierz gildię, zlecenie lub poległego bohatera, aby zobaczyć przycisk. Szary przycisk mówi, czego brakuje. Przyciski pojawiają się, gdy zdobędziesz łącznie 15 renomy. Strona królestwa wymienia, co można kupić, i prowadzi do każdego miejsca, w którym można to zrobić.
+
 ## Własne życie bohaterów
 
 Bohater, który nie ma nic do roboty, porównuje wszystko, co może zrobić, i wybiera najlepsze: zlecenie, sprawę w mieście albo eksplorację.
@@ -154,7 +167,7 @@ Bohater, który nie ma nic do roboty, porównuje wszystko, co może zrobić, i w
 
 Buntownicy, zdrajcy i ludzcy szpiedzy używają tych samych klas, poznanych umiejętności, wyposażenia i mikstur co zwerbowani bohaterowie. Walczą i wspierają zgodnie z relacjami frakcji, korzystają z ograniczonych funduszy i zapasów swojej gildii oraz odpoczywają w ocalałym obozie. Zdrajca zachowuje imię i historię; frakcja nierozpoznanego szpiega pozostaje nieznana. Obcy bohaterowie nie korzystają z badań ani miejsc rekrutacji Korony. Pędzel bohaterów w edytorze pozwala umieszczać bohaterów Korony, przyjaznych, neutralnych lub wrogich.
 
-**Niedźwiedź brunatny · Jastrząb łowiecki** — Przyzywa ogara. Od poziomu 8 wybiera zwinnego jastrzębia przeciw strzelcom, mocnego niedźwiedzia przeciw ciężkiej zbroi lub grupom od trzech, inaczej ogara. Wspólny limit mapy wynosi 12 przyzwanych. Podążają za właścicielem po dostępnej ziemi, bez utrzymania i łupów, nie przechodzą do kolejnej misji.
+**Niedźwiedź brunatny · Jastrząb łowiecki** — Przyzywa ogara. Od poziomu 8 wybiera zwinnego jastrzębia przeciw strzelcom, mocnego niedźwiedzia przeciw ciężkiej zbroi lub grupom od trzech, inaczej ogara. Podążają za właścicielem po dostępnej ziemi, bez łupów, nie przechodzą do kolejnej misji.
 
 ### Trwali towarzysze
 

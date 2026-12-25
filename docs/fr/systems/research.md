@@ -57,9 +57,9 @@ La recherche s'achète dans le bâtiment auquel elle appartient : celle d'une cl
 | Pavillon des bêtes | 1 | **Science des pistes** | Toutes les classes | 300 | Les héros explorent 15 % plus loin du château. |
 | Pavillon des bêtes | 1 | **Remèdes d'herboriste** | Toutes les classes | 350 | Les auberges et le temple soignent de nouveau à pleine vitesse. |
 | Pavillon des bêtes | 1 | **Peaux de bête** | Gardien des bêtes | 300 | Gardien des bêtes : +3 de DÉF. |
-| Pavillon des bêtes | 1 | **Dressage de meute** | Gardien des bêtes | 450 | Les chiens, ours et faucons vivants du Gardien des bêtes gagnent +2 ATQ tant que leur maître vit. Aucun changement de nombre ni d'entretien. |
+| Pavillon des bêtes | 1 | **Dressage de meute** | Gardien des bêtes | 450 | Les chiens, ours et faucons vivants du Gardien des bêtes gagnent +2 ATQ tant que leur maître vit. Aucune invocation supplémentaire. |
 | Pavillon des bêtes | 1 | **Garde bestiale** | Gardien des bêtes | 300 | Gardien des bêtes : +3 DÉF. |
-| Crypte | 1 | **Pacte des tombes** | Toutes les classes | 350 | L'entretien des gardes invoqués est réduit de moitié. |
+| Crypte | 1 | **Pacte des tombes** | Toutes les classes | 350 | Les squelettes se relèvent avec 25 % de vie en plus. |
 | Crypte | 1 | **Lien de moelle** | Toutes les classes | 400 | Chaque Ossuaire peut entretenir 1 garde supplémentaire. |
 | Crypte | 1 | **Grimoires interdits** | Nécromancien | 300 | Nécromancien : +5 d'ATQ. |
 | Prévôté | 1 | **Rôles d'impôt** | Toutes les classes | 300 | Les caisses des bâtiments contiennent 50 % d'or en plus. |

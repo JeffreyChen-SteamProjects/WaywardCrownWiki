@@ -82,9 +82,25 @@ Bản đồ Chế độ tự do được tạo ngẫu nhiên mỗi lần:
 
 1. Địa hình được bố trí
 2. Vùng đất được định độ cao: núi cao dần từ chân lên giữa dãy, đồi leo dần về phía dãy núi mà nó bao quanh, và sườn dốc được làm mượt, nên vùng cao trông như sườn dốc chứ không phải những bậc thang. Màn chơi có bản đồ không kèm độ cao riêng (phần hướng dẫn, vương quốc của bản Demo, các chuyến viễn chinh) cũng lấy độ cao từ địa hình theo cùng cách đó. Công trình dựng trên sườn dốc hay trên núi đứng trên nền được san phẳng ở độ cao trung bình của khu đất.
-3. Lâu đài và khu vực Thị trấn của nó được đặt tại một điểm ngẫu nhiên trong nửa trung tâm bản đồ
+3. Lâu đài và khu vực Thị trấn của nó được đặt tại một điểm ngẫu nhiên trong nửa trung tâm bản đồ (các địa hình khác đặt theo quy tắc riêng)
 4. Rương kho báu được rải khắp vùng hoang dã: 250 rương trên bản đồ 1000 × 1000 ô, ít hơn trên bản đồ nhỏ hơn theo tỉ lệ diện tích, không bao giờ dưới 10
 5. Căn cứ kẻ thù được đặt xa Lâu đài
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Địa hình
+
+| Địa hình | |
+| --- | --- |
+| Ngẫu nhiên | Khi bắt đầu, một trong tám địa hình được rút ngẫu nhiên. |
+| Đất trống trải | Kẻ địch có thể đến từ mọi phía. |
+| Đảo | Lâu đài nằm trên đảo. Chỉ qua được bằng ba hoặc bốn dải đất nối. |
+| Đèo núi | Dãy núi chia đôi bản đồ và chỉ có một con đèo. Các đợt xâm lược chỉ đến từ phía bên kia. |
+| Sông lớn | Con sông chia đôi bản đồ. Chỉ qua được ở ba chỗ nước cạn. |
+| Thung lũng | Lâu đài nằm giữa hai dãy núi. Chỉ ra vào được ở hai đầu thung lũng. |
+| Bờ biển | Sau lâu đài là biển. Không xây được trên biển và không có kẻ địch đến từ biển. |
+| Đầm lầy | Phần lớn bản đồ là đầm lầy và ao, đi trong đầm lầy rất chậm. Có năm con đường khô từ lâu đài ra rìa bản đồ. |
+| Sa mạc | Cát và đá phủ kín bản đồ, đi trên cát chậm hơn. Rừng và cỏ chỉ có ở ốc đảo. |
+<!-- land-shapes:end -->
 
 ## Đọc tiếp
 

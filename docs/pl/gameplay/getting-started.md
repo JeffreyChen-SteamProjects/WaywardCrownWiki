@@ -56,7 +56,7 @@ Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. K
 | K / C | Przegląd królestwa / kronika |
 | L | Rejestry: każdy bohater, ekipa, każda gildia, praca i dochód każdego budynku, z filtrami |
 | I | Wybrane: co zaznaczyłeś, jak się ma, czego mu trzeba i co możesz z tym zrobić (*Pokaż szczegóły* rozwija pełne dane) |
-| N | Kronika na wydarzeniach w królestwie |
+| N | Decyzje: co czeka na twoją odpowiedź |
 | V | Skład łupów |
 | J | Kronika na dzienniku zdarzeń |
 | X | Polegli bohaterowie |
@@ -102,6 +102,81 @@ Możesz dostosować poniższe parametry, rozpoczynając nową grę:
 | Wyzwanie z bossem | Wódz Zgrzytokieł przychodzi raz, po 20 minutach | Wyłączone |
 
 Łatwy i trudny nigdy nie zmieniają zdrowia wrogów: łatwy odejmuje jednego najeźdźcę z każdego najazdu z leża, trudny dodaje dwóch; na poziomie kampanii, którego trudność wybiera się na ekranie misji, fala ze skryptu ma ponadto 75% lub 125% swojej wielkości, a poziom zaczyna się ze 125% lub 85% swojego złota. Gdy nie ma żadnej gildii ani złota na nową, korona pokrywa różnicę (najwyżej raz na pięć minut). Trudność ustala też, ile czasu ma królestwo, by przygotować się na presje, które samo na siebie ściąga, zarówno spokojny początek, jak i ostrzeżenie przed nadejściem stada: 125% zwykłego czasu na łatwym, 80% na trudnym. Ostrzeżenie przychodzi zawsze.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Edykt na początek
+
+Losowane są trzy edykty. Wybierz jeden albo żaden. Obowiązuje przez całą grę.
+
+| Edykt na początek | + | − |
+| --- | --- | --- |
+| Otwarte miasto | Bohaterowie biją o 20% mocniej. | Nie można budować wałów ani bram. |
+| Miasto za murem | Wały i bramy kosztują o 50% mniej i mają 2 razy więcej HP. | Nie można budować wież strzelniczych, mrozu ani królewskich wież magii. |
+| Wolny targ | Targi i karawany przynoszą 2.5 razy więcej złota. | Korona nie pobiera podatków. |
+| Jeden dom | Każda gildia mieści o 2 bohaterów więcej. | Może stać tylko jedna gildia każdego rodzaju. |
+| Ciasne miasto | Budynki kosztują o 25% mniej. | Budynki muszą stać najwyżej 36 pól od zamku, z wyjątkiem faktorii. |
+| Magia korony | Zaklęcia królewskie kosztują o 50% mniej i odnawiają się w czasie krótszym o 50%. | Świątynie nie leczą bohaterów. |
+| Nocne łowy | Nocą bohaterowie biją o 40% mocniej. | Za dnia bohaterowie biją o 15% słabiej. |
+| Królewskie oszczędności | Co minutę skarbiec zyskuje 4% swojego złota, najwyżej 120. | Budynki kosztują o 30% więcej. |
+| Łupy wojenne | Zburzone legowisko daje 3 razy więcej złota. | Podatki i targi przynoszą o 50% mniej. |
+| Mało zleceń | Bohaterowie cenią złoto za zlecenie 1.5 razy wyżej. | Naraz może być najwyżej 2 zleceń. |
+| Tylko weterani | Bohaterowie przychodzą na poziomie 3. | Gildie rekrutują 2 razy dłużej. |
+| Szkoła miecza | Bohaterowie zdobywają o 50% więcej doświadczenia za zabicia. | W całej grze można kupić tylko 6 badań. |
+| Niskie dachy | Kolejne budynki tego samego rodzaju już nie drożeją. | Budynków nie można ulepszać. Zamek można. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Rządy króla
+
+Tylko w swobodnej grze. Króla nigdy nie widać: wydaje rozkazy i odpowiada.
+
+- **Twoje królestwo**: Przed grą nadajesz królestwu nazwę i wybierasz flagę; wszystkie flagi w mieście mają ten kolor. Ogłoszenia, zapisy i podsumowanie używają tej nazwy.
+- **Pasuj na rycerza (20 renomy)**: Rycerz dostaje ze skarbca 8 zł co minutę i chętniej bierze flagi obrony, ale nadal decyduje sam. Bohaterowie tej samej klasy na tym lub wyższym poziomie: żal +20. Zamek ma jedno miejsce dla rycerza na każdy poziom.
+- **Dekret królewski**: Pierwsza zmiana prawa jest darmowa, każda następna kosztuje 15 renomy. Prawo zaczyna działać, gdy herold odczyta je na placu.
+- **Królewski herold**: Zanosi na plac nowe prawa i wieści o pasowaniu na rycerzy i je odczytuje. Wraca do zamku, gdy w pobliżu są potwory.
+- **Ktoś chce się widzieć z królem**: W dzień mniej więcej co 5 min mieszkaniec idzie do zamku z prośbą i czeka na odpowiedź 2 min. Gra się nie zatrzymuje, a brak odpowiedzi nic nie kosztuje. Nazwy w tabeli to przykłady. Odpowiedz na stronie „Królestwo” albo zaznacz mieszkańca na mapie.
+
+| Mieszkaniec pyta | Twoje trzy odpowiedzi |
+| --- | --- |
+| Koszary i Gildia Kupiecka chcą tych samych pieniędzy. Kto ma je dostać? | **Pieniądze dostaje: Koszary**: złoto −120 · Koszary: poparcie +2 (rywal: Gildia Kupiecka) · Gildia Kupiecka: żal bohaterów +10<br>**Pieniądze dostaje: Gildia Kupiecka**: złoto −120 · Gildia Kupiecka: poparcie +2 (rywal: Koszary) · Koszary: żal bohaterów +10<br>**Nikt ich nie dostanie**: Koszary: żal bohaterów +5 · Gildia Kupiecka: żal bohaterów +5 |
+| Na targu słabo się sprzedaje. Czy możemy tym razem zapłacić mniejszy podatek? | **Tym razem bez podatku**: Gildia Kupiecka: poparcie +2 (rywal: Koszary)<br>**Tym razem połowa podatku**: Gildia Kupiecka: poparcie +1 (rywal: Koszary)<br>**Podatek zostaje**: renoma −3 |
+| Obóz goblinów jest za blisko naszych domów. Nocą nikt nie śmie wychodzić. | **Obiecuję, że to zniknie**: Obóz goblinów musi zniknąć w ciągu 10 minut. Dotrzymana: renoma +20. Złamana: renoma −15, żal wszystkich bohaterów +10<br>**Od razu zapłacę bohaterom**: Obóz goblinów: Flaga: Zabij (100 zł.)<br>**Nie teraz**: renoma −3 |
+| Niektórzy w mieście głodują. Świątynia chce rozdać chleb, ale brakuje jej pieniędzy. | **Daj dużo**: złoto −150 · renoma +12 · Świątynia: poparcie +2 (rywal: Wieża maga)<br>**Daj trochę**: złoto −60 · renoma +5 · Świątynia: poparcie +1 (rywal: Wieża maga)<br>**Nie ma na to pieniędzy**: renoma −3 |
+| Murarze chcą teraz pieniędzy na kamień. Następne budynki będą tańsze. | **Zapłać dużo**: złoto −200 · następne budynki będą łącznie tańsze o 300 zł<br>**Zapłać trochę**: złoto −100 · następne budynki będą łącznie tańsze o 140 zł<br>**Nie, dziękuję**: nic do zyskania ani do stracenia |
+| Obcy kupiec chce handlować na targu. Co powie król? | **Kup wszystkie jego mikstury**: złoto −100 · każdy bohater dostaje miksturę (+1)<br>**Weź pieniądze i pozwól mu handlować**: złoto +90 · żal wszystkich bohaterów +6<br>**Każ mu odejść**: nic do zyskania ani do stracenia |
+| Wszyscy są zmęczeni. Karczmarz chciałby urządzić ucztę. | **Urządź dużą**: złoto −120 · żal wszystkich bohaterów −20 · miasto świętuje przez 3 min<br>**Urządź małą**: złoto −50 · żal wszystkich bohaterów −8 · miasto świętuje przez 1 min<br>**To nie jest dobry czas**: nic do zyskania ani do stracenia |
+| Złapaliśmy złodzieja. Co z nim zrobić? | **Niech zapłaci karę**: złoto +60 · renoma −3<br>**Niech pracuje na budowach**: następne budynki będą łącznie tańsze o 50 zł<br>**Oddaj pieniądze ofierze i puść go**: złoto −40 · renoma +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Listy do króla
+
+Pierwszy list przychodzi po około 6 min, potem jeden co 4–5 min. Każdy czeka na odpowiedź 2 min, a brak odpowiedzi nic nie kosztuje. Gdy wrogowie atakują zamek albo twoje budynki, nowe listy nie przychodzą, a czas stoi. Naraz czekają na ciebie najwyżej 3 sprawy. Przycisk pod złotem pokazuje, ile spraw czeka; naciśnij go, by przeczytać listy i odpowiedzieć na stronie „Decyzje”. Jeśli gra ma się zatrzymać, gdy ktoś napisze, włącz w ustawieniach „Pauza, gdy przyjdzie list lub prośba”.
+
+- Piszą też dwa sąsiednie królestwa: Szary Kamień i Czysta Woda. Pamiętają twoje odpowiedzi. Jeśli cię lubią, proponują handel, a później pożyczają żołnierzy. Jeśli nie, proszą o złoto. Nigdy cię nie atakują.
+- Ich poseł niesie list pieszo do zamku, a twoje 2 minuty liczą się od jego przybycia. Jeśli potwory zabiją posła w drodze, list nie dotrze, a ty nic nie tracisz.
+- W swobodnej grze te wydarzenia przychodzą jako listy: Królewska prośba o pożyczkę, Zagraniczne zamówienie, Wędrowna klinika, Jarmark dożynkowy, Wizyta rywalizującej gildii, Dawny przyjaciel, Odwiedziny w domu, Turniej bohaterów, Zlecenie barda, Ostatnia wyprawa weterana, Zaginiony herb rodowy, Spór o ideały gildii, Wizyta mistrza, Wysłannik na pojedynek.
+- Odpowiadanie na list możesz przećwiczyć w samouczku, w rozdziale „Wystrój miasta i listy”.
+- Kwoty poniżej to przykłady dla zamku poziomu 1; z większym zamkiem rosną.
+
+| Kto pisze i o czym | Twoje trzy odpowiedzi |
+| --- | --- |
+| **Skarbnik**: Pewien kupiec od dawna nie płaci podatków. Sprawdzić to? | **Zapłacić komuś za sprawdzenie**: złoto −50 · 170 zł wraca za 3 min<br>**Od razu nałożyć karę**: złoto +80 · renoma −4<br>**Tym razem odpuścić**: renoma +5 |
+| **Skarbnik**: W skarbcu jest dużo złota. Wydać trochę? | **Podzielić między bohaterów**: skarbiec dzieli 250 zł między wszystkich bohaterów · żal wszystkich bohaterów −12<br>**Pożyczyć targowi**: złoto −300 · 390 zł wraca za 6 min<br>**Na razie zachować**: nic do zyskania ani do stracenia |
+| **Kupcy z targu**: Handel idzie słabo. Czy możemy teraz zapłacić mniej podatku i nadrobić później? | **Tym razem nic nie brać**: targ płaci 200 zł mniej podatku · 260 zł wraca za 5 min<br>**Wziąć teraz połowę**: targ płaci 100 zł mniej podatku · 130 zł wraca za 5 min<br>**Wziąć jak zawsze**: renoma −3 |
+| **Świątynia**: Rannych bohaterów: 2. Świątyni brakuje leków. | **Skarbiec płaci za wszystko**: złoto −50 · ranni bohaterowie odzyskują 100% zdrowia<br>**Skarbiec płaci połowę**: złoto −24 · ranni bohaterowie odzyskują 50% zdrowia<br>**Teraz nie dawać złota**: nic do zyskania ani do stracenia |
+| **Kuźnia**: Wielu bohaterów ma starą broń i zbroje. Zrobić im nowe? | **Nowe dla wszystkich**: złoto −360 · lepsza broń lub zbroja dla bohaterów: 6<br>**Tylko dla tych z najstarszymi**: złoto −120 · lepsza broń lub zbroja dla bohaterów: 2<br>**Nie teraz**: nic do zyskania ani do stracenia |
+| **Biblioteka**: Uczeni chcą szybciej skończyć badanie i proszą króla o zapłatę: Wzmocnione mury. | **Zapłacić teraz**: złoto −187 · badanie gotowe za 3 min: Wzmocnione mury<br>**Zapłacić, gdy będzie gotowe**: badanie gotowe za 6 min: Wzmocnione mury; wtedy płacisz 225 zł<br>**Nie, dziękuję**: nic do zyskania ani do stracenia |
+| **Mistrz gildii (Koszary)**: Mira i Theo mówią, że łup należy do nich. Zdecyduj. | **Dla: Mira**: Mira dostaje 60 zł · żal (Theo) +12<br>**Po połowie**: Mira dostaje 30 zł · Theo dostaje 30 zł<br>**Dla obojga, płaci skarbiec**: złoto −60 · Mira dostaje 60 zł · Theo dostaje 60 zł · żal (Mira) −10 · żal (Theo) −10 |
+| **Mistrzowie gildii**: Flagi płacą za mało i bohaterowie nie chcą iść. | **Płacić więcej za każdą flagę**: flagi (2) płacą po 30 zł więcej, razem 60 zł<br>**Wypłacić raz premię**: skarbiec dzieli 20 zł między wszystkich bohaterów · żal wszystkich bohaterów −6<br>**Nie dawać więcej złota**: żal wszystkich bohaterów +5 |
+| **Mistrzowie dwóch gildii (Koszary, Gildia Kupiecka)**: Nasze dwie gildie chcą razem zaatakować: Obóz goblinów. Prosimy o nagrodę. | **Skarbiec płaci całą nagrodę**: Obóz goblinów: Flaga: Zabij (180 zł.) · Koszary: żal bohaterów −6 · Gildia Kupiecka: żal bohaterów −6<br>**Skarbiec płaci połowę**: Obóz goblinów: Flaga: Zabij (90 zł.)<br>**Nie dawać na to złota**: nic do zyskania ani do stracenia |
+| **Mistrz gildii (Koszary)**: Mira ma na koncie wiele pokonanych potworów. Prosimy o pasowanie na rycerza. | **Obiecuję**: pasuj na rycerza w ciągu 5 min: Mira (20 renomy). Dotrzymane: żal wszystkich bohaterów −10. Niedotrzymane: żal (Mira) +25<br>**Lepiej wypłacić premię**: złoto −60 · Mira dostaje 60 zł · żal (Mira) −8<br>**Nie**: żal (Mira) +5 |
+| **Czysta Woda**: Przysyłamy ci kilka mikstur. Chcemy, żeby nasze królestwa żyły w zgodzie. | **Przyjąć i odesłać prezent**: złoto −60 · każdy bohater dostaje miksturę (+1) · przyjaźń (Czysta Woda) +2<br>**Przyjąć**: każdy bohater dostaje miksturę (+1)<br>**Odesłać**: przyjaźń (Czysta Woda) −1 |
+| **Czysta Woda**: Widzieliśmy legowisko potworów blisko twojego zamku. Chcesz wiedzieć gdzie? | **Zapłacić i się dowiedzieć**: złoto −50 · legowisko będzie widać na mapie<br>**Tylko podziękować**: przyjaźń (Czysta Woda) +1<br>**Zignorować**: nic do zyskania ani do stracenia |
+| **Czysta Woda**: Chcemy z tobą handlować. Teraz płacisz ty, a my potem oddajemy w ratach. | **Zgodzić się**: złoto −100 · Czysta Woda płaci 40 zł co 2 min, razem 5 razy · przyjaźń (Czysta Woda) +1<br>**Poprosić o więcej**: złoto −100 · Czysta Woda płaci 60 zł co 2 min, razem 5 razy · przyjaźń (Czysta Woda) −2<br>**Odmówić**: przyjaźń (Czysta Woda) −1 |
+| **Szary Kamień**: Brakuje nam złota. Prosimy, daj nam trochę. | **Dać wszystko**: złoto −160 · przyjaźń (Szary Kamień) +3<br>**Dać połowę**: złoto −80 · przyjaźń (Szary Kamień) +1<br>**Nic nie dać**: renoma +5 · przyjaźń (Szary Kamień) −1 |
+| **Czysta Woda**: Możemy przysłać ci żołnierzy do pomocy. Płacisz tylko za podróż. | **Poprosić o 3 żołnierzy**: złoto −90 · Czysta Woda przysyła żołnierzy (3) do pomocy na 5 min<br>**Poprosić o 1 żołnierza**: złoto −30 · Czysta Woda przysyła żołnierzy (1) do pomocy na 5 min<br>**Nie, dziękuję**: nic do zyskania ani do stracenia |
+<!-- letters:end -->
 
 ## Czytaj dalej
 

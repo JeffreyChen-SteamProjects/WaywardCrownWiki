@@ -58,7 +58,7 @@ Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to z
 | K / C | The kingdom overview / the chronicle |
 | L | The rolls: every hero, the crew, every guild, work and building's custom, with filters |
 | I | Selected: what you picked, how it stands, what it needs and what you can do with it (*Show details* opens the full figures) |
-| N | The chronicle on the kingdom's events |
+| N | Decisions: what waits for your answer |
 | V | Vault |
 | J | The chronicle on the event log |
 | X | Fallen Heroes |
@@ -104,6 +104,81 @@ You can adjust the following when starting a new game:
 | Boss challenge | Chief Gnashfang comes once, after 20 minutes | Off |
 
 Easy and hard never change enemy health: easy takes one raider off every lair raid and hard adds two; on a campaign level, chosen on its mission screen, a scripted wave is also 75% or 125% of its size and the level starts with 125% or 85% of its gold. With no guild left and no gold for one, the crown makes up the difference (at most once every five minutes). Difficulty also sets how long the kingdom has to prepare for the pressures it brings on itself, both the quiet start and the warning before a pack comes: 125% of the usual time on easy, 80% on hard. The warning always comes.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Opening edict
+
+Three edicts are drawn. Take one or none. It holds for the whole game.
+
+| Opening edict | + | − |
+| --- | --- | --- |
+| Open City | Heroes strike 20% harder. | Walls and gates cannot be built. |
+| Walled City | Walls and gates cost 50% less and have 2 times the health. | Arrow, frost and royal magic towers cannot be built. |
+| Free Market | Markets and caravans bring in 2.5 times the gold. | The crown collects no tax. |
+| One Hall | Each guild houses 2 more heroes. | Only one guild of each kind may stand. |
+| Close Town | Buildings cost 25% less. | Buildings must stand within 36 tiles of the castle, trading posts excepted. |
+| Crown Magic | Royal spells cost 50% less and recover in 50% less time. | Temples do not heal heroes. |
+| Night Hunt | Heroes strike 40% harder at night. | Heroes strike 15% weaker by day. |
+| Royal Savings | Every minute the treasury earns 4% of its gold, 120 at most. | Buildings cost 30% more. |
+| Spoils of War | A razed lair pays 3 times the gold. | Taxes and markets bring in 50% less. |
+| Few Flags | Heroes value a flag's reward at 1.5 times its gold. | At most 2 flags may stand at once. |
+| Veterans Only | Heroes join at level 3. | Guilds take 2 times as long to recruit. |
+| Taught by the Sword | Heroes earn 50% more experience from kills. | Only 6 studies may be bought in the whole game. |
+| Low Roofs | Building more of a kind no longer raises its price. | Buildings cannot be upgraded. The castle still can. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Ruling as the king
+
+In free play only. The king is never seen: he gives orders and answers.
+
+- **Your kingdom**: Name your kingdom and pick its flag before the game starts; every flag in town flies that colour. Announcements, saves and the results page use this name.
+- **Knight this hero (20 renown)**: A knight draws 8g from the treasury each minute and is more willing to take Defend flags, but still decides alone. Heroes of the same class at this level or above get +20 grievance. The castle has room for one knight per castle level.
+- **Royal decree**: The first change of the law is free; each later one costs 15 renown. A law takes effect once the herald has read it in the square.
+- **Royal herald**: Carries the king's new laws and knighthoods to the square and reads them out. Turns back to the castle when monsters are near.
+- **Someone asks to see the king**: Every 5 minutes or so, by day, a resident walks to the castle to ask for something and waits 2 minutes for your answer. The game does not stop, and sending no answer costs nothing. The names in the table are examples. Answer on the Kingdom page, or select the resident on the map.
+
+| The resident asks | Your three answers |
+| --- | --- |
+| Barracks and Trade Guild both want the same money. Who should get it? | **Give it to Barracks**: gold −120 · Barracks support +2 (rival: Trade Guild) · Trade Guild heroes' grievance +10<br>**Give it to Trade Guild**: gold −120 · Trade Guild support +2 (rival: Barracks) · Barracks heroes' grievance +10<br>**Neither gets it**: Barracks heroes' grievance +5 · Trade Guild heroes' grievance +5 |
+| Trade has been slow at the market. Could we pay less tax this time? | **No tax this time**: Trade Guild support +2 (rival: Barracks)<br>**Half the tax this time**: Trade Guild support +1 (rival: Barracks)<br>**The tax stays**: renown −3 |
+| Goblin Tent is too close to our homes. Nobody dares go out at night. | **I promise it will be destroyed**: Goblin Tent must be destroyed within 10 minutes. Kept: renown +20. Broken: renown −15, every hero's grievance +10<br>**I will pay heroes to attack it now**: Goblin Tent: Kill flag (100g)<br>**Not now**: renown −3 |
+| Some people in town are going hungry. The temple wants to hand out bread but cannot pay for it. | **Give plenty**: gold −150 · renown +12 · Temple support +2 (rival: Mage Tower)<br>**Give a little**: gold −60 · renown +5 · Temple support +1 (rival: Mage Tower)<br>**There is no money for it**: renown −3 |
+| The masons want some money now to buy stone. Your next buildings will be cheaper. | **Pay a large sum**: gold −200 · the next buildings cost 300g less in all<br>**Pay a small sum**: gold −100 · the next buildings cost 140g less in all<br>**No, thank you**: nothing gained or lost |
+| A foreign trader wants to do business at the market. What does the king say? | **Buy all his potions**: gold −100 · every hero gets 1 more potion<br>**Take his money and let him trade**: gold +90 · every hero's grievance +6<br>**Send him away**: nothing gained or lost |
+| Everyone is tired. The innkeeper would like to hold a feast. | **Hold a big one**: gold −120 · every hero's grievance −20 · the town celebrates for 3 min<br>**Hold a small one**: gold −50 · every hero's grievance −8 · the town celebrates for 1 min<br>**Not the time for it**: nothing gained or lost |
+| We caught a thief. What should be done with him? | **Make him pay a fine**: gold +60 · renown −3<br>**Put him to work on the building sites**: the next buildings cost 50g less in all<br>**Repay the victim and let him go**: gold −40 · renown +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Letters to the king
+
+The first letter comes after about 6 minutes, then one every 4 to 5 minutes. Each waits 2 minutes for your answer, and not answering costs nothing. While enemies attack your castle or your buildings, no new letter comes and the time stands still. At most 3 matters wait for you at once. The button under your gold shows how many are waiting; press it to read and answer them on the Decisions page. To have the game stop when one comes, turn on “Pause when a letter or request arrives” in the settings.
+
+- Two neighbour kingdoms, Greystone and Clearwater, write too, and they remember your answers. If they like you, they offer trade and later lend you soldiers. If they do not, they ask you for gold. They never attack you.
+- Their envoy walks to your castle with the letter, and your 2 minutes start when it arrives. If monsters kill the envoy on the way, the letter does not come and you lose nothing.
+- In free play these events come to you as letters: Royal loan invitation, Foreign order, Traveling clinic, Harvest fair, Visiting rival guild, An old friend, Home Visit, Hero tournament, Bard's Commission, A veteran's last expedition, Lost family crest, Guild ideals in dispute, Visiting teacher, Duel envoy.
+- You can practise answering a letter in the tutorial, in the chapter “Town design and letters”.
+- The sums below are examples for a level 1 castle; with a bigger castle they grow.
+
+| Who writes, and about what | Your three answers |
+| --- | --- |
+| **The treasurer**: A merchant has not paid taxes for a long time. Shall we look into it? | **Pay somebody to look into it**: gold −50 · 170 gold back in 3 minutes<br>**Just fine the merchant**: gold +80 · renown −4<br>**Let it go this time**: renown +5 |
+| **The treasurer**: There is a lot of gold in the treasury. Shall we use some of it? | **Share it among the heroes**: the treasury shares 250 gold among all heroes · every hero's grievance −12<br>**Lend it to the market**: gold −300 · 390 gold back in 6 minutes<br>**Keep it for now**: nothing gained or lost |
+| **The market's merchants**: Business is slow. Could we pay less tax now and make it up later? | **Pay nothing this time**: the market pays 200g less tax · 260 gold back in 5 minutes<br>**Pay half now**: the market pays 100g less tax · 130 gold back in 5 minutes<br>**Pay as always**: renown −3 |
+| **Temple**: 2 heroes are wounded, and the temple is short of medicine. | **The treasury pays for all of it**: gold −50 · wounded heroes regain 100% of their health<br>**The treasury pays half**: gold −24 · wounded heroes regain 50% of their health<br>**No gold for that now**: nothing gained or lost |
+| **Blacksmith**: Many heroes have old weapons and armour. Shall we make them new ones? | **New ones for everybody**: gold −360 · 6 heroes get a better weapon or armour<br>**Only for those with the oldest**: gold −120 · 2 heroes get a better weapon or armour<br>**Not now**: nothing gained or lost |
+| **Library**: The scholars want to finish some research early and ask the king to pay: Fortified Walls. | **Pay now**: gold −187 · research done in 3 minutes: Fortified Walls<br>**Pay when it is done**: research done in 6 minutes: Fortified Walls; pay 225 gold then<br>**No, thank you**: nothing gained or lost |
+| **The master of the Barracks**: Mira and Theo both say the loot is theirs. Please decide. | **Give it to Mira**: Mira gets 60 gold · Theo's grievance +12<br>**Half each**: Mira gets 30 gold · Theo gets 30 gold<br>**Both get it, and the treasury pays**: gold −60 · Mira gets 60 gold · Theo gets 60 gold · Mira's grievance −10 · Theo's grievance −10 |
+| **The guild masters**: The flags pay too little, and the heroes do not want to go. | **Pay more for every flag**: 2 flags pay 30 gold more each, 60 gold in all<br>**Pay a bonus once**: the treasury shares 20 gold among all heroes · every hero's grievance −6<br>**No more gold**: every hero's grievance +5 |
+| **The masters of the Barracks and the Trade Guild**: Our two guilds want to attack this lair together: Goblin Tent. Please put up the reward. | **The treasury pays the whole reward**: Goblin Tent: Kill flag (180g) · Barracks heroes' grievance −6 · Trade Guild heroes' grievance −6<br>**The treasury pays half**: Goblin Tent: Kill flag (90g)<br>**No gold for that**: nothing gained or lost |
+| **The master of the Barracks**: Mira has beaten many monsters. Please make this hero a knight. | **I promise**: knight Mira within 5 minutes (20 renown). Kept: every hero's grievance −10. Not kept: Mira's grievance +25<br>**Pay a bonus instead**: gold −60 · Mira gets 60 gold · Mira's grievance −8<br>**No**: Mira's grievance +5 |
+| **Clearwater**: We have sent you some potions. We would like our kingdoms to get along. | **Take them and send a gift back**: gold −60 · every hero gets 1 more potion · friendship with Clearwater +2<br>**Take them**: every hero gets 1 more potion<br>**Send them back**: friendship with Clearwater −1 |
+| **Clearwater**: We have seen a monster lair near your castle. Do you want to know where? | **Pay to find out**: gold −50 · the lair is shown on the map<br>**Just say thank you**: friendship with Clearwater +1<br>**Ignore it**: nothing gained or lost |
+| **Clearwater**: We want to trade with you. You pay a sum now, and we pay you back in parts. | **Agree**: gold −100 · Clearwater pays 40 gold every 2 minutes, 5 times · friendship with Clearwater +1<br>**Ask them to pay more**: gold −100 · Clearwater pays 60 gold every 2 minutes, 5 times · friendship with Clearwater −2<br>**Refuse**: friendship with Clearwater −1 |
+| **Greystone**: We are short of gold. Please give us some. | **Give all they ask**: gold −160 · friendship with Greystone +3<br>**Give half**: gold −80 · friendship with Greystone +1<br>**Give nothing**: renown +5 · friendship with Greystone −1 |
+| **Clearwater**: We can send soldiers to help you. You only pay for their journey. | **Ask for 3 soldiers**: gold −90 · Clearwater sends 3 soldiers to help for 5 minutes<br>**Ask for 1 soldier**: gold −30 · Clearwater sends 1 soldiers to help for 5 minutes<br>**No, thank you**: nothing gained or lost |
+<!-- letters:end -->
 
 ## Read next
 

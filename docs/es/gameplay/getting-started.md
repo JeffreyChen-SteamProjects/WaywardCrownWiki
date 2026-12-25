@@ -56,7 +56,7 @@ Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. G
 | K / C | El resumen del reino / la crónica |
 | L | Los registros: cada héroe, la cuadrilla, cada gremio, obra e ingreso de cada edificio, con filtros |
 | I | Seleccionado: lo que elegiste, cómo está, qué necesita y qué puedes hacer con ello (*Ver detalles* despliega todos los datos) |
-| N | La crónica en los sucesos del reino |
+| N | Decisiones: lo que espera tu respuesta |
 | V | Cámara del botín |
 | J | La crónica en el registro de eventos |
 | X | Héroes caídos |
@@ -102,6 +102,81 @@ Puedes ajustar lo siguiente al iniciar una nueva partida:
 | Desafío de jefe | El Jefe Colmillo Rechinante viene una vez, a los 20 minutos | Desactivado |
 
 Fácil y difícil nunca cambian la salud de los enemigos: fácil quita un asaltante a cada incursión de guarida y difícil añade dos; en un nivel de campaña, cuya dificultad se elige en la pantalla de misión, una oleada del guion tiene además el 75% o el 125% de su tamaño y el nivel empieza con el 125% o el 85% de su oro. Sin gremios y sin oro para uno, la corona cubre la diferencia (como mucho una vez cada cinco minutos). La dificultad también fija cuánto tiempo tiene el reino para prepararse ante las presiones que se busca él mismo, tanto el comienzo tranquilo como el aviso antes de que llegue una manada: 125 % del tiempo habitual en fácil, 80 % en difícil. El aviso siempre llega.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Edicto inicial
+
+Se sacan tres edictos. Elige uno o ninguno. Vale para toda la partida.
+
+| Edicto inicial | + | − |
+| --- | --- | --- |
+| Ciudad abierta | Los héroes golpean un 20% más fuerte. | No se pueden construir murallas ni puertas. |
+| Ciudad amurallada | Murallas y puertas cuestan un 50% menos y tienen 2 veces más vida. | No se pueden construir torres de arqueros, de escarcha ni mágicas reales. |
+| Mercado libre | Mercados y caravanas dan 2.5 veces más oro. | La corona no cobra impuestos. |
+| Una sola casa | Cada gremio aloja 2 héroes más. | Solo puede haber un gremio de cada tipo. |
+| Ciudad apretada | Los edificios cuestan un 25% menos. | Los edificios deben estar a 36 casillas del castillo como máximo, salvo los puestos comerciales. |
+| Magia de la corona | Los hechizos reales cuestan un 50% menos y se recargan en un 50% menos de tiempo. | Los templos no curan a los héroes. |
+| Caza nocturna | Los héroes golpean un 40% más fuerte de noche. | Los héroes golpean un 15% más flojo de día. |
+| Ahorro real | Cada minuto el tesoro gana un 4% de su oro, 120 como máximo. | Los edificios cuestan un 30% más. |
+| Botín de guerra | Una guarida arrasada da 3 veces más oro. | Impuestos y mercados dan un 50% menos. |
+| Pocas misiones | Los héroes valoran el oro de una misión en 1.5 veces su cantidad. | Solo puede haber 2 misiones a la vez. |
+| Solo veteranos | Los héroes llegan con nivel 3. | Los gremios tardan 2 veces más en reclutar. |
+| La escuela de la espada | Los héroes ganan un 50% más de experiencia al matar. | Solo se pueden comprar 6 investigaciones en toda la partida. |
+| Tejados bajos | Construir más edificios de un tipo ya no sube su precio. | Los edificios no se pueden mejorar. El castillo sí. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Reinar como el rey
+
+Solo en el juego libre. El rey nunca aparece: da órdenes y respuestas.
+
+- **Tu reino**: Antes de empezar pones nombre al reino y eliges su bandera; todas las banderas de la ciudad llevan ese color. Los avisos, las partidas guardadas y los resultados usan este nombre.
+- **Nombrar caballero (20 de renombre)**: Un caballero cobra 8 de oro del tesoro cada minuto y acepta mejor las banderas de defensa, pero sigue decidiendo solo. Los héroes de su clase con su nivel o más: agravio +20. El castillo admite un caballero por cada nivel.
+- **Decreto real**: El primer cambio de ley es gratis; cada uno de los siguientes cuesta 15 de renombre. Una ley entra en vigor cuando el heraldo la lee en la plaza.
+- **Heraldo real**: Lleva a la plaza las nuevas leyes y los caballeros nombrados por el rey y los anuncia. Vuelve al castillo si hay monstruos cerca.
+- **Alguien pide ver al rey**: De día, cada 5 minutos más o menos, un vecino camina hasta el castillo para pedir algo y espera tu respuesta 2 minutos. El juego no se detiene y no responder no cuesta nada. Los nombres de la tabla son ejemplos. Responde en la página «Reino» o selecciona al vecino en el mapa.
+
+| El vecino pregunta | Tus tres respuestas |
+| --- | --- |
+| Cuartel y Gremio Mercantil quieren el mismo dinero. ¿Quién lo recibe? | **El dinero es para Cuartel**: oro −120 · Cuartel: apoyo +2 (rival: Gremio Mercantil) · Gremio Mercantil: agravio de sus héroes +10<br>**El dinero es para Gremio Mercantil**: oro −120 · Gremio Mercantil: apoyo +2 (rival: Cuartel) · Cuartel: agravio de sus héroes +10<br>**Ninguno lo recibe**: Cuartel: agravio de sus héroes +5 · Gremio Mercantil: agravio de sus héroes +5 |
+| El mercado vende poco últimamente. ¿Podemos pagar menos impuestos esta vez? | **Esta vez, sin impuestos**: Gremio Mercantil: apoyo +2 (rival: Cuartel)<br>**Esta vez, la mitad**: Gremio Mercantil: apoyo +1 (rival: Cuartel)<br>**Los impuestos no cambian**: renombre −3 |
+| Campamento Goblin está demasiado cerca de nuestras casas. Nadie se atreve a salir de noche. | **Prometo que será destruida**: Campamento Goblin debe caer en 10 minutos. Cumplida: renombre +20. Rota: renombre −15, agravio de todos los héroes +10<br>**Pagaré ahora mismo a los héroes**: Campamento Goblin: Bandera de Matar (100 de oro)<br>**Ahora no**: renombre −3 |
+| Hay gente en la ciudad que pasa hambre. El templo quiere repartir pan, pero le falta dinero. | **Dar mucho**: oro −150 · renombre +12 · Templo: apoyo +2 (rival: Torre del mago)<br>**Dar un poco**: oro −60 · renombre +5 · Templo: apoyo +1 (rival: Torre del mago)<br>**No hay dinero para eso**: renombre −3 |
+| Los canteros piden dinero ahora para comprar piedra. Los próximos edificios saldrán más baratos. | **Pagar una suma grande**: oro −200 · los próximos edificios costarán 300 de oro menos en total<br>**Pagar una suma pequeña**: oro −100 · los próximos edificios costarán 140 de oro menos en total<br>**No, gracias**: no se gana ni se pierde nada |
+| Un mercader extranjero quiere vender en el mercado. ¿Qué dice el rey? | **Comprarle todas las pociones**: oro −100 · cada héroe recibe 1 poción más<br>**Aceptar su dinero y dejarle vender**: oro +90 · agravio de todos los héroes +6<br>**Pedirle que se vaya**: no se gana ni se pierde nada |
+| Todos están cansados. El posadero quiere dar un banquete. | **Dar uno grande**: oro −120 · agravio de todos los héroes −20 · la ciudad celebra 3 min<br>**Dar uno pequeño**: oro −50 · agravio de todos los héroes −8 · la ciudad celebra 1 min<br>**No es el momento**: no se gana ni se pierde nada |
+| Hemos atrapado a un ladrón. ¿Qué hacemos con él? | **Que pague una multa**: oro +60 · renombre −3<br>**Que trabaje en las obras**: los próximos edificios costarán 50 de oro menos en total<br>**Pagar a la víctima y dejarlo ir**: oro −40 · renombre +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Cartas al rey
+
+La primera carta llega a los 6 minutos más o menos, y después una cada 4 a 5 minutos. Cada una espera tu respuesta 2 minutos, y no responder no cuesta nada. Mientras los enemigos atacan tu castillo o tus edificios no llega ninguna carta nueva y el tiempo se detiene. Como mucho te esperan 3 asuntos a la vez. El botón bajo tu oro muestra cuántas esperan; púlsalo para leerlas y responder en la página «Decisiones». Si quieres que el juego se detenga cuando llega una, activa «Pausar cuando llegue una carta o petición» en los ajustes.
+
+- Dos reinos vecinos, Piedragrís y Aguaclara, también escriben y recuerdan tus respuestas. Si les caes bien, te ofrecen comerciar y más tarde te prestan soldados. Si no, te piden oro. Nunca te atacan.
+- Su enviado lleva la carta a pie hasta tu castillo, y tus 2 minutos empiezan cuando llega. Si los monstruos matan al enviado en el camino, la carta no llega y no pierdes nada.
+- En el juego libre, estos eventos te llegan como cartas: Solicitud de préstamo real, Pedido extranjero, Clínica itinerante, Feria de la cosecha, Gremio rival visitante, Un viejo amigo, Visita al hogar, Torneo de héroes, El encargo del bardo, La última expedición de un veterano, Blasón familiar perdido, Disputa de ideales del gremio, Maestro visitante, Emisario del duelo.
+- Puedes practicar cómo responder a una carta en el tutorial, en el capítulo «Diseño urbano y cartas».
+- Las sumas de abajo son ejemplos para un castillo de nivel 1; con un castillo mayor suben.
+
+| Quién escribe y sobre qué | Tus tres respuestas |
+| --- | --- |
+| **El tesoro real**: Un mercader lleva mucho tiempo sin pagar impuestos. ¿Lo investigamos? | **Pagar a alguien para que investigue**: oro −50 · vuelven 170 de oro en 3 minutos<br>**Ponerle una multa y ya está**: oro +80 · renombre −4<br>**Dejarlo pasar esta vez**: renombre +5 |
+| **El tesoro real**: Hay mucho oro en el tesoro. ¿Usamos una parte? | **Repartirlo entre los héroes**: el tesoro reparte 250 de oro entre todos los héroes · agravio de todos los héroes −12<br>**Prestarlo al mercado**: oro −300 · vuelven 390 de oro en 6 minutos<br>**Guardarlo por ahora**: no se gana ni se pierde nada |
+| **Los mercaderes del mercado**: El negocio va flojo. ¿Podemos pagar menos impuestos ahora y compensarlo después? | **No pagar nada esta vez**: el mercado paga 200 de oro menos en impuestos · vuelven 260 de oro en 5 minutos<br>**Pagar la mitad ahora**: el mercado paga 100 de oro menos en impuestos · vuelven 130 de oro en 5 minutos<br>**Pagar como siempre**: renombre −3 |
+| **Templo**: Hay 2 héroes heridos y al templo le falta medicina. | **El tesoro lo paga todo**: oro −50 · los héroes heridos recuperan el 100 % de la salud<br>**El tesoro paga la mitad**: oro −24 · los héroes heridos recuperan el 50 % de la salud<br>**Ahora no hay oro para eso**: no se gana ni se pierde nada |
+| **Herrería**: Muchos héroes tienen armas y armaduras viejas. ¿Les hacemos otras nuevas? | **Nuevas para todos**: oro −360 · 6 héroes reciben un arma o armadura mejor<br>**Solo para quienes las tienen más viejas**: oro −120 · 2 héroes reciben un arma o armadura mejor<br>**Ahora no**: no se gana ni se pierde nada |
+| **Biblioteca**: En la biblioteca quieren terminar antes una investigación y piden al rey que la pague: Murallas reforzadas. | **Pagar ahora**: oro −187 · investigación lista en 3 minutos: Murallas reforzadas<br>**Pagar cuando esté lista**: investigación lista en 6 minutos: Murallas reforzadas; entonces se pagan 225 de oro<br>**No, gracias**: no se gana ni se pierde nada |
+| **Dirección del gremio (Cuartel)**: Mira y Theo dicen que el botín es suyo. Decide tú. | **Para Mira**: Mira recibe 60 de oro · agravio de Theo +12<br>**La mitad para cada quien**: Mira recibe 30 de oro · Theo recibe 30 de oro<br>**Para los dos, y paga el tesoro**: oro −60 · Mira recibe 60 de oro · Theo recibe 60 de oro · agravio de Mira −10 · agravio de Theo −10 |
+| **La dirección de los gremios**: Las banderas pagan muy poco y los héroes no quieren ir. | **Pagar más por cada bandera**: 2 banderas pagan 30 de oro más cada una, 60 de oro en total<br>**Dar una prima una vez**: el tesoro reparte 20 de oro entre todos los héroes · agravio de todos los héroes −6<br>**No dar más oro**: agravio de todos los héroes +5 |
+| **Dirección de dos gremios (Cuartel, Gremio Mercantil)**: Nuestros dos gremios quieren atacar juntos: Campamento Goblin. Pon tú la recompensa. | **El tesoro paga toda la recompensa**: Campamento Goblin: Bandera de Matar (180 de oro) · Cuartel: agravio de sus héroes −6 · Gremio Mercantil: agravio de sus héroes −6<br>**El tesoro paga la mitad**: Campamento Goblin: Bandera de Matar (90 de oro)<br>**No hay oro para eso**: no se gana ni se pierde nada |
+| **Dirección del gremio (Cuartel)**: Mira ha vencido a muchos monstruos. Te pedimos que lo reconozcas con el título de caballero. | **Lo prometo**: nombrar caballero a Mira en 5 minutos (20 de renombre). Cumplido: agravio de todos los héroes −10. Sin cumplir: agravio de Mira +25<br>**Mejor dar una prima**: oro −60 · Mira recibe 60 de oro · agravio de Mira −8<br>**No**: agravio de Mira +5 |
+| **Aguaclara**: Te enviamos unas pociones. Queremos que nuestros reinos se lleven bien. | **Aceptarlas y enviar un regalo**: oro −60 · cada héroe recibe 1 poción más · amistad con Aguaclara +2<br>**Aceptarlas**: cada héroe recibe 1 poción más<br>**Devolverlas**: amistad con Aguaclara −1 |
+| **Aguaclara**: Hemos visto una guarida de monstruos cerca de tu castillo. ¿Quieres saber dónde está? | **Pagar para saberlo**: oro −50 · la guarida se muestra en el mapa<br>**Solo dar las gracias**: amistad con Aguaclara +1<br>**No hacer caso**: no se gana ni se pierde nada |
+| **Aguaclara**: Queremos comerciar contigo. Tú pagas una suma ahora y nosotros te pagamos por partes. | **Aceptar**: oro −100 · Aguaclara paga 40 de oro cada 2 minutos, 5 veces · amistad con Aguaclara +1<br>**Pedir que paguen más**: oro −100 · Aguaclara paga 60 de oro cada 2 minutos, 5 veces · amistad con Aguaclara −2<br>**Rechazar**: amistad con Aguaclara −1 |
+| **Piedragrís**: Nos falta oro. Danos un poco, por favor. | **Dar todo lo que piden**: oro −160 · amistad con Piedragrís +3<br>**Dar la mitad**: oro −80 · amistad con Piedragrís +1<br>**No dar nada**: renombre +5 · amistad con Piedragrís −1 |
+| **Aguaclara**: Podemos enviarte soldados para ayudarte. Tú solo pagas el viaje. | **Pedir 3 soldados**: oro −90 · Aguaclara envía 3 soldados para ayudar durante 5 minutos<br>**Pedir 1 soldado**: oro −30 · Aguaclara envía 1 soldados para ayudar durante 5 minutos<br>**No, gracias**: no se gana ni se pierde nada |
+<!-- letters:end -->
 
 ## Sigue leyendo
 

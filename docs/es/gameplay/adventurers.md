@@ -134,6 +134,19 @@ Al subir de nivel, las estadísticas primarias y secundarias aumentan junto con 
 
 **Árbol de habilidades**: las habilidades de una clase son un árbol, no un número fijo de huecos: cada habilidad tiene el nivel en que se aprende y puede requerir otras antes, y un árbol es tan grande como habilidades tenga su clase. Un héroe aprende toda habilidad que su nivel y lo ya aprendido permitan. Su panel muestra el árbol: en negrita lo que tiene, en gris lo que está por venir con el nivel en que llega, cada una bajo la habilidad que requiere. Una habilidad marcada (activa) la lanza el héroe por sí mismo; las demás cambian sus números para siempre. Todas las habilidades activas de cada clase están disponibles desde el nivel 1. Su efecto pasa del 50 % al 75 % en el nivel 4 y al 100 % en el nivel 7. Los tiempos de reutilización no cambian.
 
+## Gastar renombre
+
+La placa de arriba a la izquierda muestra el renombre que puedes gastar y tu rango. El rango depende de todo el renombre que has ganado, así que gastarlo nunca lo baja. Se pueden comprar cuatro cosas:
+
+| Qué | Precio | Qué hace |
+|-----|--------|----------|
+| **Llamar a un veterano** | 40 de renombre | Un héroe se une al gremio al instante, 2 niveles por debajo de tu mejor héroe (como mínimo nivel 3 y como máximo nivel 10). El gremio necesita una plaza libre. |
+| **Elegir el rasgo del próximo recluta** | 20 de renombre | Saca 3 rasgos y eliges uno para el próximo recluta del gremio. El gremio no admite a nadie hasta que elijas, y solo guarda una elección a la vez. |
+| **Llamada real** | 15 de renombre | La recompensa atrae más a los héroes hasta que termina, una vez por recompensa. Los héroes siguen decidiendo: no aceptan lo que es demasiado peligroso o paga demasiado poco. |
+| **Revivir con renombre** | 25 de renombre + 500 de oro | Devuelve a la vida a un héroe caído por la mitad del oro habitual. |
+
+Selecciona el gremio, la recompensa o el héroe caído para ver el botón. Si está gris, dice qué falta. Los botones aparecen cuando has ganado 15 de renombre en total. La página del reino enumera lo que puedes comprar y enlaza cada lugar donde hacerlo.
+
 ## La vida propia de los héroes
 
 Un héroe sin nada que hacer compara todo lo que tiene a su alcance y elige lo mejor: una misión, un recado en la ciudad o explorar.
@@ -154,7 +167,7 @@ Un héroe sin nada que hacer compara todo lo que tiene a su alcance y elige lo m
 
 Los rebeldes, traidores y espías humanos usan las mismas clases, habilidades aprendidas, equipo y pociones que los héroes reclutados. Combaten y ayudan según las relaciones entre facciones, gastan el dinero y los suministros limitados de su propio gremio y se recuperan en un campamento que siga en pie. Los traidores conservan su nombre e historia; la facción de un espía no descubierto se muestra como desconocida. Los héroes externos no comparten las investigaciones ni los cupos de reclutamiento de la Corona. El pincel de héroes del editor permite colocar héroes de la Corona, aliados, neutrales u hostiles.
 
-**Oso pardo · Halcón cazador** — Llama a un sabueso. Desde nivel 8 elige un halcón ágil ante enemigos a distancia, un oso resistente ante armadura pesada o grupos de tres, y un sabueso en otros casos. Comparten el límite de 12 invocaciones del mapa, siguen al dueño por terreno transitable, no cuestan mantenimiento ni dan botín y no pasan a otra misión.
+**Oso pardo · Halcón cazador** — Llama a un sabueso. Desde nivel 8 elige un halcón ágil ante enemigos a distancia, un oso resistente ante armadura pesada o grupos de tres, y un sabueso en otros casos. Siguen al dueño por terreno transitable, no dan botín y no pasan a otra misión.
 
 ### Compañeros duraderos
 

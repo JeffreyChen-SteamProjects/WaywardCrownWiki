@@ -56,7 +56,7 @@ Kamera: kaydırmak için sağ fare tuşunu basılı tutup sürükle. Yakınlaşt
 | K / C | Krallık özeti / vakayiname |
 | L | Kayıtlar: her kahraman, ekip, her lonca, iş ve her binanın geliri, süzgeçlerle |
 | I | Seçili: seçtiğin şeyin durumu, neye ihtiyacı olduğu ve onunla ne yapabileceğin (*Ayrıntıları göster* tüm bilgileri açar) |
-| N | Kronikte krallık olayları |
+| N | Kararlar: cevabını bekleyenler |
 | V | Ganimet Deposu |
 | J | Kronikte olay günlüğü |
 | X | Düşen Kahramanlar |
@@ -102,6 +102,81 @@ Yeni bir oyun başlatırken aşağıdakileri ayarlayabilirsiniz:
 | Boss mücadelesi | Reis Gıcırdiş 20 dakika sonra bir kez gelir | Kapalı |
 
 Kolay ve zor düşmanların canını asla değiştirmez: kolay her in baskınından bir akıncı çıkarır, zor iki ekler; zorluğu görev ekranında seçilen bir sefer seviyesinde ayrıca bir senaryo dalgası boyutunun %75'i ya da %125'i kadardır ve seviye altınının %125'i ya da %85'i ile başlar. Lonca kalmayıp yenisi için altın da yoksa taç farkı kapatır (en çok beş dakikada bir). Zorluk, krallığın kendi başına açtığı baskılara hazırlanmak için ne kadar süresi olduğunu da belirler; hem sakin başlangıcı hem de sürü gelmeden önceki uyarıyı: kolayda olağan sürenin %125'i, zorda %80'i. Uyarı her zaman gelir.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Açılış fermanı
+
+Üç ferman çekilir. Birini seç ya da hiçbirini seçme. Oyun boyunca geçerlidir.
+
+| Açılış fermanı | + | − |
+| --- | --- | --- |
+| Açık Şehir | Kahramanlar %20 daha sert vurur. | Sur ve kapı yapılamaz. |
+| Surlu Şehir | Sur ve kapılar %50 daha ucuzdur ve canları 2 katıdır. | Ok, ayaz ve kraliyet büyü kuleleri yapılamaz. |
+| Serbest Pazar | Pazarlar ve kervanlar 2.5 kat altın getirir. | Taç vergi almaz. |
+| Tek Ocak | Her lonca 2 kahraman daha barındırır. | Her türden yalnızca bir lonca olabilir. |
+| Sıkı Şehir | Binalar %25 daha ucuzdur. | Ticaret karakolları dışında binalar şatodan en çok 36 kare uzakta olabilir. |
+| Tacın Büyüsü | Kraliyet büyüleri %50 daha ucuzdur ve %50 daha kısa sürede hazır olur. | Tapınaklar kahramanları iyileştirmez. |
+| Gece Avı | Kahramanlar geceleri %40 daha sert vurur. | Kahramanlar gündüzleri %15 daha zayıf vurur. |
+| Kraliyet Birikimi | Hazine her dakika altınının %4 kadarını kazanır, en çok 120. | Binalar %30 daha pahalıdır. |
+| Savaş Ganimeti | Yıkılan bir in 3 kat altın verir. | Vergiler ve pazarlar %50 daha az getirir. |
+| Az Ödül | Kahramanlar bir ödülün altınını 1.5 katı sayar. | Aynı anda en çok 2 ödül konabilir. |
+| Yalnızca Ustalar | Kahramanlar 3. seviyede katılır. | Loncalar 2 kat uzun sürede toplar. |
+| Kılıcın Okulu | Kahramanlar öldürmelerden %50 daha çok deneyim kazanır. | Bütün oyunda yalnızca 6 araştırma alınabilir. |
+| Alçak Çatılar | Aynı türden yeni binalar artık pahalanmaz. | Binalar yükseltilemez. Şato yükseltilebilir. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Kral olarak yönetmek
+
+Yalnızca serbest oyunda. Kral hiç görünmez: emir ve cevap verir.
+
+- **Krallığın**: Oyundan önce krallığına ad verir ve bayrağını seçersin; şehirdeki bütün bayraklar bu renkte olur. Duyurular, kayıtlar ve sonuç sayfası bu adı kullanır.
+- **Şövalye yap (20 itibar)**: Şövalye her dakika hazineden 8 altın alır ve savunma bayraklarını daha istekli üstlenir, ama yine kendi karar verir. Aynı sınıfta, bu seviyede ya da üstündeki kahramanlar: hoşnutsuzluk +20. Kalede her seviye için bir şövalye yeri vardır.
+- **Kraliyet fermanı**: İlk yasa değişikliği ücretsizdir, sonraki her biri 15 itibar ister. Yasa, tellal meydanda okuyunca yürürlüğe girer.
+- **Kraliyet tellalı**: Kralın yeni yasalarını ve şövalyelik haberlerini meydana götürüp okur. Yakında canavar varsa kaleye döner.
+- **Biri kralı görmek istiyor**: Gündüzleri yaklaşık 5 dakikada bir, bir sakin bir şey istemek için kaleye yürür ve cevabını 2 dakika bekler. Oyun durmaz, cevap vermemenin bedeli yoktur. Tablodaki adlar örnektir. “Krallık” sayfasında ya da haritada o sakini seçerek cevap ver.
+
+| Sakin sorar | Üç cevabın |
+| --- | --- |
+| Kışla ve Tüccar Loncası aynı parayı istiyor. Kime verilsin? | **Para şuna gitsin: Kışla**: altın −120 · Kışla: destek +2 (rakip: Tüccar Loncası) · Tüccar Loncası: kahramanların hoşnutsuzluğu +10<br>**Para şuna gitsin: Tüccar Loncası**: altın −120 · Tüccar Loncası: destek +2 (rakip: Kışla) · Kışla: kahramanların hoşnutsuzluğu +10<br>**İkisine de verilmesin**: Kışla: kahramanların hoşnutsuzluğu +5 · Tüccar Loncası: kahramanların hoşnutsuzluğu +5 |
+| Pazarda işler kötü. Bu sefer daha az vergi ödeyebilir miyiz? | **Bu sefer vergi yok**: Tüccar Loncası: destek +2 (rakip: Kışla)<br>**Bu sefer yarım vergi**: Tüccar Loncası: destek +1 (rakip: Kışla)<br>**Vergi aynı kalsın**: itibar −3 |
+| Goblin Kampı evlerimize çok yakın. Geceleri kimse dışarı çıkamıyor. | **Yıkılacağına söz veriyorum**: Goblin Kampı 10 dakika içinde yıkılmalı. Tutulursa: itibar +20. Tutulmazsa: itibar −15, tüm kahramanların hoşnutsuzluğu +10<br>**Hemen kahramanlara para vereceğim**: Goblin Kampı: Öldür bayrağı (100 altın)<br>**Şimdi olmaz**: itibar −3 |
+| Şehirde aç kalanlar var. Tapınak ekmek dağıtmak istiyor ama parası yetmiyor. | **Çok ver**: altın −150 · itibar +12 · Tapınak: destek +2 (rakip: Büyücü Kulesi)<br>**Biraz ver**: altın −60 · itibar +5 · Tapınak: destek +1 (rakip: Büyücü Kulesi)<br>**Buna para yok**: itibar −3 |
+| Taş ustaları taş almak için şimdi para istiyor. Sonraki binalar ucuza gelecek. | **Büyük bir miktar öde**: altın −200 · sonraki binalar toplam 300 altın ucuzlar<br>**Küçük bir miktar öde**: altın −100 · sonraki binalar toplam 140 altın ucuzlar<br>**Hayır, sağ olun**: kazanç da kayıp da yok |
+| Yabancı bir tüccar pazarda ticaret yapmak istiyor. Kral ne der? | **Bütün iksirlerini satın al**: altın −100 · her kahraman 1 iksir daha alır<br>**Parasını al, satış yapsın**: altın +90 · tüm kahramanların hoşnutsuzluğu +6<br>**Onu gönder**: kazanç da kayıp da yok |
+| Herkes yorgun. Hancı bir şölen vermek istiyor. | **Büyük bir şölen ver**: altın −120 · tüm kahramanların hoşnutsuzluğu −20 · şehir 3 dk kutlama yapar<br>**Küçük bir şölen ver**: altın −50 · tüm kahramanların hoşnutsuzluğu −8 · şehir 1 dk kutlama yapar<br>**Şimdi sırası değil**: kazanç da kayıp da yok |
+| Bir hırsız yakaladık. Ona ne yapalım? | **Para cezası ödesin**: altın +60 · itibar −3<br>**İnşaatlarda çalışsın**: sonraki binalar toplam 50 altın ucuzlar<br>**Mağdurun parasını öde, onu bırak**: altın −40 · itibar +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Krala gelen mektuplar
+
+İlk mektup yaklaşık 6 dakika sonra gelir, ardından her 4-5 dakikada bir tane gelir. Her biri cevabını 2 dakika bekler; cevap vermemenin bedeli yoktur. Düşmanlar kalene ya da binalarına saldırırken yeni mektup gelmez ve süre durur. Aynı anda en fazla 3 konu seni bekler. Altınının altındaki düğme kaç konunun beklediğini gösterir; ona basıp “Kararlar” sayfasında okuyabilir ve cevap verebilirsin. Mektup gelince oyun dursun istiyorsan ayarlardan “Mektup ya da istek gelince duraklat” seçeneğini aç.
+
+- İki komşu krallık, Boztaş Krallığı ve Berraksu Krallığı, da yazar ve cevaplarını hatırlar. Seni severlerse ticaret önerir, sonra da asker ödünç verirler. Sevmezlerse altın isterler. Sana hiç saldırmazlar.
+- Elçileri mektubu yürüyerek kalene getirir ve 2 dakikan elçi ulaşınca başlar. Canavarlar elçiyi yolda öldürürse mektup gelmez, sen de bir şey kaybetmezsin.
+- Serbest oyunda şu olaylar mektup olarak gelir: Kraliyet borç isteği, Yabancı sipariş, Gezici klinik, Hasat panayırı, Ziyaretçi rakip lonca, Eski bir dost, Memleket Ziyareti, Kahraman turnuvası, Ozanın Siparişi, Gazinin son seferi, Kayıp aile arması, Lonca idealleri tartışması, Konuk usta, Düello elçisi.
+- Mektup yanıtlamayı öğreticinin “Kent tasarımı ve mektuplar” bölümünde deneyebilirsin.
+- Aşağıdaki tutarlar 1. seviye kale için örnektir; kale büyüdükçe artar.
+
+| Kim yazıyor, ne istiyor | Üç cevabın |
+| --- | --- |
+| **Hazine görevlisi**: Bir tüccar uzun süredir vergi ödemiyor. Araştıralım mı? | **Araştırması için birine para ver**: altın −50 · 3 dakika sonra 170 altın geri gelir<br>**Araştırmadan ceza kes**: altın +80 · itibar −4<br>**Bu seferlik geç**: itibar +5 |
+| **Hazine görevlisi**: Hazinede çok altın var. Birazını kullanalım mı? | **Kahramanlara paylaştır**: hazine 250 altını tüm kahramanlara paylaştırır · tüm kahramanların hoşnutsuzluğu −12<br>**Pazara borç ver**: altın −300 · 6 dakika sonra 390 altın geri gelir<br>**Şimdilik sakla**: kazanç da kayıp da yok |
+| **Pazarın tüccarları**: İşler kötü gidiyor. Şimdi daha az vergi verip sonra tamamlayabilir miyiz? | **Bu sefer hiç alma**: pazar 200 altın daha az vergi öder · 5 dakika sonra 260 altın geri gelir<br>**Şimdi yarısını al**: pazar 100 altın daha az vergi öder · 5 dakika sonra 130 altın geri gelir<br>**Her zamanki gibi al**: itibar −3 |
+| **Tapınak**: 2 kahraman yaralı ve tapınakta ilaç yetmiyor. | **Hepsini hazine öder**: altın −50 · yaralı kahramanlar sağlıklarının %100 kadarını geri kazanır<br>**Yarısını hazine öder**: altın −24 · yaralı kahramanlar sağlıklarının %50 kadarını geri kazanır<br>**Şimdi altın verme**: kazanç da kayıp da yok |
+| **Demirci**: Birçok kahramanın silahı ve zırhı eski. Yenilerini yapalım mı? | **Herkese yeni yap**: altın −360 · 6 kahraman daha iyi silah veya zırh alır<br>**Yalnızca en eski olanlara**: altın −120 · 2 kahraman daha iyi silah veya zırh alır<br>**Şimdi değil**: kazanç da kayıp da yok |
+| **Kütüphane**: Bilginler bir araştırmayı erken bitirmek istiyor ve kraldan ödemesini rica ediyor: Takviyeli Duvarlar. | **Şimdi öde**: altın −187 · araştırma 3 dakikada biter: Takviyeli Duvarlar<br>**Bitince öde**: araştırma 6 dakikada biter: Takviyeli Duvarlar; o zaman 225 altın ödenir<br>**Hayır, teşekkürler**: kazanç da kayıp da yok |
+| **Lonca başkanı (Kışla)**: Mira ve Theo ganimetin kendilerinin olduğunu söylüyor. Lütfen karar ver. | **Şuna ver: Mira**: Mira 60 altın alır · Theo: hoşnutsuzluk +12<br>**Yarı yarıya**: Mira 30 altın alır · Theo 30 altın alır<br>**İkisine de ver, hazine ödesin**: altın −60 · Mira 60 altın alır · Theo 60 altın alır · Mira: hoşnutsuzluk −10 · Theo: hoşnutsuzluk −10 |
+| **Lonca başkanları**: Bayraklar çok az ödüyor ve kahramanlar gitmek istemiyor. | **Her bayrak için daha çok öde**: 2 bayrağın her biri 30 altın fazla öder, toplam 60 altın<br>**Bir kez ikramiye ver**: hazine 20 altını tüm kahramanlara paylaştırır · tüm kahramanların hoşnutsuzluğu −6<br>**Daha fazla altın verme**: tüm kahramanların hoşnutsuzluğu +5 |
+| **İki loncanın başkanları (Kışla, Tüccar Loncası)**: İki loncamız birlikte saldırmak istiyor: Goblin Kampı. Lütfen ödülü sen koy. | **Ödülün hepsini hazine öder**: Goblin Kampı: Öldür bayrağı (180 altın) · Kışla: kahramanların hoşnutsuzluğu −6 · Tüccar Loncası: kahramanların hoşnutsuzluğu −6<br>**Yarısını hazine öder**: Goblin Kampı: Öldür bayrağı (90 altın)<br>**Bunun için altın verme**: kazanç da kayıp da yok |
+| **Lonca başkanı (Kışla)**: Mira birçok canavarı yendi. Lütfen bu kahramanı şövalye yap. | **Söz veriyorum**: 5 dakika içinde şövalye yap: Mira (20 itibar). Tutulursa: tüm kahramanların hoşnutsuzluğu −10. Tutulmazsa: Mira, hoşnutsuzluk +25<br>**Onun yerine ikramiye ver**: altın −60 · Mira 60 altın alır · Mira: hoşnutsuzluk −8<br>**Hayır**: Mira: hoşnutsuzluk +5 |
+| **Berraksu Krallığı**: Sana birkaç iksir gönderdik. Krallıklarımız iyi geçinsin istiyoruz. | **Al ve karşılığında hediye gönder**: altın −60 · her kahraman 1 iksir daha alır · Berraksu Krallığı: dostluk +2<br>**Al**: her kahraman 1 iksir daha alır<br>**Geri gönder**: Berraksu Krallığı: dostluk −1 |
+| **Berraksu Krallığı**: Kalenin yakınında bir canavar ini gördük. Yerini bilmek ister misin? | **Öğrenmek için öde**: altın −50 · in haritada gösterilir<br>**Yalnızca teşekkür et**: Berraksu Krallığı: dostluk +1<br>**Aldırma**: kazanç da kayıp da yok |
+| **Berraksu Krallığı**: Seninle ticaret yapmak istiyoruz. Sen şimdi bir miktar öde, biz de sonra parça parça geri ödeyelim. | **Kabul et**: altın −100 · Berraksu Krallığı her 2 dakikada 40 altın öder, toplam 5 kez · Berraksu Krallığı: dostluk +1<br>**Daha çok ödemelerini iste**: altın −100 · Berraksu Krallığı her 2 dakikada 60 altın öder, toplam 5 kez · Berraksu Krallığı: dostluk −2<br>**Reddet**: Berraksu Krallığı: dostluk −1 |
+| **Boztaş Krallığı**: Altınımız az kaldı. Lütfen bize biraz ver. | **İstediklerinin hepsini ver**: altın −160 · Boztaş Krallığı: dostluk +3<br>**Yarısını ver**: altın −80 · Boztaş Krallığı: dostluk +1<br>**Hiçbir şey verme**: itibar +5 · Boztaş Krallığı: dostluk −1 |
+| **Berraksu Krallığı**: Sana yardım için asker gönderebiliriz. Yalnızca yol parasını ödersin. | **3 asker iste**: altın −90 · Berraksu Krallığı 5 dakika yardım için 3 asker gönderir<br>**1 asker iste**: altın −30 · Berraksu Krallığı 5 dakika yardım için 1 asker gönderir<br>**Hayır, teşekkürler**: kazanç da kayıp da yok |
+<!-- letters:end -->
 
 ## Sırada ne var?
 

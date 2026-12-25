@@ -134,6 +134,19 @@ Khi lên cấp, chỉ số chính và phụ tăng cùng với HP.
 
 **Cây kỹ năng**: kỹ năng của một lớp là một cái cây, không phải một số ô cố định: mỗi kỹ năng có cấp độ để học và có thể đòi các kỹ năng khác trước, và cây lớn đúng bằng số kỹ năng lớp đó có. Anh hùng học mọi kỹ năng mà cấp độ và những gì đã học cho phép. Bảng của anh hùng hiển thị cái cây: kỹ năng đã có in đậm, kỹ năng sắp tới màu xám kèm cấp độ sẽ có, mỗi kỹ năng nằm dưới kỹ năng nó đòi. Kỹ năng ghi (chủ động) là kỹ năng anh hùng tự dùng; các kỹ năng khác thay đổi chỉ số của anh hùng vĩnh viễn. Mọi lớp đều dùng được tất cả kỹ năng chủ động của lớp mình từ cấp 1. Hiệu quả ban đầu là 50%, tăng lên 75% ở cấp 4 và 100% ở cấp 7. Thời gian hồi chiêu không đổi.
 
+## Tiêu danh tiếng
+
+Tấm biển ở góc trên bên trái cho biết danh tiếng có thể tiêu và bậc hiện tại. Bậc tính theo toàn bộ danh tiếng từng kiếm được, nên tiêu đi không làm giảm bậc. Có bốn thứ để mua:
+
+| Mục | Giá | Tác dụng |
+|-----|-----|----------|
+| **Mời anh hùng dày dạn** | 40 danh tiếng | Một anh hùng đến hội quán ngay, thấp hơn anh hùng giỏi nhất của bạn 2 cấp (thấp nhất cấp 3, cao nhất cấp 10). Hội quán phải còn chỗ. |
+| **Chọn đặc tính của tân binh kế tiếp** | 20 danh tiếng | Rút 3 đặc tính, bạn chọn một cho tân binh kế tiếp của hội quán. Hội quán không nhận ai cho đến khi bạn chọn, và mỗi hội quán chỉ chờ một lựa chọn. |
+| **Lời hiệu triệu hoàng gia** | 15 danh tiếng | Cờ truy nã thu hút anh hùng mạnh hơn cho đến khi kết thúc, mỗi cờ một lần. Anh hùng vẫn tự quyết định: việc quá nguy hiểm hoặc trả quá ít thì vẫn không nhận. |
+| **Hồi sinh bằng danh tiếng** | 25 danh tiếng + 500 vàng | Đưa một anh hùng đã ngã xuống trở lại với nửa số vàng thường lệ. |
+
+Chọn hội quán, cờ truy nã hoặc anh hùng đã ngã xuống để thấy nút bấm. Nút màu xám cho biết còn thiếu gì. Các nút xuất hiện khi bạn đã kiếm được tổng cộng 15 danh tiếng. Trang Vương quốc liệt kê những gì có thể mua và dẫn đến từng nơi mua được.
+
 ## Cuộc sống riêng của các anh hùng
 
 Một anh hùng không có việc gì làm sẽ cân nhắc mọi lựa chọn và chọn điều tốt nhất: một lệnh truy nã, một việc trong thị trấn, hoặc đi khám phá.
@@ -154,7 +167,7 @@ Một anh hùng không có việc gì làm sẽ cân nhắc mọi lựa chọn v
 
 Thành viên hội nổi loạn, kẻ phản bội và gián điệp loài người dùng cùng nghề, kỹ năng đã học, trang bị và thuốc với anh hùng được tuyển. Họ chiến đấu và hỗ trợ theo quan hệ phe, dùng tiền và vật tư hữu hạn của hội mình, rồi hồi phục tại trại còn tồn tại. Kẻ phản bội giữ tên và lịch sử; phe của gián điệp chưa lộ diện được ghi là chưa rõ. Anh hùng bên ngoài không dùng chung nghiên cứu hay chỉ tiêu tuyển quân của vương quốc. Cọ anh hùng trong trình chỉnh sửa đặt được anh hùng của vương quốc, đồng minh, trung lập hoặc thù địch.
 
-**Gấu nâu · Chim ưng săn mồi** — Gọi một chó săn. Từ cấp 8 chọn chim ưng linh hoạt khi gặp địch đánh xa, gấu khỏe khi gặp giáp nặng hoặc nhóm từ ba, còn lại chọn chó săn. Chung giới hạn 12 đơn vị triệu hồi trên bản đồ; theo chủ trên đất đi được, không tốn phí duy trì, không để lại chiến lợi phẩm và không sang nhiệm vụ mới.
+**Gấu nâu · Chim ưng săn mồi** — Gọi một chó săn. Từ cấp 8 chọn chim ưng linh hoạt khi gặp địch đánh xa, gấu khỏe khi gặp giáp nặng hoặc nhóm từ ba, còn lại chọn chó săn. Theo chủ trên đất đi được, không để lại chiến lợi phẩm và không sang nhiệm vụ mới.
 
 ### Bạn đồng hành lâu dài
 

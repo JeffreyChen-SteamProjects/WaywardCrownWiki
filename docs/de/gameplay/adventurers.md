@@ -134,6 +134,19 @@ Beim Stufenaufstieg steigen primäre und sekundäre Werte zusammen mit HP.
 
 **Fähigkeitenbaum**: Die Fähigkeiten einer Klasse sind ein Baum, keine feste Zahl von Plätzen: Jede Fähigkeit hat die Stufe, auf der sie erlernt wird, und kann andere Fähigkeiten voraussetzen, und ein Baum ist so groß, wie seine Klasse Fähigkeiten hat. Ein Held erlernt jede Fähigkeit, die seine Stufe und das bereits Erlernte erlauben. Sein Panel zeigt den Baum: Erlerntes fett, Kommendes grau mit der Stufe, auf der es kommt, jeweils unter der Fähigkeit, die es voraussetzt. Eine mit (aktiv) markierte Fähigkeit setzt der Held selbst ein; die anderen ändern seine Werte dauerhaft. Alle aktiven Klassenfertigkeiten stehen ab Stufe 1 zur Verfügung. Ihre Wirkung steigt von 50 % auf 75 % ab Stufe 4 und auf 100 % ab Stufe 7. Die Abklingzeiten bleiben gleich.
 
+## Ansehen ausgeben
+
+Die Tafel oben links zeigt das Ansehen, das du ausgeben kannst, und deinen Rang. Der Rang richtet sich nach allem Ansehen, das du je verdient hast. Ausgeben senkt ihn deshalb nie. Vier Dinge kannst du kaufen:
+
+| Was | Preis | Wirkung |
+|-----|-------|---------|
+| **Veteran rufen** | 40 Ansehen | Ein Held kommt sofort in die Gilde, 2 Stufen unter deinem besten Helden (mindestens Stufe 3, höchstens Stufe 10). Die Gilde braucht einen freien Platz. |
+| **Eigenschaft des nächsten Rekruten wählen** | 20 Ansehen | Zieht 3 Eigenschaften, von denen du eine für den nächsten Rekruten der Gilde wählst. Bis zur Wahl nimmt die Gilde niemanden auf, und je Gilde wartet nur eine Wahl. |
+| **Königlicher Ruf** | 15 Ansehen | Der Auftrag zieht Helden stärker an, bis er endet, einmal je Auftrag. Die Helden entscheiden weiterhin selbst: Was zu gefährlich oder zu schlecht bezahlt ist, nehmen sie nicht an. |
+| **Für Ansehen wiederbeleben** | 25 Ansehen + 500 Gold | Holt einen gefallenen Helden zum halben üblichen Goldpreis zurück. |
+
+Wähle die Gilde, den Auftrag oder den gefallenen Helden aus, um die Schaltfläche zu sehen. Ist sie grau, steht darauf, was fehlt. Die Schaltflächen erscheinen, sobald du insgesamt 15 Ansehen verdient hast. Die Königreich-Seite listet auf, was du kaufen kannst, und verlinkt jeden Ort dafür.
+
 ## Das eigene Leben der Helden
 
 Ein Held ohne Aufgabe wägt alles ab, was ihm offensteht, und nimmt das Beste: einen Auftrag, eine Besorgung in der Stadt oder eine Erkundung.
@@ -154,7 +167,7 @@ Ein Held ohne Aufgabe wägt alles ab, was ihm offensteht, und nimmt das Beste: e
 
 Rebellen, Überläufer und menschliche Spione nutzen dieselben Klassen, erlernten Fähigkeiten, Ausrüstung und Tränke wie rekrutierte Helden. Ihre Fraktionsbeziehungen bestimmen Kampf und Unterstützung. Sie verbrauchen das begrenzte Geld und die Vorräte ihrer eigenen Gilde und erholen sich in einem bestehenden Lager. Überläufer behalten Namen und Geschichte; bei unenttarnten Spionen bleibt die Fraktion unbekannt. Fremde Helden teilen weder Forschung noch Rekrutierungsplätze der Krone. Der Heldenpinsel im Editor setzt königliche, verbündete, neutrale oder feindliche Helden.
 
-**Braunbär · Jagdfalke** — Ruft einen Hund. Ab Stufe 8 wird gegen Fernkämpfer ein wendiger Falke, gegen schwere Rüstung oder Gruppen ab drei ein kräftiger Bär gewählt, sonst ein Hund. Alle teilen das Kartenlimit von 12 Beschworenen, folgen auf begehbarem Boden, kosten keinen Unterhalt, geben keine Beute und bleiben beim Missionswechsel zurück.
+**Braunbär · Jagdfalke** — Ruft einen Hund. Ab Stufe 8 wird gegen Fernkämpfer ein wendiger Falke, gegen schwere Rüstung oder Gruppen ab drei ein kräftiger Bär gewählt, sonst ein Hund. Alle folgen auf begehbarem Boden, geben keine Beute und bleiben beim Missionswechsel zurück.
 
 ### Dauerhafte Gefährten
 

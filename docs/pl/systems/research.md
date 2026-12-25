@@ -57,9 +57,9 @@ Badania kupuje się w budynku, do którego należą: badania klasy w jej gildii,
 | Leśna Zagroda | 1 | **Wiedza o Szlakach** | Wszystkie klasy | 300 | Bohaterowie badają teren o 15% dalej od zamku. |
 | Leśna Zagroda | 1 | **Ziołowe Leki** | Wszystkie klasy | 350 | Karczmy i świątynia znów leczą z pełną prędkością. |
 | Leśna Zagroda | 1 | **Skóry bestii** | Opiekun Bestii | 300 | Opiekun Bestii: +3 OBR. |
-| Leśna Zagroda | 1 | **Szkolenie stada** | Opiekun Bestii | 450 | Żywe ogary, niedźwiedzie i jastrzębie Opiekuna Bestii zyskują +2 ATK, póki żyje ich pan. Bez dodatkowych przyzwań ani zmiany utrzymania. |
+| Leśna Zagroda | 1 | **Szkolenie stada** | Opiekun Bestii | 450 | Żywe ogary, niedźwiedzie i jastrzębie Opiekuna Bestii zyskują +2 ATK, póki żyje ich pan. Bez dodatkowych przyzwań. |
 | Leśna Zagroda | 1 | **Straż bestii** | Opiekun Bestii | 300 | Opiekun Bestii: +3 OBR. |
-| Krypta | 1 | **Pakt Grobów** | Wszystkie klasy | 350 | Koszt utrzymania przyzwanych strażników spada o połowę. |
+| Krypta | 1 | **Pakt Grobów** | Wszystkie klasy | 350 | Szkielety powstają z 25% większym zdrowiem. |
 | Krypta | 1 | **Więź Szpiku** | Wszystkie klasy | 400 | Każde Ossuarium utrzymuje 1 dodatkowego strażnika. |
 | Krypta | 1 | **Zakazane księgi** | Nekromanta | 300 | Nekromanta: +5 ATK. |
 | Posterunek Straży | 1 | **Rejestry Podatkowe** | Wszystkie klasy | 300 | Kasy budynków mieszczą o 50% więcej złota. |

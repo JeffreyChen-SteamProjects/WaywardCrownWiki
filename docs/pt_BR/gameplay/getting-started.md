@@ -56,7 +56,7 @@ Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a ro
 | K / C | A visão geral do reino / a crônica |
 | L | Os registros: cada herói, a equipe, cada guilda, obra e a renda de cada construção, com filtros |
 | I | Selecionado: o que você escolheu, como está, do que precisa e o que dá pra fazer (*Ver detalhes* abre todos os dados) |
-| N | A crônica nos eventos do reino |
+| N | Decisões: o que espera sua resposta |
 | V | Câmara do espólio |
 | J | A crônica no registro de eventos |
 | X | Heróis Caídos |
@@ -102,6 +102,81 @@ Você pode ajustar o seguinte ao iniciar uma nova partida:
 | Desafio de chefe | O Chefe Presa-Rangente vem uma vez, após 20 minutos | Desligado |
 
 Fácil e difícil nunca mudam a vida dos inimigos: fácil tira um saqueador de cada ataque de covil e difícil acrescenta dois; em uma fase de campanha, cuja dificuldade é escolhida na tela da missão, uma onda do roteiro também tem 75% ou 125% do seu tamanho e a fase começa com 125% ou 85% do seu ouro. Sem guildas e sem ouro para uma, a coroa cobre a diferença (no máximo uma vez a cada cinco minutos). A dificuldade também define quanto tempo o reino tem para se preparar para as pressões que ele mesmo atrai, tanto o começo tranquilo quanto o aviso antes de uma matilha chegar: 125% do tempo usual no fácil, 80% no difícil. O aviso sempre vem.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Édito inicial
+
+Três éditos são sorteados. Escolha um ou nenhum. Ele vale para a partida toda.
+
+| Édito inicial | + | − |
+| --- | --- | --- |
+| Cidade aberta | Os heróis batem 20% mais forte. | Muralhas e portões não podem ser construídos. |
+| Cidade murada | Muralhas e portões custam 50% menos e têm 2 vezes mais vida. | Torres de flechas, de geada e mágicas reais não podem ser construídas. |
+| Mercado livre | Mercados e caravanas rendem 2.5 vezes mais ouro. | A coroa não cobra impostos. |
+| Uma só casa | Cada guilda abriga mais 2 heróis. | Só pode haver uma guilda de cada tipo. |
+| Cidade apertada | As construções custam 25% menos. | As construções devem ficar a até 36 casas do castelo, exceto os entrepostos comerciais. |
+| Magia da coroa | Os feitiços reais custam 50% menos e recarregam em 50% menos tempo. | Os templos não curam os heróis. |
+| Caçada noturna | Os heróis batem 40% mais forte à noite. | Os heróis batem 15% mais fraco de dia. |
+| Poupança real | A cada minuto o tesouro ganha 4% do seu ouro, no máximo 120. | As construções custam 30% mais. |
+| Espólios de guerra | Um covil arrasado rende 3 vezes mais ouro. | Impostos e mercados rendem 50% menos. |
+| Poucas recompensas | Os heróis valorizam o ouro de uma recompensa em 1.5 vezes a quantia. | Só pode haver 2 recompensas ao mesmo tempo. |
+| Só veteranos | Os heróis chegam no nível 3. | As guildas demoram 2 vezes mais para recrutar. |
+| A escola da espada | Os heróis ganham 50% mais experiência ao matar. | Só 6 pesquisas podem ser compradas na partida toda. |
+| Telhados baixos | Construir mais de um mesmo tipo não encarece mais a construção. | As construções não podem ser melhoradas. O castelo pode. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Reinar como o rei
+
+Só no jogo livre. O rei nunca aparece: ele dá ordens e respostas.
+
+- **Seu reino**: Antes do jogo você dá nome ao reino e escolhe a bandeira; todas as bandeiras da cidade usam essa cor. Avisos, jogos salvos e resultados usam este nome.
+- **Nomear cavaleiro (20 de renome)**: Um cavaleiro recebe 8 de ouro do tesouro por minuto e aceita melhor as bandeiras de defesa, mas ainda decide sozinho. Heróis da mesma classe neste nível ou acima: agravo +20. O castelo tem lugar para um cavaleiro por nível.
+- **Decreto real**: A primeira mudança de lei é grátis; cada uma das seguintes custa 15 de renome. Uma lei só vale depois que o arauto a lê na praça.
+- **Arauto real**: Leva à praça as novas leis e os cavaleiros nomeados pelo rei e lê tudo em voz alta. Volta ao castelo se houver monstros por perto.
+- **Alguém pede para ver o rei**: De dia, a cada 5 minutos mais ou menos, um morador vai até o castelo pedir algo e espera sua resposta por 2 minutos. O jogo não para, e não responder não custa nada. Os nomes da tabela são exemplos. Responda na página “Reino” ou selecione o morador no mapa.
+
+| O morador pergunta | Suas três respostas |
+| --- | --- |
+| Quartel e Guilda Mercantil querem o mesmo dinheiro. Quem deve receber? | **O dinheiro vai para: Quartel**: ouro −120 · Quartel: apoio +2 (rival: Guilda Mercantil) · Guilda Mercantil: agravo dos seus heróis +10<br>**O dinheiro vai para: Guilda Mercantil**: ouro −120 · Guilda Mercantil: apoio +2 (rival: Quartel) · Quartel: agravo dos seus heróis +10<br>**Ninguém recebe**: Quartel: agravo dos seus heróis +5 · Guilda Mercantil: agravo dos seus heróis +5 |
+| O mercado anda vendendo pouco. Podemos pagar menos imposto desta vez? | **Desta vez, sem imposto**: Guilda Mercantil: apoio +2 (rival: Quartel)<br>**Desta vez, metade do imposto**: Guilda Mercantil: apoio +1 (rival: Quartel)<br>**O imposto continua igual**: renome −3 |
+| Acampamento Goblin fica perto demais das nossas casas. Ninguém tem coragem de sair à noite. | **Prometo que será destruído**: Acampamento Goblin precisa ser destruído em 10 minutos. Cumprida: renome +20. Quebrada: renome −15, agravo de todos os heróis +10<br>**Vou pagar heróis agora mesmo**: Acampamento Goblin: Bandeira de Matar (100 de ouro)<br>**Agora não**: renome −3 |
+| Há gente passando fome na cidade. O templo quer distribuir pão, mas falta dinheiro. | **Dar bastante**: ouro −150 · renome +12 · Templo: apoio +2 (rival: Torre do Mago)<br>**Dar um pouco**: ouro −60 · renome +5 · Templo: apoio +1 (rival: Torre do Mago)<br>**Não há dinheiro para isso**: renome −3 |
+| Os pedreiros querem dinheiro agora para comprar pedra. As próximas construções sairão mais baratas. | **Pagar uma soma grande**: ouro −200 · as próximas construções custam 300 de ouro a menos no total<br>**Pagar uma soma pequena**: ouro −100 · as próximas construções custam 140 de ouro a menos no total<br>**Não, obrigado**: nada a ganhar nem a perder |
+| Um mercador de fora quer vender no mercado. O que o rei diz? | **Comprar todas as poções dele**: ouro −100 · cada herói recebe 1 poção a mais<br>**Aceitar o dinheiro e deixá-lo vender**: ouro +90 · agravo de todos os heróis +6<br>**Mandá-lo embora**: nada a ganhar nem a perder |
+| Todos estão cansados. O dono da estalagem quer dar uma festa. | **Dar uma festa grande**: ouro −120 · agravo de todos os heróis −20 · a cidade festeja por 3 min<br>**Dar uma festa pequena**: ouro −50 · agravo de todos os heróis −8 · a cidade festeja por 1 min<br>**Não é a hora**: nada a ganhar nem a perder |
+| Pegamos um ladrão. O que fazer com ele? | **Que pague uma multa**: ouro +60 · renome −3<br>**Que trabalhe nas obras**: as próximas construções custam 50 de ouro a menos no total<br>**Pagar a vítima e soltá-lo**: ouro −40 · renome +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Cartas ao rei
+
+A primeira carta chega depois de uns 6 minutos, e depois uma a cada 4 a 5 minutos. Cada uma espera sua resposta por 2 minutos, e não responder não custa nada. Enquanto inimigos atacam seu castelo ou suas construções, nenhuma carta nova chega e o tempo para. No máximo 3 assuntos esperam ao mesmo tempo. O botão embaixo do seu ouro mostra quantas esperam; clique nele para ler e responder na página “Decisões”. Se quiser que o jogo pare quando chegar uma, ative “Pausar quando chegar uma carta ou pedido” nas configurações.
+
+- Dois reinos vizinhos, Pedra Cinzenta e Água Clara, também escrevem e lembram das suas respostas. Se gostam de você, oferecem comércio e depois emprestam soldados. Se não gostam, pedem ouro. Eles nunca atacam você.
+- O enviado deles leva a carta a pé até o seu castelo, e os seus 2 minutos começam quando ele chega. Se monstros matarem o enviado no caminho, a carta não chega e você não perde nada.
+- No jogo livre, estes eventos chegam como cartas: Pedido de empréstimo real, Pedido estrangeiro, Clínica itinerante, Feira da colheita, Guilda rival visitante, Um velho amigo, Visita à terra natal, Torneio de heróis, A encomenda do bardo, A última expedição de um veterano, Brasão de família perdido, Disputa de ideais da guilda, Mestre visitante, Emissário do duelo.
+- Você pode praticar como responder a uma carta no tutorial, no capítulo “Decoração urbana e cartas”.
+- Os valores abaixo são exemplos para um castelo de nível 1; com um castelo maior, eles sobem.
+
+| Quem escreve e sobre o quê | Suas três respostas |
+| --- | --- |
+| **O tesouro real**: Um comerciante não paga impostos há muito tempo. Vamos investigar? | **Pagar alguém para investigar**: ouro −50 · 170 de ouro voltam em 3 minutos<br>**Só aplicar uma multa**: ouro +80 · renome −4<br>**Deixar passar desta vez**: renome +5 |
+| **O tesouro real**: Há muito ouro no tesouro. Vamos usar uma parte? | **Dividir entre os heróis**: o tesouro divide 250 de ouro entre todos os heróis · agravo de todos os heróis −12<br>**Emprestar ao mercado**: ouro −300 · 390 de ouro voltam em 6 minutos<br>**Guardar por enquanto**: nada a ganhar nem a perder |
+| **Os comerciantes do mercado**: O movimento está fraco. Podemos pagar menos imposto agora e compensar depois? | **Não pagar nada desta vez**: o mercado paga 200 de ouro a menos de imposto · 260 de ouro voltam em 5 minutos<br>**Pagar metade agora**: o mercado paga 100 de ouro a menos de imposto · 130 de ouro voltam em 5 minutos<br>**Pagar como sempre**: renome −3 |
+| **Templo**: Há 2 heróis feridos, e falta remédio no templo. | **O tesouro paga tudo**: ouro −50 · os heróis feridos recuperam 100% da vida<br>**O tesouro paga metade**: ouro −24 · os heróis feridos recuperam 50% da vida<br>**Sem ouro para isso agora**: nada a ganhar nem a perder |
+| **Ferraria**: Muitos heróis têm armas e armaduras velhas. Vamos fazer novas? | **Novas para todos**: ouro −360 · 6 heróis recebem uma arma ou armadura melhor<br>**Só para quem tem as mais velhas**: ouro −120 · 2 heróis recebem uma arma ou armadura melhor<br>**Agora não**: nada a ganhar nem a perder |
+| **Biblioteca**: A biblioteca quer terminar antes uma pesquisa e pede que o rei pague: Muralhas reforçadas. | **Pagar agora**: ouro −187 · pesquisa pronta em 3 minutos: Muralhas reforçadas<br>**Pagar quando ficar pronta**: pesquisa pronta em 6 minutos: Muralhas reforçadas; aí são pagos 225 de ouro<br>**Não, obrigado**: nada a ganhar nem a perder |
+| **Direção da guilda (Quartel)**: Mira e Theo dizem que o saque é seu. Decida, por favor. | **Dar para Mira**: Mira recebe 60 de ouro · agravo de Theo +12<br>**Metade para cada**: Mira recebe 30 de ouro · Theo recebe 30 de ouro<br>**Dar aos dois, e o tesouro paga**: ouro −60 · Mira recebe 60 de ouro · Theo recebe 60 de ouro · agravo de Mira −10 · agravo de Theo −10 |
+| **A direção das guildas**: As bandeiras pagam pouco, e os heróis não querem ir. | **Pagar mais por cada bandeira**: 2 bandeiras pagam 30 de ouro a mais cada, 60 de ouro no total<br>**Dar um bônus uma vez**: o tesouro divide 20 de ouro entre todos os heróis · agravo de todos os heróis −6<br>**Sem mais ouro**: agravo de todos os heróis +5 |
+| **Direção de duas guildas (Quartel, Guilda Mercantil)**: Nossas duas guildas querem atacar juntas: Acampamento Goblin. Coloque a recompensa, por favor. | **O tesouro paga toda a recompensa**: Acampamento Goblin: Bandeira de Matar (180 de ouro) · Quartel: agravo dos seus heróis −6 · Guilda Mercantil: agravo dos seus heróis −6<br>**O tesouro paga metade**: Acampamento Goblin: Bandeira de Matar (90 de ouro)<br>**Sem ouro para isso**: nada a ganhar nem a perder |
+| **Direção da guilda (Quartel)**: Mira venceu muitos monstros. Pedimos o título de cavaleiro para Mira. | **Eu prometo**: nomear Mira cavaleiro em 5 minutos (20 de renome). Cumprido: agravo de todos os heróis −10. Não cumprido: agravo de Mira +25<br>**Dar um bônus em vez disso**: ouro −60 · Mira recebe 60 de ouro · agravo de Mira −8<br>**Não**: agravo de Mira +5 |
+| **Água Clara**: Enviamos algumas poções. Queremos que nossos reinos se deem bem. | **Aceitar e enviar um presente**: ouro −60 · cada herói recebe 1 poção a mais · amizade com Água Clara +2<br>**Aceitar**: cada herói recebe 1 poção a mais<br>**Devolver**: amizade com Água Clara −1 |
+| **Água Clara**: Vimos um covil de monstros perto do seu castelo. Quer saber onde fica? | **Pagar para saber**: ouro −50 · o covil aparece no mapa<br>**Só agradecer**: amizade com Água Clara +1<br>**Não ligar**: nada a ganhar nem a perder |
+| **Água Clara**: Queremos fazer negócio com você. Você paga uma quantia agora e nós pagamos em partes. | **Aceitar**: ouro −100 · Água Clara paga 40 de ouro a cada 2 minutos, 5 vezes · amizade com Água Clara +1<br>**Pedir que paguem mais**: ouro −100 · Água Clara paga 60 de ouro a cada 2 minutos, 5 vezes · amizade com Água Clara −2<br>**Recusar**: amizade com Água Clara −1 |
+| **Pedra Cinzenta**: Estamos com pouco ouro. Dê um pouco para nós, por favor. | **Dar tudo o que pedem**: ouro −160 · amizade com Pedra Cinzenta +3<br>**Dar metade**: ouro −80 · amizade com Pedra Cinzenta +1<br>**Não dar nada**: renome +5 · amizade com Pedra Cinzenta −1 |
+| **Água Clara**: Podemos enviar soldados para ajudar você. Você só paga a viagem. | **Pedir 3 soldados**: ouro −90 · Água Clara envia 3 soldados para ajudar por 5 minutos<br>**Pedir 1 soldado**: ouro −30 · Água Clara envia 1 soldados para ajudar por 5 minutos<br>**Não, obrigado**: nada a ganhar nem a perder |
+<!-- letters:end -->
 
 ## Leia também
 

@@ -134,6 +134,19 @@ Al passaggio di livello, le statistiche primarie e secondarie aumentano insieme 
 
 **Albero delle abilità**: le abilità di una classe sono un albero, non un numero fisso di caselle: ogni abilità ha il livello a cui si impara e può richiederne altre prima, e un albero è grande quanto le abilità della sua classe. Un eroe impara ogni abilità che il suo livello e ciò che ha già imparato permettono. Il suo pannello mostra l'albero: in grassetto ciò che ha, in grigio ciò che deve ancora venire con il livello a cui arriva, ognuna sotto l'abilità che richiede. Un'abilità segnata (attiva) è lanciata dall'eroe da sé; le altre cambiano i suoi numeri per sempre. Tutte le abilità attive di ogni classe sono disponibili dal livello 1. La loro efficacia passa dal 50% al 75% al livello 4 e al 100% al livello 7. I tempi di recupero restano invariati.
 
+## Spendere la fama
+
+La targa in alto a sinistra mostra la fama che puoi spendere e il tuo rango. Il rango dipende da tutta la fama guadagnata, quindi spenderla non lo abbassa mai. Si possono comprare quattro cose:
+
+| Cosa | Prezzo | Che cosa fa |
+|------|--------|-------------|
+| **Chiama un veterano** | 40 fama | Un eroe si unisce subito alla gilda, 2 livelli sotto il tuo eroe migliore (almeno livello 3, al massimo livello 10). La gilda deve avere un posto libero. |
+| **Scegli il tratto della prossima recluta** | 20 fama | Estrae 3 tratti e tu ne scegli uno per la prossima recluta della gilda. La gilda non accoglie nessuno finché non scegli, e tiene una sola scelta alla volta. |
+| **Appello reale** | 15 fama | La taglia attira di più gli eroi finché non termina, una volta per taglia. Gli eroi decidono sempre da soli: rifiutano ciò che è troppo pericoloso o pagato troppo poco. |
+| **Rianimare con la fama** | 25 fama + 500 oro | Riporta in vita un eroe caduto a metà dell'oro consueto. |
+
+Seleziona la gilda, la taglia o l'eroe caduto per vedere il pulsante. Se è grigio, dice che cosa manca. I pulsanti compaiono quando hai guadagnato 15 fama in tutto. La pagina del regno elenca ciò che puoi comprare e porta a ogni luogo in cui farlo.
+
 ## La vita propria degli eroi
 
 Un eroe senza nulla da fare valuta tutto ciò che può fare e sceglie il meglio: una taglia, una commissione in città o l'esplorazione.
@@ -154,7 +167,7 @@ Un eroe senza nulla da fare valuta tutto ciò che può fare e sceglie il meglio:
 
 Ribelli, traditori e spie umane usano le stesse classi, abilità apprese, attrezzature e pozioni degli eroi reclutati. Combattono e aiutano in base alle relazioni fra fazioni, consumano il denaro e le scorte limitate della propria gilda e si riprendono in un accampamento ancora esistente. I traditori conservano nome e storia; la fazione delle spie non scoperte resta sconosciuta. Gli eroi esterni non condividono ricerche né posti di reclutamento della Corona. Il pennello degli eroi nell’editor può collocare eroi della Corona, alleati, neutrali o ostili.
 
-**Orso bruno · Falco da caccia** — Chiama un segugio. Dal livello 8 sceglie un falco agile contro nemici a distanza, un orso robusto contro armature pesanti o gruppi di tre, altrimenti un segugio. Condividono il limite di 12 evocazioni sulla mappa, seguono il padrone su terreno percorribile, senza mantenimento né bottino, e restano nella missione precedente.
+**Orso bruno · Falco da caccia** — Chiama un segugio. Dal livello 8 sceglie un falco agile contro nemici a distanza, un orso robusto contro armature pesanti o gruppi di tre, altrimenti un segugio. Seguono il padrone su terreno percorribile, senza bottino, e restano nella missione precedente.
 
 ### Compagni duraturi
 

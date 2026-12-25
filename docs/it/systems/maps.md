@@ -82,9 +82,25 @@ Le mappe della modalità sandbox vengono create a caso ogni volta:
 
 1. Viene disposto il terreno
 2. Il terreno riceve le sue altezze: le montagne salgono dai piedi verso il centro della catena, le colline si alzano verso le montagne che circondano e i pendii vengono ammorbiditi, così le alture sembrano pendii e non gradini. Un livello la cui mappa non ha altezze proprie (il tutorial, il regno della demo, le spedizioni) le ricava dal terreno allo stesso modo. Un edificio costruito su un pendio o su una montagna poggia su un terreno livellato all'altezza media della sua area.
-3. Il Castello e la sua area Città vengono posti in un punto casuale della metà centrale della mappa
+3. Il Castello e la sua area Città vengono posti in un punto casuale della metà centrale della mappa (le altre forme del territorio lo collocano secondo la propria regola)
 4. I forzieri vengono sparsi per la natura selvaggia: 250 su una mappa di 1000 × 1000 caselle, meno su una mappa più piccola in proporzione alla sua area, mai meno di 10
 5. Le roccaforti nemiche vengono poste lontano dal Castello
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Forma del territorio
+
+| Forma del territorio | |
+| --- | --- |
+| A caso | All'inizio si estrae una delle otto forme del territorio. |
+| Terra aperta | I nemici possono arrivare da ogni lato. |
+| Isola | Il castello sta su un'isola. Si passa solo da tre o quattro ponti di terra. |
+| Passo montano | I monti dividono la mappa e un solo passo li attraversa. Le invasioni arrivano solo dall'altra parte. |
+| Grande fiume | Un fiume divide la mappa. Si attraversa solo in tre guadi. |
+| Valle | Il castello sta fra due catene di monti. La valle è aperta solo alle due estremità. |
+| Costa | Dietro il castello c'è il mare. Non ci si costruisce e da lì non arriva nessun nemico. |
+| Palude | Quasi tutta la mappa è palude e stagni, e nella palude si cammina piano. Cinque strade asciutte vanno dal castello ai bordi. |
+| Deserto | Sabbia e roccia coprono la mappa, e sulla sabbia si cammina piano. Boschi ed erba crescono solo nelle oasi. |
+<!-- land-shapes:end -->
 
 ## Continua a leggere
 

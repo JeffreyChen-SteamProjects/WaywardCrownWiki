@@ -57,9 +57,9 @@ La ricerca si compra nell'edificio a cui appartiene: quella di una classe nella 
 | Rifugio delle Bestie | 1 | **Sapere dei Sentieri** | Tutte le classi | 300 | Gli eroi esplorano il 15% più lontano dal castello. |
 | Rifugio delle Bestie | 1 | **Rimedi Erboristici** | Tutte le classi | 350 | Locande e Tempio tornano a curare a pieno ritmo. |
 | Rifugio delle Bestie | 1 | **Pelli di bestia** | Custode delle Bestie | 300 | Custode delle Bestie: +3 DIF. |
-| Rifugio delle Bestie | 1 | **Addestramento del branco** | Custode delle Bestie | 450 | I cani, orsi e falchi vivi del Custode delle Bestie ottengono +2 ATT finché il padrone vive. Nessuna evocazione extra né cambio al mantenimento. |
+| Rifugio delle Bestie | 1 | **Addestramento del branco** | Custode delle Bestie | 450 | I cani, orsi e falchi vivi del Custode delle Bestie ottengono +2 ATT finché il padrone vive. Nessuna evocazione extra. |
 | Rifugio delle Bestie | 1 | **Guardia delle bestie** | Custode delle Bestie | 300 | Custode delle Bestie: +3 DIF. |
-| Cripta | 1 | **Patto Sepolcrale** | Tutte le classi | 350 | Il mantenimento delle guardie evocate è dimezzato. |
+| Cripta | 1 | **Patto Sepolcrale** | Tutte le classi | 350 | Gli scheletri si rialzano con il 25% di vita in più. |
 | Cripta | 1 | **Legame del Midollo** | Tutte le classi | 400 | Ogni Ossario mantiene 1 guardia aggiuntiva. |
 | Cripta | 1 | **Tomi proibiti** | Negromante | 300 | Negromante: +5 ATT. |
 | Gendarmeria | 1 | **Ruoli delle Imposte** | Tutte le classi | 300 | Le casse degli edifici contengono il 50% di oro in più. |

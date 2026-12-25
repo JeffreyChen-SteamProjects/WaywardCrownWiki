@@ -134,6 +134,19 @@ Seviye atlandığında ana ve yan özellikler ile HP artar.
 
 **Yetenek ağacı**: bir sınıfın yetenekleri sabit sayıda yuva değil, bir ağaçtır: her yeteneğin öğrenildiği bir seviye vardır ve önce başka yetenekler gerektirebilir; ağaç, sınıfının yeteneği olduğu kadar büyüktür. Bir kahraman, seviyesinin ve öğrendiklerinin izin verdiği her yeteneği öğrenir. Paneli ağacı gösterir: sahip olduğu kalın, henüz gelecek olan geleceği seviyeyle birlikte gri, her biri gerektirdiği yeteneğin altında. (etkin) işaretli yeteneği kahraman kendisi kullanır; diğerleri sayılarını kalıcı olarak değiştirir. Her sınıfın tüm aktif becerileri 1. seviyeden itibaren kullanılabilir. Etkileri başlangıçta %50, 4. seviyede %75 ve 7. seviyede %100 olur. Bekleme süreleri değişmez.
 
+## İtibar harcamak
+
+Sol üstteki levha harcayabileceğin itibarı ve kademeni gösterir. Kademe, bugüne kadar kazandığın tüm itibara göre belirlenir; harcamak onu düşürmez. Dört şey satın alınabilir:
+
+| Ne | Bedel | Ne yapar |
+|----|-------|----------|
+| **Kıdemli kahraman çağır** | 40 itibar | Bir kahraman hemen loncaya katılır; en iyi kahramanından 2 seviye düşüktür (en az 3, en çok 10. seviye). Loncada boş yer olmalı. |
+| **Sıradaki acemi için özellik seç** | 20 itibar | 3 özellik çeker, birini loncanın sıradaki acemisi için seçersin. Sen seçene kadar lonca kimseyi almaz ve aynı anda yalnızca bir seçim bekletir. |
+| **Kraliyet çağrısı** | 15 itibar | Ödül bitene kadar kahramanları daha güçlü çeker, her ödül için bir kez. Kararı yine kahramanlar verir: çok tehlikeli ya da çok az ödeyen işi almazlar. |
+| **İtibarla dirilt** | 25 itibar + 500 altın | Düşen bir kahramanı her zamanki altının yarısına geri getirir. |
+
+Düğmeyi görmek için loncayı, ödülü ya da düşen kahramanı seç. Gri düğme neyin eksik olduğunu yazar. Düğmeler toplam 15 itibar kazandığında ortaya çıkar. Krallık sayfası satın alabileceklerini listeler ve her birinin yerine bağlantı verir.
+
 ## Kahramanların kendi yaşamı
 
 Yapacak işi olmayan bir kahraman önündeki her seçeneği tartar ve en iyisini seçer: bir ödül, kasabada bir iş ya da keşif.
@@ -154,7 +167,7 @@ Yapacak işi olmayan bir kahraman önündeki her seçeneği tartar ve en iyisini
 
 İsyancılar, hainler ve insan casuslar, işe alınan kahramanlarla aynı sınıfları, öğrenilmiş becerileri, ekipmanı ve iksirleri kullanır. Taraf ilişkilerine göre savaşır ve yardım eder, kendi loncalarının sınırlı parasını ve erzağını harcar, ayakta kalan kamplarda iyileşirler. Hainler adlarını ve geçmişlerini korur; açığa çıkmamış casusun tarafı bilinmiyor olarak gösterilir. Yabancı kahramanlar Krallığın araştırmalarını veya işe alım kapasitesini paylaşmaz. Düzenleyicideki kahraman fırçası Krallığa ait, dost, tarafsız veya düşman kahramanlar yerleştirebilir.
 
-**Boz ayı · Av şahini** — Bir tazı çağırır. Seviye 8’den sonra menzilli düşmanlara çevik şahin, ağır zırh veya üçlü gruplara dayanıklı ayı, diğer durumlarda tazı seçer. Haritanın 12 çağrı sınırını paylaşırlar; yürünebilir zeminde sahibini izler, bakım gerektirmez, ganimet vermez ve sonraki göreve taşınmazlar.
+**Boz ayı · Av şahini** — Bir tazı çağırır. Seviye 8’den sonra menzilli düşmanlara çevik şahin, ağır zırh veya üçlü gruplara dayanıklı ayı, diğer durumlarda tazı seçer. Yürünebilir zeminde sahibini izler, ganimet vermez ve sonraki göreve taşınmazlar.
 
 ### Kalıcı yoldaşlar
 

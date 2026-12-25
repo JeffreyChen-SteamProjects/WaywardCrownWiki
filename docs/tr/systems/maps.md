@@ -82,9 +82,25 @@ Sandbox haritaları her seferinde rastgele yapılır:
 
 1. Arazi yerleştirilir
 2. Toprağa yükseklikleri verilir: dağlar eteklerinden sıranın ortasına doğru yükselir, tepeler çevreledikleri dağlara doğru tırmanır ve yamaçlar yumuşatılır; böylece yüksek yerler basamak gibi değil yamaç gibi görünür. Haritası kendi yüksekliklerini getirmeyen bir bölüm (eğitim, demo krallığı, seferler) bunları araziden aynı şekilde alır. Bir yamaçta ya da dağda kurulan bina, alanının ortalama yüksekliğine düzlenmiş zeminde durur.
-3. Kale ve Kasaba alanı, haritanın orta yarısında rastgele bir noktaya yerleştirilir
+3. Kale ve Kasaba alanı, haritanın orta yarısında rastgele bir noktaya yerleştirilir (öteki arazi şekilleri onu kendi kurallarına göre yerleştirir)
 4. Hazine sandıkları vahşi doğaya dağıtılır: 1000 × 1000 karoluk bir haritada 250, daha küçük bir haritada alanıyla orantılı olarak daha az, ama asla 10'dan az
 5. Düşman kaleleri Kaleden uzağa yerleştirilir
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Arazinin şekli
+
+| Arazinin şekli | |
+| --- | --- |
+| Rastgele | Başlarken sekiz arazi şeklinden biri çekilir. |
+| Açık Arazi | Düşmanlar her yönden gelebilir. |
+| Ada | Şato bir adadadır. Yalnızca üç ya da dört kara köprüsünden geçilir. |
+| Dağ Geçidi | Dağlar haritayı böler ve tek bir geçit vardır. İstilalar yalnızca öbür taraftan gelir. |
+| Büyük Irmak | Bir ırmak haritayı böler. Yalnızca üç sığ yerden geçilir. |
+| Vadi | Şato iki sıradağın arasındadır. Vadi yalnızca iki ucundan açıktır. |
+| Kıyı | Şatonun arkası denizdir. Denize bina yapılamaz ve oradan düşman gelmez. |
+| Bataklık | Haritanın çoğu bataklık ve gölettir, bataklıkta yavaş yürünür. Şatodan kenarlara beş kuru yol gider. |
+| Çöl | Haritayı kum ve kaya kaplar, kumda yavaş yürünür. Orman ve çayır yalnızca vahalarda vardır. |
+<!-- land-shapes:end -->
 
 ## Sırada ne var?
 

@@ -57,9 +57,9 @@ Nghiên cứu được mua ở công trình mà nó thuộc về: của một l�
 | Trại thú | 1 | **Tri thức Đường mòn** | Mọi lớp | 300 | Anh hùng thám hiểm xa lâu đài hơn 15%. |
 | Trại thú | 1 | **Thuốc Thảo dược** | Mọi lớp | 350 | Quán trọ và Đền thờ hồi máu lại với tốc độ tối đa. |
 | Trại thú | 1 | **Da thú** | Người giữ thú | 300 | Người giữ thú: +3 DEF. |
-| Trại thú | 1 | **Huấn luyện bầy** | Người giữ thú | 450 | Chó săn, gấu và diều hâu còn sống của Người giữ thú được +2 Tấn công khi chủ còn sống. Không đổi số lượng triệu hồi hay phí duy trì. |
+| Trại thú | 1 | **Huấn luyện bầy** | Người giữ thú | 450 | Chó săn, gấu và diều hâu còn sống của Người giữ thú được +2 Tấn công khi chủ còn sống. Không tăng số lượng triệu hồi. |
 | Trại thú | 1 | **Hộ vệ thú** | Người giữ thú | 300 | Người giữ thú: +3 Phòng thủ. |
-| Hầm mộ | 1 | **Khế ước Mộ phần** | Mọi lớp | 350 | Phí duy trì vệ binh triệu hồi giảm một nửa. |
+| Hầm mộ | 1 | **Khế ước Mộ phần** | Mọi lớp | 350 | Vệ binh xương trỗi dậy với máu nhiều hơn 25%. |
 | Hầm mộ | 1 | **Trói buộc Cốt tủy** | Mọi lớp | 400 | Mỗi Nhà hài cốt duy trì thêm 1 vệ binh. |
 | Hầm mộ | 1 | **Sách cấm** | Tử linh sư | 300 | Tử linh sư: +5 ATK. |
 | Sở Tuần luật | 1 | **Sổ thuế** | Mọi lớp | 300 | Két tiền các công trình chứa thêm 50% vàng. |

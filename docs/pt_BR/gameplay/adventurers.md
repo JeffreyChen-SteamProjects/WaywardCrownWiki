@@ -134,6 +134,19 @@ Ao subir de nível, as estatísticas primárias e secundárias aumentam junto co
 
 **Árvore de habilidades**: as habilidades de uma classe são uma árvore, não um número fixo de espaços: cada habilidade tem o nível em que é aprendida e pode exigir outras antes, e uma árvore é tão grande quanto as habilidades que sua classe tem. Um herói aprende toda habilidade que seu nível e o que já aprendeu permitem. Seu painel mostra a árvore: em negrito o que ele tem, em cinza o que ainda vem, com o nível em que chega, cada uma sob a habilidade que exige. Uma habilidade marcada (ativa) é lançada pelo próprio herói; as outras mudam seus números para sempre. Todas as habilidades ativas de cada classe estão disponíveis desde o nível 1. A eficácia passa de 50% para 75% no nível 4 e para 100% no nível 7. Os tempos de recarga não mudam.
 
+## Gastar renome
+
+A placa no canto superior esquerdo mostra o renome que você pode gastar e a sua classe. A classe depende de todo o renome ganho, então gastar nunca a reduz. Quatro coisas podem ser compradas:
+
+| O quê | Preço | O que faz |
+|-------|-------|-----------|
+| **Chamar um veterano** | 40 de renome | Um herói entra na guilda na hora, 2 níveis abaixo do seu melhor herói (no mínimo nível 3, no máximo nível 10). A guilda precisa de uma vaga. |
+| **Escolher o traço do próximo recruta** | 20 de renome | Sorteia 3 traços, e você escolhe um para o próximo recruta da guilda. A guilda não aceita ninguém até você escolher e guarda uma escolha por vez. |
+| **Chamado real** | 15 de renome | A recompensa atrai mais os heróis até terminar, uma vez por recompensa. Os heróis continuam decidindo: recusam o que é perigoso demais ou paga pouco demais. |
+| **Reviver com renome** | 25 de renome + 500 de ouro | Traz de volta um herói caído pela metade do ouro habitual. |
+
+Selecione a guilda, a recompensa ou o herói caído para ver o botão. Um botão cinza diz o que falta. Os botões aparecem quando você já ganhou 15 de renome no total. A página do reino lista o que dá para comprar e leva a cada lugar onde comprar.
+
 ## A vida própria dos heróis
 
 Um herói sem nada para fazer compara tudo o que está ao seu alcance e escolhe o melhor: uma recompensa, uma tarefa na cidade ou explorar.
@@ -154,7 +167,7 @@ Um herói sem nada para fazer compara tudo o que está ao seu alcance e escolhe 
 
 Rebeldes, traidores e espiões humanos usam as mesmas classes, habilidades aprendidas, equipamentos e poções dos heróis recrutados. Lutam e ajudam conforme as relações entre facções, gastam o dinheiro e os suprimentos limitados da própria guilda e se recuperam em um acampamento que ainda exista. Traidores mantêm nome e histórico; a facção de um espião não revelado aparece como desconhecida. Heróis externos não compartilham pesquisas nem vagas de recrutamento da Coroa. O pincel de heróis do editor permite colocar heróis da Coroa, aliados, neutros ou hostis.
 
-**Urso pardo · Falcão de caça** — Chama um cão. Do nível 8 em diante, escolhe um falcão ágil contra inimigos à distância, um urso resistente contra armadura pesada ou grupos de três, e um cão nos demais casos. Compartilham o limite de 12 invocações no mapa, seguem o dono em terreno transitável, não custam manutenção nem dão saque e ficam para trás na próxima missão.
+**Urso pardo · Falcão de caça** — Chama um cão. Do nível 8 em diante, escolhe um falcão ágil contra inimigos à distância, um urso resistente contra armadura pesada ou grupos de três, e um cão nos demais casos. Seguem o dono em terreno transitável, não dão saque e ficam para trás na próxima missão.
 
 ### Companheiros duradouros
 

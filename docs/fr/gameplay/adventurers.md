@@ -134,6 +134,19 @@ Lors d'une montée de niveau, les statistiques principales et secondaires augmen
 
 **Arbre de compétences** : les compétences d'une classe forment un arbre, pas un nombre fixe d'emplacements : chaque compétence a le niveau auquel elle s'apprend et peut en exiger d'autres d'abord, et un arbre est aussi grand que sa classe a de compétences. Un héros apprend toute compétence que son niveau et ce qu'il a déjà appris permettent. Son panneau montre l'arbre : en gras ce qu'il possède, en gris ce qui reste à venir avec le niveau où cela arrive, chacune sous la compétence qu'elle exige. Une compétence marquée (active) est lancée par le héros lui-même ; les autres changent ses chiffres pour de bon. Toutes les compétences actives de chaque classe sont disponibles dès le niveau 1. Leur efficacité passe de 50 % à 75 % au niveau 4 et à 100 % au niveau 7. Les temps de recharge restent inchangés.
 
+## Dépenser la renommée
+
+La plaque en haut à gauche montre la renommée que vous pouvez dépenser et votre rang. Le rang dépend de toute la renommée gagnée : la dépenser ne le fait jamais baisser. Quatre choses s'achètent :
+
+| Quoi | Prix | Effet |
+|------|------|-------|
+| **Appeler un vétéran** | 40 de renommée | Un héros rejoint aussitôt la guilde, 2 niveaux sous votre meilleur héros (niveau 3 au moins, niveau 10 au plus). La guilde doit avoir une place libre. |
+| **Choisir le trait de la prochaine recrue** | 20 de renommée | Tire 3 traits, et vous en choisissez un pour la prochaine recrue de la guilde. La guilde n'accueille personne tant que vous n'avez pas choisi, et ne garde qu'un choix à la fois. |
+| **Appel royal** | 15 de renommée | La prime attire davantage les héros jusqu'à sa fin, une fois par prime. Les héros décident toujours eux-mêmes : ils refusent ce qui est trop dangereux ou trop mal payé. |
+| **Ranimer avec la renommée** | 25 de renommée + 500 or | Ramène un héros tombé pour la moitié de l'or habituel. |
+
+Sélectionnez la guilde, la prime ou le héros tombé pour voir le bouton. S'il est grisé, il dit ce qui manque. Les boutons apparaissent quand vous avez gagné 15 de renommée en tout. La page du royaume énumère ce qui s'achète et mène à chaque endroit où l'acheter.
+
 ## La vie propre des héros
 
 Un héros désœuvré compare tout ce qui s'offre à lui et choisit le mieux : une prime, une course en ville ou l'exploration.
@@ -154,7 +167,7 @@ Un héros désœuvré compare tout ce qui s'offre à lui et choisit le mieux : u
 
 Les rebelles, traîtres et espions humains utilisent les mêmes classes, compétences apprises, équipements et potions que les héros recrutés. Ils combattent et soutiennent selon les relations entre factions, dépensent les fonds et provisions limités de leur propre guilde et récupèrent dans un camp encore debout. Un traître conserve son nom et son histoire ; la faction d’un espion non démasqué reste inconnue. Les héros étrangers ne partagent ni les recherches ni les places de recrutement de la Couronne. Le pinceau de héros de l’éditeur permet de placer des héros royaux, alliés, neutres ou hostiles.
 
-**Ours brun · Faucon de chasse** — Appelle un chien. Dès le niveau 8, choisit un faucon agile contre les tireurs, un ours robuste contre les armures lourdes ou groupes de trois, sinon un chien. Limite commune de 12 invocations sur la carte. Suit le maître sur terrain praticable, sans entretien ni butin, et reste lors du changement de mission.
+**Ours brun · Faucon de chasse** — Appelle un chien. Dès le niveau 8, choisit un faucon agile contre les tireurs, un ours robuste contre les armures lourdes ou groupes de trois, sinon un chien. Suit le maître sur terrain praticable, sans butin, et reste lors du changement de mission.
 
 ### Compagnons durables
 

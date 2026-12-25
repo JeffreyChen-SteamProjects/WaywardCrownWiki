@@ -82,9 +82,25 @@ Les cartes du mode bac à sable sont créées au hasard à chaque fois :
 
 1. Le terrain est disposé
 2. Le sol reçoit ses hauteurs : les montagnes s'élèvent de leur pied vers le cœur de la chaîne, les collines montent vers les montagnes qu'elles entourent et les pentes sont adoucies : les hauteurs se lisent comme des pentes et non comme des marches. Un niveau dont la carte n'a pas ses propres hauteurs (le tutoriel, le royaume de la démo, les expéditions) les tire de son terrain de la même façon. Un bâtiment construit sur une pente ou une montagne repose sur un sol nivelé à la hauteur moyenne de son emprise.
-3. Le Château et sa zone de Ville sont placés à un endroit aléatoire de la moitié centrale de la carte
+3. Le Château et sa zone de Ville sont placés à un endroit aléatoire de la moitié centrale de la carte (les autres formes du pays le placent selon leur propre règle)
 4. Les coffres au trésor sont dispersés dans la nature : 250 sur une carte de 1000 × 1000 cases, moins sur une carte plus petite en proportion de sa surface, jamais moins de 10
 5. Les forteresses ennemies sont placées loin du Château
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Forme du pays
+
+| Forme du pays | |
+| --- | --- |
+| Au hasard | Une des huit formes du pays est tirée au départ. |
+| Pays ouvert | Les ennemis peuvent venir de tous les côtés. |
+| Île | Le château est sur une île. Trois ou quatre ponts de terre sont les seuls passages. |
+| Col de montagne | Des montagnes coupent la carte et un seul col les traverse. Les invasions ne viennent que de l'autre côté. |
+| Grand fleuve | Un fleuve coupe la carte. On ne le passe qu'à trois gués. |
+| Vallée | Le château est entre deux chaînes de montagnes. La vallée n'est ouverte qu'à ses deux bouts. |
+| Côte | La mer est derrière le château. Rien ne s'y construit et aucun ennemi n'en vient. |
+| Marais | Marais et étangs couvrent la carte, et on marche lentement dans le marais. Cinq routes sèches mènent du château aux bords. |
+| Désert | Sable et roche couvrent la carte, et on marche lentement dans le sable. Forêt et herbe ne poussent qu'aux oasis. |
+<!-- land-shapes:end -->
 
 ## À lire ensuite
 

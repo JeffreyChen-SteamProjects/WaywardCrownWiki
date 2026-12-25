@@ -84,9 +84,25 @@ Sandbox maps are made at random each time:
 
 1. The terrain is laid out
 2. The land is given its heights: mountains rise from their foot toward the middle of their range, hills climb toward the mountains they ring, and the slopes are smoothed, so the high ground reads as slopes rather than steps. A level whose map comes without heights of its own (the tutorial, the Demo kingdom, the expeditions) gets them from its ground the same way. A building raised on a slope or a mountain stands on level ground at the mean height of its footprint.
-3. The Castle and its Town area are placed at a random spot in the central half of the map
+3. The Castle and its Town area are placed at a random spot in the central half of the map (each other shape of the land places it by its own rule)
 4. Treasure chests are scattered across the wilderness: 250 on a map of 1000 × 1000 tiles, fewer on a smaller map in proportion to its area, never fewer than 10
 5. Enemy outposts are placed far from the Castle
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Shape of the land
+
+| Shape of the land | |
+| --- | --- |
+| At random | One of the eight lands is drawn as the game starts. |
+| Open land | Enemies can come from every side. |
+| Island | The castle stands on an island. Three or four land bridges are the only ways across. |
+| Mountain pass | Mountains split the map and one pass leads through. Invasions come only from the far side. |
+| Great river | A river splits the map. It can be crossed only at three fords. |
+| Valley | The castle stands between two ranges. The valley is open only at its two ends. |
+| Coast | The sea lies behind the castle. Nothing can be built on it and no enemy comes from it. |
+| Marsh | Most of the map is marsh and pools, and walking through marsh is slow. Five dry roads lead from the castle to the edges. |
+| Desert | Sand and rock cover the map, and walking through sand is slow. Forest and grass grow only at the oases. |
+<!-- land-shapes:end -->
 
 ## Read next
 

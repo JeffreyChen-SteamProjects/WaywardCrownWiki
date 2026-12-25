@@ -59,9 +59,9 @@ Research is bought at the building it belongs to: a class's at its guild, faith'
 | Beast Lodge | 1 | **Trail Lore** | All Classes | 300 | Heroes explore 15% farther from the castle. |
 | Beast Lodge | 1 | **Herbal Remedies** | All Classes | 350 | Inns and the temple heal at full speed again. |
 | Beast Lodge | 1 | **Beast Hides** | Beast Warden | 300 | Beast Warden: +3 DEF. |
-| Beast Lodge | 1 | **Pack Training** | Beast Warden | 450 | Beast Warden's living hounds, bears, and hawks gain +2 ATK while their master lives. No extra summons or upkeep change. |
+| Beast Lodge | 1 | **Pack Training** | Beast Warden | 450 | Beast Warden's living hounds, bears, and hawks gain +2 ATK while their master lives. No extra summons. |
 | Beast Lodge | 1 | **Warden Guard** | Beast Warden | 300 | Beast Warden: +3 DEF. |
-| Crypt | 1 | **Grave Pact** | All Classes | 350 | Summoned guard upkeep is cut in half. |
+| Crypt | 1 | **Grave Pact** | All Classes | 350 | Skeletons rise with 25% more health. |
 | Crypt | 1 | **Marrow Binding** | All Classes | 400 | Each Ossuary supports 1 additional guard. |
 | Crypt | 1 | **Forbidden Tomes** | Necromancer | 300 | Necromancer: +5 ATK. |
 | Constabulary | 1 | **Tax Rolls** | All Classes | 300 | Building tills hold 50% more gold. |

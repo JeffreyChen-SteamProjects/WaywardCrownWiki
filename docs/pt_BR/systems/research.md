@@ -57,9 +57,9 @@ A pesquisa é comprada no edifício a que pertence: a de uma classe em sua guild
 | Abrigo das Feras | 1 | **Saber das Trilhas** | Todas as Classes | 300 | Heróis exploram 15% mais longe do castelo. |
 | Abrigo das Feras | 1 | **Remédios de Ervas** | Todas as Classes | 350 | Estalagens e o Templo voltam a curar na velocidade normal. |
 | Abrigo das Feras | 1 | **Peles de fera** | Guardião das Feras | 300 | Guardião das Feras: +3 de DEF. |
-| Abrigo das Feras | 1 | **Treino da matilha** | Guardião das Feras | 450 | Cães, ursos e falcões vivos do Guardião das Feras ganham +2 ATQ enquanto seu mestre viver. Sem invocações extras nem mudança de manutenção. |
+| Abrigo das Feras | 1 | **Treino da matilha** | Guardião das Feras | 450 | Cães, ursos e falcões vivos do Guardião das Feras ganham +2 ATQ enquanto seu mestre viver. Sem invocações extras. |
 | Abrigo das Feras | 1 | **Guarda das feras** | Guardião das Feras | 300 | Guardião das Feras: +3 DEF. |
-| Cripta | 1 | **Pacto Sepulcral** | Todas as Classes | 350 | A manutenção de guardas invocados cai pela metade. |
+| Cripta | 1 | **Pacto Sepulcral** | Todas as Classes | 350 | Os esqueletos se erguem com 25% mais vida. |
 | Cripta | 1 | **Vínculo de Medula** | Todas as Classes | 400 | Cada Ossuário sustenta 1 guarda adicional. |
 | Cripta | 1 | **Tomos proibidos** | Necromante | 300 | Necromante: +5 de ATQ. |
 | Chefatura | 1 | **Registros Fiscais** | Todas as Classes | 300 | Os caixas das construções comportam 50% mais ouro. |

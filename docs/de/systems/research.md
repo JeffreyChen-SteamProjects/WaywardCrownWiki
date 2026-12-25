@@ -57,9 +57,9 @@ Forschung wird in dem Gebäude gekauft, zu dem sie gehört: die einer Klasse in 
 | Bestienhütte | 1 | **Pfadkunde** | Alle Klassen | 300 | Helden erkunden 15 % weiter von der Burg entfernt. |
 | Bestienhütte | 1 | **Kräuterheilkunde** | Alle Klassen | 350 | Gasthäuser und Tempel heilen wieder mit voller Geschwindigkeit. |
 | Bestienhütte | 1 | **Tierhäute** | Tierhüter | 300 | Tierhüter: +3 Verteidigung. |
-| Bestienhütte | 1 | **Rudeltraining** | Tierhüter | 450 | Lebende Hunde, Bären und Falken des Tierhüters erhalten +2 ANG, solange ihr Meister lebt. Keine zusätzlichen Beschwörungen oder Unterhaltsänderungen. |
+| Bestienhütte | 1 | **Rudeltraining** | Tierhüter | 450 | Lebende Hunde, Bären und Falken des Tierhüters erhalten +2 ANG, solange ihr Meister lebt. Keine zusätzlichen Beschwörungen. |
 | Bestienhütte | 1 | **Wildhüterwache** | Tierhüter | 300 | Tierhüter: +3 VERT. |
-| Gruft | 1 | **Grabpakt** | Alle Klassen | 350 | Der Unterhalt beschworener Wachen wird halbiert. |
+| Gruft | 1 | **Grabpakt** | Alle Klassen | 350 | Skelette erheben sich mit 25 % mehr Leben. |
 | Gruft | 1 | **Markbindung** | Alle Klassen | 400 | Jedes Beinhaus unterhält 1 zusätzliche Wache. |
 | Gruft | 1 | **Verbotene Folianten** | Nekromant | 300 | Nekromant: +5 Angriff. |
 | Wachthaus | 1 | **Steuerrollen** | Alle Klassen | 300 | Gebäudekassen fassen 50 % mehr Gold. |

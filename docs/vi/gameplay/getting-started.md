@@ -56,7 +56,7 @@ Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chu
 | K / C | Tổng quan vương quốc / biên niên sử |
 | L | Sổ sách: mọi anh hùng, đội thợ, mọi hội, công trình và thu nhập của từng công trình, kèm bộ lọc |
 | I | Đang chọn: thứ bạn chọn đang thế nào, cần gì và bạn làm được gì với nó (*Xem chi tiết* mở toàn bộ thông tin) |
-| N | Biên niên sử ở mục sự kiện vương quốc |
+| N | Quyết định: việc đang chờ bạn trả lời |
 | V | Kho chiến lợi phẩm |
 | J | Biên niên sử ở mục nhật ký sự kiện |
 | X | Anh hùng đã ngã |
@@ -102,6 +102,81 @@ Bạn có thể điều chỉnh các mục sau khi bắt đầu ván mới:
 | Thử thách trùm | Tù trưởng Nanh Nghiến tới một lần, sau 20 phút | Tắt |
 
 Dễ và khó không bao giờ thay đổi máu của kẻ thù: dễ bớt một tên ở mỗi đợt cướp từ sào huyệt, khó thêm hai tên; ở một màn chiến dịch, nơi độ khó được chọn trên màn hình nhiệm vụ, một đợt theo kịch bản còn bằng 75% hoặc 125% kích thước của nó và màn bắt đầu với 125% hoặc 85% số vàng. Khi không còn hội nào và không có vàng để xây, hoàng gia bù phần thiếu (nhiều nhất năm phút một lần). Độ khó cũng đặt thời gian vương quốc có để chuẩn bị cho những sức ép nó tự chuốc lấy, cả giai đoạn đầu yên ổn lẫn lời báo trước khi một bầy kéo tới: 125% thời gian thông thường ở mức dễ, 80% ở mức khó. Lời báo trước luôn đến.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Chiếu chỉ mở đầu
+
+Ba chiếu chỉ được rút ra. Chọn một hoặc không chọn. Nó có hiệu lực suốt ván chơi.
+
+| Chiếu chỉ mở đầu | + | − |
+| --- | --- | --- |
+| Thành không tường | Anh hùng đánh mạnh hơn 20%. | Không thể xây tường thành và cổng thành. |
+| Thành lũy cao | Tường và cổng thành rẻ hơn 50% và có HP gấp 2 lần. | Không thể xây tháp bắn tên, tháp băng giá và tháp phép hoàng gia. |
+| Chợ tự do | Chợ và đoàn buôn kiếm được số vàng gấp 2.5 lần. | Triều đình không thu được thuế. |
+| Mỗi nghề một hội | Mỗi hội chứa thêm 2 anh hùng. | Mỗi loại hội chỉ được có một. |
+| Thành sát lâu đài | Công trình rẻ hơn 25%. | Công trình phải cách lâu đài không quá 36 ô, trừ trạm giao thương. |
+| Phép của ngai vàng | Phép hoàng gia rẻ hơn 50% và hồi trong thời gian ngắn hơn 50%. | Đền thờ không chữa trị cho anh hùng. |
+| Săn đêm | Anh hùng đánh mạnh hơn 40% vào ban đêm. | Anh hùng đánh yếu hơn 15% vào ban ngày. |
+| Tiết kiệm hoàng gia | Mỗi phút ngân khố có thêm 4% số vàng đang giữ, tối đa 120. | Công trình đắt hơn 30%. |
+| Chiến lợi phẩm | Hang ổ bị phá trả số vàng gấp 3 lần. | Thuế và chợ thu về ít hơn 50%. |
+| Ít truy nã | Anh hùng coi vàng của lệnh truy nã như gấp 1.5 lần. | Chỉ được có tối đa 2 lệnh truy nã cùng lúc. |
+| Chỉ nhận lão luyện | Anh hùng gia nhập ở cấp 3. | Hội mất thời gian chiêu mộ gấp 2 lần. |
+| Học từ lưỡi kiếm | Anh hùng nhận thêm 50% kinh nghiệm khi hạ địch. | Cả ván chỉ mua được 6 nghiên cứu. |
+| Mái thấp | Xây thêm công trình cùng loại không còn đắt hơn. | Không thể nâng cấp công trình. Lâu đài thì vẫn được. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Việc của nhà vua
+
+Chỉ có trong chế độ chơi tự do. Nhà vua không xuất hiện: chỉ ra lệnh và trả lời.
+
+- **Vương quốc của bạn**: Trước khi chơi, bạn đặt tên vương quốc và chọn cờ; mọi lá cờ trong thành sẽ mang màu đó. Thông báo, bản lưu và trang kết quả dùng tên này.
+- **Phong hiệp sĩ (20 danh tiếng)**: Hiệp sĩ nhận 8 vàng từ ngân khố mỗi phút và sẵn lòng nhận cờ phòng thủ hơn, nhưng vẫn tự quyết định. Anh hùng cùng lớp có cấp bằng hoặc cao hơn: bất mãn +20. Lâu đài có một chỗ cho hiệp sĩ ở mỗi cấp.
+- **Sắc lệnh**: Lần đổi luật đầu tiên miễn phí, mỗi lần sau tốn 15 danh tiếng. Luật chỉ có hiệu lực khi sứ giả đọc xong ở quảng trường.
+- **Sứ giả hoàng gia**: Mang luật mới và tin phong hiệp sĩ của nhà vua ra quảng trường đọc cho mọi người. Quay về lâu đài khi có quái vật ở gần.
+- **Có người xin gặp nhà vua**: Ban ngày, khoảng 5 phút một lần, một cư dân đi bộ đến lâu đài để xin điều gì đó và chờ câu trả lời 2 phút. Trò chơi không dừng lại, không trả lời cũng không mất gì. Tên trong bảng chỉ là ví dụ. Trả lời ở trang “Vương quốc” hoặc chọn cư dân đó trên bản đồ.
+
+| Cư dân hỏi | Ba câu trả lời của bạn |
+| --- | --- |
+| Doanh trại và Thương hội đều muốn cùng một khoản tiền. Nên đưa cho ai? | **Đưa cho Doanh trại**: vàng −120 · Doanh trại: ủng hộ +2 (đối thủ: Thương hội) · Thương hội: bất mãn của anh hùng +10<br>**Đưa cho Thương hội**: vàng −120 · Thương hội: ủng hộ +2 (đối thủ: Doanh trại) · Doanh trại: bất mãn của anh hùng +10<br>**Không đưa cho bên nào**: Doanh trại: bất mãn của anh hùng +5 · Thương hội: bất mãn của anh hùng +5 |
+| Dạo này chợ buôn bán kém. Lần này có thể nộp ít thuế hơn không? | **Lần này miễn hết thuế**: Thương hội: ủng hộ +2 (đối thủ: Doanh trại)<br>**Lần này thu một nửa**: Thương hội: ủng hộ +1 (đối thủ: Doanh trại)<br>**Thuế vẫn như cũ**: danh tiếng −3 |
+| Trại Goblin ở quá gần nhà chúng tôi. Ban đêm không ai dám ra ngoài. | **Ta hứa sẽ phá nó**: Phải phá Trại Goblin trong 10 phút. Giữ lời: danh tiếng +20. Thất hứa: danh tiếng −15, bất mãn của mọi anh hùng +10<br>**Trả tiền cho anh hùng đi đánh ngay**: Trại Goblin: Cắm cờ Tiêu diệt (100 vàng)<br>**Bây giờ chưa được**: danh tiếng −3 |
+| Trong thành có người đang đói. Đền thờ muốn phát bánh mì nhưng thiếu tiền. | **Cho nhiều**: vàng −150 · danh tiếng +12 · Đền thờ: ủng hộ +2 (đối thủ: Tháp Pháp sư)<br>**Cho một ít**: vàng −60 · danh tiếng +5 · Đền thờ: ủng hộ +1 (đối thủ: Tháp Pháp sư)<br>**Không có tiền cho việc này**: danh tiếng −3 |
+| Thợ đá xin tiền trước để mua đá. Các công trình tiếp theo sẽ rẻ hơn. | **Trả trước nhiều**: vàng −200 · các công trình tiếp theo rẻ hơn tổng cộng 300 vàng<br>**Trả trước ít**: vàng −100 · các công trình tiếp theo rẻ hơn tổng cộng 140 vàng<br>**Không cần**: không được cũng không mất gì |
+| Một thương nhân nơi khác muốn buôn bán ở chợ. Nhà vua quyết thế nào? | **Mua hết thuốc của họ**: vàng −100 · mỗi anh hùng có thêm 1 bình thuốc<br>**Nhận tiền và cho họ bày bán**: vàng +90 · bất mãn của mọi anh hùng +6<br>**Mời họ đi**: không được cũng không mất gì |
+| Mọi người đều mệt. Chủ quán trọ muốn mở tiệc. | **Mở tiệc lớn**: vàng −120 · bất mãn của mọi anh hùng −20 · cả thành ăn mừng 3 phút<br>**Mở tiệc nhỏ**: vàng −50 · bất mãn của mọi anh hùng −8 · cả thành ăn mừng 1 phút<br>**Chưa phải lúc**: không được cũng không mất gì |
+| Chúng tôi bắt được một tên trộm. Xử lý thế nào? | **Bắt nộp tiền phạt**: vàng +60 · danh tiếng −3<br>**Cho đi làm ở công trường**: các công trình tiếp theo rẻ hơn tổng cộng 50 vàng<br>**Đền tiền cho người bị mất và thả đi**: vàng −40 · danh tiếng +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Thư gửi nhà vua
+
+Lá thư đầu tiên đến sau khoảng 6 phút, sau đó cứ 4 đến 5 phút lại có một lá. Mỗi lá chờ bạn trả lời 2 phút, không trả lời cũng không mất gì. Khi kẻ địch đang đánh lâu đài hoặc công trình của bạn, không có thư mới và thời gian dừng lại. Cùng lúc có nhiều nhất 3 việc chờ bạn. Nút dưới số vàng cho biết có bao nhiêu việc đang chờ; bấm vào để đọc và trả lời ở trang “Quyết định”. Nếu muốn trò chơi dừng lại khi có thư, hãy bật “Tạm dừng khi có thư hoặc lời thỉnh cầu” trong phần cài đặt.
+
+- Hai vương quốc láng giềng, Vương quốc Đá Xám và Vương quốc Nước Trong, cũng viết thư và nhớ câu trả lời của bạn. Nếu họ quý bạn, họ mời buôn bán rồi về sau cho mượn lính. Nếu không, họ xin vàng. Họ không bao giờ tấn công bạn.
+- Đặc sứ của họ đi bộ mang thư đến lâu đài, và 2 phút của bạn bắt đầu tính khi đặc sứ đến nơi. Nếu quái vật giết đặc sứ trên đường, thư không đến và bạn không mất gì.
+- Trong chế độ chơi tự do, những sự kiện này đến dưới dạng thư: Lời đề nghị vay của hoàng gia, Đơn hàng nước ngoài, Phòng khám lưu động, Hội chợ mùa màng, Hội đối thủ đến thăm, Người bạn cũ, Về thăm quê, Giải đấu anh hùng, Ủy thác của thi sĩ, Chuyến viễn chinh cuối của cựu binh, Gia huy thất lạc, Tranh luận lý tưởng hội, Bậc thầy ghé thăm, Sứ giả đấu tay đôi.
+- Bạn có thể tập trả lời thư trong phần hướng dẫn, ở chương “Trang trí thị trấn và thư từ”.
+- Các số tiền dưới đây là ví dụ cho lâu đài cấp 1; lâu đài lớn hơn thì số tiền tăng.
+
+| Ai viết và viết về việc gì | Ba câu trả lời của bạn |
+| --- | --- |
+| **Quan giữ ngân khố**: Có một thương nhân lâu rồi không nộp thuế. Có cần cho người điều tra không? | **Trả tiền cho người đi điều tra**: vàng −50 · nhận lại 170 vàng sau 3 phút<br>**Phạt tiền luôn, khỏi điều tra**: vàng +80 · danh tiếng −4<br>**Lần này bỏ qua**: danh tiếng +5 |
+| **Quan giữ ngân khố**: Ngân khố đang có nhiều vàng. Có nên dùng bớt không? | **Chia cho anh hùng**: ngân khố chia 250 vàng cho mọi anh hùng · bất mãn của mọi anh hùng −12<br>**Cho chợ vay**: vàng −300 · nhận lại 390 vàng sau 6 phút<br>**Tạm giữ lại**: không được cũng không mất gì |
+| **Thương nhân ở chợ**: Dạo này buôn bán kém. Cho chúng tôi nộp ít thuế bây giờ rồi bù sau được không? | **Lần này không thu**: chợ nộp ít hơn 200 vàng tiền thuế · nhận lại 260 vàng sau 5 phút<br>**Thu trước một nửa**: chợ nộp ít hơn 100 vàng tiền thuế · nhận lại 130 vàng sau 5 phút<br>**Thu như mọi khi**: danh tiếng −3 |
+| **Đền thờ**: Có 2 anh hùng bị thương và đền thờ thiếu thuốc. | **Ngân khố trả hết**: vàng −50 · anh hùng bị thương hồi 100% máu<br>**Ngân khố trả một nửa**: vàng −24 · anh hùng bị thương hồi 50% máu<br>**Bây giờ chưa chi vàng**: không được cũng không mất gì |
+| **Lò rèn**: Nhiều anh hùng dùng vũ khí và giáp cũ. Có cần làm đồ mới không? | **Làm mới cho tất cả**: vàng −360 · 6 anh hùng có vũ khí hoặc giáp tốt hơn<br>**Chỉ cho người có đồ cũ nhất**: vàng −120 · 2 anh hùng có vũ khí hoặc giáp tốt hơn<br>**Chưa cần**: không được cũng không mất gì |
+| **Thư viện**: Các học giả muốn xong sớm một nghiên cứu và xin nhà vua trả tiền: Tường thành kiên cố. | **Trả ngay**: vàng −187 · nghiên cứu xong sau 3 phút: Tường thành kiên cố<br>**Xong rồi trả**: nghiên cứu xong sau 6 phút: Tường thành kiên cố; khi đó trả 225 vàng<br>**Không cần**: không được cũng không mất gì |
+| **Hội trưởng Doanh trại**: Mira và Theo đều nói chiến lợi phẩm là của mình. Xin nhà vua quyết định. | **Đưa cho Mira**: Mira nhận 60 vàng · bất mãn của Theo +12<br>**Mỗi người một nửa**: Mira nhận 30 vàng · Theo nhận 30 vàng<br>**Cho cả hai, ngân khố trả tiền**: vàng −60 · Mira nhận 60 vàng · Theo nhận 60 vàng · bất mãn của Mira −10 · bất mãn của Theo −10 |
+| **Các hội trưởng**: Cờ trả thưởng quá ít nên anh hùng không muốn đi. | **Tăng thưởng cho mọi lá cờ**: 2 lá cờ trả thêm mỗi lá 30 vàng, tổng cộng 60 vàng<br>**Thưởng thêm một lần**: ngân khố chia 20 vàng cho mọi anh hùng · bất mãn của mọi anh hùng −6<br>**Không tăng**: bất mãn của mọi anh hùng +5 |
+| **Hội trưởng Doanh trại và Thương hội**: Hai hội chúng tôi muốn cùng đánh Trại Goblin. Xin nhà vua đặt tiền thưởng. | **Ngân khố trả toàn bộ tiền thưởng**: Trại Goblin: Cắm cờ Tiêu diệt (180 vàng) · Doanh trại: bất mãn của anh hùng −6 · Thương hội: bất mãn của anh hùng −6<br>**Ngân khố trả một nửa**: Trại Goblin: Cắm cờ Tiêu diệt (90 vàng)<br>**Không chi vàng**: không được cũng không mất gì |
+| **Hội trưởng Doanh trại**: Mira đã hạ nhiều quái vật. Xin nhà vua phong làm hiệp sĩ. | **Ta hứa**: phong Mira làm hiệp sĩ trong 5 phút (20 danh tiếng). Giữ lời: bất mãn của mọi anh hùng −10. Thất hứa: bất mãn của Mira +25<br>**Thưởng vàng thay vào đó**: vàng −60 · Mira nhận 60 vàng · bất mãn của Mira −8<br>**Từ chối**: bất mãn của Mira +5 |
+| **Vương quốc Nước Trong**: Chúng tôi gửi đến vài bình thuốc. Mong hai vương quốc sống hòa thuận. | **Nhận và gửi quà đáp lại**: vàng −60 · mỗi anh hùng có thêm 1 bình thuốc · tình bạn với Vương quốc Nước Trong +2<br>**Nhận**: mỗi anh hùng có thêm 1 bình thuốc<br>**Gửi trả lại**: tình bạn với Vương quốc Nước Trong −1 |
+| **Vương quốc Nước Trong**: Chúng tôi thấy một hang quái gần lâu đài của bạn. Bạn có muốn biết ở đâu không? | **Trả tiền để biết**: vàng −50 · hang quái hiện trên bản đồ<br>**Chỉ cảm ơn**: tình bạn với Vương quốc Nước Trong +1<br>**Bỏ qua**: không được cũng không mất gì |
+| **Vương quốc Nước Trong**: Chúng tôi muốn buôn bán với bạn. Bạn trả trước một khoản, sau đó chúng tôi trả lại từng phần. | **Đồng ý**: vàng −100 · Vương quốc Nước Trong trả 40 vàng mỗi 2 phút, tất cả 5 lần · tình bạn với Vương quốc Nước Trong +1<br>**Yêu cầu trả thêm**: vàng −100 · Vương quốc Nước Trong trả 60 vàng mỗi 2 phút, tất cả 5 lần · tình bạn với Vương quốc Nước Trong −2<br>**Từ chối**: tình bạn với Vương quốc Nước Trong −1 |
+| **Vương quốc Đá Xám**: Chúng tôi đang thiếu vàng. Xin cho chúng tôi một ít. | **Cho đủ số họ xin**: vàng −160 · tình bạn với Vương quốc Đá Xám +3<br>**Cho một nửa**: vàng −80 · tình bạn với Vương quốc Đá Xám +1<br>**Không cho**: danh tiếng +5 · tình bạn với Vương quốc Đá Xám −1 |
+| **Vương quốc Nước Trong**: Chúng tôi có thể cử lính đến giúp bạn. Bạn chỉ trả tiền đi đường. | **Xin 3 người lính**: vàng −90 · Vương quốc Nước Trong cử 3 người lính đến giúp trong 5 phút<br>**Xin 1 người lính**: vàng −30 · Vương quốc Nước Trong cử 1 người lính đến giúp trong 5 phút<br>**Không cần**: không được cũng không mất gì |
+<!-- letters:end -->
 
 ## Đọc tiếp
 

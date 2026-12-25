@@ -136,6 +136,19 @@ On level up, primary and secondary stats increase along with HP.
 
 **Skill tree**: a class's skills are a tree, not a fixed number of slots: each skill has the level it is learnt at and may require other skills first, and a tree is as large as its class has skills for. A hero learns every skill its level and what it has already learnt allow. Its panel shows the tree: a skill it has in bold, one still to come greyed with the level it comes at, each under the skill it requires. A skill marked (active) is one the hero casts by itself; the others change its numbers for good. Every hero can use all of their class’s active skills from level 1. Effects start at 50%, rise to 75% at level 4 and reach full strength at level 7. Depending on the skill, this changes power, duration, teleport range or a companion’s strength. Cooldowns stay the same.
 
+## Spending Renown
+
+The plaque at the top left shows the renown you can spend and your tier. The tier goes by all the renown you ever earned, so spending never lowers it. Four things can be bought:
+
+| What | Price | What it does |
+|------|-------|--------------|
+| **Hire a veteran** | 40 renown | A hero joins the guild at once, 2 levels below your best hero (at least level 3, at most level 10). The guild needs a free place. |
+| **Pick the next recruit's trait** | 20 renown | Draws 3 traits, and you choose one for the guild's next recruit. The guild takes nobody until you choose, and holds one choice at a time. |
+| **Royal call** | 15 renown | The bounty draws heroes more strongly until it ends, once for each bounty. Heroes still decide for themselves: they leave one that is too dangerous or pays too little. |
+| **Revive for renown** | 25 renown + 500 gold | Brings a fallen hero back for half the usual gold. |
+
+Select the guild, the bounty or the fallen hero to find the button. A greyed button says what is missing. The buttons appear once you have earned 15 renown. The Kingdom page lists what you can buy and links to every place you can buy it.
+
 ## Heroes' Own Lives
 
 A hero with nothing to do weighs everything open to it and takes the best: a bounty, an errand in town, or exploring.
@@ -156,7 +169,7 @@ A hero with nothing to do weighs everything open to it and takes the best: a bou
 
 Rebel guild members, turncoats and human spies use the same classes, learned skills, equipment and potions as recruited heroes. They fight and support according to faction relations, use their own guild’s limited money and supplies, and recover at a surviving camp. A turncoat keeps the same name and history. An unrevealed spy’s faction is shown as unknown. Foreign heroes do not share the crown’s research or recruitment capacity. The editor’s hero brush can place crown, friendly, neutral or hostile heroes.
 
-**Brown bear · Hunting hawk** — Calls one hound. From level 8, chooses a nimble hawk against ranged foes, a sturdy bear against heavy armor or packs of three, otherwise a hound. Shares the 12-summon map cap; all follow their owner on walkable ground, cost no upkeep, leave no loot and stay behind on a new mission.
+**Brown bear · Hunting hawk** — Calls one hound. From level 8, chooses a nimble hawk against ranged foes, a sturdy bear against heavy armor or packs of three, otherwise a hound. All follow their owner on walkable ground, leave no loot and stay behind on a new mission.
 
 ### Persistent companions
 

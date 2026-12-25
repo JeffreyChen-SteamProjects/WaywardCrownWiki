@@ -82,9 +82,25 @@ Sandkasten-Karten entstehen jedes Mal zufällig:
 
 1. Das Gelände wird angelegt
 2. Das Land erhält seine Höhen: Gebirge steigen von ihrem Fuß zur Mitte hin an, Hügel klettern zu den Bergen hinauf, die sie umgeben, und die Hänge werden geglättet, sodass das Hochland als Hang und nicht als Stufen erscheint. Ein Level, dessen Karte keine eigenen Höhen mitbringt (das Tutorial, das Demo-Königreich, die Expeditionen), bekommt sie auf dieselbe Weise aus seinem Gelände. Ein Gebäude am Hang oder auf einem Berg steht auf eingeebnetem Boden in der mittleren Höhe seiner Grundfläche.
-3. Die Burg und ihr Stadtgebiet werden an einer zufälligen Stelle in der mittleren Hälfte der Karte gesetzt
+3. Die Burg und ihr Stadtgebiet werden an einer zufälligen Stelle in der mittleren Hälfte der Karte gesetzt (die anderen Landformen setzen sie nach ihrer eigenen Regel)
 4. Schatztruhen werden über die Wildnis verstreut: 250 auf einer Karte von 1000 × 1000 Feldern, auf einer kleineren Karte im Verhältnis zu ihrer Fläche weniger, nie weniger als 10
 5. Feindliche Festungen werden weit von der Burg entfernt gesetzt
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Form des Landes
+
+| Form des Landes | |
+| --- | --- |
+| Zufällig | Beim Start wird eine der acht Landformen gezogen. |
+| Offenes Land | Feinde können von allen Seiten kommen. |
+| Insel | Die Burg steht auf einer Insel. Nur drei oder vier Landbrücken führen hinüber. |
+| Gebirgspass | Ein Gebirge teilt die Karte, nur ein Pass führt hindurch. Angriffswellen kommen nur von der anderen Seite. |
+| Großer Fluss | Ein Fluss teilt die Karte. Nur drei Furten führen hinüber. |
+| Tal | Die Burg steht zwischen zwei Bergketten. Das Tal ist nur an beiden Enden offen. |
+| Küste | Hinter der Burg liegt das Meer. Dort kann nichts gebaut werden, und von dort kommt kein Feind. |
+| Sumpf | Der Großteil der Karte ist Sumpf und Tümpel, und im Sumpf geht man langsam. Fünf trockene Wege führen von der Burg zum Rand. |
+| Wüste | Sand und Fels bedecken die Karte, und im Sand geht man langsam. Wald und Gras wachsen nur an den Oasen. |
+<!-- land-shapes:end -->
 
 ## Weiterlesen
 

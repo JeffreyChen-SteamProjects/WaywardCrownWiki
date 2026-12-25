@@ -56,7 +56,7 @@ Visuale: tieni premuto il tasto destro del mouse e trascina per spostarti. Scorr
 | K / C | La panoramica del regno / la cronaca |
 | L | I registri: ogni eroe, la squadra, ogni gilda, lavoro e l'incasso di ogni edificio, con filtri |
 | I | Selezionato: cosa hai scelto, come sta, cosa gli serve e cosa puoi farci (*Mostra dettagli* apre tutti i dati) |
-| N | La cronaca sugli eventi del regno |
+| N | Decisioni: ciò che aspetta la tua risposta |
 | V | Deposito del bottino |
 | J | La cronaca sul registro eventi |
 | X | Eroi caduti |
@@ -102,6 +102,81 @@ Puoi regolare le seguenti opzioni quando inizi una nuova partita:
 | Sfida del boss | Il Capo Zannastridente arriva una volta, dopo 20 minuti | Disattivata |
 
 Facile e difficile non cambiano mai la salute dei nemici: facile toglie un predone a ogni incursione di un covo, difficile ne aggiunge due; in un livello di campagna, la cui difficoltà si sceglie nella schermata della missione, un'ondata dello script ha inoltre il 75% o il 125% della sua dimensione e il livello inizia con il 125% o l'85% del suo oro. Senza gilde e senza oro per una, la corona copre la differenza (al massimo una volta ogni cinque minuti). La difficoltà stabilisce anche quanto tempo ha il regno per prepararsi alle pressioni che si attira da solo, sia l'inizio tranquillo sia l'avviso prima che arrivi un branco: il 125% del tempo consueto a facile, l'80% a difficile. L'avviso arriva sempre.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Editto iniziale
+
+Vengono estratti tre editti. Scegline uno o nessuno. Vale per tutta la partita.
+
+| Editto iniziale | + | − |
+| --- | --- | --- |
+| Città aperta | Gli eroi colpiscono più forte del 20%. | Non si possono costruire mura né porte. |
+| Città murata | Mura e porte costano il 50% in meno e hanno 2 volte i PV. | Non si possono costruire torri di frecce, del gelo e magiche reali. |
+| Mercato libero | Mercati e carovane rendono 2.5 volte l'oro. | La corona non riscuote tasse. |
+| Una sola sala | Ogni gilda ospita 2 eroi in più. | Può esserci una sola gilda per tipo. |
+| Città raccolta | Gli edifici costano il 25% in meno. | Gli edifici devono stare entro 36 caselle dal castello, tranne le stazioni commerciali. |
+| Magia della corona | Gli incantesimi reali costano il 50% in meno e si ricaricano nel 50% di tempo in meno. | I templi non curano gli eroi. |
+| Caccia notturna | Di notte gli eroi colpiscono più forte del 40%. | Di giorno gli eroi colpiscono meno forte del 15%. |
+| Risparmi reali | Ogni minuto il tesoro guadagna il 4% del suo oro, al massimo 120. | Gli edifici costano il 30% in più. |
+| Bottino di guerra | Una tana rasa al suolo rende 3 volte l'oro. | Tasse e mercati rendono il 50% in meno. |
+| Poche taglie | Gli eroi stimano l'oro di una taglia 1.5 volte tanto. | Possono esserci al massimo 2 taglie alla volta. |
+| Solo veterani | Gli eroi arrivano al livello 3. | Le gilde impiegano 2 volte il tempo per reclutare. |
+| La scuola della spada | Gli eroi ottengono il 50% di esperienza in più dalle uccisioni. | In tutta la partita si possono comprare solo 6 ricerche. |
+| Tetti bassi | Costruire altri edifici dello stesso tipo non ne alza più il prezzo. | Gli edifici non si possono migliorare. Il castello sì. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Regnare come il re
+
+Solo nel gioco libero. Il re non si vede mai: dà ordini e risposte.
+
+- **Il tuo regno**: Prima della partita dai un nome al regno e scegli la bandiera; tutte le bandiere della città hanno quel colore. Annunci, salvataggi e risultati usano questo nome.
+- **Nomina cavaliere (20 fama)**: Un cavaliere riceve 8 oro dal tesoro ogni minuto e accetta più volentieri le bandiere di difesa, ma decide sempre da solo. Gli eroi della stessa classe a questo livello o superiore: rancore +20. Il castello ha un posto da cavaliere per ogni livello.
+- **Decreto reale**: Il primo cambio di legge è gratis; ognuno dei successivi costa 15 fama. Una legge entra in vigore quando l'araldo l'ha letta in piazza.
+- **Araldo reale**: Porta in piazza le nuove leggi e le investiture del re e le legge ad alta voce. Torna al castello se ci sono mostri vicini.
+- **Qualcuno chiede di vedere il re**: Di giorno, ogni 5 minuti circa, un abitante cammina fino al castello per chiedere qualcosa e aspetta la tua risposta per 2 minuti. Il gioco non si ferma e non rispondere non costa nulla. I nomi nella tabella sono esempi. Rispondi nella pagina «Regno» o seleziona l'abitante sulla mappa.
+
+| L'abitante chiede | Le tue tre risposte |
+| --- | --- |
+| Caserma e Gilda Mercantile vogliono gli stessi soldi. A chi vanno? | **I soldi vanno a: Caserma**: oro −120 · Caserma: sostegno +2 (rivale: Gilda Mercantile) · Gilda Mercantile: rancore dei suoi eroi +10<br>**I soldi vanno a: Gilda Mercantile**: oro −120 · Gilda Mercantile: sostegno +2 (rivale: Caserma) · Caserma: rancore dei suoi eroi +10<br>**A nessuno dei due**: Caserma: rancore dei suoi eroi +5 · Gilda Mercantile: rancore dei suoi eroi +5 |
+| Al mercato si vende poco. Possiamo pagare meno tasse questa volta? | **Questa volta niente tasse**: Gilda Mercantile: sostegno +2 (rivale: Caserma)<br>**Questa volta la metà**: Gilda Mercantile: sostegno +1 (rivale: Caserma)<br>**Le tasse restano**: fama −3 |
+| Accampamento goblin è troppo vicino alle nostre case. Di notte nessuno osa uscire. | **Prometto che sarà distrutto**: Accampamento goblin va distrutto entro 10 minuti. Mantenuta: fama +20. Infranta: fama −15, rancore di tutti gli eroi +10<br>**Pago subito degli eroi per farlo**: Accampamento goblin: Bandiera Uccidi (100 oro)<br>**Adesso no**: fama −3 |
+| In città c'è chi ha fame. Il tempio vuole distribuire pane, ma mancano i soldi. | **Dai molto**: oro −150 · fama +12 · Tempio: sostegno +2 (rivale: Torre del mago)<br>**Dai un po'**: oro −60 · fama +5 · Tempio: sostegno +1 (rivale: Torre del mago)<br>**Non ci sono soldi per questo**: fama −3 |
+| I muratori vogliono soldi adesso per comprare la pietra. I prossimi edifici costeranno meno. | **Paga una somma grande**: oro −200 · i prossimi edifici costano 300 oro in meno in tutto<br>**Paga una somma piccola**: oro −100 · i prossimi edifici costano 140 oro in meno in tutto<br>**No, grazie**: niente da guadagnare o da perdere |
+| Un mercante straniero vuole vendere al mercato. Che cosa dice il re? | **Compra tutte le sue pozioni**: oro −100 · ogni eroe riceve 1 pozione in più<br>**Prendi i suoi soldi e lascialo vendere**: oro +90 · rancore di tutti gli eroi +6<br>**Mandalo via**: niente da guadagnare o da perdere |
+| Sono tutti stanchi. Il locandiere vorrebbe dare una festa. | **Dai una festa grande**: oro −120 · rancore di tutti gli eroi −20 · la città festeggia per 3 min<br>**Dai una festa piccola**: oro −50 · rancore di tutti gli eroi −8 · la città festeggia per 1 min<br>**Non è il momento**: niente da guadagnare o da perdere |
+| Abbiamo preso un ladro. Che cosa ne facciamo? | **Paghi una multa**: oro +60 · fama −3<br>**Lavori nei cantieri**: i prossimi edifici costano 50 oro in meno in tutto<br>**Ripaga la vittima e lascialo andare**: oro −40 · fama +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Lettere al re
+
+La prima lettera arriva dopo circa 6 minuti, poi una ogni 4-5 minuti. Ognuna aspetta la tua risposta per 2 minuti, e non rispondere non costa nulla. Mentre i nemici attaccano il castello o i tuoi edifici non arrivano nuove lettere e il tempo si ferma. Al massimo 3 questioni ti aspettano insieme. Il pulsante sotto il tuo oro mostra quante aspettano; premilo per leggerle e rispondere nella pagina «Decisioni». Se vuoi che il gioco si fermi quando ne arriva una, attiva «Pausa quando arriva una lettera o richiesta» nelle impostazioni.
+
+- Anche due regni vicini, Pietragrigia e Acquachiara, scrivono e ricordano le tue risposte. Se gli piaci, offrono commerci e più avanti ti prestano soldati. Se no, ti chiedono oro. Non ti attaccano mai.
+- Il loro inviato porta la lettera a piedi fino al castello, e i tuoi 2 minuti partono dal suo arrivo. Se i mostri uccidono l'inviato per strada, la lettera non arriva e non perdi nulla.
+- Nel gioco libero questi eventi arrivano come lettere: Richiesta di prestito reale, Ordine estero, Clinica itinerante, Fiera del raccolto, Gilda rivale in visita, Un vecchio amico, Visita a casa, Torneo degli eroi, L'incarico del bardo, L'ultima spedizione di un veterano, Stemma di famiglia perduto, Disputa sugli ideali della gilda, Maestro in visita, Emissario del duello.
+- Puoi esercitarti a rispondere a una lettera nel tutorial, nel capitolo «Decoro urbano e lettere».
+- Le somme qui sotto sono esempi per un castello di livello 1; con un castello più grande aumentano.
+
+| Chi scrive e di che cosa | Le tue tre risposte |
+| --- | --- |
+| **Il tesoro reale**: Un mercante non paga le tasse da molto tempo. Indaghiamo? | **Pagare qualcuno per indagare**: oro −50 · 170 oro tornano tra 3 minuti<br>**Dare subito una multa**: oro +80 · fama −4<br>**Lasciar correre per stavolta**: fama +5 |
+| **Il tesoro reale**: Nel tesoro c'è molto oro. Ne usiamo una parte? | **Dividerlo tra gli eroi**: il tesoro divide 250 oro tra tutti gli eroi · rancore di tutti gli eroi −12<br>**Prestarlo al mercato**: oro −300 · 390 oro tornano tra 6 minuti<br>**Tenerlo per ora**: niente da guadagnare o da perdere |
+| **I mercanti del mercato**: Gli affari vanno piano. Possiamo pagare meno tasse adesso e recuperare dopo? | **Niente tasse per stavolta**: il mercato paga 200 oro di tasse in meno · 260 oro tornano tra 5 minuti<br>**Metà adesso**: il mercato paga 100 oro di tasse in meno · 130 oro tornano tra 5 minuti<br>**Pagare come sempre**: fama −3 |
+| **Tempio**: Ci sono 2 eroi feriti e al tempio mancano le medicine. | **Paga tutto il tesoro**: oro −50 · gli eroi feriti recuperano il 100% della salute<br>**Il tesoro paga metà**: oro −24 · gli eroi feriti recuperano il 50% della salute<br>**Adesso niente oro per questo**: niente da guadagnare o da perdere |
+| **Fabbro**: Molti eroi hanno armi e armature vecchie. Ne facciamo di nuove? | **Nuove per tutti**: oro −360 · 6 eroi ricevono un'arma o un'armatura migliore<br>**Solo per chi ha le più vecchie**: oro −120 · 2 eroi ricevono un'arma o un'armatura migliore<br>**Non adesso**: niente da guadagnare o da perdere |
+| **Biblioteca**: In biblioteca vogliono finire prima una ricerca e chiedono al re di pagarla: Mura fortificate. | **Pagare adesso**: oro −187 · ricerca finita tra 3 minuti: Mura fortificate<br>**Pagare a lavoro finito**: ricerca finita tra 6 minuti: Mura fortificate; allora si pagano 225 oro<br>**No, grazie**: niente da guadagnare o da perdere |
+| **Guida della gilda (Caserma)**: Mira e Theo dicono entrambi che il bottino è loro. Decidi tu. | **Darlo a Mira**: Mira riceve 60 oro · rancore di Theo +12<br>**Metà ciascuno**: Mira riceve 30 oro · Theo riceve 30 oro<br>**Darlo a entrambi, paga il tesoro**: oro −60 · Mira riceve 60 oro · Theo riceve 60 oro · rancore di Mira −10 · rancore di Theo −10 |
+| **Le guide delle gilde**: Le bandiere pagano troppo poco e gli eroi non vogliono andare. | **Pagare di più per ogni bandiera**: 2 bandiere pagano 30 oro in più ciascuna, 60 oro in tutto<br>**Dare un premio una volta**: il tesoro divide 20 oro tra tutti gli eroi · rancore di tutti gli eroi −6<br>**Niente altro oro**: rancore di tutti gli eroi +5 |
+| **Guida di due gilde (Caserma, Gilda Mercantile)**: Le nostre due gilde vogliono attaccare insieme: Accampamento goblin. Metti tu la ricompensa. | **Il tesoro paga tutta la ricompensa**: Accampamento goblin: Bandiera Uccidi (180 oro) · Caserma: rancore dei suoi eroi −6 · Gilda Mercantile: rancore dei suoi eroi −6<br>**Il tesoro paga metà**: Accampamento goblin: Bandiera Uccidi (90 oro)<br>**Niente oro per questo**: niente da guadagnare o da perdere |
+| **Guida della gilda (Caserma)**: Mira ha sconfitto molti mostri. Ti chiediamo il titolo di cavaliere per Mira. | **Lo prometto**: nominare cavaliere Mira entro 5 minuti (20 fama). Fatto: rancore di tutti gli eroi −10. Non fatto: rancore di Mira +25<br>**Meglio un premio in oro**: oro −60 · Mira riceve 60 oro · rancore di Mira −8<br>**No**: rancore di Mira +5 |
+| **Acquachiara**: Ti mandiamo alcune pozioni. Vogliamo che i nostri regni vadano d'accordo. | **Accettarle e mandare un regalo**: oro −60 · ogni eroe riceve 1 pozione in più · amicizia con Acquachiara +2<br>**Accettarle**: ogni eroe riceve 1 pozione in più<br>**Rimandarle indietro**: amicizia con Acquachiara −1 |
+| **Acquachiara**: Abbiamo visto una tana di mostri vicino al tuo castello. Vuoi sapere dove? | **Pagare per saperlo**: oro −50 · la tana appare sulla mappa<br>**Ringraziare e basta**: amicizia con Acquachiara +1<br>**Non farci caso**: niente da guadagnare o da perdere |
+| **Acquachiara**: Vogliamo commerciare con te. Tu paghi una somma adesso e noi ti paghiamo a rate. | **Accettare**: oro −100 · Acquachiara paga 40 oro ogni 2 minuti, 5 volte · amicizia con Acquachiara +1<br>**Chiedere di più**: oro −100 · Acquachiara paga 60 oro ogni 2 minuti, 5 volte · amicizia con Acquachiara −2<br>**Rifiutare**: amicizia con Acquachiara −1 |
+| **Pietragrigia**: Ci manca l'oro. Per favore, daccene un po'. | **Dare tutto**: oro −160 · amicizia con Pietragrigia +3<br>**Dare metà**: oro −80 · amicizia con Pietragrigia +1<br>**Non dare niente**: fama +5 · amicizia con Pietragrigia −1 |
+| **Acquachiara**: Possiamo mandarti dei soldati in aiuto. Tu paghi solo il viaggio. | **Chiedere 3 soldati**: oro −90 · Acquachiara manda 3 soldati ad aiutare per 5 minuti<br>**Chiedere 1 soldato**: oro −30 · Acquachiara manda 1 soldati ad aiutare per 5 minuti<br>**No, grazie**: niente da guadagnare o da perdere |
+<!-- letters:end -->
 
 ## Continua a leggere
 

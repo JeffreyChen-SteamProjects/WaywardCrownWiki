@@ -82,9 +82,25 @@ Os mapas do modo sandbox são feitos ao acaso a cada vez:
 
 1. O terreno é distribuído
 2. A terra recebe suas alturas: as montanhas sobem do sopé para o meio da cordilheira, as colinas sobem em direção às montanhas que cercam e as encostas são suavizadas, então as terras altas aparecem como encostas e não como degraus. Uma fase cujo mapa não traz alturas próprias (o tutorial, o reino da Demo, as expedições) as recebe do terreno do mesmo jeito. Um prédio erguido numa encosta ou numa montanha fica sobre chão nivelado na altura média da sua área.
-3. O Castelo e a sua área de Cidade são postos em um ponto aleatório da metade central do mapa
+3. O Castelo e a sua área de Cidade são postos em um ponto aleatório da metade central do mapa (as outras formas do terreno o colocam pela regra própria)
 4. Baús de tesouro são espalhados pela região selvagem: 250 num mapa de 1000 × 1000 tiles, menos num mapa menor, na proporção da sua área, nunca menos de 10
 5. As Fortalezas Inimigas são postas longe do Castelo
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Forma do terreno
+
+| Forma do terreno | |
+| --- | --- |
+| Aleatório | Uma das oito formas do terreno é sorteada ao começar. |
+| Terra aberta | Os inimigos podem vir de qualquer lado. |
+| Ilha | O castelo fica numa ilha. Só se passa por três ou quatro pontes de terra. |
+| Passo na montanha | Montanhas dividem o mapa e só um passo as atravessa. As invasões vêm só do outro lado. |
+| Grande rio | Um rio divide o mapa. Só se atravessa em três vaus. |
+| Vale | O castelo fica entre duas serras. O vale só é aberto nas duas pontas. |
+| Costa | O mar fica atrás do castelo. Nada se constrói nele e nenhum inimigo vem de lá. |
+| Pântano | Quase todo o mapa é pântano e poças, e no pântano se anda devagar. Cinco estradas secas vão do castelo às bordas. |
+| Deserto | Areia e rocha cobrem o mapa, e na areia se anda devagar. Floresta e grama só crescem nos oásis. |
+<!-- land-shapes:end -->
 
 ## Leia também
 

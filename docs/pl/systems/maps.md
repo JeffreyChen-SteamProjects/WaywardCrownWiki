@@ -82,9 +82,25 @@ Mapy piaskownicy powstają za każdym razem losowo:
 
 1. Rozkłada się teren
 2. Ląd dostaje wysokości: góry wznoszą się od podnóża ku środkowi pasma, wzgórza wspinają się ku górom, które otaczają, a stoki są wygładzone, więc wyżyny wyglądają jak zbocza, a nie stopnie. Poziom, którego mapa nie ma własnych wysokości (samouczek, królestwo z wersji demo, wyprawy), dostaje je z terenu w ten sam sposób. Budynek postawiony na zboczu lub na górze stoi na wyrównanym gruncie na średniej wysokości swojego obrysu.
-3. Zamek i strefa Miasta stają w losowym miejscu środkowej połowy mapy
+3. Zamek i strefa Miasta stają w losowym miejscu środkowej połowy mapy (pozostałe kształty krainy ustawiają go według własnej reguły)
 4. Na dzikich terenach rozrzuca się skrzynie ze skarbami: 250 na mapie 1000 × 1000 pól, na mniejszej mapie mniej, proporcjonalnie do jej powierzchni, nigdy mniej niż 10
 5. Twierdze wrogów stają z dala od Zamku
+
+<!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
+### Kształt krainy
+
+| Kształt krainy | |
+| --- | --- |
+| Losowo | Na początku losowany jest jeden z ośmiu kształtów krainy. |
+| Otwarta kraina | Wrogowie mogą przyjść z każdej strony. |
+| Wyspa | Zamek stoi na wyspie. Przejść można tylko trzema lub czterema przesmykami. |
+| Górska przełęcz | Góry dzielą mapę i prowadzi przez nie jedna przełęcz. Najazdy nadchodzą tylko z drugiej strony. |
+| Wielka rzeka | Rzeka dzieli mapę. Przejść ją można tylko trzema brodami. |
+| Dolina | Zamek stoi między dwoma pasmami gór. Dolina jest otwarta tylko na obu końcach. |
+| Wybrzeże | Za zamkiem leży morze. Nie da się na nim budować i nie przychodzi stamtąd żaden wróg. |
+| Bagno | Prawie cała mapa to bagna i stawy, a po bagnie idzie się wolno. Pięć suchych dróg prowadzi z zamku do krawędzi. |
+| Pustynia | Mapę pokrywają piasek i skały, a po piasku idzie się wolno. Las i trawa rosną tylko w oazach. |
+<!-- land-shapes:end -->
 
 ## Czytaj dalej
 

@@ -56,7 +56,7 @@ Caméra : maintenez le bouton droit de la souris et faites glisser pour déplace
 | K / C | La vue d'ensemble du royaume / la chronique |
 | L | Les registres : chaque héros, l'équipe, chaque guilde, chantier et revenu de chaque bâtiment, avec des filtres |
 | I | Sélection : ce que vous avez choisi, où il en est, ce qu'il lui faut et ce que vous pouvez en faire (*Voir le détail* déplie tout le reste) |
-| N | La chronique sur les événements du royaume |
+| N | Décisions : ce qui attend votre réponse |
 | V | Salle du butin |
 | J | La chronique sur le journal d'événements |
 | X | Héros tombés |
@@ -102,6 +102,81 @@ Vous pouvez ajuster les paramètres suivants au lancement d'une nouvelle partie 
 | Défi de boss | Le Chef Croc-Grinçant vient une fois, après 20 minutes | Désactivé |
 
 Facile et difficile ne changent jamais la santé des ennemis : facile retire un pillard à chaque raid de repaire, difficile en ajoute deux ; dans un niveau de campagne, dont la difficulté se choisit sur l'écran de mission, une vague scénarisée fait aussi 75 % ou 125 % de sa taille et le niveau commence avec 125 % ou 85 % de son or. Sans guilde et sans or pour en bâtir une, la couronne comble la différence (au plus une fois toutes les cinq minutes). La difficulté fixe aussi le temps dont dispose le royaume pour se préparer aux pressions qu'il s'attire, le début tranquille comme l'avertissement avant l'arrivée d'une meute : 125 % du temps habituel en facile, 80 % en difficile. L'avertissement vient toujours.
+
+<!-- opening-edicts:begin (written by tools/opening_docs.py; do not edit) -->
+### Édit d'ouverture
+
+Trois édits sont tirés. Prenez-en un ou aucun. Il vaut pour toute la partie.
+
+| Édit d'ouverture | + | − |
+| --- | --- | --- |
+| Ville ouverte | Les héros frappent 20 % plus fort. | Remparts et portes ne peuvent pas être construits. |
+| Ville fortifiée | Remparts et portes coûtent 50 % de moins et ont 2 fois plus de PV. | Les tours à flèches, de givre et magiques royales ne peuvent pas être construites. |
+| Marché libre | Marchés et caravanes rapportent 2.5 fois plus d'or. | La couronne ne perçoit aucune taxe. |
+| Une seule maison | Chaque guilde loge 2 héros de plus. | Une seule guilde de chaque type peut exister. |
+| Ville serrée | Les bâtiments coûtent 25 % de moins. | Les bâtiments doivent être à 36 cases du château au plus, sauf les comptoirs commerciaux. |
+| Magie de la couronne | Les sorts royaux coûtent 50 % de moins et se rechargent en 50 % de temps en moins. | Les temples ne soignent pas les héros. |
+| Chasse de nuit | Les héros frappent 40 % plus fort la nuit. | Les héros frappent 15 % moins fort le jour. |
+| Épargne royale | Chaque minute, le trésor gagne 4 % de son or, 120 au plus. | Les bâtiments coûtent 30 % de plus. |
+| Butin de guerre | Un repaire rasé rapporte 3 fois plus d'or. | Taxes et marchés rapportent 50 % de moins. |
+| Peu de primes | Les héros estiment l'or d'une prime à 1.5 fois sa valeur. | Pas plus de 2 primes à la fois. |
+| Vétérans seulement | Les héros arrivent au niveau 3. | Les guildes mettent 2 fois plus de temps à recruter. |
+| L'école de l'épée | Les héros gagnent 50 % d'expérience en plus en tuant. | Seulement 6 recherches peuvent être achetées dans toute la partie. |
+| Toits bas | Construire plusieurs bâtiments du même type n'augmente plus leur prix. | Les bâtiments ne peuvent pas être améliorés. Le château, si. |
+<!-- opening-edicts:end -->
+
+<!-- court:begin (written by tools/court_docs.py; do not edit) -->
+### Régner en roi
+
+En partie libre seulement. Le roi ne se montre jamais : il donne des ordres et des réponses.
+
+- **Votre royaume** : Avant la partie, vous nommez le royaume et choisissez son drapeau ; tous les drapeaux de la ville prennent cette couleur. Les annonces, les sauvegardes et les résultats utilisent ce nom.
+- **Adouber ce héros (20 de renommée)** : Un chevalier reçoit 8 or du trésor chaque minute et accepte plus volontiers les drapeaux de défense, mais décide toujours seul. Les héros de même classe à ce niveau ou plus : grief +20. Le château a une place de chevalier par niveau.
+- **Décret royal** : Le premier changement de loi est gratuit ; chacun des suivants coûte 15 de renommée. Une loi prend effet quand le héraut l'a lue sur la place.
+- **Héraut royal** : Porte sur la place les nouvelles lois et les adoubements du roi et les lit à voix haute. Rentre au château si des monstres sont proches.
+- **Quelqu'un demande à voir le roi** : Le jour, toutes les 5 minutes environ, un habitant marche jusqu'au château pour demander quelque chose et attend votre réponse 2 minutes. Le jeu ne s'arrête pas, et ne pas répondre ne coûte rien. Les noms du tableau sont des exemples. Répondez sur la page « Royaume » ou sélectionnez l'habitant sur la carte.
+
+| L'habitant demande | Vos trois réponses |
+| --- | --- |
+| Caserne et Guilde marchande veulent le même argent. Qui doit l'avoir ? | **L'argent va à : Caserne** : or −120 · Caserne : soutien +2 (rival : Guilde marchande) · Guilde marchande : grief de ses héros +10<br>**L'argent va à : Guilde marchande** : or −120 · Guilde marchande : soutien +2 (rival : Caserne) · Caserne : grief de ses héros +10<br>**Personne ne l'aura** : Caserne : grief de ses héros +5 · Guilde marchande : grief de ses héros +5 |
+| Le marché vend peu ces temps-ci. Pouvons-nous payer moins de taxe cette fois ? | **Pas de taxe cette fois** : Guilde marchande : soutien +2 (rival : Caserne)<br>**La moitié cette fois** : Guilde marchande : soutien +1 (rival : Caserne)<br>**La taxe ne change pas** : renommée −3 |
+| Camp gobelin est trop près de nos maisons. Personne n'ose sortir la nuit. | **Je promets de le détruire** : Camp gobelin doit être détruit en 10 minutes. Tenue : renommée +20. Rompue : renommée −15, grief de tous les héros +10<br>**Je paie des héros tout de suite** : Camp gobelin : Drapeau Tuer (100 or)<br>**Pas maintenant** : renommée −3 |
+| Des gens de la ville ont faim. Le temple veut distribuer du pain, mais l'argent manque. | **Donner beaucoup** : or −150 · renommée +12 · Temple : soutien +2 (rival : Tour de mage)<br>**Donner un peu** : or −60 · renommée +5 · Temple : soutien +1 (rival : Tour de mage)<br>**Il n'y a pas d'argent pour cela** : renommée −3 |
+| Les maçons demandent de l'argent maintenant pour acheter de la pierre. Les prochains bâtiments seront moins chers. | **Payer une grosse somme** : or −200 · les prochains bâtiments coûtent 300 or de moins en tout<br>**Payer une petite somme** : or −100 · les prochains bâtiments coûtent 140 or de moins en tout<br>**Non, merci** : rien à gagner ni à perdre |
+| Un marchand étranger veut vendre au marché. Que dit le roi ? | **Acheter toutes ses potions** : or −100 · chaque héros reçoit 1 potion de plus<br>**Prendre son argent et le laisser vendre** : or +90 · grief de tous les héros +6<br>**Lui demander de partir** : rien à gagner ni à perdre |
+| Tout le monde est fatigué. L'aubergiste voudrait donner une fête. | **En donner une grande** : or −120 · grief de tous les héros −20 · la ville fait la fête 3 min<br>**En donner une petite** : or −50 · grief de tous les héros −8 · la ville fait la fête 1 min<br>**Ce n'est pas le moment** : rien à gagner ni à perdre |
+| Nous avons attrapé un voleur. Que faire de lui ? | **Lui faire payer une amende** : or +60 · renommée −3<br>**Le faire travailler sur les chantiers** : les prochains bâtiments coûtent 50 or de moins en tout<br>**Rembourser la victime et le laisser partir** : or −40 · renommée +6 |
+<!-- court:end -->
+
+<!-- letters:begin (written by tools/letter_docs.py; do not edit) -->
+### Lettres au roi
+
+La première lettre arrive au bout de 6 minutes environ, puis une toutes les 4 à 5 minutes. Chacune attend votre réponse 2 minutes, et ne pas répondre ne coûte rien. Tant que des ennemis attaquent votre château ou vos bâtiments, aucune lettre n'arrive et le temps s'arrête. 3 affaires au plus vous attendent à la fois. Le bouton sous votre or indique combien attendent ; cliquez dessus pour les lire et répondre sur la page « Décisions ». Pour que le jeu s'arrête quand une lettre arrive, activez « Mettre en pause à l'arrivée d'une lettre » dans les paramètres.
+
+- Deux royaumes voisins, Pierregrise et Eauclaire, écrivent aussi et se souviennent de vos réponses. S'ils vous apprécient, ils proposent du commerce, puis vous prêtent des soldats. Sinon, ils vous demandent de l'or. Ils ne vous attaquent jamais.
+- Leur émissaire apporte la lettre à pied jusqu'à votre château, et vos 2 minutes commencent à son arrivée. Si des monstres tuent l'émissaire en chemin, la lettre n'arrive pas et vous ne perdez rien.
+- En partie libre, ces événements vous arrivent par lettre : Demande de prêt royal, Commande étrangère, Clinique itinérante, Foire des moissons, Guilde rivale en visite, Un vieil ami, Visite au pays, Tournoi des héros, La commande du barde, La dernière expédition d'un vétéran, Blason familial perdu, Désaccord sur les idéaux de guilde, Maître de passage, Émissaire du duel.
+- Vous pouvez vous exercer à répondre à une lettre dans le tutoriel, au chapitre « Embellir la ville et répondre aux lettres ».
+- Les sommes ci-dessous sont des exemples pour un château de niveau 1 ; elles augmentent avec le château.
+
+| Qui écrit, et à quel sujet | Vos trois réponses |
+| --- | --- |
+| **Le trésor royal** : Un marchand ne paie plus ses taxes depuis longtemps. On enquête ? | **Payer quelqu'un pour enquêter** : or −50 · 170 or reviennent dans 3 minutes<br>**Donner une amende, sans enquête** : or +80 · renommée −4<br>**Laisser passer cette fois** : renommée +5 |
+| **Le trésor royal** : Il y a beaucoup d'or dans le trésor. On en utilise une partie ? | **Le partager entre les héros** : le trésor partage 250 or entre tous les héros · grief de tous les héros −12<br>**Le prêter au marché** : or −300 · 390 or reviennent dans 6 minutes<br>**Le garder pour l'instant** : rien à gagner ni à perdre |
+| **Les marchands du marché** : Les affaires vont mal. Pouvons-nous payer moins de taxes maintenant et rattraper plus tard ? | **Ne rien payer cette fois** : le marché paie 200 or de taxe en moins · 260 or reviennent dans 5 minutes<br>**Payer la moitié maintenant** : le marché paie 100 or de taxe en moins · 130 or reviennent dans 5 minutes<br>**Payer comme d'habitude** : renommée −3 |
+| **Temple** : 2 héros sont blessés et le temple manque de remèdes. | **Le trésor paie tout** : or −50 · les héros blessés récupèrent 100 % de leur santé<br>**Le trésor paie la moitié** : or −24 · les héros blessés récupèrent 50 % de leur santé<br>**Pas d'or pour ça maintenant** : rien à gagner ni à perdre |
+| **Forge** : Beaucoup de héros ont des armes et des armures usées. On en fait de nouvelles ? | **Des neuves pour tout le monde** : or −360 · 6 héros reçoivent une meilleure arme ou armure<br>**Seulement pour les plus usées** : or −120 · 2 héros reçoivent une meilleure arme ou armure<br>**Pas maintenant** : rien à gagner ni à perdre |
+| **Bibliothèque** : La bibliothèque veut finir plus tôt une recherche et demande au roi de la payer : Murs fortifiés. | **Payer maintenant** : or −187 · recherche finie dans 3 minutes : Murs fortifiés<br>**Payer une fois finie** : recherche finie dans 6 minutes : Murs fortifiés ; 225 or à payer à ce moment-là<br>**Non merci** : rien à gagner ni à perdre |
+| **Direction de la guilde (Caserne)** : Mira et Theo disent que le butin leur revient. À toi de décider. | **Le donner à Mira** : Mira reçoit 60 or · grief de Theo +12<br>**Moitié-moitié** : Mira reçoit 30 or · Theo reçoit 30 or<br>**En donner aux deux, aux frais du trésor** : or −60 · Mira reçoit 60 or · Theo reçoit 60 or · grief de Mira −10 · grief de Theo −10 |
+| **Les directions des guildes** : Les drapeaux paient trop peu et les héros ne veulent pas y aller. | **Payer plus pour chaque drapeau** : 2 drapeaux paient 30 or de plus chacun, 60 or en tout<br>**Verser une prime une fois** : le trésor partage 20 or entre tous les héros · grief de tous les héros −6<br>**Pas plus d'or** : grief de tous les héros +5 |
+| **Direction de deux guildes (Caserne, Guilde marchande)** : Nos deux guildes veulent attaquer ensemble : Camp gobelin. Peux-tu payer la récompense ? | **Le trésor paie toute la récompense** : Camp gobelin : Drapeau Tuer (180 or) · Caserne : grief de ses héros −6 · Guilde marchande : grief de ses héros −6<br>**Le trésor en paie la moitié** : Camp gobelin : Drapeau Tuer (90 or)<br>**Pas d'or pour ça** : rien à gagner ni à perdre |
+| **Direction de la guilde (Caserne)** : Mira a vaincu beaucoup de monstres. Nous te demandons l'adoubement pour Mira. | **C'est promis** : adouber Mira en 5 minutes (20 de renommée). Tenu : grief de tous les héros −10. Non tenu : grief de Mira +25<br>**Verser plutôt une prime** : or −60 · Mira reçoit 60 or · grief de Mira −8<br>**Non** : grief de Mira +5 |
+| **Eauclaire** : Nous t'envoyons quelques potions. Nous voulons que nos royaumes s'entendent bien. | **Accepter et envoyer un cadeau** : or −60 · chaque héros reçoit 1 potion de plus · amitié avec Eauclaire +2<br>**Accepter** : chaque héros reçoit 1 potion de plus<br>**Les renvoyer** : amitié avec Eauclaire −1 |
+| **Eauclaire** : Nous avons vu un repaire de monstres près de ton château. Veux-tu savoir où ? | **Payer pour le savoir** : or −50 · le repaire est montré sur la carte<br>**Dire simplement merci** : amitié avec Eauclaire +1<br>**Ne pas y faire attention** : rien à gagner ni à perdre |
+| **Eauclaire** : Nous voulons commercer avec toi. Tu paies une somme maintenant et nous te payons en plusieurs fois. | **Accepter** : or −100 · Eauclaire paie 40 or toutes les 2 minutes, 5 fois · amitié avec Eauclaire +1<br>**Demander plus** : or −100 · Eauclaire paie 60 or toutes les 2 minutes, 5 fois · amitié avec Eauclaire −2<br>**Refuser** : amitié avec Eauclaire −1 |
+| **Pierregrise** : Nous manquons d'or. Donne-nous-en un peu, s'il te plaît. | **Donner toute la somme** : or −160 · amitié avec Pierregrise +3<br>**Donner la moitié** : or −80 · amitié avec Pierregrise +1<br>**Ne rien donner** : renommée +5 · amitié avec Pierregrise −1 |
+| **Eauclaire** : Nous pouvons t'envoyer des soldats pour t'aider. Tu ne paies que leur voyage. | **Demander 3 soldats** : or −90 · Eauclaire envoie 3 soldats en aide pendant 5 minutes<br>**Demander 1 soldat** : or −30 · Eauclaire envoie 1 soldats en aide pendant 5 minutes<br>**Non merci** : rien à gagner ni à perdre |
+<!-- letters:end -->
 
 ## À lire ensuite
 
