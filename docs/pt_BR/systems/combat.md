@@ -1,31 +1,30 @@
 ---
-title: "Sistema de Combate"
+title: "Sistema de combate"
 description: "Há uma rota de fuga?"
 ---
 
 ## Há uma rota de fuga?
 
-1. Personalidade, velocidade e rotas de fuga influenciam a fúria. Heróis furiosos não fogem. Proteja os novatos por decreto.
-
-2. Heróis que lutam lado a lado lembram uns dos outros. Confira o painel de um herói para ver seus companheiros e situação; companheiros protegem as costas uns dos outros.
-
-3. Bandeiras de resgate atraem escoltas. Confira as chances e decrete uma caçada.
+Veja o alcance e a velocidade do inimigo, e depois a estrada de volta para casa. Um segundo grupo de monstros ali pode deixar seus heróis sem saída. Magos acertam de longe, mas têm pouca vida. Garanta que haja heróis corpo a corpo com eles.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Heróis](../gameplay/adventurers.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Sistema de Recompensas](../gameplay/bounties.md)
+[Heróis](../gameplay/adventurers.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Sistema de recompensas](../gameplay/bounties.md)
 
 </nav>
 
-## Cálculo de Dano
+- Antes de uma caçada, abra o painel da recompensa para ver quem já se reuniu e as chances.
+- Um herói ferido pode ficar furioso. Ele ainda toma poções, mas não recua mais.
+
+## Cálculo de dano
 
 ### Defesa
 
-Dano sofrido = o dano menos a DEF do alvo, mas sempre pelo menos 1
+Dano sofrido = o dano menos a DEF do alvo, mas sempre pelo menos 1.
 
-## Sistema de Projéteis
+## Sistema de projéteis
 
-Cada unidade que luta à distância dispara um projétil próprio, de modo que um disparo é reconhecido pelo que voa. As outras classes lutam corpo a corpo mesmo alcançando 3 tiles:
+Estes heróis e monstros atiram. Todos os outros heróis lutam corpo a corpo, mesmo com um alcance de 3 casas. Alguns outros monstros também atiram. Os detalhes deles dizem isso.
 
 | Classe | Tipo de Projétil |
 |--------|------------------|
@@ -34,58 +33,65 @@ Cada unidade que luta à distância dispara um projétil próprio, de modo que u
 | Guarda das Estradas | Virote de besta |
 | Mago | Bola de fogo |
 | Adepto | Estilhaço de luz |
+| Alquimista | Dardo |
+| Druida | Semente de espinho |
 | Arqueiro goblin (inimigo) | Flecha tosca |
 | Cultista sombrio (inimigo) | Orbe sombrio |
 | Dragão (inimigo) | Jato de chamas |
 
-Os projéteis voam em direção ao alvo após serem disparados e causam dano ao impactar. Cada um é desenhado conforme o rumo em que voa: o que sobe pelo mapa é visto por trás, e o que o cruza, de lado.
-
 ## Torre de Flechas
 
-A Torre de Flechas é uma construção defensiva automatizada:
+Uma Torre de Flechas ataca sozinha o inimigo mais próximo ao alcance.
 
 | Propriedade | Valor |
 |-------------|-------|
-| Alcance de ataque | 20 tiles |
-| Dano base | 16 + 8 × (Lv − 1) |
-| Escala por melhoria | Aumenta com o nível |
+| Alcance de ataque | 20 casas, mais 2 para cada nível acima do 1 |
+| Dano base | 16 + 8 × (Nv − 1) |
 
-As Torres de Flechas atacam automaticamente o inimigo mais próximo dentro de seu alcance.
-
-## Recompensas de Experiência
+## Recompensas de experiência
 
 | Fonte | XP |
 |-------|-----|
-| Por golpe (gotejamento) | 1/5 da XP de eliminação |
-| Eliminar Slime | 10 XP |
-| Eliminar Goblin | 25 XP |
-| Eliminar Esqueleto | 40 XP |
-| Eliminar Zumbi | 60 XP |
-| Eliminar Dragão | 150 XP |
+| Cada golpe, de perto ou de longe | 1/5 do XP do abate |
+| Matar um Slime | 10 XP |
+| Matar um Goblin | 25 XP |
+| Matar um Esqueleto | 40 XP |
+| Matar um Zumbi | 60 XP |
+| Matar um Dragão | 150 XP |
 
-:::note[XP por Gotejamento]
-Cada vez que um herói acerta um inimigo — seja corpo a corpo ou com projétil — ele recebe 1/5 da XP de eliminação daquele inimigo. Isso garante que os heróis ganhem experiência mesmo sem desferir o golpe final.
-:::
+## IA de combate
 
-## IA de Combate
+### Prioridade de alvos do inimigo
 
-### Prioridade de Alvos do Inimigo
-
-1. Heróis em combate (não pacifistas)
-2. Construtores (pacifistas)
-3. Construções ameaçadoras como Torres de Flechas
-4. Castelo
+1. Heróis que estão lutando
+2. Construtores
+3. Construções que atacam, como as Torres de Flechas
+4. O Castelo
 5. Outras construções
 
-O veneno mantém a duração restante, o próximo dano e o crédito da morte ao salvar. O veneno do ladrão é removido pelo altar ou pelos banhos sem retirar escudos. Após a resistência básica do chefe, controles repetidos em uma janela fixa de 10 segundos duram 100%, 50% e 25%; tentativas posteriores não têm efeito até o fim da janela. Uma reaplicação mais curta não encurta o controle existente, e tentativas não adiam a reinicialização. Inimigos comuns não ganham essa imunidade.
+## Veneno e efeitos de controle
 
-Missões permitem até oito etapas ordenadas com objetivos obrigatórios e opcionais. Etapas concluídas e resultados opcionais são salvos; falhar em um extra não impede a vitória básica. Inimigos e fortalezas designados precisam morrer de verdade: remover um alvo vivo não conclui a meta. A proteção acompanha a unidade ou prédio aliado original até o fim, sem aceitar substitutos. Criadores podem usar renome, ondas finitas e listas de alvos; referências ausentes são rejeitadas antes de jogar.
+- Um Altar de purificação ou uma Casa de banhos tira veneno, também o dos Ladrões. Os escudos ficam.
+- Os chefes resistem a lentidão, silêncio e outros controles. Se você os repete dentro de 10 segundos, o segundo dura 50% do tempo e o terceiro, 25%. Depois disso, eles não funcionam até os 10 segundos acabarem.
+- Um efeito mais curto nunca encurta um mais longo.
 
-**Alquimista · Guilda de alquimia** — 230 Ouro, HP 750, Lv.2 → 320, Lv.3 → 480. Alcance de 8 casas. Prioriza remover somente veneno dos aliados. Veneno em raio 2, até 8 inimigos por 5s a 4 PV/s. Até 6 frascos, 30 de ouro cada no mercado ou guilda. Veneno em chefes tem limite; sem estoque ainda lança agulhas.
+## Etapas da missão
+
+- Uma missão pode ter até oito etapas, jogadas em ordem. Cada uma tem objetivos obrigatórios e opcionais.
+- Você pode falhar em um objetivo opcional e ainda vencer.
+- Um inimigo ou uma fortaleza citados em um objetivo precisam ser mortos ou destruídos. Se sumirem de outro jeito, não conta.
+- Se você precisa proteger alguém ou algo, ele tem de resistir até o fim da missão. Um substituto não conta.
+
+## Alquimista
+
+- A **Guilda de alquimia** custa 230 de ouro e tem 750 PV. O Nv.2 custa 320, e o Nv.3 custa 480.
+- Os Alquimistas atiram a até 8 casas. Se um aliado está envenenado, jogam primeiro um antídoto. Ele só tira veneno.
+- Um frasco de veneno atinge até 8 inimigos a até 2 casas, 4 PV por segundo durante 5 segundos. Em chefes, o dano tem limite.
+- Eles levam até 6 frascos, a 30 de ouro cada em um mercado ou uma guilda. Sem nenhum, atiram dardos.
 
 ## Leia também
 
 - [Por que o herói saiu do grupo?](../gameplay/adventurers.md)
 - [Qual inimigo é mais perigoso?](../gameplay/enemies.md)
-- [Por que ninguém aceita a missão?](../gameplay/bounties.md)
+- [Por que ninguém aceita a recompensa?](../gameplay/bounties.md)
 - [Wayward Crown](../index.md)

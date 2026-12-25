@@ -1,103 +1,101 @@
 ---
-title: "Sistema de Recompensas"
-description: "¿Por qué nadie acepta el encargo?"
+title: "Sistema de misiones"
+description: "¿Por qué nadie acepta la misión?"
 ---
 
-## ¿Por qué nadie acepta el encargo?
+## ¿Por qué nadie acepta la misión?
 
-1. Coloca una bandera de misión para fijar tu precio. Abre el panel Misiones, pulsa Colocar misión y luego haz clic en una casilla, un enemigo o un campamento del mapa. Los héroes deciden por sí mismos si el oro compensa el riesgo; selecciona la bandera para ver quién la aceptará y por qué el resto la rechaza.
-
-2. Nadie ha aceptado tu misión todavía. Selecciona la bandera para ver qué necesita cada héroe y qué recompensa lo convencería.
-
-3. Las banderas de rescate atraen escoltas. Revisa las probabilidades y decreta una cacería.
+Haz clic en la bandera para ver por qué la rechaza cada héroe. Si pagas poco, sube la recompensa. Si no quieren ir solos, espera a que otros héroes descansen. Para proteger un Puesto comercial, pon la bandera de defensa sobre el propio edificio. Pon una bandera de advertencia cerca del peligro para que los héroes nuevos no se acerquen.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Héroes](adventurers.md)  ·  [Fortalezas Enemigas](../systems/enemy-buildings.md)  ·  [Sistema de Combate](../systems/combat.md)
+[Héroes](adventurers.md)  ·  [Fortalezas enemigas](../systems/enemy-buildings.md)  ·  [Sistema de combate](../systems/combat.md)
 
 </nav>
 
-**Explorar** → **Matar** · Defender · Advertencia · Rescatar
+1. Abre el panel Misiones, pulsa **Colocar misión** y haz clic en una casilla, un enemigo o un campamento.
 
-## Tipos de Recompensa
+2. Los héroes deciden por su cuenta. Haz clic en la bandera para ver quién irá, qué piden los demás y con qué recompensa cambiarían de idea.
+
+3. Con la orden de caza, en la página Reino, más héroes aceptan misiones de caza.
+
+## Tipos de misión
 
 | Tipo | Recompensa por Defecto | Peligro | Fama | Efecto |
 |------|------------------------|---------|------|--------|
-| **Exploración** | 200g | 0.2 | 0.3 | Los héroes viajan a la ubicación objetivo, revelando la niebla de guerra en el camino; la bandera debe estar en un lugar al que puedan llegar a pie |
-| **Eliminación** | 200g | 0.8 | 0.9 | Eliminar un objetivo designado (enemigo o Fortaleza Enemiga) |
-| **Defensa** | 200g | 0.5 | 0.6 | Patrullar alrededor del edificio objetivo hasta que expire el temporizador |
-| **Advertencia** | 50g de tarifa | — | — | Marca un punto como zona vedada: nunca se acepta ni se paga; los héroes por debajo del nivel 8 se mantienen alejados de todo lo que esté a menos de 25 casillas de él |
-| **Rescatar** | — | — | — | Las banderas de rescate atraen escoltas. Revisa las probabilidades y decreta una cacería. |
+| **Explorar** | 200 de oro | 0.2 | 0.3 | Un héroe camina hasta allí y despeja la niebla por el camino. Se tiene que poder llegar a pie |
+| **Matar** | 200 de oro | 0.8 | 0.9 | Los héroes matan al enemigo o destruyen la Fortaleza Enemiga que has marcado |
+| **Defender** | 200 de oro | 0.5 | 0.6 | Los héroes patrullan alrededor del edificio hasta que se acaba el tiempo |
+| **Advertencia** | Cuesta 50 de oro | — | — | Los héroes por debajo del nivel 8 se quedan al menos a 25 casillas. Nadie la acepta y nadie cobra |
+| **Rescatar** | 200 de oro | 0.6 | 0.7 | Los héroes escoltan a casa a un recaudador o una caravana |
 
 ### Colocar, aumentar y cancelar
 
-- Una recompensa de Eliminación debe colocarse sobre un enemigo o una Fortaleza Enemiga, y una de Defensa sobre uno de tus edificios o el Castillo
-- La recompensa de una misión publicada puede aumentarse en +100g o +500g
-- Al cancelar se reembolsa la recompensa, excepto en una recompensa de Defensa cuya guardia ya empezó
+- Las misiones de caza (Matar) se ponen en un enemigo o una Fortaleza Enemiga. Las de defensa, en uno de tus edificios o en el castillo. Las de rescate, en un recaudador o una caravana. Con doble clic en un recaudador o una caravana también pones una misión de rescate.
+- El panel muestra lo que pagas ahora. Apunta al mapa para ver cuál sería el objetivo. Si hay varios, al hacer clic sale una lista. Con los hechizos pasa lo mismo.
+- Puedes subir la recompensa +100 o +500 de oro.
+- Puedes poner un plazo de 1, 3 o 5 minutos. Cuando se acaba, el oro que no se ha pagado vuelve al tesoro.
+- Para cancelar, haz clic derecho en la bandera o usa el botón de su panel. En los dos sitios ves cuánto recuperas.
+- Recuperas toda la recompensa, salvo en dos casos. Si ya hay héroes de camino, se reparten una décima parte. Si una guardia de defensa ya ha empezado, no recuperas nada.
+- Si el objetivo ya no está y no hay a quién pagar, la recompensa también vuelve.
 
-## Consejos Estratégicos
+## Consejos estratégicos
 
-1. **Comienza con Recompensas de Exploración al principio** — necesitas despejar la niebla de guerra para localizar enemigos y recursos
-2. **Coloca Recompensas de Eliminación cerca de Fortalezas Enemigas** — guía a los héroes para destruir amenazas
-3. **Coloca Recompensas de Defensa cerca de edificios importantes** — las aceptan otros héroes; los Guardias ya patrullan allí sin ellas
-4. **Ajusta las recompensas según la personalidad de los héroes** — no necesitas pagar de más por cada recompensa
+1. **Empieza con misiones de exploración.** Primero hay que encontrar a los enemigos y los recursos.
+2. **Pon misiones de caza en las Fortalezas Enemigas** para librarte de ellas.
+3. **Pon misiones de defensa en los edificios importantes.** Los Guardias ya patrullan allí. La misión atrae a otros héroes.
+4. **No pagues de más.** Algunos héroes van por menos.
 
-## Cómo Eligen los Héroes las Recompensas
+## Cómo eligen los héroes las misiones
 
-Los héroes calculan el atractivo basándose en su **personalidad** y los **atributos de la recompensa**:
+- La recompensa y la fama hacen más atractiva una misión. En las de exploración también cuenta la curiosidad del héroe.
+- El peligro, la distancia y tener poca salud la hacen menos atractiva.
+- A un héroe codicioso le importa más la recompensa. A uno cauto, el peligro.
+- Cuanto más nivel tiene un héroe, menos cuentan la recompensa y la distancia.
+- Un héroe siempre rechaza una recompensa menor que su nivel × 10 de oro.
+- Los héroes por debajo del nivel 8 rechazan las misiones que están dentro de una zona de advertencia.
 
-- **El pago**, según la codicia del héroe
-- **La fama**, según su gloria
-- **El peligro**, según su prudencia, que resta
-- **Un extra por explorar**, según su curiosidad
-- **La distancia**, que resta
-- **La salud baja**, que resta
-
-Las recompensas y la distancia se escalan según el nivel del héroe, y algunas recompensas se rechazan de entrada (una recompensa inferior a nivel × 20 de oro, un marcador de Advertencia o una recompensa dentro de una zona de advertencia para héroes por debajo del nivel 8). Cuánto cuenta cada parte está en la página de [Héroes](adventurers.md).
+Las cifras exactas están en la página [Héroes](adventurers.md).
 
 :::tip[Consejos Prácticos]
-- Los **Exploradores** tienen alta curiosidad y son los más adecuados para Recompensas de Exploración
-- Los **Guerreros** tienen alta gloria y son los más adecuados para Recompensas de Eliminación
-- Los **Guardias** nunca aceptan recompensas: patrullan tus edificios y acuden a cualquiera que sea atacado
-- Aumentar la recompensa puede persuadir a héroes reacios a aceptarla
+- Los **Exploradores** son curiosos. Les gustan las misiones de exploración.
+- Los **Guerreros** quieren gloria. Les gustan las misiones de caza.
+- Los **Guardias** nunca aceptan misiones. Patrullan tus edificios y corren al que ataquen.
 :::
 
-## Mecánicas de Recompensa de Defensa
+## Misiones de defensa
 
-Las Recompensas de Defensa requieren que los héroes **patrullen continuamente** cerca del objetivo:
+- Los héroes van y vienen cerca del edificio. Tras 12 segundos de patrulla, la misión está cumplida.
+- Los héroes de guardia se reparten la recompensa. Además, cada uno gana 25 EXP si vieron a un enemigo.
 
-| Ajuste | Valor |
-|--------|-------|
-| Tiempo de patrulla requerido | 12 segundos |
+## Misiones de caza
 
-Después de aceptar una Recompensa de Defensa, el héroe patrulla de ida y vuelta cerca del objetivo. Una vez acumulado suficiente tiempo de patrulla, la recompensa se completa: los héroes que están en su puesto se la reparten, y cada uno gana 25 XP si un enemigo llegó a la vista durante la guardia.
+- La misión se cumple cuando muere el objetivo. Los héroes que la aceptaron y están a 20 casillas o menos se reparten la recompensa a partes iguales y ganan 30 EXP cada uno. Ningún rasgo aumenta la recompensa.
+- Contra una Fortaleza Enemiga, los héroes se reúnen antes a unas 22 casillas, por el lado del castillo. Atacan juntos cuando han llegado 2–5 (más si la fortaleza es mayor) o tras 24 segundos.
+- El grupo admite un héroe más de los que necesita, y ninguno más.
+- Los héroes con pocas pociones compran antes, si pueden.
+- Un héroe que se queda solo sigue solo si se atreve. Si no, abandona la misión.
+- Si todo el grupo muere o vuelve a casa, se reúne otro.
+- El panel de la bandera muestra quién ha llegado, cuánto van a esperar y las probabilidades calculadas.
 
-## Mecánicas de Recompensa de Eliminación
+## Misiones de rescate
 
-Las Recompensas de Eliminación designan un **objetivo específico**:
-
-- Puede ser un enemigo en particular
-- Puede ser una Fortaleza Enemiga
-
-Una vez que el objetivo es eliminado, la recompensa se completa automáticamente. Los héroes que aceptaron la recompensa priorizarán viajar a la ubicación del objetivo.
-
-- La recompensa se reparte a partes iguales entre los héroes que la aceptaron y están a menos de 20 casillas del objetivo, y cada uno de ellos gana 30 XP; ningún rasgo la aumenta
-- Contra una Fortaleza Enemiga, los héroes se reúnen primero a unas 22 casillas, del lado del Castillo, y atacan juntos cuando han llegado entre 2 y 5 de ellos (según el tamaño de la fortaleza), o 24 segundos después de que el primer héroe acepte la recompensa
+- La bandera sigue al recaudador o a la caravana. Los héroes que la aceptan caminan a su lado.
+- Con escolta, el recaudador o la caravana ya no huye de los monstruos. Sigue su camino mientras los héroes luchan.
+- Los héroes que van a su lado cobran al llegar al castillo (si es una caravana, también vale su Puesto comercial). Tienen que haberlo escoltado al menos 4 segundos por el camino, y no puede haber monstruos a 8 casillas o menos.
+- Se reparten la recompensa a partes iguales. Esperar junto a alguien que aún no ha salido no cuenta.
+- Si lo matan, recuperas la recompensa.
 
 ## Reglas de las misiones
 
-La recompensa queda en la misión desde que se publica:
-
-- **Plazo**: una misión puede publicarse con un plazo de 1, 3 o 5 minutos. Cuando vence, la recompensa sin pagar vuelve al tesoro.
-- **Reembolsos**: cancelar devuelve la recompensa, salvo en una misión de defensa cuya guardia ya empezó. Una misión cuyo objetivo ya no está y sin nadie a quien pagar también la devuelve. Una bandera se quita desde su menú de clic derecho en el mapa o, una vez seleccionada, con el botón de su propio panel; ambos dicen qué se devuelve. Si ya hay héroes de camino a una recompensa cancelada, una décima parte de lo devuelto va a ellos por la caminata, a partes iguales.
-- **Quién cobra**: una misión de exploración paga al héroe que llega; una de caza se reparte a partes iguales entre quienes la aceptaron y están cerca de la muerte; una de defensa entre quienes están en su puesto. Un héroe muerto nunca cobra. Un héroe cercano al trabajo que en los últimos 30 segundos haya atendido, protegido o cubierto a otro recibe una parte junto a ellos.
-- **El renombre exige trabajo**: el oro siempre se paga, pero el renombre y la experiencia solo llegan por terreno que estaba sin explorar al publicarla, una muerte, o una guardia durante la cual un enemigo llegó a la vista.
-- **Compañía**: los héroes dejan una misión de exploración que alguien ya tiene, cuentan una recompensa repartida como su parte y ven una fortaleza menos temible cuando otros ya se han apuntado.
-- **Expediciones**: una misión de caza contra una fortaleza reúne primero al grupo en un punto de reunión del lado del castillo. Parte cuando han llegado suficientes héroes o tras 24 segundos; un voluntario que se queda solo sigue solo si se atreve con la fortaleza por su cuenta, y si no abandona la misión; admite un héroe más que su tamaño de reunión y ninguno más; un héroe con pocas pociones compra primero si puede; y un grupo que ha caído o vuelto a casa se reúne de nuevo. El panel de la misión muestra quién se ha reunido, cuánto se espera a los demás y las probabilidades estimadas.
-- **Peligro**: las misiones de caza, las de exploración junto a una fortaleza vista y marchar sin paga contra una fortaleza se sopesan frente a la preparación de cada héroe (ataque, salud, pociones, armadura, los héroes que ya la tienen y lo lejos que queda el trabajo de una posada o del castillo). Los héroes valientes aceptan peores probabilidades que los prudentes, y ninguna recompensa hace más seguro un trabajo peligroso. Un héroe que se contiene dice qué le haría cambiar de idea (pociones que puede comprar o no puede conseguir, una posada más cerca del trabajo, otro héroe en la misión) y va en cuanto lo tiene. Un héroe con una misión lucha contra lo que lo alcanza, pero vuelve a la misión antes de perseguir otra cosa, y abandona un trabajo peligroso cuando sus probabilidades se hunden. El trabajo que nadie paga (marchar contra una fortaleza o saquearla) exige un cincuenta por ciento más de probabilidades.
-- **Rescate**: una misión de rescate se coloca sobre un recaudador o una caravana y lo sigue. Los héroes que la aceptan caminan hasta él y permanecen a su lado; con escolta deja de huir de los monstruos y continúa su recorrido mientras ellos luchan. Cuando ha sido escoltado 4 segundos en el camino y está en el castillo (una caravana: o en su puesto comercial) sin monstruos a 8 casillas, la misión se reparte a partes iguales entre quienes la tienen y están a su lado; esperar junto a uno que no ha salido no cuenta. Solo da renombre y experiencia si estaba herido o si un monstruo llegó a verse, y devuelve la recompensa si se pierde. Un doble clic sobre un recaudador o una caravana coloca una.
-- **Panel de publicación**: muestra lo que el tesoro paga ahora y, al señalar el mapa, cuál sería el objetivo de la misión. Cuando un clic podría referirse a varias cosas (monstruos amontonados para una misión de matar, portadores para una de rescate, varios héroes heridos bajo el puntero para un hechizo dirigido a un héroe), aparece una lista y la misión o el hechizo va al elegido.
-- **Misiones otorgadas**: un mapa o un nivel de campaña puede publicar por sí mismo una misión en nombre de la corona; no cuesta nada al tesoro ni devuelve nada.
+- **Quién cobra**: una misión de exploración paga al primer héroe que llega. Los héroes muertos nunca cobran. También recibe una parte un héroe cercano que en los últimos 30 segundos haya curado a otro, le haya dado un escudo o haya recibido un golpe por él.
+- **Renombre y EXP**: el oro se paga siempre. Tú ganas renombre, y los héroes EXP, solo en estos casos: el terreno estaba sin explorar cuando pusiste la bandera, se mató algo, se vio a un enemigo durante la guardia, o el rescatado estaba herido o vio a un monstruo.
+- **Compañía**: los héroes dejan una misión de exploración que ya tiene otro. De una recompensa repartida solo cuentan su parte. Una fortaleza les asusta menos si ya se han apuntado otros.
+- **Peligro**: antes de una misión de caza, o de una de exploración junto a una fortaleza, cada héroe mira su ataque, su salud, sus pociones y su armadura, quién más va y a qué distancia queda una posada o el castillo. Los valientes aceptan peores probabilidades. Pagar más no hace más seguro el trabajo.
+- **Qué falta**: un héroe que duda dice qué necesita, por ejemplo pociones, una posada más cerca o un héroe más. Va en cuanto lo tiene.
+- **Por el camino**: un héroe lucha contra lo que le ataque y luego vuelve a la misión. La deja si las probabilidades empeoran demasiado.
+- **Sin misión**: para atacar o robar una fortaleza sin cobrar, un héroe quiere un cincuenta por ciento más de probabilidades.
+- **Misiones gratis**: algunos mapas y niveles de campaña ponen misiones por ti. No te cuestan nada y no devuelven nada.
 
 ## Sigue leyendo
 

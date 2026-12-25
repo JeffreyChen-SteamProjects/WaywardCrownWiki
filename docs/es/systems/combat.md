@@ -1,31 +1,30 @@
 ---
-title: "Sistema de Combate"
+title: "Sistema de combate"
 description: "¿Hay una salida segura?"
 ---
 
 ## ¿Hay una salida segura?
 
-1. El carácter, la velocidad y la huida influyen en la furia. Un héroe furioso no huye. Protege a los novatos por decreto.
-
-2. Los héroes que combaten codo con codo se recuerdan. Consulta el panel de un héroe para ver a sus compañeros y su estado; los compañeros se cubren las espaldas.
-
-3. Las banderas de rescate atraen escoltas. Revisa las probabilidades y decreta una cacería.
+Mira el alcance y la velocidad del enemigo, y luego el camino a casa. Otro grupo de monstruos allí puede cortarles el paso a tus héroes. Los magos atacan desde lejos, pero tienen poca salud. Asegúrate de que vayan con héroes cuerpo a cuerpo.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Héroes](../gameplay/adventurers.md)  ·  [Enemigos](../gameplay/enemies.md)  ·  [Sistema de Recompensas](../gameplay/bounties.md)
+[Héroes](../gameplay/adventurers.md)  ·  [Enemigos](../gameplay/enemies.md)  ·  [Sistema de misiones](../gameplay/bounties.md)
 
 </nav>
 
-## Cálculo de Daño
+- Antes de una caza, abre el panel de la misión para ver quién ha llegado y qué probabilidades hay.
+- Un héroe herido puede entrar en furia. Sigue bebiendo pociones, pero ya no se retira.
+
+## Cálculo de daño
 
 ### Defensa
 
-Daño recibido = el daño menos la DEF del objetivo, pero siempre al menos 1
+Daño recibido = el daño menos la DEF del objetivo, pero siempre al menos 1.
 
-## Sistema de Proyectiles
+## Sistema de proyectiles
 
-Cada unidad que combate a distancia dispara un proyectil propio, de modo que un disparo se reconoce por lo que vuela. Las demás clases combaten cuerpo a cuerpo aunque alcancen 3 casillas:
+Estos héroes y monstruos disparan. Los demás héroes luchan cuerpo a cuerpo, aunque su alcance sea de 3 casillas. Hay otros monstruos que también disparan. Lo dicen sus detalles.
 
 | Clase | Tipo de Proyectil |
 |-------|-------------------|
@@ -34,58 +33,65 @@ Cada unidad que combate a distancia dispara un proyectil propio, de modo que un 
 | Guardacaminos | Virote de ballesta |
 | Mago | Bola de fuego |
 | Adepto | Esquirla de luz |
+| Alquimista | Dardo |
+| Druida | Semilla de espino |
 | Arquero goblin (enemigo) | Flecha tosca |
 | Cultista oscuro (enemigo) | Orbe oscuro |
 | Dragón (enemigo) | Llamarada |
 
-Los proyectiles vuelan hacia el objetivo después de ser disparados y causan daño al impactar. Cada uno se dibuja según el rumbo en que vuela: el que sube por el mapa se ve por detrás y el que lo cruza, de lado.
-
 ## Torre de arqueros
 
-La Torre de arqueros es un edificio defensivo automatizado:
+Una Torre de arqueros ataca por sí sola al enemigo más cercano a su alcance.
 
 | Propiedad | Valor |
 |-----------|-------|
-| Rango de ataque | 20 casillas |
-| Daño base | 16 + 8 × (Lv − 1) |
-| Escalado por mejora | Aumenta con el nivel |
+| Alcance de ataque | 20 casillas, 2 más por cada nivel por encima del 1 |
+| Daño base | 16 + 8 × (Nv. − 1) |
 
-Las Torres de arqueros atacan automáticamente al enemigo más cercano dentro de su rango.
+## Recompensas de experiencia
 
-## Recompensas de Experiencia
-
-| Fuente | XP |
+| Fuente | EXP |
 |--------|-----|
-| Por golpe (goteo) | 1/5 de la XP de eliminación |
-| Eliminar Limo | 10 XP |
-| Eliminar Goblin | 25 XP |
-| Eliminar Esqueleto | 40 XP |
-| Eliminar Zombi | 60 XP |
-| Eliminar Dragón | 150 XP |
+| Cada golpe, cuerpo a cuerpo o a distancia | 1/5 de la EXP de la muerte |
+| Matar un Limo | 10 EXP |
+| Matar un Goblin | 25 EXP |
+| Matar un Esqueleto | 40 EXP |
+| Matar un Zombi | 60 EXP |
+| Matar un Dragón | 150 EXP |
 
-:::note[XP por Goteo]
-Cada vez que un héroe golpea a un enemigo — ya sea cuerpo a cuerpo o con proyectil — recibe 1/5 de la XP de eliminación de ese enemigo. Esto asegura que los héroes ganen experiencia incluso sin asestar el golpe final.
-:::
+## IA de combate
 
-## IA de Combate
+### Prioridad de objetivos del enemigo
 
-### Prioridad de Objetivos del Enemigo
-
-1. Héroes en combate (no pacifistas)
-2. Constructores (pacifistas)
-3. Edificios amenazantes como Torres de arqueros
-4. Castillo
+1. Héroes que están luchando
+2. Constructores
+3. Edificios que atacan, como las Torres de arqueros
+4. El castillo
 5. Otros edificios
 
-El veneno conserva su duración restante, el próximo daño y el crédito de la muerte al guardar. El veneno del ladrón se limpia con el altar o los baños sin quitar escudos. Tras la resistencia básica del jefe, los controles repetidos en un intervalo fijo de 10 segundos duran el 100%, 50% y 25%; los siguientes no tienen efecto hasta terminar el intervalo. Una reaplicación más corta no acorta el control existente, y los intentos no retrasan el reinicio. Los enemigos normales no obtienen esta inmunidad.
+## Veneno y efectos de control
 
-Las misiones admiten hasta ocho etapas ordenadas con objetivos obligatorios y opcionales. Las etapas y los resultados opcionales se guardan; fallar un extra no impide la victoria básica. Los enemigos y fortalezas designados deben morir realmente: eliminar un objetivo vivo no cumple la meta. La protección aliada sigue a la unidad o edificio original hasta terminar, sin aceptar sustitutos. Los creadores pueden usar renombre, oleadas finitas y listas de objetivos; las referencias ausentes se rechazan antes de jugar.
+- Un Altar de purificación o una Casa de baños quitan el veneno, también el de un Ladrón. Los escudos se quedan.
+- Los jefes resisten las ralentizaciones, los silencios y otros controles. Si los repites en menos de 10 segundos, el segundo dura un 50% y el tercero un 25%. Después no hacen nada hasta que pasan esos 10 segundos.
+- Un efecto más corto nunca acorta uno más largo.
 
-**Alquimista · Gremio de alquimia** — 230 Oro, HP 750, Lv.2 → 320, Lv.3 → 480. Alcance de 8 casillas. Prioriza quitar solo el veneno de aliados. El veneno cubre radio 2, hasta 8 enemigos durante 5s a 4 PV/s. Lleva hasta 6 frascos, 30 de oro cada uno en mercado o gremio. El veneno de jefes tiene límite; sin frascos usa agujas.
+## Etapas de una misión
+
+- Una misión puede tener hasta ocho etapas, que se juegan en orden. Cada una tiene objetivos obligatorios y opcionales.
+- Puedes fallar un objetivo opcional y ganar igualmente.
+- Si un objetivo nombra a un enemigo o una fortaleza, hay que matarlo o destruirla. Si desaparece de otra forma, no cuenta.
+- Si tienes que proteger a alguien o algo, debe aguantar hasta que termine la misión. Un sustituto no cuenta.
+
+## Alquimista
+
+- El **Gremio de alquimia** cuesta 230 de oro y tiene 750 PV. El Nv. 2 cuesta 320 y el Nv. 3 cuesta 480.
+- Los Alquimistas lanzan a 8 casillas como máximo. Si un aliado está envenenado, lanzan antes un antídoto. Solo quita el veneno.
+- Un frasco de veneno afecta a 8 enemigos como máximo en 2 casillas, con 4 PV por segundo durante 5 segundos. A los jefes les hace un daño limitado.
+- Llevan hasta 6 frascos, a 30 de oro cada uno en un mercado o un gremio. Si no les quedan, lanzan dardos.
 
 ## Sigue leyendo
 
 - [¿Por qué se separa un héroe del grupo?](../gameplay/adventurers.md)
 - [¿Qué enemigo es más peligroso?](../gameplay/enemies.md)
-- [¿Por qué nadie acepta el encargo?](../gameplay/bounties.md)
+- [¿Por qué nadie acepta la misión?](../gameplay/bounties.md)
 - [Wayward Crown](../index.md)

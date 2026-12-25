@@ -5,24 +5,24 @@ description: "Why did a hero leave the group?"
 
 ## Why did a hero leave the group?
 
-Open the roster with L. Check the hero’s destination, wounds, home and companions. If a guild falls, its members take shelter at the castle. Give them a matching guild with a free place before they leave.
+Press L to open the rolls and select the hero. Its panel shows where it's going, how hurt it is, where it lives and who its companions are.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
-[Equipment and Shops](equipment.md)  ·  [Combat System](../systems/combat.md)  ·  [Research and Skills](../systems/research.md)
+[Equipment and Shops](equipment.md)  ·  [Combat](../systems/combat.md)  ·  [Research and Skills](../systems/research.md)
 
 </nav>
 
-1. Heroes who fight side by side remember each other. Check a hero's panel to see their companions and status; companions watch each other's backs.
+1. A hero whose guild was destroyed stays at the castle for a while. Build a guild of its class with a free place, or it leaves. In the rolls, the filter *Without a guild* lists these heroes.
 
-2. A hero has lost their guild. The castle shelters them briefly; give them a guild of their class with an open slot, or they will leave. Check the Rolls (L) to see homeless heroes.
+2. A hero that wants to leave says why in its panel, with the time that's left. The filter *Thinking of leaving* lists them all.
 
-3. A hero is considering leaving. Their panel shows why and how long they will wait; check the Rolls (L) to list everyone giving notice.
+3. Heroes who fight side by side become companions and help each other.
 
 ## Class Overview
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
-Every hero class in the game, written from its data: the six that any kingdom recruits, then the classes that a castle path's own buildings recruit.
+The first six come to any kingdom. The others only come once you have the buildings of their castle path.
 
 | Class | Castle path | Recruited at | Health | Attack | Attack range | Skills |
 |---|---|---|---|---|---|---|
@@ -85,116 +85,187 @@ Every hero class in the game, written from its data: the six that any kingdom re
 
 ## Personality System
 
-Each hero has four personality values (0.0 – 1.0) that influence whether they accept bounties:
+Each hero has four values from 0.0 to 1.0. They decide which bounties it takes:
 
-| Trait | Effect |
+| Trait | The higher it is |
 |-------|--------|
-| **Greed** | Higher values mean the hero cares more about the reward |
-| **Safety** | Higher values mean the hero avoids danger |
-| **Glory** | Higher values mean the hero prefers combat missions |
-| **Curiosity** | Higher values mean the hero prefers exploration |
+| **Greed** | The more the reward counts |
+| **Safety** | The more the hero avoids danger |
+| **Glory** | The more the hero likes fighting |
+| **Curiosity** | The more the hero likes exploring |
 
-A hero's details show each value as a word: **low** under 0.35, **moderate** up to 0.7, **high** from 0.7.
+The hero's details show each one as a word: **low** under 0.35, **moderate** up to 0.7, **high** from 0.7.
 
-**How a hero weighs a bounty**:
+**How a hero scores a bounty**:
 
-- The reward counts by the hero's greed, a hundredth of it per gold, and counts for less the higher the hero's level (from level 2 the hero divides it by its level × 0.6)
-- The bounty's fame counts by the hero's glory, and its danger against the hero by its caution
-- An Explore bounty gets a little more from a curious hero (0.3 × curiosity), and renown adds a little
-- Distance takes away, again less for a higher level, and a hero below 40% of its health counts the danger twice more
+- Reward: every 60 gold is 1 point, times greed. From level 2 it's divided by level × 0.6.
+- Fame times glory is added. Danger times safety is taken off.
+- An Explore bounty gets 0.3 × curiosity more. Your renown adds a little.
+- Distance takes points off, less so at higher levels.
+- Below 40% health, the danger counts two more times.
+- The hero takes the bounty with the highest score, if it's above 0.1.
 
-- A **Warn** marker is never taken
-- A reward below **level × 20** gold is refused outright
-- Guards never take bounties: they patrol the town instead
-- Heroes below level 8 refuse bounties inside a warning zone
-- A hero takes the highest-scoring bounty, if it scores above 0.1
+What it always refuses:
+
+- **Warning** flags, and for heroes below level 8 any bounty inside their area.
+- A reward below **level × 10** gold.
+- Guards take no bounties at all. They patrol the town.
 
 ## State System
 
-A hero's details say what it is doing. From **Idle** it sets out **Moving to Bounty**, **Exploring**, **Patrolling** or **Repairing** (the Builder only), or starts **Fighting**; after a fight it is **Returning** home, then **Lodging** to rest, and then **Idle** again.
+A hero's details show what it's doing: **Idle**, **Moving to Bounty**, **Exploring**, **Patrolling**, **Repairing** (Builders only), **Fighting**, **Returning** home or **Lodging**.
 
 ## Lodging System
 
-- Heroes go to rest and heal when HP is low, at the nearest place with room: their own guild (the one that recruited them, or the one they moved into), an inn or a wild camp. The castle beds only a hero without a guild; a hero whose guild is full waits at it for a bed. Of places about as near, their own guild comes first (it counts 8 tiles nearer); one running for its life takes whatever is nearest
-- Lodging heroes are shown as **Lodging**: they disappear from the map and become invulnerable
-- Each building can house up to **3** lodgers
-- If a building is destroyed, all lodgers inside are immediately released
-- Heroes leave lodging automatically once their HP is fully restored
+- A hero low on health goes to rest at the nearest place with a free bed: its own guild, an Inn or a Wild Camp.
+- If two places are about as near, it goes to its own guild (it counts as 8 tiles nearer). A hero running for its life takes the nearest.
+- The castle only takes heroes without a guild. If a hero's guild is full, it waits there for a bed.
+- While **Lodging**, a hero is off the map and nothing can hurt it. It comes out when its health is full.
+- Each building has **3** beds. An inn has one more for each level above 1.
+- If the building is destroyed, everyone inside is out on the map again.
 
 ## Leveling System
 
 | Item | Description |
 |------|-------------|
 | Max level | 20 |
-| Base XP | 40 XP (to reach Lv. 2) |
-| XP to the next level | 40, multiplied by 1.6 for each level past the first (40 at level 1, 64 at level 2, about 102 at level 3) |
-| Combat drip | Each hit grants 1/5 of the kill XP |
-| Shared kill | A kill's gold and XP are shared without anything being added: the hero that struck last keeps 60% when others share, and the rest goes in equal parts to up to 3 heroes fighting within 6 tiles of it or, within 10 tiles, that tended another hero in the last 30 seconds |
-| Bounty XP | Explore 15 XP, Defend 25 XP, Kill 30 XP |
+| XP to the next level | 40 at level 1, then 1.6 times as much for each level (64 at level 2, about 102 at level 3) |
+| Each hit | 1/5 of the kill's XP |
+| Kill | The hero that struck last keeps 60% of the gold and XP. Up to 3 helpers split the rest |
+| Bounty | Explore 15 XP, Defend 25 XP, Kill 30 XP |
 
-On level up, primary and secondary stats increase along with HP.
+- A helper is a hero fighting within 6 tiles, or one within 10 tiles that healed or shielded another in the last 30 seconds. With no helpers, the killer keeps everything.
+- A new level raises the class's main two stats and health.
 
-**Skill tree**: a class's skills are a tree, not a fixed number of slots: each skill has the level it is learnt at and may require other skills first, and a tree is as large as its class has skills for. A hero learns every skill its level and what it has already learnt allow. Its panel shows the tree: a skill it has in bold, one still to come greyed with the level it comes at, each under the skill it requires. A skill marked (active) is one the hero casts by itself; the others change its numbers for good. Every hero can use all of their class’s active skills from level 1. Effects start at 50%, rise to 75% at level 4 and reach full strength at level 7. Depending on the skill, this changes power, duration, teleport range or a companion’s strength. Cooldowns stay the same.
+**Skill tree**:
+
+- Each skill has a level it's learnt at. Some need another skill first. A hero learns every skill it can, by itself.
+- The hero's panel shows learnt skills in bold. The others are gray, with the level they come at.
+- The hero casts skills marked (active) by itself. The others always work.
+- Heroes can use all their class's active skills from level 1. They work at 50% at first, 75% from level 4 and in full from level 7. The cooldown doesn't change.
 
 ## Spending Renown
 
-The plaque at the top left shows the renown you can spend and your tier. The tier goes by all the renown you ever earned, so spending never lowers it. Four things can be bought:
+The plaque at the top left shows the renown you can spend, and your tier. The tier goes by all the renown you ever earned, so spending doesn't lower it.
 
 | What | Price | What it does |
 |------|-------|--------------|
-| **Hire a veteran** | 40 renown | A hero joins the guild at once, 2 levels below your best hero (at least level 3, at most level 10). The guild needs a free place. |
-| **Pick the next recruit's trait** | 20 renown | Draws 3 traits, and you choose one for the guild's next recruit. The guild takes nobody until you choose, and holds one choice at a time. |
-| **Royal call** | 15 renown | The bounty draws heroes more strongly until it ends, once for each bounty. Heroes still decide for themselves: they leave one that is too dangerous or pays too little. |
-| **Revive for renown** | 25 renown + 500 gold | Brings a fallen hero back for half the usual gold. |
+| **Hire a veteran** | 40 renown | A hero joins the guild at once, 2 levels below your best hero (level 3 to 10). The guild needs a free place. |
+| **Pick the next recruit's trait** | 20 renown | Choose one of 3 traits for the guild's next recruit. The guild takes nobody until you choose. |
+| **Royal call** | 15 renown | More heroes want this bounty until it ends. Once per bounty. They still refuse if it's too dangerous or pays too little. |
+| **Revive** | 25 renown + 500 gold | Brings a fallen hero back for half the usual gold. |
 
-Select the guild, the bounty or the fallen hero to find the button. A greyed button says what is missing. The buttons appear once you have earned 15 renown. The Kingdom page lists what you can buy and links to every place you can buy it.
+Select the guild, the bounty or the fallen hero to find the button. A gray button says what's missing. The buttons appear once you've earned 15 renown. The Kingdom page lists everything you can buy with renown.
 
 ## Heroes' Own Lives
 
-A hero with nothing to do weighs everything open to it and takes the best: a bounty, an errand in town, or exploring.
+A hero with nothing to do picks what suits it best: a bounty, an errand in town, or exploring.
 
-- **Errands**: buy better gear at a blacksmith, restock potions at a market, study at a library, take an evening off at an inn (15 gold; a fountain or garden is free), or go home when wounded or tired. Each needs the building, the gold and a real need, and the hero walks to that building to do it. While a monster is in sight or a known lair stands, a well hero takes no evening off: it goes after the nearest one it dares (a lair at any level, level 1 included, if its taste for glory beats its caution), or explores. A place where a monster was seen lately is hunted for three minutes after, until the crown sees it empty; a hero that will not march on a known lair hunts round it, beyond its own reach of the lair's wall.
-- **Commitment**: a hero finishes the trip it started. Only an exploring trip is given up, after 30 seconds, for something clearly better. Danger still comes first: a badly hurt hero heads for the nearest place to rest.
-- **Strongholds**: at any level, level 1 included, bold heroes march on known enemy strongholds by themselves when they dare one alone; every hero may rob them, a thief the keenest. Unpaid, though, a hero only marches on a stronghold or robs it when plainly the stronger; it takes a bounty to send heroes against a lair they merely match.
-- **Support**: a hero whose class tends others (heals, shields, cheers or stands in) and that has no work of its own walks with a party: the nearest hero within 30 tiles on its way to a bounty's work or a march, or in a fight, whose work it dares with that party. It turns after the party as it moves, and leaves when the party dies, stops or goes home, when it is hurt itself, or after 2 minutes.
-- **Memory**: a hero keeps a few things that happened to it, each for some minutes. One whose guild was attacked values defend bounties 30% more; one that another hero helped when badly hurt, or that was paid a bounty's work beside another, values a bounty that hero holds more; one that turned for home badly hurt, or saw such a hero fall, wants better odds within 12 tiles of the place. The hero's panel lists what it remembers.
-- **A lost guild**: a hero whose guild is destroyed or torn down is not lost. It moves by itself into the nearest building that recruits its class and has room, a rebuilt guild among them. Until then the castle shelters it: 3 heroes for each castle level for 5 minutes, any more for 100 seconds. A hero whose time runs out leaves the kingdom with what it carries; the log and the chronicle say so beforehand, and its panel counts the seconds.
-- **What a hero shows**: a hero flinches when it is hit, raises a hand when its skill goes off, cheers when it gains a level, and slumps where it falls before the dust takes it. With reduced motion (Settings) it does none of these.
-- **Class leanings**: every class has habits of its own. Warriors fight on until badly hurt and like storming strongholds; mages stay near town, retreat early and like studying; rangers travel far and favour explore bounties; thieves go for the best-paid bounty and rob strongholds; guards and builders stay in town. A hero's own caution and curiosity shift this a little, and its panel lists its leanings. How far a hero roams is its own as well: the bolder and more curious it is, the further from the castle it ranges, so two heroes of one class do not keep to the same ground. A hero makes for unknown land within its range first; when none is left it goes a little further out and walks across to the far side of its range rather than circling the town.
-- **Hitting back**: when a monster has struck a hero in the last two seconds or so (a bite, a blow, an arrow or a skill; a blow the hero dodges counts too), the hero answers: it goes for that very monster before anything else (its trip, a theft, an errand), wherever the monster stands; if it shoots from beyond the hero's sight, the hero walks over to it, and fights it once in reach. Every class does this, the Builder included: a Builder otherwise never fights, and fights only the monster that struck it. The answer lasts as long as that monster lives and can still be found: within the hero's sight, or still shown on the map for having struck a hero. It ends when the monster falls or is lost to sight, or when the hero's nerve gives and it decides to run; the hero then lets the chase go and decides afresh. A hero on its way home or to rest does not answer. The monster that struck a hero shows on the map for 10 seconds wherever it is, so the attacker is seen at once.
-- Temperament, speed and escape routes affect fury. A furious hero drinks potions but will not retreat. Heroes also stand fast when their home is attacked. Protect novices by decree in Kingdom.
-- **Reading a hero**: a hero's panel says what it is doing and why, where it is going, what it needs, and where it stands on each open bounty: on the way, busy, or the reason it turned the bounty down, with the reward that would change its mind. A bounty's panel lists the heroes by those reasons, the cheapest to win over first. The panel ends with the hero's history, its last eight deeds with the game time of each: the gear it bought and what it studied, the bounties it took and what tipped it (the pay, others already on it, or what it remembers), what it was paid and beside whom, who came to its aid when it was badly hurt, and when it turned for home.
+### Errands
+
+- Heroes buy better gear at a blacksmith, potions at a market, and study at a library. They go home when hurt or tired.
+- They relax at an inn for 15 gold. A fountain or garden is free. They don't relax while a monster is in sight or a known lair still stands.
+- A hero finishes the trip it started. It only drops exploring, after 30 seconds, for something clearly better. A badly hurt hero goes to rest first.
+
+### Hunting and strongholds
+
+- At any level, a bold hero attacks a known stronghold by itself. Any hero may rob one, thieves most of all.
+- Without a bounty they only do this when they're clearly stronger. For an even fight you have to post a bounty.
+- A hero that won't attack a known lair hunts the monsters around it.
+- Heroes hunt for three minutes where a monster was last seen, or until you can see that the place is empty.
+
+### Helping a party
+
+- Heroes who can heal, shield, cheer or take hits for others follow a party when they have no work of their own.
+- They pick the nearest hero within 30 tiles who is on the way to a bounty or a lair, or in a fight.
+- They leave when the party dies, stops or goes home, when they're hurt, or after 2 minutes.
+
+### Memory
+
+A hero remembers some things for a few minutes. Its panel lists them.
+
+- Its guild was attacked: Defend bounties count 30% more.
+- Another hero helped it when it was badly hurt, or shared a bounty with it: it likes that hero's bounties more.
+- It ran home badly hurt, or saw such a hero fall: it wants better odds within 12 tiles of that place.
+
+### A lost guild
+
+- A hero whose guild is gone moves into the nearest building that recruits its class and has room. A rebuilt guild counts too.
+- Until then it stays at the castle: 3 heroes per castle level for 5 minutes, any others for 100 seconds.
+- When the time is up it leaves with everything it carries. The log warns you, and its panel counts down.
+
+### What each class likes
+
+- Warriors fight until badly hurt and like attacking strongholds.
+- Mages stay near town, retreat early and like studying.
+- Rangers go far and like Explore bounties.
+- Thieves take the best-paid bounty and rob strongholds.
+- Guards and Builders stay in town.
+- Every hero is a little different. Its panel lists its habits. A bold, curious hero goes farther from the castle.
+- Heroes explore unknown land in their range first, then go a little farther out.
+
+### Hitting back
+
+- A hero hit by a monster goes after that monster and drops everything else. A dodged blow counts too. It walks there even if the monster shot from out of sight.
+- All classes do this. For Builders it's the only time they fight.
+- It stops when the monster is dead or out of sight, or when the hero decides to run. A hero on its way home or to rest doesn't hit back.
+- The monster that hit a hero shows on the map for 10 seconds.
+
+### Fury
+
+- A hurt hero can turn furious. It still drinks potions but no longer retreats. Its personality, the monsters' speed and the way out all play a part.
+- The decree that protects new heroes, on the Kingdom page, makes this rarer for them.
+- Heroes also don't retreat when their own guild is under attack.
+
+### Reading a hero's panel
+
+- For each open bounty, it says why the hero refused and what reward would change its mind. The bounty's panel lists the heroes easiest to win over first.
+- At the bottom are the hero's last eight deeds: gear, study, bounties and pay, who helped it, and when it ran home.
 
 ## Heroes and factions
 
-Rebel guild members, turncoats and human spies use the same classes, learned skills, equipment and potions as recruited heroes. They fight and support according to faction relations, use their own guild’s limited money and supplies, and recover at a surviving camp. A turncoat keeps the same name and history. An unrevealed spy’s faction is shown as unknown. Foreign heroes do not share the crown’s research or recruitment capacity. The editor’s hero brush can place crown, friendly, neutral or hostile heroes.
+- Rebels, turncoats and human spies have the same classes, skills, gear and potions as your heroes. They use their own guild's gold and supplies, and rest at a camp that still stands.
+- A turncoat keeps its name and history. The faction of a spy you haven't found out shows as unknown.
+- Foreign heroes don't use your research or your guild places.
 
-**Brown bear · Hunting hawk** — Calls one hound. From level 8, chooses a nimble hawk against ranged foes, a sturdy bear against heavy armor or packs of three, otherwise a hound. All follow their owner on walkable ground, leave no loot and stay behind on a new mission.
+**Brown bear · Hunting hawk**: a Beast Warden calls a hound. From level 8 it calls a hawk against ranged enemies, a bear against heavy armor or a pack of three, and a hound otherwise. They follow on foot, leave no loot and don't come along to the next level.
 
 ### Persistent companions
 
-Real contributions to dangerous shared combat create mutual comradeship. Effective healing, absorbed shields or damage borne for a critically wounded hero can leave a one-way rescue debt; repeated complementary work can establish a mutual partnership. Each hero keeps at most three important companions, preserved through saves and campaign levels that carry heroes. Weaker idle bonds fade, and death or permanent departure clears their links. Loot sharing alone, standing nearby, ineffective aid and cancelled flags add no relationship strength. Completed shared work is recorded in the hero’s history; relationships give no permanent attack or armor bonus.
+- Heroes who fight dangerous monsters together become comrades.
+- A hero close to death remembers who healed it, shielded it or took hits for it.
+- Heroes whose skills go together, and who often work together, become partners.
+- Each hero keeps up to three companions. Saves keep them, and so do campaign levels that carry heroes over.
+- Weak bonds fade when the two no longer work together. Death or leaving ends them.
+- Standing nearby or sharing loot doesn't count. Companions give no attack or armor bonus.
 
 ### Companion invitations
 
-A hero volunteering for a stronghold bounty can invite up to three nearby idle companions. Each independently weighs current health, supplies, danger, the walk and its expected share of the reward, and may choose other work. Pending offers reserve finite muster slots but leave room for other volunteers. They expire and have a cooldown, never restart the muster, and cannot commandeer resting, rescuing, fighting or busy heroes. Accepting or refusing changes no relationship strength. Saves keep current offers; a new campaign level clears invitations and their cooldowns while preserving companion identities.
+- A hero who takes a bounty on a stronghold can invite up to three idle companions nearby. Heroes who are resting, fighting, rescuing or busy aren't invited.
+- Each one decides by its own health, supplies, the danger, the walk and its share of the reward. Saying no doesn't hurt the bond.
+- An invitation holds a place in the party until it runs out. Other heroes can still join.
+- A new campaign level clears open invitations, but not the companions.
 
-### Travelling companions
+### Traveling companions
 
-Heroes keep their own routes and retreat decisions. On a safe stronghold march, a hero may wait once for a nearby lagging companion, for at most eight seconds. Supporting heroes prefer companions they can safely reach, stop following when the work changes or becomes unsafe, and never chase beyond their normal range. Losing a companion leaves a brief, limited local caution and a lasting history entry; it does not increase grievance. Saves retain the original wait deadline; another campaign map clears the wait.
+- On the way to a stronghold, a hero can wait once for a companion who fell behind, for up to eight seconds, if it's safe.
+- Heroes who help others go to their companions first, if they can get there safely.
+- A hero who lost a companion is more careful near that place for a while.
 
 ### Reading companion choices
 
-Hero details show up to three companions, why they matter and whether they are working together, elsewhere in the kingdom or in reserve. Bounty details show invitation replies, refusal reasons and the original time remaining. Living companions can be located through their names. Important rescues, cooperation and losses enter the chronicle and settlement stories, with repeated news combined; death and permanent departure are distinct.
+- The hero's panel shows up to three companions, how they know each other and where they are. Click a name to find a living one.
+- The bounty's panel shows who was invited, what they answered and why, and the time left.
+- Rescues, teamwork and losses are written in the chronicle.
 
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Battle pairings
 
-Each standalone trial starts with eight Lv.8 heroes and 7000g of total capital covering buildings, required upgrades, research, one potion per hero, finite reagents or siege supplies, and 200g per hero (the remainder sits in the treasury). Heroes move and cast on their own; guide them with buildings and bounties. Every foe is veteran-grade or stronger, marching unseen from afar; each trial runs up to 20 minutes.
+Each trial starts with eight Lv.8 heroes and a 7000g budget. That covers buildings, required upgrades, research, limited reagents or assault supplies, and one potion and 200g per hero. The rest is in the treasury. Heroes move and cast on their own. Guide them with buildings and bounties. Enemies are Veteran or better and start out of sight. The limit is 20 minutes.
 
 #### Shield sustain
 
-Shields and healing still need damage dealers to crack heavy armor.
+Shields and healing aren't enough. You also need damage to break heavy armor.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -203,7 +274,7 @@ Shields and healing still need damage dealers to crack heavy armor.
 
 #### Poison control
 
-Poison consumes paid vials and falls off against cleansing or scattered foes.
+Poison uses vials you pay for. It's weak against cleansing or scattered enemies.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -212,7 +283,7 @@ Poison consumes paid vials and falls off against cleansing or scattered foes.
 
 #### Ranged towers
 
-Towers guard fixed ground; hunters and sappers punish an exposed rear.
+Towers only cover nearby ground. Hunters and sappers hit an unguarded back line.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -221,7 +292,7 @@ Towers guard fixed ground; hunters and sappers punish an exposed rear.
 
 #### Companion expedition
 
-Companions rely on living wardens; sturdy frontlines blunt their burst.
+Companions need a living warden. A tough front line slows them down.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -230,7 +301,7 @@ Companions rely on living wardens; sturdy frontlines blunt their burst.
 
 #### Melee rush
 
-A fast melee push is vulnerable to poison clouds and crossfire.
+A fast melee push takes heavy damage from poison clouds and crossfire.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|
@@ -239,7 +310,7 @@ A fast melee push is vulnerable to poison clouds and crossfire.
 
 #### Siege breach
 
-Siege supplies are finite; guard the supply line and raze the lair before reinforcements arrive.
+Assault supplies are limited. Guard them, and destroy the lair before reinforcements come.
 
 | # | Heroes | Buildings | Research | Capital | Time (s) | Alive | Damage/s | Healing / absorbed shields |
 |---|---|---|---|---|---|---|---|---|

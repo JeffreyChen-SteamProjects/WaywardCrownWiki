@@ -5,13 +5,7 @@ description: "Warum steht die Baustelle still?"
 
 ## Warum steht die Baustelle still?
 
-1. Platzierte Gebäude beginnen als Baustellen. Der Bautrupp der Krone stellt eine nach der anderen fertig, unterstützt von Baumeistern. Wähle eine Baustelle aus, um sie vorzuziehen oder abzubrechen.
-
-2. Bauaufträge warten in der Reihe. Der Bautrupp erledigt einen nach dem anderen: Öffne den Reiter „Königreich“ (K), um Neubauten, Reparaturen und Ausbauten zu gewichten, oder markiere eine Baustelle als vorrangig.
-
-3. Burgen lassen sich ausbauen. Jede Stufe verlangt eine größere Stadt, lebende Helden und heimgebrachte Steuern; wähle die Burg aus, um zu sehen, was noch fehlt. Höhere Stufen bringen zusätzliche Steuereintreiber, und Stufe 2 schaltet den Handelsposten, deinen Burgpfad sowie die königliche Aufklärung frei.
-
-4. Deine Burg kann nun einen Pfad wählen. Wähle sie aus, um alle Pfade zu vergleichen, bevor du eine endgültige Entscheidung triffst.
+Klicke die Baustelle an, um den Fortschritt zu sehen. Ist der Bautrupp woanders beschäftigt, markiere sie mit *Zuerst bauen*. Lässt sich ein Gebäude gar nicht setzen, lies den Grund neben der Vorschau und such dir einen Platz, zu dem der Bautrupp zu Fuß kommt.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
@@ -19,193 +13,321 @@ description: "Warum steht die Baustelle still?"
 
 </nav>
 
-Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad drehen zum Zoomen.
+1. Ein neues Gebäude ist erst eine Baustelle. Der Bautrupp der Krone arbeitet immer nur an einer, Baumeister helfen. Klicke eine Baustelle an, um sie vorzuziehen oder abzubrechen.
 
-Wähle eine Dekoration zum Platzieren oder ziehe und lasse los, um Straßen zu gestalten. Nutze Auswählen → Verschieben zum Umsetzen. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration, Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, ohne neue Straßen zu löschen. Der Karteneditor teilt diese Werkzeuge; dort gesetzte Dekorationen haben keinen Erstattungswert.
+2. Auf der Seite „Königreich“ (K) wählst du, was der Bautrupp zuerst macht: neue Gebäude, Reparaturen oder Ausbauten.
+
+3. Auch die Burg lässt sich ausbauen. Klicke sie an, um zu sehen, was für die nächste Stufe noch fehlt.
+
+4. Auf Stufe 2 wählst du für die Burg einen Pfad. Du kannst ihn später nicht ändern, also vergleiche vorher.
+
+Ansicht: Ziehe mit gedrückter rechter Maustaste, um die Karte zu bewegen. Das geht auch, während du Straßen oder Dekorationen setzt. Mit dem Mausrad zoomst du.
 
 ## Regeln zur Gebäudeplatzierung
 
-- Kann nicht auf **Wasser** oder auf unerforschtem Gelände platziert werden
-- Muss zwischen seinem Rand und jedem anderen Gebäude mindestens 3 Felder Abstand lassen
-- Kann nicht innerhalb von 14 Feldern um die **Burg** platziert werden
-- Kann sich nicht mit **Schatzkisten**, Heldenn, Feinden oder feindlichen Festungen überlappen
-- Beim Platzieren wird eine Bauplanvorschau angezeigt (Blau = baubar, Rot = nicht baubar)
-- Ein abgelehnter Platz wird durchgestrichen, der Grund steht daneben; fehlt Gold, nennt er den Preis und was fehlt, und solange das Spiel beschäftigt ist, zeigt die Vorschau *Wird geprüft…* statt baubar auszusehen. Beim Ziehen einer Straße siehst du, wie viele Felder sie belegt und das erste, auf das sie nicht kann, mit Grund (unerkundet, Wasser, schon Straße, Burggrund); beim Ziehen einer Mauer jedes Teil, das das Gold der Reihe nach erreicht, die Summe und das erste Teil, das nicht stehen kann
-- *Noch nicht freigeschaltet*, unter den Bauknöpfen eingeklappt, listet jedes Gebäude, das du noch nicht setzen kannst, mit Zweck und Bedingung: später auf diesem Level, ein Burgpfad, der noch gewählt werden kann, der eines anderen Pfades, nicht auf diesem Level oder nicht in dieser Ausgabe
-- Die Bauknöpfe sind kurze Zeilen: Bild, Name und Preis jedes Gebäudes. Fahr mit dem Mauszeiger darüber, um zu sehen, wofür es da ist und was es tut, oder schalte *Details* neben der Suche ein, dann steht der Zweck unter jedem Namen; das Spiel merkt sich die Wahl
+- Nicht auf **Wasser** oder unerkundetem Boden
+- Mindestens 3 Felder Abstand zum Rand jedes anderen Gebäudes
+- Nicht näher als 14 Felder an der **Burg**
+- Nicht auf **Schatztruhen**, Helden, Feinden oder feindlichen Festungen
+- Die Vorschau ist blau, wo du bauen kannst, und rot, wo nicht. Daneben stehen der Grund, der Preis und wie viel Gold dir fehlt
+- *Wird geprüft…* heißt, dass das Spiel noch rechnet
+- Ziehst du eine Straße, siehst du, wie viele Felder sie bekommt, dazu das erste Feld, das nicht geht, und warum: unerkundet, Wasser, schon Straße oder Burggelände
+- Ziehst du eine Mauer, siehst du den Gesamtpreis, wie weit dein Gold reicht und das erste Stück, das nicht geht
+- *Noch nicht freigeschaltet* unter den Bauknöpfen zeigt die Gebäude, die du noch nicht setzen kannst, und was jedem fehlt
+- Zeige auf einen Bauknopf, um zu sehen, was das Gebäude tut. Schalte neben der Suche *Details* ein, dann steht es unter jedem Namen. Das Spiel merkt sich die Einstellung
 
 ## Gebäude-Upgrades
 
-Einige Gebäude können bis auf **Stufe 3** aufgewertet werden:
+Manche Gebäude lassen sich bis **Stufe 3** ausbauen:
 
-- **Markt** — Erhöht das Einkommen
-- **Schmiede** — Bietet höherstufige Ausrüstung
-- **Bibliothek** — Schaltet fortgeschrittenere Forschungsfähigkeiten frei
-- **Kaserne**, **Magierturm**, **Waldläuferhütte**, **Wachposten** (Stufe 3), **Baumeistergilde** (Stufe 2) — Jede Stufe schaltet die spätere Forschung der Gilde frei
-- **Gasthaus** — Platz für 3 / 4 / 5 Gäste je nach Stufe, die ×1 / ×1,2 / ×1,5 so schnell heilen (Burg und Klassengebäude beherbergen 3 zur Grundrate)
-- **Pfeilturm** — Erhöht die Angriffskraft
-- **Tempel**, **Lagerhaus** — Stärkerer Effekt; **Diebesgilde** — Stufe 2 schaltet die Forschung Giftklingen frei (300g): Ein Treffer eines Diebs vergiftet 5 s lang mit 1 % der max. HP pro Sekunde, ohne zu stapeln; **Dorfhaus** — Nicht ausbaubar; **Wall** — bis Stufe 2
+- **Markt**: mehr Einnahmen
+- **Schmiede**: verkauft bessere Ausrüstung
+- **Bibliothek**: weitere Forschung
+- **Kaserne**, **Magierturm**, **Waldläuferhütte**, **Wachposten** (auf Stufe 3), **Baumeistergilde** (auf Stufe 2): weitere Forschung dieser Gilde
+- **Gasthaus**: Platz für 3 / 4 / 5 Helden, die ×1 / ×1,2 / ×1,5 so schnell heilen. Burg und Klassengebäude haben Platz für 3 und heilen mit ×1
+- **Pfeilturm**: stärkerer Angriff
+- **Tempel**, **Lagerhaus**: stärkere Wirkung
+- **Diebesgilde**: Stufe 2 schaltet die Forschung Giftklingen frei (300 Gold)
+- **Wall**: bis Stufe 2
+- **Dorfhaus**: kein Ausbau
 
-Jede Stufe fügt 50% der Basis-HP des Gebäudes hinzu. Ein Ausbau behält den Gesundheitsanteil des Gebäudes bei (vorher halbe HP, danach halbe HP) und ist daher keine Reparatur. Ein ausgebautes Gebäude sieht man auch auf der Karte: Jede Stufe bringt mehr von dem, was das Gebäude ausmacht (der Markt bekommt Stände und Wimpel, die Schmiede einen zweiten Schornstein und Rüstungen auf Ständern, die Bibliothek einen Globus und dann ein Teleskop), eine ausgebaute Mauer erhält einen überdachten Wehrgang, und die Burg bekommt Türme und auf der letzten Stufe eine große Halle.
+Jede Stufe bringt 50 % der Grund-LP dazu. Ein Ausbau repariert nicht: Hat ein Gebäude vorher halbe LP, hat es danach auch halbe LP.
 
 :::note[Baukosten]
-Jedes weitere Gebäude eines Typs, den du bereits hast, kostet 50% des Grundpreises mehr (das zweite das 1,5-Fache, das dritte das 2-Fache; Dekorationen ausgenommen), und Lagerhäuser gewähren danach ihren Rabatt.
+Für jedes Gebäude, das du von einem Typ schon hast, kommen 50 % des Grundpreises dazu: Das zweite kostet das 1,5-Fache, das dritte das 2-Fache. Baustellen zählen mit. Dekorationen kosten immer gleich viel. Der Rabatt der Lagerhäuser geht am Ende ab.
 :::
 
 ## Gebäudeschaden und Reparatur
 
-- Gebäude erleiden Schaden durch Feinde und werden zerstört, wenn die HP 0 erreichen
-- Beschädigte Gebäude zeigen einen Lebensbalken an; unter der Hälfte ihrer Lebenspunkte steigt dunkler Rauch vom Dach auf, unter einem Viertel brennen sie
-- **Baumeister** reisen automatisch zu beschädigten Gebäuden, um sie zu reparieren
-- Gebäude regenerieren sich nicht von selbst
-- **Bauarbeit**: Ein gesetztes Gebäude ist eine Baustelle, bis die Arbeit getan ist. Es steht ab der Bezahlung und kann angegriffen, verteidigt und repariert werden, dient aber niemandem, rekrutiert niemanden und schießt nicht, bevor es fertig ist. Der Bautrupp der Krone stellt eine Baustelle nach der anderen fertig (20 Lebenspunkte pro Sekunde je Arbeiter vor Ort), die mit *Zuerst bauen* markierte vor der ältesten, und Baumeister arbeiten an Baustellen wie an jedem beschädigten Gebäude, wobei eine vorrangige sie zuerst anzieht; keiner arbeitet mit Monstern in der Nähe, und ein Baumeister kehrt heim, wenn eines kommt. Ein Abbruch erstattet 75 % des Preises; eine Baustelle, die vor der Fertigstellung zerstört wird (von Monstern oder einem Ereignis), erstattet die Hälfte des Preises. Straßen, Dekorationen und von einer Karte gesetzte Gebäude sind sofort fertig, und Preise sowie die Regel des einen Handelspostens zählen Baustellen mit. Der Trupp ist bei der Arbeit zu sehen: Seine Arbeiter im Blau der Krone gehen von der Burg zu dieser Baustelle, hämmern an ihrer Vorderseite und gehen heim, wenn sie fertig ist; gebaut wird erst, wenn einer von ihnen angekommen ist, eine ferne Baustelle wartet also auf den Weg. Die Arbeiter ruhen in der Burg, solange es keine Arbeit gibt. Ein Arbeiter läuft vor einem Monster nach Hause und kämpft nie; ein Monster neben ihm kann ihn töten, und die Burg stellt eine Minute später einen neuen ein, bis der Trupp wieder vollzählig ist. Das Feld der Burg hat eine Zeile für den Bautrupp, die sagt, wo jeder Arbeiter ist. Die Burg hält zwei Arbeiter und für jede ihrer Stufen über der ersten einen weiteren, und alle erledigen gemeinsam eine Arbeit nach der anderen, in dieser Reihenfolge: die zuerst markierte Baustelle; ein fertiges Gebäude unter 30 % seiner Lebenspunkte; die älteste Baustelle; der älteste laufende Ausbau; jedes beschädigte Gebäude, das schlimmste zuerst. Auch ein Ausbau ist Arbeit: Er wird bei der Bestellung bezahlt, das Gebäude dient solange auf seiner bisherigen Stufe, und die Stufe steigt, sobald der Trupp Arbeit im Umfang der halben Grund-Lebenspunkte geleistet hat. Ein Arbeiter repariert 10 Lebenspunkte pro Sekunde und geht auf einer Straße doppelt so schnell. Die Königreichsübersicht legt fest, in welcher Reihenfolge der Bautrupp seine Arbeiten angeht: neue Gebäude zuerst (üblich), Reparaturen zuerst oder Ausbauten zuerst; eine als vorrangig markierte Baustelle und ein schwer beschädigtes Gebäude kommen vor allem anderen. Auf der Karte trägt eine Baustelle einen bernsteinfarbenen Balken, der sich mit dem Bau füllt, und ein Gebäude im Ausbau einen blauen, der sich mit dem Fortschritt der Arbeiten füllt (über seinem Lebensbalken, wenn es zugleich beschädigt ist). Baumeister arbeiten an einem Ausbau wie an einer Baustelle: neben dem Bautrupp oder ohne ihn, wenn er anderswo beschäftigt ist. Bau und Reparatur erfordern einen lebenden Arbeiter tatsächlich in Arbeitsreichweite. Wer noch geht, flieht, im Schloss ist oder keinen Weg findet, leistet keine Arbeit; eine unerreichbare Baustelle wartet. Gewöhnliche Baumeister reparieren das Schloss in Reichweite, und die königliche Bautruppe repariert auch fertige Gebäude nach ihrer Arbeitsrichtlinie. Die Arbeiter der Krone stehen in den Verzeichnissen beim Bautrupp (Taste U) nach den Baumeistern der Gilde: Ein Doppelklick dort zeigt, wo einer ist und was er gerade tut.
+- Ein Gebäude ist zerstört, wenn seine LP auf 0 fallen
+- Beschädigte Gebäude zeigen einen LP-Balken. Unter der Hälfte raucht das Dach, unter einem Viertel brennt es
+- Gebäude heilen nicht von selbst. **Baumeister** und der Bautrupp der Krone gehen hin und reparieren sie
+
+**Baustellen**
+
+- Du bezahlst beim Setzen. Ab dann können Monster das Gebäude angreifen
+- Bis es fertig ist, bedient es niemanden, wirbt niemanden an und schießt nicht
+- Brichst du ab, bekommst du 75 % des Preises zurück. Wird es vor der Fertigstellung zerstört, bekommst du die Hälfte
+- Straßen, Dekorationen und Gebäude, die schon auf der Karte stehen, sind sofort fertig
+- Eine Baustelle hat einen gelben Fortschrittsbalken
+
+**Ausbauten**
+
+- Du bezahlst, wenn du den Ausbau startest. Bis er fertig ist, arbeitet das Gebäude auf der alten Stufe weiter
+- Die Arbeit ist so viel wie der Bau der Hälfte seiner Grund-LP
+- Ein Gebäude im Ausbau hat einen blauen Fortschrittsbalken
+
+**Der Bautrupp der Krone**
+
+- Die Burg hat zwei Arbeiter und für jede Stufe über der ersten einen mehr
+- Sie gehen von der Burg los und fangen an, wenn sie da sind. Eine ferne Baustelle wartet also länger. Führt kein Weg hin, bleibt sie liegen
+- Auf einer Straße sind sie doppelt so schnell
+- Jeder Arbeiter baut 20 LP pro Sekunde oder repariert 10
+- Alle arbeiten an derselben Sache. Zuerst kommt die Baustelle mit *Zuerst bauen*, dann ein fertiges Gebäude unter 30 % LP, dann die älteste Baustelle, dann der älteste Ausbau, dann andere beschädigte Gebäude, das schlimmste zuerst
+- Auf der Seite „Königreich“ kannst du Reparaturen oder Ausbauten vor neue Gebäude setzen. Eine markierte Baustelle und ein schwer beschädigtes Gebäude kommen trotzdem zuerst
+- Die Arbeiter kämpfen nicht. Vor Monstern laufen sie nach Hause
+- Stirbt ein Arbeiter, bekommt die Burg nach einer Minute einen neuen
+- Auf der Seite der Burg steht, wo jeder Arbeiter ist. Du findest sie auch in den Verzeichnissen unter „Bautrupp“ (U): Ein Doppelklick bringt dich hin
+
+**Baumeister** arbeiten an Baustellen, Ausbauten und Reparaturen, mit dem Bautrupp oder ohne ihn. Markierte Baustellen kommen zuerst. Sind Monster in der Nähe, arbeitet niemand.
 
 :::caution[Bewohnersicherheit]
-Wenn ein Gebäude zerstört wird, werden alle darin ruhenden Helden sofort auf die Karte freigelassen. Stelle sicher, dass du genügend Wachen und Pfeiltürme zum Schutz wichtiger Gebäude hast.
+Wird ein Gebäude zerstört, stehen die Helden, die darin rasten, sofort auf der Karte. Schütze wichtige Gebäude mit Wachen und Pfeiltürmen.
 :::
 
 ## Burg
 
-Die Burg ist das Herzstück deiner Siedlung:
+**Wird die Burg zerstört, ist das Spiel vorbei.**
 
 | Eigenschaft | Wert |
-|-------------|------|
-| HP | 3000 |
-| Grundflächenradius | 10 Felder |
-| Sichtweite | 30 Felder zu Beginn, danach 5 |
-| Unterkunftskapazität | 3 |
-
-**Wenn die Burg zerstört wird, ist das Spiel vorbei.**
+|----------|-------|
+| LP | 3000 |
+| Radius der Grundfläche | 10 Felder |
+| Sichtweite | 30 Felder am Anfang, danach 5 |
+| Schlafplätze | 3 |
 
 ## Burgstufen
 
-Die Burg hat eine Stufe. Sie bestimmt, wie viele Steuereintreiber die Burg hält und was sie freischaltet; sie begrenzt weder die Helden (jede Gilde wirbt bis zu ihrer eigenen Kapazität an) noch die Gebäudestufen (jedes Gebäude lässt sich bis zur höchsten Stufe seines Typs ausbauen):
+Die Stufe der Burg bestimmt, wie viele Steuereintreiber du hast und was freigeschaltet ist. Die Zahl deiner Helden und die Stufen anderer Gebäude begrenzt sie nicht.
 
-| Stufe | Steuereintreiber | Freischaltungen | Voraussetzungen |
+| Stufe | Steuereintreiber | Schaltet frei | Voraussetzung |
 |---|---|---|---|
-| 1 Bergfried | 1 | — | Start |
-| 2 Burg | 2 | Der Handelsposten, die Wahl des Weges der Burg, der Zauber Aufklärung | 1200 Gold; 4 stehende Gilden und Läden, 3 lebende Helden, 1500 Gold heimgebrachte Steuern |
-| 3 Königspalast | 3 | Der nächste Schritt des Weges | 3000 Gold; 8 stehende Gilden und Läden, ein Held, der Stufe 8 erreicht hat, 1 zerstörte Festung |
+| 1 Bergfried | 1 | — | Anfang |
+| 2 Burg | 2 | Handelsposten, einen Burgpfad, den Zauber Aufklärung | 1200 Gold; 4 stehende Gilden und Läden, 3 lebende Helden, 1500 Gold eingesammelte Steuern |
+| 3 Königspalast | 3 | Den nächsten Schritt des Pfads | 3000 Gold; 8 stehende Gilden und Läden, ein Held, der Stufe 8 erreicht hat, 1 zerstörte Festung |
 
-Wähle die Burg aus, um die Voraussetzungen der nächsten Stufe und deinen Stand zu sehen, und baue sie mit der Schaltfläche aus, sobald sie erfüllt sind. Eine Stufe geht nie verloren, wenn danach Gebäude fallen.
+Klicke die Burg an, um zu sehen, wie weit du bist, und um sie auszubauen. Die Burg behält ihre Stufe, auch wenn du später Gebäude verlierst.
 
 ## Königliche Zauber
 
-Die Krone hat zwei eigene Zauber, bezahlt aus der Schatzkammer, in einem eigenen Fenster „Königliche Zauber“ (es lässt sich wie jedes andere verschieben, ablösen oder schließen). Einen aktivieren, dann auf die Karte klicken: Ein unpassendes Ziel wird mit Begründung abgelehnt und kostet nichts. Helden behalten ihren eigenen Kopf; ein Zauber befiehlt niemandem etwas. Ist die Aufklärung bereit, zeigt die Karte ihre Reichweite, und Q und W machen die zwei Zauber per Tastatur bereit. Ein Königreich, das einen Burgweg gewählt hat, besitzt zusätzlich die Zauber dieses Wegs, jeder freigeschaltet durch eines der Gebäude des Wegs (die Tabelle der Burgwege führt sie auf); E, R und T machen den dritten bis fünften Zauber der Leiste bereit. Ein Zauber, der auf dem ganzen Königreich liegt, braucht kein Ziel: Sein Knopf oder seine Taste wirkt ihn sofort.
+Königliche Zauber kosten Gold aus der Schatzkammer. Wähle einen auf der Seite „Königliche Zauber“ und klicke dann auf die Karte. Passt das Ziel nicht, erfährst du, warum, und zahlst nichts.
 
-| Zauber | Freigeschaltet durch | Ziel | Wirkung | Kosten | Wieder bereit nach |
+- Q und W wählen die ersten zwei Zauber, E, R und T den dritten bis fünften
+- Du kannst im Umkreis von 60 Feldern um die Burg und von 40 Feldern um einen fertigen Königlichen Magieturm zaubern, wenn beim Zauber nichts anderes steht. Die Karte leuchtet, wo es geht
+- Unter dem Mauszeiger siehst du, was der Zauber trifft. Außerhalb der Reichweite wird es rot
+- Ein Burgpfad bringt eigene Zauber mit. Jeder braucht ein Gebäude des Pfads, siehe die Tabelle der Burgpfade weiter unten
+- Ein Zauber für das ganze Königreich braucht kein Ziel. Er wirkt sofort, wenn du seinen Knopf oder seine Taste drückst
+
+| Zauber | Braucht | Ziel | Wirkung | Kosten | Wieder bereit nach |
 |---|---|---|---|---|---|
-| Notheilung | Ein fertiger Tempel | Ein Punkt in Reichweite: jeder verletzte Held im Umkreis von 3 Feldern, den die Burg sehen kann (keiner, der drinnen ruht) | Jeder erhält sofort 60 % seiner Lebenspunkte zurück | 250 Gold | 3 Minuten |
-| Aufklärung | Eine Burg der Stufe 2 | Unbekanntes Gelände bis 70 Felder von der Burg oder 30 von einem Bogenturm | Das Gelände im Umkreis von 8 Feldern wird aufgedeckt | 150 Gold | 2 Minuten |
+| Notheilung | Einen fertigen Tempel | Eine Stelle in Reichweite. Wirkt auf jeden verletzten Helden im Umkreis von 3 Feldern, den die Burg sehen kann, aber nicht auf Helden, die drinnen rasten | Jeder bekommt sofort 60 % seiner LP zurück | 250 Gold | 3 Minuten |
+| Aufklärung | Eine Burg der Stufe 2 | Unbekanntes Gelände, höchstens 70 Felder von der Burg oder 30 von einem Pfeilturm | Deckt das Gelände im Umkreis von 8 Feldern auf | 150 Gold | 2 Minuten |
 
-Gasthäuser, Tränke und der Tempel bleiben der günstigere Weg zu heilen, ein Erkundungsauftrag der günstigere Weg, Gelände zu erkunden, das nicht sofort gebraucht wird. Die Wartezeit läuft mit dem Spieltempo, steht bei Pause still und wird gespeichert. Ein gewirkter Zauber ist auf der Karte dort zu sehen, wo er wirkt: eine Lichtkrone über dem geheilten Helden, ein Leuchtfeuer und sich ausbreitende Lichtringe über dem aufgeklärten Gelände. Jeder Zauber wird auf einen Punkt gewirkt und wirkt auf das Gebiet darum, das die Karte unter dem Zeiger zeigt, solange der Zauber wartet. Ein Zauber wird im Umkreis von 60 Feldern um die Burg gewirkt, oder wo seine eigene Regel es sagt, und im Umkreis von 40 Feldern um jeden fertigen Königlichen Magieturm, ein Gebäude, das jedes Königreich von Anfang an errichten kann (240 Gold): Die Karte erleuchtet diese Reichweite, und das Gebiet unter dem Zeiger wird außerhalb davon rot.
+Die Wartezeit richtet sich nach dem Spieltempo und steht in der Pause still. Gasthäuser, Tränke und der Tempel heilen für weniger Gold, und ein Erkundungsauftrag deckt Gelände für weniger auf.
 
 ## Gebäudeübersicht
 
 ### Rekrutierungsgebäude
 
-| Gebäude | Kosten | HP | Rekrutierte Klasse | Beschreibung |
-|---------|--------|-----|-------------------|-------------|
-| **Kaserne** | 150g | 900 | Krieger | Nahkampfkämpfer an der Front — empfohlen als erstes Gebäude |
-| **Magierturm** | 200g | 750 | Magier | Magische Fernkampfangriffe |
-| **Waldläuferhütte** | 150g | 750 | Waldläufer | Bogen-Fernkampfangriffe, hoher Erkundungsdrang |
-| **Wachposten** | 120g | 1050 | Wache | Patrouilliert und schützt Gebäude |
-| **Baumeistergilde** | 100g | 600 | Baumeister | Repariert beschädigte Gebäude |
-| **Diebesgilde** | 140g | 650 | Dieb | Gierige, ausweichende Diebe; aufwertbar bis Stufe 3 (220g → 340g) |
+| Gebäude | Kosten | LP | Klasse | Beschreibung |
+|----------|------|-----|-----------------|-------------|
+| **Kaserne** | 150 Gold | 900 | Krieger | Nahkämpfer für die Front. Ein gutes erstes Gebäude |
+| **Magierturm** | 200 Gold | 750 | Magier | Greifen mit Magie aus der Ferne an |
+| **Waldläuferhütte** | 150 Gold | 750 | Waldläufer | Schießen mit dem Bogen und erkunden gern |
+| **Wachposten** | 120 Gold | 1050 | Wache | Patrouillieren und schützen Gebäude |
+| **Baumeistergilde** | 100 Gold | 600 | Baumeister | Reparieren beschädigte Gebäude |
+| **Diebesgilde** | 140 Gold | 650 | Dieb | Habgierig, weichen gut aus. Bis Stufe 3 ausbaubar (220 Gold → 340 Gold) |
+| **Alchemistengilde** | 230 Gold | 750 | Alchemist | Werfen Gegengift und Gift. Bis Stufe 3 ausbaubar (320 Gold → 480 Gold) |
 
 :::tip[Rekrutierungsmechanik]
-Jedes Rekrutierungsgebäude kann bis zu **3** Helden beherbergen. Baue zusätzliche Kopien desselben Gebäudes, um mehr zu rekrutieren. Ein Ersatz wird etwa 10 Sekunden, nachdem ein Platz frei wird, rekrutiert. Das Panel einer Gilde sagt, wie viele ihrer Helden dort leben und wann der nächste kommt, oder dass sie voll ist.
+In jedem Gebäude wohnen bis zu **3** Helden. Willst du mehr, baue noch eins. Wird ein Platz frei, kommt nach etwa 10 Sekunden ein neuer Held. Auf der Seite des Gebäudes steht, wie viele dort wohnen und wann der nächste kommt.
 :::
+
+**Alchemisten** werfen Phiolen bis zu 8 Felder weit:
+
+- Ist ein Verbündeter vergiftet, kommt zuerst das Gegengift. Es hilft nur gegen Gift
+- Eine Giftphiole trifft im Umkreis von 2 Feldern bis zu 8 Feinde, 5 s lang mit 4 LP pro Sekunde. Der Schaden an Bossen ist begrenzt
+- Sie haben 6 Phiolen dabei und kaufen auf dem Markt oder in der Gilde für je 30 Gold nach. Ohne Phiolen werfen sie Wurfnadeln
 
 ### Kommerzielle Gebäude
 
-| Gebäude | Kosten | HP | Max. Stufe | Upgrade-Kosten | Beschreibung |
-|---------|--------|-----|-----------|---------------|-------------|
-| **Markt** | 300g | 600 | 3 | 400g → 600g | Zahlt alle 72 Sekunden Spielzeit 30g × seine Stufe |
-| **Schmiede** | 200g | 900 | 3 | 300g → 500g | Helden kaufen hier Waffen und Rüstungen |
-| **Bibliothek** | 250g | 750 | 3 | 400g → 600g | Erforscht Fähigkeiten, die Helden verbessern. Ein Held, dessen Hauptwert nicht Intelligenz ist, gewinnt bei jedem Studium ebenso viel Intelligenz |
-| **Gasthaus** | 120g | 600 | 3 | 200g → 350g | Bietet zusätzliche Unterkünfte |
-| **Tempel** | 220g | 750 | 3 | 300g → 450g | Heilt verwundete Helden in der Nähe, mehr pro Stufe. Helden bringen hier eine Opfergabe dar: 8g für einen Segen, einen Schild von 15% ihrer Gesundheit für 120s |
-| **Lagerhaus** | 260g | 700 | 3 | 350g → 500g | Macht neue Gebäude um 5% pro Stufe günstiger, bis zu 30% |
-| **Dorfhaus** | 100g | 500 | 1 | — | Beherbergt Dorfbewohner; jeder hält bei seinem Haus ein Kraut am Wachsen und sät ein neues, sobald ein Held es pflückt. Der Dorfbewohner bearbeitet den Boden mit einer Hacke, um zu säen; das Kraut ist ein Spross, bis es gewachsen ist, und nur ein ausgewachsenes Kraut wird gesammelt. Helden tragen gepflückte Kräuter bei sich, bis zu 3, und kauen eines, wenn sie verletzt sind: Es heilt 20 LP, halb so viel wie ein Trank. Einmal am Tag, in der Dämmerung oder nachts (nach der Uhr des Spiels, auch wenn Tag und Nacht nicht gezeigt werden), geht ein Dorfbewohner, der sonst nichts zu tun hat, manchmal zu einem fertigen Gasthaus oder Tempel höchstens 100 Felder von seinem Haus, steht etwa 12 Sekunden an der Tür und lässt 3 Gold in der Kasse, für ein Bier im Gasthaus oder als Opfergabe im Tempel; die Steuereintreiber bringen dieses Gold wie das jeder anderen Kasse zur Burg. Dorfbewohner legen auch Wege an: Einer nach dem anderen verbindet jedes Gebäude ohne Weg, das ihrem Haus nächste zuerst, mit den Wegen an der Burg, bis jedes Gebäude seinen Weg hat. |
-| **Handelsposten** | 320g | 500 | 1 | — | Beliebig viele, jeder teurer als der letzte, mindestens 45 Felder von der Burg: Seine Karawane zieht zur Burg und zurück, und jede Rundreise bringt 0,6g je Feld zwischen Posten und Burg in seine Kasse. Er braucht eine Burg der Stufe 2 |
-| **Steueramt** | 280g | 650 | 1 | — | Hält einen eigenen Steuereintreiber: Er wohnt hier und bringt hierher, was er einsammelt. Fällt er, zieht nach 60s ein neuer ein |
+| Gebäude | Kosten | LP | Höchste Stufe | Ausbau | Beschreibung |
+|----------|------|-----|-----------|--------------|-------------|
+| **Markt** | 300 Gold | 600 | 3 | 400 Gold → 600 Gold | Bringt alle 72 Sekunden Spielzeit 30 Gold × seine Stufe |
+| **Schmiede** | 200 Gold | 900 | 3 | 300 Gold → 500 Gold | Helden kaufen hier Waffen und Rüstung |
+| **Bibliothek** | 250 Gold | 750 | 3 | 400 Gold → 600 Gold | Forschung hier macht Helden stärker. Ein Held, dessen Hauptwert nicht Intelligenz ist, bekommt bei jedem Lernen genauso viel Intelligenz dazu |
+| **Gasthaus** | 120 Gold | 600 | 3 | 200 Gold → 350 Gold | Mehr Platz zum Rasten |
+| **Tempel** | 220 Gold | 750 | 3 | 300 Gold → 450 Gold | Heilt verletzte Helden in der Nähe, pro Stufe mehr. Ein Held kann 8 Gold für einen Segen zahlen: 120 s lang einen Schild von 15 % seiner LP |
+| **Lagerhaus** | 260 Gold | 700 | 3 | 350 Gold → 500 Gold | Macht neue Gebäude pro Stufe 5 % billiger, höchstens 30 % |
+| **Dorfhaus** | 100 Gold | 500 | 1 | — | Hier wohnen Dorfbewohner. Sie ziehen Kräuter und bauen Straßen |
+| **Handelsposten** | 320 Gold | 500 | 1 | — | Jede Rundfahrt seiner Karawane zur Burg legt 0,6 Gold pro Feld in seine Kasse. Mindestens 45 Felder von der Burg, beliebig viele. Braucht eine Burg der Stufe 2 |
+| **Steueramt** | 280 Gold | 650 | 1 | — | Hat einen eigenen Steuereintreiber, der das Gold hierher bringt. Stirbt er, kommt nach 60 s ein neuer |
+
+**Dorfbewohner**
+
+- Jeder zieht neben dem Haus ein Kraut und sät ein neues, wenn ein Held es pflückt. Nur ausgewachsene Kräuter lassen sich pflücken
+- Helden tragen bis zu 3 Kräuter und essen eins, wenn sie verletzt sind. Es heilt 20 LP, halb so viel wie ein Trank
+- Hat ein Gebäude noch keine Straße, baut ein Dorfbewohner eine zu den Straßen der Burg. Es geht immer nur einer, das nächste Gebäude zuerst
+- Einmal am Tag, abends oder nachts, geht ein freier Dorfbewohner vielleicht zu einem fertigen Gasthaus oder Tempel im Umkreis von 100 Feldern und lässt 3 Gold in der Kasse. Die Steuereintreiber holen auch dieses Gold ab
 
 ### Verteidigungsgebäude
 
-| Gebäude | Kosten | HP | Max. Stufe | Upgrade-Kosten | Beschreibung |
-|---------|--------|-----|-----------|---------------|-------------|
-| **Pfeilturm** | 250g | 150 | 3 | 300g → 500g | Greift automatisch Feinde in 20 Feldern Reichweite an, 2 mehr je Stufe über 1 (Schaden 16 + 8 × (Stufe − 1)) |
-| **Wall** | 90g | 1400 | 2 | 140g | Mauerstück: günstig und sehr robust. Mauerstücke und Tore stehen bündig in Reihen, und jedes Stück kostet gleich viel |
-| **Tor** | 160g | 1000 | 2 | 220g | Der Durchgang durch eine Mauer: Die Leute der Krone gehen hindurch, Monster nicht. Ein Tor steht in einem geraden Mauerstück, nie an einer Ecke. Die Leute der Krone finden es von überall: Sie gehen durch es hinaus, auch wenn es auf der anderen Seite der Stadt liegt, und umgehen eine ummauerte Stadt, die ihnen im Weg steht. |
-| **Königlicher Magieturm** | 240g | 700 | 1 | — | Trägt die königlichen Zauber der Krone: Sie können im Umkreis von 40 Feldern um ihn gewirkt werden, wie im Umkreis von 60 Feldern um die Burg |
-| **Taverne** | 160g | 600 | 1 | — | Helden verbringen hier ihre freie Zeit: 12g, danach schlagen sie 60s lang 25% härter zu |
-| **Badehaus** | 140g | 500 | 1 | — | Helden verbringen hier ihre freie Zeit: 10g für 30% ihrer Gesundheit, Gift, Verlangsamung und Schwäche werden abgewaschen |
-| **Arena** | 260g | 900 | 1 | — | Helden bestreiten hier in ihrer freien Zeit Kämpfe: 25g für 30 Erfahrung und 1 Ruhm für das Königreich. Braucht die Burg auf Stufe 2 |
-| **Zauberinstitut** | 320g | 700 | 3 | 480g → 720g | Hier werden Zauber erforscht. Ein Held ab Stufe 3, gleich welcher Klasse, kommt und lernt jeden, für den seine Intelligenz und sein Gold reichen. Auf der ersten Stufe lassen sich zwei Zauber erforschen, auf jeder weiteren einer mehr. Braucht die Burg auf Stufe 2 |
-| **Frostturm** | 200g | 600 | 1 | — | Verlangsamt alle 6s die Monster im Umkreis von 8 Feldern für 8s. Er verletzt keines |
-| **Leuchtfeuer** | 150g | 500 | 1 | — | Sieht 30 Felder weit. Eine Verteidigungs- oder Warnflagge im Umkreis von 12 Feldern lockt Helden eher an. Es schießt nicht |
-| **Altar der Reinigung** | 180g | 450 | 1 | — | Wäscht alle 8s Gift, Verlangsamung und Schwäche von den Helden im Umkreis von 7 Feldern. Er heilt keine Gesundheit |
-| **Zwergenhalle** | 320g | 900 | 1 | — | Hierher kommen Zwerge. Ohne Aufgabe steigen sie in einen Dungeon, den die Krone kennt, graben neben der Treppe eine Feste, richten sie ein und bauen Essen; dort ruhen heilt sie. Was sie schmieden, kauft man hier oder bei jedem Zwerg. Braucht die Burg auf Stufe 2 |
-| **Druidenhain** | 280g | 700 | 1 | — | Hierher kommen Druiden. Ohne Aufgabe pflanzen sie Setzlinge, Büsche und Blumen auf das freie Land rund um den Hain; ein Setzling wächst zu einer jungen Eiche heran. Braucht die Burg auf Stufe 2 |
+| Gebäude | Kosten | LP | Höchste Stufe | Ausbau | Beschreibung |
+|----------|------|-----|-----------|--------------|-------------|
+| **Pfeilturm** | 250 Gold | 150 | 3 | 300 Gold → 500 Gold | Schießt auf Feinde im Umkreis von 20 Feldern, pro Stufe über 1 noch 2 mehr (Schaden 16 + 8 × (Stufe − 1)) |
+| **Wall** | 90 Gold | 1400 | 2 | 140 Gold | Ein Mauerstück, billig und sehr zäh. Jedes Stück kostet gleich viel |
+| **Tor** | 160 Gold | 1000 | 2 | 220 Gold | Deine Leute können durch, Monster nicht. Es steht in einem geraden Stück Mauer, nicht an einer Ecke |
+| **Königlicher Magieturm** | 240 Gold | 700 | 1 | — | Im Umkreis von 40 Feldern kannst du königliche Zauber wirken. Jedes Königreich kann ihn bauen |
+| **Taverne** | 160 Gold | 600 | 1 | — | Ein Held mit freiem Abend zahlt 12 Gold und schlägt 60 s lang 25 % härter zu |
+| **Badehaus** | 140 Gold | 500 | 1 | — | Ein Held mit freiem Abend zahlt 10 Gold, bekommt 30 % seiner LP zurück und wird Gift, Verlangsamung und Verwundbarkeit los |
+| **Arena** | 260 Gold | 900 | 1 | — | Ein Held mit freiem Abend zahlt 25 Gold für 30 EP, und das Königreich bekommt 1 Ansehen. Braucht eine Burg der Stufe 2 |
+| **Zauberinstitut** | 320 Gold | 700 | 3 | 480 Gold → 720 Gold | Hier erforschst du Zauber, die Helden lernen können. Braucht eine Burg der Stufe 2 |
+| **Frostturm** | 200 Gold | 600 | 1 | — | Verlangsamt alle 6 s Monster im Umkreis von 8 Feldern für 8 s. Kein Schaden |
+| **Leuchtfeuer** | 150 Gold | 500 | 1 | — | Sieht 30 Felder weit. Verteidigungs- und Warnflaggen im Umkreis von 12 Feldern locken mehr Helden an. Greift nicht an |
+| **Altar der Reinigung** | 180 Gold | 450 | 1 | — | Befreit Helden im Umkreis von 7 Feldern alle 8 s von Gift, Verlangsamung und Verwundbarkeit. Heilt nicht |
+| **Zwergenhalle** | 320 Gold | 900 | 1 | — | Hierher kommen Zwerge und verkaufen Zwergenausrüstung. Braucht eine Burg der Stufe 2 |
+| **Druidenhain** | 280 Gold | 700 | 1 | — | Hierher kommen Druiden und bepflanzen den freien Boden ringsum. Braucht eine Burg der Stufe 2 |
 
-**Mauern und Tore**: Mauerstücke und Tore stehen bündig aneinander, 9 Felder Abstand auf jeder Achse, sodass eine Reihe keinen Durchgang lässt; jedes andere Gebäude hält seinen Abstand, und jedes Stück kostet gleich viel, egal wie viele schon stehen. Mit einem Stück in der Hand zieht man auf der Karte eine Reihe (ein Klick setzt ein Stück; jedes Stück rückt auf das Mauerraster des Königreichs, sodass alle Stücke fluchten und getrennt begonnene Mauern zusammentreffen); die Vorschau zeigt die Reihe verbunden, wie sie stehen wird, rot ab dort, wo die Schatzkammer nicht mehr reicht, mit dem Preis der Reihe, und das Werkzeug bleibt in der Hand. Der Durchgang eines Tors, drei Felder breit quer zur Mauer, ist für die Leute der Krone: Monster suchen ihren Weg, als wäre es Mauer, und müssen ein Stück einreißen, um hineinzukommen. Ein Mauerstück wird als schlichte Mauer nach den Seiten gezeichnet, an denen es anschließt, mit einem Pfosten nur dort, wo die Mauer endet, abbiegt oder auf eine andere trifft; ein Tor nach der Richtung seiner Mauer. Ein Mauerstück zieht keinen Wächter ab, ein Tor schon. Ein Tor, das auf ein stehendes Mauerstück gesetzt wird, tritt an dessen Stelle: Das Stück wird wie jedes Gebäude abgerissen, ein Teil seines Preises kommt zurück, und das Tor entsteht an seinem Platz.
+**Was sie dort tun**
+
+- **Zauberinstitut**: Auf Stufe 1 kannst du zwei Zauber erforschen, auf jeder weiteren einen mehr. Jeder Held ab Stufe 3 kommt und lernt die Zauber, für die seine Intelligenz und sein Gold reichen
+- **Zwergenhalle**: Freie Zwerge gehen in ein Verlies, das du kennst, graben an der Treppe eine Feste und bauen Schmieden. Beim Rasten heilen sie dort. In den Schmieden entsteht die Zwergenausrüstung, die dir auch jeder Zwerg verkauft
+- **Druidenhain**: Freie Druiden pflanzen Setzlinge, Büsche und Blumen. Setzlinge werden zu jungen Eichen
+
+**Mauern und Tore**
+
+- Ziehe auf der Karte, um eine Reihe zu setzen, oder klicke für ein einzelnes Stück. Die Vorschau zeigt den Preis und wird rot, wo dein Gold nicht mehr reicht
+- Die Stücke rasten alle 9 Felder ein. So bleibt keine Lücke, und auch getrennt gebaute Mauern treffen sich
+- Der Durchgang eines Tors ist drei Felder breit. Für Monster zählt es als Mauer, sie müssen erst ein Stück einreißen
+- Deine Leute finden das Tor von überall, auch auf der anderen Seite der Stadt
+- Du kannst ein Tor auf ein Mauerstück setzen. Das Stück wird abgerissen, du bekommst einen Teil des Preises zurück, und das Tor steht an seiner Stelle
+- Zu einem Tor kommt eine Wache, zu einem Mauerstück nicht
 
 ### Dekorationsgebäude
 
-| Gebäude | Kosten | HP | Beschreibung |
-|---------|--------|-----|-------------|
-| **Brunnen** | 80g | 300 | Dekoration |
-| **Garten** | 60g | 300 | Dekoration |
-| **Glockenturm** | 70g | 300 | Dekoration |
-| **Straße** | 0g | — | Wird durch Ziehen auf den Boden gemalt; Bewegungskosten 1, genauso wie Grasland |
+| Gebäude | Kosten | LP | Beschreibung |
+|----------|------|-----|-------------|
+| **Brunnen** | 80 Gold | 300 | Dekoration |
+| **Garten** | 60 Gold | 300 | Dekoration |
+| **Glockenturm** | 70 Gold | 300 | Dekoration |
+| **Straße** | 0 Gold | — | Ziehe sie auf den Boden. Bewegungskosten 1, wie auf Grasland |
 
-## Wege der Burg
+## Burgpfade
 
-Die Ausbau-Schaltfläche der Burg öffnet das Burgmenü und hält das Spiel an: die nächste Stufe mit Preis und Ertrag, jede Voraussetzung mit einem Bild und ob das Königreich sie erfüllt, und auf Stufe 2 der Weg (auf Stufe 3 seine Spezialisierung) mit einem Bild auf jeder Wahl. Eine Auswahl zeigt, was sie bewirkt; **Ausbauen** baut die Burg aus und nimmt die Wahl, **Abbrechen** ändert nichts, und das Spiel läuft in beiden Fällen weiter. Die Burg wird nicht ohne ihre Wahl ausgebaut: Der Ausbau wartet, bis eine gewählt ist. Ist die Burg auf Stufe 2, wähle sie aus, um den Weg des Königreichs zu bestimmen. Die Wahl gilt für immer: Der erste Klick auf einen Weg fragt nach, der zweite nimmt ihn, und ein Weg wird nie gegen einen anderen getauscht. Ein Weg ändert, worauf Helden Wert legen und was die Dinge kosten, schaltet eigene Gebäude, Helden, Fähigkeiten und Forschung frei und geht bei Burgstufe 3 einen Schritt weiter. Dort wählt der Weg außerdem eine Spezialisierung, eine der wenigen, die er anbietet, und für immer, mit denselben zwei Klicks: Jede bringt etwas und hat ihren Preis, und die Zeilen unten nennen beides. **Wege vergleichen…** im Burgfenster öffnet ein Fenster mit allen Wegen nebeneinander: das Gebäude mit Kosten und Lebenspunkten, was Helden anders machen, der Preis, der Schritt bei Stufe 3 und ob der Weg jetzt wählbar ist; Ansehen kostet nichts, und einen Weg dort zu nehmen sind dieselben zwei Klicks. Das Fenster bleibt offen, während das Spiel weiterläuft, was auch immer ausgewählt ist, und lässt sich größer ziehen oder maximieren. Eine Karte nennt außerdem die Fähigkeiten der Weghelden (kostenlos, mit Stufe, Wartezeit zwischen zwei Einsätzen und Wirkung), die Gebäude, in denen Helden ihr eigenes Gold ausgeben, sowie Forschung und königliche Zauber des Wegs mit ihrem Preis für die Schatzkammer und ihrer Wirkung.
+Auf Burgstufe 2 wählst du einen Pfad, auf Stufe 3 eine Spezialisierung dieses Pfads. Beides gilt für immer.
 
-Die Gebäude eines Weges werden nur auf diesem Weg gebaut, so viele, wie die Schatzkammer bezahlt: Wie jedes andere Gebäude kostet jedes die Hälfte des Grundpreises mehr für jedes seiner Art, das schon steht; die Bauliste einer Stufe verbirgt sie nicht. Eine beschworene Wache ist kein Held: Sie belegt keinen Rekrutierungsplatz, öffnet keine Truhe, und ihre Siege bezahlen niemanden; sie kostet die Schatzkammer nichts und zerfällt, wenn ihre Zeit um ist oder ihr Beinhaus fällt. Ein Nekromant hat vom Anwerben an ein eigenes Skelett: Es bleibt, solange sein Meister lebt, und stirbt mit ihm; fällt es vorher, bleibt der Nekromant stehen und erhebt ein neues. Der Jagdhund eines Tierhüters ist sein Gefährte und ebenfalls kein Held: Er kostet die Schatzkammer nichts und bleibt, solange sein Tierhüter lebt; fällt er, ruft der Tierhüter nach einer Weile einen neuen.
+- Der Ausbauknopf der Burg öffnet das Burgmenü und hält das Spiel an. Dort stehen der Preis, was die nächste Stufe bringt und was noch fehlt
+- Klicke eine Option an, um zu sehen, was sie bewirkt. **Ausbauen** baut die Burg aus und nimmt diese Option, **Abbrechen** ändert nichts. Ohne Wahl kannst du nicht ausbauen
+- **Pfade vergleichen…** auf der Seite der Burg zeigt alle Pfade nebeneinander, mit ihrem Preis und dem Schritt auf Stufe 3. Dort stehen auch die Fähigkeiten der Helden, die Forschung und die königlichen Zauber
+- Du kannst einen Pfad auf der Seite der Burg oder in diesem Fenster wählen. Der erste Klick fragt nach, der zweite gilt
+- Ein Pfad ändert, worauf Helden Wert legen und was Dinge kosten. Er schaltet eigene Gebäude, Helden, Fähigkeiten und Forschung frei
+- Jede Spezialisierung bringt etwas und kostet etwas. Beides steht unten
+
+Die Gebäude eines Pfads kannst du nur auf diesem Pfad bauen, so viele, wie du bezahlen kannst.
+
+- **Beschworene Wachen** sind keine Helden. Sie kosten nichts, belegen keinen Gildenplatz und öffnen keine Truhen, und für ihre Siege wird niemand bezahlt. Sie verschwinden, wenn ihre Zeit um ist oder ihr Beinhaus zerstört wird
+- **Nekromant**: hat immer ein Skelett, das mit seinem Meister stirbt. Fällt das Skelett zuerst, bleibt der Nekromant stehen und ruft ein neues
+- **Tierhüter**: hat einen Hund, der nichts kostet und bleibt, solange der Tierhüter lebt. Stirbt der Hund, ruft er nach einer Weile einen neuen
 
 <!-- castle-paths-content:begin (written by tools/path_docs.py from the game's data; do not edit) -->
-- **Wächter** — Eine Mauer schlägt jedes Prahlen. Die Bastion verkauft günstigere Tränke und schützt Verteidiger in der Nähe. Helden bleiben näher an der Stadt und bevorzugen Verteidigungsaufträge. *Helden*: Streifen 20 % näher an der Heimat umher und bevorzugen Verteidigungsaufträge um 30 % stärker. *Preis*: Expeditionen brauchen länger zum Sammeln, und ferne Aufträge verlangen mehr Gold. *Bei Burgstufe 3*: Burg und Pfeiltürme erleiden 25 % weniger Schaden. *Spezialisierungen (eine, ab Burgstufe 3)*: **Barmherzigkeit** — Bringt: Heilung in Gasthäusern und Tempel +30% · Erholung der Helden in der Ruhe +25%. Preis: Ladenpreise +15%. **Verteidigungslinie** — Bringt: Schaden an der Burg -25% → -40% · Erlittener Schaden von Pfeiltürmen -25% → -40% · Priorität für Verteidigungsaufträge +30% → +60%. Preis: Erkundungsreichweite der Helden -20% → -35% · Wert der Tötungsaufträge -20%.
-- **Wildnis** — Mauern ziehen weiche Knie groß. Draußen im Dickicht errichtet, verkauft das Wildlager Tränke und bietet Rast im Feld. Helden streifen weiter umher und bevorzugen Erkundungsaufträge. *Helden*: Streifen 25 % weiter umher und bevorzugen Erkundungsaufträge um 30 % stärker. *Preis*: Gasthäuser und Tempel in der Stadt heilen langsamer, und Läden kosten 10 % mehr. *Bei Burgstufe 3*: Helden streifen 50 % weiter von der Burg fort. *Spezialisierungen (eine, ab Burgstufe 3)*: **Ferne Pfade** — Bringt: Erkundungsreichweite der Helden +50% → +90% · Priorität für Erkundungsaufträge +30% → +60%. Preis: Heilung in Gasthäusern und Tempel -30% → -45%. **Lagerfeuer** — Bringt: Erholung der Helden in der Ruhe +25% · Ladenpreise +10% → 0%. Preis: Erkundungsreichweite der Helden +50% → +25%. **Das Rudel** — Bringt: LP des Gefährten +40%. Preis: Wartezeit bis zur Neubeschwörung des Gefährten +50%.
-- **Untot** — Die Lebenden feilschen; die Toten treten zum Dienst an. Das Beinhaus unterhält bis zu drei Skelettwachen, die eine Zeit lang in der Nähe patrouillieren und kämpfen. *Helden*: Unverändert. Skelettwachen sind keine Helden: kein Sold, keine Aufträge, kein Gildenplatz. *Preis*: Lebende Helden erholen sich beim Rasten langsamer. *Bei Burgstufe 3*: Bis zu 5 Wachen, jede hält 50 % länger stand. *Spezialisierungen (eine, ab Burgstufe 3)*: **Das Totenheer** — Bringt: Wachen je Beinhaus 5 → 7. Preis: Erholung der Helden in der Ruhe -25% → -40%. **Die lange Wacht** — Bringt: Dauer beschworener Wachen +50% → +150%. Preis: Steueranteil der Schatzkammer -10%.
-- **Ordnung** — Tugend ist ein ausgeglichenes Hauptbuch. Der Steueranteil der Schatzkammer steigt um 15 %, der Zollposten erhebt Abgaben von nahen Gebäuden, und Marschälle sowie Straßenwächter wahren die Ordnung. *Helden*: Bevorzugen Verteidigungsaufträge um 20 % stärker und Erkundungsaufträge um 20 % weniger. *Preis*: Helden legen weniger Wert auf Erkundungsaufträge. *Bei Burgstufe 3*: Der Steueranteil der Schatzkammer steigt auf +25 %. *Spezialisierungen (eine, ab Burgstufe 3)*: **Das Hauptbuch** — Bringt: Steueranteil der Schatzkammer +25% → +40%. Preis: Ladenpreise +10%. **Die Wache** — Bringt: Priorität für Verteidigungsaufträge +20% → +50% · Schaden an der Burg -15% · Erlittener Schaden von Pfeiltürmen -15%. Preis: Priorität für Erkundungsaufträge -20% → -40%.
-- **Tapferkeit** — Blut erkauft, was Gebete nie vermochten. Helden bevorzugen Jagdaufträge, Expeditionen sammeln sich schneller, Helden bezahlen in ihrer Freizeit für Exerzierübungen in der Kriegshalle, und die Quartiermeisterei verkauft Tränke. *Helden*: Bevorzugen Jagdaufträge um 30 % stärker; Expeditionen warten 25 % kürzer auf den Aufbruch. *Preis*: Der Steueranteil der Schatzkammer sinkt um 10 %. *Bei Burgstufe 3*: Helden bevorzugen Jagdaufträge um 50 % stärker. *Spezialisierungen (eine, ab Burgstufe 3)*: **Ruhm** — Bringt: Wert der Tötungsaufträge +50% → +80% · Kosten ferner Aufträge -20%. Preis: Steueranteil der Schatzkammer -10% → -20%. **Die Vorhut** — Bringt: Sammelzeit für Expeditionen -25% → -50% · Erholung der Helden in der Ruhe +20%. Preis: Priorität für Verteidigungsaufträge -20%.
-- **Arkanes** — Warum bluten, wenn der Blitz gehorcht? Königszauber kühlen 25 % schneller ab, der Resonanzturm trifft nahe Monster, und Zauberklingen sowie Adepten kämpfen mit Licht. *Helden*: Unverändert. *Preis*: Burg und Pfeiltürme erleiden 15 % mehr Schaden. *Bei Burgstufe 3*: Königszauber kühlen 40 % schneller ab. *Spezialisierungen (eine, ab Burgstufe 3)*: **Das Konklave** — Bringt: Abklingzeit von Königszaubern -40% → -55%. Preis: Steueranteil der Schatzkammer -10%. **Die Schutzzeichen** — Bringt: Schaden an der Burg +15% → -5% · Erlittener Schaden von Pfeiltürmen +15% → -5%. Preis: Abklingzeit von Königszaubern -40% → -30%.
-- **Handel** — Münzen bewegen sich schneller als Stahl. Karawanen bringen pro Rundfahrt 25 % mehr ein, Läden sind 10 % günstiger, und Frachtverträge im Warenlager treiben die Gewinne weiter hoch. Geleitwachen und Karawanenführer sichern die Straßen. *Helden*: Unverändert. *Preis*: Ferne Aufträge verlangen mehr Gold. *Bei Burgstufe 3*: Karawanen bringen pro Rundfahrt 50 % mehr ein. *Spezialisierungen (eine, ab Burgstufe 3)*: **Die Karawanen** — Bringt: Karawanenertrag pro Rundfahrt +50% → +80%. Preis: Ladenpreise -10% → 0%. **Der Basar** — Bringt: Ladenpreise -10% → -20% · Steueranteil der Schatzkammer +10%. Preis: Karawanenertrag pro Rundfahrt +50% → +30%.
-- **Tyrannei** — Furcht ist billiger als Zustimmung. Der Steueranteil der Schatzkammer steigt um 25 %, das Abgabenamt räumt nahe Kassen ohne Steuereintreiber aus, und Inquisitoren sowie Vollstrecker halten die Stadt still. *Helden*: Unverändert. *Preis*: Helden erholen sich beim Rasten 15 % langsamer, und Läden kosten 10 % mehr. Edikte und beschlagnahmte Kassen schüren Groll: Treibt man einen Helden zu weit, verlässt er das Königreich. *Bei Burgstufe 3*: Der Steueranteil der Schatzkammer steigt auf +40 %. *Spezialisierungen (eine, ab Burgstufe 3)*: **Erpressung** — Bringt: Steueranteil der Schatzkammer +40% → +60%. Preis: Erholung der Helden in der Ruhe -15% → -30%. **Eiserne Herrschaft** — Bringt: Priorität für Verteidigungsaufträge +30% · Schaden an der Burg -15% · Erlittener Schaden von Pfeiltürmen -15%. Preis: Steueranteil der Schatzkammer +40% → +30%.
+- **Wächter**: Die Bastion verkauft günstigere Tränke und schützt Verteidiger in der Nähe mit Schilden. Helden bleiben näher an der Stadt und mögen Verteidigungsaufträge mehr.
+  - Helden: Bleiben 20 % näher an der Burg und mögen Verteidigungsaufträge 30 % mehr.
+  - Preis: Expeditionen sammeln sich langsamer, und ferne Aufträge kosten mehr Gold.
+  - Bei Burgstufe 3: Burg und Pfeiltürme nehmen 25 % weniger Schaden.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Barmherzigkeit**: Bringt: Heilung in Gasthäusern und Tempel +30% · Erholung der Helden beim Ausruhen +25%. Preis: Ladenpreise +15%.
+    - **Verteidigungslinie**: Bringt: Schaden an der Burg -25% → -40% · Schaden an Pfeiltürmen -25% → -40% · Priorität für Verteidigungsaufträge +30% → +60%. Preis: Erkundungsreichweite der Helden -20% → -35% · Priorität für Tötungsaufträge -20%.
+- **Wildnis**: Das Wildlager steht außerhalb der Stadt. Helden kaufen dort Tränke und ruhen sich aus. Sie ziehen weiter hinaus und mögen Erkundungsaufträge mehr.
+  - Helden: Ziehen 25 % weiter hinaus und mögen Erkundungsaufträge 30 % mehr.
+  - Preis: Gasthäuser und Tempel in der Stadt heilen langsamer, und Läden sind 10 % teurer.
+  - Bei Burgstufe 3: Helden ziehen 50 % weiter von der Burg weg.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Ferne Pfade**: Bringt: Erkundungsreichweite der Helden +50% → +90% · Priorität für Erkundungsaufträge +30% → +60%. Preis: Heilung in Gasthäusern und Tempel -30% → -45%.
+    - **Lagerfeuer**: Bringt: Erholung der Helden beim Ausruhen +25% · Ladenpreise +10% → 0%. Preis: Erkundungsreichweite der Helden +50% → +25%.
+    - **Das Rudel**: Bringt: LP des Gefährten +40%. Preis: Wartezeit bis zum neuen Gefährten +50%.
+- **Untote**: Das Beinhaus hält bis zu drei Skelettwachen. Sie patrouillieren und kämpfen eine Zeit lang in der Nähe.
+  - Helden: Keine Änderung. Skelettwachen sind keine Helden: kein Gold, keine Aufträge, kein Gildenplatz.
+  - Preis: Lebende Helden erholen sich beim Ausruhen langsamer.
+  - Bei Burgstufe 3: Bis zu 5 Wachen, jede bleibt 50 % länger.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Das Totenheer**: Bringt: Wachen je Beinhaus 5 → 7. Preis: Erholung der Helden beim Ausruhen -25% → -40%.
+    - **Die lange Wacht**: Bringt: Dauer beschworener Wachen +50% → +150%. Preis: Steueranteil der Schatzkammer -10%.
+- **Ordnung**: Du nimmst 15 % mehr Steuern ein. Der Zollposten kassiert Zoll von Gebäuden in der Nähe. Du kannst Marschälle und Straßenwächter anwerben.
+  - Helden: Mögen Verteidigungsaufträge 20 % mehr und Erkundungsaufträge 20 % weniger.
+  - Preis: Helden mögen Erkundungsaufträge weniger.
+  - Bei Burgstufe 3: Die zusätzlichen Steuern steigen auf 25 %.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Das Hauptbuch**: Bringt: Steueranteil der Schatzkammer +25% → +40%. Preis: Ladenpreise +10%.
+    - **Die Wache**: Bringt: Priorität für Verteidigungsaufträge +20% → +50% · Schaden an der Burg -15% · Schaden an Pfeiltürmen -15%. Preis: Priorität für Erkundungsaufträge -20% → -40%.
+- **Tapferkeit**: Helden mögen Tötungsaufträge mehr, und Expeditionen brechen früher auf. In ihrer Freizeit bezahlen Helden für Training in der Kriegshalle. Die Quartiermeisterei verkauft Tränke.
+  - Helden: Mögen Tötungsaufträge 30 % mehr. Expeditionen warten 25 % kürzer.
+  - Preis: Du nimmst 10 % weniger Steuern ein.
+  - Bei Burgstufe 3: Helden mögen Tötungsaufträge 50 % mehr.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Ruhm**: Bringt: Priorität für Tötungsaufträge +50% → +80% · Kosten ferner Aufträge -20%. Preis: Steueranteil der Schatzkammer -10% → -20%.
+    - **Die Vorhut**: Bringt: Sammelzeit für Expeditionen -25% → -50% · Erholung der Helden beim Ausruhen +20%. Preis: Priorität für Verteidigungsaufträge -20%.
+- **Arkanes**: Königliche Zauber sind 25 % schneller wieder bereit. Der Resonanzturm greift Monster in der Nähe an. Du kannst Zauberklingen und Adepten anwerben.
+  - Helden: Unverändert.
+  - Preis: Burg und Pfeiltürme nehmen 15 % mehr Schaden.
+  - Bei Burgstufe 3: Königliche Zauber sind 40 % schneller bereit.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Das Konklave**: Bringt: Abklingzeit königlicher Zauber -40% → -55%. Preis: Steueranteil der Schatzkammer -10%.
+    - **Die Schutzzeichen**: Bringt: Schaden an der Burg +15% → -5% · Schaden an Pfeiltürmen +15% → -5%. Preis: Abklingzeit königlicher Zauber -40% → -30%.
+- **Handel**: Karawanen verdienen pro Rundfahrt 25 % mehr, und Läden sind 10 % billiger. Mit Frachtverträgen aus dem Warenlager wird es noch mehr. Geleitwachen und Karawanenführer schützen die Straßen.
+  - Helden: Unverändert.
+  - Preis: Ferne Aufträge kosten mehr Gold.
+  - Bei Burgstufe 3: Karawanen verdienen pro Rundfahrt 50 % mehr.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Die Karawanen**: Bringt: Karawanenertrag pro Rundfahrt +50% → +80%. Preis: Ladenpreise -10% → 0%.
+    - **Der Basar**: Bringt: Ladenpreise -10% → -20% · Steueranteil der Schatzkammer +10%. Preis: Karawanenertrag pro Rundfahrt +50% → +30%.
+- **Tyrannei**: Du nimmst 25 % mehr Steuern ein. Das Abgabenamt leert Kassen in der Nähe, ohne auf einen Steuereintreiber zu warten. Du kannst Inquisitoren und Vollstrecker anwerben.
+  - Helden: Unverändert.
+  - Preis: Helden erholen sich beim Ausruhen 15 % langsamer, und Läden sind 10 % teurer. Edikte und geleerte Kassen ärgern die Helden. Wird es einem zu viel, verlässt er das Königreich.
+  - Bei Burgstufe 3: Die zusätzlichen Steuern steigen auf 40 %.
+  - Spezialisierungen (eine, auf Burgstufe 3):
+    - **Erpressung**: Bringt: Steueranteil der Schatzkammer +40% → +60%. Preis: Erholung der Helden beim Ausruhen -15% → -30%.
+    - **Eiserne Herrschaft**: Bringt: Priorität für Verteidigungsaufträge +30% · Schaden an der Burg -15% · Schaden an Pfeiltürmen -15%. Preis: Steueranteil der Schatzkammer +40% → +30%.
 
-Die eigenen Inhalte eines Wegs: Seine Gebäude stehen nur auf diesem Weg, jedes rekrutiert eine eigene Heldenklasse mit einer aktiven Fähigkeit, und seine Forschung wird in diesen Gebäuden gekauft. Jeder Held eines Wegs wirkt seine Fähigkeit ab Stufe 1, bis Stufe 3 mit halber Stärke, ab Stufe 4 mit drei Vierteln und ab Stufe 7 mit voller Stärke.
+Jeder Weg hat eigene Gebäude. Jedes bringt eine eigene Heldenklasse mit einer aktiven Fähigkeit, und dort kaufst du die Forschung des Wegs. Diese Helden nutzen ihre Fähigkeit ab Stufe 1: bis Stufe 3 mit halber Stärke, ab Stufe 4 mit drei Vierteln, ab Stufe 7 mit voller Stärke.
 
 | Weg | Seine Gebäude | Ihre Fähigkeiten | Seine Forschung | Königliche Zauber |
 |---|---|---|---|---|
-| **Wächter** | Bastion: 380 Gold, 1400 LP. Verkauft Tränke zu 80 % des Normalpreises. Helden, die die Stadt innerhalb von 10 Feldern verteidigen, erleiden nur 80 % Schaden. · Rekrutiert Schildritter (max. 3)<br>Heiligtum: 320 Gold, 800 LP. Heilt verwundete Helden im Umkreis von 9 Feldern alle 10 s um 8% ihrer Gesundheit · Rekrutiert Hospitaliter (max. 3) | Schildritter — Eidschild, Eid des Stellvertreters, Zur Rettung<br>Hospitaliter — Heilgebet | Turmschilde — Schildritter: +4 Verteidigung.<br>Schildschlag — Schildritter: +3 ANG.<br>Schildgewebe — Schildritter: Eidschild +20 % (gedeckelt bei 50 % der Wirker-LP); gleiche Dauer, nicht stapelbar.<br>Bollwerk-Drill — Die Schild-Aura der Bastion reicht 5 Felder weiter.<br>Feldchirurgie — Heiligtum und Heilgebet heilen 50 % mehr.<br>Heilereid — Hospitaliter: +3 Verteidigung.<br>Heilschulung — Hospitaliter: eigene Heilfertigkeiten +20 %; Gemeinschaftsheilung unverändert.<br>Heilerpanzer — Hospitaliter: +2 VERT. | Hand der Gnade (400 Gold) [Heiligtum] — Aktivieren, dann gesehenes Gelände anklicken: Jeder verwundete Held im Umkreis von 5 Feldern erhält 35 % seiner Gesundheit zurück.<br>Schutzbann (350 Gold) [Bastion] — Auswählen, dann erforschtes Gelände anklicken: 30 s lang erleiden Helden innerhalb von 5 Feldern 40 % weniger Schaden. |
-| **Wildnis** | Wildlager: 260 Gold, 600 LP. Verkauft Tränke und lässt Helden außerhalb der Stadt rasten. · Rekrutiert Pfadfinder (max. 3)<br>Bestienhütte: 280 Gold, 700 LP. Rekrutiert Tierhüter (max. 3) | Pfadfinder — Jägermal<br>Tierhüter — Falkenstoß, Fährtenlesen, Tiergefährte, Deckung des Gefährten, Kräuterhilfe | Gerader Flug — Pfadfinder: +4 Angriff.<br>Pfadkunde — Helden erkunden 15 % weiter von der Burg entfernt.<br>Kräuterheilkunde — Gasthäuser und Tempel heilen wieder mit voller Geschwindigkeit.<br>Tierhäute — Tierhüter: +3 Verteidigung.<br>Rudeltraining — Lebende Hunde, Bären und Falken des Tierhüters erhalten +2 ANG, solange ihr Meister lebt. Keine zusätzlichen Beschwörungen.<br>Wildhüterwache — Tierhüter: +3 VERT. | Auge des Waldes (200 Gold) [Wildlager] — Auswählen, dann innerhalb von 100 Feldern um die Burg oder 60 Feldern um ein Wildlager klicken: deckt 10 Felder auf und hält 1:20 lang klare Sicht, Monster eingeschlossen.<br>Dornenwall (300 Gold) [Bestienhütte] — Auswählen, dann erforschtes Gelände anklicken: 40 s lang bewegen sich Monster innerhalb von 5 Feldern halb so schnell. |
-| **Untot** | Beinhaus: 350 Gold, 900 LP. Erweckt alle 1:00 eine Skelettwache (max. 3). · Rekrutiert Grabritter (max. 3)<br>Gruft: 300 Gold, 750 LP. Rekrutiert Nekromant (max. 3) | Grabritter — Knochenrüstung<br>Nekromant — Siegel des Welkens, Knochenwache, Seelenschuld | Totenlose Rüstung — Grabritter: +4 Verteidigung.<br>Grabpakt — Skelette erheben sich mit 25 % mehr Leben.<br>Markbindung — Jedes Beinhaus unterhält 1 zusätzliche Wache.<br>Verbotene Folianten — Nekromant: +5 Angriff. | Ruf der Toten (300 Gold) [Beinhaus] — Auswählen, dann dein Beinhaus anklicken: erweckt für 2:00 2 zusätzliche Wachen über das normale Limit hinaus. Zielpunkt wählen: betrifft alle innerhalb von 3 Feldern.<br>Schleier der Unterwelt (300 Gold) [Gruft] — Auswählen, dann erforschtes Gelände anklicken: Alle Helden und beschworenen Wachen innerhalb von 5 Feldern erhalten 24 s lang einen Schild in Höhe von 30 % ihrer max. LP.<br>Todespakt (150 Gold) [Gruft] — Auswählen, dann einen sichtbaren Helden anklicken: 2:00 lang lässt ihn ein tödlicher Schlag einmalig mit 30 % LP stehen. Kostet die Schatzkammer bei Auslösung weitere 300 Gold; kann die Krone nicht zahlen, fällt der Held. Zielpunkt wählen: betrifft alle innerhalb von 3 Feldern. |
-| **Ordnung** | Wachthaus: 320 Gold, 950 LP. Rekrutiert Marschall (max. 3)<br>Zollposten: 260 Gold, 600 LP. Erhebt alle 1:00 für jedes Gebäude innerhalb von 14 Feldern 3 Gold Zoll in seine Kasse. · Steuereintreiber geben eingesammelte Steuern hier ab, statt sie zurück zur Burg zu tragen. · Rekrutiert Straßenwächter (max. 3) | Marschall — Abriegelung, Sammelbefehl, Alarmrunde<br>Straßenwächter — Geleitschutz | Steuerrollen — Gebäudekassen fassen 50 % mehr Gold.<br>Straßenpatrouillen — Steuereintreiber tragen 50 % mehr Gold pro Runde.<br>Dienstbefehle — Marschall: +3 Angriff.<br>Armbrustdrill — Straßenwächter: +4 Angriff. | Schutzsiegel (300 Gold) [Wachthaus] — Auswählen, dann eines deiner Gebäude anklicken: 40 s lang erleidet es 60 % weniger Schaden durch Monsterangriffe. Zielpunkt wählen: betrifft alle innerhalb von 3 Feldern.<br>Wachnetz (250 Gold) [Zollposten] — Auswählen, dann innerhalb von 80 Feldern um die Burg oder 40 Feldern um einen Zollposten klicken: deckt 8 Felder 1:00 lang auf und überwacht sie, während Monster innerhalb von 5 Feldern 25 % mehr Schaden erleiden. |
-| **Tapferkeit** | Kriegshalle: 340 Gold, 1000 LP. Helden können hier in ihrer Freizeit exerzieren: 20 Gold für 40 EP. · Rekrutiert Eidkrieger (max. 3)<br>Quartiermeisterei: 280 Gold, 700 LP. Verkauft Tränke · Verkauft Sturmvorräte für 60 Gold: die nächsten 20 Schläge eines Helden gegen die Mauer einer Feste treffen 2-mal so hart · Rekrutiert Bannerträger (max. 3) | Eidkrieger — Spaltender Hieb, Sturm auf die Mauern, Blutrausch<br>Bannerträger — Unbeugsamer Schrei | Kriegsdrill — Helden erhalten 20 % mehr EP für besiegte Feinde.<br>Trophäenhalle — Besiegte Feinde lassen 15 % mehr Gold fallen.<br>Blutschwur — Eidkrieger: +5 Angriff.<br>Bannerwache — Bannerträger: +3 Verteidigung.<br>Belagerungsvorrat — Versorgte Bannerträger: +25 % Schaden gegen Festungsmauern; jeder Schlag verbraucht weiterhin 1 Sturmvorrat. | Segen des Kriegsherrn (350 Gold) [Kriegshalle] — Auswählen, dann erforschtes Gelände anklicken: 30 s lang verursachen Helden innerhalb von 5 Feldern 30 % mehr Schaden.<br>Belagerungsmal (300 Gold) [Quartiermeisterei] — Auswählen, dann einen entdeckten feindlichen Stützpunkt anklicken: 40 s lang verursachen Helden 50 % mehr Schaden gegen ihn. Zielpunkt wählen: betrifft alle innerhalb von 3 Feldern. |
-| **Arkanes** | Akademie: 360 Gold, 850 LP. Rekrutiert Zauberklinge (max. 3)<br>Resonanzturm: 300 Gold, 650 LP. Trifft alle 8 s das nächste Monster im Umkreis von 9 Feldern für 14 · Leitet das Donnersiegel weiter, wenn verbunden (innerhalb von 45 Feldern zur Burg oder einem verbundenen Resonanzturm). Jeder weitere verbundene Resonanzturm erhöht die Kosten des Siegels um 15 %. · Rekrutiert Adept (max. 3) | Zauberklinge — Reißendes Licht, Phasenschritt, Runenriposte<br>Adept — Runenschutz | Leylinien-Einstimmung — Königliche Zauber kosten 20 % weniger Gold.<br>Runenbindung — Aktive Fähigkeiten von Helden sind 15 % schneller wieder bereit.<br>Runenklinge — Zauberklinge: +4 Angriff.<br>Fokuskristall — Adept: +5 Angriff. | Sternenkarte (300 Gold) [Akademie] — Auswählen, dann beliebige Stelle auf der Karte anklicken, erforscht oder nicht: deckt das gesamte Gelände innerhalb von 12 Feldern auf.<br>Donnersiegel (350 Gold) [Resonanzturm] — Auswählen, dann erforschtes Gelände innerhalb von 30 Feldern um einen Resonanzturm anklicken: Jedes Monster innerhalb von 3 Feldern verliert 30 % seiner max. LP (10 % bei namhaften Bossen), höchstens 200. Führt nie den Todesstoß; Stahl beendet das Werk.<br>Arkaner Schleier (200 Gold) [Akademie] — Auswählen, dann einen sichtbaren Helden anklicken: verleiht 30 s lang einen Schild in Höhe von 50 % seiner max. LP. Zielpunkt wählen: betrifft alle innerhalb von 3 Feldern. |
-| **Handel** | Handelsgilde: 360 Gold, 900 LP. Rekrutiert Geleitwache (max. 3)<br>Warenlager: 280 Gold, 750 LP. Erforscht Frachtverträge: steigert den Karawanenertrag pro Rundfahrt um 20 %. · Karawanen laden hier ab, wenn es ihrem Handelsposten näher liegt als die Burg, und zahlen pro zurückgelegtem Feld in diese Kasse ein. · Verkauft Tränke · Rekrutiert Karawanenführer (max. 3) | Geleitwache — Warenschutz, Eilmarsch, Geleitdienst<br>Karawanenführer — Wegmarke | Handelsprivilegien — Karawanen-Rundreisen bringen 20 % mehr Gold ein.<br>Großeinkauf — Gebäude kosten 10 % weniger Gold.<br>Gedungener Stahl — Geleitwache: +3 Verteidigung.<br>Straßenerprobt — Karawanenführer: +3 Verteidigung.<br>Frachtverträge — Karawanen-Rundreisen bringen weitere 20 % Gold ein. | Goldener Kontrakt (200 Gold) [Handelsgilde] — Sofortzauber ohne Ziel: 1:00 lang erleiden deine Steuereintreiber, Karawanen und der Bautrupp der Krone 75 % weniger Schaden durch Monsterangriffe.<br>Eiltransfer (150 Gold) [Warenlager] — Sofortzauber ohne Ziel: Alle Steuereintreiber unterwegs teleportieren ihr mitgeführtes Gold direkt in die Schatzkammer und setzen ihre Route fort. Gleiche Gebühr, so dünn der Beutel auch sei. |
-| **Tyrannei** | Tribunal: 360 Gold, 1000 LP. Rekrutiert Inquisitor (max. 3)<br>Abgabenamt: 300 Gold, 800 LP. Zieht alle 1:00 die Kassen von Gebäuden innerhalb von 12 Feldern ein und leitet 85 % direkt in die Schatzkammer. · Rekrutiert Vollstrecker (max. 3) | Inquisitor — Schreckensmal, Eiserner Eid<br>Vollstrecker — Kettenurteil | Eiserne Abgabe — Das Abgabenamt behält 100 % jeder eingezogenen Münze.<br>Schreckensherrschaft — Burg und Pfeiltürme erleiden 15 % weniger Schaden.<br>Eiferbrief — Inquisitor: +4 Angriff.<br>Schweres Kettenhemd — Vollstrecker: +4 Verteidigung. | Edikt des Tyrannen (300 Gold) [Tribunal] — Sofortzauber ohne Ziel: 40 s lang erleiden die Burg und alle Gebäude 40 % weniger Schaden durch Monster. Rastende Helden heilen nur mit 50 % Tempo; unter dem Edikt darf niemand ruhen.<br>Kriegsabgabe (100 Gold) [Abgabenamt] — Sofortzauber ohne Ziel: zieht jede Münze aus den Kassen deiner Gebäude direkt in die Schatzkammer ein. In den nächsten 2:00 sinkt der Steueranteil der Krone an Heldenausgaben und Beute auf 50 % des Normalwerts.<br>Mal des Schweigens (250 Gold) [Tribunal] — Auswählen, dann erforschtes Gelände anklicken: 30 s lang verursachen Monster innerhalb von 2 Feldern 50 % weniger Schaden, und namhafte Bosse können keine Fertigkeiten wirken (Bosse schütteln das Brandmal schneller ab). |
+| **Wächter** | Bastion: 380 Gold, 1400 LP. Tränke kosten hier 80 % des normalen Preises. Helden, die im Umkreis von 10 Feldern die Stadt verteidigen, nehmen nur 80 % Schaden. · Rekrutiert Schildritter (max. 3)<br>Heiligtum: 320 Gold, 800 LP. Heilt verwundete Helden im Umkreis von 9 Feldern alle 10 s um 8 % ihrer LP · Rekrutiert Hospitaliter (max. 3) | Schildritter — Eidschild, Eid des Stellvertreters, Zur Rettung<br>Hospitaliter — Heilgebet | Turmschilde — Schildritter: +4 Verteidigung.<br>Schildschlag — Schildritter: +3 Angriff.<br>Schildgewebe — Schildritter: Eidschild +20 % (höchstens 50 % der LP des Wirkers). Gleiche Dauer, nicht stapelbar.<br>Bollwerk-Drill — Der Schild der Bastion reicht 5 Felder weiter.<br>Feldchirurgie — Heiligtum und Heilgebet heilen 50 % mehr.<br>Heilereid — Hospitaliter: +3 Verteidigung.<br>Heilschulung — Hospitaliter: eigene Heilfähigkeiten +20 %. Gemeinschaftsheilung bleibt gleich.<br>Heilerpanzer — Hospitaliter: +2 Verteidigung. | Hand der Gnade (400 Gold) [Heiligtum] — Klicke auf erkundetes Gelände. Verletzte Helden im Umkreis von 5 Feldern bekommen 35 % LP zurück.<br>Schutzbann (350 Gold) [Bastion] — Klicke auf erkundetes Gelände. Helden im Umkreis von 5 Feldern nehmen 30 s lang 40 % weniger Schaden. |
+| **Wildnis** | Wildlager: 260 Gold, 600 LP. Verkauft Tränke und lässt Helden außerhalb der Stadt ausruhen. · Rekrutiert Pfadfinder (max. 3)<br>Bestienhütte: 280 Gold, 700 LP. Rekrutiert Tierhüter (max. 3) | Pfadfinder — Jägermal<br>Tierhüter — Falkenstoß, Fährtenlesen, Tiergefährte, Deckung des Gefährten, Kräuterhilfe | Gerader Flug — Pfadfinder: +4 Angriff.<br>Pfadkunde — Helden erkunden 15 % weiter von der Burg entfernt.<br>Kräuterheilkunde — Gasthäuser und Tempel in der Stadt heilen wieder normal schnell.<br>Tierhäute — Tierhüter: +3 Verteidigung.<br>Rudeltraining — Hunde, Bären und Falken eines Tierhüters bekommen +2 Angriff, solange er lebt. Keine zusätzlichen Tiere.<br>Tierhüterwache — Tierhüter: +3 Verteidigung. | Auge des Waldes (200 Gold) [Wildlager] — Klicke auf eine Stelle, höchstens 100 Felder von der Burg oder 60 Felder von einem Wildlager entfernt. 1:20 lang siehst du 10 Felder ringsum, auch die Monster.<br>Dornenwall (300 Gold) [Bestienhütte] — Klicke auf erkundetes Gelände. Monster im Umkreis von 5 Feldern sind 40 s lang nur halb so schnell. |
+| **Untote** | Beinhaus: 350 Gold, 900 LP. Ruft alle 1:00 eine Skelettwache (max. 3). · Rekrutiert Grabritter (max. 3)<br>Gruft: 300 Gold, 750 LP. Rekrutiert Nekromant (max. 3) | Grabritter — Knochenrüstung<br>Nekromant — Siegel des Welkens, Knochenwache, Seelenschuld | Unvergängliche Rüstung — Grabritter: +4 Verteidigung.<br>Grabpakt — Skelettwachen haben 25 % mehr LP.<br>Markbindung — Jedes Beinhaus kann 1 Wache mehr halten.<br>Verbotene Folianten — Nekromant: +5 Angriff. | Ruf der Toten (300 Gold) [Beinhaus] — Klicke auf dein Beinhaus. Es ruft 2 zusätzliche Wachen für 2:00, auch über seine Grenze hinaus. Klicke auf eine Stelle. Wirkt auf alle im Umkreis von 3 Feldern.<br>Schleier der Unterwelt (300 Gold) [Gruft] — Klicke auf erkundetes Gelände. Alle Helden und beschworenen Wachen im Umkreis von 5 Feldern erhalten 24 s lang einen Schild von 30 % ihrer max. LP.<br>Todespakt (150 Gold) [Gruft] — Klicke auf einen sichtbaren Helden. In den nächsten 2:00 bleiben bei einem tödlichen Treffer einmal 30 % LP übrig. Das kostet dann noch 300 Gold. Fehlt das Gold, stirbt der Held. Klicke auf eine Stelle. Wirkt auf alle im Umkreis von 3 Feldern. |
+| **Ordnung** | Wachthaus: 320 Gold, 950 LP. Rekrutiert Marschall (max. 3)<br>Zollposten: 260 Gold, 600 LP. Legt alle 1:00 für jedes Gebäude im Umkreis von 14 Feldern 3 Gold in seine Kasse. · Steuereintreiber können Steuern hier abgeben und müssen nicht zurück zur Burg. · Rekrutiert Straßenwächter (max. 3) | Marschall — Abriegelung, Sammelbefehl, Alarmrunde<br>Straßenwächter — Geleitschutz | Steuerrollen — Gebäudekassen fassen 50 % mehr Gold.<br>Straßenpatrouillen — Steuereintreiber tragen pro Runde 50 % mehr Gold.<br>Dienstbefehle — Marschall: +3 Angriff.<br>Armbrustdrill — Straßenwächter: +4 Angriff. | Schutzsiegel (300 Gold) [Wachthaus] — Klicke auf eines deiner Gebäude. Es nimmt 40 s lang 60 % weniger Schaden durch Monster. Klicke auf eine Stelle. Wirkt auf alle im Umkreis von 3 Feldern.<br>Wachnetz (250 Gold) [Zollposten] — Klicke auf eine Stelle, höchstens 80 Felder von der Burg oder 40 Felder von einem Zollposten entfernt. 1:00 lang siehst du 8 Felder ringsum, und Monster im Umkreis von 5 Feldern nehmen 25 % mehr Schaden. |
+| **Tapferkeit** | Kriegshalle: 340 Gold, 1000 LP. Helden trainieren hier in ihrer Freizeit: 20 Gold für 40 EP. · Rekrutiert Eidkrieger (max. 3)<br>Quartiermeisterei: 280 Gold, 700 LP. Verkauft Tränke · Sturmvorräte, 60 Gold: Die nächsten 20 Treffer eines Helden gegen die Mauer einer Festung machen 2-fachen Schaden. · Rekrutiert Bannerträger (max. 3) | Eidkrieger — Spaltender Hieb, Sturm auf die Mauern, Blutrausch<br>Bannerträger — Unbeugsamer Schrei | Kriegsdrill — Helden bekommen 20 % mehr EP fürs Töten.<br>Trophäenhalle — Getötete Feinde lassen 15 % mehr Gold fallen.<br>Blutschwur — Eidkrieger: +5 Angriff.<br>Bannerwache — Bannerträger: +3 Verteidigung.<br>Belagerungsvorrat — Bannerträger mit Sturmvorräten: +25 % Schaden an Festungsmauern. Jeder Schlag verbraucht weiter 1. | Segen des Kriegsherrn (350 Gold) [Kriegshalle] — Klicke auf erkundetes Gelände. Helden im Umkreis von 5 Feldern machen 30 s lang 30 % mehr Schaden.<br>Belagerungsmal (300 Gold) [Quartiermeisterei] — Klicke auf eine entdeckte feindliche Festung. Helden machen 40 s lang 50 % mehr Schaden an ihr. Klicke auf eine Stelle. Wirkt auf alle im Umkreis von 3 Feldern. |
+| **Arkanes** | Akademie: 360 Gold, 850 LP. Rekrutiert Zauberklinge (max. 3)<br>Resonanzturm: 300 Gold, 650 LP. Trifft alle 8 s das nächste Monster im Umkreis von 9 Feldern für 14 · Verbunden, wenn er höchstens 45 Felder von der Burg oder einem verbundenen Resonanzturm entfernt ist. Nur dann kann er das Donnersiegel wirken. Jeder weitere nach dem ersten macht es 15 % teurer. · Rekrutiert Adept (max. 3) | Zauberklinge — Reißendes Licht, Phasenschritt, Runenriposte<br>Adept — Runenschutz | Leylinien-Einstimmung — Königliche Zauber kosten 20 % weniger Gold.<br>Runenbindung — Aktive Fähigkeiten der Helden sind 15 % schneller wieder bereit.<br>Runenklinge — Zauberklinge: +4 Angriff.<br>Fokuskristall — Adept: +5 Angriff. | Sternenkarte (300 Gold) [Akademie] — Klicke irgendwo auf die Karte, erkundet oder nicht. Alles im Umkreis von 12 Feldern wird aufgedeckt.<br>Donnersiegel (350 Gold) [Resonanzturm] — Klicke auf erkundetes Gelände, höchstens 30 Felder von einem Resonanzturm entfernt. Monster im Umkreis von 3 Feldern verlieren 30 % ihrer max. LP (Bosse 10 %), höchstens 200. Das tötet nie, den Rest müssen Helden erledigen.<br>Arkaner Schleier (200 Gold) [Akademie] — Klicke auf einen sichtbaren Helden. Er bekommt 30 s lang einen Schild von 50 % seiner max. LP. Klicke auf eine Stelle. Wirkt auf alle im Umkreis von 3 Feldern. |
+| **Handel** | Handelsgilde: 360 Gold, 900 LP. Rekrutiert Geleitwache (max. 3)<br>Warenlager: 280 Gold, 750 LP. Erforscht Frachtverträge: Karawanen verdienen 20 % mehr pro Fahrt. · Karawanen laden hier ab, wenn es näher an ihrem Handelsposten liegt als die Burg. Bezahlt wird pro Feld, in diese Kasse. · Verkauft Tränke · Rekrutiert Karawanenführer (max. 3) | Geleitwache — Warenschutz, Eilmarsch, Geleitdienst<br>Karawanenführer — Wegmarke | Handelsprivilegien — Karawanen verdienen pro Rundfahrt 20 % mehr.<br>Großeinkauf — Gebäude kosten 10 % weniger Gold.<br>Gedungener Stahl — Geleitwache: +3 Verteidigung.<br>Straßenerprobt — Karawanenführer: +3 Verteidigung.<br>Frachtverträge — Karawanen verdienen pro Rundfahrt noch einmal 20 % mehr. | Goldener Kontrakt (200 Gold) [Handelsgilde] — Wirkt sofort. Steuereintreiber, Karawanen und dein Bautrupp nehmen 1:00 lang 75 % weniger Schaden durch Monster.<br>Eiltransfer (150 Gold) [Warenlager] — Wirkt sofort. Das Gold, das deine Steuereintreiber bei sich haben, geht direkt in die Schatzkammer. Sie sammeln danach weiter. Die Gebühr ist auch bei wenig Gold gleich. |
+| **Tyrannei** | Tribunal: 360 Gold, 1000 LP. Rekrutiert Inquisitor (max. 3)<br>Abgabenamt: 300 Gold, 800 LP. Leert alle 1:00 die Kassen im Umkreis von 12 Feldern. 85 % davon gehen direkt in die Schatzkammer. · Rekrutiert Vollstrecker (max. 3) | Inquisitor — Schreckensmal, Eiserner Eid<br>Vollstrecker — Kettenurteil | Eiserne Abgabe — Das Gold des Abgabenamts geht ganz in die Schatzkammer.<br>Schreckensherrschaft — Burg und Pfeiltürme nehmen 15 % weniger Schaden.<br>Eiferbrief — Inquisitor: +4 Angriff.<br>Schweres Kettenhemd — Vollstrecker: +4 Verteidigung. | Edikt des Tyrannen (300 Gold) [Tribunal] — Wirkt sofort. Burg und alle Gebäude nehmen 40 s lang 40 % weniger Schaden durch Monster. Ruhende Helden heilen so lange nur mit 50 % Tempo.<br>Kriegsabgabe (100 Gold) [Abgabenamt] — Wirkt sofort. Alles Gold aus den Kassen deiner Gebäude geht in die Schatzkammer. In den nächsten 2:00 bekommst du nur 50 % der üblichen Steuern auf Heldenausgaben und Beute.<br>Mal des Schweigens (250 Gold) [Tribunal] — Klicke auf erkundetes Gelände. Monster im Umkreis von 2 Feldern machen 30 s lang 50 % weniger Schaden, Bosse können keine Fähigkeiten einsetzen. Bosse erholen sich schneller davon. |
 <!-- castle-paths-content:end -->
 
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Stadtverschönerung
 
-Sechzehn Dekorationen kosten pauschal 10, 25 oder 50 Gold pro Stück. Acht Straßenstile sind kostenlos. Verschieben, Drehen und Umfärben kosten nichts; beim Entfernen wird die Hälfte des Kaufpreises pro Objekt abgerundet erstattet.
+Es gibt 16 Dekorationen zum festen Preis von 10, 25 oder 50 Gold. Wegweiser mit Laterne und Taubenschlag kosten 10 Gold, Erntewagen und Messingarmillarsphäre 25 Gold. Diese vier lassen sich drehen. Die acht Straßenstile sind kostenlos, Verschieben, Drehen und Umfärben auch. Beim Entfernen gibt es den halben Preis zurück, abgerundet.
 
-Dekoration: keine Dienste, Kollision, Einkünfte oder Kampfboni, aber jedes Stück sieht ein wenig um sich herum. Verschieben und Drehen sind kostenlos.
+Dekorationen sind nur fürs Auge. Sie versperren nichts und bringen weder Einnahmen noch Kampfkraft, aber jede sieht ein Stück um sich herum. Verschieben und Drehen kosten nichts.
 
-Brunnen, Gärten und Glockentürme erscheinen mit Symbol und Preis unter Stadtverschönerung → Dekorationen. Bei Auswahl gelten die normale Gebäudeplatzierung sowie bisherige Effekte, Preise und Freischaltregeln. Die Standardstraße findest du unter Kostenlose Straßen.
+Brunnen, Gärten und Glockentürme findest du mit Symbol und Preis unter Stadtverschönerung → Dekorationen. Du platzierst sie wie jedes Gebäude. Wirkung, Preis und Freischaltung sind gleich geblieben. Die normale Straße steht unter „Kostenlose Wege“.
 
-Wähle eine Dekoration zum Platzieren oder ziehe und lasse los, um Straßen zu gestalten. Nutze Auswählen → Verschieben zum Umsetzen. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration, Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, ohne neue Straßen zu löschen. Der Karteneditor teilt diese Werkzeuge; dort gesetzte Dekorationen haben keinen Erstattungswert.
+Wähle eine Dekoration und klick auf den Boden. Straßen ziehst du und lässt los. Mit gehaltener rechter Maustaste verschiebst du jederzeit die Ansicht. Auswählen → Verschieben versetzt, was schon steht. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration. Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, neue Straßen bleiben. Der Karteneditor hat dieselben Werkzeuge. Für Dekorationen des Autors gibt es nichts zurück.
 
-Kostenlose Straßenstile behalten das normale Straßentempo. Zum Bemalen ziehen und loslassen; das Entfernen eines Stils erhält die Straße. Oberflächen passen sich Hängen und Geländehöhen an.
+Straßenstile sind kostenlos und ändern das Tempo nicht. Ziehen und loslassen, um sie aufzutragen. Entfernst du einen Stil, bleibt die Straße. Straßen folgen dem Gelände.
 
-Eine grüne Raute zeigt einen Eingang an der Burgstraße. Gelb bedeutet Zugang zu Fuß. Eine durchgängige neue Straße wird grün, wenn sie zur Burg führt.
+Grüne Raute: Der Eingang liegt an der Burgstraße. Gelb: Helden kommen zu Fuß hin. Eine neue Straße wird grün, wenn sie die Burg erreicht.
 
-↺ Letzte 6 Gebäudetypen · ★ 6 häufigste Bautypen dieser Partie
+↺ Die letzten 6 Gebäudetypen · ★ Die 6 häufigsten Gebäude in diesem Spiel
 
 | Dekorationen | Gold |
 | --- | --- |
@@ -228,8 +350,6 @@ Eine grüne Raute zeigt einen Eingang an der Burgstraße. Gelb bedeutet Zugang z
 
 Kostenlose Wege: Stampflehm, Kies, Kopfsteinpflaster, Steinplatten, Rote Ziegel, Helle Pflastersteine, Grassteinweg, Holzweg.
 <!-- town-beautification:end -->
-
-**Alchemist · Alchemistengilde** — 230 Gold, HP 750, Lv.2 → 320, Lv.3 → 480. Wurfweite 8 Felder. Gegenmittel entfernen zuerst nur Gift bei Verbündeten. Gift trifft bis zu 8 Gegner im Radius 2 für 5s mit 4 LP/s. Höchstens 6 Fläschchen, je 30 Gold am Markt oder in der Gilde. Bossgift ist begrenzt; ohne Vorrat bleiben Wurfnadeln.
 
 ## Weiterlesen
 

@@ -5,9 +5,7 @@ description: "Quale nemico è più pericoloso?"
 
 ## Quale nemico è più pericoloso?
 
-1. Il tuo regno ha individuato una tana. Clicca Livelli (M) per attivare le sovrapposizioni della mappa: minacce note, rifornimenti, oro in transito, lavori della squadra e portata degli incantesimi.
-
-2. Temperamento, velocità e vie di fuga influenzano la furia. Gli eroi furiosi non fuggono. Proteggi i novizi per decreto.
+Metti in pausa, clicca il nemico e guarda il suo grado, poi cercalo nella tabella qui sotto. La portata dice chi può colpire per primo. La velocità dice se un eroe ferito può scappare. Se è un boss, guarda anche da dove arrivano i suoi rinforzi.
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
@@ -15,18 +13,26 @@ description: "Quale nemico è più pericoloso?"
 
 </nav>
 
+1. Clicca Strati (M) per vedere sulla mappa le minacce note.
+
+2. Un eroe ferito può infuriarsi. Dipende dal suo carattere, dalla velocità e dalle vie di fuga. Un eroe infuriato beve pozioni ma non si ritira. Gli eroi restano a combattere anche quando la loro casa è sotto attacco. Nella pagina Regno puoi emanare un decreto che protegge i novizi.
+
 ## Sfide dei boss
 
 | № | Livelli | Consiglio |
 | --- | --- | --- |
-| 1 | **Campo di guerra di Capo Zannastridente** | Lancia avanti le sue guardie, carica un fendente annunciato e, sotto un terzo di salute, si raccoglie per un ultimo assalto disperato. Sfoltisci la scorta con le torri o spezza la sua carica sugli scudi. |
-| 2 | **La conca dello Scorpione delle Dune** | A salute piena il suo carapace respinge i colpi leggeri. Sotto i due terzi avvelena la sabbia e sbuca dal sottosuolo accanto agli eroi (fino a tre volte); sotto un terzo carica dopo un avviso. Tieni vicini i guaritori e stai fuori dal veleno. |
-| 3 | **La vetta del Tiranno di Cenere** | Il suo soffio incenerisce il terreno davanti a sé. Sotto i due terzi sbarra i passaggi col fuoco e richiama guardie dal vicino santuario dei cultisti: radi il santuario per tagliare i rinforzi. Sotto un terzo la sua armatura si incrina. |
+| 1 | **Campo di guerra di Capo Zannastridente** | Manda avanti le guardie, e prima del suo fendente appare un avviso. Sotto un terzo dei PV fa un ultimo assalto. Riduci le guardie con le torri o fermalo con gli scudi. |
+| 2 | **La conca dello Scorpione delle Dune** | A PV pieni il guscio ferma i colpi leggeri. Sotto i due terzi avvelena la sabbia e sbuca accanto agli eroi, fino a tre volte. Sotto un terzo carica dopo un avviso. Tieni vicini i curatori e stai lontano dal veleno. |
+| 3 | **La vetta del Tiranno di Cenere** | Il suo soffio brucia il terreno davanti. Sotto i due terzi blocca i passaggi col fuoco e chiama guardie dal Santuario oscuro vicino. Distruggilo per fermarle. Sotto un terzo la sua armatura si incrina. |
+
+- Zannastridente chiama sei guardie alla volta: un picchiere, un portascudo, un arciere goblin, uno sciamano goblin, un guastatore e una bestia d'assedio. Può chiamarne dodici in tutto, o ventiquattro finché la sua Fortezza goblin è in piedi: distruggila per prima. Le guardie continuano a combattere dopo la sua morte
+- Il suo fendente avvisa per 2,4s e colpisce un raggio di 3 caselle. Sotto un terzo dei PV chiama altri due arcieri
+- Lo Scorpione delle dune fa uscire dalla sabbia quattro scorpioni velenosi alla volta, dodici in tutto. Porta antidoti e tieni gli eroi a distanza lontani dalle buche
 
 ## Tipi di nemici
 
-| Nemico | HP | ATK | DEF | Velocità | XP | Oro | Gittata d'attacco | Visione | Terreno di comparsa | Livello di pericolo | Paura |
-|--------|-----|-----|-----|----------|-----|------|-------------------|---------|---------------------|---------------------|------|
+| Nemico | PV | ATT | DIF | Velocità | XP | Oro | Portata | Vista | Terreno di comparsa | Livello di pericolo | Paura |
+|--------|-----|-----|-----|----------|-----|-----|---------|-------|---------------------|---------------------|-------|
 | **Slime** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Foresta | 1 | 2 |
 | **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Montagna | 2 | 3 |
 | **Scheletro** | 192 | 2 | 3 | 0.9 | 40 | 20 | 3 | 22 | Montagna | 3 | 6 |
@@ -50,7 +56,7 @@ description: "Quale nemico è più pericoloso?"
 | **Sabotatore bandito** | 168 | 1 | 2 | 1.0 | 32 | 20 | 3 | 16 | Foresta | 3 | 4 |
 | **Scorpione velenoso** | 156 | 2 | 2 | 0.9 | 34 | 18 | 3 | 14 | Deserto | 3 | 6 |
 | **Guardiano di arenaria** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Deserto | 4 | 10 |
-| **Trasportatore goblin** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
+| **Corriere goblin** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
 | **Necromante nemico** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Montagna | 4 | 11 |
 | **Cacciatore spettrale** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Montagna | 4 | 11 |
 | **Sputatore di veleno** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Palude | 4 | 7 |
@@ -61,25 +67,29 @@ description: "Quale nemico è più pericoloso?"
 | **Errante delle spore** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Muschio | 3 | 6 |
 | **Sciamano micelide** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Muschio | 3 | 5 |
 | **Golem di cristallo** | 528 | 3 | 5 | 0.4 | 92 | 40 | 3 | 12 | Fondo di cristallo | 5 | 9 |
-| **Agguato degli abissi** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Fondo di cristallo | 5 | 8 |
+| **Insidiatore degli abissi** | 324 | 4 | 3 | 0.85 | 82 | 36 | 3 | 10 | Fondo di cristallo | 5 | 8 |
 | **Fuoco fatuo di schegge** | 144 | 3 | 2 | 0.95 | 62 | 30 | 9 | 16 | Fondo di cristallo | 4 | 7 |
 | **Predatore cieco** | 468 | 4 | 3 | 1.25 | 122 | 50 | 3 | 22 | Basalto | 6 | 11 |
 | **Cucciolo di magma** | 516 | 4 | 3 | 0.7 | 142 | 60 | 9 | 18 | Basalto | 7 | 13 |
 | **Orrore abissale** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
 | **Guardiano degli abissi** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
 
-**L'armata**: quattro nemici combattono come linea e come truppa d'assedio. Il colpo di un Picchiere trattiene per un momento l'eroe che lo riceve. Un Portascudo alza ogni tanto uno scudo su di sé e sui mostri accanto. Un Guastatore piazza una carica segnata sul terreno prima di esplodere (non esplode mai se cade prima) e colpisce gli edifici tre volte più forte. Una Bestia d'assedio è lenta, dura da abbattere e colpisce gli edifici quattro volte più forte.
+Una portata di 3 vuol dire che il nemico combatte in mischia. Un numero più alto è un attacco a distanza.
 
-Drago, Arciere goblin, Cultista oscuro, Sputatore di veleno, Vincolatore di malefici — sparano proiettili propri; gli altri tipi ordinari colpiscono entro 3 caselle.
+Un nemico ha un turno ogni 0,8 secondi. La sua velocità decide ogni quanto fa un passo:
 
-Un nemico ha un turno ogni 0,8 secondi. La sua velocità gli dà un passo ogni 3 ÷ velocità turni, arrotondato per difetto (almeno 1), e ogni nemico cammina poi tre decimi più in fretta: quell'attesa è divisa per 1,3, la frazione passa ai passi successivi e non scende mai sotto un turno. Così c'è un passo a ogni turno da velocità 1,6 in su, circa due passi in 3 turni tra 1,1 e 1,4, circa tre in 7 tra 0,8 e 1,0, circa uno ogni 3 turni per il Troll e uno ogni 4 o 5 tra 0,5 e 0,6.
+- 1,6 e oltre: a ogni turno
+- 1,1–1,5: circa due passi in 3 turni
+- 0,8–1,0: circa tre passi in 7 turni
+- 0,65–0,7: circa un passo in 3 turni
+- 0,6 e meno: circa un passo in 4 o 5 turni
 
 ### Gradi
 
-Man mano che la tua gilda cresce (eroi più Mercati), alcuni mostri appaiono con un grado che moltiplica le loro statistiche e ricompense. Al massimo un quarto dei mostri vivi ha un grado, tranne durante una Rivolta dei mostri, quando ogni mostro che appare è almeno veterano.
+Somma i tuoi eroi e i tuoi Mercati: è la dimensione della tua gilda. Quando cresce, alcuni mostri appaiono con un grado che moltiplica statistiche e ricompense. Al massimo un quarto dei mostri vivi ha un grado. Durante una Rivolta dei mostri ogni nuovo mostro è almeno Veterano.
 
-| Grado | Da una dimensione della gilda di | Probabilità | HP | ATK | DEF | XP | Oro | Visione |
-|-------|----------------------------------|-------------|----|-----|-----|----|-----|---------|
+| Grado | Da una gilda di | Probabilità | PV | ATT | DIF | XP | Oro | Vista |
+|-------|-----------------|-------------|----|-----|-----|----|-----|-------|
 | **Veterano** | 8 | 16% | ×1,5 | ×1,25 | ×1,2 | ×1,6 | ×1,8 | +2 |
 | **Élite** | 22 | 8% | ×2,5 | ×1,6 | ×1,5 | ×2,5 | ×3 | +4 |
 | **Campione** | 45 | 3% | ×4,5 | ×2,2 | ×2 | ×4 | ×6 | +6 |
@@ -88,119 +98,104 @@ Man mano che la tua gilda cresce (eroi più Mercati), alcuni mostri appaiono con
 
 ### Vagabondaggio
 
-- I nemici vagano vicino al loro punto di comparsa
-- Hanno un raggio visivo e inseguono attivamente gli eroi che rilevano
-- Ogni nemico decide di nuovo dove vagare all'incirca ogni 0,8 secondi
+- I nemici girano vicino al punto in cui sono apparsi e cambiano direzione circa ogni 0,8 secondi
+- Inseguono ogni eroe che vedono
 
 ### Priorità dei bersagli
 
-I nemici attaccano i bersagli nel seguente ordine:
+I nemici attaccano in quest'ordine:
 
-1. **Eroi pronti al combattimento** (non pacifisti)
-2. **Costruttori** (eroi pacifisti)
-3. **Torri di frecce** (edifici minacciosi)
+1. **Eroi che sanno combattere**
+2. **Costruttori**
+3. **Torri di frecce**
 4. **Castello**
 5. **Altri edifici**
 
 ### Percorso di invasione
 
-Quando si attiva un evento di invasione, i nemici si dirigono direttamente verso il castello del giocatore lungo il percorso più breve.
+I mostri di un evento di invasione prendono la strada più breve per il tuo castello.
 
 ## Comparsa dei nemici
 
 | Impostazione | Valore |
-|-------------|--------|
-| Intervallo di comparsa | 35 secondi di tempo di gioco, 1 secondo in meno per ogni eroe o Mercato, almeno 5 secondi (dimezzato nei livelli di campagna Difendi il Castello) |
-| Conteggio massimo | Il doppio del numero di eroi e Mercati (regolabile nelle impostazioni di difficoltà), che si riduce fino al 25% man mano che le Roccaforti nemiche vengono rase al suolo |
-| Minimo base | Almeno 6 nemici |
+|--------------|--------|
+| Intervallo di comparsa | 35 secondi di gioco, 1 secondo in meno per ogni eroe o Mercato, almeno 5 secondi. La metà nei livelli di campagna di difesa |
+| Numero massimo | Il doppio dei tuoi eroi e Mercati (si cambia nelle impostazioni di difficoltà). Scende quando distruggi roccaforti nemiche, fino al 25% |
+| Minimo di base | Il massimo è sempre almeno 6 |
 
-I nemici appaiono in base al **tipo di terreno**:
+Quali nemici appaiono dipende dal **tipo di terreno**:
 
-- **Foresta** — Slime, Zombie, Lupo crudele, Cultista oscuro, Ragno gigante, Guastatore, Sciamano goblin, Sabotatore bandito, Vincolatore di malefici
-- **Montagna** — Goblin, Scheletro, Drago, Bruto orchesco, Arciere goblin, Troll, Picchiere, Portascudo, Bestia d'assedio, Necromante nemico, Cacciatore spettrale, Pipistrello vampiro
-- **Prateria** — Ratto gigante, Bandito, Arpia
-- **Deserto** — Spettro delle sabbie, Scorpione velenoso, Guardiano di arenaria
-- **Palude** — Sputatore di veleno, Melma fissile
-- **Basalto** — Predatore cieco, Cucciolo di magma, Orrore abissale, Guardiano degli abissi
-- **Fondo di cristallo** — Golem di cristallo, Agguato degli abissi, Fuoco fatuo di schegge
-- **Muschio** — Strisciante delle grotte, Errante delle spore, Sciamano micelide
+- **Foresta**: Slime, Zombie, Lupo crudele, Cultista oscuro, Ragno gigante, Guastatore, Sciamano goblin, Sabotatore bandito, Vincolatore di malefici
+- **Montagna**: Goblin, Scheletro, Drago, Bruto orchesco, Arciere goblin, Troll, Picchiere, Portascudo, Bestia d'assedio, Necromante nemico, Cacciatore spettrale, Pipistrello vampiro
+- **Prateria**: Ratto gigante, Bandito, Arpia
+- **Deserto**: Spettro delle sabbie, Scorpione velenoso, Guardiano di arenaria
+- **Palude**: Sputatore di veleno, Melma fissile
+- **Basalto**: Predatore cieco, Cucciolo di magma, Orrore abissale, Guardiano degli abissi
+- **Fondo di cristallo**: Golem di cristallo, Insidiatore degli abissi, Fuoco fatuo di schegge
+- **Muschio**: Strisciante delle grotte, Errante delle spore, Sciamano micelide
 
 :::note[Draghi]
-Draghi e Troll sono i nemici più pericolosi (livello di pericolo 5). Con una gittata d'attacco di 16, 550 HP e vampate di fuoco come proiettili, è meglio affrontare i Draghi con eroi a distanza e torri di frecce; il Troll ha più HP e attacco, ma deve avvicinarsi.
+Colpisci i Draghi con eroi a distanza e torri di frecce. Un Troll ha più PV e attacco, ma deve avvicinarsi.
 :::
 
 ## Meccaniche speciali del drago
 
-- **Attacco a distanza**: Gittata d'attacco di 16, sputa vampate di fuoco
-- **Alta mobilità**: Velocità di 1,4, circa due passi ogni 3 turni: veloce quanto Ratti giganti, Ragni giganti e Banditi; solo Arpie e Lupi crudeli (un passo a ogni turno) sono più veloci
-- **Visione ampia**: Raggio visivo di 32 caselle, in grado di avvistare eroi a grande distanza
-- **Evasione**: Tutti i nemici hanno un tasso base di schivata del 5%
+- **Attacco a distanza**: sputa fuoco da 16 caselle
+- **Molto veloce**: velocità 1,4, come Ratti giganti, Ragni giganti e Banditi. Arpie, Pipistrelli vampiro e Lupi crudeli sono più veloci
+- **Vista lunga**: vede gli eroi da 32 caselle
+- **Schivata**: schiva il 5% degli attacchi, come ogni nemico
 
-**Pressioni**: tre minacce nascono da come è tenuto il regno, non da una tana. Ognuna è annunciata un minuto prima nella cronaca e nella panoramica, manda un branco di 3 (mai più di 6 dei suoi mostri vivi, qualunque sia la vostra forza) ed è annullata quando la sua causa è rimossa. *Sporcizia*: una città di 16 edifici senza fontana né giardino attira ratti giganti; ogni fontana o giardino risponde di 6 edifici. *I morti senza pace*: 3 eroi che giacciono morti senza tempio si levano come scheletri dove è caduto l'ultimo; un tempio, o rianimarli, li tiene a terra, e un regno sulla via dei Non morti con un Ossario li prende come guardie. *La natura selvaggia*: un edificio a più di 60 caselle dal castello senza torre di frecce né posto di guardia entro 12 attira lupi feroci; gli empori non contano, né gli accampamenti di un regno Selvaggio. Nulla preme su un regno nei suoi primi 5 minuti, né in un livello che non consente l'edificio che vi rimedia. Gli accampamenti da guerra degli orchi colpiscono ciò che si costruisce: il cantiere o il miglioramento in corso più vicino.
+## Pressioni
 
-**Invasioni da oltre la mappa** (solo nelle partite libere): dopo che il regno ha resistito 12 minuti, arriva un'invasione ogni 7 minuti. Prima arriva un grande avviso, 45 s prima: una crisi nella fila degli avvisi e lo stendardo della corona nel punto del bordo della mappa da cui entrerà l'ondata, con ciò contro cui è stata scelta e i mostri che porta. Poi l'intera ondata entra in una volta e marcia sul castello. Quanti ne vengono dipende da quanti eroi ha il regno quando arriva: 0,6 mostri per eroe (almeno 3, al massimo 24), e ogni 5 eroi portano specie più pericolose. Le specie sono scelte contro come si presenta il regno: molti arcieri e incantatori incontrano mostri veloci o corazzati, una prima linea di combattenti mostri che colpiscono da lontano o avvelenano, molte torri e mura mostri d'assedio e veloci, e un regno senza tempio il veleno. Un'ondata non porta mai più mostri di quanti la terra ne regga. Gli invasori portano il favore dell'invasione: si muovono tre volte più veloci della loro specie, e i loro dettagli lo dicono.
+Queste tre minacce dipendono da come gestisci il regno. La Cronaca e la scheda Regno ti avvisano un minuto prima. Se elimini la causa in tempo, non arriva niente.
 
-**Sciamano goblin** — Ogni 20s cura 18 PV a fino a quattro alleati feriti entro 4 caselle, per massimo sei volte nella vita. Elimina prima il supporto o esaurisci i rimedi.
+| Pressione | Cosa la causa | Cosa arriva | Come fermarla |
+|-----------|---------------|-------------|---------------|
+| *Sporcizia* | 16 edifici senza una fontana o un giardino | Ratti giganti | Costruisci fontane o giardini. Ognuno copre 6 edifici |
+| *I morti senza pace* | 3 eroi morti e nessun tempio | Scheletri, dove è caduto l'ultimo eroe | Costruisci un tempio o rianima gli eroi |
+| *La natura selvaggia* | Un edificio a più di 60 caselle dal castello, senza torre di frecce né posto di guardia entro 12 | Lupi crudeli | Costruisci lì vicino una torre o un posto di guardia |
 
-**Sabotatore bandito** — Dà priorità agli edifici vicini e infligge alle strutture 2,5× danni normali. Reagisce agli eroi che lo intercettano; l’armatura leggera favorisce l’intercettazione.
+- Ognuna manda un branco di 3 mostri, per quanto tu sia forte. Non ne vivono mai più di 6 insieme
+- Sulla via Non-morti, un regno con un Ossario riceve gli scheletri come guardie
+- Le stazioni commerciali e i campi della via Terre selvagge non contano per *La natura selvaggia*
+- Nei primi 5 minuti non arriva niente, e neanche nei livelli dove non puoi costruire ciò che ferma la minaccia
 
-**Scorpione velenoso** — Un colpo del pungiglione lascia veleno di 3 PV/s per 5s, senza accumulo. Antidoti e purificazione lo rimuovono; scorta gli eroi fragili nelle zone degli scorpioni.
+## Invasioni da oltre la mappa
 
-**Guardiano di arenaria** — Lento e corazzato. A metà salute ottiene una volta nella vita uno scudo personale di 80 PV per 10s. Usa logoramento a distanza o veleno.
+Solo nelle partite libere. La prima invasione arriva dopo 12 minuti, poi una ogni 7 minuti.
 
-**Necromante nemico** — Evoca due scheletri ordinari ogni 30s quando vede un eroe ostile: quattro per vita, al massimo 32 evocati vivi nel mondo. Un anello verde di ossa segnala il lancio. Uccidi presto il fragile evocatore; gli scheletri restano e non evocano altri.
+- Ricevi un avviso 45 s prima. Dice contro cosa è stata scelta l'ondata e quali mostri contiene. Uno stendardo al bordo della mappa mostra da dove entreranno
+- L'ondata entra tutta insieme e marcia sul castello
+- Porta 0,6 mostri per ogni eroe che hai in quel momento, almeno 3 e al massimo 24. Ogni 5 eroi arrivano specie più pericolose
+- Gli invasori vanno al triplo della velocità normale
 
-**Cacciatore spettrale** — Cacciatore da mischia rapido e fragile che insegue prima eroi visibili a distanza, di cura o comando. Intercettalo con la prima linea o rallentalo. Le guardie rispettano il raggio; lo spettro segue percorsi terrestri e non attraversa acqua.
+| Il tuo regno | Cosa arriva |
+|--------------|-------------|
+| Soprattutto arcieri e incantatori | Mostri veloci o corazzati |
+| Soprattutto eroi da mischia | Mostri a distanza o velenosi |
+| Molte torri e mura | Mostri d'assedio e mostri veloci |
+| Nessun tempio | Mostri velenosi |
 
-**Rinforzi tattici nelle incursioni**: Fortezza goblin → Sciamano goblin; Accampamento dei banditi → Sabotatore bandito; Tomba delle sabbie → Scorpione velenoso, Guardiano di arenaria; Castello dei non-morti → Necromante nemico, Cacciatore spettrale.
+## Abilità dei nemici
 
-Le incursioni della campagna seguono il suo elenco di nemici; la modalità Sandbox usa tutte le truppe del covo.
+- **Sciamano goblin**: ogni 20s cura di 18 PV fino a quattro alleati feriti entro 4 caselle, al massimo sei volte. Uccidilo per primo
+- **Sabotatore bandito**: punta agli edifici vicini e fa loro 2,5× danni. Se un eroe lo ferma risponde ai colpi, ma ha un'armatura leggera
+- **Scorpione velenoso**: la sua puntura avvelena per 3 PV/s per 5s e non si accumula. Antidoti e purificazione la tolgono. Dai una scorta agli eroi fragili
+- **Guardiano di arenaria**: lento, con un'armatura pesante. Una volta sola, a metà PV, riceve uno scudo da 80 PV per 10s. Logoralo a distanza o col veleno
+- **Necromante nemico**: finché vede un eroe chiama due scheletri ogni 30s, quattro al massimo. Non vivono mai più di 32 scheletri evocati insieme. Un anello d'ossa verde indica che sta evocando. Uccidilo presto: i suoi scheletri restano, ma non ne chiamano altri
+- **Cacciatore spettrale**: veloce ma fragile. Punta prima a eroi a distanza, curatori e comandanti. Fermalo con la prima linea o rallentalo. Non può attraversare l'acqua
+- **Sputatore di veleno**: ogni 18s segna una zona di raggio 2 fino a 8 caselle di distanza. Dopo 3s la zona avvelena per 4 PV/s per 5s. Esci dalla zona o uccidilo prima. Antidoti e purificazione tolgono il veleno
+- **Vincolatore di malefici**: ogni 20s segna una zona di raggio 2 fino a 9 caselle di distanza. Dopo 2s gli eroi dentro subiscono il 25% di danni in più per 4s. Non si accumula e la purificazione lo toglie
+- **Pipistrello vampiro**: veloce ma fragile. Quando colpisce recupera fino a 4 PV, 60 PV in tutta la vita. Da un eroe con uno scudo non recupera niente. Ha le ali ma cammina come gli altri: colpiscilo a distanza o rallentalo
+- **Melma fissile**: quando muore si divide una volta in un massimo di due slime, con il 35% dei suoi PV massimi e metà attacco e difesa. Questi non si dividono più e non danno oro né XP. Non ne vivono mai più di 64 insieme. I danni ad area funzionano meglio
+- **Picchiere**: un colpo rallenta il bersaglio per 3s. La purificazione toglie il rallentamento
+- **Portascudo**: ogni 24s dà a un massimo di quattro alleati entro 2 caselle uno scudo da 40 PV per 8s, al massimo sei volte. Uccidilo per primo o usa il veleno
+- **Guastatore**: fragile. Ogni 18s prepara un'esplosione contro un eroe entro 3 caselle. Dopo 3s fa 40 danni in un raggio di 2 caselle. Se lo uccidi prima, non esplode niente. Agli edifici fa danni tripli
+- **Bestia d'assedio**: lenta e difficile da uccidere. Agli edifici fa danni quadrupli. Fermala con la prima linea e colpiscila a distanza
 
-**Sputatore di veleno** — Avvisa per 3s prima di avvelenare raggio 2 da massimo 8 caselle: 4 PV/s per 5s, ogni 18s. Uccidi il fragile sputatore prima dell’impatto, esci dall’avviso o prepara antidoti e purificazione.
+Per eliminare un'ondata indicata devi uccidere anche gli scheletri che ha evocato e gli slime nati dalla divisione.
 
-**Vincolatore di malefici** — Marca raggio 2 da massimo 9 caselle, avvisa 2s e aumenta i danni subiti del 25% per 4s, ogni 20s. Non si accumula e si purifica. Dai priorità al vincolatore o sostieni il fronte.
-
-**Pipistrello vampiro** — Rapido e fragile. Cura dalla perdita reale di PV dei colpi in mischia, massimo 4 PV per colpo e 60 per vita, mai oltre il massimo. Gli scudi negano la cura. Le ali seguono percorsi terrestri; fuoco concentrato e rallentamento aiutano.
-
-**Melma fissile** — Alla morte si divide una volta in massimo due melme normali, ciascuna con 35% dei PV massimi e metà attacco e difesa della madre, rango incluso. Non si dividono né danno oro o XP di uccisione. Massimo 64 figli vivi nel mondo. Usa danni ad area e prepara un secondo fronte.
-
-Eliminare un’ondata nominata richiede anche scheletri evocati e melme figlie; uccidere solo la fonte non basta.
-
-**Picchiere** — Un colpo di picca rallenta il bersaglio per 3s. Proteggi gli eroi fragili dietro il fronte; la purificazione rimuove il rallentamento.
-
-**Portascudo** — Scudo di 40 PV per 8s in raggio 2, massimo quattro alleati per lancio e sei lanci per vita, ogni 24s. Il rango non lo moltiplica. Gli scudi più forti restano. Dai priorità al portatore o usa veleno.
-
-**Guastatore** — Fragile supporto esplosivo: mira fino a 3 caselle, avvisa 3s e infligge 40 danni in raggio 2, ogni 18s. La sua morte annulla l’avviso. I colpi agli edifici usano l’attacco già modificato dal rango e ×3 una sola volta.
-
-**Bestia d'assedio** — Pesante lento che colpisce strutture a ×4 del mezzo attacco già modificato dal rango. Intercetta al fronte e concentra il fuoco a distanza; la difesa punisce gli assalti ravvicinati senza sostegno.
-
-Gnashfang aduna a ogni richiamo l'intera legione — un picchiere, uno scudiero, un arciere goblin, uno sciamano goblin, un guastatore e una bestia d'assedio —, dodici per vita. Seguono il suo centro di guardia e sopravvivono alla sua morte. Il colpo avvisa 2,4s, sceglie entro 4 caselle e colpisce raggio 3; gli ultimi due arcieri sono un richiamo limitato separato. Finché la sua fortezza goblin resta in piedi può chiamarne fino a ventiquattro: raderla al suolo prima dimezza la sua guardia.
-
-Lo Scorpione delle dune dissotterra la sua covata in ogni fase: quattro scorpioni velenosi per richiamo, dodici per vita. Porta antidoti e tieni i tiratori lontani dalle buche.
-
-**Caserma corazzata** — Fronte corazzato, arcieri e cure limitate. Uccidi prima il guaritore o usa distanza e veleno. 3200 HP. Guarnigione: Portascudo, Arciere goblin, Sciamano goblin. Ciclo d’incursione: Portascudo, Picchiere, Arciere goblin, Sciamano goblin, Picchiere, Arciere goblin. Terreno nativo: Foresta, Montagna. Prima incursione 9:00, poi ogni 6:00; inizialmente 4 truppe, una in più fino a 8. Distruggere ferma nuove guardie e incursioni; le truppe vive restano.
-
-**Incubatrice pestilenziale** — Fronte che si divide con zone di veleno annunciate e malefici. Evita le aree, purifica e prepara i figli limitati. 2200 HP. Guarnigione: Melma fissile, Sputatore di veleno, Vincolatore di malefici. Ciclo d’incursione: Melma fissile, Sputatore di veleno, Vincolatore di malefici, Pipistrello vampiro, Sputatore di veleno, Melma fissile. Terreno nativo: Foresta, Palude. Prima incursione 8:00, poi ogni 5:30; inizialmente 3 truppe, una in più fino a 7. Distruggere ferma nuove guardie e incursioni; le truppe vive restano.
-
-**Campo d’assedio** — Bestia d’assedio, arcieri e scudi sorvegliano il campo. I genieri attaccano cantieri, o il castello senza lavori. Intercetta e distruggi la fonte. 3800 HP. Guarnigione: Bestia d'assedio, Arciere goblin, Portascudo. Ciclo d’incursione: Bestia d'assedio, Guastatore, Arciere goblin, Portascudo, Guastatore, Arciere goblin. Terreno nativo: Deserto, Prateria. Prima incursione 12:00, poi ogni 8:00; inizialmente 3 truppe, una in più fino a 6. Distruggere ferma nuove guardie e incursioni; le truppe vive restano.
-
-**Capanna dello sciamano** — Uno sciamano goblin tiene in piedi la banda della capanna e cura i feriti al massimo sei volte; goblin e arcieri marciano con le sue incursioni. Uccidi prima lo sciamano.
-
-**Covo dei sabotatori** — I sabotatori assaltano ciò che è in costruzione, e il castello se non si costruisce nulla: abbattono le mura in fretta ma hanno un'armatura leggera. Sorveglia il cantiere lontano o intercettali lungo la strada.
-
-**Tana degli scorpioni** — Gli scorpioni velenosi cacciano vicino alla tana e lasciano in pace la città. Il loro pungiglione avvelena: porta antidoti, o un altare di purificazione, prima di ripulirla.
-
-**Santuario sepolto** — I guardiani di arenaria si destano nel santuario e marciano lenti sulla città. Ognuno si scherma una volta a metà salute: logorali a distanza o con il veleno.
-
-**Cripta del necromante** — I necromanti evocano scheletri finché vedono eroi, così le loro incursioni crescono in marcia. Uccidi prima l'evocatore; i suoi scheletri non ne evocano altri.
-
-**Tumulo spettrale** — I cacciatori spettrali superano la prima linea per puntare arcieri, maghi e guaritori. Tieni i più fragili dietro un muro di scudi o rallenta i cacciatori.
-
-**Palude degli sputatori** — Gli sputatori di veleno contaminano il terreno da lontano, tre secondi dopo l'avviso. Esci dal segno, porta antidoti e uccidi prima gli sputatori.
-
-**Cerchio dei malefici** — I vincolatori di malefici marchiano gli eroi, che per un momento subiscono più danni, e i cultisti marciano con loro. Una purificazione toglie il maleficio; colpisci i vincolatori prima che cada.
-
-**Grotta dei pipistrelli** — I pipistrelli vampiro escono veloci in sciame e si curano con ciò che mordono. Gli scudi negano loro il pasto; arcieri e torri li abbattono.
+Quale roccaforte manda quali mostri, e ogni quanto, è nella pagina [Roccaforti nemiche](../systems/enemy-buildings.md).
 
 ## Continua a leggere
 

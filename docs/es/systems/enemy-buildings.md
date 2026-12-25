@@ -1,51 +1,52 @@
 ---
-title: "Fortalezas Enemigas"
+title: "Fortalezas enemigas"
 description: "¿Cómo detengo los asaltos?"
 ---
 
 ## ¿Cómo detengo los asaltos?
 
-1. Tu reino ha avistado una guarida. Pulsa Capas (M) para alternar vistas sobre el mapa: amenazas conocidas, abastecimiento, oro en tránsito, obras de la cuadrilla y alcance de hechizos.
-
-2. Púlsalo y haz clic en el mapa donde debe plantarse la bandera. Los héroes deciden por sí mismos si la recompensa merece el viaje. Completa las tareas obligatorias
-
-3. Las banderas de rescate atraen escoltas. Revisa las probabilidades y decreta una cacería.
+Explora el camino por el que vinieron los atacantes hasta encontrar la fortaleza que los envía. Deja guardias en casa y pon una misión «Matar» en la fortaleza. Si el objetivo es destruirla, no basta con matar una patrulla.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Sistema de Recompensas](../gameplay/bounties.md)  ·  [Enemigos](../gameplay/enemies.md)  ·  [Mapas y Terreno](maps.md)
+[Sistema de misiones](../gameplay/bounties.md)  ·  [Enemigos](../gameplay/enemies.md)  ·  [Mapas y terreno](maps.md)
 
 </nav>
 
-## Atacar Fortalezas
+1. Haz clic en Capas (M) para ver en el mapa las amenazas conocidas.
 
-### Secuencia de Ataque
+2. Arrastra para seleccionar un grupo de héroes y ver cómo están. No puedes darles órdenes. Pon una bandera de advertencia cerca del peligro y una de defensa donde necesites ayuda. Selecciona una bandera para ver quién irá.
 
-1. Los héroes llegan a las cercanías de la fortaleza
-2. Primero enfrentan a los **enemigos guardianes** (hasta 3); los guardianes también van a por quien robe el tesoro o golpee los muros, aunque sea desde lejos
-3. Mientras están cerca de la fortaleza, pueden **robar oro**, pero no en mitad de un combate: el robo espera a que termine la pelea
-4. Una vez que el oro se agota, pueden **atacar las murallas**
-5. Cuando los PV de las murallas llegan a cero, la fortaleza es destruida
+3. Una bandera de rescate atrae escoltas. Antes de una caza, mira el grupo y sus probabilidades. Con una orden de caza en Reino se apuntan más héroes.
 
-### Consejos Estratégicos
+## Atacar fortalezas
+
+### Secuencia de ataque
+
+1. Los héroes llegan a la fortaleza
+2. Luchan contra sus **guardias**, 3 como máximo. Los guardias también van a por quien robe el oro o golpee los muros, aunque esté lejos
+3. Cerca de la fortaleza pueden **robar oro**, pero no durante un combate
+4. Cuando ya no queda oro, **atacan los muros**
+5. Cuando los muros llegan a 0 PV, la fortaleza queda destruida
+
+### Consejos estratégicos
 
 :::tip[Cómo Destruir Fortalezas de Forma Efectiva]
-1. Coloca una **recompensa** (con una recompensa alta) cerca de la fortaleza
-2. Asegúrate de tener suficientes héroes a distancia (Magos / Exploradores)
-3. Los Magos (alcance de ataque 12) y los Exploradores (alcance de ataque 11) pueden disparar desde una distancia segura
-4. Lleva Guardias para proteger a tus unidades a distancia
-5. Ten Constructores listos para reparar cualquier edificio dañado
+1. Pon una **misión «Matar»** con una recompensa alta en la fortaleza
+2. Ten bastantes Magos (alcance de ataque 12) y Exploradores (alcance de ataque 11). Pueden disparar desde una distancia segura
+3. Lleva Guardias para protegerlos
+4. Ten Constructores listos para reparar los edificios dañados
 :::
 
 :::caution[Nota]
-Atacar las murallas de la fortaleza **no otorga experiencia**. Solo matar enemigos guardianes otorga experiencia. Arrasar una fortaleza otorga +25 de renombre y paga la recompensa que tenga; no suelta botín.
+Golpear los muros **no da experiencia**. Matar a los guardias, sí. Destruir una fortaleza da +25 de renombre y paga la misión que tuviera. Además encuentras un objeto, que va a la cámara del botín.
 :::
 
-## Tipos de Fortalezas
+## Tipos de fortalezas
 
-| Fortaleza | Enemigos Generados | Tamaño | Restricción |
-|-----------|--------------------|--------|-------------|
-| **Poza de Slimes** | Limo / Limo fisible | 11 casillas | -- |
+| Fortaleza | Enemigos que salen | Tamaño | Restricción |
+|------------|----------------|------|-------------|
+| **Poza de Limos** | Limo / Limo fisible | 11 casillas | -- |
 | **Campamento Goblin** | Goblin / Lobo huargo / Arquero goblin | 11 casillas | -- |
 | **Fortaleza Goblin** | Goblin / Bruto orco / Arquero goblin / Trol / Piquero / Portaescudo / Zapador / Bestia de asedio / Chamán goblin | 23 casillas | Una por mapa |
 | **Cementerio** | Esqueleto / Zombi | 11 casillas | -- |
@@ -75,87 +76,86 @@ Atacar las murallas de la fortaleza **no otorga experiencia**. Solo matar enemig
 | **Cueva de Murciélagos** | Murciélago vampiro | 11 casillas | -- |
 | **Gremio rebelde** | Bandido | 9 casillas | Solo por evento |
 
-:::note[Una por Mapa]
-La Fortaleza Goblin y el Castillo No-muerto pueden aparecer como máximo una vez en todo el mapa.
-:::
+Los Cuarteles acorazados salen en Bosque o Montaña, los Criaderos de peste en Bosque o Pantano y los Campamentos de asedio en Desierto o Pradera.
 
 ## Incursiones de las guaridas
 
-Cada fortaleza hace incursiones según su tipo:
+En el primer ataque de una guarida va el número más bajo de atacantes. En cada ataque siguiente va uno más, hasta el número más alto.
 
-| Guarida | Primera incursión | Después cada | Asaltantes | Objetivo |
+| Guarida | Primer ataque | Después, cada | Atacantes | Objetivo |
 |------|------|------|------|------|
-| **Poza de Slimes** | — | — | ninguno | — |
-| **Campamento Goblin** | 8:00 | 5:00 | 3, uno más en cada incursión, 6 como máximo | el pueblo |
-| **Campamento Bandido** | 6:00 | 4:00 | 2, uno más en cada incursión, 5 como máximo | el camino comercial (el Puesto comercial más cercano); si no, el pueblo |
-| **Fortaleza Goblin** | 11:00 | 6:00 | 4, uno más en cada incursión, 8 como máximo | el pueblo |
-| **Campamento de Guerra Orco** | 10:00 | 6:00 | 2, uno más en cada incursión, 5 como máximo | lo que se está construyendo, si no el castillo |
-| **Atalaya Goblin** | 8:00 | 5:00 | 3, uno más en cada incursión, 6 como máximo | el pueblo |
-| **Santuario Oscuro** | 11:00 | 7:00 | 2, uno más en cada incursión, 4 como máximo | el pueblo |
+| **Campamento Goblin** | 8:00 | 5:00 | de 3 a 6 | el pueblo |
+| **Campamento Bandido** | 6:00 | 4:00 | de 2 a 5 | el Puesto comercial más cercano; si no hay, el pueblo |
+| **Fortaleza Goblin** | 11:00 | 6:00 | de 4 a 8 | el pueblo |
+| **Castillo No-muerto** | 12:00 | 7:00 | de 4 a 8 | el pueblo |
+| **Nido de Dragones** | 15:00 | 10:00 | 1 | el pueblo |
+| **Campamento de Guerra Orco** | 10:00 | 6:00 | de 2 a 5 | lo que se esté construyendo; si no hay nada, el castillo |
+| **Atalaya Goblin** | 8:00 | 5:00 | de 3 a 6 | el pueblo |
+| **Santuario Oscuro** | 11:00 | 7:00 | de 2 a 4 | el pueblo |
 | **Cueva del Trol** | 14:00 | 10:00 | 1 | el pueblo |
-| **Nido de Arpías** | 9:00 | 6:00 | 2, uno más en cada incursión, 4 como máximo | el pueblo |
-| **Cuartel acorazado** | 9:00 | 6:00 | 4, uno más en cada incursión, 8 como máximo | el pueblo |
-| **Criadero de peste** | 8:00 | 5:30 | 3, uno más en cada incursión, 7 como máximo | el pueblo |
-| **Campamento de asedio** | 12:00 | 8:00 | 3, uno más en cada incursión, 6 como máximo | lo que se está construyendo, si no el castillo |
-| **Choza del Chamán** | 9:00 | 6:00 | 2, uno más en cada incursión, 5 como máximo | el pueblo |
-| **Escondite del Saboteador** | 8:00 | 5:00 | 2, uno más en cada incursión, 4 como máximo | lo que se está construyendo, si no el castillo |
-| **Madriguera de Escorpiones** | — | — | ninguno | — |
-| **Santuario Hundido** | 12:00 | 8:00 | 2, uno más en cada incursión, 4 como máximo | el pueblo |
-| **Cripta del Nigromante** | 11:00 | 7:00 | 2, uno más en cada incursión, 5 como máximo | el pueblo |
-| **Túmulo Espectral** | 10:00 | 6:30 | 2, uno más en cada incursión, 4 como máximo | el pueblo |
-| **Ciénaga del Escupidor** | 9:00 | 6:00 | 2, uno más en cada incursión, 4 como máximo | el pueblo |
-| **Círculo de Maleficios** | 11:00 | 7:00 | 2, uno más en cada incursión, 4 como máximo | el pueblo |
-| **Cueva de Murciélagos** | 8:00 | 5:00 | 3, uno más en cada incursión, 6 como máximo | el pueblo |
+| **Nido de Arpías** | 9:00 | 6:00 | de 2 a 4 | el pueblo |
+| **Cuartel acorazado** | 9:00 | 6:00 | de 4 a 8 | el pueblo |
+| **Criadero de peste** | 8:00 | 5:30 | de 3 a 7 | el pueblo |
+| **Campamento de asedio** | 12:00 | 8:00 | de 3 a 6 | lo que se esté construyendo; si no hay nada, el castillo |
+| **Choza del Chamán** | 9:00 | 6:00 | de 2 a 5 | el pueblo |
+| **Escondite del Saboteador** | 8:00 | 5:00 | de 2 a 4 | lo que se esté construyendo; si no hay nada, el castillo |
+| **Santuario Hundido** | 12:00 | 8:00 | de 2 a 4 | el pueblo |
+| **Cripta del Nigromante** | 11:00 | 7:00 | de 2 a 5 | el pueblo |
+| **Túmulo Espectral** | 10:00 | 6:30 | de 2 a 4 | el pueblo |
+| **Ciénaga del Escupidor** | 9:00 | 6:00 | de 2 a 4 | el pueblo |
+| **Círculo de Maleficios** | 11:00 | 7:00 | de 2 a 4 | el pueblo |
+| **Cueva de Murciélagos** | 8:00 | 5:00 | de 3 a 6 | el pueblo |
+| **Cementerio**, **Tumba de Arena** | 10:00 | 6:40 | de 3 a 6 | el pueblo |
 
-- Cada incursión se anuncia 30 segundos antes en la crónica, con el lugar de la guarida cuando tus héroes ya la han visto; una guarida no vista se anuncia sin lugar, así que explorar compensa.
-- Un reino demasiado tranquilo tendrá noticias de su guarida más cercana: si ninguna guarida vista va a atacar en cinco minutos y no hay monstruos cerca del castillo, la guarida vista más cercana ataca antes de tiempo, anunciada como siempre.
-- Una incursión sale como un solo grupo desde junto a la guarida. En fácil, un asaltante menos; en difícil, dos más.
-- Cada guarida mantiene hasta 3 guardias de su tipo, uno nuevo cada 30 segundos.
-- Arrasar una guarida acaba con sus incursiones y da a la corona la mitad de lo que queda de su botín; lo que los héroes saquearon antes es suyo.
-- Seleccionar una guarida muestra quién vive allí y qué le hace frente, cuándo sale la próxima incursión y cuánto se recuperaría al arrasarla.
-- Las demás guaridas atacan el pueblo con el perfil por defecto (la primera tras 10:00, luego cada 6:40, de 3 a 6 asaltantes); un Nido de Arañas, una Guarida de Lobos y una Madriguera de Ratas no envían ninguna.
+- La Poza de Limos, el Nido de Arañas, la Guarida de Lobos, la Madriguera de Ratas y la Madriguera de Escorpiones no atacan
+- La Crónica avisa de un ataque 30 segundos antes. Solo dice el lugar si tus héroes han visto la guarida
+- Si ninguna guarida que hayas visto va a atacar en cinco minutos y no hay monstruos cerca del castillo, la más cercana que hayas visto ataca antes. Recibes el mismo aviso
+- Los atacantes salen juntos desde al lado de la guarida. En fácil va uno menos, en difícil dos más
+- En una campaña, solo atacan los enemigos que esa campaña permite
+- Si destruyes una guarida, se acaban sus ataques. Los monstruos que ya estaban fuera se quedan. Recibes la mitad del oro que aún guarda, y los héroes se quedan lo que robaron
+- Selecciona una guarida para ver quién vive allí, cómo luchar contra ellos, cuándo sale el próximo ataque y cuánto oro te llevarías
 
-## Regreso de los Monstruos
+## Regreso de los monstruos
 
-Cuando en el mapa no queda en pie ninguna fortaleza, los monstruos vuelven para reconstruir una:
+Cuando no queda ninguna fortaleza en el mapa, los monstruos vuelven para reconstruir una:
 
 | Paso | Qué ocurre |
 |------|-------------|
 | Espera | Unos 3 minutos después de que caiga la última fortaleza |
-| Grupo | Cinco monstruos de uno de los tipos de fortaleza del mapa entran desde el borde más cercano del mapa |
-| Lugar | Uno de los antiguos emplazamientos de fortaleza, lejos del castillo y apartado de tus edificios |
-| Obra | Cuando llegan tres: la fortaleza con cerca de un tercio de sus muros; no genera nada ni envía incursiones |
-| Terminada | A los 2 minutos se alza entera como una fortaleza normal |
-| Detenida | Mata al grupo por el camino o arrasa la obra; el siguiente intento llega 5 minutos después |
+| Grupo | Cinco monstruos entran desde el borde más cercano del mapa |
+| Lugar | El sitio de una fortaleza antigua, lejos del castillo y de tus edificios |
+| Obra | Empieza cuando han llegado tres. Los muros están a un tercio, más o menos. No sale ningún monstruo y no ataca |
+| Terminada | A los 2 minutos es una fortaleza normal |
+| Detenida | Mata al grupo por el camino o destruye la obra. El siguiente intento llega 5 minutos después |
 
-Un mapa nunca recupera más fortalezas de las que tenía al principio, y uno que empezó sin ninguna nunca recibe ninguna.
+Un mapa nunca recupera más fortalezas de las que tenía al empezar. Si empezó sin ninguna, no aparece ninguna.
 
-## Estadísticas de las Fortalezas
+## Estadísticas de las fortalezas
 
 | Estadística | Valor |
-|-------------|-------|
-| PV | 2.500 |
-| Guardias Máximos | 3 |
+|------|-------|
+| PV | 2500. Criadero de peste 2200, Cuartel acorazado 3200, Campamento de asedio 3800 |
+| Guardias máximos | 3 |
 | Reposición de guardias | Uno cada 30 segundos hasta el máximo |
-| Robo de Oro | 5g × (1 + luck ÷ 10) |
-| Daño de Ataque | 8 + ATK/4 |
-| Enfriamiento de Robo | 9 segundos |
+| Robo de oro | 5 de oro × (1 + suerte ÷ 10) |
+| Daño de ataque | 8 + ATQ/4 por cada golpe a los muros |
+| Espera entre robos | 9 segundos |
 
-## Reglas de Aparición de Fortalezas
+## Reglas de aparición de fortalezas
 
 | Regla | Valor |
-|-------|-------|
-| Distancia Mínima del Castillo | 60 casillas |
-| Distancia Mínima Entre Fortalezas | 30 casillas |
-| Cantidad Predeterminada | 3 (ajustable en la configuración de dificultad) |
+|------|-------|
+| Distancia mínima al castillo | 60 casillas |
+| Distancia mínima entre fortalezas | 30 casillas |
+| Cantidad normal | 3 (se cambia en los ajustes de dificultad) |
 
-## Grupos de Facción
+## Grupos de facción
 
-Las fortalezas se agrupan por facción. En el modo libre, puedes seleccionar facciones específicas:
+En el Modo libre puedes elegir qué facciones aparecen:
 
-| Facción | Fortalezas Incluidas |
+| Facción | Fortalezas que incluye |
 |---------|---------------------|
-| **Slime** | Poza de Slimes, Criadero de peste, Ciénaga del Escupidor |
+| **Limo** | Poza de Limos, Criadero de peste, Ciénaga del Escupidor |
 | **Goblin** | Campamento Goblin, Fortaleza Goblin, Atalaya Goblin, Campamento de Guerra Orco, Choza del Chamán |
 | **No-muerto** | Cementerio, Castillo No-muerto, Santuario Oscuro, Cripta del Nigromante, Túmulo Espectral, Círculo de Maleficios |
 | **Dragón** | Nido de Dragones |
@@ -166,7 +166,7 @@ Las fortalezas se agrupan por facción. En el modo libre, puedes seleccionar fac
 
 ## Sigue leyendo
 
-- [¿Por qué nadie acepta el encargo?](../gameplay/bounties.md)
+- [¿Por qué nadie acepta la misión?](../gameplay/bounties.md)
 - [¿Qué enemigo es más peligroso?](../gameplay/enemies.md)
 - [¿Por qué no llegan al objetivo?](maps.md)
 - [Wayward Crown](../index.md)

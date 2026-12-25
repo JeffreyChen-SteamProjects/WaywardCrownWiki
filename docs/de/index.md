@@ -5,7 +5,7 @@ description: "Wo braucht dein Reich Hilfe?"
 
 ## Wo braucht dein Reich Hilfe?
 
-Baue zuerst eine Kaserne und setze eine Erkundungsflagge. Wähle unten die Frage, die zu deiner Lage passt.
+Du baust die Stadt. Wohin die Helden gehen, entscheiden sie selbst. Bist du neu, fang mit dem Tutorial an. Danach findest du hier deine Frage.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
@@ -34,9 +34,9 @@ Baue zuerst eine Kaserne und setze eine Erkundungsflagge. Wähle unten die Frage
 - **[Wo kaufe ich Forschung?](systems/research.md)** · Forschung und Fähigkeiten
 - **[Welche Entscheidung hat Zeit?](systems/events.md)** · Zufallsereignisse
 
-## Karten- und Kampagnen-Editor
+## Karten- und Kampagneneditor
 
-- **[Wie baue ich eine spielbare Karte?](development/editors.md)** · Karten- und Kampagnen-Editor
+- **[Wie baue ich eine spielbare Karte?](development/editors.md)** · Karten- und Kampagneneditor
 - **[Wie teste ich meine erste Mission?](development/creator-tutorial.md)** · Ersteller-Tutorial
 - **[Warum sehe ich keine Änderungen?](development/plugins.md)** · Plugin-Entwicklung
-- **[Wie wechsle ich die Sprache?](development/i18n.md)** · Internationalisierung
+- **[Wie wechsle ich die Sprache?](development/i18n.md)** · Lokalisierung

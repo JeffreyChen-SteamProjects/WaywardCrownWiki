@@ -1,15 +1,11 @@
 ---
-title: "Karten- und Kampagnen-Editor"
+title: "Karten- und Kampagneneditor"
 description: "Wie baue ich eine spielbare Karte?"
 ---
 
 ## Wie baue ich eine spielbare Karte?
 
-1. Wähle ein Vorhaben, dann klicke ein Feld an oder ziehe über die Karte.
-
-2. Wähle eine Dekoration zum Platzieren oder ziehe und lasse los, um Straßen zu gestalten. Nutze Auswählen → Verschieben zum Umsetzen. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration, Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, ohne neue Straßen zu löschen. Der Karteneditor teilt diese Werkzeuge; dort gesetzte Dekorationen haben keinen Erstattungswert.
-
-3. Kamera: Rechte Maustaste gedrückt halten und ziehen zum Schwenken. Mausrad drehen zum Zoomen.
+Setze die Burg und lass einen Weg vom Burgtor zum Ziel frei. Speichere die Karte und spiele sie. Kommt ein Held bis neben das Ziel, füge Dekoration, Truhen und weitere Feinde hinzu.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
@@ -17,29 +13,36 @@ description: "Wie baue ich eine spielbare Karte?"
 
 </nav>
 
+1. Wähle einen Pinsel, dann klicke ein Feld an oder ziehe über die Karte.
+
+2. Für Dekorationen und Straßenstile benutzt du die Werkzeuge unten unter *Stadtverschönerung*.
+
+3. Halte die rechte Maustaste gedrückt und ziehe, um die Karte zu verschieben. Mit dem Mausrad zoomst du.
+
 ## Karteneditor
 
-Die Schaltfläche **Karteneditor** oben in **Creator & Steam Workshop** (Hauptmenü) öffnet den Editor mit einer neuen Karte; die Schaltflächen daneben öffnen „Karten & Kampagnen“ und die „Plugin-Verwaltung“, und der Arbeitsbereich funktioniert auch ohne Steam. Gespeicherte Karten werden im Tab „Karten“ der Kartenverwaltung aufgelistet, gespielt, bearbeitet, importiert und exportiert; die Kartenverwaltung öffnet die Schaltfläche **Kampagnen** im Hauptmenü.
+Öffne im Hauptmenü **Erstellen & Steam Workshop** und klicke oben auf **Karteneditor**. Er beginnt mit einer neuen Karte und geht auch ohne Steam. **Karten & Kampagnen** daneben zeigt im Tab **Karten** deine gespeicherten Karten. Dort kannst du sie spielen, bearbeiten, importieren und exportieren.
 
-
-Einzelkarten und Kampagnen teilen Ziele, Niederlagen, Auslöser und bis zu drei alternative Siegespläne mit je vier Bedingungen. Speichern und Öffnen bewahren die Regeln; Rückgängig erhält feste Schutzobjekt-IDs. Fehlende Ziele und zyklische Wellen verhindern das Überschreiben.
+Karten und Kampagnenlevel haben dieselben Ziele, Niederlagebedingungen und Auslöser. Jede Karte und jedes Level kann bis zu drei alternative Siegpläne haben, mit bis zu vier Bedingungen je Plan. Speichern geht nicht, wenn ein Schutzziel fehlt oder Wellen sich gegenseitig in einer Schleife starten.
 
 ### Funktionen
 
-- **Geländemalerei** — Wähle einen Geländetyp und male ihn mit einem Pinsel (Größe 1 – 20) auf die Karte, oder fülle einen Bereich mit der Füllfunktion
-- **Gebäude und Einheiten** — Platziere Spielergebäude, Helden der Krone, feindliche Festungen, Monster und Schatztruhen, verschiebe die Burg oder radiere. Der Editor verlangt nur freien Boden: Was ein Königreich erst mit einer Burgstufe, einem Weg der Burg oder der Freigabe eines Levels bauen dürfte, lässt sich frei platzieren. Die Straße ist ein Gelände, kein Gebäude
-- **Zufallskarte** — Erzeuge eine zufällige Karte als Ausgangspunkt
-- **Rückgängig / Wiederholen** — Bis zu 30 Schritte (Ctrl+Z / Ctrl+Y); die Schaltflächen sind ausgegraut, wenn es nichts rückgängig zu machen oder zu wiederholen gibt, und eine andere Kartengröße beginnt eine leere Karte, die alte bleibt ein Rückgängig entfernt
-- **Tasten und Rückmeldung** — E wählt Löschen, F schaltet Füllen ein oder aus, [ und ] machen den Pinsel kleiner und größer, und Ctrl+S speichert; der Tooltip jeder Pinsel-Schaltfläche sagt, was sie tut. Sie lassen sich unter Einstellungen > Tasten in einer eigenen Gruppe ändern; die Tasten des Spiels werden getrennt davon geprüft, sodass eine Taste im Spiel ein Zauber und im Editor ein Pinsel sein kann. Eine abgelehnte Platzierung nennt ihren Grund in der Statuszeile, pro Feld kommt nur eine Truhe oder ein Monster, wie lang man auch zieht, und Löschen reicht so weit, wie der Pinsel malt (Größe 1 ist ein Feld). Das Speichern meldet sich in der Statuszeile, und **Testspiel** speichert die Karte zuerst.
-- **Karteneinstellungen** — Größe (100 – 1000 Felder pro Seite), Name, Autor und weitere Angaben, Startgold und eine Siegbedingung
-- **Speichern/Laden** — Speichere die Karte unter ihrem Namen; Schließen, Esc und Neu fragen vor dem Verwerfen ungespeicherter Änderungen (Speichern / Verwerfen / Abbrechen), und das Verwerfen einer nie gespeicherten Kampagne entfernt ihren Ordner wieder
-- **Objekte…** — Bearbeite im Objekteditor Heldenklassen, Monster, Gebäude, Festungen und Bosse in einem eigenen Inhaltspaket. Die Schaltfläche listet deine Pakete und **Neues Inhaltspaket…** auf und braucht keine gespeicherte Karte. Ein Paket ist ein eigenständiges Plugin; beim Speichern wird der Inhalt neu geladen, sodass sich das Definierte sofort platzieren lässt. Eine Karte oder Kampagne setzt ein Paket erst voraus, wenn sie mit etwas aus diesem Paket darauf gespeichert wird
-- **Testspiel** — Startet die gespeicherte Karte oder die Kampagne am gerade bearbeiteten Level in einem eigenen Spiel, mit den Inhaltspaketen, die sie voraussetzt, und sonst nichts von dir
-- **Auslöser** — Der Auslöser-Editor nennt Bedingungen, Aktionen und ihre Eingabefelder in der Sprache des Spiels. **Auf der Karte wählen** blendet ihn aus, bis du ein Feld anklickst, dessen Spalte und Zeile er einträgt, und Abbrechen fragt nach, bevor es deine Änderungen verwirft.
-- **Auf der Karte zeichnen** — Im Editor der Lagererweiterung blendet **Zone auf der Karte ziehen** ihn aus, bis du zwei Ecken auf der Karte anklickst, und die in seiner Tabelle gewählte Zone nimmt dieses Rechteck an. Auf dem Reiter Karte einer Kampagne setzt ein Klick in die Vorschau den in der Tabelle gewählten Knoten an die angeklickte Stelle, und die Vorschau wird neu gezeichnet.
-- **Bereiche** — Die Pinsel und die Regeln der Karte (oder die Kampagne) sind Bereiche mit Reitern neben der Karte: Ziehe einen auf die andere Seite oder aus dem Fenster, schließe ihn und hole ihn mit **Bereiche** zurück. Gelände, Gebäude, Festungen und Bosse wählst du nach ihrem Bild, und der Editor und die Fenster, die er öffnet (der Objekteditor, der Trigger-Editor, die Kartendetails), lassen sich maximieren
+- **Gelände malen**: Male ein Gelände mit einem Pinsel der Größe 1 – 20 oder fülle eine ganze Fläche.
+- **Gebäude und Einheiten**: Platziere Gebäude, Helden, feindliche Festungen, Monster und Schatztruhen, verschiebe die Burg oder lösche etwas. Der Editor verlangt nur freien Boden: Burgstufe, Burgpfad und Freischaltungen spielen hier keine Rolle. Straßen sind ein Gelände, kein Gebäude.
+- **Die Seite eines Helden**: Wähle neben der Klasse auch Krone, Verbündet, Neutral oder Feindlich.
+- **Gelände zufällig generieren**: Beginne mit einer zufälligen Karte.
+- **Rückgängig / Wiederholen**: Bis zu 30 Schritte (Strg+Z / Strg+Y). Änderst du die Kartengröße, beginnt eine leere Karte. „Rückgängig“ holt die alte zurück.
+- **Tasten**: E nimmt den Radierer, F schaltet „Füllen“ an oder aus, [ und ] machen den Pinsel kleiner und größer, und Strg+S speichert. Die ersten vier änderst du unter „Einstellungen > Tasten“. Sie dürfen dieselben sein wie Tasten im Spiel.
+- **Platzieren und Löschen**: Passt etwas nicht auf die Stelle, steht der Grund in der Statuszeile. Auf ein Feld passt eine Truhe oder ein Monster. Der Radierer ist so breit wie der Pinsel (Größe 1 ist ein Feld).
+- **Karteneinstellungen**: Größe (100 – 1000 Felder pro Seite), Name, Autor und weitere Angaben, Startgold und eine Siegbedingung.
+- **Speichern/Laden**: Die Karte wird unter ihrem Namen gespeichert. Schließen, Esc und „Neu“ fragen zuerst nach ungespeicherten Änderungen. Verwirfst du eine Kampagne, die du nie gespeichert hast, wird auch ihr Ordner gelöscht.
+- **Objekte…**: Bearbeite Heldenklassen, Monster, Gebäude, Festungen und Bosse in einem eigenen Inhaltspaket. Wähle eins deiner Pakete oder **Neues Inhaltspaket…**. Hast du das Paket gespeichert, kannst du seinen Inhalt platzieren. Eine Karte oder Kampagne braucht ein Paket erst, wenn beim Speichern etwas daraus auf ihr steht.
+- **Testspiel**: Speichert die Karte und startet sie in einem eigenen Spiel, nur mit den Inhaltspaketen, die sie braucht. Bei einer Kampagne startet das Level, das du gerade bearbeitest.
+- **Auslöser**: **Auf der Karte wählen** blendet den Editor für Auslöser aus. Klicke ein Feld an, dann werden Spalte und Zeile eingetragen. „Abbrechen“ fragt, bevor deine Änderungen verloren gehen.
+- **Auf der Karte zeichnen**: Wähle im Editor der Lagererweiterung eine Zone in der Tabelle, drücke **Zone auf der Karte ziehen** und klicke zwei Ecken an. Im Karten-Tab einer Kampagne wählst du einen Knoten in der Tabelle und klickst in die Vorschau, um ihn dorthin zu verschieben.
+- **Fenster**: Zieh ein Fenster auf die andere Seite oder ganz heraus, oder schließe es. **Fenster** holt es zurück.
 
-Eine Karte enthält die Helden und Monster, die du platzierst: Sie stehen dort, wenn das Spiel beginnt. Im Lauf des Spiels werden weitere Helden rekrutiert und weitere Monster erscheinen.
+Helden und Monster, die du platzierst, sind von Spielbeginn an da. Es werden trotzdem weitere Helden angeworben, und es erscheinen weitere Monster.
 
 ### Geländetypen
 
@@ -47,78 +50,68 @@ Eine Karte enthält die Helden und Monster, die du platzierst: Sie stehen dort, 
 
 ### Was eine Karte enthält
 
-Eine gespeicherte Karte enthält:
-
-- Ihr Gelände
-- Ihre Höhen
-- Gebäude, feindliche Festungen, Schatztruhen sowie die platzierten Helden und Monster
-- Position der Burg
-- Kartenangaben, Startgold und Siegbedingung
+Eine gespeicherte Karte enthält das Gelände und seine Höhen, die Position der Burg, alles, was du platziert hast, die Angaben zur Karte, das Startgold und die Siegbedingung.
 
 ## Kampagnen-Editor
 
-Kampagnen werden im Tab „Kampagnen“ der Kartenverwaltung (Schaltfläche **Kampagnen** im Hauptmenü) erstellt, geöffnet, importiert und exportiert. Beim Öffnen einer Kampagne startet der Karteneditor mit einem Kampagnenbereich, sodass du die Karte und die Einstellungen jedes Levels an einem Ort bearbeitest.
+Unter **Karten & Kampagnen** kannst du im Tab **Kampagnen** Kampagnen anlegen, öffnen, importieren und exportieren. **Eigene Kampagnen** → **Dateien verwalten…** im Hauptmenü führt auch dorthin. Öffnest du eine Kampagne, startet der Karteneditor mit einem Fenster für die Kampagne. Dort bearbeitest du Karte und Einstellungen jedes Levels.
 
 ### Funktionen
 
-- **Level-Reihenfolge** — Level mit den Pfeilschaltflächen nach oben und unten verschieben
-- **Siegbedingungen** — Siegbedingungen für jedes Level festlegen, einschließlich des Festungstyps für *Jedes Bauwerk einer Art zerstören*
-- **Handlungstext** — Einleitungs- und Abschlusstext festlegen
-- **Startressourcen** — Das Anfangsgold für jedes Level festlegen
-- **Übernahme** — Gold, Helden und Forschung aus dem vorherigen Level behalten
-- **Gebäudebeschränkungen** — Einschränken, welche Gebäudetypen der Spieler nutzen darf
-- **Auslöser** — Skriptnachrichten und Gebäudefreischaltungen für ein Level
-- **Königreichsfelder** — Burgstufe des Levels zu Beginn, Zeitlimit, der Rat der Besprechung und bis zu zwei optionale Funde
-- **Weitere Ziele und Niederlagen** — Mehr Siegbedingungen, jede erforderlich oder optional, und mehr Arten zu verlieren (gefallene Helden, verlorene Gebäude oder Karawanen), in zwei Tabellen mit Hinzufügen und Entfernen
-- **Herkunft des Ziels** — Unter einem Siegziel steht, ob der Boss auf der Karte platziert oder von einem Auslöser gestartet wird und ob der Festungstyp vom Spiel oder einem Plugin stammt und wie viele auf der Karte stehen; das Ziel eines weiteren Ziels sagt dasselbe im Tooltip
+- **Reihenfolge der Level**: Verschiebe Level mit den Pfeilen nach oben und unten.
+- **Siegbedingungen**: Lege für jedes Level eine fest. *Alle Gebäude einer Art zerstören* braucht dazu eine Art von Festung.
+- **Story-Text**: Schreib Einleitung und Schlusstext.
+- **Startgold**: Lege das Startgold jedes Levels fest.
+- **Übernahme**: Behalte Gold, Helden und Forschung aus dem vorigen Level.
+- **Freigeschaltete Gebäude**: Wähle, welche Gebäude man benutzen darf.
+- **Auslöser**: Zeige im Laufe eines Levels Nachrichten und schalte Gebäude frei.
+- **Königreich**: Lege die Burgstufe zu Beginn, das Zeitlimit, die Briefing-Hinweise und bis zu zwei optionale Funde fest.
+- **Zusatzziele und Niederlagen**: Füge weitere Siegbedingungen hinzu, jede als Pflicht oder freiwillig. Dazu kommen weitere Arten zu verlieren: gefallene Helden, verlorene Gebäude oder verlorene Karawanen.
+- **Herkunft des Ziels**: Unter einem Siegziel steht, ob der Boss auf der Karte platziert ist oder durch einen Auslöser kommt. Bei einer Art von Festung steht dort, ob sie aus dem Spiel oder einem Plugin stammt und wie viele auf der Karte sind. Bei einem Zusatzziel siehst du das, wenn du auf sein Ziel zeigst.
 
 ### Siegbedingungsoptionen
 
-Die Editoren führen sie mit ihrem Namen in deiner Sprache auf.
-
 | Siegbedingung | Beschreibung |
-|-----|-------------|
-| **Kein Ziel** | Freier Modus, keine Siegbedingung |
-| **Jedes feindliche Bauwerk zerstören** | Alle feindlichen Festungen zerstören |
-| **Eine Zeit lang überleben** | Eine bestimmte Zeitspanne überleben |
-| **Gold ansammeln** | Eine bestimmte Menge Gold ansammeln |
-| **Jedes Bauwerk einer Art zerstören** | Einen bestimmten Festungstyp zerstören |
-| **Die Burg eine Zeit lang halten** | Die Burg für eine bestimmte Zeitspanne verteidigen |
-| **Jede Truhe öffnen** | Alle Schatztruhen einsammeln |
-| **Einen benannten Boss besiegen** | Einen benannten Boss besiegen, der auf der Karte steht oder von einem Auslöser gestartet wird |
-| **Karawanen-Rundreisen abschließen und alle feindlichen Bauwerke zerstören** | Eine Anzahl Karawanenrunden gelingen lassen und alle feindlichen Festungen zerstören |
-| **Mit Beute aus einem Verlies zurückkehren** | Eine Gruppe eine Anzahl Male mit ihren Funden aus einem Verlies zurückbringen |
-| **Alle Pflichtaufgaben erfüllen** | Gewonnen, sobald jede Aufgabe erledigt ist, die die Auslöser des Levels stellen |
+|------|-------------|
+| **Kein Ziel** | Freies Spiel, es gibt nichts zu gewinnen |
+| **Alle feindlichen Gebäude zerstören** | Zerstöre jede feindliche Festung |
+| **Eine Zeit lang überleben** | Überlebe die eingestellte Zeit |
+| **Gold ansammeln** | Spare die eingestellte Menge Gold an |
+| **Alle Gebäude einer Art zerstören** | Zerstöre jede Festung einer Art |
+| **Die Burg eine Zeit lang halten** | Verteidige die Burg für die eingestellte Zeit |
+| **Alle Truhen öffnen** | Öffne jede Schatztruhe |
+| **Einen Boss besiegen** | Besiege einen Boss, der auf der Karte steht oder durch einen Auslöser kommt |
+| **Karawanenfahrten schaffen und alle feindlichen Gebäude zerstören** | Lass dir die eingestellte Zahl an Karawanenrundfahrten bezahlen und zerstöre jede feindliche Festung |
+| **Mit Beute aus einem Verlies zurückkehren** | Bring eine Gruppe so oft wie eingestellt mit Beute aus einem Verlies zurück |
+| **Alle Pflichtaufgaben erfüllen** | Erledige jede Aufgabe, die die Auslöser des Levels stellen |
 
 ### Was eine Kampagne enthält
 
-Eine Kampagne hält ihren Namen, Autor und ihre Beschreibung, die Einstellungen jedes Levels und je eine Karte für jedes Level zusammen in einem eigenen Ordner; die Kartenverwaltung exportiert und importiert sie als Ganzes.
+Eine Kampagne hat einen eigenen Ordner mit Name, Autor, Beschreibung, den Einstellungen der Level und einer Karte für jedes Level. „Karten & Kampagnen“ exportiert und importiert den ganzen Ordner.
 
 ## Eigene Inhalte teilen
 
-- Karten und Kampagnen werden über Export und Import der Kartenverwaltung geteilt
-- Eine importierte Karte steht im Tab „Karten“ und lässt sich im Hauptmenü spielen
-- Eine importierte Kampagne steht im Tab „Kampagnen“ und unter den Kampagnen des Hauptmenüs
-- Läuft das Spiel über Steam, stellt **Im Workshop veröffentlichen** in der Kartenverwaltung eine eigene Karte oder Kampagne in den Steam Workshop, und abonnierte erscheinen in ihren Listen mit der Markierung [Workshop]. Steam hält sie aktuell, deshalb lassen sie sich nicht bearbeiten, umbenennen oder löschen; **Duplizieren** erstellt eine eigene Karte
-- Ein Inhaltspaket wird für sich allein installiert: Veröffentliche es oder gib sein ZIP einzeln weiter, und wer es installiert, findet seine Klassen, Monster, Gebäude und Festungen in den eigenen Spielen, ganz ohne Karte. Eine Karte oder Kampagne, die etwas aus einem Paket platziert, setzt dieses Plugin voraus: Veröffentliche das Paket zuerst (das Veröffentlichungsfenster schlägt dann das Workshop-Objekt des Pakets als erforderliches Objekt vor)
+- Benutze **Importieren** und **Exportieren** unter **Karten & Kampagnen**. Importierte Karten stehen im Tab **Karten**. Importierte Kampagnen stehen im Tab **Kampagnen** und im Hauptmenü unter **Eigene Kampagnen**.
+- Willst du eine Karte oder Kampagne in den Steam Workshop stellen, starte das Spiel über Steam und klicke unter **Karten & Kampagnen** auf **Im Workshop veröffentlichen**.
+- Einträge, die du abonniert hast, sind mit [Workshop] markiert. Steam hält sie aktuell. Deshalb kannst du sie nicht bearbeiten, umbenennen oder löschen. **Duplizieren** macht eine eigene Kopie daraus.
+- Ein Inhaltspaket kannst du auch allein teilen: Veröffentliche es oder verschicke seine ZIP-Datei. Wer es installiert, hat seine Klassen, Monster, Gebäude und Festungen in den eigenen Spielen, ganz ohne Karte.
+- Eine Karte oder Kampagne, die etwas aus einem Paket benutzt, braucht dieses Paket. Veröffentliche das Paket zuerst. Dann schlägt das Fenster zum Veröffentlichen seinen Workshop-Eintrag als benötigten Eintrag vor.
 
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Stadtverschönerung
 
 **Werkzeuge**
 
-Sechzehn Dekorationen kosten pauschal 10, 25 oder 50 Gold pro Stück. Acht Straßenstile sind kostenlos. Verschieben, Drehen und Umfärben kosten nichts; beim Entfernen wird die Hälfte des Kaufpreises pro Objekt abgerundet erstattet.
+Es gibt 16 Dekorationen zum festen Preis von 10, 25 oder 50 Gold. Wegweiser mit Laterne und Taubenschlag kosten 10 Gold, Erntewagen und Messingarmillarsphäre 25 Gold. Diese vier lassen sich drehen. Die acht Straßenstile sind kostenlos, Verschieben, Drehen und Umfärben auch. Beim Entfernen gibt es den halben Preis zurück, abgerundet.
 
-Dekoration: keine Dienste, Kollision, Einkünfte oder Kampfboni, aber jedes Stück sieht ein wenig um sich herum. Verschieben und Drehen sind kostenlos.
+Dekorationen sind nur fürs Auge. Sie versperren nichts und bringen weder Einnahmen noch Kampfkraft, aber jede sieht ein Stück um sich herum. Verschieben und Drehen kosten nichts.
 
-Brunnen, Gärten und Glockentürme erscheinen mit Symbol und Preis unter Stadtverschönerung → Dekorationen. Bei Auswahl gelten die normale Gebäudeplatzierung sowie bisherige Effekte, Preise und Freischaltregeln. Die Standardstraße findest du unter Kostenlose Straßen.
+Brunnen, Gärten und Glockentürme findest du mit Symbol und Preis unter Stadtverschönerung → Dekorationen. Du platzierst sie wie jedes Gebäude. Wirkung, Preis und Freischaltung sind gleich geblieben. Die normale Straße steht unter „Kostenlose Wege“.
 
-Wähle eine Dekoration zum Platzieren oder ziehe und lasse los, um Straßen zu gestalten. Nutze Auswählen → Verschieben zum Umsetzen. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration, Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, ohne neue Straßen zu löschen. Der Karteneditor teilt diese Werkzeuge; dort gesetzte Dekorationen haben keinen Erstattungswert.
+Wähle eine Dekoration und klick auf den Boden. Straßen ziehst du und lässt los. Mit gehaltener rechter Maustaste verschiebst du jederzeit die Ansicht. Auswählen → Verschieben versetzt, was schon steht. R dreht, Esc bricht ab, Entf entfernt die gewählte Dekoration. Strg+Z / Strg+Y machen Straßenstile rückgängig oder stellen sie wieder her, neue Straßen bleiben. Der Karteneditor hat dieselben Werkzeuge. Für Dekorationen des Autors gibt es nichts zurück.
 
-Kostenlose Straßenstile behalten das normale Straßentempo. Zum Bemalen ziehen und loslassen; das Entfernen eines Stils erhält die Straße. Oberflächen passen sich Hängen und Geländehöhen an.
+Straßenstile sind kostenlos und ändern das Tempo nicht. Ziehen und loslassen, um sie aufzutragen. Entfernst du einen Stil, bleibt die Straße. Straßen folgen dem Gelände.
 <!-- town-beautification:end -->
-
-Der Heldenpinsel wählt Krone, Freundlich, Neutral oder Feindlich getrennt von der Klasse; gespeicherte Karten und Rückgängig/Wiederholen behalten diese Zugehörigkeit.
 
 ## Weiterlesen
 

@@ -5,95 +5,131 @@ description: "¿Cómo pruebo mi primera misión?"
 
 ## ¿Cómo pruebo mi primera misión?
 
-**Ejemplo Frostfang (paquete de contenido + mapa)** → **Validar contenido** → **Prueba de juego**
+Copia un ejemplo y deja una sola condición de victoria. Haz algo que no debería ganar y luego cumple el objetivo. Si solo ganas con lo segundo, añade otra oleada.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Editores de Mapas y Campañas](editors.md)  ·  [Desarrollo de Plugins](plugins.md)  ·  [Internacionalización](i18n.md)
+[Editor de mapas y campañas](editors.md)  ·  [Desarrollo de plugins](plugins.md)  ·  [Localización](i18n.md)
 
 </nav>
 
-Revisa los archivos y el destino. Nada se envía a Steam hasta que pulses Enviar publicación.
+**Ejemplo Frostfang (paquete de contenido + mapa)** → **Validar contenido** → **Probar**
 
-Cada plantilla empieza en **Creador y Taller de Steam** (menú principal, gestor de mapas o gestor de plugins) y sigue el mismo camino de **Nuevo proyecto** a un elemento privado del Workshop. Solo el último paso necesita Steam.
+Empieza en **Creación y Steam Workshop** (menú principal, gestor de mapas o gestor de plugins). Solo hace falta Steam para publicar.
 
 ## Los pasos comunes
 
-1. **Nuevo proyecto**: elige una plantilla, un nombre y una carpeta. El diálogo muestra dónde irá el proyecto antes de escribir nada.
-2. **Editar proyecto**: un plugin se abre en el editor de plugins; un mapa o una campaña se abre con **Abrir editor de mapas / campañas**, en una ventana propia que solo carga lo que el proyecto requiere. Guarda antes del siguiente paso: las comprobaciones, las pruebas y la publicación usan los archivos guardados.
-3. **Validar contenido**: cada problema dice dónde está; un doble clic abre el editor ahí.
-4. **Prueba de juego**: una partida aparte solo con este proyecto y lo que requiere. Su informe lista lo que se cargó y, mientras se ejecuta, el tiempo de tick, la memoria y el atlas de sprites, calificados de bien a demasiado alto.
-5. **Exportar…**: un ZIP o una carpeta con el mismo ID de proyecto, para guardarlo o compartirlo.
-6. **Publicar en Workshop**: con Steam abierto, elige **Privado** para una primera prueba y luego **Verificar y revisar** y **Presentar publicación**. Publicar no prueba la carga: busca el elemento en **Explorar el taller**, usa **Suscríbete** y síguelo en **Suscripciones** hasta que esté disponible.
+1. **Nuevo proyecto**: elige una plantilla, un nombre y una carpeta. La ventana muestra dónde irá el proyecto.
+2. **Editar proyecto**: cámbialo y guarda. La validación, las pruebas y la publicación usan los archivos guardados.
+   - Un plugin se abre en el editor de plugins.
+   - Un mapa o una campaña se abre con **Abrir editor de mapas / campañas**, en su propia ventana y solo con el contenido que necesita el proyecto.
+3. **Validar contenido**: cada problema dice dónde está. Haz doble clic en uno para abrir el editor allí.
+4. **Probar**: una partida aparte solo con este proyecto y lo que necesita. El informe dice qué se cargó. Mientras el juego está abierto, también califica el tiempo de tick, la memoria y el atlas de sprites, de bien a demasiado alto.
+5. **Exportar…**: guarda un ZIP o una carpeta para conservarlo o compartirlo. El ID del proyecto no cambia.
+6. **Publicar en el Workshop**: abre Steam primero.
+   - Elige **Privado** para la primera prueba.
+   - Haz clic en **Comprobar y revisar** y luego en **Enviar publicación**. Antes de eso no se envía nada a Steam.
+   - Publicar no prueba si el elemento se carga. Búscalo en **Explorar el Workshop**, haz clic en **Suscribirse** y espera a que **Suscripciones** lo muestre como disponible.
 
 ## Ejemplo Frostfang (un paquete de contenido terminado y su mapa)
 
-La plantilla es un ejemplo terminado para desmontar: un paquete de contenido con una clase de héroe (el Guardián de la Escarcha), un monstruo (el Yeti de Escarcha), el salón que recluta la clase, la guarida de la que sale el monstruo, dos habilidades, una investigación y un jefe con nombre, cada uno con su propia imagen y sonido, y un mapa que requiere el paquete y se gana derrotando al jefe. La misma ventana ofrece también un ejemplo terminado para otras categorías del Workshop, cada uno como **Ejemplo: <categoría>** (entre ellos un mapa, una campaña, una historia, un conjunto de desafíos y paquetes de investigación, de eventos y de un idioma): se copia como proyecto tuyo, para jugarlo, desmontarlo y cambiarlo.
+- El paquete tiene una clase de héroe (el Guardián de la Escarcha), un monstruo (el Yeti de Escarcha), el edificio que recluta la clase, la guarida de la que sale el monstruo, dos habilidades, una investigación y un jefe con nombre. Cada uno tiene su imagen y su sonido.
+- El mapa necesita el paquete. Se gana derrotando al jefe.
+- **Nuevo proyecto** tiene ejemplos terminados de otras categorías del Workshop, llamados **Ejemplo:** y la categoría. Cada uno se copia como un proyecto tuyo.
 
-1. Abre el mapa en el editor de terreno y pulsa **Objetos…** para ver cómo cada definición se basa en una del juego; cambia un número o un nombre, guarda y coloca el resultado en el mapa.
-2. Pulsa **Probar** para jugar el mapa con el paquete y nada más de lo tuyo (primero guarda el mapa).
-3. Publica primero el paquete y luego el mapa: la ventana de publicación sugiere el elemento de Workshop del paquete como elemento requerido.
+1. Abre el mapa en el editor de terreno y pulsa **Objetos…** para ver en qué definición del juego se basa cada una. Cambia un número o un nombre, guarda y coloca el resultado en el mapa.
+2. Pulsa **Probar**. Guarda el mapa y lo juega con el paquete y sin nada más de lo tuyo.
+3. Publica primero el paquete y luego el mapa. La ventana de publicación propone el elemento del paquete en el Workshop como elemento necesario.
 
 ## Mapa
 
-La plantilla es un mapa de 32×32 con un castillo, un cofre de 100 de oro dos casillas al este, 500 de oro inicial y una victoria al recoger los cofres.
+Un mapa de 32×32 con un castillo, un cofre de 100 de oro dos casillas al este y 500 de oro inicial. Se gana recogiendo los cofres.
 
-1. Pinta el terreno y coloca edificios, fortalezas y cofres en el editor de terreno, y guarda.
-2. **Validar contenido** avisa de una fortaleza, un cofre o un jefe al que los héroes no llegan desde el castillo.
-3. Versión: sube **Versión del proyecto** cada vez que publiques un cambio. Las partidas guardadas con la versión anterior conservan una copia de ella.
+1. En el editor de terreno, pinta terreno y coloca edificios, fortalezas y cofres. Guarda.
+2. **Validar contenido** avisa si los héroes no pueden llegar desde el castillo a una fortaleza, un cofre o un jefe.
+3. Sube la **Versión del proyecto** cada vez que publiques un cambio. Las partidas guardadas con la versión anterior conservan una copia de ella.
 
 ## Campaña
 
-La plantilla son dos niveles, cada uno con su propio mapa con el mismo castillo y cofre; el archivo de campaña los ordena y da a cada uno un título, texto de historia y oro inicial.
+Dos niveles, cada uno con su mapa. Los dos mapas tienen el mismo castillo y el mismo cofre. El archivo de la campaña fija el orden y el título, la historia y el oro inicial de cada nivel.
 
-1. Abre el panel de campaña en el editor de terreno para ordenar niveles y fijar victorias, texto de historia, lo que se conserva y los disparadores.
-2. **Prueba de juego** puede empezar en cualquier nivel.
-3. Dependencias: si un nivel usa las unidades de un plugin, añade el proyecto de ese plugin en **Dependencias** con un rango de versiones como `>=1.0.0, <2.0.0`.
+1. Abre el panel de campaña en el editor de terreno. Fija el orden de los niveles, las victorias, la historia, lo que se hereda y los disparadores.
+2. **Probar** puede empezar en cualquier nivel.
+3. Si un nivel usa las unidades de un plugin, añade el proyecto de ese plugin en **Dependencias** con un rango de versiones como `>=1.0.0, <2.0.0`.
 
 ## Misión de reino (un nivel: informe, misiones, oleadas, jefe)
 
-La plantilla es un nivel de reino con un informe, una ciudad, una guarida, las banderas de Explorar, Matar y Defender de la corona, dos oleadas anunciadas, un jefe con nombre y un hallazgo opcional. Desmóntala nivel a nivel en el panel de campaña y luego sigue los pasos comunes.
+Un nivel de reino con un informe, un pueblo, una guarida, banderas «Explorar», «Matar» y «Defender» de la corona, dos oleadas anunciadas, un jefe con nombre y un hallazgo opcional. Ábrelo en el panel de campaña y sigue los pasos comunes.
 
-## Complemento
+## Plugin
 
-La plantilla tiene una clase de héroe, un enemigo, un edificio que recluta la clase, una fortaleza que envía al enemigo, una habilidad, una investigación, un evento, un jefe con nombre, una apariencia de casilla y un archivo de idioma inglés, todo bajo el espacio de nombres del propio proyecto.
+La plantilla tiene una clase de héroe, un enemigo, un edificio que recluta la clase, una fortaleza que envía al enemigo, una habilidad, una investigación, un evento, un jefe con nombre, un aspecto de casilla y un archivo de idioma en inglés. Todos usan el espacio de nombres del proyecto.
 
-1. Edita en la pestaña **Objetos**. La barra elige un tipo; cada definición aparece con el nombre y la imagen que le daría el juego, y la seleccionada se muestra en vista previa (un caminante camina). **Nuevo…** agrega una según aquello en que se basa y su nombre; su imagen y su sonido se eligen o se importan en sus propias filas; el formulario de propiedades muestra en gris los valores tomados de la definición base y marca al instante un valor fuera de los límites del juego. **Avanzado** muestra la fila que agrega por ID y el JSON de la definición. El nombre se da en cada idioma del plugin, en las filas de debajo (**Añadir idioma** le da otro al plugin); una senda del castillo tiene tablas para sus efectos y sus especialidades, y filas para sus demás textos.
-2. Recursos: la pestaña **Recursos** acepta archivos de imagen soltados en ella y muestra cada uno frente a los límites de tamaño y memoria. La apariencia de casilla de la plantilla usa `preview.png` como imagen de ejemplo; cámbiala ahí.
-3. Sustituciones: **Copiar del juego…** añade una copia completa de un personaje del juego con tu propio ID, que sustituye al original donde se usa. Una definición con un ID integrado (por ejemplo `SLIME` con base `SLIME`) cambia el limo del propio juego mientras el plugin está activo; **Perfiles de contenido** muestra qué sustitución gana.
-4. Versiones: **Versión del proyecto** es la versión propia del proyecto; **Versiones de juegos compatibles** es el rango de versiones del juego que acepta (`*` para cualquiera).
+1. Edita en la pestaña **Objetos**.
+   - Elige un tipo en la barra. Las definiciones salen con el nombre y la imagen que les da el juego, y la seleccionada se ve en la vista previa.
+   - **Nuevo…** añade una definición: elige en qué se basa y ponle nombre.
+   - Elige o importa la imagen y el sonido en las filas de la propia definición.
+   - En el formulario de propiedades, los valores en gris vienen de la definición base. Un valor fuera de los límites del juego se marca al momento.
+   - Cada idioma del plugin tiene una fila debajo del nombre. **Añadir idioma** añade uno al plugin.
+   - Una senda del castillo tiene tablas para sus efectos y especialidades, y filas para sus demás textos.
+   - **Avanzado** muestra la fila para añadir por ID y el JSON de la definición.
+2. Suelta archivos de imagen en la pestaña **Recursos**. Cada uno se muestra junto a los límites de tamaño y memoria. El aspecto de casilla de la plantilla usa `preview.png` como sprite de ejemplo; cámbialo aquí.
+3. Sustituye contenido del juego si lo necesitas.
+   - **Copiar del juego…** añade una copia completa de un personaje o edificio del juego con su ID original. Tu copia sustituye al original donde se use.
+   - Una definición con un ID del juego (por ejemplo `SLIME` con base `SLIME`) cambia el limo del juego mientras el plugin esté activado.
+   - **Perfiles de contenido** muestra qué plugin gana cuando varios sustituyen lo mismo.
+4. Fija las versiones. **Versión del proyecto** es la del propio proyecto. **Versiones del juego compatibles** es el rango de versiones del juego que acepta (`*` para cualquiera).
 
-## Tutorial de jefes (complemento + campaña de dos niveles)
+## Tutorial de jefes (plugin + campaña de dos niveles)
 
-La plantilla es una carpeta con un plugin y una campaña de dos niveles que lo requiere; el segundo nivel se gana derrotando al jefe con nombre del plugin.
+Una carpeta con un plugin y una campaña de dos niveles que lo necesita. El segundo nivel se gana derrotando al jefe con nombre del plugin.
 
-1. Las **Dependencias** de la campaña nombran el proyecto y la versión del plugin, así que una prueba lleva el plugin consigo.
-2. Publica primero el plugin y luego la campaña: la ventana de publicación sugiere el elemento del Workshop del plugin como elemento necesario.
-3. Sube la **Versión del proyecto** del plugin con cada cambio; deja el rango de la campaña lo bastante amplio para aceptarla.
+1. Las **Dependencias** de la campaña nombran el proyecto y la versión del plugin, así que en una prueba también se carga el plugin.
+2. Publica primero el plugin y luego la campaña. La ventana de publicación propone el elemento del plugin en el Workshop como elemento necesario.
+3. Sube la **Versión del proyecto** del plugin con cada cambio. Deja el rango de versiones de la campaña lo bastante amplio para aceptarla.
 
 ## Datos opcionales de ruinas
 
-Un mapa o un nivel de campaña puede tener hasta dos lugares de reliquia, creados en el editor de reliquias (**Ramas de reliquias**): cada uno es una baliza antigua, una tumba sellada o una estación perdida, situada sobre un edificio ya colocado en el mapa. Un lugar ofrece como máximo dos decisiones entre sus opciones fijas; cualquier otra cosa se rechaza. Descubrir no cobra ni inicia un plazo. Las partidas guardan las decisiones aceptadas, los costes, los reembolsos y las recompensas únicas.
+Un mapa o un nivel de campaña puede tener hasta dos ruinas. Se ponen en el editor de ruinas (**Opciones de ruinas**).
+
+- Una ruina es una almenara antigua, una tumba sellada o un puesto perdido, y va sobre un edificio que ya está en el mapa.
+- Ofrece dos decisiones como máximo, de entre sus opciones fijas. Cualquier otra cosa se rechaza.
+- Encontrar una ruina no cuesta nada ni pone plazo.
 
 ## Logística goblin opcional
 
-Un mapa o un nivel de campaña puede activar la expansión de guaridas goblin para hasta cuatro de sus tiendas goblin. El transportista debe llegar y un trabajador vivo construir el puesto. Convoyes, escoltas, defensores e incursiones comparten presupuesto: cuatro ciclos y 64 unidades nuevas por origen como máximo. Perder el puesto retrasa y debilita ataques sin salir; destruir la base detiene nueva producción pero deja unidades vivas y puestos opcionales. Los puestos no añaden objetivos obligatorios de bases. Una tienda que queda fuera mantiene sus incursiones habituales. Los transportistas llevan cajas distintivas, animaciones y sonidos propios, y solo aparecen en convoyes asignados. Tras explorarlos puedes ofrecer una recompensa por el transportista en movimiento. Matarlo pierde esa carga y retrasa la producción; los escoltas supervivientes permanecen en combate. Carga y recompensa se liquidan una sola vez; cancelar aplica las reglas habituales de reembolso. Los puestos muestran andamios, un cobertizo de suministros terminado y escombros propios. Un trabajador vivo construye el sitio atacable; sin terminar no genera defensores. Destruirlo retrasa ataques sin salir y devuelve la reunión a la base principal. Destruir la base detiene la producción pero conserva supervivientes y puestos aislados. Cada origen guarda un solo escombro decorativo, sin defensores ni objetivos de victoria adicionales.
+Un mapa o un nivel de campaña puede dejar que hasta cuatro de sus Campamentos Goblin construyan puestos avanzados. Los campamentos que no incluyas atacan como siempre.
 
-El formulario Expansión de guaridas sirve para mapas y campañas: elige hasta cuatro tiendas goblin, tiempos de protección, preparación, entrega, construcción, reunión y espera, ciclos, presupuesto compartido, escoltas y ocho rectángulos prohibidos por origen. Tiempos en segundos de juego, en pasos de 0,2. Aplicar actualiza el borrador; cancelar conserva los valores. Vaciar los orígenes del mapa desactiva la expansión. Desactivarla expresamente en el nivel prevalece sobre el mapa; en otro caso una lista vacía hereda sus ajustes. Orígenes duplicados o ausentes y zonas fuera del mapa se rechazan antes de guardar.
+Qué hacen los goblins:
 
-El límite compartido de puestos del mapa se ajusta de uno a cuatro. Un convoy para un sitio nuevo reserva su plaza antes de salir; al llenarse, otros orígenes esperan sin emitir unidades ni acumular incursiones. Un puesto huérfano vivo ocupa su plaza hasta ser destruido.
+- Un transportista de suministros y sus escoltas van andando al lugar. La obra empieza cuando llega el transportista, y hace falta un obrero vivo.
+- Los convoyes, las escoltas, los defensores y los ataques comparten un presupuesto de unidades: cuatro ciclos y 64 unidades nuevas por origen como máximo.
+- Los jugadores pueden poner una misión «Matar» sobre un transportista que hayan visto. Si lo matan, se pierde esa carga y se retrasa la producción. Sus escoltas siguen luchando.
+- Un puesto avanzado se puede atacar mientras lo construyen. No tiene defensores nuevos hasta que está terminado.
+- Destruir un puesto avanzado retrasa y debilita los ataques que aún no han salido. Vuelven a reunirse en la guarida principal.
+- Destruir la guarida principal para la producción. Las unidades vivas y los puestos avanzados se quedan.
+- Los puestos avanzados y sus restos no cuentan para la victoria.
 
-En habilidades con aviso de monstruos y jefes, un alcance de lanzamiento opcional (1–32 casillas) selecciona el objetivo; el radio sigue siendo el área de impacto. La muerte del lanzador cancela el aviso.
+Se configura en el formulario **Expansión de guaridas**, en el editor de mapas o en el de campañas:
 
-La capa de inteligencia de suministro enemigo muestra solo puntos y sitios observados. Producción, salud, tesoro y defensores de la base, etapa/progreso del puesto y posiciones del convoy guardan tiempos separados. Fuera de la vista conservan el último valor; obras o demoliciones ocultas no cambian la imagen conocida. Otro reconocimiento actualiza los datos. La ruta recuerda dieciséis puntos observados como máximo. Avisos sin duplicados tras cargar y briefing con las cuatro estrategias de presupuesto finito.
+- Elige hasta cuatro Campamentos Goblin que ya estén en el mapa.
+- Fija los tiempos de protección, preparación, entrega, construcción, reunión y espera, en segundos de juego y en pasos de 0,2.
+- Fija los ciclos, el presupuesto compartido de unidades y las escoltas.
+- Marca hasta ocho rectángulos prohibidos por origen.
+- Fija el límite de puestos avanzados del mapa, de uno a cuatro. Un convoy ocupa una plaza antes de salir, y el puesto avanzado la conserva hasta que lo destruyen. Si no hay plazas libres, los demás orígenes esperan y no envían unidades.
+- Vacía todos los orígenes de un mapa para desactivar la expansión.
+- Un nivel de campaña puede desactivar la expansión aunque su mapa la tenga activada. Si no la desactiva y su lista está vacía, usa los ajustes del mapa.
+- Los orígenes repetidos o que faltan, y los rectángulos fuera del mapa, se rechazan antes de guardar.
 
-El juego libre permite activar la expansión finita de tiendas goblin; está desactivada por defecto. Las partidas mixtas o goblin reservan una de las guaridas elegidas para una tienda y vinculan hasta cuatro existentes, sin aumentar el total. Otras razas no reciben fuentes nuevas. Las campañas usan la configuración del autor.
+Una habilidad con aviso de un monstruo o un jefe puede tener un alcance de lanzamiento (1–32 casillas) para elegir su objetivo. El radio sigue siendo la zona que golpea. Si muere quien la lanza, el aviso se cancela.
 
-Andamio, depósito y ruina tienen siluetas distintas y tela animada, inmóvil con movimiento reducido. El mensajero martilla solo durante trabajo real. Descubrir convoyes y observar obras, finalización o ruinas tiene iconos y sonidos propios; cambios ocultos y cargar no repiten avisos. Formularios compactos y panel de inteligencia permiten desplazamiento, también por teclado en el panel.
+La capa del mapa **Suministros enemigos** muestra las guaridas, los puestos avanzados, los convoyes y las rutas como el reino los vio por última vez, con dieciséis puntos por ruta como máximo. Si exploras otra vez, se actualiza.
+
+En el Modo libre, **Los goblins levantan puestos avanzados** está activado por defecto. Las campañas usan sus propios ajustes.
 
 ## Lo que una plantilla nunca tiene
 
-Una plantilla no tiene ningún ID real de elemento del Workshop, ninguna cuenta de Steam ni ninguna ruta absoluta: los ID de proyecto se crean nuevos en tu ordenador y cada archivo se nombra en relación con el proyecto.
+Una plantilla no tiene ningún ID real de elemento del Workshop, ninguna cuenta de Steam ni ninguna ruta absoluta. El ID del proyecto lo crea tu ordenador, y los nombres de archivo son relativos al proyecto.
 
 ## Sigue leyendo
 

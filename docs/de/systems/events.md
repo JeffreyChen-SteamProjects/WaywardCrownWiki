@@ -5,11 +5,7 @@ description: "Welche Entscheidung hat Zeit?"
 
 ## Welche Entscheidung hat Zeit?
 
-1. Zuerst offene Entscheidungen, darunter die Aufzeichnungen des Reiches. Oben nach Thema filtern, oder N für Reichsereignisse und J für das Protokoll drücken. Alle Pflichtaufgaben erfüllen
-
-2. Das Königreich hat eine aktive Belastung ausgelöst. Öffne den Reiter „Königreich“ (K) oder die Chronik, um Ursache, Gegenmittel und Restzeit einzusehen.
-
-3. Deine Helden haben eine alte Stätte entdeckt. Wähle sie aus (oder öffne die Chronik), um Optionen und Kosten zu prüfen. Vor deiner Entscheidung wird nichts berechnet, und sie zu ignorieren kostet nichts.
+Halte das Spiel an und öffne die Seite „Entscheidungen“ (N). Sieh nach, was zuerst abläuft und was passiert, wenn du nichts tust. Leg das Gold zurück, das du für die Verteidigung der Stadt brauchst, bevor du für etwas zahlst.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
@@ -17,243 +13,403 @@ description: "Welche Entscheidung hat Zeit?"
 
 </nav>
 
+1. Mit C öffnest du die Chronik, mit N die Seite „Entscheidungen“ und mit J das Protokoll.
+
+2. Steht dein Königreich unter Druck, zeigen der Tab „Königreich“ (K) und die Chronik die Ursache, was dagegen hilft und wie viel Zeit bleibt.
+
+3. Finden deine Helden einen alten Ort, klicke ihn an, um deine Möglichkeiten und ihre Kosten zu sehen. Du zahlst erst, wenn du dich entscheidest. Nichts zu tun kostet nichts.
+
 ## Bewältigungsstrategien
 
 :::tip[Bedrohungsereignisse]
-- Halte stets eine stehende Verteidigung aus Wachen und Pfeiltürmen bereit
-- Während Invasionsereignissen sollte genügend Kampfkraft rund um die Burg vorhanden sein
-- Sende Auftragsexpeditionen, um Drachennester und Rebellengilden so schnell wie möglich zu zerstören
-- Beide werden sofort bei ihrem Erscheinen auf der Karte markiert: Klicke eines an, um seine Lebenspunkte zu sehen, und setze einen Auftrag „Töten“ darauf aus, damit Helden es schleifen
+- Halte immer ein paar Wachen und Pfeiltürme bereit
+- Bei einer Invasion brauchst du genug Kämpfer nahe der Burg
+- Zerstöre ein Drachennest oder eine Rebellengilde schnell. Beide sind auf der Karte markiert, sobald sie erscheinen. Klicke darauf, um ihre LP zu sehen, und setze einen Tötungsauftrag darauf
 :::
 
 :::tip[Buffs nutzen]
-- Während Doppelte EP sollten deine Helden so viel wie möglich kämpfen, um aufzusteigen
-- Während Bau-Rausch die Gelegenheit nutzen und expandieren
-- Während Rekrutierungswelle sicherstellen, dass genügend Rekrutierungsgebäude vorhanden sind
+- Doppelte EP: Setze Aufträge aus, damit deine Helden kämpfen und aufsteigen
+- Bau-Rausch: Baue jetzt, was du schon länger bauen wolltest
+- Rekrutierungswelle: Du brauchst genug Gebäude, die Helden anwerben
 :::
 
 ## Tag, Nacht und Wetter
 
-Ein freies Spiel kann mit laufendem Tag, mit Wetter oder mit beidem begonnen werden; jedes wird einzeln angehakt, und keines ist ein Ereignis: Es gibt nichts zu beantworten.
+Im Sandkasten-Modus kannst du Tag und Nacht, das Wetter oder beides einschalten. Das sind keine Ereignisse, du musst also nichts entscheiden.
 
-- **Ein Tag** dauert nach Wahl 8, 12 oder 16 Spielminuten: Morgendämmerung, Tag, Abenddämmerung und Nacht. Die obere Leiste nennt den Tag, die Tageszeit und das Wetter, ihr Tooltip sagt, was als Nächstes kommt und wann. Die Vorhersage trifft immer ein.
-- **Regen und Gewitter** halten jeden, der abseits der Straßen geht, Held wie Monster, höchstens jede zehnte Runde auf. Auf Straßen geht es trocken voran.
-- **Schnee** fällt oft in kaltem Land, wo der Boden größtenteils verschneit ist, und selten in gemäßigtem; Wüste und Sumpf sehen ihn nie. Er fällt aus bedecktem Himmel, nie gleich nach klarem Himmel oder einem Gewitter, und auf ihn folgt nie gleich ein Gewitter. Wie Regen hält er jeden, der abseits der Straßen geht, höchstens jede zehnte Runde auf (die Straßen sind freigetreten), und der stärkste Schneefall verkürzt die Sicht von Helden und Gebäuden um 8%; Nebel nimmt bis zu 15%. Die Flocken rieseln lautlos in blassem, kaltem Licht über die Karte, und das Protokoll vermerkt, wenn er einsetzt.
-- **Liegender Schnee.** Solange Schnee fällt, bleibt er am Boden liegen: Der stärkste Schneefall deckt ihn in etwa 4 Minuten zu, und hört er auf, taut er in etwa 8 Minuten, in kaltem Land dreimal so lange. Eine dünne Decke liegt fleckig und wächst zu einer geschlossenen zusammen; Wasser wird nie weiß und die festgetretenen Straßen nur wenig. Gebäude, die Burg, feindliche Lager, Dekorationen und Bäume tragen oben eine Schneekappe, wer geht, trägt keine. Das ist nur ein Bild: Es ändert nichts am Spiel und wird mitgespeichert.
-- **Nebel und Nacht** verkürzen die Sicht von Helden und Gebäuden um höchstens ein Viertel, fallender Schnee eingerechnet. Nahe der Burg und den Gebäuden des Reichs leuchten die Fenster, und die Nacht nimmt nichts; ein Schütze sieht nie weniger weit, als er schießt.
-- **Wind** nimmt Pfeilen, Bolzen und Wurfspeeren ein Zehntel des Schadens. Zauber werden nicht verweht.
-- **Ein Sandsturm oder dichter Nebel** tritt an die Stelle des Wetters, wo er dasselbe bestimmt: Beides wird nie addiert.
-- **Monster haben ihre Zeiten.** Skelette, Zombies, Geister, Kultisten, Spinnen und Ratten sind am Tag träge; Goblins, Orks, Banditen, Harpyien und das Fußvolk der Legion in der Nacht. Trolle, Wölfe und der Drache kennen keine.
-- **Zuletzt gesehen.** Ein Monster, das aus der Sicht deines Reichs läuft, hinterlässt ein verblassendes Fragezeichen dort, wo es zuletzt gesehen wurde. Es ist eine Markierung, nicht das Monster: Sie verschwindet, wenn es wieder gesehen oder die Stelle angesehen wird.
+- **Ein Tag** dauert 8, 12 oder 16 Minuten: Morgendämmerung, Tag, Abenddämmerung und Nacht. Oben in der Leiste stehen Tag, Tageszeit und Wetter. Zeigst du darauf, siehst du, was als Nächstes kommt und wann. Das stimmt immer.
+- **Regen und Gewitter** kosten Helden und Monster abseits der Straßen bis zu einen von zehn Zügen. Auf Straßen ändert sich nichts.
+- **Schneefall** hält Helden und Monster abseits der Straßen so auf wie Regen. Schneit es am stärksten, sehen Helden und Gebäude 8 % weniger weit (bei Nebel bis zu 15 %). In kalten Ländern schneit es oft, in gemäßigten selten, in Wüsten und Sümpfen nie.
+- **Liegender Schnee** ändert nur, wie die Karte aussieht.
+- **Nebel und Nacht** verkürzen die Sicht um bis zu ein Viertel, Schneefall mitgerechnet. Nahe der Burg und deinen Gebäuden macht die Nacht nichts aus. Bogenschützen sehen immer so weit, wie sie schießen können.
+- **Wind** nimmt Pfeilen, Bolzen und Speeren ein Zehntel ihres Schadens. Zauber betrifft er nicht.
+- **Die Ereignisse „Sandsturm“ und „Dichter Nebel“** ersetzen das Wetter, wo beide dasselbe ändern. Ihre Wirkung addiert sich nicht.
+- **Wann Monster langsam sind**: Skelette, Zombies, Sandgeister, Kultisten, Spinnen und Ratten sind am Tag langsam. Goblins, Orks, Banditen, Harpyien und die Fußsoldaten der Legion sind nachts langsam. Trolle, Wölfe und der Drache bleiben gleich.
+- **Zuletzt gesehen**: Verlierst du ein Monster aus den Augen, bleibt ein verblassendes Fragezeichen, wo es zuletzt war. Es verschwindet, wenn du das Monster wieder siehst oder an der Stelle nachsiehst.
 
 ## Auslöseregeln
 
 | Einstellung | Wert |
-|-------------|------|
+|---------|-------|
 | Schonfrist zu Beginn | Etwa 5 Minuten |
-| Prüfintervall | Jede Minute |
-| Auslösewahrscheinlichkeit | 60% |
-| Ereignis-Abklingzeit | Etwa 2 Minuten |
+| Prüfung | Jede Minute |
+| Chance | 60 % |
+| Pause nach einem Ereignis | Etwa 2 Minuten |
+
+In den Tabellen unten kommt ein Ereignis mit Gewicht 2 doppelt so oft wie eins mit Gewicht 1. Eins mit Gewicht 0 kommt nie von selbst.
 
 ## Bedrohungsereignisse
 
-Diese setzen den Spieler für ihre Dauer unter Druck und erfordern eine aktive Reaktion.
+Sie schaden deinem Königreich.
 
 | Ereignis | Dauer | Gewicht | Effekt |
-|----------|-------|---------|--------|
-| **Monsterinvasion** | 50 s | 2 | Feinde stürmen auf die Burg zu! |
-| **Seuche** | 40 s | 0 | Alle Helden nehmen regelmäßig Schaden |
-| **Blutmond** | 70 s | 2 | Feinde werden stärker und aggressiver |
+|-------|----------|--------|--------|
+| **Monsterinvasion** | 50 s | 2 | Eine Menge Feinde zieht zur Burg |
+| **Seuche** | 40 s | 0 | Alle Helden verlieren ständig LP |
+| **Blutmond** | 70 s | 2 | Feinde sind stärker und aggressiver |
 | **Untoten-Angriff** | 60 s | 2 | Skelette und Zombies erscheinen nahe der Burg |
-| **Goblin-Überfall** | 50 s | 2 | Goblins überfallen Läden und stehlen Gold |
-| **Erwachen des Drachennests** | 90 s | 1 | Ein Drachennest erscheint und gebiert Drachen. Zerstöre es! |
-| **Verfluchte Nacht** | 60 s | 2 | Schnellere Feinde, aber doppelte Tötungs-EP |
-| **Erdbeben** | Sofort | 1 | Gebäude und die Burg nehmen schweren Schaden, Straßen werden zerstört |
-| **Verräter** | Sofort | 1 | Ein zufälliger Held verrät die Gilde und wird zum Feind! Der Verräter wird auf der Karte als Elite gekennzeichnet. |
-| **Rebellengilde** | 80 s | 2 | Eine feindliche Gilde erscheint und gebiert Feinde. Zerstöre sie! |
-| **Inflation** | 70 s | 1 | Trank- und Ausrüstungspreise steigen um 50% |
-| **Mana-Siegel** | 50 s | 1 | Magier verlieren ihre gesamte Angriffskraft |
-| **Sandsturm** | 60 s | 2 | Bewegungstempo und Fernkampfschaden halbiert |
-| **Dichter Nebel** | 50 s | 1 | Der Kriegsnebel überzieht die Karte erneut, Sichtweite reduziert |
-| **Spioninfiltration** | 70 s | 2 | Wellen von als Helden getarnten Feinden stürmen die Burg |
-| **Ätzender Regen** | 60 s | 2 | Gebäude verlieren laufend HP (über den ganzen Regen etwa die Hälfte ihrer max. HP), Reparaturgeschwindigkeit halbiert |
-| **Seelenfluch** | 60 s | 1 | Gefallene Helden erheben sich erneut als Zombies! |
-| **Ausrüstungsverfall** | Sofort | 1 | Alle Helden verlieren eine Ausrüstungsstufe |
-| **Gedächtnislöschung** | Sofort | 1 | Alle Helden verlieren 2 Stufen! |
-| **Desertion** | Sofort | 1 | Ein Fünftel der Helden (mindestens einer) verlässt die Gilde! |
-| **Verfluchte Waffen** | 24 s | 2 | Helden nehmen 30% Selbstschaden beim Angriff |
-| **Herausforderung des Champions** | Sofort | 2 | Ein Champion-Monster streift durch Euer Land. Gefährlich – und lohnend |
-| **Monsteraufstand** | 70 s | 2 | Jedes erscheinende Monster ist mindestens ein Veteran |
+| **Goblin-Überfall** | 50 s | 2 | Goblins greifen Läden an und stehlen Gold |
+| **Drachennest** | 90 s | 1 | Ein Drachennest erscheint und schickt Drachen, bis du es zerstörst |
+| **Verfluchte Nacht** | 60 s | 2 | Feinde sind schneller, aber getötete bringen doppelte EP |
+| **Erdbeben** | Sofort | 1 | Gebäude und Burg nehmen schweren Schaden, Straßen werden zerstört |
+| **Verräter** | Sofort | 1 | Ein zufälliger Held wird zum Feind und ist auf der Karte als Elite markiert |
+| **Rebellengilde** | 80 s | 2 | Eine feindliche Gilde erscheint und schickt Feinde, bis du sie zerstörst |
+| **Inflation** | 70 s | 1 | Tränke und Ausrüstung kosten 50 % mehr |
+| **Mana-Siegel** | 50 s | 1 | Magier verlieren ihren ganzen Angriff |
+| **Sandsturm** | 60 s | 2 | Tempo und Fernkampfschaden sind halbiert |
+| **Dichter Nebel** | 50 s | 1 | Nebel verdeckt die Karte wieder, und die Sicht ist kürzer |
+| **Eingeschleuste Spione** | 70 s | 2 | Feinde, als Helden verkleidet, stürmen in Wellen die Burg |
+| **Ätzender Regen** | 60 s | 2 | Gebäude verlieren im Laufe des Regens etwa die Hälfte ihrer max. LP, und Reparaturen dauern doppelt so lang |
+| **Seelenfluch** | 60 s | 1 | Tote Helden kommen als Zombies zurück |
+| **Ausrüstungsverfall** | Sofort | 1 | Die Ausrüstung aller Helden sinkt um 1 Stufe |
+| **Gedächtnislöschung** | Sofort | 1 | Alle Helden verlieren 2 Stufen |
+| **Desertion** | Sofort | 1 | Ein Fünftel deiner Helden geht, mindestens einer |
+| **Verfluchte Waffen** | 24 s | 2 | Greifen Helden an, bekommen sie 30 % des Schadens selbst ab |
+| **Herausforderung des Champions** | Sofort | 2 | Ein Champion-Monster streift durch dein Land. Es ist sehr gefährlich und bringt viel Gold |
+| **Monsteraufstand** | 70 s | 2 | Jedes Monster, das erscheint, ist mindestens ein Veteran |
 
 ## Buff-Ereignisse
 
-Diese gewähren dem Spieler Vorteile oder Verstärkungen.
+Sie helfen dir, solange sie dauern.
 
 | Ereignis | Dauer | Gewicht | Effekt |
-|----------|-------|---------|--------|
-| **Schatzregen** | 30 s | 1 | Bonus-Schatztruhen erscheinen über die ganze Karte verteilt |
-| **Steuererhöhung** | 70 s | 1 | Steuersatz auf 30% erhöht |
-| **Bau-Rausch** | 60 s | 1 | Baukosten halbiert, Reparaturgeschwindigkeit verdoppelt |
-| **Tempelsegen** | 60 s | 1 | Alle Helden heilen sich überall langsam |
-| **Doppelte EP** | 70 s | 1 | Sämtliche EP-Gewinne werden verdoppelt |
-| **Rekrutierungswelle** | 60 s | 1 | Rekrutierungstempo verdoppelt, Gebäudekapazität +1 |
-| **Aufstieg des Kriegsgottes** | 60 s | 1 | Alle Helden erhalten +50% ANG |
+|-------|----------|--------|--------|
+| **Schatzregen** | 30 s | 1 | Überall auf der Karte erscheinen zusätzliche Truhen |
+| **Steuererhöhung** | 70 s | 1 | Der Steuersatz beträgt 30 % |
+| **Bau-Rausch** | 60 s | 1 | Bauen kostet die Hälfte, und Reparaturen gehen doppelt so schnell |
+| **Tempelsegen** | 60 s | 1 | Alle Helden heilen langsam, egal wo sie sind |
+| **Doppelte EP** | 70 s | 1 | Helden bekommen doppelte EP |
+| **Rekrutierungswelle** | 60 s | 1 | Anwerben geht doppelt so schnell, und jedes Gebäude hat 1 Platz mehr |
+| **Ankunft des Kriegsgottes** | 60 s | 1 | Alle Helden haben +50 % Angriff |
 | **Eiserne Mauer** | 60 s | 1 | Gebäude und Burg nehmen halben Schaden |
-| **Marschbefehl** | 50 s | 1 | Alle Helden bewegen sich schneller |
-| **Glückssterne** | 60 s | 1 | Gold- und EP-Beute von Feinden verdoppelt |
-| **Schwarzmarkt** | 60 s | 1 | Keine Steuereinnahmen, dafür Ausrüstungspreise um 30% gesenkt |
-| **Verbündete Verstärkung** | 70 s | 1 | Vorübergehend treten hochstufige Verbündete dem Kampf bei |
-| **Schmiedesegen** | 60 s | 1 | Die Ausrüstung aller Helden steigt um eine Stufe |
-| **Heilige Barriere** | 60 s | 0 | Feinde werden von der Burg fortgestoßen |
-| **Geteilte Weisheit** | 60 s | 1 | 30% der gewonnenen EP werden mit allen Helden geteilt |
-| **Zeitverzerrung** | 60 s | 1 | Alle Timer laufen doppelt so schnell — auch Feindspawns! |
+| **Marschbefehl** | 50 s | 1 | Alle Helden sind schneller |
+| **Glückssterne** | 60 s | 1 | Feinde bringen doppeltes Gold und doppelte EP |
+| **Schwarzmarkt** | 60 s | 1 | Ausrüstung kostet 30 % weniger, aber du bekommst keine Steuern |
+| **Verbündete Verstärkung** | 70 s | 1 | Verbündete hoher Stufe kämpfen eine Zeit lang für dich |
+| **Schmiedesegen** | 60 s | 1 | Die Ausrüstung aller Helden steigt um 1 Stufe |
+| **Heilige Barriere** | 60 s | 0 | Feinde werden von der Burg weggedrückt |
+| **Geteilte Weisheit** | 60 s | 1 | Von allen gewonnenen EP bekommen alle Helden 30 % |
+| **Zeitverzerrung** | 60 s | 1 | Alle Zeiten laufen doppelt so schnell, auch das Erscheinen der Feinde |
 
 ## Sofortereignisse
 
-Treten sofort in Kraft, ohne Dauer.
+Sie passieren auf der Stelle und sind dann vorbei.
 
 | Ereignis | Gewicht | Effekt |
-|----------|---------|--------|
-| **Elite-Mutation** | 1 | Ein zufälliger Feind mutiert zu einem mächtigen Eliteexemplar! Er wird auf der Karte als Elite gekennzeichnet. |
-| **Verirrter Held** | 1 | Ein hochstufiger Held kommt aus der Wildnis hinzu |
-| **Glücksrad** | 1 | Ein zufälliges Ereignis wird ausgelöst! |
-| **Heldenerwachen** | 1 | Ein zufälliger Held erwacht dauerhaft als wahrer Held! |
-| **Schatzkarte** | 1 | Enthüllt einen verborgenen Bereich und lässt wertvolle Truhen erscheinen |
-| **Schicksalsverknüpfung** | 1 | Zwei zufällige Helden tauschen all ihre Werte |
-| **Göttliches Arsenal** | 1 | Mehrere Helden erhalten Ausrüstung der höchsten Stufe |
-| **Goldenes Zeitalter** | 1 | Erhalte Gold basierend auf der Anzahl der Gebäude |
+|-------|--------|--------|
+| **Elite-Mutation** | 1 | Ein zufälliger Feind wird zu einer starken Elite, auf der Karte als Elite markiert |
+| **Verirrter Held** | 1 | Ein Held hoher Stufe kommt aus der Wildnis und tritt dir bei |
+| **Glücksrad** | 1 | Ein anderes zufälliges Ereignis passiert |
+| **Heldenerwachen** | 1 | Ein zufälliger Held erwacht für immer |
+| **Schatzkarte** | 1 | Ein verborgenes Gebiet mit wertvollen Truhen wird aufgedeckt |
+| **Verknotete Schicksale** | 1 | Zwei zufällige Helden tauschen alle Werte |
+| **Göttliches Arsenal** | 1 | Mehrere Helden bekommen Ausrüstung der höchsten Stufe |
+| **Goldenes Zeitalter** | 1 | Du bekommst Gold für jedes deiner Gebäude |
 | **Zerstreuung** | 1 | Alle Helden werden an zufällige Orte teleportiert |
-| **Befestigung** | 1 | Alle Gebäude vollständig geheilt, max. HP +20% |
-| **Lebensquell** | 1 | Alle Helden vollständig geheilt, max. HP +10% |
-| **Werte-Roulette** | 1 | Die Werte jedes Helden werden zufällig gemischt |
-| **Stufen-Shuffle** | 1 | Alle Heldenstufen werden zufällig neu verteilt |
-| **Klon** | 1 | Ein zufälliger Held wird verdoppelt! |
-| **Heldenempfang** | 1 | Fahrende Barden besingen Eure Gilde – ein Ansehensschub |
+| **Befestigung** | 1 | Alle Gebäude werden ganz repariert und bekommen +20 % max. LP |
+| **Lebensquell** | 1 | Alle Helden werden ganz geheilt und bekommen +10 % max. LP |
+| **Werte-Roulette** | 1 | Die Werte jedes Helden werden zufällig neu verteilt |
+| **Stufentausch** | 1 | Die Stufen aller Helden werden zufällig neu verteilt |
+| **Klon** | 1 | Ein zufälliger Held wird kopiert |
+| **Heldenempfang** | 1 | Deine Gilde bekommt viel Ansehen |
 
 ## Strukturereignisse
 
-Erzeugen dauerhafte Kartenstrukturen.
+Sie stellen etwas auf die Karte, solange sie dauern. Das Drachennest und die Rebellengilde oben tun das auch.
 
 | Ereignis | Dauer | Effekt |
-|----------|-------|--------|
-| **Erwachen des Drachennests** | 90 s | Ein Drachennest erscheint und gebiert Drachen. Zerstöre es! |
-| **Rebellengilde** | 80 s | Eine feindliche Gilde erscheint und gebiert Feinde. Zerstöre sie! |
-| **Antike Ruinen** | 90 s | Ruinen erscheinen auf der Karte. Wer zuerst da ist, kassiert Belohnungen! |
-| **Dimensionsriss** | 60 s | Portale erscheinen und teleportieren Helden zufällig |
+|-------|----------|--------|
+| **Antike Ruinen** | 90 s | Ruinen erscheinen. Wer zuerst dort ist, bekommt eine Belohnung |
+| **Dimensionsriss** | 60 s | Portale erscheinen und teleportieren Helden an zufällige Orte |
 
 ## Ereignisgruppen
 
-Eine Karte, eine Kampagne oder ein Level kann im Editor jede der fünf Ereignisgruppen einschalten. Jede Gruppe fügt den üblichen Ereignissen die unten genannten hinzu, über denselben Wurf und im selben Takt, und ein Angebot, das du ablehnst oder übergehst, kostet nie etwas. Zeige im Editor auf eine Gruppe, um ihre Ereignisse zu sehen.
+Im Editor kannst du für eine Karte, eine Kampagne oder ein Level bis zu fünf Ereignisgruppen einschalten. Ihre Ereignisse kommen zu den üblichen dazu und passieren genauso oft. Zeige im Editor auf eine Gruppe, um ihre Ereignisse zu sehen.
+
+Für alle Ereignisse unten gilt:
+
+- Jedes Ereignis hat eine Karte auf der Seite „Entscheidungen“. Sie zeigt die Bedingungen, die restliche Zeit und was bisher passiert ist. Ihre Knöpfe bringen dich zu Orten und Leuten, die du schon gesehen hast.
+- Bei einem Angebot hast du 2 Minuten für die Antwort. Ablehnen oder nicht antworten kostet nichts, und niemand rächt sich.
+- Ist es kein Angebot, bekommst du nur eine Warnung. Du musst nichts tun.
+- Gold, das du einzahlst und das nicht ausgegeben wird, kommt zurück, auch wenn du dich zurückziehst. Ausnahmen stehen unten dabei.
+- Du kannst Helden nicht befehlen mitzumachen. Sie entscheiden selbst, und Kämpfe, Flaggen und andere Arbeit gehen vor.
 
 ## Gruppe „Wirtschaft und öffentliche Dienste“
 
 ### Königliche Kreditanfrage
 
-Ist die Gruppe „Wirtschaft und öffentliche Dienste“ an, kann ein benachbarter Königshof dich um ein Darlehen aus deiner Staatskasse bitten, aber nur, solange du mindestens 400 Gold hast. Die Summe steht fest, sobald die Anfrage eintrifft: die Hälfte deiner Staatskasse, abgerundet auf ein Vielfaches von 50, zwischen 200 und 1.000 Gold. Du hast 2 Minuten zum Entscheiden. Verleihst du, geht das Gold sofort weg und kommt 120 Sekunden später mit 10% Zinsen zurück. Brauchst du es früher? Fordere es vorzeitig zurück, dann bekommst du 90%; mehr als ein Zehntel kannst du also nicht verlieren. Verlässt du das Level vor der Fälligkeit, bekommst du die Summe ohne Zinsen zurück. Ablehnen oder die Anfrage verfallen lassen kostet nichts, und ein laufendes Darlehen hält keine anderen Ereignisse auf. Seine Karte auf der Seite „Entscheidungen“ zeigt die genauen Beträge und die verbleibenden Sekunden.
+Ein benachbarter Königshof will sich Gold leihen.
 
-### Ausländischer Auftrag
+- **Wann**: Du hast mindestens 400 Gold.
+- **Betrag**: die Hälfte deiner Schatzkammer, abgerundet auf ein Vielfaches von 50, zwischen 200 und 1.000 Gold. Er steht fest, sobald die Anfrage kommt.
+- **Du bekommst**: das Gold nach 120 Sekunden zurück, mit 10 % Zinsen.
+- **Brauchst du es früher?** Fordere es früh zurück, dann bekommst du 90 %. Verlässt du das Level vorher, bekommst du alles ohne Zinsen.
 
-Ist die Gruppe „Wirtschaft und öffentliche Dienste“ an, kann ein ausländischer Käufer über deinen Markt eine Bestellung aufgeben, sofern du einen fertigen Markt hast und eine Karawane auf einer Handelsroute fährt, die an ihn angeschlossen ist. Du hast 2 Minuten zum Annehmen. Annehmen kostet 150 Gold im Voraus. Deine Karawanen erledigen die Bestellung dann auf ihren normalen Runden: Jede beladene Fahrt, die aufbricht, nimmt eine Lieferung mit und verbraucht 50 von diesem Geld, und eine Lieferung zählt, sobald sie vollständig entladen ist. Kommen innerhalb von 180 Sekunden drei Lieferungen an, bekommst du 450 Gold. Wird eine Karawane mit einer Lieferung zerstört, fällt der Markt, geht die Route verloren oder läuft die Zeit ab, scheitert der Auftrag, und du bekommst zurück, was noch nicht ausgegeben ist. Zu denselben Bedingungen kannst du jederzeit abbrechen. Ablehnen ist kostenlos, und deine üblichen Karawaneneinnahmen und Steuern laufen weiter wie bisher. Seine Karte auf der Seite „Entscheidungen“ zeigt den Markt, die Route und wie viele Lieferungen losgeschickt und angekommen sind.
+### Auslandsbestellung
+
+Ein ausländischer Käufer bestellt Waren über deinen Markt.
+
+- **Wann**: Du hast einen fertigen Markt und eine Karawane, die auf einer Handelsroute dorthin fährt.
+- **Kosten**: 150 Gold im Voraus. Jede Sendung, die losfährt, verbraucht 50 davon.
+- **Ziel**: Liefere in 180 Sekunden drei Sendungen. Deine Karawanen nehmen auf jeder normalen Fahrt eine mit. Sie zählt, sobald sie ganz entladen ist.
+- **Du bekommst**: 450 Gold, zusätzlich zu den üblichen Einnahmen der Karawanen und den Steuern.
+- **Es scheitert, wenn** eine Karawane mit einer Sendung zerstört wird, der Markt fällt, die Route verloren geht oder die Zeit abläuft. Du bekommst zurück, was nicht ausgegeben ist. Du kannst dich auch jederzeit zurückziehen und bekommst dasselbe.
 
 ### Wanderklinik
 
-Ist die Gruppe „Wirtschaft und öffentliche Dienste“ an, kann eine Wanderklinik anbieten, sich bei einem deiner Dorfhäuser niederzulassen, solange du einen verwundeten Helden hast, der sie erreichen kann. Du hast 2 Minuten zum Wählen. Förderst du sie für 120 Gold, zahlt die Krone sechs Behandlungen; danach zahlen die Helden selbst. Oder du lässt sie mit Selbstzahlung öffnen, was dich nichts kostet: Jeder Held zahlt 20 Gold aus seinem eigenen Beutel. Sie behandelt zwei Helden auf einmal. Verletzte Helden gehen von selbst hin, wenn sie nichts anderes festhält (ein Kampf, eine Flagge, eine Nacht im Gasthaus), und jede Behandlung dauert 5 Sekunden und stellt bis zu 60 LP wieder her. Wer während der Behandlung getroffen wird oder geht, bekommt die Gebühr zurück. Die Klinik nimmt 180 Sekunden lang Patienten auf und hat danach bis zu 10 Sekunden zum Abschließen; übrig gebliebenes Geld der Krone kommt zurück. Ablehnen ist kostenlos. Ihre Karte auf der Seite „Entscheidungen“ listet die Patienten auf, und „Zeigen“ bringt dich hin, sobald du den Ort gesehen hast.
+Eine Klinik will neben einem deiner Dorfhäuser öffnen.
+
+- **Wann**: Du hast einen verletzten Helden, der hinkommt.
+- **Deine Wahl**: Zahl 120 Gold für sechs Behandlungen, danach zahlen die Helden selbst. Oder lass Helden von Anfang an je 20 Gold zahlen, das kostet dich nichts.
+- **Behandlung**: 5 Sekunden für bis zu 60 LP, zwei Helden gleichzeitig. Wird ein Held dabei getroffen oder geht er vorher, bekommt er sein Geld zurück.
+- **Zeit**: Sie nimmt 180 Sekunden lang Patienten an und hat dann bis zu 10 Sekunden, um fertig zu werden.
 
 ### Erntemarkt
 
-Ist die Gruppe „Wirtschaft und öffentliche Dienste“ an, kann ein Erntemarkt zu einem deiner Dorfhäuser kommen. Du erfährst es 20 Sekunden vorher, und er bleibt 120 Sekunden offen. Schicken musst du niemanden: Verletzte Helden, Helden mit zu wenig Tränken oder mit Lust auf einen freien Abend gehen von selbst hin, solange sie nichts anderes festhält (ein Kampf, eine Flagge, eine Gruppe, auf die sie warten). Bedient werden vier auf einmal. Jeder Gast ruht sich 5 Sekunden aus, bekommt 40 LP gratis zurück, kauft fehlende Tränke zum üblichen Preis (der Markt bringt für seine ganze Zeit 24 mit) und bezahlt einen freien Abend, wenn er will. Wer früher geht, zahlt nichts. Solange der Markt offen ist, kannst du ihn einmal für 150 Gold 60 Sekunden länger offen halten; Tränke kommen nicht nach. Seine Karte auf der Seite „Entscheidungen“ zeigt, wann er öffnet und schließt, wer an den Ständen steht und wie viele Tränke übrig sind, und „Zeigen“ bringt dich hin, sobald du den Ort gesehen hast.
+Ein Markt kommt zu einem deiner Dorfhäuser.
+
+- **Zeit**: Du erfährst es 20 Sekunden vorher, und er bleibt 120 Sekunden offen. Für 150 Gold kannst du ihn einmal um 60 Sekunden verlängern. Tränke kommen dabei nicht nach.
+- **Wer kommt**: Helden, die verletzt sind, zu wenig Tränke haben oder einen freien Abend wollen. Vier passen gleichzeitig hinein.
+- **Sie bekommen**: 5 Sekunden Ruhe und 40 LP kostenlos. Fehlende Tränke kaufen sie zum üblichen Preis, und einen freien Abend zahlen sie selbst, wenn sie einen wollen. Der Markt hat insgesamt 24 Tränke. Wer früher geht, zahlt nichts.
 
 ## Gruppe „Heldengeschichten“
 
 ### Besuchende Konkurrenzgilde
 
-Ist die Gruppe „Heldengeschichten“ an, kann eine kleine Gilde aus dem Ausland fragen, ob sie am Kartenrand, mehr als 60 Felder von deiner Burg entfernt, ein Lager aufschlagen und sich an eine erkundete Truhe oder einen feindlichen Unterschlupf machen darf, der kein Missionsziel ist und auf dem kein Auftrag von dir liegt. Du hast 2 Minuten für die Antwort. Es kommen drei Helden der Stufe 1, ein Krieger, ein Waldläufer und ein Magier, mit einem Budget von 600 Gold, aus dem sie schon bezahlt sind; sie werben nie weitere an und bleiben 240 Sekunden. „Unabhängige Einreise“ ist kostenlos, und sie behalten, was sie erbeuten. „Kooperieren“ kostet 150 Gold, die an ihre Gilde gehen und nie erstattet werden: Die Beute dieses Ziels wird dann nach Arbeit geteilt, ein Punkt für jeden LP, der dem Ziel oder seinen Wachen abgenommen wird, und für jede erbeutete Münze, und der Anteil deiner Helden geht in deine Staatskasse. „Ablehnen“ hält sie draußen; antwortest du nicht, bleiben sie ebenfalls fort, und es kostet nichts. Ist ihre Zeit um, fällt ihr Lager oder werden sie feindlich, gehen sie zur Grenze zurück. Die Karte auf der Seite „Entscheidungen“ zeigt die Anteile.
+Eine kleine fremde Gilde will am Rand der Karte lagern, mehr als 60 Felder von deiner Burg entfernt. Sie hat es auf eine erkundete Truhe oder ein feindliches Lager abgesehen, das kein Missionsziel ist und auf dem kein Auftrag von dir liegt.
+
+- **Wer kommt**: ein Krieger, ein Waldläufer und ein Magier, alle auf Stufe eins, mit 600 eigenem Gold. Weitere Helden werben sie nicht an.
+- **Eigenständig einlassen**: kostenlos. Sie behalten, was sie erbeuten.
+- **Zusammenarbeiten**: 150 Gold, die du nie zurückbekommst. Die Beute von diesem Ziel wird nach Leistung geteilt: ein Punkt für jeden LP, den sie ihm oder seinen Wachen abziehen, und für jedes erbeutete Gold. Der Anteil deiner Helden geht in deine Schatzkammer.
+- **Zeit**: Sie bleiben 240 Sekunden. Sie gehen früher, wenn ihr Lager fällt oder sie zu Feinden werden.
 
 ### Ein alter Freund
 
-Ist die Gruppe „Heldengeschichten“ an, kann einer deiner Helden fragen, ob er einen alten Freund derselben Klasse holen darf, um gemeinsam einen erkundeten feindlichen Unterschlupf anzugehen, der kein Missionsziel ist und auf dem kein Auftrag liegt. Du hast 2 Minuten für die Antwort. „Fördern“ hält 200 Gold für die Aufgabe zurück. Der Freund kommt an der Grenze herein und geht dorthin, wo dein Held stand; sobald die beiden sich treffen, kommt auf den Unterschlupf ein Auftrag „Töten“ über 200 Gold, den nur die beiden annehmen können. Ab deiner Zahlung haben sie 180 Sekunden und entscheiden selbst, ob sie losziehen. Fällt der Unterschlupf, wird jeder aus den 200 bezahlt, für Schaden an Mauern und Wachen und für Heilung, die dem anderen wirklich geholfen hat; haben sich beide einen Anteil verdient, bekommt deine Staatskasse 100. Danach kannst du den Freund 2 Minuten lang zum Beitritt einladen, wenn eine Gilde seiner Klasse Platz hat; sonst geht er nach Hause. Nicht ausgezahltes Geld kommt zurück, wenn er geht oder beitritt. Ablehnen kostet nichts. Die Karte findest du auf der Seite „Entscheidungen“.
+Einer deiner Helden will mit einem alten Freund derselben Klasse ein erkundetes feindliches Lager angreifen. Das Lager ist kein Missionsziel, und es liegt kein Auftrag darauf.
+
+- **Kosten**: 200 Gold, die dafür zurückgelegt werden.
+- **Was passiert**: Der Freund kommt von der Grenze und trifft deinen Helden. Dann steht auf dem Lager eine Tötungsflagge über 200 Gold, die nur diese beiden annehmen können.
+- **Zeit**: 180 Sekunden ab deiner Zahlung. Ob sie losziehen, entscheiden sie selbst.
+- **Fällt das Lager**: Die beiden werden aus den 200 bezahlt, für Schaden an Mauern und Wachen und für Heilung, die dem anderen geholfen hat. Haben beide einen Anteil verdient, bekommt deine Schatzkammer 100.
+- **Danach**: Du hast 2 Minuten, um den Freund einzuladen, wenn eine Gilde seiner Klasse Platz hat. Sonst geht er nach Hause.
 
 ### Lehrlinge zu Besuch
 
-Ist die Gruppe „Heldengeschichten“ an, kann ein Held ab Stufe 4 gebeten werden, zwei Lehrlinge aufzunehmen, wenn in der Burg oder einem Gasthaus zwei Betten frei sind und zwei erkundete Truhen höchstens 24 Felder von ihm, dem Mentor, entfernt liegen. Du hast 2 Minuten für die Antwort. Zahlst du 100 Gold für die Unterkunft, die du zurückbekommst, falls nie ein Lehrling das Bett erreicht, kommen zwei Lehrlinge der Stufe 1 aus der Klasse des Mentors von der Grenze herein. Während der 180 Sekunden langen Probezeit suchen sie sich ihre Arbeit selbst: Jede dieser Truhen gibt dem, der sie öffnet, 15 EP und ihren Inhalt. Neben dem Mentor zu stehen bringt nichts bei, und der Mentor macht weiter wie gewohnt. Endet die Probezeit, hast du 2 Minuten, um mit „Geeignete Lehrlinge aufnehmen“ diejenigen aufzunehmen, die eine Truhe geöffnet haben, noch bleiben wollen und in einer Gilde ihrer Klasse Platz finden. Alle anderen gehen zu Fuß nach Hause, früher, wenn der Mentor stirbt oder die Unterkunft verloren geht. Ablehnen oder Ignorieren kostet nichts. Die Karte auf der Seite „Entscheidungen“ zeigt Aufgaben und EP jedes Lehrlings.
+Ein Held ab Stufe 4 wird gebeten, zwei Lehrlinge zu nehmen.
+
+- **Wann**: In der Burg oder einem Gasthaus sind zwei Betten frei, und zwei erkundete Truhen liegen höchstens 24 Felder vom Lehrmeister entfernt.
+- **Kosten**: 100 Gold für die Unterkunft. Du bekommst sie zurück, wenn kein Lehrling je dort ankommt.
+- **Prüfung**: Zwei Lehrlinge der Stufe eins aus der Klasse des Lehrmeisters haben 180 Sekunden. Wer eine der Truhen öffnet, bekommt 15 EP und den Inhalt. Nur neben dem Lehrmeister zu stehen, bringt nichts.
+- **Danach**: Du hast 2 Minuten für „Geeignete Lehrlinge aufnehmen“. Aufgenommen wird, wer eine Truhe geöffnet hat, bleiben will und in einer Gilde seiner Klasse Platz findet. Alle anderen gehen nach Hause.
+- **Es endet früher, wenn** der Lehrmeister stirbt oder die Unterkunft verloren geht.
 
 ### Heimatbesuch
 
-Ist die Gruppe „Heldengeschichten“ an, kann ein Held, der in deinem Königreich ein Zuhause hat, darum bitten, seine Familie zu besuchen, sofern mindestens vier Helden ein Zuhause haben und höchstens ein Viertel gleichzeitig fort ist. Du hast 2 Minuten für die Antwort. „Besuch erlauben“ kündigt die Reise 20 Sekunden vorher an, danach hat der Held bis zu 180 Sekunden, um zur Grenze zu gehen; Kämpfe, Flaggen und Heilung gehen vor, und unter 80% Gesundheit bricht er nicht auf. Schafft er es nicht hinaus, wird der Besuch kostenlos abgesagt. Er ist 120 Sekunden fort, behält Ausrüstung und Gold, verdient aber nichts und steigt nicht auf, und kommt über denselben oder einen anderen sicheren Übergang zurück. „150 Gold fürs Bleiben anbieten“ geht einmal; das Gold landet nur in seinem Beutel, wenn er zustimmt, und lehnt er ab, wird nichts berechnet, und du kannst immer noch erlauben oder ablehnen. Ablehnen oder nicht antworten hält ihn kostenlos zu Hause. Die Karte auf der Seite „Entscheidungen“ begleitet ihn, solange er fort ist.
+Ein Held mit einem Zuhause in deinem Königreich will seine Familie besuchen.
+
+- **Wann**: Mindestens vier Helden haben ein Zuhause, und höchstens ein Viertel von ihnen ist gleichzeitig weg.
+- **Besuch erlauben**: kostenlos. Nach 20 Sekunden hat der Held bis zu 180 Sekunden für den Weg zur Grenze. Unter 80 % LP geht er nicht los. Schafft er es nicht hinaus, fällt der Besuch aus.
+- **Abwesend**: 120 Sekunden. Ausrüstung und Gold behält er, verdient aber nichts und steigt nicht auf. Er kommt am selben Übergang zurück oder an einem anderen, der sicher ist.
+- **150 Gold fürs Bleiben anbieten**: Das geht einmal. Der Held bekommt das Gold nur, wenn er zusagt. Sagt er Nein, zahlst du nichts und kannst den Besuch weiter erlauben oder ablehnen.
 
 ### Heldenturnier
 
-Ist die Gruppe „Heldengeschichten“ an, können zwei bis vier deiner Helden (frei, mit mindestens 75% Gesundheit und scharf auf den Preis) anbieten, auf einer erkundeten Lichtung neben einem Dorfhaus ein Turnier abzuhalten. Du hast 2 Minuten für die Antwort. „Fördern“ kostet 300 Gold: 100 für den Austragungsort, die einbehalten werden, und 200, die für Preise zurückgelegt werden. In den 30 Sekunden nach deiner Zahlung melden sie sich paarweise an, für höchstens zwei Kämpfe, und gehen hin; das ganze Turnier hat 120 Sekunden. Jeder Kampf dauert 30 Sekunden. Seine Schläge bringen niemanden unter 1 LP und geben keine Kampf-EP: Wer den Gegner auf 1 LP bringt, gewinnt, sonst gewinnt, wer mehr Gesundheit übrig hat, und bei Gleichstand ist es unentschieden. Jeder Sieger bekommt am Ende 100 Gold in seinen eigenen Beutel, und Preisgeld, das niemand gewonnen hat, kommt an dich zurück. Hat sich nach diesen 30 Sekunden niemand angemeldet, kommen die 200 Gold gleich an dich zurück; ein Monster nahe der Lichtung hält die Anmeldung vorher nur auf. Ein echter Angriff von außen beendet das Turnier sofort. Ablehnen kostet nichts. Die Karte auf der Seite „Entscheidungen“ listet die Kämpfe und das Geld auf.
+Zwei bis vier deiner Helden wollen auf einem erkundeten freien Platz neben einem Dorfhaus ein Turnier austragen. Sie sind gerade frei, haben mindestens 75 % LP und wollen den Preis.
+
+- **Kosten**: 300 Gold. 100 davon kostet der Platz, die bekommst du nicht zurück. 200 sind für die Preise zurückgelegt.
+- **Anmeldung**: 30 Sekunden, immer zu zweit, für höchstens zwei Kämpfe. Ein Monster nahe dem Platz hält sie auf. Meldet sich niemand, kommen die 200 sofort zurück.
+- **Zeit**: 120 Sekunden für das ganze Turnier, 30 Sekunden für jeden Kampf.
+- **Sieg**: Bring den Gegner auf 1 LP. Läuft die Zeit ab, gewinnt, wer mehr LP hat. Bei gleichen LP ist es unentschieden. Schläge im Turnier können nicht töten und geben keine Kampf-EP.
+- **Preis**: Jeder Sieger bekommt am Ende 100 Gold für sich.
+- **Es endet früher, wenn** echte Feinde angreifen.
 
 ### Auftrag des Barden
 
-Ist die Gruppe „Heldengeschichten“ an, kann ein Barde anbieten, ein Lied über eine Tat von bis zu drei Helden zu dichten, die auf der Karte genannt werden: die Zerstörung eines feindlichen Bauwerks, das du erkundet hast und dem einer von ihnen Schaden zufügen muss; eine Karawane auf einer laufenden Handelsroute, die nach deiner Zusage aufbricht und vollständig entladen wird; oder ein Auftrag „Retten“, bei dem einer von ihnen neue Geleitarbeit leistet und dabei ist, wenn er ausgezahlt wird. Du hast 2 Minuten für die Antwort. „Auftrag finanzieren“ kostet 150 Gold, die sofort ausgegeben und nie erstattet werden, und öffnet ein Zeitfenster von 180 Sekunden. Niemand bekommt Befehle: Helden wählen ihre Arbeit selbst, und ein Belagerungsauftrag kostet extra. Wird die Tat vollbracht und lebt jeder genannte Held, steigt dein Ansehen einmalig um 10, und das Lied kommt mit ihren Namen in deine Chronik. Stirbt einer, geht das Ziel verloren oder läuft die Zeit ab, gibt es kein Ansehen. „Auftrag zurückziehen“ beendet das Ganze früher, ebenfalls ohne Erstattung. Ablehnen kostet nichts. Die Karte findest du auf der Seite „Entscheidungen“.
+Ein Barde will ein Lied über etwas schreiben, das bis zu drei Helden tun. Ihre Namen stehen auf der Karte.
+
+- **Kosten**: 150 Gold, die du nie zurückbekommst, auch nicht über „Auftrag zurückziehen“.
+- **Zeit**: 180 Sekunden.
+- **Was sie tun müssen**, ist eins davon:
+  - Ein feindliches Gebäude zerstören, das du erkundet hast. Einer von ihnen muss es beschädigen.
+  - Dafür sorgen, dass eine Karawane auf einer laufenden Handelsroute nach deiner Zusage losfährt und alles entlädt.
+  - Eine Rettungsflagge abschließen. Einer von ihnen muss dabei neu begleiten und da sein, wenn sie ausgezahlt wird.
+- **Du bekommst**: einmal 10 Ansehen, wenn es geschafft ist und alle genannten Helden leben. Das Lied kommt in deine Chronik.
+- **Es scheitert, wenn** einer von ihnen stirbt, das Ziel verloren geht oder die Zeit abläuft. Ein Auftrag auf das Ziel kostet extra.
 
 ## Gruppe „Grenzangelegenheiten“
 
 ### Monsterwanderung
 
-Ist die Gruppe „Grenzangelegenheiten“ an, kann eine Herde von acht Schattenwölfen eine Ecke deiner Karte durchqueren, an einem Rand herein und am nächsten wieder hinaus, weit weg von deiner Burg, deinen Städten und Gebäuden. Das ist eine natürliche Veränderung: Es gibt nichts anzunehmen oder abzulehnen. Du erfährst es 30 Sekunden vorher; dann hat die Herde 180 Sekunden, um durchzuziehen. Die Wölfe sind nicht feindlich: Sie lassen deine Burg in Ruhe, deine Türme schießen nicht auf sie, und deine Helden lassen sie vorbei. Willst du sie jagen, setze einen Auftrag „Töten“ auf einen sichtbaren Wolf. Nur die Helden, die ihn annehmen, dürfen zuerst zuschlagen, und jeder Wolf lässt höchstens 20 Gold fallen. Ein getroffener Wolf ruft seine Herde im Umkreis von 12 Feldern herbei. Versperrt etwas den Weg, wartet die Herde 20 Sekunden und sucht sich eine andere Route, höchstens zweimal. Ist die Zeit um, gehen die Wölfe den Weg zurück, den sie gekommen sind; eine Herde, die etwa 390 Sekunden nach der Vorwarnung noch eingeschlossen ist, bleibt als gewöhnliche Schattenwölfe in der Wildnis. Nicht ausgezahlte Aufträge werden erstattet, sobald sie fort sind. Die Karte auf der Seite „Entscheidungen“ zeigt die Route und die Wölfe, die du sehen kannst.
+Acht Schattenwölfe ziehen durch eine Ecke deiner Karte, weit weg von Burg, Städten und Gebäuden.
+
+- **Zeit**: 30 Sekunden Vorwarnung, dann 180 Sekunden für den Weg.
+- **Sie sind nicht feindlich**: Sie lassen deine Burg in Ruhe, und deine Türme und Helden lassen sie in Ruhe.
+- **Willst du sie jagen**: Setze einen Tötungsauftrag auf einen Wolf, den du siehst. Nur Helden, die ihn annehmen, schlagen zuerst zu. Jeder Wolf bringt höchstens 20 Gold. Ein getroffener Wolf ruft das Rudel im Umkreis von 12 Feldern.
+- **Ist der Weg versperrt**: Sie suchen einen anderen oder gehen zurück, woher sie kamen. Sind sie etwa 390 Sekunden nach der Warnung noch eingeschlossen, bleiben sie als gewöhnliche Schattenwölfe.
 
 ### Revierstreit
 
-Ist die Gruppe „Grenzangelegenheiten“ an, können zwei rivalisierende Unterschlüpfe verschiedener Art um das Gelände zwischen sich kämpfen, außerhalb der 60 Felder um deine Burg. Das ist eine natürliche Veränderung: Es gibt nichts anzunehmen. Du erfährst es 30 Sekunden vorher; dann schickt jeder Unterschlupf sechs seiner Monster zu einem markierten Ort. Das sind keine zusätzlichen Monster: Die sechs jedes Unterschlupfs fehlen bei seinem nächsten Raubzug, und niemand ersetzt die Gefallenen. Der Kampf dauert bis zu 180 Sekunden. Er endet früher, wenn einer Seite die Kämpfer ausgehen, ein Unterschlupf fällt oder der Weg versperrt ist. Danach haben die Überlebenden bis zu 120 Sekunden, um heimzukehren, und bewachen dann wieder ihren Unterschlupf. Bringen sich Monster gegenseitig um, bekommst du nichts dafür, und Abwarten bringt keine Belohnung. Du kannst trotzdem gewöhnliche Aufträge setzen, um einen Unterschlupf anzugreifen oder deine Straßen zu schützen. Die Karte auf der Seite „Entscheidungen“ zählt die Kämpfer, die du auf jeder Seite sehen kannst, und ihre Schaltflächen zeigen beide Unterschlüpfe, den Streitort und die Kämpfer, sobald du sie gesehen hast.
+Zwei verfeindete Lager verschiedener Art kämpfen um das Land zwischen ihnen, mehr als 60 Felder von deiner Burg entfernt.
+
+- **Zeit**: 30 Sekunden Vorwarnung, dann bis zu 180 Sekunden Kampf. Er endet früher, wenn eine Seite keine Kämpfer mehr hat, ein Lager fällt oder der Weg versperrt ist. Die Überlebenden gehen in bis zu 120 Sekunden nach Hause.
+- **Kämpfer**: sechs Monster aus jedem Lager. Sie fehlen beim nächsten Überfall, und Tote werden nicht ersetzt.
+- **Du bekommst**: nichts fürs Warten und nichts für Monster, die sich gegenseitig töten. Du kannst trotzdem Aufträge aussetzen, um ein Lager anzugreifen oder deine Straßen zu schützen.
 
 ### Entflohene Gefangene
 
-Ist die Gruppe „Grenzangelegenheiten“ an, können zwei entflohene Gefangene den Rand deiner Karte erreichen und um Schutz bitten, vier Verfolger auf den Fersen. Du hast 2 Minuten für die Antwort. Sie aufzunehmen kostet 200 Gold: zwei Aufträge „Retten“ über je 100 Gold, einer auf jedem Gefangenen. Helden nehmen die Aufträge von selbst an und geleiten die Gefangenen innerhalb von 150 Sekunden zu deinem Gasthaus oder deiner Burg, wo zwei Betten frei sein müssen. Jeder Gefangene, der sicher ankommt, bekommt ein Bett, und wie jeder Auftrag bringt das 5 Ansehen, wenn das Geleit echte Arbeit zu leisten hatte. Ein Gefangener, der ohne Geleit vor einer Gefahr davonläuft, zählt nicht. Endet die Geleitzeit, können gerettete Gefangene, die wollen, einen freien Platz in deinen Gilden einnehmen: Du hast 2 Minuten, um sie einzuladen oder ziehen zu lassen. Alle anderen gehen wieder hinaus zur Grenze. Nicht verbrauchtes Auftragsgeld kommt zurück, abzüglich der üblichen Stornogebühr. Ablehnen oder Abwarten kostet nichts und schickt keine Verfolger. Die Karte auf der Seite „Entscheidungen“ verfolgt jeden Gefangenen.
+Zwei entflohene Gefangene bitten am Rand deiner Karte um Schutz. Vier Verfolger sind hinter ihnen her.
+
+- **Kosten**: 200 Gold für zwei Rettungsflaggen über je 100 Gold, eine für jeden Gefangenen.
+- **Ziel**: Helden begleiten sie in 150 Sekunden zu deinem Gasthaus oder deiner Burg. Dort brauchst du zwei freie Betten.
+- **Du bekommst**: 5 Ansehen für jeden Gefangenen, der sicher ankommt, wenn die Begleitung wirklich etwas zu tun hatte. Wer ohne Begleitung entkommt, zählt nicht.
+- **Danach**: Du hast 2 Minuten, um Gerettete einzuladen, die bleiben wollen, wenn eine Gilde Platz hat. Alle anderen gehen zur Grenze zurück.
+- Nicht gebrauchtes Gold aus den Flaggen kommt zurück, abzüglich der üblichen Abbruchgebühr.
 
 ### Feindlicher Deserteur
 
-Ist die Gruppe „Grenzangelegenheiten“ an, kann ein Plünderer aus einer rivalisierenden Gilde, die dir feindlich gesinnt ist, um Asyl bitten. Du hast 2 Minuten für die Antwort. Gewährst du es, werden 100 Gold zurückgelegt, die nur ausgegeben werden, wenn der Deserteur ein freies Bett in deinem Gasthaus oder deiner Burg erreicht, während ihn bis zu zwei alte Gildenkameraden jagen. Der Schutz dauert 120 Sekunden. Mit deinem Ja bekommst du außerdem einen Bericht darüber, wo das Lager seiner Gilde steht. Er veraltet nach 120 Sekunden oder sobald das Lager weg ist und hebt den Nebel nicht auf. Endet der Schutz, kannst du einen zufriedenen Deserteur, der auf einen freien Platz in einer deiner Gilden passt, zum Beitritt einladen; er behält seine Ausrüstung. Du hast 2 Minuten, um ihn einzuladen oder gehen zu lassen. Sonst zieht er zu seinem Ausgang ab, und nicht ausgegebenes Gold kommt zurück. Ablehnen kostet nichts und zieht keine Rache nach sich. Die Karte auf der Seite „Entscheidungen“ zeigt das zurückgelegte und das ausgegebene Gold sowie den Bericht.
+Ein Plünderer aus einer Konkurrenzgilde, die mit dir verfeindet ist, bittet um Schutz. Bis zu zwei frühere Gildenkameraden verfolgen ihn.
+
+- **Kosten**: 100 Gold werden zurückgelegt. Ausgegeben werden sie nur, wenn der Deserteur ein freies Bett in deinem Gasthaus oder deiner Burg erreicht.
+- **Du bekommst**: einen Bericht, wo das Lager seiner Gilde steht. Er gilt 120 Sekunden oder bis das Lager weg ist und deckt den Nebel nicht auf.
+- **Zeit**: Der Schutz dauert 120 Sekunden.
+- **Danach**: Ist der Deserteur zufrieden, kann er einer Gilde mit einem passenden freien Platz beitreten und behält seine Ausrüstung. Du hast 2 Minuten, um ihn einzuladen oder gehen zu lassen.
 
 ### Bestien bauen ein Nest
 
-Ist die Gruppe „Grenzangelegenheiten“ an, kann ein Wolfsrudel versuchen, sich auf offenem, wildem Gelände gleich jenseits der 60 Felder um deine Burg niederzulassen. Das ist eine natürliche Veränderung: Es gibt nichts anzunehmen. Du erfährst es 30 Sekunden vorher; dann kommen zwei Wölfe. Frühestens 30 Sekunden später kommen drei weitere, wenn noch einer am Platz ist, und beginnen, einen Bau zu graben. Das Graben braucht 40 Sekunden Arbeit eines Wolfs, der ruhig in der Nähe steht, also hält Kämpfen es auf. Töte das Rudel, und es ist vorbei: nie mehr als fünf Wölfe und ein Bau, und die Toten werden nicht ersetzt. Jeder Wolf lässt höchstens 20 Gold fallen, und ein fertiger Bau enthält 20, insgesamt 120 Gold. Lässt du sie in Ruhe, wird der Bau fertig, schickt aber nie weitere Wölfe aus; du kannst ihn angreifen wie jeden Unterschlupf. Alles endet 280 Sekunden nach der Warnung, und ein halb gegrabener Bau verschwindet. Wird der Platz besetzt, zieht das Rudel weiter, höchstens zweimal. Die Karte auf der Seite „Entscheidungen“ zeigt die Phase, den Grabfortschritt und die verbleibende Zeit.
+Ein Wolfsrudel will auf freiem Gelände einen Bau graben, knapp außerhalb der 60 Felder um deine Burg.
+
+- **Zeit**: 30 Sekunden Vorwarnung, dann kommen zwei Wölfe. Lebt mindestens 30 Sekunden später noch einer, kommen drei weitere und fangen an zu graben. 280 Sekunden nach der Warnung ist alles vorbei, und ein halb gegrabener Bau verschwindet.
+- **Um das zu verhindern**: Töte das Rudel. Es sind nie mehr als fünf Wölfe und ein Bau, und Tote werden nicht ersetzt. Das Graben dauert 40 Sekunden, und ein Wolf muss dabei in Ruhe danebenstehen. Kämpfe halten es also auf.
+- **Du bekommst**: höchstens 20 Gold je Wolf und 20 für einen fertigen Bau, insgesamt 120.
+- **Lässt du sie in Ruhe**: Der Bau wird fertig, schickt aber nie weitere Wölfe. Du kannst ihn angreifen wie jedes Lager.
+- Ist ihr Platz belegt, zieht das Rudel um, höchstens zweimal.
 
 ### Duellgesandter
 
-Ist die Gruppe „Grenzangelegenheiten“ an, kann ein gesunder Held aus einer rivalisierenden Gilde, die dir feindlich gesinnt ist, unter Waffenruhe kommen und einen deiner Helden herausfordern, an einem Ort neben einem deiner Dorfhäuser. Du hast 2 Minuten für die Antwort. Fördern kostet 100 Gold, die als Preis zurückgelegt werden. Danach kann sich innerhalb von 30 Sekunden einer deiner freien Helden melden. Du wählst nicht aus: Jeder Held wägt Preis und Ruhm gegen Stufe und Ausrüstung des Gesandten ab. Es gibt einen Kampf von bis zu 30 Sekunden, und niemand stirbt. Der Schaden hört bei 1 LP auf, und wer den anderen dorthin bringt, gewinnt. Sonst gewinnt bei Ablauf der Zeit, wer gesünder ist. Der Sieger bekommt die 100 Gold, egal auf welcher Seite er steht. Meldet sich niemand, endet der Kampf unentschieden oder unterbricht ihn ein Angriff von außen, kommt das Gold zurück. Der Kampf bringt keine Kampferfahrung. Danach geht der Gesandte nach Hause. Ist der Kampf entschieden, ändert ein Angriff auf dem Heimweg nichts mehr am Ergebnis. Ablehnen kostet nichts und löst keinen Krieg aus. Die Karte auf der Seite „Entscheidungen“ zeigt den Herausforderer, den Kampf und das Geld.
+Ein gesunder Held aus einer Konkurrenzgilde, die mit dir verfeindet ist, kommt unter Waffenruhe und fordert einen deiner Helden heraus, neben einem Dorfhaus.
+
+- **Kosten**: 100 Gold, als Preis zurückgelegt.
+- **Anmeldung**: Einer deiner freien Helden hat 30 Sekunden, um sich zu melden. Du suchst ihn nicht aus. Jeder Held wägt Preis und Ruhm gegen Stufe und Ausrüstung des Gesandten ab.
+- **Das Duell**: ein Kampf von höchstens 30 Sekunden. Wer den anderen auf 1 LP bringt, gewinnt, und dort endet der Schaden. Läuft die Zeit ab, gewinnt der Gesündere. Kampf-EP gibt es keine.
+- **Preis**: Der Sieger bekommt die 100 Gold, egal auf welcher Seite er steht.
+- **Du bekommst das Gold zurück, wenn** sich niemand meldet, es unentschieden ausgeht oder ein Angriff von außen das Duell abbricht.
+- Ein Angriff auf den Heimweg des Gesandten ändert nichts am Ergebnis.
 
 ## Gruppe „Erkundung und Umwelt“
 
 ### Flusshochwasser
 
-Ist die Gruppe „Erkundung und Umwelt“ an, kann ein Fluss über ein Stück seines Ufers treten. Das ist eine natürliche Veränderung: Du bekommst 30 Sekunden Vorwarnung, und das Ufer (bis zu 12 Felder) wird auf der Karte bernsteinfarben schraffiert. Das Wasser kommt nie über jemanden. Wer dort steht, ob Held oder Monster, geht zuerst weg, und das Wasser wartet, bis das Ufer leer ist. Es bleibt bis 120 Sekunden nach der Warnung und geht dann von selbst zurück; wird das Ufer nie leer, steigt der Fluss nicht. Überflutete Felder kann niemand betreten, aber Hochwasser gibt es nur dort, wo ein Weg drumherum führt, fern von deiner Burg und deinen Gebäuden. Bevor die Warnzeit abläuft, kannst du einmal 150 Gold zahlen, um 4 dieser Felder trocken zu halten (zuerst Straßen, dann die der Burg nächsten), ohne Erstattung, auch wenn das Wasser nie steigt. Ignorierst du es, kommt und geht das Wasser einfach. Die Karte auf der Seite „Entscheidungen“ zeigt den Countdown und springt durch die Ufer- und Schutzfelder, die du gesehen hast.
+Ein Fluss steigt über bis zu 12 Uferfelder. Sie sind auf der Karte gelb schraffiert.
+
+- **Zeit**: 30 Sekunden Vorwarnung. 120 Sekunden nach der Warnung geht das Wasser zurück.
+- **Wirkung**: Niemand kann über die überfluteten Felder gehen. Es gibt immer einen Weg außen herum, und Burg und Gebäude sind nicht betroffen.
+- **Wer dort steht**, geht weg, bevor das Wasser kommt. Wird das Ufer nicht leer, steigt der Fluss nicht.
+- **Du kannst** einmal 150 Gold zahlen, solange die Warnung läuft, um 4 der Felder trocken zu halten: zuerst Straßen, dann die Felder, die der Burg am nächsten sind. Das Geld kommt nicht zurück, auch wenn das Wasser nie steigt.
 
 ### Kräuterblüte
 
-Ist die Gruppe „Erkundung und Umwelt“ an, können wilde Kräuter in der Nähe deiner Dorfhäuser blühen. Das ist eine natürliche Veränderung: Du erfährst es 20 Sekunden vorher, und die Blüte dauert 120 Sekunden. Sie braucht einen freien Dorfbewohner und einen Helden mit Platz für Kräuter. Bis zu 12 Pflanzen sprießen, 8 bis 16 Felder von einem Dorfhaus entfernt und fern der Burg, jede ein Bündel aus 2 Kräutern (höchstens 24). Helden können sie nicht im Gelände pflücken. Untätige Dorfbewohner gehen von selbst hinaus, sammeln 5 Sekunden lang und tragen das Bündel nach Hause, wo vorbeikommende Helden die Kräuter mitnehmen. Kommt ein Monster nahe, lässt ein Dorfbewohner das Bündel fallen, wo er steht, und dort bleibt es liegen. Es gibt nichts zu zahlen oder zu wählen: Halte die Monster mit deiner üblichen Verteidigung von ihren Wegen fern. Läuft die Zeit ab, welken ungepflückte Pflanzen, aber gesammelte Kräuter bleiben. Die Karte auf der Seite „Entscheidungen“ listet die Stellen auf, die du gesehen hast, und wie viel hereingekommen ist, und „Zeigen“ springt von einer zur nächsten.
+Bis zu 12 wilde Kräuter wachsen 8 bis 16 Felder von einem Dorfhaus entfernt, abseits der Burg.
+
+- **Wann**: Du hast einen freien Dorfbewohner und einen Helden, der noch Kräuter tragen kann.
+- **Zeit**: 20 Sekunden Vorwarnung, dann 120 Sekunden. Was niemand pflückt, verwelkt. Gepflückte Kräuter bleiben.
+- **Was passiert**: Freie Dorfbewohner pflücken 5 Sekunden je Pflanze und tragen ein Bündel mit 2 Kräutern nach Hause, insgesamt höchstens 24. Dort nehmen Helden sie im Vorbeigehen mit. Auf dem Feld können Helden sie nicht pflücken.
+- **Achtung**: Kommt ein Monster in die Nähe, lässt der Dorfbewohner das Bündel fallen, und es bleibt liegen. Halte Monster von den Wegen fern.
 
 ### Heilquelle
 
-Ist die Gruppe „Erkundung und Umwelt“ an, kann in der Wildnis eine Heilquelle entspringen, während einer deiner Helden verletzt ist. Das ist eine natürliche Veränderung: Du wirst 20 Sekunden vorher gewarnt, dann fließt sie 150 Sekunden lang und reicht für 6 Anwendungen. Sie taucht 16 bis 24 Felder von einem verwundeten Helden entfernt auf, und wo, erfährst du erst, wenn ein Held auf 8 Felder herankommt; dann hörst du davon, und die Karte zeigt den Ort. Schicken musst du niemanden: Verletzte Helden gehen von selbst hin, einer nach dem anderen. Jeder ruht dort 5 Sekunden und bekommt bis zu 60 LP zurück, kostenlos. Ein Held, der getroffen wird, kämpft oder ein Monster in der Nähe hat, geht früher, ohne eine Anwendung zu verbrauchen; Helden mit voller Gesundheit gehen nicht hin. Ignorieren kostet nichts. Sie versiegt, wenn die Zeit oder die Anwendungen aufgebraucht sind. Die Karte auf der Seite „Entscheidungen“ zählt herunter und nennt, wer dort ruht, und „Zeigen“ bringt dich zur Quelle, sobald sie gefunden ist.
+In der Wildnis entspringt eine Heilquelle, 16 bis 24 Felder von einem deiner verletzten Helden entfernt.
+
+- **Zeit**: 20 Sekunden Vorwarnung, dann 150 Sekunden oder 6 Nutzungen.
+- **Wo**: Das erfährst du erst, wenn ein Held bis auf 8 Felder herankommt.
+- **Heilung**: Verletzte Helden gehen von selbst hin, immer nur einer. Jeder ruht 5 Sekunden und bekommt kostenlos bis zu 60 LP zurück. Wird ein Held getroffen, kämpft er oder kommt ein Monster nahe, geht er früher. Das zählt nicht als Nutzung.
 
 ### Klopfen unter der Erde
 
-Ist die Gruppe „Erkundung und Umwelt“ an, können deine Leute unter erkundetem offenem Gelände 16 bis 24 Felder von einem deiner Helden entfernt ein Klopfen hören. Du hast 2 Minuten; Ablehnen oder Verstreichenlassen ist kostenlos. „Untersuchen“ für 100 Gold setzt dort einen Auftrag „Erkunden“: Der Held, der ihn annimmt, arbeitet dort 5 Sekunden, ohne dass ein Monster innerhalb von 6 Feldern ist, und bekommt die 100. Schließt niemand innerhalb von 120 Sekunden ab, kommen die 100 zurück. Dann sagt die Karte, was unten liegt, und du entscheidest, bevor diese 120 Sekunden um sind. Ein eingeschlossener Überlebender: Finanziere einen Auftrag „Retten“ über 100 Gold, und die Helden haben 120 Sekunden, ihn zur Burg zu bringen, für 5 Ansehen. Ein alter Durchgang: Erkunde ihn kostenlos; nach 5 Sekunden Arbeit eines Helden werden drei Felder zur Straße. Eine bewachte Kammer: Zahl 200 Gold, besiege ihre vier Skelette (keine Beute), arbeite dort 5 Sekunden, und die Staatskasse bekommt 300. Oder du versiegelst den Ort kostenlos. Abbrechen gibt Gold zurück, das noch zurückgelegt ist. Die Karte auf der Seite „Entscheidungen“ verfolgt jeden Schritt.
+Deine Leute hören ein Klopfen unter erkundetem freiem Gelände, 16 bis 24 Felder von einem deiner Helden entfernt.
 
-### Treibender Brief
+- **Untersuchen**: 100 Gold setzen dort eine Erkundungsflagge. Der Held, der dort 5 Sekunden arbeitet, ohne dass ein Monster näher als 6 Felder ist, bekommt die 100. Wird in 120 Sekunden niemand fertig, kommen sie zurück.
+- **Danach steht auf der Karte, was unten ist**. Entscheide dich, bevor diese 120 Sekunden um sind:
+  - Eingeschlossener Überlebender: Zahl 100 Gold für eine Rettungsflagge. Helden haben 120 Sekunden, um ihn zur Burg zu begleiten. Das bringt 5 Ansehen.
+  - Alter Durchgang: kostenlos. Nach 5 Sekunden Arbeit eines Helden werden drei Felder zur Straße.
+  - Bewachte Kammer: Zahl 200 Gold. Helden besiegen vier Skelette, die nichts fallen lassen, und arbeiten dort 5 Sekunden. Du bekommst 300 Gold.
+  - Oder versiegle es kostenlos.
 
-Ist die Gruppe „Erkundung und Umwelt“ an, kann an einem erkundeten Flussufer nahe deiner Burg ein Brief angeschwemmt werden, der um Hilfe bittet. Du hast 2 Minuten zum Antworten, und alles muss innerhalb von 270 Sekunden nach seiner Ankunft vorbei sein; spätes Annehmen bringt keine zusätzliche Zeit. Ablehnen oder Ignorieren ist kostenlos. Annehmen kostet 150 Gold: 50 für die Suche und 100, die für zwei Aufträge „Retten“ über je 50 Gold zurückgelegt werden. Dann muss ein Held auf 3 Felder an das Ufer herankommen, meist über einen Auftrag „Erkunden“, den du dort setzt (das kostet extra). Zwei Überlebende tauchen auf, zwei Schattenwölfe 6 Felder entfernt, und jeder Überlebende bekommt einen Auftrag „Retten“. Helden, die einen Überlebenden zur Burg bringen, werden bezahlt, und jede sichere Rückkehr bringt 5 Ansehen. Manchmal sind sie verletzt und brauchen zuerst je ein Kraut, das ein Begleiter mitgibt oder in der Nähe holt. Erreicht kein Held rechtzeitig das Ufer, kommen die 100 zurück; „Rettung zurückziehen“ gibt ebenfalls zurück, was nicht ausgegeben ist. Die Karte auf der Seite „Entscheidungen“ zeigt den Hinweis, die verbleibende Zeit und wer in Sicherheit ist.
+### Angespülter Brief
+
+An einem erkundeten Flussufer nahe deiner Burg wird ein Brief mit einem Hilferuf angespült.
+
+- **Kosten**: 150 Gold. 50 bezahlen die Suche, 100 werden für zwei Rettungsflaggen über je 50 Gold zurückgelegt.
+- **Zeit**: Alles muss 270 Sekunden nach Ankunft des Briefs vorbei sein. Antwortest du spät, bekommst du nicht mehr Zeit.
+- **Ziel**: Ein Held muss bis auf 3 Felder an das Ufer kommen. Meist brauchst du dafür eine Erkundungsflagge, die extra kostet. Dann tauchen zwei Überlebende auf und zwei Schattenwölfe, 6 Felder entfernt. Danach begleiten Helden sie zur Burg.
+- **Sind sie verletzt**: Jeder braucht zuerst ein Kraut. Ein Begleiter gibt eins ab oder holt eins in der Nähe.
+- **Du bekommst**: 5 Ansehen für jeden Überlebenden, der heimkommt. Die Begleiter werden aus den Flaggen bezahlt.
 
 ## Gruppe „Gildengeschichten“
 
-### Der letzte Feldzug eines Veteranen
+### Die letzte Expedition eines Veteranen
 
-Ist die Gruppe „Gildengeschichten“ an, kann ein Held ab Stufe 6, der bei eingeschalteter Gruppe schon geholfen hat, einen gefährlichen Gegner oder Unterschlupf zu Fall zu bringen, um einen letzten Feldzug gegen einen Unterschlupf bitten, den er erreichen kann. Du hast 2 Minuten zum Entscheiden. Fördern kostet 250 Gold und setzt eine Flagge auf diesen Unterschlupf; andere Helden können sich anschließen und vor dem Aufbruch auf den Veteranen warten. Sie haben 180 Sekunden. Fällt der Unterschlupf rechtzeitig, überlebt der Veteran und hat selbst zugeschlagen, teilen die überlebenden Mitglieder die 250 Gold danach, wie viel vom Unterschlupf jeder niedergerissen hat, und der Rest kommt zurück. Was auch geschieht: Ein Veteran, der zusagt, setzt sich zur Ruhe, sobald er sicher in seiner Gilde zurück ist (oder dort, wo er gerade steht, wenn das Level vorher endet); ziehst du vor dem Aufbruch zurück, bekommst du dein Geld wieder, aber er geht trotzdem in den Ruhestand. Ein Veteran, der siegt und sich zur Ruhe setzt, gibt dem nächsten Rekruten seiner Gilde eine Lektion von 20 Sekunden, die 30 EP wert ist. Wer stirbt, bleibt in Erinnerung, ohne Lektion. Ablehnen, Vertagen oder Ignorieren kostet nichts, und der Held bleibt. Die Karte auf der Seite „Entscheidungen“ verfolgt jeden Schritt.
+Ein Held ab Stufe 6 will noch ein letztes Mal gegen ein Lager ziehen, das er erreichen kann. Er muss geholfen haben, einen gefährlichen Gegner oder ein Lager zu besiegen, während diese Ereignisgruppe eingeschaltet war.
+
+- **Kosten**: 250 Gold setzen eine Flagge auf das Lager. Andere Helden können mitkommen und warten auf den Veteranen, bevor sie losziehen.
+- **Zeit**: 180 Sekunden.
+- **Gewinnen sie**: Der Veteran muss überleben und das Lager getroffen haben. Die Überlebenden teilen sich die 250 danach, wie viel jeder vom Lager zerstört hat.
+- **Der Veteran geht in den Ruhestand**, sobald er zurück in seiner Gilde ist, ob Sieg oder nicht. Endet das Level vorher, passiert es dort, wo er steht. Ziehst du dich zurück, bevor sie losziehen, bekommst du dein Geld wieder, aber er geht trotzdem in den Ruhestand.
+- **Danach**: Hat der Veteran gewonnen, gibt er dem nächsten Neuling seiner Gilde eine Lektion von 20 Sekunden, die 30 EP bringt. Ist er gestorben, gibt es keine.
 
 ### Verlorenes Familienwappen
 
-Ist die Gruppe „Gildengeschichten“ an, kann ein Held dich bitten, sein verlorenes Familienwappen an einem Ort in der Wildnis zu finden, den er erreichen kann. Du hast 2 Minuten, um für 100 Gold eine Untersuchung zu finanzieren: Dort kommt eine Flagge hin, und der Held, der 5 Sekunden am Ort arbeitet, bekommt diese 100. Bevor die Uhr von 120 Sekunden abläuft, kannst du für 150 Gold die Bergung finanzieren. Vier Skelettwächter erscheinen, und 50 gehen sofort für Vorräte drauf; sind die Wächter tot, bringen weitere 5 Sekunden Arbeit das Wappen zutage und zahlen dem, der gearbeitet hat, 100. Dann trägt innerhalb von 120 Sekunden ein freier Held es zur Burg, wo sein Besitzer ihn treffen muss. Der Besitzer bekommt eine Tat für seine Geschichte, und 120 Sekunden lang schwindet sein Groll etwas schneller. Stirbt der Träger, fällt das Wappen dort zu Boden, wo er gefallen ist. Stirbt der Besitzer, kannst du zum Gedenken weitermachen, ohne Belohnung, oder abbrechen. Abbrechen oder Ablaufen der Zeit gibt nicht ausgegebenes Geld zurück; Ablehnen oder Vertagen ist kostenlos. Die Karte auf der Seite „Entscheidungen“ zeigt jeden Schritt.
+Ein Held bittet dich, sein verlorenes Familienwappen zu finden. Es liegt irgendwo in der Wildnis, wo er hinkommt.
+
+1. **Suche**: 100 Gold setzen dort eine Flagge. Der Held, der dort 5 Sekunden arbeitet, bekommt die 100. Für die Suche und die Zahlung des nächsten Schritts hast du 120 Sekunden.
+2. **Bergung**: 150 Gold. 50 gehen sofort für Vorräte drauf, und vier Skelettwachen erscheinen. Sind sie tot, bringen 5 weitere Sekunden Arbeit das Wappen ans Licht, und der Arbeiter bekommt 100.
+3. **Rückgabe**: Ein freier Held hat 120 Sekunden, um es zur Burg zu tragen. Der Besitzer muss ihn dort treffen.
+
+Das Ergebnis:
+
+- **Du bekommst**: eine Tat in der Geschichte des Besitzers. Sein Groll lässt 120 Sekunden lang etwas schneller nach.
+- **Stirbt der Träger**, bleibt das Wappen dort liegen. **Stirbt der Besitzer**, kannst du es ohne Belohnung als Gedenkstück vollenden oder dich zurückziehen.
 
 ### Streit um Gildenideale
 
-Ist die Gruppe „Gildengeschichten“ an, kann sich eine Gilde über den richtigen Weg zerstreiten: Bis zu drei vorsichtige Helden wollen verteidigen, bis zu drei kühnere einen Unterschlupf angreifen. Du hast 2 Minuten, um für 150 Gold eine Seite zu unterstützen. Unterstützt du die Verteidigung, kommt für das vorsichtige Team ein Auftrag „Verteidigen“ an die Gilde (oder an die Burg). Unterstützt du den Feldzug, kommt für das kühne Team eine Angriffsflagge auf den Unterschlupf. Nur dieses Team kann die Flagge annehmen, und sie zahlt kein Gold. Stattdessen kauft das Geld Tränke: bis zu sechs, zu je 25 Gold, die Teammitglieder mit knappem Vorrat in der Gilde abholen. Das Team hat 120 Sekunden, und ein Feldzug endet früher, wenn der Unterschlupf fällt. Echtes Kämpfen oder Heilen bringt 2 Ansehen pro Held und Gegner, insgesamt bis zu 10 Ansehen. Bloßes Wachestehen bringt nichts. Nicht verbrauchtes Geld kommt zurück. Neutral bleiben, Ablehnen oder Ignorieren kostet nichts, und die andere Seite bleibt treu. Die Karte auf der Seite „Entscheidungen“ nennt beide Teams und das Ziel.
+Eine Gilde ist gespalten. Bis zu drei vorsichtige Helden wollen verteidigen, bis zu drei mutigere wollen ein Lager angreifen.
+
+- **Kosten**: 150 Gold, um eine Seite zu unterstützen.
+- **Verteidigung stärken**: eine Verteidigungsflagge an der Gilde oder der Burg, für die Vorsichtigen.
+- **Expedition stärken**: eine Tötungsflagge auf dem Lager, für die Mutigen.
+- **Die Flagge** bringt kein Gold, und nur diese Gruppe kann sie annehmen. Dein Geld bezahlt bis zu sechs Tränke zu je 25 Gold. Wer kaum noch welche hat, holt sie in der Gilde ab.
+- **Zeit**: 120 Sekunden. Eine Expedition endet früher, wenn das Lager fällt.
+- **Du bekommst**: 2 Ansehen für jeden Helden und jeden Gegner bei echtem Kampf oder echter Heilung, höchstens 10. Wachestehen bringt nichts.
+- Die andere Seite bleibt dir treu.
 
 ### Lehrmeister zu Besuch
 
-Ist die Gruppe „Gildengeschichten“ an, kann ein Meister im Ruhestand einen Besuch anbieten, wenn einer deiner Helden noch eine Klassenfähigkeit zu lernen hat. Der Lehrmeister lässt sich bei einem Dorfhaus oder direkt vor der Burg nieder. Du hast 2 Minuten zum Wählen: drei Lektionen für 150 Gold fördern oder die Helden selbst zahlen lassen, was dich nichts kostet. Der Lehrmeister kommt von der Grenze herein, und der Unterricht läuft bis 180 Sekunden nach deiner Wahl. Helden seiner Klasse und unter seiner Stufe kommen freiwillig, zwei auf einmal, eine Lektion pro Besuch. Eine Lektion dauert 20 Sekunden und gibt feste 25 EP, die EP-Boni nicht erhöhen. Sie kostet 50 Gold aus dem Beutel des Helden, sofern deine Förderung sie nicht deckt. Ein Held, der während einer Lektion verletzt wird, bekommt den nicht genutzten Teil der Gebühr zurück und kann wiederkommen, um sie zu beenden. Fähigkeiten werden nicht gelehrt: Die bekommen Helden weiterhin kostenlos auf ihrer üblichen Stufe. Danach bekommen laufende Lektionen noch 20 Sekunden, der Lehrmeister reist ab, und nicht genutzte Förderung kommt zurück. Ablehnen ist kostenlos.
+Ein Meister im Ruhestand will neben einem Dorfhaus oder direkt vor der Burg unterrichten.
+
+- **Wann**: Einer deiner Helden hat noch eine Fähigkeit seiner Klasse zu lernen.
+- **Deine Wahl**: Zahl 150 Gold für drei Lektionen, oder lass Helden je 50 Gold zahlen, das kostet dich nichts.
+- **Wer kommt**: Helden aus der Klasse des Lehrmeisters, unter seiner Stufe. Zwei gleichzeitig, jeder eine Lektion.
+- **Eine Lektion**: 20 Sekunden für 25 EP. EP-Boni erhöhen das nicht, und Fähigkeiten lernt man dabei nicht. Wird ein Held mittendrin verletzt, bekommt er den Rest seines Geldes zurück und kann später weitermachen.
+- **Zeit**: 180 Sekunden ab deiner Wahl. Laufende Lektionen haben danach noch 20 Sekunden.
 
 ## Weiterlesen
 

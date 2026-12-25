@@ -5,11 +5,7 @@ description: "Jak powstrzymać najazdy?"
 
 ## Jak powstrzymać najazdy?
 
-1. Twoje królestwo wykryło legowisko. Kliknij Warstwy (M), aby przełączać nakładki mapy: znane zagrożenia, zaopatrzenie, złoto w drodze, prace ekipy i zasięg zaklęć.
-
-2. Naciśnij, a potem kliknij na mapie miejsce, w którym ma stanąć flaga. Bohaterowie sami decydują, czy nagroda jest warta drogi. Wykonaj wszystkie wymagane zadania
-
-3. Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie.
+Zbadaj drogę, którą przyszli najeźdźcy, aż znajdziesz twierdzę, która ich wysyła. Zostaw strażników w mieście i wystaw na twierdzę zlecenie Zabij. Jeśli celem jest jej zniszczenie, zabicie patrolu nie wystarczy.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
@@ -17,40 +13,45 @@ description: "Jak powstrzymać najazdy?"
 
 </nav>
 
+1. Kliknij Warstwy (M), by zobaczyć na mapie znane zagrożenia.
+
+2. Przeciągnij ramkę wokół bohaterów, by zobaczyć, w jakim są stanie. Nie możesz im kazać nigdzie iść. Postaw flagę ostrzeżenia tam, gdzie jest niebezpiecznie, a flagę obrony tam, gdzie potrzebujesz pomocy. Kliknij flagę, by zobaczyć, kto przyjdzie.
+
+3. Flaga ratunku sprowadza eskortę. Przed polowaniem sprawdź drużynę i jej szanse. Gdy ogłosisz polowanie w panelu Królestwo, zgłosi się więcej chętnych.
+
 ## Atakowanie twierdz
 
 ### Sekwencja ataku
 
-1. Bohaterowie docierają w pobliże twierdzy
-2. Najpierw walczą ze **strażnikami** (do 3); strażnicy ruszają też na każdego, kto okrada skarbiec lub atakuje mury, nawet z daleka
-3. Przebywając w pobliżu twierdzy, mogą **kraść złoto**, ale nie w trakcie walki: kradzież czeka, aż walka się skończy
-4. Gdy złoto się wyczerpie, mogą **atakować mury**
-5. Gdy PŻ murów spadną do zera, twierdza zostaje zniszczona
+1. Bohaterowie docierają do twierdzy
+2. Walczą z jej **strażnikami**, najwyżej 3. Strażnicy ruszają też na każdego, kto kradnie złoto albo uderza w mury, nawet z daleka
+3. Przy twierdzy mogą **kraść złoto**, ale nie w czasie walki
+4. Gdy złota już nie ma, **atakują mury**
+5. Gdy mury spadną do 0 PŻ, twierdza jest zniszczona
 
 ### Wskazówki strategiczne
 
 :::tip[Jak skutecznie niszczyć twierdze]
-1. Umieść **zlecenie** (z wysoką nagrodą) w pobliżu twierdzy
-2. Upewnij się, że masz wystarczająco dużo bohaterów dystansowych (Magowie / Łowcy)
-3. Magowie (zasięg ataku 12) i Łowcy (zasięg ataku 11) mogą strzelać z bezpiecznej odległości
-4. Weź ze sobą Strażników, aby chronili jednostki dystansowe
-5. Przygotuj Budowniczych do naprawy uszkodzonych budynków
+1. Wystaw na twierdzę **zlecenie Zabij** z wysoką nagrodą
+2. Miej dość Magów (zasięg ataku 12) i Łowców (zasięg ataku 11). Strzelają z bezpiecznej odległości
+3. Weź Strażników, by ich chronili
+4. Miej pod ręką Budowniczych, by naprawiali uszkodzone budynki
 :::
 
 :::caution[Uwaga]
-Atakowanie murów twierdzy **nie daje doświadczenia**. Tylko zabijanie strażników daje doświadczenie. Zrównanie twierdzy z ziemią daje +25 sławy i wypłaca wyznaczoną za nią nagrodę; nic z niej nie wypada.
+Za bicie w mury **nie ma doświadczenia**. Jest za zabijanie strażników. Zniszczenie twierdzy daje +25 renomy i wypłaca zlecenie, jeśli jakieś na niej jest. Znajdujesz też jeden przedmiot, który trafia do Składu łupów.
 :::
 
 ## Typy twierdz
 
-| Twierdza | Odradzani wrogowie | Rozmiar | Ograniczenie |
+| Twierdza | Wrogowie | Rozmiar | Ograniczenie |
 |----------|---------------------|---------|--------------|
-| **Sadzawka szlamów** | Szlam / Dzielący się śluz | 11 pól | -- |
+| **Sadzawka szlamów** | Szlam / Dzielący się szlam | 11 pól | -- |
 | **Obóz goblinów** | Goblin / Wilkor / Goblin łucznik | 11 pól | -- |
-| **Forteca goblinów** | Goblin / Ork siłacz / Goblin łucznik / Troll / Pikinier / Tarczownik / Saper / Bestia oblężnicza / Gobliński szaman | 23 pól | Jedna na mapę |
+| **Forteca goblinów** | Goblin / Ork siłacz / Goblin łucznik / Troll / Pikinier / Tarczownik / Saper / Bestia oblężnicza / Gobliński szaman | 23 pola | Jedna na mapę |
 | **Cmentarz** | Szkielet / Zombie | 11 pól | -- |
-| **Zamek nieumarłych** | Szkielet / Zombie / Mroczny kultysta / Wrogi nekromanta / Łowca widm / Nietoperz wampir | 23 pól | Jedna na mapę |
-| **Gniazdo smoka** | Smok / Harpia | 16 pól | -- |
+| **Zamek nieumarłych** | Szkielet / Zombie / Mroczny kultysta / Wrogi nekromanta / Widmowy łowca / Nietoperz wampir | 23 pola | Jeden na mapę |
+| **Smocze gniazdo** | Smok / Harpia | 16 pól | -- |
 | **Gniazdo pająków** | Olbrzymi pająk / Olbrzymi szczur / Plujnik jadu | 11 pól | -- |
 | **Obóz bandytów** | Bandyta / Wilkor / Bandycki sabotażysta | 11 pól | -- |
 | **Piaskowy grobowiec** | Piaskowa zjawa / Szkielet / Jadowity skorpion / Piaskowcowy strażnik | 13 pól | -- |
@@ -62,103 +63,102 @@ Atakowanie murów twierdzy **nie daje doświadczenia**. Tylko zabijanie strażni
 | **Szczurza nora** | Olbrzymi szczur | 9 pól | -- |
 | **Gniazdo harpii** | Harpia | 11 pól | -- |
 | **Pancerne koszary** | Tarczownik / Pikinier / Goblin łucznik / Gobliński szaman | 13 pól | -- |
-| **Wylęgarnia zarazy** | Dzielący się śluz / Plujnik jadu / Wiązacz klątw / Nietoperz wampir | 11 pól | -- |
+| **Wylęgarnia zarazy** | Dzielący się szlam / Plujnik jadu / Wiązacz klątw / Nietoperz wampir | 11 pól | -- |
 | **Obóz oblężniczy** | Bestia oblężnicza / Saper / Goblin łucznik / Tarczownik | 15 pól | -- |
 | **Chata szamana** | Gobliński szaman / Goblin / Goblin łucznik | 9 pól | -- |
 | **Kryjówka sabotażystów** | Bandycki sabotażysta / Bandyta | 9 pól | -- |
 | **Nora skorpionów** | Jadowity skorpion | 11 pól | -- |
 | **Zasypane sanktuarium** | Piaskowcowy strażnik / Szkielet | 13 pól | -- |
 | **Krypta nekromanty** | Wrogi nekromanta / Szkielet / Zombie | 11 pól | -- |
-| **Kurhan widm** | Łowca widm / Szkielet | 11 pól | -- |
+| **Kurhan widm** | Widmowy łowca / Szkielet | 11 pól | -- |
 | **Bagno plujników** | Plujnik jadu / Szlam | 11 pól | -- |
 | **Krąg klątw** | Wiązacz klątw / Mroczny kultysta | 11 pól | -- |
 | **Jaskinia nietoperzy** | Nietoperz wampir | 11 pól | -- |
 | **Zbuntowana gildia** | Bandyta | 9 pól | Tylko z wydarzenia |
 
-:::note[Jeden na mapę]
-Forteca goblinów i Zamek nieumarłych mogą pojawić się najwyżej raz na całej mapie.
-:::
+Pancerne koszary pojawiają się w Lesie lub Górach, Wylęgarnie zarazy w Lesie lub na Bagnie, a Obozy oblężnicze na Pustyni lub Łące.
 
 ## Najazdy z leży
 
-Każda twierdza najeżdża według swojego rodzaju:
+W pierwszym najeździe z legowiska jest mniejsza z podanych liczb najeźdźców. W każdym następnym jest o jednego więcej, aż do większej liczby.
 
-| Leże | Pierwszy najazd | Potem co | Najeźdźcy | Cel |
+| Legowisko | Pierwszy najazd | Potem co | Najeźdźcy | Cel |
 |------|------|------|------|------|
-| **Sadzawka szlamów** | — | — | brak | — |
-| **Obóz goblinów** | 8:00 | 5:00 | 3, o jednego więcej przy każdym najeździe, najwyżej 6 | miasto |
-| **Obóz bandytów** | 6:00 | 4:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 5 | szlak handlowy (najbliższa Faktoria), inaczej miasto |
-| **Forteca goblinów** | 11:00 | 6:00 | 4, o jednego więcej przy każdym najeździe, najwyżej 8 | miasto |
-| **Orczy obóz wojenny** | 10:00 | 6:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 5 | to, co jest budowane, a jeśli nic — zamek |
-| **Strażnica goblinów** | 8:00 | 5:00 | 3, o jednego więcej przy każdym najeździe, najwyżej 6 | miasto |
-| **Mroczna kaplica** | 11:00 | 7:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 4 | miasto |
+| **Obóz goblinów** | 8:00 | 5:00 | 3 do 6 | miasto |
+| **Obóz bandytów** | 6:00 | 4:00 | 2 do 5 | najbliższa Faktoria, a jeśli jej nie ma, miasto |
+| **Forteca goblinów** | 11:00 | 6:00 | 4 do 8 | miasto |
+| **Zamek nieumarłych** | 12:00 | 7:00 | 4 do 8 | miasto |
+| **Smocze gniazdo** | 15:00 | 10:00 | 1 | miasto |
+| **Orczy obóz wojenny** | 10:00 | 6:00 | 2 do 5 | to, co jest w budowie, a jeśli nic, zamek |
+| **Strażnica goblinów** | 8:00 | 5:00 | 3 do 6 | miasto |
+| **Mroczna kaplica** | 11:00 | 7:00 | 2 do 4 | miasto |
 | **Jaskinia trolla** | 14:00 | 10:00 | 1 | miasto |
-| **Gniazdo harpii** | 9:00 | 6:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 4 | miasto |
-| **Pancerne koszary** | 9:00 | 6:00 | 4, o jednego więcej przy każdym najeździe, najwyżej 8 | miasto |
-| **Wylęgarnia zarazy** | 8:00 | 5:30 | 3, o jednego więcej przy każdym najeździe, najwyżej 7 | miasto |
-| **Obóz oblężniczy** | 12:00 | 8:00 | 3, o jednego więcej przy każdym najeździe, najwyżej 6 | to, co jest budowane, a jeśli nic — zamek |
-| **Chata szamana** | 9:00 | 6:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 5 | miasto |
-| **Kryjówka sabotażystów** | 8:00 | 5:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 4 | to, co jest budowane, a jeśli nic — zamek |
-| **Nora skorpionów** | — | — | brak | — |
-| **Zasypane sanktuarium** | 12:00 | 8:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 4 | miasto |
-| **Krypta nekromanty** | 11:00 | 7:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 5 | miasto |
-| **Kurhan widm** | 10:00 | 6:30 | 2, o jednego więcej przy każdym najeździe, najwyżej 4 | miasto |
-| **Bagno plujników** | 9:00 | 6:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 4 | miasto |
-| **Krąg klątw** | 11:00 | 7:00 | 2, o jednego więcej przy każdym najeździe, najwyżej 4 | miasto |
-| **Jaskinia nietoperzy** | 8:00 | 5:00 | 3, o jednego więcej przy każdym najeździe, najwyżej 6 | miasto |
+| **Gniazdo harpii** | 9:00 | 6:00 | 2 do 4 | miasto |
+| **Pancerne koszary** | 9:00 | 6:00 | 4 do 8 | miasto |
+| **Wylęgarnia zarazy** | 8:00 | 5:30 | 3 do 7 | miasto |
+| **Obóz oblężniczy** | 12:00 | 8:00 | 3 do 6 | to, co jest w budowie, a jeśli nic, zamek |
+| **Chata szamana** | 9:00 | 6:00 | 2 do 5 | miasto |
+| **Kryjówka sabotażystów** | 8:00 | 5:00 | 2 do 4 | to, co jest w budowie, a jeśli nic, zamek |
+| **Zasypane sanktuarium** | 12:00 | 8:00 | 2 do 4 | miasto |
+| **Krypta nekromanty** | 11:00 | 7:00 | 2 do 5 | miasto |
+| **Kurhan widm** | 10:00 | 6:30 | 2 do 4 | miasto |
+| **Bagno plujników** | 9:00 | 6:00 | 2 do 4 | miasto |
+| **Krąg klątw** | 11:00 | 7:00 | 2 do 4 | miasto |
+| **Jaskinia nietoperzy** | 8:00 | 5:00 | 3 do 6 | miasto |
+| **Cmentarz**, **Piaskowy grobowiec** | 10:00 | 6:40 | 3 do 6 | miasto |
 
-- Każdy najazd jest zapowiadany w kronice 30 sekund wcześniej, z miejscem leża, gdy twoi bohaterowie już je widzieli; niewidziane leże jest zapowiadane bez miejsca, więc zwiad się opłaca.
-- Zbyt spokojne królestwo usłyszy o swoim najbliższym legowisku: jeśli żadne wypatrzone legowisko nie zaatakuje w ciągu pięciu minut, a przy zamku nie ma potworów, najbliższe wypatrzone legowisko atakuje wcześniej, jak zawsze zapowiedziane.
-- Najazd wyrusza jako jeden oddział spod leża. Na łatwym o jednego najeźdźcę mniej, na trudnym o dwóch więcej.
-- Każde leże utrzymuje do 3 strażników swojego rodzaju, nowy co 30 sekund.
-- Zburzenie leża kończy jego najazdy i daje koronie połowę tego, co zostało z jego skarbu; to, co bohaterowie złupili wcześniej, jest ich.
-- Zaznaczenie leża pokazuje, kto w nim mieszka i co mu się przeciwstawia, kiedy wyruszy następny najazd i ile odzyska się po zburzeniu.
-- Pozostałe leża najeżdżają miasto według profilu domyślnego (pierwszy po 10:00, potem co 6:40, od 3 do 6 najeźdźców); Gniazdo pająków, Wilcza nora i Szczurza nora nie wysyłają żadnych.
+- Sadzawka szlamów, Gniazdo pająków, Wilcza nora, Szczurza nora i Nora skorpionów nie wysyłają najazdów
+- Kronika zapowiada najazd 30 sekund wcześniej. Miejsce podaje tylko wtedy, gdy bohaterowie widzieli już to legowisko
+- Jeśli żadne legowisko, które już znasz, nie zaatakuje w ciągu pięciu minut, a przy zamku nie ma potworów, najbliższe z nich zaatakuje wcześniej. Dostaniesz takie samo ostrzeżenie
+- Najeźdźcy wyruszają razem spod legowiska. Na łatwym poziomie jest o jednego mniej, na trudnym o dwóch więcej
+- W kampanii najeżdżają tylko ci wrogowie, na których kampania pozwala
+- Zniszczenie legowiska kończy jego najazdy. Potwory, które już wyszły, zostają. Dostajesz połowę złota, które w nim jeszcze było, a bohaterowie zatrzymują to, co ukradli
+- Kliknij legowisko, by zobaczyć, kto w nim mieszka, jak z nim walczyć, kiedy ruszy następny najazd i ile złota dostaniesz
 
 ## Powrót potworów
 
-Gdy na mapie nie stoi już żadna twierdza, potwory wracają, by odbudować jedną z nich:
+Gdy na mapie nie ma już żadnej twierdzy, potwory wracają, by jedną odbudować:
 
 | Etap | Co się dzieje |
 |------|-------------|
-| Opóźnienie | Około 3 minut po upadku ostatniej twierdzy |
-| Oddział | Pięć potworów jednego z rodzajów twierdz z tej mapy wchodzi od najbliższej krawędzi mapy |
-| Miejsce | Jedno z dawnych miejsc twierdz, daleko od zamku i z dala od twoich budynków |
-| Plac budowy | Gdy dotrą trzy: twierdza z około jedną trzecią murów; nic z niej nie wychodzi i nie wysyła najazdów |
-| Gotowe | Po 2 minutach stoi w całości jako zwykła twierdza |
-| Przerwane | Zabij oddział po drodze albo zburz plac budowy; następna próba przychodzi 5 minut później |
+| Przerwa | Około 3 minut po upadku ostatniej twierdzy |
+| Oddział | Od najbliższej krawędzi mapy przychodzi pięć potworów |
+| Miejsce | Miejsce po dawnej twierdzy, daleko od zamku i z dala od twoich budynków |
+| Budowa | Rusza, gdy dojdą trzy. Mury mają około jednej trzeciej zdrowia. Nic stamtąd nie wychodzi i nie ma najazdów |
+| Gotowe | Po 2 minutach to zwykła twierdza |
+| Przerwane | Zabij oddział po drodze albo zniszcz plac budowy. Następna próba będzie 5 minut później |
 
-Mapa nigdy nie odzyskuje więcej twierdz, niż miała na początku, a mapa, która zaczęła bez żadnej, nigdy żadnej nie dostaje.
+Na mapie nigdy nie będzie więcej twierdz niż na początku. Jeśli na początku nie było żadnej, żadna się nie pojawi.
 
 ## Statystyki twierdz
 
 | Statystyka | Wartość |
 |------------|---------|
-| PŻ | 2 500 |
+| PŻ | 2 500. Wylęgarnia zarazy 2 200, Pancerne koszary 3 200, Obóz oblężniczy 3 800 |
 | Maks. strażników | 3 |
-| Uzupełnianie strażników | Jeden co 30 sekund aż do maksimum |
-| Kradzież złota | 5g × (1 + luck ÷ 10) |
-| Obrażenia ataku | 8 + ATK/4 |
-| Czas odnowienia kradzieży | 9 sekund |
+| Nowi strażnicy | Jeden co 30 sekund, aż będzie komplet |
+| Kradzież złota | 5 zł × (1 + szczęście ÷ 10) |
+| Obrażenia ataku | 8 + ATK/4 za każde uderzenie w mury |
+| Przerwa między kradzieżami | 9 sekund |
 
 ## Zasady pojawiania się twierdz
 
 | Zasada | Wartość |
 |--------|---------|
-| Minimalna odległość od Zamku | 60 pól |
-| Minimalna odległość między twierdzami | 30 pól |
-| Domyślna liczba | 3 (regulowana w ustawieniach trudności) |
+| Najmniejsza odległość od zamku | 60 pól |
+| Najmniejsza odległość między twierdzami | 30 pól |
+| Domyślna liczba | 3 (zmienisz ją w ustawieniach trudności) |
 
 ## Grupy frakcji
 
-Twierdze są pogrupowane według frakcji. W trybie piaskownicy możesz wybrać konkretne frakcje:
+W trybie piaskownicy wybierasz, które frakcje się pojawią:
 
-| Frakcja | Zawarte twierdze |
+| Frakcja | Twierdze |
 |---------|------------------|
-| **Szlam** | Sadzawka szlamów, Wylęgarnia zarazy, Bagno plujników |
-| **Goblin** | Obóz goblinów, Forteca goblinów, Strażnica goblinów, Orczy obóz wojenny, Chata szamana |
+| **Szlamy** | Sadzawka szlamów, Wylęgarnia zarazy, Bagno plujników |
+| **Gobliny** | Obóz goblinów, Forteca goblinów, Strażnica goblinów, Orczy obóz wojenny, Chata szamana |
 | **Nieumarli** | Cmentarz, Zamek nieumarłych, Mroczna kaplica, Krypta nekromanty, Kurhan widm, Krąg klątw |
-| **Smok** | Gniazdo smoka |
+| **Smoki** | Smocze gniazdo |
 | **Bestie** | Gniazdo pająków, Wilcza nora, Szczurza nora, Jaskinia trolla, Gniazdo harpii, Jaskinia nietoperzy |
 | **Bandyci** | Obóz bandytów, Kryjówka sabotażystów |
 | **Pustynia** | Piaskowy grobowiec, Nora skorpionów, Zasypane sanktuarium |

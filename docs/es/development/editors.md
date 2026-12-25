@@ -1,124 +1,117 @@
 ---
-title: "Editores de Mapas y Campañas"
+title: "Editor de mapas y campañas"
 description: "¿Cómo creo un mapa jugable?"
 ---
 
 ## ¿Cómo creo un mapa jugable?
 
-1. Elige una obra y haz clic en una casilla o arrastra por el mapa.
-
-2. Elige una decoración para colocarla, o arrastra y suelta para pintar caminos. Usa Seleccionar → Mover para reubicar objetos. R gira, Esc cancela, Supr elimina la decoración elegida, y Ctrl+Z / Ctrl+Y deshacen o rehacen estilos sin borrar caminos nuevos. El editor de mapas comparte estas herramientas; las decoraciones colocadas en él no dan reembolso.
-
-3. Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. Gira la rueda para acercar o alejar.
+Coloca el castillo y deja un camino desde su puerta hasta el objetivo. Guarda el mapa y juégalo. Cuando un héroe pueda ponerse junto al objetivo, añade el paisaje, los cofres y más enemigos.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Mapas y Terreno](../systems/maps.md)  ·  [Tutorial del creador](creator-tutorial.md)  ·  [Desarrollo de Plugins](plugins.md)
+[Mapas y terreno](../systems/maps.md)  ·  [Tutorial del creador](creator-tutorial.md)  ·  [Desarrollo de plugins](plugins.md)
 
 </nav>
 
-## Editor de Mapas
+1. Elige un pincel y haz clic en una casilla o arrastra por el mapa.
 
-El botón **Editor de mapas**, arriba en **Creador y Taller de Steam** (menú principal), abre el editor con un mapa nuevo; los botones de al lado abren «Mapas y campañas» y el «Gestor de plugins», y el espacio de trabajo funciona sin Steam. Los mapas guardados se listan, juegan, editan, importan y exportan en la pestaña **Mapas** del gestor de mapas, que se abre con el botón **Campañas** del menú principal.
+2. Para las decoraciones y los estilos de camino, usa las herramientas de *Embellecer el pueblo*, más abajo.
 
+3. Mantén pulsado el botón derecho del ratón y arrastra para mover el mapa. Gira la rueda para acercar o alejar.
 
-Los mapas independientes y las campañas comparten objetivos, derrotas, disparadores y hasta tres planes de victoria con cuatro condiciones cada uno. Guardar y reabrir conserva las reglas; deshacer conserva los ID de protección. Los objetivos ausentes y las dependencias cíclicas impiden sobrescribir.
+## Editor de mapas
+
+Abre **Creación y Steam Workshop** en el menú principal y haz clic en **Editor de mapas**, arriba. Empieza con un mapa nuevo y funciona sin Steam. Al lado, **Mapas y campañas** muestra tus mapas guardados en la pestaña **Mapas**. Ahí puedes jugarlos, editarlos, importarlos y exportarlos.
+
+Los mapas y los niveles de campaña tienen los mismos objetivos, reglas de derrota y disparadores. Cada uno puede tener hasta tres planes de victoria distintos, con cuatro condiciones por plan como máximo. No puedes guardar un mapa si falta un objetivo que proteger o si hay oleadas que se activan unas a otras en bucle.
 
 ### Funciones
 
-- **Pintura de Terreno** — Selecciona un tipo de terreno y píntalo sobre el mapa con un pincel (tamaño 1 – 20), o rellena una región
-- **Edificios y unidades** — Coloca edificios del jugador, héroes de la corona, Fortalezas Enemigas, monstruos y cofres del tesoro, mueve el Castillo o borra. El editor solo pide terreno libre: lo que un reino necesitaría antes un nivel de castillo, una senda del castillo o el permiso de un nivel se coloca libremente. El camino es uno de los terrenos, no un edificio
-- **Aleatorizar** — Genera un mapa aleatorio como punto de partida
-- **Deshacer / Rehacer** — Hasta 30 pasos (Ctrl+Z / Ctrl+Y); los botones se atenúan cuando no hay nada que deshacer o rehacer, y elegir otro tamaño de mapa empieza un mapa en blanco con el anterior a un Deshacer de distancia
-- **Teclas y avisos** — E elige Borrar, F activa o desactiva Rellenar, [ y ] hacen el pincel más pequeño y más grande, y Ctrl+S guarda; la descripción emergente de cada botón de pincel dice lo que hace. Se pueden cambiar en Ajustes > Teclas, en un grupo propio; las teclas de la partida se comprueban aparte, así que una tecla puede ser un hechizo al jugar y un pincel en el editor. Una colocación rechazada explica el motivo en la línea de estado, un cofre o un monstruo va uno por casilla por largo que sea el arrastre, y Borrar llega tan lejos como pinta el pincel (tamaño 1 es una casilla). Al guardar lo dice la línea de estado, y **Probar** guarda el mapa primero.
-- **Ajustes del Mapa** — Tamaño (100 – 1000 casillas por lado), nombre, autor y otros detalles, oro inicial y una condición de victoria
-- **Guardar/Cargar** — Guarda el mapa con su nombre; Cerrar, Esc y Nuevo preguntan antes de descartar cambios sin guardar (Guardar / Descartar / Cancelar), y descartar una campaña nunca guardada elimina de nuevo su carpeta
-- **Objetos…** — Edita clases de héroe, monstruos, edificios, fortalezas y jefes en un paquete de contenido tuyo, en el editor de objetos. El botón lista tus paquetes y **Nuevo paquete de contenido…**, y no necesita un mapa guardado. Un paquete es un plugin independiente; al guardarlo se vuelve a cargar el contenido, así que lo que define se puede colocar enseguida. Un mapa o una campaña solo pasa a requerir un paquete cuando se guarda con algo de ese paquete colocado
-- **Probar** — Inicia el mapa guardado, o la campaña en el nivel que se está editando, en una partida propia, con los paquetes de contenido que requiere y nada más de lo tuyo
-- **Disparadores** — El editor de disparadores nombra las condiciones, las acciones y sus campos en el idioma del juego. **Elegir en el mapa** lo oculta hasta que haces clic en una casilla, cuya columna y fila rellena, y Cancelar pregunta antes de descartar tus cambios.
-- **Dibujar en el mapa** — En el editor de expansión de guaridas, **Trazar la zona en el mapa** lo oculta hasta que haces clic en dos esquinas del mapa, y la zona elegida en su tabla toma ese recuadro. En la pestaña Mapa de una campaña, un clic en la vista previa lleva el nodo elegido en la tabla al lugar donde hiciste clic, y la vista previa se vuelve a dibujar.
-- **Paneles** — Los pinceles y las reglas del mapa (o la campaña) son paneles con pestañas junto al mapa: arrastra uno al otro lado o fuera de la ventana, ciérralo y recupéralo con **Paneles**. Los terrenos, edificios, fortalezas y jefes se eligen por su imagen, y el editor y las ventanas que abre (el editor de objetos, el editor de disparadores, los datos del mapa) se pueden maximizar
+- **Pintar terreno**: pinta con un pincel de tamaño 1 – 20 o rellena una zona entera.
+- **Edificios y unidades**: coloca edificios, héroes, fortalezas enemigas, monstruos y cofres, mueve el castillo o borra. El editor solo pide terreno libre: el nivel del castillo, la senda y los desbloqueos del nivel no cuentan aquí. El camino es un terreno, no un edificio.
+- **El bando de un héroe**: además de la clase, elige Corona, Aliada, Neutral u Hostil.
+- **Aleatorizar terreno**: empieza con un mapa al azar.
+- **Deshacer / Rehacer**: hasta 30 pasos (Ctrl+Z / Ctrl+Y). Si cambias el tamaño, empieza un mapa en blanco. Deshacer recupera el anterior.
+- **Teclas**: E toma el borrador, F activa o desactiva Rellenar, [ y ] hacen el pincel más pequeño o más grande, y Ctrl+S guarda. Las cuatro primeras se cambian en Ajustes > Teclas. Pueden ser las mismas que usas en la partida.
+- **Colocar y borrar**: si algo no puede ir ahí, la línea de estado dice por qué. En una casilla cabe un cofre o un monstruo. El borrador es tan ancho como el pincel (tamaño 1 es una casilla).
+- **Ajustes del mapa**: tamaño (100 – 1000 casillas por lado), nombre, autor y otros datos, oro inicial y una condición de victoria.
+- **Guardar y cargar**: el mapa se guarda con su nombre. Cerrar, Esc y Nuevo preguntan antes por los cambios sin guardar. Si descartas una campaña que nunca guardaste, también se borra su carpeta.
+- **Objetos…**: edita clases de héroe, monstruos, edificios, fortalezas y jefes en tu propio paquete de contenido. Elige uno de tus paquetes o **Nuevo paquete de contenido…**. Cuando guardas el paquete, ya puedes colocar lo que define. Un mapa o una campaña solo necesita un paquete si se guarda con algo de él.
+- **Probar**: guarda el mapa y lo abre en una partida aparte, solo con los paquetes de contenido que necesita. En una campaña, empieza el nivel que estás editando.
+- **Disparadores**: **Elegir en el mapa** oculta el editor de disparadores. Haz clic en una casilla y se rellenan su columna y su fila. Cancelar pregunta antes de perder tus cambios.
+- **Dibujar en el mapa**: en el editor de expansión de guaridas, elige una zona en la tabla, pulsa **Trazar la zona en el mapa** y haz clic en dos esquinas. En la pestaña Mapa de una campaña, elige un nodo en la tabla y haz clic en la vista previa para moverlo allí.
+- **Paneles**: arrastra un panel al otro lado o fuera de la ventana, o ciérralo. **Paneles** lo recupera.
 
-Un mapa guarda los héroes y los monstruos que colocas: están ahí cuando empieza la partida. Mientras transcurre se reclutan más héroes y aparecen más monstruos.
+Los héroes y monstruos que colocas están ahí cuando empieza la partida. Después se siguen reclutando héroes y siguen apareciendo monstruos.
 
-### Tipos de Terreno
+### Tipos de terreno
 
 - Pradera, Bosque, Montaña, Agua, Desierto, Camino, Barro, Pantano, Nieve, Colinas, Tierras baldías, Prado florido
 
-### Lo que Guarda un Mapa
+### Lo que guarda un mapa
 
-Un mapa guardado conserva:
+Un mapa guardado conserva su terreno y sus alturas, la posición del castillo, todo lo que colocaste, los datos del mapa, el oro inicial y la condición de victoria.
 
-- Su terreno
-- Sus alturas
-- Edificios, Fortalezas Enemigas, cofres del tesoro y los héroes y monstruos colocados
-- Posición del Castillo
-- Detalles del mapa, oro inicial y condición de victoria
+## Editor de campañas
 
-## Editor de Campañas
-
-Las campañas se crean, abren, importan y exportan en la pestaña **Campañas** del gestor de mapas (el botón **Campañas** del menú principal). Al abrir una campaña se inicia el editor de mapas con un panel de campaña, de modo que editas el mapa de cada nivel y sus ajustes en un solo lugar.
+En **Mapas y campañas**, usa la pestaña **Campañas** para crear, abrir, importar y exportar campañas. También se abre desde **Campañas propias** → **Gestionar archivos…** en el menú principal. Al abrir una campaña empieza el editor de mapas con un panel de campaña, donde editas el mapa y los ajustes de cada nivel.
 
 ### Funciones
 
-- **Orden de Niveles** — Sube y baja los niveles con los botones de flecha
-- **Condiciones de Victoria** — Establece condiciones de victoria para cada nivel, incluido el tipo de fortaleza para *Destruir toda estructura de un tipo*
-- **Texto Narrativo** — Establece texto de introducción y finalización
-- **Recursos Iniciales** — Establece el oro inicial para cada nivel
-- **Arrastre** — Conserva el oro, los héroes y la investigación del nivel anterior
-- **Restricciones de Edificios** — Restringe qué tipos de edificios puede usar el jugador
-- **Disparadores** — Mensajes de script y desbloqueos de edificios para un nivel
-- **Campos de reino** — El nivel de castillo con el que empieza el nivel, el límite de tiempo, el consejo del informe y hasta dos hallazgos opcionales
-- **Objetivos adicionales y derrotas** — Más condiciones de victoria, requeridas u opcionales, y más formas de perder (héroes caídos, edificios o caravanas perdidos), en dos tablas con Añadir y Quitar
-- **Origen del objetivo** — Bajo un objetivo de victoria: si el jefe está colocado en el mapa o lo inicia un disparador, y si el tipo de fortaleza es del juego o de un plugin y cuántas hay en el mapa; el objetivo de un objetivo adicional dice lo mismo en su descripción emergente
+- **Orden de los niveles**: sube y baja los niveles con los botones de flecha.
+- **Condiciones de victoria**: pon una en cada nivel. *Destruir todos los edificios de un tipo* también necesita un tipo de fortaleza.
+- **Historia**: escribe el texto de introducción y el de cierre.
+- **Recursos iniciales**: fija el oro inicial de cada nivel.
+- **Lo que se hereda**: conserva el oro, los héroes y la investigación del nivel anterior.
+- **Límites de edificios**: elige qué edificios puede usar el jugador.
+- **Disparadores**: muestra mensajes y desbloquea edificios durante un nivel.
+- **Campos de reino**: fija el nivel de castillo inicial, el límite de tiempo, el consejo del informe y hasta dos hallazgos opcionales.
+- **Más objetivos y derrotas**: añade más condiciones de victoria, cada una obligatoria u opcional, y más formas de perder: héroes caídos, edificios perdidos o caravanas perdidas.
+- **Origen del objetivo**: debajo de un objetivo de victoria, mira si el jefe está en el mapa o lo trae un disparador. Con un tipo de fortaleza, mira si es del juego o de un plugin y cuántas hay en el mapa. En un objetivo adicional, esto sale al pasar el cursor por él.
 
-### Opciones de Condiciones de Victoria
-
-Los editores las listan por su nombre, en tu idioma.
+### Opciones de condiciones de victoria
 
 | Condición de victoria | Descripción |
 |------|-------------|
-| **Sin objetivo** | Modo libre, sin condición de victoria |
-| **Destruir toda estructura enemiga** | Destruir todas las fortalezas enemigas |
-| **Sobrevivir un tiempo** | Sobrevivir durante un tiempo determinado |
-| **Acumular oro** | Acumular una cantidad específica de oro |
-| **Destruir toda estructura de un tipo** | Destruir un tipo específico de fortaleza |
-| **Mantener el castillo en pie un tiempo** | Defender el Castillo durante un tiempo determinado |
-| **Abrir todos los cofres** | Recoger todos los cofres del tesoro |
-| **Derrotar a un jefe con nombre** | Derrotar a un jefe con nombre, colocado en el mapa o iniciado por un disparador |
-| **Viajes de caravana y ninguna estructura enemiga en pie** | Conseguir un número de viajes de caravana completos y destruir todas las fortalezas enemigas |
-| **Volver de una mazmorra con botín** | Hacer que un grupo vuelva de una mazmorra con su botín un número de veces |
-| **Completa las tareas obligatorias** | Se gana cuando está hecha cada tarea que ponen los disparadores del nivel |
+| **Sin objetivo** | Modo libre, no hay nada que ganar |
+| **Destruir los edificios enemigos** | Destruye todas las fortalezas enemigas |
+| **Sobrevivir un tiempo** | Sobrevive el tiempo fijado |
+| **Acumular oro** | Reúne la cantidad de oro fijada |
+| **Destruir todos los edificios de un tipo** | Destruye todas las fortalezas de un tipo |
+| **Mantener el castillo en pie un tiempo** | Defiende el castillo durante el tiempo fijado |
+| **Abrir todos los cofres** | Abre todos los cofres del tesoro |
+| **Derrotar a un jefe con nombre** | Derrota a un jefe colocado en el mapa o traído por un disparador |
+| **Viajes de caravana y ningún edificio enemigo en pie** | Cobra el número fijado de viajes de caravana de ida y vuelta y destruye todas las fortalezas enemigas |
+| **Volver de una mazmorra con botín** | Haz que un grupo vuelva de una mazmorra con botín el número de veces fijado |
+| **Completa las tareas obligatorias** | Termina todas las tareas que ponen los disparadores del nivel |
 
-### Lo que Guarda una Campaña
+### Lo que guarda una campaña
 
-Una campaña guarda su nombre, su autor y su descripción, los ajustes de cada nivel y un mapa para cada nivel, todo junto en una carpeta propia; el gestor de mapas la exporta y la importa entera.
+Una campaña conserva su nombre, su autor, su descripción, los ajustes de los niveles y un mapa por nivel en su propia carpeta. El gestor de mapas exporta e importa la carpeta entera.
 
-## Compartir Contenido Personalizado
+## Compartir contenido personalizado
 
-- Los mapas y las campañas se comparten con la exportación e importación del gestor de mapas
-- Un mapa que importas aparece en la pestaña **Mapas**, listo para jugarlo desde el menú principal
-- Una campaña que importas aparece en la pestaña **Campañas** y entre las campañas del menú principal
-- Si el juego se ejecuta desde Steam, **Publicar en Workshop** del gestor de mapas sube uno de tus mapas o campañas a Steam Workshop, y los que suscribas aparecen en sus listas marcados con [Workshop]. Steam los mantiene actualizados, así que no se pueden editar, renombrar ni eliminar; **Duplicar** crea un mapa propio
-- Un paquete de contenido se instala por sí solo: publícalo o comparte su ZIP aparte, y quien lo instale tendrá sus clases, monstruos, edificios y fortalezas en sus propias partidas, sin necesidad de ningún mapa. Un mapa o una campaña que coloca algo de un paquete requiere ese plugin: publica primero el paquete (la ventana de publicación sugiere entonces el elemento de Workshop del paquete como elemento requerido)
+- Usa **Importar** y **Exportar** en **Mapas y campañas**. Los mapas importados están en la pestaña **Mapas**. Las campañas importadas están en la pestaña **Campañas** y en **Campañas propias**, en el menú principal.
+- Para subir un mapa o una campaña al Steam Workshop, abre el juego desde Steam y haz clic en **Publicar en el Workshop**, en **Mapas y campañas**.
+- Los elementos a los que te suscribes llevan la marca [Workshop]. Steam los mantiene al día, así que no puedes editarlos, renombrarlos ni eliminarlos. **Duplicar** hace una copia tuya.
+- Un paquete de contenido se comparte solo: publícalo o envía su ZIP. Quien lo instala tiene sus clases, monstruos, edificios y fortalezas en sus propias partidas, sin necesitar ningún mapa.
+- Un mapa o una campaña que usa algo de un paquete necesita ese paquete. Publica primero el paquete. La ventana de publicación propone entonces su elemento del Workshop como elemento necesario.
 
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
-### Embellecer la ciudad
+### Embellecer el pueblo
 
 **Herramientas**
 
-Dieciséis decoraciones cuestan 10, 25 o 50 de oro cada una a precio fijo. Ocho estilos de camino son gratuitos. Mover, girar y recolorear es gratis; retirar reembolsa la mitad de lo pagado, redondeado a la baja por objeto.
+Hay 16 decoraciones, a 10, 25 o 50 de oro. El precio no sube. El poste con farol y el palomar de patio cuestan 10; el carro de cosecha y la esfera armilar de latón, 25. Estas cuatro se pueden girar. Los ocho estilos de camino son gratis, y también mover, girar y cambiar el color. Al retirar una recuperas la mitad de lo que costó, redondeado a la baja.
 
-Decoración: sin servicios, colisión, ingresos ni bonificaciones de combate, pero cada pieza ve un poco a su alrededor. Mover y girar es gratis.
+Las decoraciones son solo para mirar. No estorban ni dan ingresos ni fuerza, pero cada una ve un poco a su alrededor. Mover y girar es gratis.
 
-Fuentes, jardines y campanarios aparecen con icono y precio en Embellecimiento → Decoraciones. Al seleccionarlos usan la colocación normal de edificios y conservan efectos, precio y reglas de desbloqueo. El camino estándar está en Caminos gratuitos.
+Las fuentes, los jardines y los campanarios están en Embellecer el pueblo → Decoraciones, con icono y precio. Se colocan como cualquier edificio. Su función, precio y desbloqueo no cambian. El camino normal está en Caminos gratuitos.
 
-Elige una decoración para colocarla, o arrastra y suelta para pintar caminos. Usa Seleccionar → Mover para reubicar objetos. R gira, Esc cancela, Supr elimina la decoración elegida, y Ctrl+Z / Ctrl+Y deshacen o rehacen estilos sin borrar caminos nuevos. El editor de mapas comparte estas herramientas; las decoraciones colocadas en él no dan reembolso.
+Elige una decoración y haz clic para colocarla. En los caminos, arrastra y suelta. Mantén el botón derecho y arrastra para mover la vista cuando quieras. Seleccionar → Mover cambia de sitio lo ya colocado. R gira, Esc cancela, Supr elimina la decoración elegida. Ctrl+Z / Ctrl+Y deshacen o rehacen estilos, pero los caminos nuevos se quedan. El editor de mapas tiene las mismas herramientas. Las decoraciones del autor no dan reembolso.
 
-Los estilos gratuitos mantienen la velocidad estándar del camino. Arrastra y suelta para pintar; borrar un estilo deja intacto el camino. La superficie se adapta a pendientes y desniveles.
+Los estilos de camino son gratis y no cambian la velocidad. Arrastra y suelta para pintar. Si borras un estilo, el camino se queda. Los caminos siguen el terreno.
 <!-- town-beautification:end -->
-
-El pincel de héroes permite elegir Corona, Amistosa, Neutral u Hostil además de la clase; guardar, deshacer y rehacer conservan esta identidad.
 
 ## Sigue leyendo
 

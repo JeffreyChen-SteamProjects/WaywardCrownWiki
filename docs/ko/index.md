@@ -5,9 +5,9 @@ description: "왕국에 어떤 문제가 생겼나요?"
 
 ## 왕국에 어떤 문제가 생겼나요?
 
-처음이라면 병영을 짓고 탐험 깃발을 세워 보세요. 아래에서 궁금한 점을 고를 수 있습니다.
+마을은 플레이어가 짓고, 어디로 갈지는 영웅이 정합니다. 처음이라면 튜토리얼부터 해 보세요. 그다음에 궁금한 것이 생기면 아래에서 찾아보세요.
 
-<nav class="guide-links" data-search="찾다" aria-label="이어서 읽기">
+<nav class="guide-links" data-search="검색" aria-label="이어서 읽기">
 
 [시작하기](gameplay/getting-started.md)  ·  [캠페인 모드](systems/campaigns.md)  ·  [현상금 시스템](gameplay/bounties.md)
 
@@ -17,7 +17,7 @@ description: "왕국에 어떤 문제가 생겼나요?"
 
 - **[처음에 무엇을 지을까요?](gameplay/getting-started.md)** · 시작하기
 - **[다음 임무의 목표는 무엇인가요?](systems/campaigns.md)** · 캠페인 모드
-- **[목표 지점에 갈 수 없나요?](systems/maps.md)** · 맵과 지형
+- **[목표 지점에 갈 수 없나요?](systems/maps.md)** · 지도와 지형
 - **[공사가 멈췄나요?](gameplay/buildings.md)** · 건물
 
 ## 현상금 시스템
@@ -34,9 +34,9 @@ description: "왕국에 어떤 문제가 생겼나요?"
 - **[연구는 어디서 하나요?](systems/research.md)** · 연구와 스킬
 - **[어떤 결정을 먼저 내려야 하나요?](systems/events.md)** · 랜덤 이벤트
 
-## 맵 및 캠페인 에디터
+## 지도와 캠페인 편집기
 
-- **[플레이할 수 있는 지도를 만들려면?](development/editors.md)** · 맵 및 캠페인 에디터
-- **[첫 임무를 시험하려면?](development/creator-tutorial.md)** · 창작자 튜토리얼
+- **[플레이할 수 있는 지도를 만들려면?](development/editors.md)** · 지도와 캠페인 편집기
+- **[첫 임무를 시험하려면?](development/creator-tutorial.md)** · 제작자 튜토리얼
 - **[변경 사항이 보이지 않나요?](development/plugins.md)** · 플러그인 개발
-- **[언어를 바꾸려면?](development/i18n.md)** · 국제화
+- **[언어를 바꾸려면?](development/i18n.md)** · 현지화

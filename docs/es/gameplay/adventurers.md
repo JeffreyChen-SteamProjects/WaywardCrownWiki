@@ -5,22 +5,24 @@ description: "¿Por qué se separa un héroe del grupo?"
 
 ## ¿Por qué se separa un héroe del grupo?
 
-1. Los héroes que combaten codo con codo se recuerdan. Consulta el panel de un héroe para ver a sus compañeros y su estado; los compañeros se cubren las espaldas.
-
-2. Un héroe ha perdido su gremio. El castillo lo cobija brevemente; dale un gremio de su clase con plaza libre o se marchará. Consulta los Registros (L) para ver a los héroes sin techo.
-
-3. Un héroe está considerando marcharse. Su panel indica por qué y cuánto esperará; consulta los Registros (L) para ver a todos los que han dado aviso.
+Pulsa L para abrir los registros y selecciona al héroe. En su panel ves adónde va, cómo está de herido, dónde vive y quiénes son sus compañeros.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Equipamiento y Tiendas](equipment.md)  ·  [Sistema de Combate](../systems/combat.md)  ·  [Investigación y Habilidades](../systems/research.md)
+[Equipamiento y tiendas](equipment.md)  ·  [Sistema de combate](../systems/combat.md)  ·  [Investigación y habilidades](../systems/research.md)
 
 </nav>
 
-## Resumen de Clases
+1. Un héroe que pierde su gremio se queda un tiempo en el castillo. Construye un gremio de su clase con sitio libre o se irá. En los registros, el filtro *Sin gremio* muestra a estos héroes.
+
+2. Un héroe que quiere irse dice por qué en su panel, y cuánto tiempo queda. El filtro *Piensa en irse* los muestra a todos.
+
+3. Los héroes que luchan juntos se hacen compañeros y se ayudan.
+
+## Resumen de clases
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
-Todas las clases de héroe del juego, escritas a partir de sus datos: las seis que recluta cualquier reino y las que reclutan los edificios propios de una senda del castillo.
+Las seis primeras vienen a cualquier reino. Las demás solo vienen si tienes los edificios de su senda del castillo.
 
 | Clase | Senda del castillo | Se recluta en | Salud | Ataque | Alcance de ataque | Habilidades |
 |---|---|---|---|---|---|---|
@@ -34,8 +36,8 @@ Todas las clases de héroe del juego, escritas a partir de sus datos: las seis q
 | **Hospitalario** | Guardián | Santuario | 40–80 | INT | 3 | Vigilancia, Escudo de maná, Fortificar, Bastión, Plegaria Sanadora |
 | **Batidor** | Tierras salvajes | Campamento salvaje | 40–84 | AGI | 11 | Disparo preciso, Evasión, Disparo múltiple, Ojo de águila, Marca del Cazador |
 | **Guardián de Bestias** | Tierras salvajes | Refugio de Bestias | 52–108 | FUE | 3 | Golpe poderoso, Evasión, Berserker, Ojo de águila, Ataque del Halcón, Rastreo de Senda, Compañero Bestia, Cobertura del Compañero, Auxilio Herbal |
-| **Caballero Sepulcral** | No muerto | Osario | 76–140 | FUE | 3 | Golpe poderoso, Muro de escudos, Berserker, Señor de la guerra, Armadura de Hueso |
-| **Nigromante** | No muerto | Cripta | 32–72 | INT | 3 | Dardo de fuego, Escudo de maná, Rayo encadenado, Archimago, Sello Marchito, Guardia de Huesos, Deuda del Alma |
+| **Caballero Sepulcral** | No-muerto | Osario | 76–140 | FUE | 3 | Golpe poderoso, Muro de escudos, Berserker, Señor de la guerra, Armadura de Hueso |
+| **Nigromante** | No-muerto | Cripta | 32–72 | INT | 3 | Dardo de fuego, Escudo de maná, Rayo encadenado, Archimago, Sello Marchito, Guardia de Huesos, Deuda del Alma |
 | **Alguacil** | Orden | Alguacilazgo | 64–124 | FUE | 3 | Vigilancia, Muro de escudos, Provocar, Señor de la guerra, Cerco, Orden de Formar, Ronda de Alarma |
 | **Guardacaminos** | Orden | Puesto de Peaje | 44–92 | AGI | 10 | Disparo preciso, Evasión, Disparo múltiple, Ojo de águila, Escolta de Convoy |
 | **Juramentado** | Valor | Salón de Guerra | 68–132 | FUE | 3 | Golpe poderoso, Evasión, Berserker, Señor de la guerra, Golpe Desgarrador, Asalto a los Muros, Frenesí de Sangre |
@@ -51,9 +53,9 @@ Todas las clases de héroe del juego, escritas a partir de sus datos: las seis q
 | **Druida** | — | Arboleda druida | 44–76 | INT | 8 | Piel de corteza, Vigor salvaje, Tormenta de hojas, Corazón del bosque, Raíces enredadoras, Rejuvenecer, Estallido de espinas |
 <!-- hero-classes:end -->
 
-## Estadísticas Detalladas
+## Estadísticas detalladas
 
-| Clase | HP | STR | AGI | INT | LCK |
+| Clase | PV | FUE | AGI | INT | SUE |
 | --- | --- | --- | --- | --- | --- |
 | Guerrero | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
 | Mago | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
@@ -81,118 +83,189 @@ Todas las clases de héroe del juego, escritas a partir de sus datos: las seis q
 | Enano | 72–120 | 2–4 | 1–2 | 1–2 | 1–3 |
 | Druida | 44–76 | 1–2 | 2–3 | 2–5 | 1–3 |
 
-## Sistema de Personalidad
+## Sistema de personalidad
 
-Cada héroe tiene cuatro valores de personalidad (0.0 – 1.0) que influyen en si aceptan recompensas:
+Cada héroe tiene cuatro valores de 0.0 a 1.0. Con ellos decide qué misiones acepta:
 
-| Rasgo | Efecto |
+| Rasgo | Cuanto más alto |
 |-------|--------|
-| **Codicia** | Valores más altos significan que el héroe se preocupa más por la recompensa |
-| **Seguridad** | Valores más altos significan que el héroe evita el peligro |
-| **Gloria** | Valores más altos significan que el héroe prefiere misiones de combate |
-| **Curiosidad** | Valores más altos significan que el héroe prefiere la exploración |
+| **Codicia** | Más cuenta la recompensa |
+| **Cautela** | Más evita el peligro |
+| **Gloria** | Más le gusta luchar |
+| **Curiosidad** | Más le gusta explorar |
 
-Los detalles de un héroe muestran cada valor con una palabra: **baja** por debajo de 0,35, **moderada** hasta 0,7 y **alta** desde 0,7.
+Los detalles del héroe muestran cada valor con una palabra: **baja** por debajo de 0.35, **moderada** hasta 0.7 y **alta** desde 0.7.
 
-**Cómo valora un héroe una recompensa**:
+**Cómo puntúa un héroe una misión**:
 
-- El pago cuenta según la codicia del héroe, una centésima por cada moneda de oro, y cuenta menos cuanto más alto es su nivel (desde el nivel 2 el héroe lo divide por su nivel × 0,6)
-- La fama de la recompensa cuenta según su gloria, y el peligro en su contra según su prudencia
-- Una recompensa de Exploración gana algo más con un héroe curioso (0,3 × curiosidad), y el renombre suma un poco
-- La distancia resta, de nuevo menos cuanto más alto es el nivel, y un héroe por debajo del 40 % de su salud cuenta el peligro dos veces más
+- Recompensa: cada 60 de oro son 1 punto, multiplicado por la codicia. Desde el nivel 2 se divide entre nivel × 0.6.
+- Se suma la fama multiplicada por la gloria. Se resta el peligro multiplicado por la cautela.
+- Una misión de exploración suma además 0.3 × curiosidad. Tu renombre suma un poco.
+- La distancia resta puntos, y resta menos cuanto más nivel tiene el héroe.
+- Por debajo del 40% de salud, el peligro cuenta dos veces más.
+- El héroe acepta la misión con más puntos, si pasa de 0.1.
 
-- Un marcador de **Advertencia** nunca se acepta
-- Una recompensa inferior a **nivel × 20** de oro se rechaza de entrada
-- Los Guardias nunca aceptan recompensas: patrullan la ciudad en su lugar
-- Los héroes por debajo del nivel 8 rechazan las recompensas dentro de una zona de advertencia
-- Un héroe acepta la recompensa con mayor puntuación, si esta supera 0.1
+Lo que rechaza siempre:
 
-## Sistema de Estados
+- Las banderas de **Advertencia**. Los héroes por debajo del nivel 8 rechazan también cualquier misión dentro de su zona.
+- Una recompensa menor que **nivel × 10** de oro.
+- Los Guardias no aceptan ninguna misión. Patrullan el pueblo.
 
-Los detalles de un héroe dicen qué está haciendo. Desde **Inactivo** sale **Yendo a la misión**, **Explorando**, **Patrullando** o **Reparando** (solo el Constructor), o empieza a estar **En combate**; tras un combate va **Regresando** a casa, luego **Descansando** y después vuelve a estar **Inactivo**.
+## Sistema de estados
 
-## Sistema de Alojamiento
+Los detalles de un héroe dicen qué está haciendo: **Inactivo**, **Yendo a la misión**, **Explorando**, **Patrullando**, **Reparando** (solo los Constructores), **En combate**, **Regresando** a casa o **Descansando**.
 
-- Los héroes van a descansar y curarse con poca vida al lugar más cercano con sitio: su propio gremio (el que los reclutó o al que se mudaron), una posada o un campamento salvaje. El castillo solo acoge a un héroe sin gremio; el que tiene el gremio lleno espera allí una cama. Entre lugares casi igual de cerca, su propio gremio va primero (cuenta 8 casillas más cerca); el que huye para salvar la vida toma el más cercano
-- Los héroes alojados aparecen como **Descansando**: desaparecen del mapa y se vuelven invulnerables
-- Cada edificio puede alojar hasta **3** huéspedes
-- Si un edificio es destruido, todos los huéspedes en su interior son liberados inmediatamente
-- Los héroes abandonan el alojamiento automáticamente una vez que su HP se restaura por completo
+## Sistema de alojamiento
 
-## Sistema de Nivelación
+- Un héroe con poca salud va a descansar al lugar más cercano con una cama libre: su gremio, una Posada o un Campamento salvaje.
+- Si dos lugares están casi igual de cerca, va a su gremio (cuenta como 8 casillas más cerca). Un héroe que huye para salvar la vida va al más cercano.
+- El castillo solo acoge a héroes sin gremio. Si el gremio de un héroe está lleno, espera allí a que haya una cama.
+- Mientras está **Descansando**, un héroe no está en el mapa y nada puede hacerle daño. Sale cuando tiene toda la salud.
+- Cada edificio tiene **3** camas. Una posada tiene una más por cada nivel por encima del 1.
+- Si destruyen el edificio, todos los que estaban dentro vuelven al mapa.
+
+## Sistema de nivelación
 
 | Elemento | Descripción |
 |----------|-------------|
 | Nivel máximo | 20 |
-| XP base | 40 XP (para alcanzar Nv. 2) |
-| XP para el siguiente nivel | 40, multiplicado por 1,6 por cada nivel después del primero (40 en el nivel 1, 64 en el nivel 2, unos 102 en el nivel 3) |
-| XP por golpe | Cada golpe otorga 1/5 de la XP de eliminación |
-| Baja compartida | El oro y la XP de una baja se reparten sin añadir nada: el héroe que dio el último golpe se queda con el 60 % cuando otros participan, y el resto va a partes iguales a un máximo de 3 héroes que luchan en 6 casillas o que, en 10 casillas, atendieron a otro héroe en los últimos 30 segundos |
-| XP de recompensa | Exploración 15 XP, Defensa 25 XP, Eliminación 30 XP |
+| EXP para el siguiente nivel | 40 en el nivel 1. Después, 1.6 veces más en cada nivel (64 en el nivel 2, unos 102 en el nivel 3) |
+| Cada golpe | 1/5 de la EXP de la muerte |
+| Matar | El héroe que da el último golpe se queda con el 60% del oro y la EXP. El resto se reparte entre 3 ayudantes como máximo |
+| Misión | Explorar 15 EXP, Defender 25 EXP, Matar 30 EXP |
 
-Al subir de nivel, las estadísticas primarias y secundarias aumentan junto con el HP.
+- Es ayudante un héroe que lucha a 6 casillas o menos, o uno a 10 casillas o menos que ha curado a otro o le ha dado un escudo en los últimos 30 segundos. Si no hay ayudantes, el que mata se lo queda todo.
+- Al subir de nivel aumentan la salud y los dos atributos principales de la clase.
 
-**Árbol de habilidades**: las habilidades de una clase son un árbol, no un número fijo de huecos: cada habilidad tiene el nivel en que se aprende y puede requerir otras antes, y un árbol es tan grande como habilidades tenga su clase. Un héroe aprende toda habilidad que su nivel y lo ya aprendido permitan. Su panel muestra el árbol: en negrita lo que tiene, en gris lo que está por venir con el nivel en que llega, cada una bajo la habilidad que requiere. Una habilidad marcada (activa) la lanza el héroe por sí mismo; las demás cambian sus números para siempre. Todas las habilidades activas de cada clase están disponibles desde el nivel 1. Su efecto pasa del 50 % al 75 % en el nivel 4 y al 100 % en el nivel 7. Los tiempos de reutilización no cambian.
+**Árbol de habilidades**:
+
+- Cada habilidad se aprende a un nivel. Algunas piden otra habilidad antes. Un héroe aprende por sí mismo todas las que puede.
+- En el panel del héroe, las habilidades aprendidas salen en negrita. Las demás salen en gris, con el nivel en que llegan.
+- El héroe lanza por sí mismo las habilidades marcadas como (activa). Las demás funcionan siempre.
+- Los héroes pueden usar todas las habilidades activas de su clase desde el nivel 1. Al principio funcionan al 50%, desde el nivel 4 al 75% y desde el nivel 7 al completo. El tiempo de recarga no cambia.
 
 ## Gastar renombre
 
-La placa de arriba a la izquierda muestra el renombre que puedes gastar y tu rango. El rango depende de todo el renombre que has ganado, así que gastarlo nunca lo baja. Se pueden comprar cuatro cosas:
+La placa de arriba a la izquierda muestra el renombre que puedes gastar y tu rango. El rango cuenta todo el renombre que has ganado, así que gastarlo no lo baja.
 
 | Qué | Precio | Qué hace |
 |-----|--------|----------|
-| **Llamar a un veterano** | 40 de renombre | Un héroe se une al gremio al instante, 2 niveles por debajo de tu mejor héroe (como mínimo nivel 3 y como máximo nivel 10). El gremio necesita una plaza libre. |
-| **Elegir el rasgo del próximo recluta** | 20 de renombre | Saca 3 rasgos y eliges uno para el próximo recluta del gremio. El gremio no admite a nadie hasta que elijas, y solo guarda una elección a la vez. |
-| **Llamada real** | 15 de renombre | La recompensa atrae más a los héroes hasta que termina, una vez por recompensa. Los héroes siguen decidiendo: no aceptan lo que es demasiado peligroso o paga demasiado poco. |
-| **Revivir con renombre** | 25 de renombre + 500 de oro | Devuelve a la vida a un héroe caído por la mitad del oro habitual. |
+| **Llamar a un veterano** | 40 de renombre | Un héroe se une al instante al gremio, 2 niveles por debajo de tu mejor héroe (nivel 3 a 10). El gremio necesita una plaza libre. |
+| **Elegir el rasgo del próximo recluta** | 20 de renombre | Elige uno de 3 rasgos para el próximo recluta del gremio. No entra nadie hasta que elijas. |
+| **Llamada real** | 15 de renombre | Más héroes quieren esta misión hasta que termine. Una vez por misión. Siguen sin ir si es demasiado peligrosa o paga demasiado poco. |
+| **Revivir** | 25 de renombre + 500 de oro | Devuelve la vida a un héroe caído por la mitad del oro habitual. |
 
-Selecciona el gremio, la recompensa o el héroe caído para ver el botón. Si está gris, dice qué falta. Los botones aparecen cuando has ganado 15 de renombre en total. La página del reino enumera lo que puedes comprar y enlaza cada lugar donde hacerlo.
+El botón sale al seleccionar el gremio, la misión o el héroe caído. Si está gris, dice qué falta. Los botones aparecen cuando has ganado 15 de renombre. La página Reino muestra todo lo que puedes comprar con renombre.
 
 ## La vida propia de los héroes
 
-Un héroe sin nada que hacer compara todo lo que tiene a su alcance y elige lo mejor: una misión, un recado en la ciudad o explorar.
+Un héroe sin nada que hacer elige lo que mejor le viene: una misión, un recado en el pueblo o explorar.
 
-- **Recados**: comprar mejor equipo en la herrería, reponer pociones en el mercado, estudiar en la biblioteca, pasar una velada en la posada (15 de oro; una fuente o un jardín es gratis) o volver a casa cuando está herido o cansado. Cada uno requiere el edificio, el oro y una necesidad real, y el héroe camina hasta ese edificio para hacerlo. Mientras haya un monstruo a la vista o una guarida conocida en pie, un héroe sano no se toma la tarde libre: va por el más cercano que se atreva a enfrentar (una guarida a cualquier nivel, también el 1, si su gusto por la gloria supera su cautela) o explora. Donde se vio un monstruo hace poco se sigue cazando tres minutos, hasta que la corona ve el sitio vacío; el héroe que no marcha sobre una guarida conocida caza a su alrededor, fuera de su propio alcance del muro.
-- **Compromiso**: un héroe termina el viaje que empezó. Solo abandona una exploración, pasados 30 segundos, por algo claramente mejor. El peligro sigue siendo lo primero: un héroe malherido va al lugar de descanso más cercano.
-- **Fortalezas**: a cualquier nivel, también el 1, los héroes audaces marchan por su cuenta contra las fortalezas enemigas conocidas cuando se atreven con una a solas; cualquier héroe puede saquearlas, el ladrón el que más. Sin pago, eso sí, un héroe solo marcha contra una fortaleza o la saquea cuando es claramente más fuerte; para mandarlo contra una guarida de su nivel hace falta una misión.
-- **Apoyo**: un héroe cuya clase atiende a otros (cura, protege, anima o los cubre) y que no tiene trabajo propio camina con un grupo: el héroe más cercano en 30 casillas que va hacia el trabajo de una recompensa o una marcha, o que está en combate, y cuyo trabajo se atreve a afrontar con ese grupo. Lo sigue cuando se mueve y lo deja cuando el grupo muere, se detiene o vuelve a casa, cuando él mismo está herido o tras 2 minutos.
-- **Memoria**: un héroe guarda algunas cosas que le pasaron, cada una durante unos minutos. Aquel cuyo gremio fue atacado valora un 30 % más las recompensas de defensa; aquel a quien otro héroe ayudó estando malherido, o que cobró una recompensa junto a otro, valora más una recompensa que tenga ese héroe; aquel que volvió a casa malherido, o vio caer a un héroe así, quiere mejores probabilidades a 12 casillas del lugar. El panel del héroe muestra lo que recuerda.
-- **Un gremio perdido**: un héroe cuyo gremio es destruido o demolido no se pierde. Se muda por sí mismo al edificio más cercano que reclute su clase y tenga sitio, incluido un gremio reconstruido. Hasta entonces el castillo lo cobija: 3 héroes por cada nivel del castillo durante 5 minutos, los demás durante 100 segundos. Si se le acaba el tiempo, deja el reino con lo que lleva; el registro y la crónica lo avisan antes, y su panel cuenta los segundos.
-- **Lo que muestra un héroe**: un héroe se encoge cuando lo golpean, levanta una mano cuando se activa su habilidad, celebra cuando sube de nivel y se desploma donde cae antes de que el polvo se lo lleve. Con «reducir el movimiento» (Ajustes) no hace nada de esto.
-- **Inclinaciones de clase**: cada clase tiene sus costumbres. Los guerreros luchan hasta quedar malheridos y les gusta asaltar fortalezas; los magos se quedan cerca de la ciudad, se retiran pronto y les gusta estudiar; los exploradores viajan lejos y prefieren las misiones de exploración; los ladrones van a por la misión mejor pagada y roban en fortalezas; los guardias y los constructores se quedan en la ciudad. La cautela y la curiosidad de cada héroe lo matizan un poco, y su panel muestra sus inclinaciones. El radio de cada héroe también es propio: cuanto más audaz y curioso es, más se aleja del castillo, de modo que dos héroes de la misma clase no se quedan en el mismo terreno. El héroe busca primero la tierra desconocida dentro de su radio; cuando no queda ninguna, se aleja un poco más y cruza hasta el otro lado de su radio en lugar de dar vueltas alrededor del pueblo.
-- **Devolver el golpe**: si un monstruo ha atacado a un héroe en los últimos dos segundos más o menos (un mordisco, un golpe, una flecha o una habilidad; también cuenta un golpe esquivado), el héroe responde: va primero a por ese mismo monstruo, antes que cualquier otra cosa (su viaje, un robo, un recado), esté donde esté; si le dispara desde fuera de su vista, camina hasta él, y lo combate en cuanto lo tiene al alcance. Lo hacen todas las clases, también el Constructor, que si no nunca lucha y solo pelea contra el monstruo que lo golpeó. La respuesta dura mientras ese monstruo viva y se le pueda encontrar: a la vista del héroe, o aún visible en el mapa por haber atacado a un héroe. Termina cuando el monstruo cae o se pierde de vista, o cuando al héroe le falla el valor y decide huir; entonces el héroe deja la persecución y vuelve a decidir. Un héroe que va camino de casa o a descansar no responde. El monstruo que atacó a un héroe se ve en el mapa durante 10 segundos, esté donde esté, para que el atacante se vea enseguida.
-- El carácter, la velocidad y la huida influyen en la furia. Un héroe furioso no huye. Protege a los novatos por decreto.
-- **Leer a un héroe**: el panel de un héroe dice qué hace y por qué, adónde va, qué necesita y cuál es su postura ante cada misión abierta: en camino, ocupado o el motivo por el que la rechazó, con la recompensa que le haría cambiar de idea. El panel de una misión agrupa a los héroes por esos motivos, los más fáciles de convencer primero. El panel termina con el historial del héroe, sus ocho últimos hechos con la hora de juego de cada uno: el equipo que compró y lo que estudió, las misiones que aceptó y lo que lo decidió (la paga, otros que ya estaban en ella o lo que recuerda), lo que cobró y junto a quién, quién acudió en su ayuda cuando estaba malherido y cuándo volvió a casa.
+### Recados
+
+- Los héroes compran mejor equipo en la herrería, pociones en el mercado y estudian en la biblioteca. Vuelven a casa cuando están heridos o cansados.
+- Descansan un rato en la posada por 15 de oro. Una fuente o un jardín son gratis. No lo hacen mientras ven un monstruo o queda en pie una guarida conocida.
+- Un héroe termina el viaje que empezó. Solo deja de explorar, pasados 30 segundos, por algo claramente mejor. Un héroe malherido va antes a descansar.
+
+### Caza y fortalezas
+
+- A cualquier nivel, un héroe valiente ataca por su cuenta una fortaleza conocida. Cualquier héroe puede robar en una, sobre todo los ladrones.
+- Sin una misión solo lo hacen si son claramente más fuertes. Para un combate igualado tienes que poner una misión.
+- Un héroe que no se atreve con una guarida conocida caza los monstruos de alrededor.
+- Donde se vio un monstruo hace poco, los héroes cazan durante tres minutos o hasta que ves que el lugar está vacío.
+
+### Ayudar a un grupo
+
+- Los héroes que curan, dan escudos, animan o reciben golpes por otros acompañan a un grupo cuando no tienen nada propio que hacer.
+- Eligen al héroe más cercano, a 30 casillas o menos, que va hacia una misión o una guarida, o que está luchando.
+- Dejan el grupo cuando muere, se detiene o vuelve a casa, cuando están heridos o después de 2 minutos.
+
+### Memoria
+
+Un héroe recuerda algunas cosas durante unos minutos. Su panel las muestra.
+
+- Atacaron su gremio: las misiones de defensa cuentan un 30% más.
+- Otro héroe le ayudó cuando estaba malherido, o cobraron juntos una misión: le gustan más las misiones de ese héroe.
+- Volvió a casa malherido, o vio caer a un héroe así: a 12 casillas de ese lugar quiere mejores probabilidades.
+
+### Un gremio perdido
+
+- Un héroe sin gremio se muda al edificio más cercano que reclute su clase y tenga sitio. También vale un gremio reconstruido.
+- Hasta entonces se queda en el castillo: 3 héroes por nivel del castillo durante 5 minutos, y los demás durante 100 segundos.
+- Cuando se acaba el tiempo, se va con todo lo que lleva. El registro te avisa antes y su panel muestra la cuenta atrás.
+
+### Qué le gusta a cada clase
+
+- Los guerreros luchan hasta estar malheridos y les gusta atacar fortalezas.
+- Los magos se quedan cerca del pueblo, se retiran pronto y les gusta estudiar.
+- Los exploradores van lejos y les gustan las misiones de exploración.
+- Los ladrones aceptan la misión mejor pagada y roban en fortalezas.
+- Los guardias y los constructores se quedan en el pueblo.
+- Cada héroe es un poco distinto. Su panel muestra sus costumbres. Un héroe valiente y curioso se aleja más del castillo.
+- Los héroes exploran primero lo desconocido dentro de su radio. Después van un poco más lejos.
+
+### Devolver el golpe
+
+- Si un monstruo golpea a un héroe, el héroe deja todo lo demás y va a por él. También cuenta un golpe esquivado. Camina hasta allí aunque el monstruo le haya disparado desde donde no lo ve.
+- Lo hacen todas las clases. Los constructores solo luchan en este caso.
+- Termina cuando el monstruo muere o se pierde de vista, o cuando el héroe decide huir. Un héroe que va a casa o a descansar no devuelve el golpe.
+- El monstruo que golpeó a un héroe se ve en el mapa durante 10 segundos.
+
+### Furia
+
+- Un héroe herido puede entrar en furia. Sigue bebiendo pociones, pero ya no se retira. Influyen su personalidad, la velocidad de los monstruos y si tiene por dónde salir.
+- Con el decreto que protege a los novatos, en la página Reino, les pasa menos.
+- Los héroes tampoco se retiran cuando atacan su propio gremio.
+
+### Leer el panel de un héroe
+
+- Para cada misión abierta dice por qué la rechazó el héroe y qué recompensa le haría cambiar de idea. El panel de la misión muestra primero a los héroes más fáciles de convencer.
+- Abajo están las últimas ocho cosas que hizo el héroe: equipo, estudios, misiones y pagos, quién le ayudó y cuándo volvió a casa huyendo.
 
 ## Héroes y facciones
 
-Los rebeldes, traidores y espías humanos usan las mismas clases, habilidades aprendidas, equipo y pociones que los héroes reclutados. Combaten y ayudan según las relaciones entre facciones, gastan el dinero y los suministros limitados de su propio gremio y se recuperan en un campamento que siga en pie. Los traidores conservan su nombre e historia; la facción de un espía no descubierto se muestra como desconocida. Los héroes externos no comparten las investigaciones ni los cupos de reclutamiento de la Corona. El pincel de héroes del editor permite colocar héroes de la Corona, aliados, neutrales u hostiles.
+- Los rebeldes, los traidores y los espías humanos tienen las mismas clases, habilidades, equipo y pociones que tus héroes. Usan el oro y los suministros de su propio gremio y descansan en un campamento que siga en pie.
+- Un traidor conserva su nombre y su historial. Si no has descubierto a un espía, su facción sale como desconocida.
+- Los héroes de fuera no usan tus investigaciones ni las plazas de tus gremios.
 
-**Oso pardo · Halcón cazador** — Llama a un sabueso. Desde nivel 8 elige un halcón ágil ante enemigos a distancia, un oso resistente ante armadura pesada o grupos de tres, y un sabueso en otros casos. Siguen al dueño por terreno transitable, no dan botín y no pasan a otra misión.
+**Oso pardo · Halcón cazador**: un Guardián de Bestias llama a un sabueso. Desde el nivel 8 llama a un halcón contra enemigos a distancia, a un oso contra armadura pesada o un grupo de tres, y a un sabueso en los demás casos. Lo siguen a pie, no dan botín y no pasan al siguiente nivel.
 
 ### Compañeros duraderos
 
-Las contribuciones reales a un combate compartido peligroso crean camaradería mutua. La curación efectiva, los escudos que absorben daño o el daño recibido por un héroe en estado crítico pueden dejar una deuda de rescate en quien fue ayudado; el trabajo complementario repetido puede formar una asociación mutua. Cada héroe conserva hasta tres compañeros importantes al guardar y en los niveles de campaña que trasladan héroes. Los vínculos débiles se atenúan sin contacto y se eliminan al morir o marcharse definitivamente. Compartir botín sin contribuir, estar cerca, la ayuda ineficaz y cancelar banderas no fortalecen relaciones. El trabajo compartido completado queda en la historia del héroe; las relaciones no dan bonificaciones permanentes de ataque o armadura.
+- Los héroes que luchan juntos contra monstruos peligrosos se hacen camaradas.
+- Un héroe a punto de morir recuerda quién lo curó, quién le dio un escudo o quién recibió golpes por él.
+- Los héroes con habilidades que se complementan, si trabajan juntos a menudo, se hacen socios.
+- Cada héroe conserva hasta tres compañeros. Se guardan en las partidas y en los niveles de campaña que pasan héroes de uno a otro.
+- Los lazos débiles se pierden cuando dejan de trabajar juntos. Terminan si uno muere o se va.
+- Estar cerca o repartirse el botín no cuenta. Los compañeros no dan más ataque ni armadura.
 
 ### Invitaciones a compañeros
 
-Un héroe que se ofrece para una recompensa contra una fortaleza puede invitar hasta tres compañeros cercanos desocupados. Cada uno decide según su salud actual, suministros, peligro, distancia y parte prevista del premio, y puede elegir otro trabajo. Las ofertas pendientes reservan plazas limitadas de reunión y dejan espacio para otros voluntarios. Tienen vencimiento y espera entre invitaciones, no reinician la reunión ni interrumpen descanso, rescates, combate u otras tareas. Aceptar o rechazar no cambia la fuerza del vínculo. La partida guarda las ofertas actuales; el siguiente mapa de campaña borra invitaciones y esperas, pero conserva las identidades.
+- Un héroe que acepta una misión contra una fortaleza puede invitar hasta a tres compañeros cercanos sin nada que hacer. No invita a los que descansan, luchan, rescatan o están ocupados.
+- Cada uno decide según su salud, sus suministros, el peligro, el camino y su parte de la recompensa. Rechazarla no estropea la amistad.
+- Una invitación guarda un sitio en el grupo hasta que caduca. Otros héroes pueden unirse igualmente.
+- Un nuevo nivel de campaña borra las invitaciones pendientes, pero no a los compañeros.
 
 ### Compañeros de viaje
 
-Los héroes conservan sus rutas y decisiones de retirada. En una marcha segura contra una fortaleza pueden esperar una vez a un compañero cercano rezagado, como máximo ocho segundos. Los apoyos prefieren compañeros a los que puedan llegar con seguridad; dejan de seguirlos si cambia el trabajo o se vuelve peligroso y nunca superan su alcance normal. Una pérdida deja cautela local breve y limitada y un registro histórico, sin aumentar el descontento. Guardar conserva el plazo original; el siguiente mapa borra la espera.
+- De camino a una fortaleza, un héroe puede esperar una vez a un compañero que se queda atrás, hasta ocho segundos, si no hay peligro.
+- Los héroes que ayudan a otros van primero con sus compañeros, si pueden llegar sin peligro.
+- Un héroe que perdió a un compañero tiene más cuidado cerca de ese lugar durante un tiempo.
 
 ### Entender a los compañeros
 
-Los detalles del héroe muestran hasta tres compañeros, el origen del vínculo y si trabajan juntos, están en otra parte del reino o en reserva. La recompensa muestra respuestas, motivos de rechazo y el tiempo original restante. Los nombres de compañeros vivos permiten localizarlos. Rescates, cooperación y pérdidas importantes aparecen en la crónica y las historias finales; las noticias repetidas se combinan y muerte y partida definitiva se distinguen.
+- El panel del héroe muestra hasta tres compañeros, de qué se conocen y dónde están. Haz clic en un nombre para encontrar a uno que siga vivo.
+- El panel de la misión muestra a quién invitó, qué respondió y por qué, y cuánto tiempo queda.
+- Los rescates, el trabajo en equipo y las pérdidas se escriben en la crónica.
 
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Combinaciones de combate
 
-Cada prueba independiente empieza con ocho héroes de Nv. 8 y 7000 de oro de capital total que cubren edificios, mejoras necesarias, investigación, una poción por héroe, reactivos o suministros de asedio finitos y 200 de oro por héroe (el resto queda en el tesoro). Los héroes se mueven y lanzan habilidades por su cuenta; guíalos con edificios y misiones. Cada enemigo es veterano o superior y marcha sin ser visto desde lejos; cada prueba dura hasta 20 minutos.
+Cada prueba empieza con ocho héroes de Nv. 8 y 7000 de oro. Eso cubre edificios, mejoras necesarias, investigación, una cantidad limitada de reactivos o pertrechos de asalto, y una poción y 200 de oro por héroe. El resto está en el tesoro. Los héroes se mueven y usan habilidades por su cuenta; guíalos con edificios y misiones. Los enemigos son veteranos o mejores y salen de donde no los ves. El límite es de 20 minutos.
 
 #### Resistencia con escudos
 
-Escudos y curación siguen necesitando atacantes para abrir armaduras pesadas.
+Con escudos y curación no basta. También hace falta daño para romper la armadura pesada.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -201,7 +274,7 @@ Escudos y curación siguen necesitando atacantes para abrir armaduras pesadas.
 
 #### Control con veneno
 
-El veneno gasta frascos pagados y pierde fuerza ante purificación o enemigos dispersos.
+El veneno gasta frascos que pagas. Rinde poco si los enemigos se purifican o van dispersos.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -210,7 +283,7 @@ El veneno gasta frascos pagados y pierde fuerza ante purificación o enemigos di
 
 #### Torres a distancia
 
-Las torres defienden terreno fijo; cazadores y zapadores castigan una retaguardia expuesta.
+Las torres solo cubren lo que tienen cerca. Cazadores y zapadores atacan una retaguardia sin protección.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -219,7 +292,7 @@ Las torres defienden terreno fijo; cazadores y zapadores castigan una retaguardi
 
 #### Expedición con animales
 
-Los compañeros dependen de guardianes vivos; una primera línea sólida frena su embestida.
+Los compañeros necesitan que su guardián viva. Una primera línea dura los frena.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -228,7 +301,7 @@ Los compañeros dependen de guardianes vivos; una primera línea sólida frena s
 
 #### Asalto cuerpo a cuerpo
 
-Una carga rápida cuerpo a cuerpo es vulnerable a nubes de veneno y fuego cruzado.
+Un ataque rápido cuerpo a cuerpo sufre mucho con el veneno y los disparos cruzados.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|
@@ -237,7 +310,7 @@ Una carga rápida cuerpo a cuerpo es vulnerable a nubes de veneno y fuego cruzad
 
 #### Brecha de asedio
 
-Los suministros de asedio son finitos; protege la ruta de abasto y arrasa la guarida antes de que lleguen refuerzos.
+Los pertrechos de asalto son limitados. Protégelos y destruye la guarida antes de que lleguen refuerzos.
 
 | # | Héroes | Edificios | Investigación | Capital | Tiempo (s) | Vivos | Daño/s | Curación / escudos absorbidos |
 |---|---|---|---|---|---|---|---|---|

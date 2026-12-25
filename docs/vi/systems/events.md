@@ -5,255 +5,411 @@ description: "Quyết định nào có thể chờ?"
 
 ## Quyết định nào có thể chờ?
 
-1. Trên cùng là việc chờ quyết định, bên dưới là biên niên sử vương quốc. Lọc theo chủ đề phía trên, hoặc nhấn N xem sự kiện vương quốc và J xem nhật ký. Hoàn thành mọi nhiệm vụ bắt buộc
-
-2. Vương quốc vừa tự kích hoạt một sức ép. Mở thẻ Vương quốc (K) hoặc Biên niên sử để xem nguyên nhân, cách hóa giải và thời gian còn lại.
-
-3. Anh hùng của bạn vừa phát hiện một di tích cổ. Chọn nó (hoặc xem Biên niên sử) để biết các phương án và chi phí. Chưa tốn vàng trước khi quyết định, và bỏ mặc cũng không mất gì.
+Tạm dừng và mở trang Quyết định (N). Xem việc nào hết hạn trước và bỏ qua thì sẽ ra sao. Trước khi trả tiền cho việc gì, hãy để riêng số vàng cần để giữ thị trấn.
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Trang bị và cửa hàng](../gameplay/equipment.md)  ·  [Căn cứ kẻ thù](enemy-buildings.md)  ·  [Chế độ chiến dịch](campaigns.md)
+[Trang bị và cửa hàng](../gameplay/equipment.md)  ·  [Cứ điểm địch](enemy-buildings.md)  ·  [Chế độ chiến dịch](campaigns.md)
 
 </nav>
+
+1. Nhấn C để mở Biên niên sử, N để mở trang Quyết định và J để mở nhật ký.
+
+2. Khi vương quốc gặp khó khăn, trang Vương quốc (K) và Biên niên sử cho biết nguyên nhân, cách đối phó và thời gian còn lại.
+
+3. Khi anh hùng tìm thấy một di tích cổ, hãy chọn nó để xem các lựa chọn và giá của chúng. Chưa chọn thì chưa mất vàng, bỏ qua cũng không mất gì.
 
 ## Chiến lược đối phó
 
 :::tip[Sự kiện đe dọa]
-- Luôn duy trì lực lượng phòng thủ gồm Vệ binh và Tháp bắn tên
-- Trong các sự kiện xâm lăng, đảm bảo có đủ sức chiến đấu xung quanh Lâu đài
-- Gửi lệnh truy nã để phá hủy Hang Rồng và Phường hội nổi loạn càng sớm càng tốt
-- Cả hai đều được đánh dấu trên bản đồ ngay khi xuất hiện: nhấp vào để xem máu, và đặt lệnh «Tiêu diệt» lên nó để cử anh hùng đến san phẳng
+- Luôn có sẵn vài Vệ binh và Tháp bắn tên
+- Khi bị xâm lược, phải có đủ người đánh được ở gần lâu đài
+- Phá nhanh Hang Rồng và Hội nổi loạn. Cả hai được đánh dấu trên bản đồ ngay khi xuất hiện. Nhấp vào để xem máu, rồi đặt lệnh Tiêu diệt lên nó
 :::
 
 :::tip[Tận dụng sự kiện tăng cường]
-- Trong XP gấp đôi, cho anh hùng chiến đấu nhiều nhất có thể để lên cấp
-- Trong Cơn sốt xây dựng, tận dụng cơ hội để mở rộng
-- Trong Làn sóng tuyển mộ, đảm bảo bạn có đủ công trình tuyển mộ
+- XP gấp đôi: đặt lệnh treo thưởng để anh hùng đi đánh và lên cấp
+- Cơn sốt xây dựng: xây những thứ bạn đang chờ xây
+- Làn sóng tuyển mộ: có đủ công trình tuyển được người
 :::
 
 ## Ngày, đêm và thời tiết
 
-Một ván chơi tự do có thể bắt đầu với ngày đêm luân chuyển, với thời tiết, hoặc cả hai; mỗi thứ được chọn riêng, và không thứ nào là sự kiện: không có gì phải đáp lại.
+Trong Chế độ tự do, bạn có thể bật ngày đêm, thời tiết, hoặc cả hai. Đây không phải sự kiện nên không cần trả lời gì.
 
-- **Một ngày** dài 8, 12 hoặc 16 phút trong game tùy chọn: bình minh, ban ngày, hoàng hôn và ban đêm. Thanh trên cùng cho biết ngày thứ mấy, buổi nào và thời tiết, còn chú thích cho biết điều gì đến tiếp theo và khi nào. Dự báo luôn đúng với điều sẽ đến.
-- **Mưa và giông bão** giữ chân bất kỳ ai đi ngoài đường, anh hùng hay quái vật, nhiều nhất một lượt trong mười lượt. Trên đường thì không bị ảnh hưởng.
-- **Tuyết** rơi thường xuyên ở vùng lạnh, nơi mặt đất phần lớn phủ tuyết, hiếm khi ở vùng ôn hòa, và không bao giờ ở sa mạc hay đầm lầy. Tuyết rơi từ bầu trời nhiều mây: không bao giờ ngay sau trời quang đãng hay giông bão, và giông bão cũng không đến ngay sau tuyết. Giống như mưa, tuyết giữ chân bất kỳ ai đi ngoài đường nhiều nhất một lượt trong mười lượt (đường đã được giẫm sạch), và trận tuyết dày nhất rút ngắn tầm nhìn của anh hùng và công trình 8%; sương mù lấy đi tới 15%. Bông tuyết lặng lẽ rơi xuống bản đồ trong ánh sáng nhạt và lạnh, và nhật ký ghi lại khi tuyết bắt đầu rơi.
-- **Tuyết đọng lại.** Khi tuyết rơi, tuyết dồn dần trên mặt đất: trận tuyết dày nhất phủ kín trong khoảng 4 phút, và khi ngừng rơi tuyết tan trong khoảng 8 phút, lâu gấp ba ở vùng lạnh. Lớp mỏng nằm thành từng mảng rồi lan ra phủ kín; mặt nước không bao giờ trắng, còn đường bị giẫm chỉ trắng một chút. Công trình, lâu đài, trại địch, vật trang trí và cây cối có một lớp tuyết trên đỉnh; người đi lại thì không. Đây chỉ là hình ảnh: không thay đổi gì trong lối chơi và được lưu cùng ván chơi.
-- **Sương mù và ban đêm** rút ngắn tầm nhìn của anh hùng và công trình nhiều nhất một phần tư, kể cả khi có tuyết rơi. Gần lâu đài và các công trình của vương quốc, cửa sổ sáng đèn và ban đêm không lấy đi gì; cung thủ không bao giờ nhìn gần hơn tầm bắn của mình.
-- **Gió** lấy đi một phần mười sát thương của tên, tên nỏ và lao. Phép thuật không bị gió thổi lệch.
-- **Bão cát hoặc sương mù dày đặc** thay chỗ thời tiết ở nơi nó chi phối cùng một thứ: hai thứ không bao giờ cộng dồn.
-- **Quái vật có giờ giấc riêng.** Bộ xương, thây ma, hồn ma, giáo đồ, nhện và chuột chậm chạp vào ban ngày; yêu tinh, orc, cướp, harpy và bộ binh quân đoàn chậm chạp vào ban đêm. Quỷ khổng lồ, sói và rồng thì không kể ngày đêm.
-- **Lần cuối nhìn thấy.** Quái vật đi khỏi tầm nhìn của vương quốc sẽ để lại một dấu hỏi mờ dần ở nơi nó được thấy lần cuối. Đó là dấu hiệu, không phải quái vật: nó biến mất khi quái vật được thấy lại hoặc khi nơi đó được quan sát.
+- **Một ngày** dài 8, 12 hoặc 16 phút, gồm rạng đông, ban ngày, chạng vạng và ban đêm. Thanh trên cùng ghi ngày thứ mấy, đang là buổi nào và thời tiết. Trỏ chuột vào thì thấy tiếp theo là gì và khi nào. Dự báo này luôn đúng.
+- **Mưa và giông bão** làm anh hùng và quái vật không đi trên đường mất nhiều nhất một lượt trong mười lượt. Đi trên đường thì không sao.
+- **Tuyết** làm chậm anh hùng và quái vật không đi trên đường, giống như mưa. Lúc tuyết dày nhất, tầm nhìn của anh hùng và công trình giảm 8% (sương mù thì tới 15%). Xứ lạnh hay có tuyết, xứ ôn hòa hiếm khi có, sa mạc và đầm lầy không bao giờ có.
+- **Tuyết phủ mặt đất** chỉ đổi hình ảnh bản đồ.
+- **Sương mù và ban đêm** giảm tầm nhìn nhiều nhất một phần tư, tính cả tuyết rơi. Ban đêm không ảnh hưởng ở gần lâu đài và công trình của bạn. Cung thủ luôn nhìn được xa bằng tầm bắn.
+- **Gió** giảm một phần mười sát thương của tên, tên nỏ và lao. Phép không bị ảnh hưởng.
+- **Bão cát hoặc sương mù dày đặc** thay cho thời tiết khi cả hai cùng ảnh hưởng một thứ. Chúng không cộng dồn.
+- **Giờ của quái vật**: Bộ xương, Zombie, oan hồn, giáo đồ, nhện và chuột chậm vào ban ngày. Goblin, Orc, Thổ phỉ, Harpy và lính bộ của Quân đoàn chậm vào ban đêm. Troll, sói và rồng không thay đổi.
+- **Lần cuối nhìn thấy**: khi quái vật ra khỏi tầm nhìn, chỗ thấy nó lần cuối có một dấu hỏi mờ dần. Dấu này mất khi bạn thấy lại con quái hoặc nhìn thấy chỗ đó.
 
 ## Quy tắc kích hoạt sự kiện
 
 | Thiết lập | Giá trị |
-|-----------|---------|
-| Thời gian ân hạn đầu game | Khoảng 5 phút |
-| Khoảng thời gian kiểm tra | Mỗi phút |
-| Xác suất kích hoạt | 60% |
-| Thời gian hồi sự kiện | Khoảng 2 phút |
+|---------|-------|
+| Thời gian yên ổn lúc đầu | Khoảng 5 phút |
+| Mỗi lần kiểm tra cách nhau | Một phút |
+| Khả năng xảy ra | 60% |
+| Thời gian chờ giữa hai sự kiện | Khoảng 2 phút |
+
+Trong các bảng dưới, sự kiện có trọng số 2 dễ xảy ra gấp đôi sự kiện có trọng số 1. Sự kiện có trọng số 0 không bao giờ tự xảy ra.
 
 ## Sự kiện đe dọa
 
-Gây áp lực lên người chơi trong thời gian diễn ra và yêu cầu phản ứng tích cực.
+Những sự kiện này gây hại cho vương quốc.
 
-| Sự kiện | Thời lượng | Trọng số | Hiệu ứng |
-|---------|-----------|----------|----------|
-| **Quái vật xâm lược** | 50 giây | 2 | Kẻ thù ùa về phía lâu đài! |
-| **Dịch bệnh** | 40 giây | 0 | Tất cả anh hùng chịu sát thương định kỳ |
-| **Trăng máu** | 70 giây | 2 | Kẻ thù mạnh hơn và hung dữ hơn |
-| **Tấn công vong linh** | 60 giây | 2 | Bộ xương và zombie xuất hiện gần lâu đài |
-| **Đột kích Goblin** | 50 giây | 2 | Goblin tấn công cửa hàng và cướp vàng |
-| **Tổ rồng thức tỉnh** | 90 giây | 1 | Tổ rồng xuất hiện và sinh ra rồng. Phá hủy nó! |
-| **Đêm bị nguyền** | 60 giây | 2 | Kẻ thù nhanh hơn, nhưng XP tiêu diệt x2 |
-| **Động đất** | Tức thì | 1 | Công trình và lâu đài bị hư hại nặng, đường bị phá hủy |
-| **Kẻ phản bội** | Tức thì | 1 | Một anh hùng ngẫu nhiên phản bội phường hội và trở thành kẻ thù! Kẻ phản bội được đánh dấu là tinh nhuệ trên bản đồ. |
-| **Phường hội nổi loạn** | 80 giây | 2 | Một phường hội thù địch xuất hiện và sinh ra kẻ thù. Phá hủy nó! |
-| **Lạm phát** | 70 giây | 1 | Giá thuốc và trang bị tăng 50% |
+| Sự kiện | Thời gian | Trọng số | Hiệu ứng |
+|-------|----------|--------|--------|
+| **Quái vật xâm lược** | 50 giây | 2 | Rất nhiều kẻ địch kéo về lâu đài |
+| **Dịch bệnh** | 40 giây | 0 | Mọi anh hùng mất máu dần |
+| **Trăng máu** | 70 giây | 2 | Kẻ địch mạnh hơn và hung hăng hơn |
+| **Vong linh tấn công** | 60 giây | 2 | Bộ xương và Zombie xuất hiện gần lâu đài |
+| **Goblin đột kích** | 50 giây | 2 | Goblin đánh cửa hàng và cướp vàng |
+| **Hang Rồng** | 90 giây | 1 | Một Hang Rồng xuất hiện và liên tục thả rồng cho đến khi bạn phá nó |
+| **Đêm bị nguyền** | 60 giây | 2 | Kẻ địch di chuyển nhanh hơn, nhưng hạ chúng được gấp đôi XP |
+| **Động đất** | Tức thì | 1 | Công trình và lâu đài bị hư hại nặng, đường bị phá |
+| **Kẻ phản bội** | Tức thì | 1 | Một anh hùng ngẫu nhiên thành kẻ địch, trên bản đồ ghi là tinh nhuệ |
+| **Hội nổi loạn** | 80 giây | 2 | Một hội thù địch xuất hiện và liên tục cử quân cho đến khi bạn phá nó |
+| **Lạm phát** | 70 giây | 1 | Thuốc và trang bị đắt thêm 50% |
 | **Phong ấn mana** | 50 giây | 1 | Pháp sư mất hết sức tấn công |
 | **Bão cát** | 60 giây | 2 | Tốc độ di chuyển và sát thương tầm xa giảm một nửa |
-| **Sương mù dày đặc** | 50 giây | 1 | Sương mù chiến tranh bao phủ lại bản đồ, tầm nhìn giảm |
-| **Gián điệp xâm nhập** | 70 giây | 2 | Từng đợt kẻ thù giả dạng anh hùng xông vào lâu đài |
-| **Mưa ăn mòn** | 60 giây | 2 | Công trình liên tục mất HP (cả trận mưa khoảng một nửa HP tối đa), tốc độ sửa chữa giảm một nửa |
-| **Lời nguyền linh hồn** | 60 giây | 1 | Anh hùng đã ngã sống lại thành zombie! |
-| **Trang bị mục nát** | Tức thì | 1 | Tất cả anh hùng mất 1 cấp trang bị |
-| **Xóa ký ức** | Tức thì | 1 | Tất cả anh hùng mất 2 cấp độ! |
-| **Đào ngũ** | Tức thì | 1 | Một phần năm anh hùng (ít nhất một người) rời bỏ phường hội! |
-| **Vũ khí bị nguyền** | 24 giây | 2 | Anh hùng chịu 30% sát thương tự gây khi tấn công |
-| **Thách đấu quán quân** | Tức thì | 2 | Một quái vật quán quân lảng vảng trong lãnh địa. Nguy hiểm — nhưng đáng giá |
-| **Quái vật nổi dậy** | 70 giây | 2 | Mọi quái vật xuất hiện lúc này đều từ lão luyện trở lên |
+| **Sương mù dày đặc** | 50 giây | 1 | Sương mù lại phủ bản đồ và tầm nhìn ngắn hơn |
+| **Gián điệp xâm nhập** | 70 giây | 2 | Nhiều đợt địch giả dạng anh hùng lao vào lâu đài |
+| **Mưa ăn mòn** | 60 giây | 2 | Cả trận mưa làm công trình mất khoảng một nửa HP tối đa, và sửa chữa chậm đi một nửa |
+| **Lời nguyền linh hồn** | 60 giây | 1 | Anh hùng chết sẽ sống lại thành Zombie |
+| **Trang bị mục nát** | Tức thì | 1 | Trang bị của mọi anh hùng giảm 1 bậc |
+| **Xóa ký ức** | Tức thì | 1 | Mọi anh hùng mất 2 cấp |
+| **Đào ngũ** | Tức thì | 1 | Một phần năm số anh hùng bỏ đi, ít nhất một người |
+| **Vũ khí bị nguyền** | 24 giây | 2 | Khi tấn công, anh hùng cũng chịu 30% sát thương mình gây ra |
+| **Thách đấu quán quân** | Tức thì | 2 | Một quái vật bậc quán quân đi lại trong vùng của bạn. Nó rất nguy hiểm, và hạ được thì có rất nhiều vàng |
+| **Quái vật nổi dậy** | 70 giây | 2 | Mọi quái vật xuất hiện đều từ bậc lão luyện trở lên |
 
 ## Sự kiện tăng cường
 
-Mang lại lợi ích hoặc sức mạnh cho người chơi.
+Những sự kiện này giúp bạn trong lúc chúng còn hiệu lực.
 
-| Sự kiện | Thời lượng | Trọng số | Hiệu ứng |
-|---------|-----------|----------|----------|
-| **Mưa kho báu** | 30 giây | 1 | Rương kho báu bổ sung xuất hiện khắp bản đồ |
-| **Tăng thuế** | 70 giây | 1 | Thuế suất tăng lên 30% |
-| **Cơn sốt xây dựng** | 60 giây | 1 | Chi phí xây dựng giảm một nửa, tốc độ sửa chữa gấp đôi |
-| **Phước lành đền thờ** | 60 giây | 1 | Tất cả anh hùng hồi máu chậm ở mọi nơi |
-| **XP gấp đôi** | 70 giây | 1 | Tất cả XP nhận được gấp đôi |
-| **Làn sóng tuyển mộ** | 60 giây | 1 | Tốc độ tuyển mộ gấp đôi, sức chứa công trình +1 |
-| **Thần chiến tranh giáng lâm** | 60 giây | 1 | Tất cả anh hùng được ATK +50% |
-| **Tường sắt** | 60 giây | 1 | Công trình và lâu đài chỉ chịu nửa sát thương |
-| **Lệnh hành quân** | 50 giây | 1 | Tất cả anh hùng di chuyển nhanh hơn |
-| **Ngôi sao may mắn** | 60 giây | 1 | Vàng và XP rơi từ kẻ thù gấp đôi |
-| **Chợ đen** | 60 giây | 1 | Không có thu nhập thuế, nhưng giá trang bị giảm 30% |
-| **Viện binh đồng minh** | 70 giây | 1 | Đồng minh cấp cao tạm thời tham gia chiến đấu |
-| **Phước lành lò rèn** | 60 giây | 1 | Trang bị của tất cả anh hùng +1 cấp |
-| **Rào chắn thần thánh** | 60 giây | 0 | Kẻ thù bị đẩy lùi khỏi lâu đài |
-| **Trí tuệ chia sẻ** | 60 giây | 1 | 30% XP kiếm được chia sẻ cho tất cả anh hùng |
-| **Bẻ cong thời gian** | 60 giây | 1 | Tất cả bộ đếm chạy gấp 2 lần — bao gồm cả sinh quái! |
+| Sự kiện | Thời gian | Trọng số | Hiệu ứng |
+|-------|----------|--------|--------|
+| **Mưa kho báu** | 30 giây | 1 | Có thêm rương trên khắp bản đồ |
+| **Tăng thuế** | 70 giây | 1 | Thuế suất là 30% |
+| **Cơn sốt xây dựng** | 60 giây | 1 | Xây chỉ tốn một nửa và sửa nhanh gấp đôi |
+| **Phước lành đền thờ** | 60 giây | 1 | Mọi anh hùng hồi máu từ từ, dù ở đâu |
+| **XP gấp đôi** | 70 giây | 1 | Anh hùng nhận gấp đôi XP |
+| **Làn sóng tuyển mộ** | 60 giây | 1 | Tuyển nhanh gấp đôi, và mỗi công trình có thêm 1 chỗ |
+| **Thần chiến tranh giáng lâm** | 60 giây | 1 | Mọi anh hùng +50% ATK |
+| **Tường sắt** | 60 giây | 1 | Công trình và lâu đài chỉ chịu một nửa sát thương |
+| **Lệnh hành quân** | 50 giây | 1 | Mọi anh hùng di chuyển nhanh hơn |
+| **Ngôi sao may mắn** | 60 giây | 1 | Kẻ địch rơi gấp đôi vàng và XP |
+| **Chợ đen** | 60 giây | 1 | Trang bị rẻ đi 30%, nhưng bạn không thu được thuế |
+| **Viện binh đồng minh** | 70 giây | 1 | Đồng minh cấp cao đến đánh giúp bạn một lúc |
+| **Phước lành lò rèn** | 60 giây | 1 | Trang bị của mọi anh hùng tăng 1 bậc |
+| **Rào chắn thần thánh** | 60 giây | 0 | Kẻ địch bị đẩy ra xa lâu đài |
+| **Trí tuệ chia sẻ** | 60 giây | 1 | Có người nhận XP thì mọi anh hùng được 30% số đó |
+| **Bẻ cong thời gian** | 60 giây | 1 | Mọi bộ đếm giờ chạy nhanh gấp đôi, cả lúc địch xuất hiện |
 
 ## Sự kiện tức thì
 
-Có hiệu lực ngay lập tức, không có thời lượng.
+Những sự kiện này xảy ra ngay và kết thúc luôn.
 
 | Sự kiện | Trọng số | Hiệu ứng |
-|---------|----------|----------|
-| **Đột biến tinh anh** | 1 | Một kẻ thù ngẫu nhiên đột biến thành tinh anh mạnh mẽ! Nó được đánh dấu là tinh nhuệ trên bản đồ. |
-| **Anh hùng lạc đường** | 1 | Một anh hùng cấp cao gia nhập từ hoang dã |
-| **Bánh xe vận mệnh** | 1 | Một sự kiện ngẫu nhiên được kích hoạt! |
-| **Anh hùng thức tỉnh** | 1 | Một anh hùng ngẫu nhiên thức tỉnh vĩnh viễn! |
-| **Bản đồ kho báu** | 1 | Hé lộ khu vực ẩn và sinh ra rương quý |
-| **Số phận đan xen** | 1 | Hai anh hùng ngẫu nhiên hoán đổi toàn bộ chỉ số |
-| **Kho vũ khí thần thánh** | 1 | Nhiều anh hùng nhận trang bị cấp tối đa |
-| **Thời đại vàng** | 1 | Nhận vàng dựa trên số công trình |
-| **Phân tán** | 1 | Tất cả anh hùng bị dịch chuyển đến vị trí ngẫu nhiên |
-| **Gia cố** | 1 | Tất cả công trình hồi đầy máu, HP tối đa +20% |
-| **Suối nguồn sự sống** | 1 | Tất cả anh hùng hồi đầy máu, HP tối đa +10% |
-| **Roulette chỉ số** | 1 | Chỉ số của mỗi anh hùng bị xáo trộn ngẫu nhiên |
-| **Xáo trộn cấp độ** | 1 | Cấp độ của tất cả anh hùng bị phân bổ lại ngẫu nhiên |
-| **Nhân bản** | 1 | Một anh hùng ngẫu nhiên bị nhân đôi! |
-| **Nghênh đón anh hùng** | 1 | Các thi nhân lang thang ca ngợi hội của bạn — danh tiếng tăng vọt |
+|-------|--------|--------|
+| **Đột biến tinh anh** | 1 | Một kẻ địch ngẫu nhiên thành quái tinh anh rất mạnh, trên bản đồ ghi là tinh nhuệ |
+| **Anh hùng lạc đường** | 1 | Một anh hùng cấp cao từ vùng hoang dã đến gia nhập |
+| **Bánh xe vận mệnh** | 1 | Một sự kiện ngẫu nhiên khác xảy ra |
+| **Anh hùng thức tỉnh** | 1 | Một anh hùng ngẫu nhiên thức tỉnh vĩnh viễn |
+| **Bản đồ kho báu** | 1 | Lộ ra một khu vực ẩn có rương giá trị |
+| **Số phận đan xen** | 1 | Hai anh hùng ngẫu nhiên đổi hết chỉ số cho nhau |
+| **Kho vũ khí thần thánh** | 1 | Vài anh hùng nhận trang bị bậc cao nhất |
+| **Thời đại vàng** | 1 | Mỗi công trình bạn có mang lại một khoản vàng |
+| **Phân tán** | 1 | Mọi anh hùng bị dịch chuyển đến chỗ ngẫu nhiên |
+| **Gia cố** | 1 | Mọi công trình được sửa đầy máu và +20% HP tối đa |
+| **Suối nguồn sự sống** | 1 | Mọi anh hùng hồi đầy máu và +10% HP tối đa |
+| **Roulette chỉ số** | 1 | Chỉ số của từng anh hùng bị xáo ngẫu nhiên |
+| **Xáo trộn cấp độ** | 1 | Cấp của mọi anh hùng được chia lại ngẫu nhiên |
+| **Nhân bản** | 1 | Một anh hùng ngẫu nhiên có thêm một bản sao |
+| **Nghênh đón anh hùng** | 1 | Hội của bạn được thêm nhiều danh tiếng |
 
 ## Sự kiện cấu trúc
 
-Tạo ra các cấu trúc bản đồ lâu dài.
+Những sự kiện này đặt một thứ lên bản đồ trong lúc chúng diễn ra. Hang Rồng và Hội nổi loạn ở trên cũng vậy.
 
-| Sự kiện | Thời lượng | Hiệu ứng |
-|---------|-----------|----------|
-| **Tổ rồng thức tỉnh** | 90 giây | Tổ rồng xuất hiện và sinh ra rồng. Phá hủy nó! |
-| **Phường hội nổi loạn** | 80 giây | Một phường hội thù địch xuất hiện và sinh ra kẻ thù. Phá hủy nó! |
-| **Tàn tích cổ đại** | 90 giây | Tàn tích xuất hiện trên bản đồ. Ai đến trước nhận thưởng! |
-| **Khe nứt chiều không** | 60 giây | Cổng dịch chuyển xuất hiện và dịch chuyển anh hùng ngẫu nhiên |
+| Sự kiện | Thời gian | Hiệu ứng |
+|-------|----------|--------|
+| **Tàn tích cổ đại** | 90 giây | Tàn tích xuất hiện. Ai đến trước thì được thưởng |
+| **Khe nứt chiều không** | 60 giây | Các cổng xuất hiện và dịch chuyển anh hùng đến chỗ ngẫu nhiên |
 
 ## Nhóm sự kiện
 
-Bản đồ, chiến dịch hay màn chơi đều có thể bật bất kỳ nhóm nào trong năm nhóm sự kiện ở trình sửa. Mỗi nhóm thêm các sự kiện dưới đây vào các sự kiện thông thường, qua cùng một lượt gieo và với cùng nhịp độ, và một lời đề nghị bạn từ chối hay bỏ qua thì không bao giờ tốn gì. Di chuột lên một nhóm trong trình sửa để xem nhóm đó có những sự kiện nào.
+Trong trình chỉnh sửa, một bản đồ, chiến dịch hoặc màn có thể bật bất kỳ nhóm nào trong năm nhóm sự kiện. Sự kiện của nhóm được thêm vào các sự kiện thường, và mức độ xảy ra vẫn như cũ. Trỏ chuột vào một nhóm trong trình chỉnh sửa để xem các sự kiện của nó.
+
+Mọi sự kiện dưới đây đều theo các quy tắc này:
+
+- Mỗi sự kiện có một thẻ trên trang Quyết định. Thẻ ghi điều kiện, thời gian còn lại và những gì đã xảy ra. Các nút trên thẻ đưa góc nhìn tới những nơi và những người bạn đã thấy.
+- Nếu là lời đề nghị, bạn có 2 phút để trả lời. Từ chối hoặc không trả lời thì không mất gì, và không ai trả thù.
+- Nếu không phải lời đề nghị, bạn chỉ nhận được cảnh báo. Bạn không phải làm gì.
+- Vàng bỏ ra mà chưa dùng thì được trả lại, kể cả khi bạn rút lui, trừ những chỗ ghi khác dưới đây.
+- Bạn không ra lệnh cho anh hùng tham gia được. Họ tự quyết định, và lo đánh nhau, cờ và việc khác trước.
 
 ## Nhóm Kinh tế và dịch vụ
 
 ### Lời đề nghị vay của hoàng gia
 
-Khi bật nhóm “Kinh tế và dịch vụ”, một triều đình láng giềng có thể hỏi vay tiền từ ngân khố của bạn, nhưng chỉ khi bạn có ít nhất 400 vàng. Số tiền được chốt ngay lúc lời đề nghị đến: một nửa ngân khố, làm tròn xuống bội số của 50, trong khoảng 200 đến 1.000 vàng. Bạn có 2 phút để quyết định. Nếu cho vay, vàng rời kho ngay và quay về sau 120 giây kèm 10% tiền lãi. Cần tiền sớm hơn? Bấm Thu hồi sớm là bạn nhận lại 90%, nên cùng lắm bạn mất một phần mười. Nếu bạn rời màn chơi trước hạn, bạn nhận lại tiền gốc, không có lãi. Từ chối hay để lời đề nghị hết hạn đều không tốn gì, và khi đã cho vay, khoản vay cũng không chặn các sự kiện khác. Thẻ của nó ở trang Quyết định cho biết số tiền chính xác và số giây còn lại.
+Triều đình nước láng giềng hỏi vay vàng.
+
+- **Khi nào**: bạn có ít nhất 400 vàng.
+- **Số tiền**: một nửa ngân khố, làm tròn xuống bội số của 50, từ 200 đến 1.000 vàng. Số này được chốt ngay khi lời đề nghị đến.
+- **Bạn nhận**: sau 120 giây được trả lại đủ, thêm 10% tiền lãi.
+- **Cần tiền sớm?** Đòi sớm thì được trả lại 90%. Nếu rời màn trước, bạn nhận lại đủ số vàng, không có lãi.
 
 ### Đơn hàng nước ngoài
 
-Khi bật nhóm “Kinh tế và dịch vụ”, một người mua nước ngoài có thể đặt hàng qua chợ của bạn, miễn là bạn có một khu chợ đã xây xong và một đoàn buôn đang chạy tuyến buôn nối với chợ đó. Bạn có 2 phút để nhận đơn. Nhận đơn tốn 150 vàng trả trước. Sau đó các đoàn buôn tự giao hàng theo những chuyến thường lệ: mỗi chuyến chở hàng xuất phát mang một lô và dùng 50 vàng trong số tiền đó, và một lô chỉ được tính khi đã dỡ hết. Giao đủ ba lô trong 180 giây là bạn được trả 450 vàng. Nếu đoàn buôn đang chở lô hàng bị phá hủy, chợ sụp, mất tuyến hoặc hết giờ, đơn hàng thất bại và bạn nhận lại phần chưa tiêu. Bạn có thể hủy đơn bất cứ lúc nào với cùng điều kiện đó. Từ chối thì miễn phí, và thu nhập đoàn buôn cùng thuế thông thường vẫn về như cũ. Thẻ của nó ở trang Quyết định cho biết chợ, tuyến buôn, và đã có bao nhiêu lô xuất phát và đến nơi.
+Một khách nước ngoài đặt hàng qua chợ của bạn.
+
+- **Khi nào**: bạn có một Chợ đã xây xong và một đoàn buôn đang chạy tuyến tới đó.
+- **Giá**: trả trước 150 vàng. Mỗi chuyến hàng lên đường dùng 50 trong số đó.
+- **Mục tiêu**: giao ba chuyến hàng trong 180 giây. Mỗi chuyến đi bình thường, đoàn buôn mang theo một phần hàng. Dỡ hết hàng mới tính.
+- **Bạn nhận**: 450 vàng, ngoài thu nhập và thuế thường ngày của đoàn buôn.
+- **Thất bại khi** một đoàn buôn chở hàng bị diệt, Chợ bị phá, tuyến bị mất hoặc hết giờ. Bạn nhận lại phần chưa dùng. Bạn cũng có thể rút lui bất cứ lúc nào và nhận lại như vậy.
 
 ### Phòng khám lưu động
 
-Khi bật nhóm “Kinh tế và dịch vụ”, một phòng khám lưu động có thể xin dựng cạnh một ngôi nhà trong làng của bạn khi bạn có anh hùng bị thương đi tới được. Bạn có 2 phút để chọn. Tài trợ 120 vàng thì ngân khố trả tiền cho sáu lần điều trị; sau đó anh hùng tự trả. Hoặc cho mở theo kiểu tự trả, bạn không tốn gì: mỗi anh hùng trả 20 vàng từ túi riêng. Phòng khám chữa hai anh hùng một lúc. Anh hùng bị thương tự đi đến khi không bị việc khác giữ chân (một trận đánh, một lá cờ, một đêm ở quán trọ), và mỗi lần điều trị mất 5 giây, hồi tối đa 60 máu. Anh hùng bị đánh hoặc bỏ đi giữa chừng được trả lại phí. Phòng khám nhận bệnh nhân trong 180 giây, sau đó có tối đa 10 giây để làm nốt, và tiền ngân khố còn thừa được hoàn lại. Từ chối thì miễn phí. Thẻ của nó ở trang Quyết định liệt kê các bệnh nhân, và khi đã thấy địa điểm, nút Hiển thị sẽ đưa bạn đến đó.
+Một phòng khám muốn mở cạnh một căn nhà trong làng của bạn.
+
+- **Khi nào**: bạn có một anh hùng bị thương đi tới đó được.
+- **Bạn chọn**: trả 120 vàng cho sáu lượt chữa, hết sáu lượt thì anh hùng tự trả. Hoặc để anh hùng tự trả 20 vàng mỗi người ngay từ đầu, bạn không tốn gì.
+- **Chữa trị**: 5 giây, hồi tối đa 60 HP, hai anh hùng cùng lúc. Anh hùng bị đánh hoặc bỏ đi giữa chừng thì được trả lại tiền.
+- **Thời gian**: nhận bệnh nhân trong 180 giây, sau đó có tối đa 10 giây để làm nốt.
 
 ### Hội chợ mùa màng
 
-Khi bật nhóm “Kinh tế và dịch vụ”, một hội chợ mùa màng có thể đến một ngôi nhà trong làng của bạn. Bạn được báo trước 20 giây và hội chợ mở trong 120 giây. Bạn không cần phái ai đi: anh hùng bị thương, thiếu thuốc hay muốn có một tối thư giãn sẽ tự đến, miễn là không bị việc khác giữ chân (một trận đánh, một lá cờ, một nhóm đang chờ). Mỗi lần phục vụ bốn người. Mỗi vị khách nghỉ 5 giây, được hồi 40 máu miễn phí, mua thuốc còn thiếu với giá thường (cả hội chợ chỉ mang 24 lọ) và trả tiền một tối thư giãn nếu muốn. Anh hùng rời đi sớm không phải trả gì. Khi hội chợ đang mở, bạn có thể gia hạn thêm 60 giây một lần với giá 150 vàng; thuốc không được bổ sung. Thẻ của hội chợ ở trang Quyết định cho biết khi nào mở và đóng, ai đang ở các sạp và còn bao nhiêu lọ thuốc; khi đã thấy địa điểm, nút Hiển thị sẽ đưa bạn đến đó.
+Một hội chợ mở cạnh một căn nhà trong làng của bạn.
+
+- **Thời gian**: báo trước 20 giây, mở trong 120 giây. Bạn có thể trả 150 vàng một lần để kéo dài thêm 60 giây. Thuốc không được bổ sung.
+- **Ai đến**: anh hùng bị thương, thiếu thuốc hoặc muốn chơi một buổi tối. Mỗi lần bốn người.
+- **Họ được gì**: nghỉ 5 giây và hồi 40 HP miễn phí. Họ mua thuốc còn thiếu theo giá thường, và trả tiền nếu muốn chơi một buổi tối. Hội chợ có tất cả 24 lọ thuốc. Anh hùng bỏ đi sớm thì không phải trả gì.
 
 ## Nhóm Chuyện anh hùng
 
 ### Hội đối thủ đến thăm
 
-Khi bật nhóm “Chuyện anh hùng”, một hội nhỏ từ nước ngoài có thể xin cắm trại ở rìa bản đồ, cách lâu đài của bạn hơn 60 ô, để nhắm vào một mục tiêu: một rương hoặc một hang ổ kẻ thù đã khám phá, không phải mục tiêu nhiệm vụ và không có lệnh truy nã nào của bạn. Bạn có 2 phút để trả lời. Ba anh hùng cấp một kéo đến, một chiến binh, một xạ thủ và một pháp sư, với ngân sách 600 vàng đã bao gồm tiền thuê họ; họ không tuyển thêm ai và ở lại 240 giây. Cho nhập cảnh độc lập thì miễn phí, và họ giữ những gì lấy được. Hợp tác tốn 150 vàng, trả cho hội của họ và không hoàn lại: khi đó chiến lợi phẩm của mục tiêu được chia theo công sức, mỗi điểm máu gây mất cho mục tiêu hay lính gác của nó và mỗi đồng vàng nhặt được tính một điểm, và phần của anh hùng bạn vào ngân khố. Từ chối thì họ không vào; không trả lời thì họ cũng không đến và bạn không mất gì. Khi hết thời gian, trại của họ bị phá hoặc họ trở mặt thành thù, họ đi bộ về biên giới. Thẻ của nó ở trang Quyết định cho biết các phần chia.
+Một hội nhỏ từ nước ngoài xin dựng trại ở rìa bản đồ, cách lâu đài hơn 60 ô. Họ muốn một rương hoặc hang ổ địch đã khám phá, không phải mục tiêu của màn và chưa có lệnh treo thưởng của bạn.
+
+- **Ai đến**: một Chiến binh, một Xạ thủ và một Pháp sư, đều cấp một, mang theo 600 vàng của họ. Họ không tuyển thêm người.
+- **Cho vào tự do**: miễn phí. Họ lấy được gì thì giữ.
+- **Hợp tác**: 150 vàng, không bao giờ trả lại. Chiến lợi phẩm từ mục tiêu đó được chia theo công sức: mỗi HP lấy đi của nó hoặc của lính canh được một điểm, mỗi đồng vàng lấy được cũng một điểm. Phần của anh hùng bạn vào ngân khố.
+- **Thời gian**: họ ở lại 240 giây. Họ đi sớm nếu trại bị phá hoặc họ thành thù địch.
 
 ### Người bạn cũ
 
-Khi bật nhóm “Chuyện anh hùng”, một anh hùng của bạn có thể xin gọi một người bạn cũ cùng nghề đến để cùng đánh một hang ổ kẻ thù đã khám phá, không phải mục tiêu nhiệm vụ và chưa có lệnh truy nã. Bạn có 2 phút để trả lời. Tài trợ sẽ giữ 200 vàng cho việc này. Người bạn vào từ biên giới và đi tới chỗ anh hùng của bạn đứng; khi hai người gặp nhau, một lệnh truy nã tiêu diệt 200 vàng mà chỉ hai người họ nhận được sẽ được cắm lên hang ổ. Họ có 180 giây kể từ lúc bạn trả tiền và tự quyết có đi hay không. Khi hang ổ sụp, mỗi người được trả từ 200 vàng đó theo sát thương gây lên tường và lính gác, và theo lượng hồi máu thật sự giúp được người kia; nếu cả hai đều có phần, ngân khố của bạn nhận 100. Sau đó, trong 2 phút, bạn có thể mời người bạn gia nhập nếu hội cùng nghề của họ còn chỗ; không thì họ đi về nhà. Tiền chưa chi được hoàn lại khi họ rời đi hoặc gia nhập. Từ chối không tốn gì. Thẻ nằm ở trang Quyết định.
+Một anh hùng của bạn muốn đánh một hang ổ địch đã khám phá cùng một người bạn cũ cùng lớp. Hang ổ đó không phải mục tiêu của màn và chưa có lệnh treo thưởng.
+
+- **Giá**: 200 vàng, giữ riêng cho việc này.
+- **Diễn ra thế nào**: người bạn đi bộ vào từ biên giới và gặp anh hùng của bạn. Sau đó hang ổ có một cờ Tiêu diệt 200 vàng mà chỉ hai người đó nhận được.
+- **Thời gian**: 180 giây kể từ khi bạn trả tiền. Có đi hay không là do họ quyết định.
+- **Nếu hang ổ bị phá**: hai người được chia 200 vàng theo sát thương gây lên tường và lính canh, và theo số máu hồi cho nhau. Nếu cả hai đều có phần, ngân khố của bạn được 100.
+- **Sau đó**: bạn có 2 phút để mời người bạn gia nhập, nếu một hội quán của lớp đó còn chỗ. Nếu không, người đó đi bộ về nhà.
 
 ### Học việc ghé thăm
 
-Khi bật nhóm “Chuyện anh hùng”, một anh hùng từ cấp 4 trở lên có thể được nhờ nhận hai người học việc, nếu lâu đài hoặc một quán trọ còn hai giường trống và có hai rương đã khám phá nằm trong vòng 24 ô quanh người thầy. Bạn có 2 phút để trả lời. Trả 100 vàng tiền chỗ ở, được hoàn lại nếu không học viên nào tới được giường, và hai học viên cấp một cùng nghề với người thầy sẽ vào từ biên giới. Trong 180 giây thử việc, họ tự chọn việc: mỗi rương kia cho người mở nó 15 XP cùng đồ bên trong. Đứng cạnh người thầy chẳng học được gì, và người thầy vẫn làm việc như thường. Khi hết thử việc, bạn có 2 phút để bấm Nhận học việc đủ điều kiện: những ai đã mở được rương, vẫn muốn ở lại và còn chỗ trong hội cùng nghề. Những người còn lại đi về nhà, sớm hơn nếu người thầy chết hoặc mất chỗ ở. Từ chối hay bỏ qua không tốn gì. Thẻ ở trang Quyết định cho biết công việc và XP của từng học viên.
+Một anh hùng từ cấp 4 trở lên được nhờ nhận hai người học việc.
+
+- **Khi nào**: lâu đài hoặc một Quán trọ còn hai giường trống, và có hai rương đã khám phá trong vòng 24 ô quanh người dạy.
+- **Giá**: 100 vàng tiền trọ. Nếu không có học việc nào tới được giường, bạn nhận lại.
+- **Thử thách**: hai học việc cấp một cùng lớp với người dạy có 180 giây. Ai mở được một trong hai rương thì nhận 15 XP và những gì trong rương. Chỉ đứng cạnh người dạy thì không học được gì.
+- **Sau đó**: bạn có 2 phút để nhấn Nhận học việc đủ điều kiện. Nút này nhận những người đã mở rương, muốn ở lại và có chỗ trong hội quán của lớp mình. Những người khác đi bộ về nhà.
+- **Kết thúc sớm khi** người dạy chết hoặc mất chỗ trọ.
 
 ### Về thăm quê
 
-Khi bật nhóm “Chuyện anh hùng”, một anh hùng có nhà trong vương quốc của bạn có thể xin về thăm gia đình, miễn là có ít nhất bốn anh hùng có nhà và không quá một phần tư trong số đó vắng mặt cùng lúc. Bạn có 2 phút để trả lời. Cho phép thăm quê sẽ báo trước 20 giây, rồi cho tối đa 180 giây để đi tới biên giới; trận đánh, cờ và việc chữa trị được ưu tiên trước, và họ không lên đường khi máu dưới 80%. Nếu không ra kịp, chuyến thăm bị hủy mà không tốn gì. Họ vắng mặt 120 giây, giữ nguyên trang bị và vàng nhưng không kiếm được gì và không lên cấp, rồi quay về qua cửa khẩu cũ hoặc một cửa khẩu an toàn khác. Đề nghị 150 vàng để ở lại chỉ dùng được một lần; vàng chỉ vào túi họ nếu họ đồng ý, còn nếu họ từ chối thì bạn không mất gì và vẫn có thể cho phép hoặc từ chối. Từ chối, hoặc không trả lời, giữ họ ở nhà mà không tốn gì. Thẻ ở trang Quyết định theo dõi họ trong lúc vắng mặt.
+Một anh hùng có nhà trong vương quốc muốn về thăm gia đình.
+
+- **Khi nào**: ít nhất bốn anh hùng có nhà, và cùng lúc không quá một phần tư trong số họ đi vắng.
+- **Cho phép thăm quê**: miễn phí. Sau 20 giây báo trước, anh hùng có tối đa 180 giây để đi bộ ra biên giới. Còn dưới 80% máu thì họ chưa đi. Nếu không ra kịp, chuyến thăm bị hủy.
+- **Đi vắng**: 120 giây. Họ giữ trang bị và vàng, nhưng không kiếm được gì và không lên cấp. Họ về bằng lối cũ hoặc một lối an toàn khác.
+- **Đề nghị 150 vàng để ở lại**: chỉ làm được một lần. Anh hùng đồng ý thì mới nhận vàng. Nếu họ không chịu, bạn không mất gì và vẫn có thể cho phép hoặc từ chối.
 
 ### Giải đấu anh hùng
 
-Khi bật nhóm “Chuyện anh hùng”, hai đến bốn anh hùng của bạn (đang rảnh, còn từ 75% máu trở lên và muốn giành giải) có thể đề nghị tổ chức một giải đấu trên bãi trống đã khám phá cạnh một ngôi nhà trong làng. Bạn có 2 phút để trả lời. Tài trợ tốn 300 vàng: 100 cho sân đấu, không hoàn lại, và 200 giữ làm tiền thưởng. Trong 30 giây sau khi bạn trả tiền, họ đăng ký theo cặp, tối đa hai trận, rồi đi tới sân; cả giải có 120 giây. Mỗi trận kéo dài 30 giây. Đòn đánh trong trận không thể làm ai xuống dưới 1 máu và không cho XP chiến đấu: hạ đối thủ còn 1 máu là thắng, không thì ai còn nhiều máu hơn thắng, bằng nhau là hòa. Mỗi người thắng nhận 100 vàng vào túi riêng khi giải kết thúc, và tiền thưởng không ai giành được sẽ về lại với bạn. Nếu hết 30 giây đó mà chưa ai đăng ký, 200 vàng sẽ về lại với bạn lập tức; trước lúc đó, quái vật ở gần bãi trống chỉ làm việc đăng ký bị hoãn lại. Một đòn tấn công thật từ bên ngoài sẽ kết thúc giải ngay. Từ chối không tốn gì. Thẻ ở trang Quyết định liệt kê các trận và tiền.
+Hai đến bốn anh hùng của bạn muốn tổ chức một giải đấu trên bãi trống đã khám phá cạnh một căn nhà trong làng. Họ đang rảnh, còn từ 75% máu trở lên và muốn có giải thưởng.
+
+- **Giá**: 300 vàng. 100 là tiền địa điểm, không trả lại. 200 giữ làm giải thưởng.
+- **Đăng ký**: 30 giây, theo cặp, tối đa hai trận. Có quái vật gần bãi thì phải chờ. Không ai đăng ký thì 200 vàng được trả lại ngay.
+- **Thời gian**: 120 giây cho cả giải, 30 giây mỗi trận.
+- **Cách thắng**: đánh đối thủ xuống còn 1 HP. Hết giờ thì người còn nhiều máu hơn thắng, bằng nhau là hòa. Đòn trong trận không giết được ai và không cho XP chiến đấu.
+- **Giải thưởng**: mỗi người thắng nhận 100 vàng vào túi riêng khi giải kết thúc.
+- **Kết thúc sớm khi** có kẻ địch thật tấn công.
 
 ### Ủy thác của thi sĩ
 
-Khi bật nhóm “Chuyện anh hùng”, một thi sĩ có thể đề nghị sáng tác một bài ca về chiến công của tối đa ba anh hùng có tên trên thẻ: phá hủy một công trình kẻ thù bạn đã khám phá, mà một trong số họ phải gây sát thương lên nó; một đoàn buôn trên tuyến buôn đang chạy xuất phát sau khi bạn nhận lời và dỡ hết hàng; hoặc một cờ cứu hộ mà một trong số họ làm thêm việc hộ tống thật và có mặt lúc cờ trả thưởng. Bạn có 2 phút để trả lời. Tài trợ ủy thác tốn 150 vàng, chi ngay và không hoàn lại, và mở ra 180 giây. Không ai bị ra lệnh: anh hùng tự chọn việc, và lệnh truy nã công thành phải trả thêm. Nếu chiến công hoàn thành và mọi anh hùng có tên đều còn sống, danh tiếng của bạn tăng 10, một lần, và bài ca được ghi vào biên niên sử cùng tên họ. Nếu có người chết, mất mục tiêu hoặc hết giờ, bạn không được danh tiếng. Rút lại ủy thác sẽ kết thúc sớm, vẫn không hoàn tiền. Từ chối không tốn gì. Thẻ nằm ở trang Quyết định.
+Một thi sĩ muốn viết bài hát về một việc do tối đa ba anh hùng làm. Tên họ ghi trên thẻ.
+
+- **Giá**: 150 vàng, không bao giờ trả lại, kể cả khi bạn nhấn Rút lại ủy thác.
+- **Thời gian**: 180 giây.
+- **Việc phải làm** là một trong những việc sau:
+  - Phá một công trình địch bạn đã khám phá. Một người trong số họ phải đánh trúng nó.
+  - Để một đoàn buôn trên tuyến đang hoạt động lên đường sau khi bạn nhận lời và dỡ hết hàng.
+  - Hoàn thành một cờ Giải cứu. Một người trong số họ phải hộ tống sau khi bạn nhận lời và có mặt lúc trả thưởng.
+- **Bạn nhận**: 10 danh tiếng, một lần, nếu việc xong và mọi anh hùng được nêu tên còn sống. Bài hát được ghi vào Biên niên sử.
+- **Thất bại khi** một người trong số họ chết, mất mục tiêu hoặc hết giờ. Muốn đặt lệnh treo thưởng lên mục tiêu thì phải trả thêm.
 
 ## Nhóm Công việc biên giới
 
 ### Quái vật di cư
 
-Khi bật nhóm “Công việc biên giới”, một bầy tám con sói dữ có thể băng qua một góc bản đồ của bạn, vào từ một mép và ra ở mép kế bên, cách xa lâu đài, thị trấn và công trình của bạn. Đây là thay đổi tự nhiên: không có gì để nhận hay từ chối. Bạn được báo trước 30 giây; rồi bầy có 180 giây để băng qua. Bầy sói không thù địch: chúng không đụng đến lâu đài, tháp của bạn không bắn chúng và anh hùng của bạn để chúng đi qua. Muốn săn, hãy đặt lệnh truy nã tiêu diệt lên một con sói nhìn thấy được. Chỉ những anh hùng nhận lệnh mới được ra tay trước, và mỗi con sói rơi tối đa 20 vàng. Con sói nào bị đánh sẽ gọi cả bầy trong vòng 12 ô tới. Nếu đường bị chặn, bầy chờ 20 giây rồi tìm lối khác, tối đa hai lần. Hết giờ, chúng đi ngược về lối cũ; bầy nào vẫn bị vây kín khoảng 390 giây sau lời báo trước sẽ ở lại vùng hoang dã thành sói dữ bình thường. Lệnh truy nã chưa trả được hoàn lại sau khi chúng đi khỏi. Thẻ của nó ở trang Quyết định cho biết lộ trình và những con sói bạn thấy được.
+Tám con Sói dữ đi ngang một góc bản đồ, xa lâu đài, thị trấn và công trình của bạn.
+
+- **Thời gian**: báo trước 30 giây, rồi đi qua trong 180 giây.
+- **Chúng không thù địch**: chúng không đụng tới lâu đài, tháp và anh hùng của bạn cũng không đụng tới chúng.
+- **Muốn săn**: đặt lệnh Tiêu diệt lên một con sói bạn nhìn thấy. Chỉ anh hùng nhận lệnh mới đánh trước. Mỗi con rơi tối đa 20 vàng. Con bị đánh sẽ gọi cả đàn trong vòng 12 ô.
+- **Nếu bị chắn đường**: chúng tìm đường khác hoặc quay lại lối cũ. Nếu khoảng 390 giây sau khi báo trước mà vẫn bị kẹt, chúng ở lại và thành Sói dữ bình thường.
 
 ### Tranh chấp giữa hai hang
 
-Khi bật nhóm “Công việc biên giới”, hai hang ổ đối địch khác loại có thể tranh nhau vùng đất giữa chúng, bên ngoài phạm vi 60 ô quanh lâu đài của bạn. Đây là thay đổi tự nhiên: không có gì để nhận. Bạn được báo trước 30 giây; rồi mỗi hang ổ gửi sáu con quái vật tới một điểm được đánh dấu. Đây không phải quái vật thêm: sáu con của mỗi hang lấy từ đợt tập kích kế tiếp của nó, và con nào ngã xuống thì không có con khác thế chỗ. Trận đánh kéo dài tối đa 180 giây, và dừng sớm hơn nếu một bên hết quân, một hang ổ sụp hoặc đường bị chặn. Sau đó những con sống sót có tối đa 120 giây để về nhà và canh gác tiếp. Quái vật giết nhau không đem lại gì cho bạn, và ngồi chờ cũng không có thưởng. Bạn vẫn có thể đặt lệnh truy nã thông thường để đánh hang ổ hay giữ đường. Thẻ của nó ở trang Quyết định đếm số quân mỗi bên mà bạn thấy được, và khi bạn đã thấy, các nút trên thẻ chỉ cho bạn cả hai hang ổ, điểm tranh chấp và các chiến binh.
+Hai hang ổ khác loài giành nhau khoảng đất ở giữa, cách lâu đài hơn 60 ô.
+
+- **Thời gian**: báo trước 30 giây, rồi đánh nhau tối đa 180 giây. Dừng sớm hơn nếu một bên hết quân, một hang ổ bị phá hoặc đường bị chắn. Những con còn sống mất tối đa 120 giây để về hang.
+- **Quân số**: mỗi hang sáu con quái. Chúng được trừ vào đợt tấn công sau của hang đó, con nào chết thì không được bù.
+- **Bạn nhận**: ngồi chờ hoặc để quái tự giết nhau thì không được gì. Bạn vẫn đặt được lệnh treo thưởng để đánh một hang ổ hoặc canh đường.
 
 ### Tù nhân trốn thoát
 
-Khi bật nhóm “Công việc biên giới”, hai tù nhân trốn thoát có thể tới mép bản đồ của bạn xin tị nạn, với bốn kẻ truy đuổi theo sau. Bạn có 2 phút để trả lời. Nhận họ tốn 200 vàng: hai cờ cứu hộ 100 vàng, mỗi tù nhân một cờ. Anh hùng tự nhận cờ và hộ tống tù nhân về quán trọ hoặc lâu đài của bạn, nơi cần có hai giường trống, trong vòng 150 giây. Mỗi tù nhân đến nơi an toàn được một giường, và như mọi lá cờ, đáng 5 danh tiếng nếu việc hộ tống thật sự vất vả. Tù nhân tự chạy khỏi nguy hiểm mà không có người hộ tống thì không tính. Khi hết thời gian hộ tống, những tù nhân được cứu mà muốn ở lại có thể nhận một chỗ trống miễn phí trong các hội của bạn: bạn có 2 phút để mời hoặc để họ đi. Những người còn lại đi bộ ra biên giới. Tiền cờ chưa dùng được hoàn lại, trừ phí hủy thông thường. Từ chối hay chờ đợi không tốn gì và không kéo kẻ truy đuổi nào tới. Thẻ của nó ở trang Quyết định theo dõi từng tù nhân.
+Hai tù nhân trốn thoát xin tị nạn ở rìa bản đồ, phía sau có bốn kẻ truy đuổi.
+
+- **Giá**: 200 vàng cho hai cờ Giải cứu, mỗi người một cờ 100 vàng.
+- **Mục tiêu**: anh hùng hộ tống họ tới Quán trọ hoặc lâu đài trong 150 giây. Ở đó phải có hai giường trống.
+- **Bạn nhận**: 5 danh tiếng cho mỗi người tới nơi an toàn, nếu người hộ tống thật sự đã phải ra tay. Người tự chạy thoát không ai hộ tống thì không tính.
+- **Sau đó**: bạn có 2 phút để mời những người được cứu muốn ở lại, nếu có hội quán còn chỗ. Những người khác đi bộ về lại biên giới.
+- Tiền cờ chưa dùng được trả lại, trừ phí hủy như thường lệ.
 
 ### Lính địch đào ngũ
 
-Khi bật nhóm “Công việc biên giới”, một kẻ cướp từ một hội đối thủ đang thù địch với bạn có thể xin tị nạn. Bạn có 2 phút để trả lời. Cho tị nạn sẽ giữ 100 vàng, chỉ chi khi kẻ đào ngũ tới được một giường trống ở quán trọ hoặc lâu đài của bạn trong lúc tối đa hai đồng đội cũ đuổi theo. Thời gian bảo vệ kéo dài 120 giây. Đồng ý còn cho bạn một bản báo cáo về vị trí trại của hội đó. Báo cáo hết giá trị sau 120 giây hoặc khi trại không còn, và không xua tan sương mù. Khi hết thời gian bảo vệ, kẻ đào ngũ nào hài lòng và vừa một chỗ trống trong một hội của bạn có thể được mời gia nhập, giữ nguyên trang bị. Bạn có 2 phút để mời hoặc để họ đi. Nếu không, họ đi về lối ra của mình, và vàng chưa chi được hoàn lại. Từ chối không tốn gì và không bị trả thù. Thẻ của nó ở trang Quyết định cho biết số vàng đang giữ và đã chi, cùng bản báo cáo.
+Một kẻ cướp của hội thù địch với bạn xin tị nạn. Tối đa hai người cùng hội cũ đuổi theo.
+
+- **Giá**: giữ riêng 100 vàng. Chỉ khi người đó tới được một giường trống ở Quán trọ hoặc lâu đài thì mới dùng tới.
+- **Bạn nhận**: một báo cáo về vị trí trại của hội đó. Báo cáo có giá trị 120 giây hoặc đến khi trại mất, và không làm tan sương mù.
+- **Thời gian**: được bảo vệ 120 giây.
+- **Sau đó**: người đó nếu hài lòng thì có thể vào một hội quán hợp lớp còn chỗ, và giữ nguyên trang bị. Bạn có 2 phút để mời hoặc để họ đi.
 
 ### Thú hoang làm tổ
 
-Khi bật nhóm “Công việc biên giới”, một đàn sói có thể tìm cách định cư trên đất hoang trống trải ngay bên ngoài phạm vi 60 ô quanh lâu đài của bạn. Đây là thay đổi tự nhiên: không có gì để nhận. Bạn được báo trước 30 giây; rồi hai con sói đến. Ít nhất 30 giây sau, nếu còn một con ở đó, ba con nữa kéo tới và bắt đầu đào hang. Việc đào cần 40 giây công của một con sói đứng yên gần đó, nên giao tranh sẽ làm chậm nó. Giết cả đàn là xong: không bao giờ quá năm con sói và một cái hang, và con chết không có con khác thay. Mỗi con sói rơi tối đa 20 vàng và hang đào xong chứa 20, tổng cộng 120 vàng. Nếu để yên, hang sẽ được đào xong nhưng không bao giờ thả thêm sói; bạn có thể tấn công nó như mọi hang ổ khác. Mọi thứ kết thúc 280 giây sau lời cảnh báo, và hang đào dở sẽ biến mất. Nếu chỗ đó bị chiếm, đàn sói dời đi, tối đa hai lần. Thẻ của nó ở trang Quyết định cho biết giai đoạn, tiến độ đào và thời gian còn lại.
+Một bầy sói tìm cách đào hang trên bãi trống, ngay ngoài vòng 60 ô quanh lâu đài.
+
+- **Thời gian**: báo trước 30 giây, rồi hai con sói đến. Ít nhất 30 giây sau, nếu còn một con ở đó, ba con nữa tới và bắt đầu đào. Tất cả kết thúc 280 giây sau khi báo trước, hang đào dở thì biến mất.
+- **Muốn chặn**: giết cả bầy. Không bao giờ có quá năm con sói và một cái hang, con nào chết thì không được bù. Phải có một con sói đứng yên bên cạnh thì mới đào được, mất 40 giây, nên bị đánh là chúng phải dừng.
+- **Bạn nhận**: tối đa 20 vàng mỗi con sói và 20 vàng từ hang đã đào xong, tổng cộng 120.
+- **Nếu để yên**: hang được đào xong nhưng không bao giờ thả thêm sói. Bạn đánh nó như mọi hang ổ khác được.
+- Nếu chỗ của chúng bị chiếm, bầy sói dời đi, tối đa hai lần.
 
 ### Sứ giả đấu tay đôi
 
-Khi bật nhóm “Công việc biên giới”, một anh hùng khỏe mạnh từ một hội đối thủ đang thù địch với bạn có thể đến dưới cờ đình chiến để thách đấu một anh hùng của bạn, tại một chỗ cạnh một ngôi nhà trong làng. Bạn có 2 phút để trả lời. Tài trợ tốn 100 vàng, giữ làm phần thưởng. Sau đó một anh hùng đang rảnh của bạn có thể đăng ký trong vòng 30 giây. Bạn không chọn người: mỗi anh hùng tự cân nhắc phần thưởng và vinh quang so với cấp và trang bị của sứ giả. Chỉ có một trận dài tối đa 30 giây và không ai chết. Sát thương dừng ở 1 máu, ai hạ đối phương xuống mức đó là thắng. Không thì khi hết giờ, ai còn nhiều máu hơn thắng. Người thắng lấy 100 vàng, dù ở phe nào. Nếu không ai đăng ký, trận hòa hoặc bị một đòn tấn công từ bên ngoài phá ngang, vàng được hoàn lại. Trận đấu không cho kinh nghiệm chiến đấu. Rồi sứ giả đi về. Khi trận đấu đã phân thắng bại, một đòn tấn công trên đường về không làm thay đổi kết quả. Từ chối không tốn gì và không gây chiến. Thẻ của nó ở trang Quyết định cho biết người thách đấu, trận đấu và tiền.
+Một anh hùng khỏe mạnh của hội thù địch với bạn tạm ngừng chiến, đến thách đấu một anh hùng của bạn cạnh một căn nhà trong làng.
+
+- **Giá**: 100 vàng, giữ làm giải thưởng.
+- **Đăng ký**: một anh hùng đang rảnh của bạn có 30 giây để đăng ký. Bạn không được chọn người. Mỗi anh hùng tự so giải thưởng và vinh quang với cấp và trang bị của sứ giả.
+- **Trận đấu**: một hiệp, tối đa 30 giây. Ai đánh đối thủ xuống còn 1 HP thì thắng, và trận đấu dừng ở đó. Hết giờ thì người còn nhiều máu hơn thắng. Không có XP chiến đấu.
+- **Giải thưởng**: người thắng nhận 100 vàng, dù thuộc bên nào.
+- **Bạn được trả lại vàng khi** không ai đăng ký, hai bên hòa hoặc có kẻ ngoài tấn công làm trận đấu dừng.
+- Sứ giả bị đánh trên đường về thì kết quả vẫn không đổi.
 
 ## Nhóm Khám phá và môi trường
 
 ### Lũ sông
 
-Khi bật nhóm “Khám phá và môi trường”, một con sông có thể dâng tràn qua một đoạn bờ. Đây là thay đổi tự nhiên: bạn được cảnh báo trước 30 giây, và đoạn bờ đó (tối đa 12 ô) được gạch sọc màu hổ phách trên bản đồ. Nước không bao giờ dâng đè lên ai. Ai đang đứng ở đó, anh hùng hay quái vật, đều đi ra trước, và nước chờ cho tới khi bờ trống. Nước ở lại tới 120 giây sau lời cảnh báo rồi tự rút; nếu bờ không bao giờ trống, sông không dâng. Không ai đi được trên ô bị ngập, nhưng lũ chỉ đến ở nơi có đường vòng, cách xa lâu đài và công trình của bạn. Trước khi hết thời gian cảnh báo, bạn có thể trả 150 vàng một lần để giữ khô 4 ô trong số đó (đường trước, rồi tới các ô gần lâu đài nhất), không hoàn tiền dù nước có không dâng. Mặc kệ thì nước cứ đến rồi đi. Thẻ của nó ở trang Quyết định đếm ngược và lần lượt chỉ cho bạn đoạn bờ cùng các ô được bảo vệ mà bạn đã thấy.
+Nước sông dâng lên tối đa 12 ô bờ. Trên bản đồ, các ô này có vạch màu hổ phách.
+
+- **Thời gian**: báo trước 30 giây. 120 giây sau khi báo trước thì nước rút.
+- **Hiệu ứng**: không ai đi qua được các ô ngập. Luôn có đường vòng, và lâu đài cùng công trình của bạn không bị gì.
+- **Ai đang đứng đó** sẽ đi ra trước khi nước tới. Nếu bờ không lúc nào trống người, nước không dâng.
+- **Bạn có thể** trả 150 vàng một lần, trước khi hết thời gian báo trước, để giữ 4 ô không ngập: đường đi trước, rồi tới những ô gần lâu đài nhất. Không trả lại, kể cả khi nước không dâng.
 
 ### Mùa thảo dược nở
 
-Khi bật nhóm “Khám phá và môi trường”, thảo dược hoang có thể nở rộ gần những ngôi nhà trong làng của bạn. Đây là thay đổi tự nhiên: bạn được báo trước 20 giây, và mùa nở kéo dài 120 giây. Cần có một dân làng đang rảnh và một anh hùng còn chỗ chứa thảo dược. Tối đa 12 cây mọc lên, cách một ngôi nhà trong làng 8 đến 16 ô và xa lâu đài, mỗi cây là một bó 2 thảo dược (tối đa 24). Anh hùng không hái được ngoài đồng. Dân làng đang rảnh tự ra đi, hái trong 5 giây rồi mang bó về nhà, nơi anh hùng đi ngang qua lấy thảo dược. Nếu quái vật đến gần, dân làng đánh rơi bó ngay chỗ đang đứng, và nó nằm lại đó. Không có gì để trả hay chọn: hãy giữ quái vật tránh xa đường đi của họ bằng lực lượng phòng thủ thường ngày. Hết giờ, cây chưa hái sẽ héo, nhưng thảo dược đã hái vẫn còn. Thẻ của nó ở trang Quyết định liệt kê các khóm bạn đã thấy và đã thu về bao nhiêu, và nút Hiển thị lần lượt đưa bạn qua từng khóm.
+Tối đa 12 cây thảo dược dại mọc cách một căn nhà trong làng 8 đến 16 ô, xa lâu đài.
+
+- **Khi nào**: bạn có một dân làng đang rảnh và một anh hùng còn chỗ chứa thảo dược.
+- **Thời gian**: báo trước 20 giây, rồi kéo dài 120 giây. Cây không ai hái thì héo, thảo dược đã hái thì còn.
+- **Diễn ra thế nào**: dân làng rảnh hái mỗi cây 5 giây, mang một bó 2 thảo dược về nhà, tổng cộng tối đa 24. Anh hùng đi ngang lấy ở đó. Anh hùng không tự hái ngoài đồng được.
+- **Lưu ý**: có quái vật tới gần thì dân làng đánh rơi bó thảo dược và nó nằm lại đó. Đừng để quái vật vào đường đi của họ.
 
 ### Suối chữa lành
 
-Khi bật nhóm “Khám phá và môi trường”, một con suối chữa lành có thể trồi lên nơi hoang dã khi có anh hùng của bạn bị thương. Đây là thay đổi tự nhiên: bạn được cảnh báo trước 20 giây, rồi suối chảy trong 150 giây và dùng được 6 lượt. Nó xuất hiện cách một anh hùng bị thương 16 đến 24 ô, và bạn không biết ở đâu cho tới khi có anh hùng đến trong vòng 8 ô; lúc đó bạn nghe tin, và thẻ chỉ ra vị trí. Bạn không cần phái ai đi: anh hùng bị thương tự đến, mỗi lần một người. Mỗi người nghỉ ở đó 5 giây và hồi tối đa 60 máu, miễn phí. Anh hùng bị đánh, đang giao chiến hoặc có quái vật ở gần sẽ rời đi sớm mà không mất lượt; anh hùng đầy máu thì không đi. Bỏ qua không tốn gì. Suối cạn khi hết giờ hoặc hết lượt. Thẻ của nó ở trang Quyết định đếm ngược, ghi tên người đang nghỉ ở đó, và khi đã tìm thấy suối, nút Hiển thị sẽ đưa bạn đến đó.
+Một con suối chữa lành hiện ra ngoài vùng hoang dã, cách một anh hùng bị thương của bạn 16 đến 24 ô.
+
+- **Thời gian**: báo trước 20 giây, rồi kéo dài 150 giây hoặc 6 lượt dùng.
+- **Ở đâu**: có anh hùng tới trong vòng 8 ô thì bạn mới được cho biết.
+- **Hồi máu**: anh hùng bị thương tự tới đó, từng người một. Mỗi người nghỉ 5 giây và hồi tối đa 60 HP miễn phí. Anh hùng bị đánh, đang đánh hoặc có quái vật ở gần thì đi sớm, và không tính là một lượt.
 
 ### Tiếng gõ dưới lòng đất
 
-Khi bật nhóm “Khám phá và môi trường”, người của bạn có thể nghe tiếng gõ dưới một vùng đất trống đã khám phá, cách một anh hùng của bạn 16 đến 24 ô. Bạn có 2 phút; từ chối hay để trôi qua đều miễn phí. Điều tra với 100 vàng thì một cờ khám phá được cắm ở đó: anh hùng nhận cờ làm việc tại chỗ 5 giây mà không có quái vật nào trong vòng 6 ô, và được trả 100 vàng đó. Nếu không ai làm xong trong 120 giây, 100 vàng được hoàn lại. Rồi thẻ cho biết bên dưới có gì, và bạn chọn trước khi 120 giây đó kết thúc. Một người sống sót bị mắc kẹt: tài trợ một cờ cứu hộ 100 vàng, và anh hùng có 120 giây để đưa họ về lâu đài, được 5 danh tiếng. Một lối đi cổ: khám phá miễn phí; sau 5 giây làm việc của một anh hùng, ba ô trở thành đường. Một căn phòng có canh gác: trả 200 vàng, đánh bại bốn bộ xương canh ở đó (không rơi đồ), làm việc ở đó 5 giây, và ngân khố nhận 300. Hoặc niêm phong miễn phí. Rút lui sẽ hoàn lại số vàng còn đang giữ. Thẻ của nó ở trang Quyết định theo dõi từng bước.
+Dân của bạn nghe tiếng gõ dưới một bãi trống đã khám phá, cách một anh hùng của bạn 16 đến 24 ô.
+
+- **Điều tra**: 100 vàng để cắm một cờ Khám phá ở đó. Anh hùng làm việc ở đó 5 giây, không có quái vật trong vòng 6 ô, thì nhận 100 vàng. Nếu trong 120 giây không ai làm xong, vàng được trả lại.
+- **Sau đó thẻ cho biết bên dưới có gì**. Hãy chọn trước khi hết 120 giây đó:
+  - Người sống sót bị kẹt: trả 100 vàng cho một cờ Giải cứu. Anh hùng có 120 giây để đưa người đó về lâu đài, được 5 danh tiếng.
+  - Lối đi cũ: miễn phí. Anh hùng làm việc 5 giây thì ba ô đất thành đường.
+  - Căn phòng có canh giữ: trả 200 vàng. Anh hùng hạ bốn Bộ xương, chúng không rơi gì, rồi làm việc ở đó 5 giây. Bạn nhận 300 vàng.
+  - Hoặc niêm phong miễn phí.
 
 ### Lá thư trôi dạt
 
-Khi bật nhóm “Khám phá và môi trường”, một lá thư cầu cứu có thể dạt vào một bờ sông đã khám phá gần lâu đài của bạn. Bạn có 2 phút để trả lời, và mọi việc phải xong trong vòng 270 giây kể từ khi lá thư tới; nhận lời muộn không được thêm giờ. Từ chối hay bỏ qua đều miễn phí. Nhận lời tốn 150 vàng: 50 cho việc tìm kiếm, 100 giữ cho hai cờ cứu hộ 50 vàng. Sau đó một anh hùng phải tới trong vòng 3 ô quanh bờ sông, thường là nhờ một cờ khám phá bạn cắm ở đó (tốn thêm tiền). Hai người sống sót xuất hiện, với hai con sói dữ cách đó 6 ô, và mỗi người được một cờ cứu hộ. Anh hùng đưa một người sống sót về lâu đài sẽ được trả tiền, và mỗi người về an toàn đem lại 5 danh tiếng. Đôi khi họ bị thương và cần mỗi người một thảo dược trước, người hộ tống sẽ đưa hoặc đi tìm ở gần đó. Nếu không anh hùng nào tới bờ kịp, 100 vàng được hoàn lại; Rút cứu hộ cũng hoàn lại phần chưa tiêu. Thẻ của nó ở trang Quyết định cho biết manh mối, thời gian còn lại và ai đã an toàn.
+Một lá thư cầu cứu trôi vào bờ sông đã khám phá gần lâu đài.
 
-## Nhóm Chuyện bang hội
+- **Giá**: 150 vàng. 50 trả cho việc tìm kiếm, 100 giữ cho hai cờ Giải cứu, mỗi cờ 50 vàng.
+- **Thời gian**: mọi việc phải xong trong 270 giây từ khi thư tới. Trả lời muộn cũng không được thêm giờ.
+- **Mục tiêu**: một anh hùng phải tới cách bờ sông trong vòng 3 ô. Thường phải cắm thêm một cờ Khám phá ở đó, tính tiền riêng. Hai người sống sót xuất hiện, cùng hai con Sói dữ cách đó 6 ô. Sau đó anh hùng hộ tống họ về lâu đài.
+- **Nếu họ bị thương**: mỗi người cần một thảo dược trước đã. Người hộ tống đưa thảo dược của mình hoặc đi hái gần đó.
+- **Bạn nhận**: 5 danh tiếng cho mỗi người được đưa về. Người hộ tống được trả từ tiền cờ.
+
+## Nhóm Chuyện hội quán
 
 ### Chuyến viễn chinh cuối của cựu binh
 
-Khi bật nhóm “Chuyện bang hội”, một anh hùng từ cấp 6 trở lên đã từng góp sức hạ một kẻ thù nguy hiểm hoặc một hang ổ trong lúc nhóm này được bật có thể xin một chuyến viễn chinh cuối cùng đánh vào một hang ổ họ tới được. Bạn có 2 phút để quyết định. Tài trợ tốn 250 vàng và cắm một lá cờ lên hang ổ đó; các anh hùng khác có thể tham gia và chờ cựu binh trước khi lên đường. Họ có 180 giây. Nếu hang ổ sụp kịp lúc, cựu binh sống sót và đã đánh vào nó, các thành viên còn sống chia 250 vàng theo phần hang ổ mỗi người đã phá, và phần còn lại được hoàn về. Dù kết quả thế nào, cựu binh đã nhận lời sẽ nghỉ hưu khi về tới hội an toàn (hoặc ngay tại chỗ, nếu màn chơi kết thúc trước); rút lại trước khi họ lên đường thì bạn được hoàn tiền, nhưng họ vẫn nghỉ hưu. Cựu binh thắng trận rồi nghỉ hưu sẽ dạy tân binh kế tiếp của hội mình một buổi học 20 giây, đáng 30 XP. Người tử trận sẽ được tưởng nhớ, không có buổi học nào. Từ chối, hoãn hay bỏ qua không tốn gì và anh hùng ở lại. Thẻ của nó ở trang Quyết định theo dõi từng bước.
+Một anh hùng từ cấp 6 trở lên xin đi đánh một hang ổ lần cuối, ở nơi họ tới được. Người này phải từng giúp hạ một kẻ địch hoặc hang ổ nguy hiểm trong lúc nhóm sự kiện này đang bật.
+
+- **Giá**: 250 vàng để cắm một cờ lên hang ổ. Anh hùng khác có thể đi cùng, và họ chờ cựu binh rồi mới lên đường.
+- **Thời gian**: 180 giây.
+- **Nếu thắng**: cựu binh phải còn sống và đã đánh trúng hang ổ. Những người còn sống chia nhau 250 vàng theo phần hang ổ mỗi người phá.
+- **Cựu binh nghỉ hưu** khi về tới hội quán, thắng hay thua cũng vậy, hoặc ngay tại chỗ nếu màn kết thúc trước. Rút lại trước khi họ lên đường thì được trả tiền, nhưng họ vẫn nghỉ hưu.
+- **Sau đó**: cựu binh đã thắng dạy cho tân binh kế tiếp của hội quán một buổi học 20 giây, được 30 XP. Nếu cựu binh đã chết thì không có buổi học.
 
 ### Gia huy thất lạc
 
-Khi bật nhóm “Chuyện bang hội”, một anh hùng có thể nhờ bạn tìm gia huy thất lạc của gia đình họ ở một chỗ ngoài hoang dã mà họ tới được. Bạn có 2 phút để tài trợ điều tra với 100 vàng: một lá cờ được cắm ở đó, và anh hùng làm việc tại chỗ 5 giây được trả 100 vàng đó. Trước khi đồng hồ 120 giây hết, bạn có thể tài trợ thu hồi với 150 vàng. Bốn bộ xương canh gác xuất hiện và 50 vàng được chi ngay cho tiếp tế; khi lính gác chết hết, làm thêm 5 giây sẽ tìm ra gia huy và người làm được trả 100. Sau đó, trong vòng 120 giây, một anh hùng đang rảnh mang nó về lâu đài, nơi chủ nhân phải tới gặp. Chủ nhân được thêm một chiến công vào câu chuyện của mình, và trong 120 giây những bất mãn của họ nguôi đi nhanh hơn một chút. Nếu người mang chết, gia huy rơi ngay chỗ họ ngã. Nếu chủ nhân chết, bạn có thể tiếp tục để tưởng nhớ, không có phần thưởng, hoặc rút lại. Rút lại hoặc hết giờ sẽ hoàn lại tiền chưa tiêu; từ chối hay hoãn đều miễn phí. Thẻ của nó ở trang Quyết định cho biết từng bước.
+Một anh hùng nhờ bạn tìm gia huy đã mất của gia đình, ở đâu đó ngoài vùng hoang dã mà họ tới được.
+
+1. **Tìm kiếm**: 100 vàng để cắm một cờ ở đó. Anh hùng làm việc ở đó 5 giây nhận 100 vàng. Bạn có 120 giây cho bước này và để trả tiền bước sau.
+2. **Đào lên**: 150 vàng. 50 dùng ngay để mua đồ, và bốn Bộ xương canh giữ xuất hiện. Hạ hết chúng rồi, làm việc thêm 5 giây thì tìm được gia huy, và người làm nhận 100 vàng.
+3. **Mang về**: một anh hùng đang rảnh có 120 giây để mang nó về lâu đài, và chủ của nó phải tới gặp ở đó.
+
+Kết quả:
+
+- **Bạn nhận**: một chiến công được ghi vào câu chuyện của người chủ. Trong 120 giây, bất mãn của họ giảm nhanh hơn một chút.
+- **Nếu người mang chết**, gia huy rơi lại ở đó. **Nếu người chủ chết**, bạn có thể làm nốt để tưởng niệm, không có thưởng, hoặc rút lui.
 
 ### Tranh luận lý tưởng hội
 
-Khi bật nhóm “Chuyện bang hội”, một hội có thể chia rẽ về việc nên làm gì: tối đa ba anh hùng thận trọng muốn phòng thủ, tối đa ba người táo bạo hơn muốn đánh một hang ổ. Bạn có 2 phút để ủng hộ một bên với 150 vàng. Ủng hộ phòng thủ sẽ cắm một cờ phòng thủ ở hội (hoặc ở lâu đài) cho đội thận trọng. Ủng hộ viễn chinh sẽ cắm một cờ tấn công lên hang ổ cho đội táo bạo. Chỉ đội đó nhận được cờ, và cờ không trả vàng. Thay vào đó, tiền được dùng mua thuốc: tối đa sáu lọ, mỗi lọ 25 vàng, thành viên nào sắp hết thuốc thì đến hội nhận. Đội có 120 giây, và chuyến viễn chinh kết thúc sớm khi hang ổ sụp. Giao chiến hay chữa trị thật sự đem lại 2 danh tiếng cho mỗi anh hùng và mỗi kẻ thù, tổng cộng tối đa 10 danh tiếng. Chỉ đứng canh thì không được gì. Tiền chưa dùng được hoàn lại. Giữ trung lập, từ chối hay bỏ qua không tốn gì, và bên kia vẫn trung thành. Thẻ của nó ở trang Quyết định ghi tên cả hai đội và mục tiêu.
+Một hội quán chia làm hai phe. Tối đa ba anh hùng thận trọng muốn phòng thủ, tối đa ba anh hùng táo bạo muốn đi đánh một hang ổ.
+
+- **Giá**: 150 vàng để ủng hộ một phe.
+- **Hậu thuẫn phòng thủ**: một cờ Phòng thủ ở hội quán hoặc lâu đài, cho nhóm thận trọng.
+- **Hậu thuẫn viễn chinh**: một cờ Tiêu diệt lên hang ổ, cho nhóm táo bạo.
+- **Lá cờ** không trả vàng, và chỉ nhóm đó nhận được. Tiền của bạn mua tối đa sáu lọ thuốc, mỗi lọ 25 vàng. Người trong nhóm sắp hết thuốc thì tới hội quán lấy.
+- **Thời gian**: 120 giây. Viễn chinh kết thúc sớm khi hang ổ bị phá.
+- **Bạn nhận**: 2 danh tiếng cho mỗi kẻ địch mà anh hùng thật sự đánh, hoặc hồi máu cho đồng đội đang đánh nó, tổng cộng tối đa 10. Chỉ đứng gác thì không được gì.
+- Phe kia vẫn trung thành.
 
 ### Bậc thầy ghé thăm
 
-Khi bật nhóm “Chuyện bang hội”, một bậc thầy đã nghỉ hưu có thể đề nghị ghé thăm khi có anh hùng của bạn còn kỹ năng nghề chưa học. Thầy dựng chỗ dạy cạnh một ngôi nhà trong làng hoặc ngay bên ngoài lâu đài. Bạn có 2 phút để chọn: tài trợ ba buổi học với 150 vàng, hoặc để anh hùng tự trả, bạn không tốn gì. Thầy đi bộ vào từ biên giới, và các buổi học diễn ra tới 180 giây sau khi bạn chọn. Anh hùng cùng nghề với thầy và có cấp thấp hơn thầy tự nguyện đến, mỗi lần hai người, mỗi người một buổi cho mỗi lần đến. Một buổi học mất 20 giây và cho cố định 25 XP, không được các khoản thưởng XP tăng thêm. Học phí là 50 vàng từ túi anh hùng, trừ khi khoản tài trợ của bạn chi trả. Anh hùng bị thương giữa buổi được hoàn phần học phí chưa dùng và có thể quay lại học tiếp. Thầy không dạy kỹ năng nào: kỹ năng vẫn đến miễn phí ở cấp thường lệ. Sau đó các buổi học đang dở được thêm 20 giây, thầy rời đi và khoản tài trợ chưa dùng được hoàn lại. Từ chối thì miễn phí.
+Một bậc thầy đã nghỉ hưu muốn dạy cạnh một căn nhà trong làng hoặc ngay ngoài lâu đài.
+
+- **Khi nào**: một anh hùng của bạn còn kỹ năng của lớp chưa học.
+- **Bạn chọn**: trả 150 vàng cho ba buổi học, hoặc để anh hùng tự trả 50 vàng mỗi người, bạn không tốn gì.
+- **Ai đến**: anh hùng cùng lớp với người dạy và thấp cấp hơn. Mỗi lần hai người, mỗi người một buổi.
+- **Một buổi học**: 20 giây, được 25 XP. Các thưởng XP không làm tăng số này, và buổi học không dạy kỹ năng. Anh hùng bị đánh giữa chừng được trả lại phần tiền còn lại và có thể quay lại học nốt.
+- **Thời gian**: 180 giây kể từ khi bạn chọn. Sau đó, những buổi đang học được thêm 20 giây.
 
 ## Đọc tiếp
 

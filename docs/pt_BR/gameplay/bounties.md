@@ -1,103 +1,101 @@
 ---
-title: "Sistema de Recompensas"
-description: "Por que ninguém aceita a missão?"
+title: "Sistema de recompensas"
+description: "Por que ninguém aceita a recompensa?"
 ---
 
-## Por que ninguém aceita a missão?
+## Por que ninguém aceita a recompensa?
 
-1. Coloque uma bandeira de recompensa para ditar o seu preço. Abra o painel Recompensas, clique em Colocar recompensa e depois em uma casa, inimigo ou acampamento no mapa. Os heróis decidem sozinhos se o ouro vale o risco; selecione a bandeira para ver quem aceita e por que os outros recusam.
-
-2. Ninguém aceitou sua recompensa ainda. Selecione a bandeira para ver do que cada herói precisa e qual valor o convenceria.
-
-3. Bandeiras de resgate atraem escoltas. Confira as chances e decrete uma caçada.
+Selecione a bandeira. Ela mostra por que cada herói recusa. Se o pagamento é baixo, aumente. Se ninguém quer ir sozinho, espere outros heróis descansarem. Para proteger um Entreposto comercial, ponha a bandeira “Defender” na própria construção. Ponha uma bandeira “Aviso” perto do perigo para manter os heróis novatos longe.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Heróis](adventurers.md)  ·  [Fortalezas Inimigas](../systems/enemy-buildings.md)  ·  [Sistema de Combate](../systems/combat.md)
+[Heróis](adventurers.md)  ·  [Fortalezas inimigas](../systems/enemy-buildings.md)  ·  [Sistema de combate](../systems/combat.md)
 
 </nav>
 
-**Explorar** → **Matar** · Defender · Aviso · Resgatar
+1. Abra o painel Recompensas, clique em **Colocar recompensa** e depois em uma casa, um inimigo ou um acampamento.
 
-## Tipos de Recompensa
+2. Os heróis decidem sozinhos. Selecione a bandeira para ver quem vai, o que os outros querem e quanto ouro os faria mudar de ideia.
+
+3. O decreto “Ordem de caça”, na página Reino, faz mais heróis aceitarem recompensas “Matar”.
+
+## Tipos de recompensa
 
 | Tipo | Recompensa Padrão | Perigo | Fama | Efeito |
 |------|-------------------|--------|------|--------|
-| **Exploração** | 200g | 0.2 | 0.3 | Os heróis viajam ao local alvo, revelando a névoa de guerra no caminho; a bandeira precisa estar num lugar a que eles consigam chegar a pé |
-| **Eliminação** | 200g | 0.8 | 0.9 | Eliminar um alvo designado (inimigo ou Fortaleza Inimiga) |
-| **Defesa** | 200g | 0.5 | 0.6 | Patrulhar ao redor da construção alvo até o temporizador expirar |
-| **Aviso** | taxa de 50g | — | — | Marca um local como proibido: nunca é aceito nem pago; heróis abaixo do nível 8 ficam longe de tudo num raio de 25 tiles dele |
-| **Resgatar** | — | — | — | Bandeiras de resgate atraem escoltas. Confira as chances e decrete uma caçada. |
+| **Explorar** | 200 de ouro | 0.2 | 0.3 | Um herói vai até lá e limpa a névoa pelo caminho. Precisa dar para chegar a pé |
+| **Matar** | 200 de ouro | 0.8 | 0.9 | Os heróis matam o inimigo ou destroem a fortaleza inimiga em que você clicou |
+| **Defender** | 200 de ouro | 0.5 | 0.6 | Os heróis patrulham em volta da construção até o tempo acabar |
+| **Aviso** | taxa de 50 de ouro | — | — | Heróis abaixo do nível 8 ficam a pelo menos 25 casas. Ninguém aceita e ninguém é pago |
+| **Resgatar** | 200 de ouro | 0.6 | 0.7 | Os heróis escoltam um coletor de impostos ou uma caravana de volta para casa |
 
 ### Colocar, aumentar e cancelar
 
-- Uma Recompensa de Eliminação deve ser colocada em um inimigo ou em uma Fortaleza Inimiga, e uma Recompensa de Defesa em uma de suas construções ou no Castelo
-- O valor de uma recompensa publicada pode ser aumentado em +100g ou +500g
-- Cancelar reembolsa o valor, exceto em uma Recompensa de Defesa cuja vigia já começou
+- “Matar” vai em um inimigo ou em uma fortaleza inimiga. “Defender” vai em uma construção sua ou no castelo. “Resgatar” vai em um coletor de impostos ou em uma caravana. Um clique duplo em um coletor ou em uma caravana já coloca uma recompensa “Resgatar”.
+- O painel mostra quanto você paga agora. Aponte para o mapa e ele mostra qual seria o alvo. Se houver vários, aparece uma lista quando você clica. Com os feitiços é igual.
+- Você pode aumentar a recompensa em +100 ou +500 de ouro.
+- Você pode dar um prazo de 1, 3 ou 5 minutos. Quando ele acaba, o ouro que não foi pago volta ao tesouro.
+- Para cancelar, clique com o botão direito na bandeira ou use o botão no painel dela. Os dois mostram quanto você recebe de volta.
+- Volta a recompensa inteira, com duas exceções. Se há heróis a caminho, eles dividem um décimo dela. Se a vigia de uma recompensa “Defender” já começou, não volta nada.
+- Se o alvo sumiu e não há ninguém para pagar, a recompensa também volta.
 
-## Dicas Estratégicas
+## Dicas estratégicas
 
-1. **Comece com Recompensas de Exploração no início** — você precisa limpar a névoa de guerra para localizar inimigos e recursos
-2. **Coloque Recompensas de Eliminação perto de Fortalezas Inimigas** — guie os heróis para destruir ameaças
-3. **Coloque Recompensas de Defesa perto de construções importantes** — outros heróis as aceitam; os Guardas já patrulham ali sem elas
-4. **Ajuste as recompensas com base na personalidade dos heróis** — você não precisa pagar demais por cada recompensa
+1. **Comece com recompensas “Explorar”.** Antes de tudo, é preciso achar os inimigos e os recursos.
+2. **Ponha recompensas “Matar” nas fortalezas inimigas** para se livrar delas.
+3. **Ponha recompensas “Defender” nas construções importantes.** Os Guardas já patrulham ali de graça. A recompensa traz outros heróis.
+4. **Não pague demais.** Alguns heróis vão por menos.
 
-## Como os Heróis Escolhem Recompensas
+## Como os heróis escolhem recompensas
 
-Os heróis calculam a atratividade com base em sua **personalidade** e nos **atributos da recompensa**:
+- O ouro e a fama atraem o herói. Nas recompensas “Explorar”, a curiosidade dele também conta.
+- O perigo, a distância e a vida baixa afastam o herói.
+- Um herói ganancioso liga mais para o ouro. Um cauteloso liga mais para o perigo.
+- Quanto maior o nível do herói, menos contam o ouro e a distância.
+- Um herói sempre recusa uma recompensa abaixo do nível dele × 10 de ouro.
+- Heróis abaixo do nível 8 recusam recompensas dentro de uma área de aviso.
 
-- **O valor**, pesado pela ganância do herói
-- **A fama**, pesada pela sua glória
-- **O perigo**, pesado pela sua cautela, que subtrai
-- **Um bônus por explorar**, pesado pela sua curiosidade
-- **A distância**, que subtrai
-- **A vida baixa**, que subtrai
-
-O valor e a distância são escalonados pelo nível do herói, e algumas recompensas são recusadas de imediato (um valor abaixo de nível × 20 de ouro, um marcador de Aviso, ou uma recompensa dentro de uma zona de aviso para heróis abaixo do nível 8). Como cada parte conta está na página [Heróis](adventurers.md).
+Os números exatos estão na página [Heróis](adventurers.md).
 
 :::tip[Dicas Práticas]
-- Os **Patrulheiros** têm alta curiosidade e são os mais adequados para Recompensas de Exploração
-- Os **Guerreiros** têm alta glória e são os mais adequados para Recompensas de Eliminação
-- Os **Guardas** nunca aceitam recompensas: patrulham suas construções e correm para qualquer uma que seja atacada
-- Aumentar a recompensa pode persuadir heróis relutantes a aceitá-la
+- **Patrulheiros** são curiosos. Gostam de recompensas “Explorar”.
+- **Guerreiros** querem glória. Gostam de recompensas “Matar”.
+- **Guardas** nunca aceitam recompensas. Patrulham suas construções e correm até a que for atacada.
 :::
 
-## Mecânicas de Recompensa de Defesa
+## Recompensas “Defender”
 
-As Recompensas de Defesa exigem que os heróis **patrulhem continuamente** perto do alvo:
+- Os heróis andam de um lado para o outro perto da construção. Com 12 segundos de patrulha, a recompensa está cumprida.
+- Os heróis de vigia dividem a recompensa. Cada um também ganha 25 XP se um inimigo chegou a ser visto.
 
-| Configuração | Valor |
-|--------------|-------|
-| Tempo de patrulha necessário | 12 segundos |
+## Recompensas “Matar”
 
-Após aceitar uma Recompensa de Defesa, o herói patrulha de ida e volta perto do alvo. Uma vez acumulado tempo de patrulha suficiente, a recompensa é concluída: os heróis que estão no posto dividem o valor, e cada um ganha 25 XP se um inimigo chegou à vista durante a vigia.
+- A recompensa está cumprida quando o alvo morre. Quem a aceitou e está a até 20 casas divide o ouro em partes iguais e ganha 30 XP cada. Os traços não aumentam a recompensa.
+- Contra uma fortaleza inimiga, os heróis primeiro se reúnem a cerca de 22 casas dela, do lado do castelo. Eles atacam juntos quando 2–5 já chegaram (mais para uma fortaleza maior) ou depois de 24 segundos.
+- O grupo aceita um herói a mais do que precisa, e só.
+- Heróis com poucas poções compram algumas antes, se puderem.
+- Um herói que ficou sozinho só continua se tiver coragem. Se não tiver, desiste da recompensa.
+- Se o grupo inteiro morre ou volta para casa, outro se reúne.
+- O painel da bandeira mostra quem já chegou, quanto tempo ainda vão esperar e as chances estimadas.
 
-## Mecânicas de Recompensa de Eliminação
+## Recompensas “Resgatar”
 
-As Recompensas de Eliminação designam um **alvo específico**:
-
-- Pode ser um inimigo em particular
-- Pode ser uma Fortaleza Inimiga
-
-Uma vez que o alvo é eliminado, a recompensa é automaticamente concluída. Os heróis que aceitaram a recompensa priorizarão viajar até a localização do alvo.
-
-- O valor é dividido igualmente entre os heróis que detêm a recompensa num raio de 20 tiles do alvo, e cada um deles ganha 30 XP; nenhum traço o aumenta
-- Contra uma Fortaleza Inimiga, os heróis primeiro se reúnem a cerca de 22 tiles de distância, do lado do Castelo, e atacam juntos quando 2–5 deles (conforme o tamanho da fortaleza) tiverem chegado, ou 24 segundos depois que o primeiro herói aceitar a recompensa
+- A bandeira segue o coletor de impostos ou a caravana. Os heróis que a aceitam andam ao lado.
+- Com escolta, o coletor ou a caravana não foge mais dos monstros. Segue em frente enquanto os heróis lutam.
+- Os heróis ao lado são pagos quando ele chega ao castelo (uma caravana: ou ao seu Entreposto comercial), depois de pelo menos 4 segundos de escolta na estrada e sem monstros a até 8 casas.
+- Eles dividem a recompensa em partes iguais. Esperar ao lado de um que ainda não saiu não conta.
+- Se ele for morto, a recompensa volta para você.
 
 ## Regras das recompensas
 
-O valor fica na recompensa desde a publicação:
-
-- **Prazo**: uma recompensa pode ser publicada com prazo de 1, 3 ou 5 minutos. Quando ele passa, o valor não pago volta ao tesouro.
-- **Reembolsos**: cancelar devolve o valor, exceto em uma recompensa de defesa cuja vigia já começou. Uma recompensa cujo alvo sumiu sem ninguém para pagar também devolve o valor. Uma bandeira é removida pelo menu de clique direito no mapa ou, depois de selecionada, pelo botão do próprio painel; os dois dizem o que volta. Quando heróis já estão a caminho de uma recompensa cancelada, um décimo do que volta vai para eles pela caminhada, em partes iguais.
-- **Quem recebe**: uma recompensa de exploração paga o herói que chega; uma de caça é dividida igualmente entre quem a aceitou e está perto da morte do alvo; uma de defesa entre quem está no posto. Um herói morto nunca recebe. Um herói perto do trabalho que nos últimos 30 segundos tenha tratado, protegido ou coberto outro recebe uma parte ao lado deles.
-- **Renome exige trabalho**: o ouro sempre é pago, mas renome e experiência só vêm por terreno inexplorado no momento da publicação, por uma morte ou por uma vigia durante a qual um inimigo chegou à vista.
-- **Companhia**: os heróis deixam uma recompensa de exploração que alguém já pegou, contam um valor dividido como a sua parte e acham uma fortaleza menos assustadora quando outros já se alistaram.
-- **Expedições**: uma recompensa de caça contra uma fortaleza reúne primeiro o grupo em um ponto de encontro do lado do castelo. Ele parte quando heróis suficientes chegaram ou após 24 segundos; um voluntário que ficou sozinho só segue se tiver coragem de enfrentar a fortaleza sozinho e, senão, desiste da recompensa; aceita um herói a mais que o tamanho da reunião e nenhum outro; um herói com poucas poções compra antes, se puder; e um grupo que caiu ou voltou para casa se reúne de novo. O painel da recompensa mostra quem se reuniu, quanto tempo os demais são esperados e as chances estimadas.
-- **Perigo**: recompensas de caça, recompensas de exploração ao lado de uma fortaleza já vista e marchar sem pagamento contra uma fortaleza são pesados contra o preparo de cada herói (ataque, vida, poções, armadura, os heróis que já estão na recompensa e a distância do trabalho até uma estalagem ou o castelo). Heróis corajosos aceitam chances piores que os cautelosos, e nenhuma recompensa torna um trabalho perigoso mais seguro. Um herói que hesita diz o que o faria mudar de ideia (poções que pode comprar ou não consegue obter, uma estalagem mais perto do trabalho, outro herói na recompensa) e vai assim que tem isso. Um herói com uma recompensa luta com o que o alcança, mas volta para a recompensa antes de perseguir outra coisa, e desiste de um trabalho perigoso quando suas chances desabam. Trabalho que ninguém paga (marchar contra uma fortaleza ou saqueá-la) exige chances uma vez e meia melhores.
-- **Resgate**: uma recompensa de resgate é colocada sobre um coletor de impostos ou uma caravana e o acompanha. Os heróis que a aceitam vão até ele e ficam ao seu lado; com escolta ele para de fugir dos monstros e segue sua tarefa enquanto eles lutam. Depois de escoltado por 4 segundos na estrada e estando no castelo (uma caravana: ou no seu entreposto) sem monstros a até 8 casas, a recompensa é dividida igualmente entre os que a detêm e estão ao seu lado; esperar ao lado de um que não partiu não conta. Só dá renome e experiência se ele estava ferido ou se um monstro chegou a ser visto, e devolve o valor se ele for perdido. Um clique duplo em um coletor de impostos ou caravana coloca uma.
-- **Painel de publicação**: mostra o que o tesouro paga agora e, ao apontar para o mapa, qual seria o alvo da recompensa. Quando um clique poderia significar várias coisas (monstros amontoados para uma recompensa de matar, carregadores para uma de resgate, vários heróis feridos sob o ponteiro para um feitiço voltado a um herói), aparece uma lista e a recompensa ou o feitiço vai para o escolhido.
-- **Recompensas concedidas**: um mapa ou uma fase de campanha pode publicar sozinho uma recompensa pela coroa; ela não custa nada ao tesouro e não devolve nada.
+- **Quem recebe**: uma recompensa “Explorar” paga o primeiro herói a chegar. Heróis mortos nunca recebem. Um herói por perto que curou outro, deu escudo ou levou um golpe por ele nos últimos 30 segundos também ganha uma parte.
+- **Renome e XP**: o ouro é sempre pago. Você só ganha renome, e os heróis só ganham XP, se o terreno estava inexplorado quando você pôs a bandeira, se algo foi morto, se um inimigo foi visto durante a vigia, ou se quem foi resgatado estava ferido ou viu um monstro.
+- **Companhia**: os heróis deixam de lado uma recompensa “Explorar” que alguém já pegou. Em uma recompensa dividida, contam só a própria parte. Uma fortaleza assusta menos quando outros já aceitaram.
+- **Perigo**: antes de uma recompensa “Matar”, ou de uma “Explorar” ao lado de uma fortaleza, cada herói olha seu ataque, sua vida, suas poções e sua armadura, quem mais vai, e a distância até uma estalagem ou o castelo. Heróis corajosos aceitam chances piores. Mais ouro não deixa o trabalho mais seguro.
+- **O que falta**: um herói em dúvida diz do que precisa, como poções, uma estalagem mais perto ou mais um herói. Ele vai assim que tiver isso.
+- **No caminho**: um herói enfrenta o que o ataca e depois volta à recompensa. Ele desiste quando as chances ficam ruins demais.
+- **Sem recompensa**: para atacar ou roubar uma fortaleza sem pagamento, um herói quer chances uma vez e meia melhores.
+- **Recompensas de graça**: alguns mapas e fases de campanha põem recompensas por você. Elas não custam nada e não devolvem nada.
 
 ## Leia também
 

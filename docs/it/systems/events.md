@@ -5,11 +5,7 @@ description: "Quale decisione può aspettare?"
 
 ## Quale decisione può aspettare?
 
-1. Prima le decisioni in sospeso, poi la memoria del regno. Filtra per argomento in alto, oppure premi N per gli eventi del regno e J per il registro. Completa tutti i compiti obbligatori
-
-2. Il regno ha innescato una pressione attiva. Apri la scheda Regno (K) o la Cronaca per vederne causa, contromisura e tempo rimasto.
-
-3. I tuoi eroi hanno scoperto un sito antico. Selezionalo (o controlla la Cronaca) per vedere opzioni e costi. Nulla viene addebitato finché non decidi, e ignorarlo non costa niente.
+Metti in pausa e apri la pagina Decisioni (N). Guarda quale scade prima e cosa succede se la ignori. Prima di pagare qualcosa, metti da parte l'oro che ti serve per difendere la città.
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
@@ -17,243 +13,403 @@ description: "Quale decisione può aspettare?"
 
 </nav>
 
+1. Premi C per la Cronaca, N per la pagina Decisioni e J per il registro.
+
+2. Quando il tuo regno è sotto pressione, la scheda Regno (K) e la Cronaca mostrano la causa, come rimediare e il tempo rimasto.
+
+3. Quando i tuoi eroi trovano un luogo antico, selezionalo per vedere cosa puoi fare e quanto costa. Non paghi niente finché non scegli, e ignorarlo è gratis.
+
 ## Strategie di risposta
 
 :::tip[Eventi di minaccia]
-- Mantieni sempre una difesa permanente di Guardie e Torri di frecce
-- Durante gli eventi di invasione, assicurati che ci sia abbastanza potenza di combattimento attorno al Castello
-- Invia spedizioni con taglie per distruggere i Nidi di draghi e le Gilde ribelli il prima possibile
-- Entrambi sono segnati sulla mappa appena compaiono: fai clic su uno per vederne la salute e mettici una taglia «Uccidi» per mandare gli eroi a raderlo al suolo
+- Tieni sempre qualche Guardia e qualche Torre di frecce
+- Durante un'invasione, tieni abbastanza combattenti vicino al castello
+- Distruggi in fretta un Nido di draghi o una Gilda ribelle. Sono segnati sulla mappa appena compaiono. Cliccane uno per vedere i suoi PV e mettici una taglia «Uccidi»
 :::
 
 :::tip[Sfruttare i potenziamenti]
-- Durante XP doppia, fai combattere i tuoi eroi il più possibile per salire di livello
-- Durante Frenesia edilizia, cogli l'occasione per espanderti
-- Durante Ondata di reclutamento, assicurati di avere abbastanza edifici di reclutamento attivi
+- XP doppi: metti taglie, così gli eroi combattono e salgono di livello
+- Frenesia edilizia: costruisci quello che avevi rimandato
+- Ondata di reclutamento: abbi abbastanza edifici che reclutano
 :::
 
 ## Giorno, notte e meteo
 
-Una partita libera può iniziare con il giorno che scorre, con il meteo o con entrambi; ciascuno si spunta a parte e nessuno è un evento: non c'è nulla a cui rispondere.
+In Modalità Sandbox puoi attivare giorno e notte, il meteo o tutti e due. Non sono eventi, quindi non c'è niente a cui rispondere.
 
-- **Un giorno** dura 8, 12 o 16 minuti di gioco, a scelta: alba, giorno, tramonto e notte. La barra in alto indica il giorno, la sua parte e il meteo, e il suggerimento dice che cosa viene dopo e quando. La previsione è sempre ciò che arriva.
-- **Pioggia e temporali** fermano chi cammina fuori dalle strade, eroe o mostro, un turno su dieci al massimo. Sulle strade si cammina all'asciutto.
-- **La neve** è frequente nelle terre fredde, dove il suolo è quasi tutto innevato, e rara in quelle temperate; nel deserto e nella palude non cade mai. Scende da un cielo coperto, mai subito dopo un cielo sereno o un temporale, e un temporale non la segue mai subito. Come la pioggia, ferma chi cammina fuori dalle strade un turno su dieci al massimo (le strade sono battute e sgombre), e la nevicata più forte accorcia dell'8% ciò che vedono eroi ed edifici; la foschia toglie fino al 15%. I fiocchi scendono in silenzio sulla mappa in una luce pallida e fredda, e il registro annota quando comincia.
-- **La neve resta.** Mentre nevica, la neve si posa al suolo: la nevicata più forte lo copre in circa 4 minuti e, quando smette, si scioglie in circa 8, il triplo nelle terre fredde. Uno strato sottile resta a chiazze che si allargano fino a diventare un manto; l'acqua non imbianca mai, e le strade battute appena. Edifici, castello, accampamenti nemici, decorazioni e alberi portano un cappello di neve in cima; chi cammina no. È solo un'immagine: non cambia nulla nel gioco e viene salvata con la partita.
-- **Foschia e notte** accorciano di un quarto al massimo ciò che vedono eroi ed edifici, neve compresa. Vicino al castello e agli edifici del regno le finestre sono accese e la notte non toglie nulla; un arciere non vede mai meno lontano di quanto tiri.
-- **Il vento** toglie un decimo del danno di frecce, dardi e giavellotti. Gli incantesimi non vengono spostati.
-- **Una tempesta di sabbia o una nebbia fitta** prende il posto del meteo dove regola la stessa cosa: le due non si sommano mai.
-- **I mostri hanno i loro orari.** Scheletri, zombi, spettri, cultisti, ragni e ratti sono lenti di giorno; goblin, orchi, banditi, arpie e la fanteria della legione di notte. Troll, lupi e il drago non ne hanno.
-- **Visto l'ultima volta.** Un mostro che esce dalla vista del tuo regno lascia un punto interrogativo che svanisce dove è stato visto l'ultima volta. È un segno, non il mostro: sparisce quando lo si rivede o si guarda quel punto.
+- **Un giorno** dura 8, 12 o 16 minuti: alba, giorno, tramonto e notte. La barra in alto mostra il giorno, il momento e il meteo. Il suo suggerimento dice cosa viene dopo e quando, ed è sempre giusto.
+- **Pioggia e temporali** fanno perdere fino a un turno su dieci a eroi e mostri fuori dalle strade. Sulle strade non cambia nulla.
+- **La neve** rallenta come la pioggia eroi e mostri fuori dalle strade. Quando è più forte, eroi ed edifici vedono l'8% meno lontano (fino al 15% con la foschia). È frequente nelle terre fredde, rara in quelle temperate, e non cade mai nei deserti e nelle paludi.
+- **La neve a terra** cambia solo l'aspetto della mappa.
+- **Foschia e notte** accorciano la vista fino a un quarto, neve compresa. La notte non ha effetto vicino al castello e ai tuoi edifici. Gli arcieri vedono sempre fin dove possono tirare.
+- **Il vento** toglie un decimo dei danni a frecce, dardi e giavellotti. Gli incantesimi non cambiano.
+- **Una tempesta di sabbia o una nebbia densa** prende il posto del meteo dove tutti e due cambiano la stessa cosa. Gli effetti non si sommano.
+- **Gli orari dei mostri**: scheletri, zombie, spettri, cultisti, ragni e ratti sono lenti di giorno. Goblin, orchi, banditi, arpie e i fanti della legione sono lenti di notte. Troll, lupi e il drago non cambiano.
+- **Visto l'ultima volta**: quando un mostro esce dalla tua vista, dove l'hai visto l'ultima volta resta un punto interrogativo che svanisce piano. Sparisce quando rivedi il mostro o guardi quel punto.
 
 ## Regole di attivazione degli eventi
 
 | Impostazione | Valore |
 |--------------|--------|
-| Periodo di grazia iniziale | Circa 5 minuti |
-| Intervallo di verifica | Ogni minuto |
-| Probabilità di attivazione | 60% |
-| Cooldown degli eventi | Circa 2 minuti |
+| Tranquillità iniziale | Circa 5 minuti |
+| Intervallo di controllo | Ogni minuto |
+| Probabilità di un evento | 60% |
+| Attesa dopo un evento | Circa 2 minuti |
+
+Nelle tabelle qui sotto, un evento di peso 2 ha il doppio delle probabilità di uno di peso 1. Un evento di peso 0 non arriva mai da solo.
 
 ## Eventi di minaccia
 
-Esercitano pressione sul giocatore per la loro durata e richiedono una risposta attiva.
+Questi danneggiano il tuo regno.
 
 | Evento | Durata | Peso | Effetto |
 |--------|--------|------|---------|
-| **Invasione di mostri** | 50 s | 2 | I nemici avanzano verso il castello! |
-| **Peste** | 40 s | 0 | Tutti gli eroi subiscono danni periodici |
-| **Luna di sangue** | 70 s | 2 | I nemici diventano più forti e aggressivi |
-| **Assalto dei non-morti** | 60 s | 2 | Scheletri e zombie appaiono vicino al castello |
+| **Invasione di mostri** | 50 s | 2 | Una folla di nemici va verso il castello |
+| **Peste** | 40 s | 0 | Tutti gli eroi continuano a perdere PV |
+| **Luna di sangue** | 70 s | 2 | I nemici sono più forti e più aggressivi |
+| **Assalto dei non-morti** | 60 s | 2 | Scheletri e zombie compaiono vicino al castello |
 | **Razzia goblin** | 50 s | 2 | I goblin attaccano i negozi e rubano oro |
-| **Risveglio del nido di draghi** | 90 s | 1 | Appare un nido di draghi che genera draghi. Distruggilo! |
-| **Notte maledetta** | 60 s | 2 | Nemici più veloci, ma 2x XP per uccisione |
-| **Terremoto** | Istantaneo | 1 | Gli edifici e il castello subiscono gravi danni e le strade vengono distrutte |
-| **Traditore** | Istantaneo | 1 | Un eroe casuale tradisce la gilda e diventa un nemico! Sulla mappa il traditore è contrassegnato come d'élite. |
-| **Gilda ribelle** | 80 s | 2 | Appare una gilda ostile che genera nemici. Distruggila! |
-| **Inflazione** | 70 s | 1 | Prezzi di pozioni ed equipaggiamento aumentati del 50% |
+| **Nido di draghi** | 90 s | 1 | Compare un nido di draghi e continua a mandare draghi finché non lo distruggi |
+| **Notte maledetta** | 60 s | 2 | I nemici si muovono più in fretta, ma ucciderli dà il doppio degli XP |
+| **Terremoto** | Istantaneo | 1 | Edifici e castello subiscono gravi danni e le strade vengono distrutte |
+| **Traditore** | Istantaneo | 1 | Un eroe a caso diventa un nemico, segnato sulla mappa come élite |
+| **Gilda ribelle** | 80 s | 2 | Compare una gilda ostile e continua a mandare nemici finché non la distruggi |
+| **Inflazione** | 70 s | 1 | Pozioni ed equipaggiamento costano il 50% in più |
 | **Sigillo del mana** | 50 s | 1 | I maghi perdono tutta la potenza d'attacco |
-| **Tempesta di sabbia** | 60 s | 2 | Velocità e danni a distanza dimezzati |
-| **Nebbia densa** | 50 s | 1 | La nebbia di guerra ricopre la mappa, visione ridotta |
-| **Infiltrazione di spie** | 70 s | 2 | Ondate di nemici travestiti da eroi assaltano il castello |
-| **Pioggia corrosiva** | 60 s | 2 | Gli edifici perdono PV di continuo (circa metà dei PV massimi per tutta la pioggia), riparazioni dimezzate |
-| **Maledizione delle anime** | 60 s | 1 | Gli eroi caduti si rialzano come zombie! |
-| **Decadimento equipaggiamento** | Istantaneo | 1 | Tutti gli eroi perdono 1 livello di equipaggiamento |
-| **Cancellazione della memoria** | Istantaneo | 1 | Tutti gli eroi perdono 2 livelli! |
-| **Diserzione** | Istantaneo | 1 | Un quinto degli eroi (almeno uno) abbandona la gilda! |
-| **Armi maledette** | 24 s | 2 | Gli eroi subiscono il 30% di autodanno quando attaccano |
-| **Sfida del campione** | Istantaneo | 2 | Un mostro campione si aggira nelle tue terre. Pericoloso e assai redditizio |
-| **Rivolta dei mostri** | 70 s | 2 | Ogni mostro che appare ora è veterano o peggio |
+| **Tempesta di sabbia** | 60 s | 2 | Velocità di movimento e danni a distanza dimezzati |
+| **Nebbia densa** | 50 s | 1 | La nebbia ricopre di nuovo la mappa e la vista è più corta |
+| **Infiltrazione di spie** | 70 s | 2 | Nemici travestiti da eroi attaccano il castello a ondate |
+| **Pioggia corrosiva** | 60 s | 2 | In tutta la pioggia gli edifici perdono circa metà dei PV massimi, e le riparazioni vanno a metà velocità |
+| **Maledizione delle anime** | 60 s | 1 | Gli eroi che muoiono tornano come zombie |
+| **Decadimento equipaggiamento** | Istantaneo | 1 | Tutti gli eroi perdono 1 grado di equipaggiamento |
+| **Cancellazione della memoria** | Istantaneo | 1 | Tutti gli eroi perdono 2 livelli |
+| **Diserzione** | Istantaneo | 1 | Un quinto dei tuoi eroi se ne va, almeno uno |
+| **Armi maledette** | 24 s | 2 | Quando gli eroi attaccano, subiscono il 30% dei danni che infliggono |
+| **Sfida del campione** | Istantaneo | 2 | Un mostro campione si aggira nelle tue terre. È molto pericoloso e rende tanto oro |
+| **Rivolta dei mostri** | 70 s | 2 | Ogni mostro che compare è almeno un veterano |
 
 ## Eventi positivi
 
-Concedono al giocatore benefici o potenziamenti.
+Questi ti aiutano finché durano.
 
 | Evento | Durata | Peso | Effetto |
 |--------|--------|------|---------|
-| **Pioggia di tesori** | 30 s | 1 | Forzieri extra appaiono sulla mappa |
-| **Aumento delle tasse** | 70 s | 1 | Aliquota fiscale aumentata al 30% |
-| **Frenesia edilizia** | 60 s | 1 | Costi di costruzione dimezzati, riparazioni raddoppiate |
-| **Benedizione del tempio** | 60 s | 1 | Tutti gli eroi si curano lentamente ovunque |
-| **XP doppia** | 70 s | 1 | Tutti i guadagni di XP sono raddoppiati |
-| **Ondata di reclutamento** | 60 s | 1 | Velocità di reclutamento raddoppiata, capacità +1 |
-| **Discesa del dio della guerra** | 60 s | 1 | Tutti gli eroi guadagnano +50% ATT |
+| **Pioggia di tesori** | 30 s | 1 | Compaiono altri forzieri in tutta la mappa |
+| **Aumento delle tasse** | 70 s | 1 | L'aliquota fiscale è del 30% |
+| **Frenesia edilizia** | 60 s | 1 | Costruire costa la metà e le riparazioni vanno al doppio della velocità |
+| **Benedizione del tempio** | 60 s | 1 | Tutti gli eroi recuperano PV poco a poco, ovunque siano |
+| **XP doppi** | 70 s | 1 | Gli eroi guadagnano il doppio degli XP |
+| **Ondata di reclutamento** | 60 s | 1 | Il reclutamento è due volte più veloce e ogni edificio ha 1 posto in più |
+| **Discesa del dio della guerra** | 60 s | 1 | Tutti gli eroi ottengono +50% ATT |
 | **Muraglia di ferro** | 60 s | 1 | Edifici e castello subiscono metà dei danni |
-| **Ordine di marcia** | 50 s | 1 | Tutti gli eroi si muovono più velocemente |
-| **Stelle fortunate** | 60 s | 1 | Oro e XP dai nemici raddoppiati |
-| **Mercato nero** | 60 s | 1 | Nessun reddito dalle tasse, ma equipaggiamento -30% |
-| **Rinforzi alleati** | 70 s | 1 | Alleati temporanei di alto livello si uniscono alla lotta |
-| **Benedizione della forgia** | 60 s | 1 | Equipaggiamento di tutti gli eroi +1 livello |
-| **Barriera sacra** | 60 s | 0 | I nemici vengono respinti lontano dal castello |
-| **Saggezza condivisa** | 60 s | 1 | Il 30% dell'XP guadagnata è condivisa con tutti |
-| **Distorsione temporale** | 60 s | 1 | Tutti i timer vanno a 2x — inclusi gli spawn nemici! |
+| **Ordine di marcia** | 50 s | 1 | Tutti gli eroi si muovono più in fretta |
+| **Stelle fortunate** | 60 s | 1 | I nemici danno il doppio di oro e XP |
+| **Mercato nero** | 60 s | 1 | L'equipaggiamento costa il 30% in meno, ma non riscuoti tasse |
+| **Rinforzi alleati** | 70 s | 1 | Alleati di alto livello combattono per te per un po' |
+| **Benedizione della forgia** | 60 s | 1 | Tutti gli eroi ottengono +1 grado di equipaggiamento |
+| **Barriera sacra** | 60 s | 0 | I nemici vengono spinti lontano dal castello |
+| **Saggezza condivisa** | 60 s | 1 | Il 30% di tutti gli XP guadagnati va anche a ogni altro eroe |
+| **Distorsione temporale** | 60 s | 1 | Tutti i timer vanno al doppio della velocità, compreso l'arrivo dei nemici |
 
 ## Eventi istantanei
 
-Hanno effetto immediato senza durata.
+Questi succedono subito e finiscono lì.
 
 | Evento | Peso | Effetto |
 |--------|------|---------|
-| **Mutazione élite** | 1 | Un nemico casuale muta in una potente élite! Sulla mappa è contrassegnato come d'élite. |
-| **Eroe smarrito** | 1 | Un eroe di alto livello arriva dalle terre selvagge |
-| **Ruota della fortuna** | 1 | Viene attivato un evento casuale! |
-| **Risveglio dell'eroe** | 1 | Un eroe casuale si risveglia permanentemente come eroe! |
-| **Mappa del tesoro** | 1 | Rivela un'area nascosta e genera forzieri preziosi |
-| **Destini intrecciati** | 1 | Due eroi casuali si scambiano tutte le statistiche |
-| **Arsenale divino** | 1 | Diversi eroi ricevono equipaggiamento di livello massimo |
-| **Età dell'oro** | 1 | Ricevi oro in base al numero di edifici |
-| **Dispersione** | 1 | Tutti gli eroi vengono teletrasportati in luoghi casuali |
-| **Fortificazione** | 1 | Tutti gli edifici curati del tutto, PV max +20% |
-| **Fontana della vita** | 1 | Tutti gli eroi curati del tutto, PV max +10% |
-| **Roulette delle statistiche** | 1 | Le statistiche di ogni eroe vengono mescolate |
-| **Mescolamento livelli** | 1 | I livelli degli eroi vengono ridistribuiti casualmente |
-| **Clone** | 1 | Un eroe casuale viene duplicato! |
-| **Accoglienza degli eroi** | 1 | I bardi cantano della tua gilda: un'ondata di fama |
+| **Mutazione élite** | 1 | Un nemico a caso diventa una potente élite, segnata come tale sulla mappa |
+| **Eroe smarrito** | 1 | Un eroe di alto livello arriva dalle terre selvagge e si unisce a te |
+| **Ruota della fortuna** | 1 | Parte un altro evento a caso |
+| **Risveglio dell'eroe** | 1 | Un eroe a caso si risveglia per sempre |
+| **Mappa del tesoro** | 1 | Si scopre una zona nascosta, con ricchi forzieri |
+| **Destini annodati** | 1 | Due eroi a caso si scambiano tutte le statistiche |
+| **Arsenale divino** | 1 | Alcuni eroi ricevono equipaggiamento di grado massimo |
+| **Età dell'oro** | 1 | Ricevi oro per ogni edificio che hai |
+| **Dispersione** | 1 | Tutti gli eroi vengono teletrasportati in punti a caso |
+| **Fortificazione** | 1 | Tutti gli edifici sono riparati del tutto e ottengono +20% PV massimi |
+| **Fontana della vita** | 1 | Tutti gli eroi recuperano tutti i PV e ottengono +10% PV massimi |
+| **Roulette delle statistiche** | 1 | Le statistiche di ogni eroe vengono rimescolate a caso |
+| **Mescolamento livelli** | 1 | I livelli di tutti gli eroi vengono ridistribuiti a caso |
+| **Clone** | 1 | Compare una copia di un eroe a caso |
+| **Accoglienza degli eroi** | 1 | La tua gilda ottiene molta fama |
 
 ## Eventi strutturali
 
-Generano strutture persistenti sulla mappa.
+Questi mettono qualcosa sulla mappa finché durano. Lo fanno anche Nido di draghi e Gilda ribelle, qui sopra.
 
 | Evento | Durata | Effetto |
 |--------|--------|---------|
-| **Risveglio del nido di draghi** | 90 s | Appare un nido di draghi che genera draghi. Distruggilo! |
-| **Gilda ribelle** | 80 s | Appare una gilda ostile che genera nemici. Distruggila! |
-| **Rovine antiche** | 90 s | Appaiono rovine sulla mappa. Chi arriva per primo ottiene ricompense! |
-| **Squarcio dimensionale** | 60 s | Appaiono portali che teletrasportano gli eroi a caso |
+| **Rovine antiche** | 90 s | Compaiono delle rovine. Chi arriva per primo riceve una ricompensa |
+| **Squarcio dimensionale** | 60 s | Compaiono portali che teletrasportano gli eroi a caso |
 
 ## Gruppi di eventi
 
-Una mappa, una campagna o un livello può attivare uno qualsiasi dei cinque gruppi di eventi nell'editor. Ogni gruppo aggiunge gli eventi qui sotto a quelli di sempre, con la stessa estrazione e allo stesso ritmo, e un'offerta che rifiuti o ignori non costa mai niente. Passa il cursore su un gruppo nell'editor per vederne gli eventi.
+Nell'editor, una mappa, una campagna o un livello può attivare uno o più dei cinque gruppi di eventi. Gli eventi del gruppo si aggiungono a quelli soliti e arrivano con la stessa frequenza. Punta un gruppo nell'editor per vedere i suoi eventi.
+
+Queste regole valgono per tutti gli eventi qui sotto:
+
+- Ogni evento ha una scheda nella pagina Decisioni. Mostra le condizioni, il tempo rimasto e quello che è successo finora. I suoi pulsanti ti portano dai luoghi e dalle persone che hai già visto.
+- Se è una proposta, hai 2 minuti per rispondere. Rifiutare o non rispondere non costa niente, e nessuno si vendica.
+- Se non è una proposta, ricevi solo un avviso. Non devi fare niente.
+- L'oro che hai messo e che non viene speso torna, anche se ti ritiri, a meno che qui sotto non sia scritto altro.
+- Non puoi ordinare agli eroi di partecipare. Decidono da soli, e prima vengono gli scontri, le bandiere e gli altri lavori.
 
 ## Gruppo Economia e servizi
 
 ### Richiesta di prestito reale
 
-Con il gruppo «Economia e servizi» attivo, la corte reale di un regno vicino può chiederti un prestito dal tesoro, ma solo se hai almeno 400 oro. La somma viene fissata quando arriva la richiesta: metà del tuo tesoro, arrotondata per difetto a un multiplo di 50, tra 200 e 1.000 oro. Hai 2 minuti per decidere. Se presti, l'oro parte subito e torna 120 secondi dopo con il 10% di interessi. Ti serve prima? Richiamalo in anticipo e riavrai il 90%, quindi al massimo perdi un decimo. Se lasci il livello prima della scadenza, riavrai la somma senza interessi. Rifiutare o lasciar scadere la richiesta non costa nulla, e un prestito in corso non impedisce ad altri eventi di arrivare. La sua scheda nella pagina Decisioni mostra le somme esatte e i secondi che restano.
+La corte di un regno vicino ti chiede oro in prestito.
+
+- **Quando**: hai almeno 400 oro.
+- **Somma**: metà del tuo tesoro, arrotondata per difetto a un multiplo di 50, tra 200 e 1.000 oro. È fissata quando arriva la richiesta.
+- **Ricevi**: l'oro indietro dopo 120 secondi, con il 10% di interessi.
+- **Ti serve prima?** Se riscuoti in anticipo, riavrai il 90%. Se prima lasci il livello, riavrai tutto senza interessi.
 
 ### Ordine estero
 
-Con il gruppo «Economia e servizi» attivo, un compratore straniero può fare un ordine tramite il tuo mercato, purché tu abbia un mercato completato e una carovana in servizio su una via commerciale collegata a quel mercato. Hai 2 minuti per accettare. Accettare costa 150 oro anticipati. Le tue carovane evadono poi l'ordine durante i loro giri normali: ogni viaggio carico che parte porta una spedizione e usa 50 di quei soldi, e una spedizione conta solo quando è stata scaricata del tutto. Fai consegnare tre spedizioni entro 180 secondi e ricevi 450 oro. Se una carovana con una spedizione viene distrutta, il mercato cade, la via va perduta o il tempo scade, l'ordine fallisce e riavrai quello che non è stato speso. Puoi ritirarti alle stesse condizioni in qualsiasi momento. Rifiutare è gratis, e le solite entrate delle carovane e le tasse continuano come prima. La sua scheda nella pagina Decisioni mostra il mercato, la via e quante spedizioni sono partite e arrivate.
+Un compratore straniero ordina delle merci tramite il tuo mercato.
+
+- **Quando**: hai un mercato finito e una carovana che lavora su una via commerciale collegata a quel mercato.
+- **Costo**: 150 oro in anticipo. Ogni carico che parte ne usa 50.
+- **Obiettivo**: consegnare tre carichi entro 180 secondi. Le tue carovane ne portano uno a ogni viaggio normale. Conta quando è stato scaricato del tutto.
+- **Ricevi**: 450 oro, oltre ai soliti incassi delle carovane e alle tasse.
+- **Fallisce se** una carovana con un carico viene distrutta, il mercato cade, la via va persa o il tempo scade. Riavrai quello che non è stato speso. Puoi anche ritirarti in ogni momento e riavere lo stesso.
 
 ### Clinica itinerante
 
-Con il gruppo «Economia e servizi» attivo, una clinica itinerante può offrirsi di sistemarsi presso una delle tue case del villaggio quando hai un eroe ferito in grado di raggiungerla. Hai 2 minuti per scegliere. Finanziala con 120 oro e la corona paga sei cure; dopo, gli eroi pagano da sé. Oppure lasciala aprire a pagamento, il che non ti costa niente: ogni eroe paga 20 oro di tasca propria. Cura due eroi alla volta. Gli eroi feriti ci vanno da soli quando nient'altro li trattiene (uno scontro, una bandiera, una notte alla locanda), e ogni cura dura 5 secondi e restituisce fino a 60 PS. Un eroe colpito o che se ne va a metà cura riavrà quanto ha pagato. La clinica accetta pazienti per 180 secondi, poi ha fino a 10 secondi per finire, e i soldi della corona avanzati tornano indietro. Rifiutare è gratis. La sua scheda nella pagina Decisioni elenca i pazienti, e Mostra ti porta lì dopo che hai visto il posto.
+Una clinica vuole aprire accanto a una delle tue case del villaggio.
+
+- **Quando**: hai un eroe ferito che può raggiungerla.
+- **La tua scelta**: paghi 120 oro per sei cure, e dopo gli eroi pagano da sé. Oppure fai pagare 20 oro a ogni eroe fin dall'inizio, e a te non costa niente.
+- **Cura**: 5 secondi per un massimo di 60 PV, due eroi per volta. Un eroe che viene colpito o se ne va a metà riavrà quello che ha pagato.
+- **Tempo**: accetta feriti per 180 secondi, poi ha fino a 10 secondi per finire.
 
 ### Fiera del raccolto
 
-Con il gruppo «Economia e servizi» attivo, una fiera del raccolto può arrivare in una delle tue case del villaggio. Lo sai 20 secondi prima e resta aperta 120 secondi. Non devi mandare nessuno: gli eroi feriti, a corto di pozioni o con voglia di una serata libera ci vanno da soli, purché nient'altro li trattenga (uno scontro, una bandiera, un gruppo che aspettano). Serve quattro eroi alla volta. Ogni cliente riposa 5 secondi e recupera 40 PS gratis, compra le pozioni che gli mancano al solito prezzo (la fiera ne porta 24 per tutta la permanenza) e paga una serata libera se ne ha voglia. Chi se ne va prima non paga niente. Finché è aperta puoi tenerla aperta 60 secondi in più, una volta sola, per 150 oro; le pozioni non vengono rifornite. La sua scheda nella pagina Decisioni mostra quando apre e chiude, chi c'è alle bancarelle e quante pozioni restano, e Mostra ti porta lì dopo che hai visto il posto.
+Una fiera arriva in una delle tue case del villaggio.
+
+- **Tempo**: lo sai 20 secondi prima, e resta aperta 120 secondi. Puoi pagare 150 oro, una volta sola, per tenerla aperta 60 secondi in più. Le pozioni non vengono rifornite.
+- **Chi viene**: eroi feriti, a corto di pozioni o con voglia di una serata libera. Ne serve quattro per volta.
+- **Ricevono**: 5 secondi di riposo e 40 PV gratis. Comprano al solito prezzo le pozioni che mancano e, se vogliono, pagano una serata libera. La fiera ha 24 pozioni in tutto. Un eroe che se ne va prima non paga niente.
 
 ## Gruppo Storie di eroi
 
 ### Gilda rivale in visita
 
-Con il gruppo «Storie di eroi» attivo, una piccola gilda straniera può chiedere di accamparsi al margine della mappa, a più di 60 caselle dal tuo castello, per puntare a un forziere esplorato o a una tana ostile che non sia un obiettivo di missione e su cui non hai messo taglie. Hai 2 minuti per rispondere. Arrivano tre eroi di livello 1, un guerriero, un ranger e un mago, con un budget di 600 oro che li paga già; non reclutano mai nessun altro e restano 240 secondi. Consentire l'ingresso indipendente è gratis, e tengono quello che prendono. Cooperare costa 150 oro, pagati alla loro gilda e mai rimborsati: il bottino di quel bersaglio viene allora diviso in base al lavoro, un punto per ogni PS tolto al bersaglio o alle sue guardie e per ogni moneta presa, e la parte dei tuoi eroi va nel tuo tesoro. Rifiutare li tiene fuori; se non rispondi, non vengono e non perdi nulla. Quando il loro tempo finisce, il loro campo cade o diventano ostili, tornano a piedi verso il confine. La sua scheda nella pagina Decisioni mostra le quote.
+Una piccola gilda straniera chiede di accamparsi al margine della mappa, a più di 60 caselle dal tuo castello. Vuole un forziere o una tana ostile che hai già esplorato, che non è un obiettivo di missione e non ha una tua taglia.
+
+- **Chi viene**: un guerriero, un ranger e un mago, tutti di livello 1, con 600 oro loro. Non reclutano nessun altro.
+- **Ammetti come indipendenti**: gratis. Tengono quello che prendono.
+- **Coopera**: 150 oro, mai rimborsati. Il bottino di quel bersaglio si divide secondo il lavoro: un punto per ogni PV tolto al bersaglio o alle sue guardie, e per ogni moneta presa. La parte dei tuoi eroi va nel tuo tesoro.
+- **Tempo**: restano 240 secondi. Se ne vanno prima se il loro campo cade o diventano ostili.
 
 ### Un vecchio amico
 
-Con il gruppo «Storie di eroi» attivo, uno dei tuoi eroi può chiedere di far venire un vecchio amico della stessa classe per affrontare una tana ostile esplorata che non sia un obiettivo di missione e non abbia taglie. Hai 2 minuti per rispondere. Sostenerli tiene da parte 200 oro per l'impresa. L'amico entra dal confine e cammina fino al punto in cui si trovava il tuo eroe; quando si incontrano, sulla tana compare una taglia «Uccidi» da 200 oro che solo loro due possono prendere. Hanno 180 secondi dal tuo pagamento e decidono da soli se andare. Quando la tana cade, ciascuno viene pagato con quei 200 oro per i danni a mura e guardie e per le cure che hanno davvero aiutato l'altro; se tutti e due hanno guadagnato una quota, il tuo tesoro riceve 100 oro. Poi, per 2 minuti, puoi invitare l'amico a unirsi se una gilda della sua classe ha posto; altrimenti torna a casa. I soldi non pagati tornano quando se ne va o si unisce. Rifiutare non costa nulla. La scheda è nella pagina Decisioni.
+Insieme a un vecchio amico della stessa classe, uno dei tuoi eroi vuole attaccare una tana ostile già esplorata. La tana non è un obiettivo di missione e non ha taglie.
+
+- **Costo**: 200 oro, messi da parte per l'incarico.
+- **Cosa succede**: l'amico arriva a piedi dal confine e incontra il tuo eroe. Poi sulla tana compare una bandiera «Uccidi» da 200 oro che solo loro due possono accettare.
+- **Tempo**: 180 secondi da quando paghi. Decidono loro se andare.
+- **Se la tana cade**: i due vengono pagati con quei 200 oro per i danni a mura e guardie e per le cure che hanno aiutato l'altro. Se tutti e due hanno guadagnato una parte, il tuo tesoro riceve 100 oro.
+- **Dopo**: hai 2 minuti per invitare l'amico a restare, se una gilda della sua classe ha posto. Altrimenti torna a casa.
 
 ### Visita degli apprendisti
 
-Con il gruppo «Storie di eroi» attivo, a un eroe di livello 4 o superiore si può chiedere di prendere con sé due apprendisti, se ci sono due letti liberi al castello o in una locanda e due forzieri esplorati entro 24 caselle dal mentore. Hai 2 minuti per rispondere. Paga 100 oro per l'alloggio, rimborsati se nessun apprendista arriva mai al letto, e due apprendisti di livello 1 della classe del mentore arrivano dal confine. Durante i 180 secondi di prova scelgono da soli cosa fare: ognuno di quei forzieri dà 15 XP e il suo contenuto a chi lo apre. Stare accanto al mentore non insegna niente, e il mentore continua come sempre. Alla fine della prova hai 2 minuti per ammettere gli apprendisti idonei («Ammetti apprendisti idonei»): quelli che hanno aperto un forziere, vogliono ancora restare e trovano posto in una gilda della loro classe. Tutti gli altri tornano a casa, anche prima se il mentore muore o l'alloggio va perduto. Rifiutare o ignorare non costa nulla. La scheda nella pagina Decisioni mostra i lavori e gli XP di ogni apprendista.
+A un eroe di livello 4 o più viene chiesto di prendere due apprendisti.
+
+- **Quando**: ci sono due letti liberi al castello o in una locanda, e due forzieri esplorati entro 24 caselle dal maestro.
+- **Costo**: 100 oro per l'alloggio. Li riavrai se nessun apprendista arriva mai al letto.
+- **Prova**: due apprendisti di livello 1 della classe del maestro hanno 180 secondi. Chi apre uno di quei forzieri riceve 15 XP e quello che c'è dentro. Stare accanto al maestro non insegna niente.
+- **Dopo**: hai 2 minuti per premere «Ammetti apprendisti idonei». Entra chi ha aperto un forziere, vuole restare e trova posto in una gilda della sua classe. Tutti gli altri tornano a casa.
+- **Finisce prima se** il maestro muore o l'alloggio va perso.
 
 ### Visita a casa
 
-Con il gruppo «Storie di eroi» attivo, un eroe che ha una casa nel tuo regno può chiedere di andare a trovare la famiglia, purché almeno quattro eroi abbiano una casa e non più di un quarto sia via nello stesso momento. Hai 2 minuti per rispondere. «Consenti visita» gli dà 20 secondi di preavviso, poi fino a 180 secondi per raggiungere il confine; scontri, bandiere e cure vengono prima, e non parte se ha meno dell'80% di salute. Se non riesce a uscire, la visita salta senza costi. Resta via 120 secondi, tiene equipaggiamento e oro ma non guadagna niente e non sale di livello, e torna dallo stesso passaggio o da un altro sicuro. «Offri 150 oro per restare» si può fare una volta sola; l'oro va nella sua borsa solo se accetta, e se rifiuta non paghi niente e puoi ancora consentire o rifiutare la visita. Rifiutare, o non rispondere, lo tiene a casa gratis. La scheda nella pagina Decisioni lo segue mentre è via.
+Un eroe che ha una casa nel tuo regno vuole andare a trovare la famiglia.
+
+- **Quando**: almeno quattro eroi hanno una casa, e non più di un quarto di loro è via nello stesso momento.
+- **Consenti visita**: gratis. Dopo 20 secondi di preavviso, l'eroe ha fino a 180 secondi per arrivare a piedi al confine. Sotto l'80% dei PV non parte. Se non riesce a uscire, la visita è annullata.
+- **Assenza**: 120 secondi. L'eroe tiene equipaggiamento e oro, ma non guadagna niente e non sale di livello. Torna dallo stesso passaggio o da un altro sicuro.
+- **Offri 150 oro per restare**: puoi farlo una volta sola. L'oro va all'eroe solo se accetta. Se rifiuta non paghi niente, e puoi ancora consentire o rifiutare la visita.
 
 ### Torneo degli eroi
 
-Con il gruppo «Storie di eroi» attivo, da due a quattro dei tuoi eroi (liberi, con almeno il 75% di salute e interessati al premio) possono proporre un torneo in una radura esplorata accanto a una casa del villaggio. Hai 2 minuti per rispondere. Finanziarlo costa 300 oro: 100 per il luogo, che non tornano, e 200 tenuti da parte per i premi. Nei 30 secondi dopo il tuo pagamento si iscrivono a coppie, al massimo due incontri, e si avviano; il torneo intero ha 120 secondi. Ogni incontro dura 30 secondi. I colpi non possono portare nessuno sotto 1 PS e non danno XP di combattimento: chi porta l'avversario a 1 PS vince, altrimenti vince chi ha più salute, e a parità è pareggio. Ogni vincitore riceve 100 oro nella propria borsa alla chiusura, e i premi che nessuno ha vinto tornano a te. Se allo scadere di quei 30 secondi nessuno si è iscritto, i 200 tornano a te all'istante; prima di allora, un mostro vicino alla radura rimanda soltanto le iscrizioni. Un vero attacco dall'esterno lo interrompe subito. Rifiutare non costa nulla. La scheda nella pagina Decisioni elenca gli incontri e i soldi.
+Da due a quattro dei tuoi eroi vogliono fare un torneo in una radura esplorata accanto a una casa del villaggio. Sono liberi, hanno almeno il 75% dei PV e vogliono il premio.
+
+- **Costo**: 300 oro. 100 sono per il posto e non tornano. 200 sono messi da parte per i premi.
+- **Iscrizioni**: 30 secondi, a coppie, per due incontri al massimo. Un mostro vicino alla radura le ritarda. Se nessuno si iscrive, i 200 tornano subito.
+- **Tempo**: 120 secondi per tutto il torneo, 30 secondi per ogni incontro.
+- **Come si vince**: bisogna portare l'avversario a 1 PV. Se il tempo scade, vince chi ha più PV; se sono pari, è pareggio. I colpi degli incontri non uccidono e non danno XP di combattimento.
+- **Premio**: alla fine ogni vincitore riceve 100 oro nella propria borsa.
+- **Finisce prima se** attaccano dei nemici veri.
 
 ### L'incarico del bardo
 
-Con il gruppo «Storie di eroi» attivo, un bardo può offrirsi di comporre una canzone su un'impresa di al massimo tre eroi indicati nella scheda: distruggere una struttura ostile che hai esplorato, a cui uno di loro deve fare danni; una carovana su una via commerciale attiva che parte dopo che hai accettato e scarica del tutto; oppure una bandiera di soccorso in cui uno di loro fa un nuovo lavoro di scorta ed è presente al pagamento. Hai 2 minuti per rispondere. «Finanzia l'incarico» costa 150 oro, spesi subito e mai rimborsati, e apre una finestra di 180 secondi. Nessuno riceve ordini: gli eroi scelgono da soli cosa fare, e una taglia d'assedio costa a parte. Se l'impresa riesce e tutti gli eroi indicati sono vivi, la tua fama sale di 10, una volta sola, e la canzone entra nella tua cronaca con i loro nomi. Se uno muore, il bersaglio va perduto o il tempo scade, niente fama. «Ritira l'incarico» lo chiude prima, sempre senza rimborso. Rifiutare non costa nulla. La scheda è nella pagina Decisioni.
+Un bardo si offre di scrivere una canzone su un'impresa di tre eroi al massimo. La scheda dice quali.
+
+- **Costo**: 150 oro, mai rimborsati, neanche se premi «Ritira l'incarico».
+- **Tempo**: 180 secondi.
+- **Cosa devono fare** è una di queste cose:
+  - Distruggere una struttura ostile che hai esplorato. Uno di loro deve danneggiarla.
+  - Vedere una carovana su una via commerciale attiva che parte dopo che hai accettato e scarica tutto.
+  - Completare una bandiera di soccorso. Uno di loro deve fare un nuovo lavoro di scorta ed essere lì quando viene pagata.
+- **Ricevi**: 10 fama, una volta sola, se l'impresa riesce e tutti gli eroi indicati sono vivi. La canzone entra nella tua Cronaca.
+- **Fallisce se** uno di loro muore, il bersaglio va perso o il tempo scade. Una taglia sul bersaglio si paga a parte.
 
 ## Gruppo Affari di confine
 
 ### Migrazione di mostri
 
-Con il gruppo «Affari di confine» attivo, un branco di otto lupi crudeli può attraversare un angolo della tua mappa, entrando da un bordo e uscendo da quello accanto, ben lontano dal tuo castello, dalle città e dagli edifici. È un cambiamento naturale: niente da accettare o rifiutare. Lo sai 30 secondi prima; poi il branco ha 180 secondi per attraversare. I lupi non sono ostili: lasciano in pace il castello, le tue torri non gli sparano e i tuoi eroi li lasciano passare. Per cacciarli, metti una taglia «Uccidi» su un lupo visibile. Solo gli eroi che la prendono possono colpire per primi, e ogni lupo lascia al massimo 20 oro. Un lupo colpito richiama il branco entro 12 caselle. Se qualcosa blocca la strada, il branco aspetta 20 secondi e cerca un altro percorso, al massimo due volte. Allo scadere del tempo, se ne tornano da dove sono venuti; un branco ancora bloccato circa 390 secondi dopo l'avviso resta allo stato brado come comuni lupi crudeli. Le taglie non pagate vengono rimborsate quando se ne sono andati. La sua scheda nella pagina Decisioni mostra il percorso e i lupi che vedi.
+Otto lupi crudeli attraversano un angolo della tua mappa, lontano dal castello, dalle città e dagli edifici.
+
+- **Tempo**: 30 secondi di preavviso, poi 180 secondi per attraversare.
+- **Non sono ostili**: non toccano il castello, e le tue torri e i tuoi eroi non toccano loro.
+- **Per cacciarli**: metti una taglia «Uccidi» su un lupo che vedi. Solo gli eroi che la accettano colpiscono per primi. Ogni lupo lascia al massimo 20 oro. Un lupo colpito chiama il branco entro 12 caselle.
+- **Se la strada è bloccata**: cercano un altro percorso o tornano da dove sono venuti. Se circa 390 secondi dopo l'avviso sono ancora chiusi dentro, restano come normali lupi crudeli.
 
 ### Contesa fra tane
 
-Con il gruppo «Affari di confine» attivo, due tane rivali di tipo diverso possono contendersi il terreno che le separa, fuori dalle 60 caselle intorno al tuo castello. È un cambiamento naturale: niente da accettare. Lo sai 30 secondi prima; poi ogni tana manda sei dei suoi mostri verso un punto segnato. Non sono mostri in più: i sei di ogni tana vengono tolti dalla sua prossima incursione, e nessuno rimpiazza i caduti. Lo scontro dura fino a 180 secondi. Finisce prima se una parte resta senza combattenti, una tana cade o la strada è bloccata. Poi i sopravvissuti hanno fino a 120 secondi per tornare a casa e rimettersi di guardia. I mostri che si uccidono a vicenda non ti fruttano niente, e aspettare non dà ricompense. Puoi comunque mettere le solite taglie per attaccare una tana o difendere le tue strade. La sua scheda nella pagina Decisioni conta i combattenti che vedi da ciascuna parte, e i suoi pulsanti mostrano le due tane, il punto conteso e i combattenti dopo che li hai visti.
+Due tane rivali di tipo diverso si battono per il terreno che c'è in mezzo, a più di 60 caselle dal tuo castello.
+
+- **Tempo**: 30 secondi di preavviso, poi fino a 180 secondi di scontri. Finiscono prima se una parte non ha più combattenti, una tana cade o la strada è bloccata. I sopravvissuti hanno fino a 120 secondi per tornare a casa.
+- **Combattenti**: sei mostri per tana. Sono presi dalla sua prossima incursione, e quelli che muoiono non vengono sostituiti.
+- **Ricevi**: niente se aspetti, e niente per i mostri che si uccidono tra loro. Puoi comunque mettere taglie per attaccare una tana o difendere le tue strade.
 
 ### Prigionieri fuggiti
 
-Con il gruppo «Affari di confine» attivo, due prigionieri fuggiti possono raggiungere il bordo della tua mappa e chiedere asilo, con quattro inseguitori alle calcagna. Hai 2 minuti per rispondere. Accoglierli costa 200 oro: due bandiere di soccorso da 100 oro, una su ciascun prigioniero. Gli eroi prendono le bandiere da soli e scortano i prigionieri alla tua locanda o al castello, che deve avere due letti liberi, entro 150 secondi. Ogni prigioniero che arriva sano e salvo ottiene un letto e, come ogni bandiera, vale 5 di fama se la scorta ha avuto un vero lavoro da fare. Un prigioniero che scappa dal pericolo senza scorta non conta. Finito il tempo della scorta, i prigionieri salvati che lo desiderano possono prendere un posto libero nelle tue gilde: hai 2 minuti per invitarli o lasciarli andare. Tutti gli altri tornano verso il confine. I soldi delle bandiere non usati tornano, meno la solita penale di annullamento. Rifiutare o aspettare non costa nulla e non manda inseguitori. La sua scheda nella pagina Decisioni segue ogni prigioniero.
+Due prigionieri fuggiti chiedono asilo al margine della tua mappa, con quattro inseguitori alle spalle.
+
+- **Costo**: 200 oro per due bandiere di soccorso da 100 oro, una per prigioniero.
+- **Obiettivo**: gli eroi li scortano alla tua locanda o al castello entro 150 secondi. Lì servono due letti liberi.
+- **Ricevi**: 5 fama per ogni prigioniero che arriva sano e salvo, se la scorta ha avuto davvero del lavoro da fare. Un prigioniero che si salva senza scorta non conta.
+- **Dopo**: hai 2 minuti per invitare quelli salvati che vogliono restare, se una gilda ha posto. Tutti gli altri tornano al confine.
+- L'oro delle bandiere non usato torna, meno la solita quota di annullamento.
 
 ### Disertore nemico
 
-Con il gruppo «Affari di confine» attivo, un predone di una gilda rivale a te ostile può chiedere asilo. Hai 2 minuti per rispondere. Concederlo tiene da parte 100 oro, spesi solo se il disertore raggiunge un letto libero nella tua locanda o nel castello mentre fino a due suoi ex compagni di gilda lo inseguono. La protezione dura 120 secondi. Dire di sì ti dà anche un rapporto sulla posizione del campo della sua gilda. Il rapporto non vale più dopo 120 secondi o appena il campo sparisce, e non dirada la nebbia. Alla fine della protezione, un disertore contento che trova un posto libero in una delle tue gilde può essere invitato a unirsi, tenendo il suo equipaggiamento. Hai 2 minuti per invitarlo o lasciarlo andare. Altrimenti se ne va verso la sua uscita, e l'oro non speso torna. Rifiutare non costa nulla e non porta vendette. La sua scheda nella pagina Decisioni mostra l'oro tenuto da parte e quello speso, e il rapporto.
+Un predone di una gilda rivale che ti è ostile chiede asilo. Fino a due ex compagni di gilda lo inseguono.
+
+- **Costo**: vengono messi da parte 100 oro. Si spendono solo se il disertore arriva a un letto libero nella tua locanda o nel castello.
+- **Ricevi**: un rapporto su dove si trova il campo della sua gilda. Vale 120 secondi o finché il campo c'è, e non toglie la nebbia.
+- **Tempo**: la protezione dura 120 secondi.
+- **Dopo**: un disertore contento può entrare in una gilda che ha il posto adatto libero, e tiene il suo equipaggiamento. Hai 2 minuti per invitarlo o lasciarlo andare.
 
 ### Bestie in nidificazione
 
-Con il gruppo «Affari di confine» attivo, un branco di lupi può tentare di stabilirsi su un terreno selvaggio aperto appena oltre le 60 caselle intorno al tuo castello. È un cambiamento naturale: niente da accettare. Lo sai 30 secondi prima; poi arrivano due lupi. Almeno 30 secondi dopo, se uno è ancora sul posto, ne arrivano altri tre e cominciano a scavare una tana. Scavare richiede 40 secondi di lavoro di un lupo che resta tranquillo lì vicino, quindi i combattimenti lo rallentano. Uccidi il branco e la storia finisce: mai più di cinque lupi e una tana, e i morti non vengono rimpiazzati. Ogni lupo lascia al massimo 20 oro e una tana finita ne contiene 20, 120 oro in tutto. Se li lasci fare, la tana viene finita ma non manda mai altri lupi; puoi attaccarla come qualunque altra tana. Tutto finisce 280 secondi dopo l'avviso, e una tana scavata a metà sparisce. Se il posto viene occupato, il branco si sposta, al massimo due volte. La sua scheda nella pagina Decisioni mostra la fase, lo scavo e il tempo che resta.
+Un branco di lupi cerca di scavare una tana su terreno aperto, appena oltre le 60 caselle intorno al tuo castello.
+
+- **Tempo**: 30 secondi di preavviso, poi arrivano due lupi. Almeno 30 secondi dopo, se ce n'è ancora uno, ne arrivano altri tre e cominciano a scavare. Tutto finisce 280 secondi dopo l'avviso, e una tana scavata a metà sparisce.
+- **Per fermarli**: uccidi il branco. Ci sono al massimo cinque lupi e una tana, e quelli che muoiono non vengono sostituiti. Per scavare servono 40 secondi con un lupo che resta tranquillo lì vicino, quindi combattere li rallenta.
+- **Ricevi**: al massimo 20 oro per lupo e 20 da una tana finita, 120 in tutto.
+- **Se li lasci stare**: la tana viene finita, ma non manda mai altri lupi. Puoi attaccarla come ogni altra tana.
+- Se il loro posto viene occupato, il branco si sposta, due volte al massimo.
 
 ### Emissario del duello
 
-Con il gruppo «Affari di confine» attivo, un eroe in salute di una gilda rivale a te ostile può venire sotto tregua a sfidare uno dei tuoi, in un punto accanto a una delle tue case del villaggio. Hai 2 minuti per rispondere. Finanziare il duello costa 100 oro, tenuti da parte come premio. Poi uno dei tuoi eroi liberi può iscriversi entro 30 secondi. Non scegli tu: ogni eroe mette sulla bilancia premio e gloria contro il livello e l'equipaggiamento dell'emissario. C'è un solo incontro di massimo 30 secondi e nessuno muore. I danni si fermano a 1 PS, e chi ci porta l'altro vince. Altrimenti, allo scadere del tempo vince chi è più in salute. Il vincitore si prende i 100 oro, da qualunque parte stia. Se nessuno si iscrive, l'incontro finisce in pareggio o un attacco esterno lo interrompe, l'oro torna. Il duello non dà esperienza di combattimento. Poi l'emissario torna a casa. Una volta vinto l'incontro, un attacco sulla via del ritorno non cambia il risultato. Rifiutare non costa nulla e non scatena nessuna guerra. La sua scheda nella pagina Decisioni mostra lo sfidante, l'incontro e i soldi.
+Un eroe in salute di una gilda rivale che ti è ostile viene in tregua a sfidare uno dei tuoi, accanto a una casa del villaggio.
+
+- **Costo**: 100 oro, messi da parte come premio.
+- **Iscrizione**: uno dei tuoi eroi liberi ha 30 secondi per iscriversi. Non scegli tu. Ogni eroe confronta il premio e la gloria con il livello e l'equipaggiamento dell'emissario.
+- **Il duello**: un solo incontro, 30 secondi al massimo. Vince chi porta l'altro a 1 PV, e lì i danni si fermano. Se il tempo scade, vince chi è più in salute. Non dà XP di combattimento.
+- **Premio**: chi vince prende i 100 oro, da qualunque parte stia.
+- **Riavrai l'oro se** nessuno si iscrive, finisce in pareggio o un attacco esterno interrompe il duello.
+- Un attacco all'emissario mentre torna a casa non cambia il risultato.
 
 ## Gruppo Esplorazione e ambiente
 
 ### Piena del fiume
 
-Con il gruppo «Esplorazione e ambiente» attivo, un fiume può salire su un tratto della sua riva. È un cambiamento naturale: hai 30 secondi di preavviso, e la riva (fino a 12 caselle) viene tratteggiata in ambra sulla mappa. L'acqua non cade mai addosso a nessuno. Chi si trova lì, eroe o mostro, si sposta prima, e l'acqua aspetta che la riva sia vuota. Resta fino a 120 secondi dopo l'avviso, poi si ritira da sola; se la riva non si svuota mai, il fiume non sale. Nessuno può camminare sulle caselle allagate, ma le piene arrivano solo dove c'è un modo per girarci intorno, lontano dal castello e dagli edifici. Prima che finisca l'avviso puoi pagare 150 oro, una volta sola, per tenere all'asciutto 4 di quelle caselle (prima le strade, poi quelle più vicine al castello), senza rimborso anche se l'acqua non sale mai. Se lo ignori, l'acqua viene e se ne va, e basta. La sua scheda nella pagina Decisioni mostra il conto alla rovescia e passa in rassegna le caselle della riva e quelle protette che hai visto.
+Un fiume sale su un massimo di 12 caselle della sua riva. Sulla mappa sono tratteggiate in ambra.
+
+- **Tempo**: 30 secondi di preavviso. L'acqua si ritira 120 secondi dopo l'avviso.
+- **Effetto**: nessuno può camminare sulle caselle allagate. C'è sempre un modo per girarci intorno, e il castello e gli edifici non vengono toccati.
+- **Chi si trova lì** se ne va prima che arrivi l'acqua. Se la riva non si svuota mai, il fiume non sale.
+- **Puoi** pagare 150 oro, una volta sola e prima che finisca il preavviso, per tenere asciutte 4 delle caselle: prima le strade, poi quelle più vicine al castello. Non c'è rimborso, neanche se l'acqua non sale mai.
 
 ### Fioritura delle erbe
 
-Con il gruppo «Esplorazione e ambiente» attivo, possono fiorire erbe selvatiche vicino alle tue case del villaggio. È un cambiamento naturale: lo sai 20 secondi prima, e la fioritura dura 120 secondi. Servono un abitante libero e un eroe con spazio per le erbe. Spuntano fino a 12 piante, tra 8 e 16 caselle da una casa del villaggio e lontano dal castello, ciascuna un fascio di 2 erbe (24 al massimo). Gli eroi non possono raccoglierle sul posto. Gli abitanti senza lavoro ci vanno da soli, raccolgono per 5 secondi e portano il fascio a casa, dove gli eroi di passaggio prendono le erbe. Se si avvicina un mostro, l'abitante lascia cadere il fascio dove si trova, e lì resta. Non c'è niente da pagare né da scegliere: tieni i mostri lontani dai loro sentieri con le tue solite difese. Allo scadere del tempo le piante non raccolte appassiscono, ma le erbe raccolte restano. La sua scheda nella pagina Decisioni elenca le zone che hai visto e quanto è arrivato, e «Mostra la prossima zona nota» le passa in rassegna.
+Fino a 12 erbe selvatiche spuntano tra 8 e 16 caselle da una casa del villaggio, lontano dal castello.
+
+- **Quando**: hai un abitante libero e un eroe con posto per le erbe.
+- **Tempo**: 20 secondi di preavviso, poi 120 secondi. Le piante che nessuno raccoglie appassiscono, ma le erbe raccolte restano.
+- **Cosa succede**: gli abitanti liberi raccolgono per 5 secondi a pianta e portano a casa un fascio di 2 erbe, 24 al massimo in tutto. Lì le prendono gli eroi di passaggio. Gli eroi non possono raccoglierle sul posto.
+- **Attenzione**: se si avvicina un mostro, l'abitante lascia cadere il fascio, che resta lì. Tieni i mostri lontani dai loro sentieri.
 
 ### Sorgente curativa
 
-Con il gruppo «Esplorazione e ambiente» attivo, una sorgente curativa può sgorgare nelle terre selvagge quando uno dei tuoi eroi è ferito. È un cambiamento naturale: lo sai 20 secondi prima, poi scorre per 150 secondi e offre 6 usi. Compare tra 16 e 24 caselle da un eroe ferito, e non sai dove finché un eroe non arriva entro 8 caselle; allora lo senti, e la scheda mostra il punto. Non devi mandare nessuno: gli eroi feriti ci vanno da soli, uno alla volta. Ognuno riposa lì 5 secondi e recupera fino a 60 PS, gratis. Un eroe che viene colpito, combatte o ha un mostro vicino se ne va prima senza consumare un turno; gli eroi in piena salute non ci vanno. Ignorarla non costa nulla. Si prosciuga quando finiscono il tempo o gli usi. La sua scheda nella pagina Decisioni fa il conto alla rovescia, dice chi ci sta riposando, e «Mostra la sorgente scoperta» ti porta lì una volta trovata.
+Una sorgente curativa sgorga nelle terre selvagge, tra 16 e 24 caselle da uno dei tuoi eroi feriti.
+
+- **Tempo**: 20 secondi di preavviso, poi 150 secondi o 6 usi.
+- **Dove**: non lo sai finché un eroe non arriva entro 8 caselle.
+- **Cure**: gli eroi feriti ci vanno da soli, uno per volta. Ognuno riposa 5 secondi e recupera fino a 60 PV, gratis. Un eroe che viene colpito, combatte o ha un mostro vicino se ne va prima, e questo non conta come uso.
 
 ### Colpi dal sottosuolo
 
-Con il gruppo «Esplorazione e ambiente» attivo, la tua gente può sentire bussare sotto un terreno aperto esplorato, tra 16 e 24 caselle da uno dei tuoi eroi. Hai 2 minuti; rifiutare o lasciar perdere è gratis. Indaga per 100 oro e lì compare una bandiera di esplorazione: l'eroe che la prende lavora sul posto 5 secondi senza mostri entro 6 caselle, e riceve i 100 oro. Se nessuno finisce entro 120 secondi, i 100 oro tornano. Poi la scheda dice cosa c'è sotto, e scegli prima che finiscano quei 120 secondi. Un sopravvissuto intrappolato: finanzia una bandiera di soccorso da 100 oro, e gli eroi hanno 120 secondi per portarlo al castello, per 5 di fama. Un vecchio passaggio: esploralo gratis; dopo 5 secondi di lavoro di un eroe, tre caselle diventano strada. Una camera sorvegliata: paga 200 oro, sconfiggi i suoi quattro scheletri (niente bottino), lavoraci 5 secondi, e il tesoro riceve 300 oro. Oppure sigilla il posto gratis. «Abbandona il lavoro incompleto» restituisce l'oro ancora tenuto da parte. La sua scheda nella pagina Decisioni segue ogni passo.
+La tua gente sente bussare sotto un terreno aperto ed esplorato, tra 16 e 24 caselle da uno dei tuoi eroi.
+
+- **Indagare**: con 100 oro lì compare una bandiera «Esplora». I 100 oro vanno all'eroe che ci lavora per 5 secondi, senza mostri entro 6 caselle. Se nessuno finisce entro 120 secondi, l'oro torna.
+- **Poi la scheda dice cosa c'è sotto**. Scegli prima che finiscano quei 120 secondi:
+  - Un superstite intrappolato: paga 100 oro per una bandiera di soccorso. Gli eroi hanno 120 secondi per accompagnarlo al castello, per 5 fama.
+  - Un vecchio passaggio: gratis. Dopo 5 secondi di lavoro di un eroe, tre caselle diventano strada.
+  - Una camera sorvegliata: paga 200 oro. Gli eroi battono quattro scheletri, che non lasciano niente, e ci lavorano per 5 secondi. Ricevi 300 oro.
+  - Oppure chiudila gratis.
 
 ### Lettera alla deriva
 
-Con il gruppo «Esplorazione e ambiente» attivo, una lettera può arenarsi su una riva esplorata vicino al tuo castello, con una richiesta d'aiuto. Hai 2 minuti per rispondere, e tutto deve finire entro 270 secondi dal suo arrivo; accettare tardi non aggiunge tempo. Rifiutarla o ignorarla è gratis. Accettare costa 150 oro: 50 per la ricerca, 100 tenuti da parte per due bandiere di soccorso da 50 oro. Poi un eroe deve arrivare entro 3 caselle dalla riva, di solito grazie a una bandiera di esplorazione che metti lì (che costa a parte). Compaiono due sopravvissuti, con due lupi crudeli a 6 caselle, e ognuno riceve una bandiera di soccorso. Gli eroi che accompagnano un sopravvissuto al castello vengono pagati, e ogni ritorno sano e salvo vale 5 di fama. A volte i sopravvissuti sono feriti e prima hanno bisogno di un'erba ciascuno, che la scorta dà o va a prendere lì vicino. Se nessun eroe raggiunge la riva in tempo, i 100 oro tornano; anche «Ritira soccorso» restituisce ciò che non è stato speso. La sua scheda nella pagina Decisioni mostra l'indizio, il tempo che resta e chi è al sicuro.
+Una lettera che chiede aiuto arriva su una riva esplorata vicino al tuo castello.
+
+- **Costo**: 150 oro. 50 pagano le ricerche, e 100 sono messi da parte per due bandiere di soccorso da 50 oro.
+- **Tempo**: tutto deve finire entro 270 secondi dall'arrivo della lettera. Se rispondi tardi, non hai tempo in più.
+- **Obiettivo**: un eroe deve arrivare entro 3 caselle dalla riva. Di solito serve una bandiera «Esplora» lì, che si paga a parte. Compaiono due superstiti, con due lupi crudeli a 6 caselle. Poi gli eroi li scortano al castello.
+- **Se sono feriti**: prima serve un'erba per ciascuno. La dà la scorta, o la va a prendere lì vicino.
+- **Ricevi**: 5 fama per ogni superstite portato a casa. Le scorte vengono pagate con le bandiere.
 
 ## Gruppo Storie di gilde
 
 ### L’ultima spedizione di un veterano
 
-Con il gruppo «Storie di gilde» attivo, un eroe di livello 6 o superiore che ha già aiutato ad abbattere un nemico o una tana pericolosi mentre il gruppo era attivo può chiedere un'ultima spedizione contro una tana che riesce a raggiungere. Hai 2 minuti per decidere. Finanziarla costa 250 oro e mette una bandiera su quella tana; altri eroi possono unirsi e aspettare il veterano prima di partire. Hanno 180 secondi. Se la tana cade in tempo e il veterano sopravvive dopo averla colpita, i membri sopravvissuti si dividono i 250 oro in base a quanto della tana ha abbattuto ciascuno, e il resto torna indietro. Comunque vada, un veterano che accetta si ritira appena è tornato sano e salvo alla sua gilda (o dove si trova, se il livello finisce prima); se ti ritiri prima che partano riavrai i soldi, ma lui si ritira lo stesso. Un veterano che vince e si ritira dà alla prossima recluta della sua gilda una lezione di 20 secondi che vale 30 XP. Chi muore viene ricordato, senza lezione. Rifiutare, rimandare o ignorare non costa nulla, e l'eroe resta. La sua scheda nella pagina Decisioni segue ogni passo.
+Un eroe di livello 6 o più chiede un'ultima spedizione contro una tana che può raggiungere. Deve aver aiutato a battere un nemico o una tana pericolosi mentre questo gruppo era attivo.
+
+- **Costo**: 250 oro mettono una bandiera sulla tana. Possono unirsi altri eroi, che aspettano il veterano prima di partire.
+- **Tempo**: 180 secondi.
+- **Se vincono**: il veterano deve sopravvivere e aver colpito la tana. I membri sopravvissuti si dividono i 250 oro secondo quanto della tana ha abbattuto ciascuno.
+- **Il veterano si ritira** quando è tornato alla sua gilda, che vinca o perda, o dove si trova se il livello finisce prima. Se ti ritiri prima che partano riavrai l'oro, ma il veterano si ritira lo stesso.
+- **Dopo**: un veterano che ha vinto dà alla prossima recluta della sua gilda una lezione di 20 secondi che vale 30 XP. Se il veterano è morto, niente lezione.
 
 ### Stemma di famiglia perduto
 
-Con il gruppo «Storie di gilde» attivo, un eroe può chiederti di ritrovare lo stemma perduto della sua famiglia, in un punto delle terre selvagge che può raggiungere. Hai 2 minuti per finanziare un'indagine da 100 oro: lì compare una bandiera, e l'eroe che lavora sul posto per 5 secondi riceve quei 100 oro. Prima che scadano i 120 secondi, puoi finanziare il recupero per 150 oro. Compaiono quattro scheletri di guardia e 50 oro vanno subito in provviste; una volta morte le guardie, altri 5 secondi di lavoro portano alla luce lo stemma e pagano 100 oro a chi ha lavorato. Poi, entro 120 secondi, un eroe libero lo porta al castello, dove il proprietario deve andargli incontro. Il proprietario ottiene un'impresa per la sua storia, e per 120 secondi i suoi rancori si placano un po' più in fretta. Se chi lo porta muore, lo stemma cade dove è caduto. Se muore il proprietario, puoi proseguire per commemorarlo, senza ricompensa, oppure ritirarti. Ritirarti o lasciar scadere il tempo restituisce i soldi non spesi; rifiutare o rimandare è gratis. La sua scheda nella pagina Decisioni mostra ogni passo.
+Un eroe ti chiede di trovare lo stemma perduto della sua famiglia, in un punto delle terre selvagge che può raggiungere.
+
+1. **Ricerca**: 100 oro mettono lì una bandiera. I 100 oro vanno all'eroe che ci lavora per 5 secondi. Hai 120 secondi per questo e per pagare il passo successivo.
+2. **Recupero**: 150 oro. 50 vanno subito in provviste, e compaiono quattro scheletri di guardia. Quando sono morti, altri 5 secondi di lavoro fanno trovare lo stemma, e chi ha lavorato riceve 100 oro.
+3. **Ritorno**: un eroe libero ha 120 secondi per portarlo al castello, e il proprietario deve andargli incontro lì.
+
+Il risultato:
+
+- **Ricevi**: un'impresa nella storia del proprietario. Per 120 secondi, i suoi rancori passano un po' più in fretta.
+- **Se muore chi lo porta**, lo stemma cade lì. **Se muore il proprietario**, puoi finire in sua memoria senza ricompensa, o ritirarti.
 
 ### Disputa sugli ideali della gilda
 
-Con il gruppo «Storie di gilde» attivo, una gilda può dividersi sul da farsi: fino a tre eroi prudenti vogliono difendere, fino a tre più audaci vogliono attaccare una tana. Hai 2 minuti per sostenere una delle due parti con 150 oro. Sostenere la difesa mette una bandiera di difesa alla gilda (o al castello) per la squadra prudente. Sostenere la spedizione mette una bandiera d'attacco sulla tana per la squadra audace. Solo quella squadra può prendere la bandiera, e non paga oro. I soldi comprano invece pozioni: fino a sei, a 25 oro l'una, che i membri della squadra a corto di scorte ritirano alla gilda. La squadra ha 120 secondi, e una spedizione finisce prima quando la tana cade. Combattere o curare davvero vale 2 di fama per ogni eroe e nemico, fino a 10 di fama in tutto. Stare solo di guardia non dà niente. I soldi non usati tornano. Restare neutrale, rifiutare o ignorare non costa nulla, e l'altra parte resta fedele. La sua scheda nella pagina Decisioni indica le due squadre e il bersaglio.
+Una gilda è divisa. Fino a tre eroi prudenti vogliono difendere, e fino a tre più audaci vogliono attaccare una tana.
+
+- **Costo**: 150 oro per sostenere una parte.
+- **Sostieni la difesa**: una bandiera «Difendi» alla gilda o al castello, per la squadra prudente.
+- **Sostieni la spedizione**: una bandiera «Uccidi» sulla tana, per la squadra audace.
+- **La bandiera** non paga oro, e solo quella squadra può accettarla. Il tuo oro compra fino a sei pozioni da 25 oro l'una. Chi nella squadra ne ha poche le ritira alla gilda.
+- **Tempo**: 120 secondi. Una spedizione finisce prima, quando la tana cade.
+- **Ricevi**: 2 fama ogni volta che un eroe affronta davvero un nemico, combattendo o curando, fino a 10 in tutto. Ogni nemico conta una volta per eroe. Stare di guardia non rende niente.
+- L'altra parte resta leale.
 
 ### Maestro in visita
 
-Con il gruppo «Storie di gilde» attivo, un maestro in pensione può offrirsi di venire in visita quando uno dei tuoi eroi ha ancora un'abilità di classe da imparare. Il maestro si sistema presso una casa del villaggio o appena fuori dal castello. Hai 2 minuti per scegliere: finanziare tre lezioni per 150 oro, oppure lasciare che gli eroi paghino da sé, il che non ti costa nulla. Il maestro arriva a piedi dal confine, e le lezioni continuano fino a 180 secondi dopo la tua scelta. Gli eroi della classe del maestro e di livello inferiore al suo vengono se vogliono, due alla volta, una lezione a testa per visita. Una lezione dura 20 secondi e dà 25 XP fissi, che i bonus agli XP non aumentano. Costa 50 oro dalla borsa dell'eroe, a meno che non la copra il tuo finanziamento. Un eroe ferito a metà lezione riavrà la parte non usata della quota e può tornare a finirla. Non si insegnano abilità: quelle arrivano sempre gratis al solito livello. Poi le lezioni in corso hanno altri 20 secondi, il maestro se ne va e il finanziamento non usato torna. Rifiutare è gratis.
+Un maestro in pensione vuole insegnare accanto a una casa del villaggio o appena fuori dal castello.
+
+- **Quando**: uno dei tuoi eroi ha ancora un'abilità di classe da imparare.
+- **La tua scelta**: paghi 150 oro per tre lezioni, o fai pagare 50 oro a ogni eroe, e a te non costa niente.
+- **Chi viene**: eroi della classe del maestro, di livello più basso del suo. Due per volta, una lezione ciascuno.
+- **Una lezione**: 20 secondi per 25 XP. I bonus agli XP non li aumentano, e non insegna abilità. Un eroe ferito a metà riavrà il resto della quota e può tornare a finire.
+- **Tempo**: 180 secondi dalla tua scelta. Poi le lezioni già iniziate hanno altri 20 secondi.
 
 ## Continua a leggere
 

@@ -5,11 +5,7 @@ description: "Dlaczego bohater opuszcza grupę?"
 
 ## Dlaczego bohater opuszcza grupę?
 
-1. Bohaterowie walczący ramię w ramię pamiętają o sobie. Zajrzyj do panelu bohatera, by zobaczyć jego towarzyszy i ich stan; towarzysze osłaniają sobie plecy.
-
-2. Bohater stracił swoją gildię. Zamek daje mu krótkie schronienie; zapewnij mu gildię jego klasy z wolnym miejscem, inaczej odejdzie. Sprawdź Rejestry (L), aby zobaczyć bezdomnych bohaterów.
-
-3. Bohater rozważa odejście. Jego panel pokazuje dlaczego i jak długo będzie czekał; sprawdź Rejestry (L), aby zobaczyć wszystkich na wypowiedzeniu.
+Naciśnij L, żeby otworzyć rejestry, i wybierz bohatera. Jego panel pokazuje, dokąd idzie, jak ciężko jest ranny, gdzie mieszka i kto jest jego towarzyszem.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
@@ -17,10 +13,16 @@ description: "Dlaczego bohater opuszcza grupę?"
 
 </nav>
 
+1. Bohater, któremu zniszczono gildię, mieszka przez jakiś czas w zamku. Zbuduj gildię jego klasy z wolnym miejscem, inaczej odejdzie. Takich bohaterów pokazuje w rejestrach filtr *Bez gildii*.
+
+2. Gdy bohater chce odejść, jego panel pokazuje dlaczego i ile zostało czasu. Wszystkich takich bohaterów pokazuje filtr *Myśli o odejściu*.
+
+3. Bohaterowie, którzy walczą ramię w ramię, zostają towarzyszami i pomagają sobie nawzajem.
+
 ## Przegląd klas
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
-Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje każde królestwo, oraz klasy werbowane przez własne budynki drogi zamku.
+Pierwsze sześć przychodzi do każdego królestwa. Pozostałe przychodzą dopiero, gdy masz budynki ich drogi zamku.
 
 | Klasa | Droga zamku | Werbowana w | Zdrowie | Atak | Zasięg ataku | Umiejętności |
 |---|---|---|---|---|---|---|
@@ -30,8 +32,8 @@ Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje
 | **Strażnik** | — | Posterunek strażnika | 40–96 | SIŁ | 3 | Czujność, Fortyfikacja, Prowokacja, Bastion, Straż przyboczna |
 | **Budowniczy** | — | Gildia budowniczych | 24–56 | — | 3 | Szybka naprawa, Wzmocnienie, Mistrzowskie rzemiosło, Architekt, Naprawa awaryjna |
 | **Złodziej** | — | Gildia złodziei | 28–64 | ZRC | 3 | Cios w plecy, Uniki, Kieszonkowiec, Taniec cieni, Wymknięcie |
-| **Rycerz Tarczy** | Strażnik | Bastion | 72–136 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Bastion, Tarcza Przysięgi, Przysięga Zastępcy, Na Ratunek |
-| **Szpitalnik** | Strażnik | Sanktuarium | 40–80 | INT | 3 | Czujność, Tarcza many, Fortyfikacja, Bastion, Modlitwa Uzdrowienia |
+| **Rycerz Tarczy** | Ochrona | Bastion | 72–136 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Bastion, Tarcza Przysięgi, Przysięga Zastępcy, Na Ratunek |
+| **Szpitalnik** | Ochrona | Sanktuarium | 40–80 | INT | 3 | Czujność, Tarcza many, Fortyfikacja, Bastion, Modlitwa Uzdrowienia |
 | **Tropiciel** | Dzicz | Dziki obóz | 40–84 | ZRC | 11 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Znak Łowcy |
 | **Opiekun Bestii** | Dzicz | Leśna Zagroda | 52–108 | SIŁ | 3 | Potężne uderzenie, Uniki, Berserker, Orle oko, Atak Jastrzębia, Tropienie, Zwierzęcy Towarzysz, Osłona Towarzysza, Ziołowa Pomoc |
 | **Rycerz Grobów** | Nieumarli | Ossuarium | 76–140 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Berserker, Wódz wojenny, Kościany Pancerz |
@@ -40,8 +42,8 @@ Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje
 | **Strażnik Traktów** | Ład | Rogatka | 44–92 | ZRC | 10 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Straż Konwoju |
 | **Zaprzysiężony** | Męstwo | Hala Wojenna | 68–132 | SIŁ | 3 | Potężne uderzenie, Uniki, Berserker, Wódz wojenny, Rozłupujący Cios, Szturm na Mury, Krwawy Szał |
 | **Chorąży** | Męstwo | Kwatermistrzostwo | 56–112 | SIŁ | 3 | Potężne uderzenie, Ściana tarcz, Prowokacja, Wódz wojenny, Nieugięty Ryk |
-| **Ostrze Zaklęć** | Tajemne | Akademia | 48–100 | INT | 3 | Ognisty pocisk, Uniki, Łańcuch błyskawic, Arcymag, Rozdzierające Światło, Krok Fazowy, Runiczna Riposta |
-| **Adept** | Tajemne | Iglica | 32–70 | INT | 11 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Runiczna Osłona |
+| **Ostrze Zaklęć** | Magia | Akademia | 48–100 | INT | 3 | Ognisty pocisk, Uniki, Łańcuch błyskawic, Arcymag, Rozdzierające Światło, Krok Fazowy, Runiczna Riposta |
+| **Adept** | Magia | Iglica | 32–70 | INT | 11 | Ognisty pocisk, Tarcza many, Łańcuch błyskawic, Arcymag, Runiczna Osłona |
 | **Eskortant** | Handel | Gildia Kupiecka | 64–120 | SIŁ | 3 | Czujność, Ściana tarcz, Prowokacja, Bastion, Straż Towaru, Forsowny Marsz, Służba Konwojowa |
 | **Karawaniarz** | Handel | Skład | 44–92 | ZRC | 3 | Precyzyjny strzał, Uniki, Wielostrzał, Orle oko, Znak Szlaku |
 | **Inkwizytor** | Tyrania | Trybunał | 52–104 | INT | 3 | Ognisty pocisk, Tarcza many, Prowokacja, Arcymag, Piętno Grozy, Żelazna Przysięga |
@@ -53,7 +55,7 @@ Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje
 
 ## Szczegółowe statystyki
 
-| Klasa | HP | STR | AGI | INT | LCK |
+| Klasa | PŻ | SIŁ | ZRC | INT | SZC |
 | --- | --- | --- | --- | --- | --- |
 | Wojownik | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
 | Mag | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
@@ -83,116 +85,187 @@ Wszystkie klasy bohaterów w grze, spisane z jej danych: sześć, które werbuje
 
 ## System osobowości
 
-Każdy bohater ma cztery wartości osobowości (0,0 – 1,0), które wpływają na przyjmowanie zleceń:
+Każdy bohater ma cztery cechy o wartości od 0,0 do 1,0. Od nich zależy, jakie zlecenia bierze:
 
-| Cecha | Efekt |
+| Cecha | Im wyższa |
 |-------|-------|
-| **Chciwość** | Wyższe wartości oznaczają, że bohater bardziej interesuje się nagrodą |
-| **Bezpieczeństwo** | Wyższe wartości oznaczają, że bohater unika niebezpieczeństwa |
-| **Chwała** | Wyższe wartości oznaczają, że bohater preferuje misje bojowe |
-| **Ciekawość** | Wyższe wartości oznaczają, że bohater preferuje eksplorację |
+| **Chciwość** | Tym więcej znaczy nagroda |
+| **Ostrożność** | Tym bardziej bohater unika niebezpieczeństwa |
+| **Chwała** | Tym bardziej bohater lubi walkę |
+| **Ciekawość** | Tym bardziej bohater lubi odkrywać mapę |
 
-Szczegóły bohatera podają każdą wartość słowem: **niska** poniżej 0,35, **umiarkowana** do 0,7, **wysoka** od 0,7.
+Szczegóły bohatera podają każdą cechę słowem: **niska** poniżej 0,35, **umiarkowana** poniżej 0,7, **wysoka** od 0,7.
 
-**Jak bohater waży zlecenie**:
+**Jak bohater ocenia zlecenie**:
 
-- Nagroda liczy się według chciwości bohatera, jedna setna za każdą sztukę złota, i tym mniej, im wyższy jego poziom (od 2. poziomu bohater dzieli ją przez swój poziom × 0,6)
-- Sława zlecenia liczy się według jego żądzy chwały, a niebezpieczeństwo przeciw niemu według jego ostrożności
-- Zlecenie eksploracji zyskuje trochę u ciekawskiego bohatera (0,3 × ciekawość), a renoma dodaje odrobinę
-- Odległość odejmuje, znów mniej przy wyższym poziomie, a bohater poniżej 40% zdrowia liczy niebezpieczeństwo jeszcze dwa razy
+- Nagroda: za każde 60 zł jest 1 punkt × chciwość. Od 2. poziomu wynik dzieli się przez poziom × 0,6.
+- Do tego dochodzi sława × chwała. Odejmuje się niebezpieczeństwo × ostrożność.
+- Zlecenie eksploracji dostaje jeszcze 0,3 × ciekawość. Trochę dodaje też twoja renoma.
+- Odległość odejmuje punkty, na wyższych poziomach mniej.
+- Gdy bohater ma poniżej 40% zdrowia, niebezpieczeństwo liczy się jeszcze dwa razy.
+- Bohater bierze zlecenie z najwyższym wynikiem, jeśli jest on wyższy niż 0,1.
 
-- Znacznik **Ostrzeżenie** nigdy nie jest podejmowany
-- Nagroda poniżej **poziom × 20** złota jest od razu odrzucana
-- Strażnicy nigdy nie podejmują zleceń: zamiast tego patrolują miasto
-- Bohaterowie poniżej 8. poziomu odrzucają zlecenia w strefie ostrzeżenia
-- Poszukiwacz przygód podejmuje zlecenie z najwyższym wynikiem, jeśli przekracza on 0,1
+Czego bohaterowie zawsze odmawiają:
+
+- Flagi **Ostrzeżenie**. Bohaterowie poniżej 8. poziomu odmawiają też każdego zlecenia w jej strefie.
+- Zlecenia z nagrodą niższą niż **poziom × 10** złota.
+- Strażnicy odmawiają wszystkich zleceń. Patrolują miasto.
 
 ## System stanów
 
-Szczegóły bohatera mówią, co właśnie robi. Ze stanu **Bezczynny** wyrusza: **W drodze do zlecenia**, **Eksploracja**, **Patroluje** albo **Naprawia** (tylko budowniczy), albo zaczyna walkę (**W walce**); po walce wraca do domu (**Powrót**), potem **Odpoczywa**, a następnie znów jest **Bezczynny**.
+Szczegóły bohatera pokazują, co teraz robi: **Bezczynny**, **W drodze do zlecenia**, **Eksploruje**, **Patroluje**, **Naprawia** (tylko Budowniczowie), **W walce**, **Wraca** albo **Odpoczywa**.
 
 ## System kwater
 
-- Przy niskim zdrowiu bohaterowie odpoczywają i leczą się w najbliższym miejscu z wolnym łóżkiem: we własnej gildii (tej, która ich zwerbowała, albo tej, do której się przenieśli), w gospodzie lub w dzikim obozie. Zamek przyjmuje tylko bohatera bez gildii; ten, czyja gildia jest pełna, czeka tam na łóżko. Spośród miejsc niemal równie bliskich najpierw jest własna gildia (liczy się jako 8 pól bliżej); uciekający, by ratować życie, bierze najbliższe
-- Bohaterowie w kwaterach wchodzą w stan **Odpoczywa**: znikają z mapy i stają się nietykalni
-- Każdy budynek może pomieścić do **3** gości
-- Jeśli budynek zostanie zniszczony, wszyscy goście w środku są natychmiast uwalniani
-- Bohaterowie automatycznie opuszczają kwatery, gdy ich HP zostanie w pełni odzyskane
+- Bohater, któremu zostało mało zdrowia, idzie odpocząć do najbliższego miejsca z wolnym łóżkiem: do swojej gildii, Karczmy albo Dzikiego obozu.
+- Gdy dwa miejsca są prawie tak samo blisko, wybiera swoją gildię (liczy się, jakby była o 8 pól bliżej). Bohater, który ucieka, by ratować życie, biegnie do najbliższego.
+- Zamek przyjmuje tylko bohaterów bez gildii. Gdy gildia bohatera jest pełna, bohater czeka w niej na łóżko.
+- Bohater w stanie **Odpoczywa** znika z mapy i nic nie może go zranić. Wychodzi, gdy ma pełne zdrowie.
+- W każdym budynku są **3** łóżka. W Karczmie przybywa jedno za każdy poziom powyżej 1.
+- Gdy budynek zostanie zniszczony, wszyscy, którzy byli w środku, wracają na mapę.
 
 ## System poziomów
 
 | Pozycja | Opis |
 |---------|------|
 | Maksymalny poziom | 20 |
-| Bazowe XP | 40 XP (do osiągnięcia Lv. 2) |
-| XP do następnego poziomu | 40, mnożone przez 1,6 za każdy poziom powyżej pierwszego (40 na 1. poziomie, 64 na 2., około 102 na 3.) |
-| XP kroplowe | Każde trafienie daje 1/5 XP za zabójstwo |
-| Wspólne zabójstwo | Złoto i PD za zabójstwo są dzielone, bez żadnego dodatku: bohater, który zadał ostatni cios, zachowuje 60%, gdy inni mają udział, a reszta trafia w równych częściach do najwyżej 3 bohaterów walczących w promieniu 6 pól albo takich, którzy w promieniu 10 pól w ciągu ostatnich 30 sekund zadbali o innego bohatera |
-| XP ze zlecenia | Eksploracja 15 XP, Obrona 25 XP, Zabójstwo 30 XP |
+| PD do następnego poziomu | 40 na 1. poziomie, potem za każdy poziom 1,6 raza więcej (64 na 2., około 102 na 3.) |
+| Każde trafienie | 1/5 PD za zabójstwo |
+| Zabójstwo | Bohater, który zadał ostatni cios, zatrzymuje 60% złota i PD. Resztą dzieli się najwyżej 3 pomocników |
+| Zlecenie | Eksploracja 15 PD, obrona 25 PD, zabójstwo 30 PD |
 
-Przy awansie na wyższy poziom rosną statystyki główne i poboczne oraz HP.
+- Pomocnik to bohater, który walczy w promieniu 6 pól albo w ciągu ostatnich 30 sekund kogoś leczył lub osłaniał tarczą i jest w promieniu 10 pól. Bez pomocników wszystko dostaje ten, kto zabił.
+- Nowy poziom podnosi dwie główne statystyki klasy i zdrowie.
 
-**Drzewko umiejętności**: umiejętności klasy tworzą drzewko, a nie stałą liczbę miejsc: każda umiejętność ma poziom, na którym się jej uczy, i może wymagać wcześniej innych, a drzewko jest tak duże, ile umiejętności ma jego klasa. Bohater uczy się każdej umiejętności, na którą pozwalają jego poziom i to, czego już się nauczył. Jego panel pokazuje drzewko: pogrubione to, co ma, szare to, co dopiero przyjdzie, z poziomem, na którym przyjdzie, każda pod umiejętnością, której wymaga. Umiejętności oznaczonej (aktywna) bohater używa sam; pozostałe zmieniają jego liczby na stałe. Wszystkie umiejętności aktywne każdej klasy są dostępne od poziomu 1. Ich skuteczność rośnie z 50% do 75% na poziomie 4 i do 100% na poziomie 7. Czas odnowienia się nie zmienia.
+**Drzewko umiejętności**:
+
+- Każda umiejętność ma poziom, na którym bohater się jej uczy. Niektóre wymagają najpierw innej. Bohater sam uczy się wszystkiego, co już może.
+- W panelu bohatera umiejętności, które zna, są pogrubione. Pozostałe są szare i podają poziom, na którym przyjdą.
+- Umiejętności z dopiskiem (aktywna) bohater używa sam. Pozostałe działają zawsze.
+- Bohater może używać wszystkich aktywnych umiejętności swojej klasy od 1. poziomu. Na początku działają w 50%, od 4. poziomu w 75%, a od 7. poziomu w pełni. Czas odnowienia się nie zmienia.
 
 ## Wydawanie renomy
 
-Tabliczka w lewym górnym rogu pokazuje renomę, którą możesz wydać, i twoją rangę. Ranga zależy od całej zdobytej renomy, więc wydawanie nigdy jej nie obniża. Kupić można cztery rzeczy:
+Tabliczka w lewym górnym rogu pokazuje renomę, którą możesz wydać, i twoją rangę. Ranga zależy od całej renomy, jaką udało ci się zdobyć, więc wydawanie jej nie obniża.
 
-| Co | Cena | Działanie |
+| Co | Cena | Co daje |
 |----|------|-----------|
-| **Wezwij weterana** | 40 renomy | Bohater od razu dołącza do gildii, 2 poziomy poniżej twojego najlepszego bohatera (co najmniej poziom 3, najwyżej poziom 10). Gildia musi mieć wolne miejsce. |
-| **Wybierz cechę następnego rekruta** | 20 renomy | Losuje 3 cechy, z których wybierasz jedną dla następnego rekruta gildii. Dopóki nie wybierzesz, gildia nikogo nie przyjmuje, a na raz może czekać tylko jeden wybór. |
-| **Królewskie wezwanie** | 15 renomy | Zlecenie mocniej przyciąga bohaterów aż do końca, raz na zlecenie. Bohaterowie nadal decydują sami: nie wezmą zbyt niebezpiecznego ani zbyt słabo płatnego. |
-| **Wskrzeszenie za renomę** | 25 renomy + 500 zł | Przywraca poległego bohatera za połowę zwykłej ceny w złocie. |
+| **Zatrudnij weterana** | 40 renomy | Bohater od razu dołącza do gildii, 2 poziomy niżej niż twój najlepszy bohater (poziom od 3 do 10). Gildia musi mieć wolne miejsce. |
+| **Wybierz cechę następnego rekruta** | 20 renomy | Wybierasz jedną z 3 cech dla następnego rekruta tej gildii. Dopóki nie wybierzesz, gildia nikogo nie przyjmuje. |
+| **Królewskie wezwanie** | 15 renomy | Do końca zlecenia chce je wziąć więcej bohaterów. Raz na zlecenie. Nadal odmówią, gdy jest zbyt niebezpieczne albo za słabo płatne. |
+| **Wskrześ** | 25 renomy + 500 zł | Przywraca poległego bohatera za połowę zwykłej ceny w złocie. |
 
-Wybierz gildię, zlecenie lub poległego bohatera, aby zobaczyć przycisk. Szary przycisk mówi, czego brakuje. Przyciski pojawiają się, gdy zdobędziesz łącznie 15 renomy. Strona królestwa wymienia, co można kupić, i prowadzi do każdego miejsca, w którym można to zrobić.
+Przycisk znajdziesz, gdy zaznaczysz gildię, zlecenie albo poległego bohatera. Szary przycisk mówi, czego brakuje. Przyciski pojawiają się po zdobyciu 15 renomy. Na stronie „Królestwo” jest lista wszystkiego, co kupisz za renomę.
 
 ## Własne życie bohaterów
 
-Bohater, który nie ma nic do roboty, porównuje wszystko, co może zrobić, i wybiera najlepsze: zlecenie, sprawę w mieście albo eksplorację.
+Bohater, który nie ma nic do roboty, wybiera to, co najbardziej mu pasuje: zlecenie, sprawę w mieście albo eksplorację.
 
-- **Sprawy**: kupić lepszy ekwipunek w kuźni, uzupełnić mikstury na targu, pouczyć się w bibliotece, spędzić wieczór w karczmie (15 złota; fontanna lub ogród są darmowe) albo wrócić do domu, gdy jest ranny lub zmęczony. Każda wymaga budynku, złota i prawdziwej potrzeby, a bohater idzie do tego budynku, by ją załatwić. Dopóki widać potwora albo stoi znane legowisko, zdrowy bohater nie bierze wolnego wieczoru: rusza na najbliższy cel, na który się odważy (legowisko na każdym poziomie, także 1., jeśli żądza sławy przeważa nad ostrożnością), albo zwiedza. Tam, gdzie niedawno widziano potwora, poluje się jeszcze przez trzy minuty, aż korona zobaczy to miejsce puste; bohater, który nie ruszy na znane legowisko, poluje wokół niego, poza własnym zasięgiem do jego muru.
-- **Konsekwencja**: bohater kończy drogę, którą zaczął. Tylko eksplorację porzuci, po 30 sekundach, dla czegoś wyraźnie lepszego. Niebezpieczeństwo nadal ma pierwszeństwo: ciężko ranny bohater udaje się do najbliższego miejsca odpoczynku.
-- **Twierdze**: na każdym poziomie, także 1., odważni bohaterowie sami ruszają na znane wrogie twierdze, gdy odważą się na nie w pojedynkę; każdy bohater może je okraść, złodziej najchętniej. Bez zapłaty jednak bohater rusza na twierdzę albo ją łupi tylko wtedy, gdy jest wyraźnie silniejszy; na legowisko równe sobie wyśle go dopiero zlecenie.
-- **Wsparcie**: bohater, którego klasa dba o innych (leczy, osłania, zagrzewa lub ich zastępuje) i który nie ma własnej pracy, idzie z drużyną: z najbliższym bohaterem w promieniu 30 pól, który zmierza do pracy z nagrody lub na wymarsz albo walczy, i którego pracy odważy się podjąć z tą drużyną. Podąża za nią, gdy się przemieszcza, a opuszcza ją, gdy drużyna zginie, zatrzyma się lub wróci do domu, gdy sam jest ranny albo po 2 minutach.
-- **Pamięć**: bohater zachowuje kilka rzeczy, które mu się przydarzyły, każdą przez kilka minut. Ten, którego gildię zaatakowano, ceni nagrody za obronę o 30% wyżej; ten, któremu inny bohater pomógł, gdy był ciężko ranny, albo który dostał zapłatę za nagrodę u boku innego, ceni wyżej nagrodę trzymaną przez tego bohatera; ten, który wrócił ciężko ranny albo widział upadek takiego bohatera, chce lepszych szans w promieniu 12 pól od tego miejsca. Panel bohatera pokazuje, co pamięta.
-- **Utracona gildia**: bohater, którego gildię zniszczono lub rozebrano, nie przepada. Sam przenosi się do najbliższego budynku, który rekrutuje jego klasę i ma miejsce, także do odbudowanej gildii. Do tego czasu daje mu schronienie zamek: 3 bohaterom na każdy poziom zamku przez 5 minut, kolejnym przez 100 sekund. Bohater, któremu skończy się czas, opuszcza królestwo z tym, co niesie; dziennik i kronika mówią o tym wcześniej, a jego panel odlicza sekundy.
-- **Co pokazuje bohater**: bohater wzdryga się po trafieniu, unosi rękę, gdy zadziała jego umiejętność, wiwatuje po zdobyciu poziomu i osuwa się tam, gdzie pada, zanim zabierze go pył. Przy opcji „Ogranicz ruch” (Ustawienia) nie robi żadnej z tych rzeczy.
-- **Skłonności klas**: każda klasa ma swoje zwyczaje. Wojownicy walczą, aż zostaną ciężko ranni, i lubią szturmować twierdze; magowie trzymają się blisko miasta, wcześnie się wycofują i lubią się uczyć; łowcy podróżują daleko i wolą zlecenia eksploracji; złodzieje wybierają najlepiej płatne zlecenie i okradają twierdze; strażnicy i budowniczowie zostają w mieście. Własna ostrożność i ciekawość bohatera nieco to zmieniają, a jego panel pokazuje skłonności. Zasięg wypraw również jest u każdego bohatera inny: im śmielszy i ciekawszy, tym dalej oddala się od zamku, więc dwóch bohaterów tej samej klasy nie trzyma się tych samych okolic. Bohater najpierw idzie na nieznane ziemie w swoim zasięgu; gdy ich zabraknie, wypuszcza się nieco dalej i przechodzi na drugą stronę swojego zasięgu, zamiast krążyć wokół miasta.
-- **Oddawanie ciosów**: gdy potwór zaatakował bohatera w ciągu mniej więcej ostatnich dwóch sekund (ugryzieniem, ciosem, strzałą albo umiejętnością; liczy się też cios, którego bohater uniknął), bohater oddaje: najpierw rusza właśnie na tego potwora, przed wszystkim innym (swoją wyprawą, kradzieżą, sprawą do załatwienia), gdziekolwiek ten stoi; jeśli strzela spoza zasięgu wzroku bohatera, bohater do niego podchodzi, a gdy ma go w zasięgu, walczy. Robi tak każda klasa, także Budowniczy, który poza tym nigdy nie walczy i bije się tylko z potworem, który go zaatakował. Odpowiedź trwa, dopóki ten potwór żyje i da się go znaleźć: jest w zasięgu wzroku bohatera albo wciąż widać go na mapie, bo zaatakował bohatera. Kończy się, gdy potwór padnie albo zniknie z oczu, albo gdy bohaterowi puszczą nerwy i postanowi uciekać; wtedy bohater porzuca pościg i decyduje od nowa. Bohater wracający do domu albo idący odpocząć nie oddaje. Potwór, który zaatakował bohatera, przez 10 sekund jest widoczny na mapie, gdziekolwiek jest, żeby od razu było widać napastnika.
-- Charakter, szybkość i droga ucieczki wpływają na szał. Rozwścieczony bohater nie ucieka. Chroń nowicjuszy dekretem.
-- **Czytanie bohatera**: panel bohatera mówi, co robi i dlaczego, dokąd idzie, czego potrzebuje i jak odnosi się do każdego otwartego zlecenia: w drodze, zajęty albo powód odmowy wraz z nagrodą, która zmieniłaby jego zdanie. Panel zlecenia grupuje bohaterów według tych powodów, najłatwiejszych do przekonania na początku. Panel kończą dzieje bohatera, osiem ostatnich czynów z czasem gry każdego: kupiony ekwipunek i nauka, przyjęte zlecenia i to, co przeważyło (zapłata, inni, którzy już się go podjęli, albo to, co pamięta), ile dostał i u czyjego boku, kto przyszedł mu z pomocą, gdy był ciężko ranny, i kiedy zawrócił do domu.
+### Sprawy w mieście
+
+- Bohaterowie kupują lepszy ekwipunek w Kuźni i mikstury na Targu, a w Bibliotece się uczą. Ranni lub zmęczeni wracają do domu.
+- W Karczmie odpoczywają za 15 zł. Fontanna i Ogród są za darmo. Nie robią tego, gdy widzą potwora albo gdy stoi jeszcze znane legowisko.
+- Bohater kończy drogę, którą zaczął. Porzuca tylko eksplorację, po 30 sekundach, dla czegoś wyraźnie lepszego. Ciężko ranny bohater najpierw idzie odpocząć.
+
+### Polowanie i twierdze
+
+- Śmiały bohater na każdym poziomie sam atakuje znane twierdze. Każdy bohater może jakąś okraść, najczęściej robią to Złodzieje.
+- Bez zlecenia robią to tylko wtedy, gdy są wyraźnie silniejsi. Do wyrównanej walki potrzebne jest zlecenie.
+- Bohater, który boi się zaatakować znane legowisko, poluje na potwory wokół niego.
+- Tam, gdzie ostatnio widziano potwora, bohaterowie polują przez trzy minuty albo do chwili, gdy zobaczysz, że miejsce jest puste.
+
+### Pomoc drużynie
+
+- Bohaterowie, którzy potrafią leczyć, osłaniać tarczą, zagrzewać do walki albo przyjmować ciosy za innych, idą z drużyną, gdy nie mają własnej pracy.
+- Wybierają najbliższego bohatera w promieniu 30 pól, który idzie do zlecenia, idzie na legowisko albo walczy.
+- Odchodzą, gdy drużyna zginie, stanie albo wróci do domu, gdy sami są ranni albo po 2 minutach.
+
+### Pamięć
+
+Bohater pamięta niektóre rzeczy przez kilka minut. Ich listę widać w jego panelu.
+
+- Zaatakowano jego gildię: zlecenia obrony liczą się dla niego o 30% bardziej.
+- Inny bohater pomógł mu, gdy był ciężko ranny, albo dostał z nim zapłatę za to samo zlecenie: chętniej bierze zlecenia tego bohatera.
+- Uciekł do domu ciężko ranny albo widział śmierć takiego bohatera: w promieniu 12 pól od tego miejsca chce lepszych szans.
+
+### Utrata gildii
+
+- Bohater bez gildii przenosi się do najbliższego budynku, który rekrutuje jego klasę i ma miejsce. Odbudowana gildia też się liczy.
+- Do tego czasu mieszka w zamku: 3 bohaterów na każdy poziom zamku przez 5 minut, pozostali przez 100 sekund.
+- Gdy czas minie, odchodzi ze wszystkim, co ma przy sobie. Dziennik cię ostrzeże, a panel bohatera odlicza czas.
+
+### Co lubi każda klasa
+
+- Wojownicy walczą, aż są ciężko ranni, i lubią atakować twierdze.
+- Magowie trzymają się blisko miasta, wcześnie się wycofują i lubią się uczyć.
+- Łowcy chodzą daleko i lubią zlecenia eksploracji.
+- Złodzieje biorą najlepiej płatne zlecenie i okradają twierdze.
+- Strażnicy i Budowniczowie zostają w mieście.
+- Każdy bohater jest trochę inny. Jego zwyczaje są w panelu. Śmiały i ciekawski bohater odchodzi dalej od zamku.
+- Bohaterowie najpierw odkrywają nieznany teren w swoim zasięgu, a potem idą trochę dalej.
+
+### Oddawanie ciosów
+
+- Bohater, którego uderzył potwór, rusza właśnie na niego i zostawia wszystko inne. Cios, którego uniknął, też się liczy. Idzie tam nawet wtedy, gdy potwór strzelił spoza zasięgu wzroku.
+- Tak robią wszystkie klasy. Budowniczowie walczą tylko wtedy.
+- Kończy się to, gdy potwór zginie albo zniknie z oczu, lub gdy bohater postanowi uciekać. Bohater, który wraca do domu albo idzie odpocząć, nie oddaje ciosów.
+- Potwora, który uderzył bohatera, widać na mapie przez 10 sekund.
+
+### Szał
+
+- Ranny bohater może wpaść w szał. Nadal pije mikstury, ale już się nie wycofuje. Zależy to od jego osobowości, szybkości potworów i drogi ucieczki.
+- Dekret, który chroni nowicjuszy (na stronie „Królestwo”), sprawia, że wpadają w szał rzadziej.
+- Bohaterowie nie wycofują się też, gdy atakowana jest ich własna gildia.
+
+### Co mówi panel bohatera
+
+- Przy każdym otwartym zleceniu widać, dlaczego bohater odmówił i jaka nagroda zmieni jego zdanie. Panel zlecenia pokazuje najpierw bohaterów, których najłatwiej przekonać.
+- Na dole jest osiem ostatnich czynów bohatera: ekwipunek, nauka, zlecenia i zapłata, kto mu pomógł i kiedy uciekł do domu.
 
 ## Bohaterowie i frakcje
 
-Buntownicy, zdrajcy i ludzcy szpiedzy używają tych samych klas, poznanych umiejętności, wyposażenia i mikstur co zwerbowani bohaterowie. Walczą i wspierają zgodnie z relacjami frakcji, korzystają z ograniczonych funduszy i zapasów swojej gildii oraz odpoczywają w ocalałym obozie. Zdrajca zachowuje imię i historię; frakcja nierozpoznanego szpiega pozostaje nieznana. Obcy bohaterowie nie korzystają z badań ani miejsc rekrutacji Korony. Pędzel bohaterów w edytorze pozwala umieszczać bohaterów Korony, przyjaznych, neutralnych lub wrogich.
+- Buntownicy, zdrajcy i ludzcy szpiedzy mają te same klasy, umiejętności, ekwipunek i mikstury co twoi bohaterowie. Korzystają ze złota i zapasów własnej gildii i odpoczywają w obozie, który jeszcze stoi.
+- Zdrajca zachowuje imię i historię. Dopóki szpieg nie zostanie wykryty, jego frakcja jest nieznana.
+- Obcy bohaterowie nie korzystają z twoich badań i nie zajmują miejsc w twoich gildiach.
 
-**Niedźwiedź brunatny · Jastrząb łowiecki** — Przyzywa ogara. Od poziomu 8 wybiera zwinnego jastrzębia przeciw strzelcom, mocnego niedźwiedzia przeciw ciężkiej zbroi lub grupom od trzech, inaczej ogara. Podążają za właścicielem po dostępnej ziemi, bez łupów, nie przechodzą do kolejnej misji.
+**Niedźwiedź brunatny · Jastrząb łowiecki**: Opiekun Bestii przywołuje ogara. Od 8. poziomu przywołuje jastrzębia przeciw wrogom, którzy strzelają, i niedźwiedzia przeciw ciężkiej zbroi albo grupie trzech wrogów. W pozostałych walkach nadal przywołuje ogara. Zwierzęta idą za nim pieszo, nie zostawiają łupów i nie przechodzą na następny poziom kampanii.
 
 ### Trwali towarzysze
 
-Rzeczywisty wkład we wspólną niebezpieczną walkę tworzy obustronne braterstwo. Skuteczne leczenie, obrażenia pochłonięte przez tarczę lub przyjęte za ciężko rannego bohatera mogą pozostawić dług uratowanego wobec pomocnika; powtarzana współpraca uzupełniających się ról może stworzyć obustronne partnerstwo. Bohater zachowuje do trzech ważnych towarzyszy w zapisach i etapach kampanii przenoszących bohaterów. Słabe więzi zanikają bez kontaktu; śmierć lub trwałe odejście usuwa dotyczące ich relacje. Sam udział w łupach, stanie w pobliżu, nieskuteczna pomoc i anulowane flagi nie wzmacniają więzi. Ukończona wspólna praca trafia do historii bohatera; relacje nie dają stałych premii do ataku ani pancerza.
+- Bohaterowie, którzy razem walczą z groźnymi potworami, zostają kompanami.
+- Bohater bliski śmierci pamięta, kto go leczył, osłaniał tarczą albo przyjął za niego cios.
+- Bohaterowie, których umiejętności do siebie pasują i którzy często działają razem, zostają partnerami.
+- Każdy bohater ma najwyżej trzech towarzyszy. Zostają w zapisie gry i na poziomach kampanii, na które przechodzą bohaterowie.
+- Słabe więzi zanikają, gdy bohaterowie już razem nie działają. Śmierć albo odejście kończy każdą więź.
+- Samo stanie obok i podział łupów się nie liczą. Towarzysze nie dają premii do ataku ani pancerza.
 
 ### Zaproszenia towarzyszy
 
-Bohater zgłaszający się po nagrodę za wrogą twierdzę może zaprosić do trzech pobliskich wolnych towarzyszy. Każdy ocenia aktualne zdrowie, zapasy, zagrożenie, drogę i przewidywaną część nagrody, a także może wybrać inne zajęcie. Oczekujące zaproszenia rezerwują ograniczone miejsca zbiórki, zostawiając miejsce innym ochotnikom. Wygasają i mają odstęp między kolejnymi zaproszeniami; nie zaczynają zbiórki od nowa ani nie przerywają odpoczynku, ratunku, walki czy innych zadań. Przyjęcie i odmowa nie zmieniają siły więzi. Zapis zachowuje obecne zaproszenia; nowa mapa kampanii usuwa zaproszenia i odstępy, zachowując tożsamości.
+- Bohater, który bierze zlecenie na twierdzę, może zaprosić do trzech wolnych towarzyszy w pobliżu. Nie zaprasza tych, którzy odpoczywają, walczą, kogoś ratują albo są zajęci.
+- Każdy z nich decyduje sam: patrzy na swoje zdrowie, zapasy, niebezpieczeństwo, drogę i swoją część nagrody. Odmowa nie psuje więzi.
+- Zaproszenie trzyma miejsce w drużynie, dopóki nie wygaśnie. Inni bohaterowie nadal mogą dołączyć.
+- Nowy poziom kampanii usuwa zaproszenia bez odpowiedzi, ale nie towarzyszy.
 
 ### Towarzysze w drodze
 
-Bohaterowie zachowują własne trasy i decyzje o odwrocie. W bezpiecznym marszu na twierdzę czekają raz na pobliskiego spóźnionego towarzysza, najwyżej osiem sekund. Wsparcie wybiera bezpiecznie dostępnych towarzyszy, przestaje podążać, gdy praca się zmienia lub staje niebezpieczna, i nie przekracza zwykłego zasięgu. Strata pozostawia krótką ograniczoną ostrożność w miejscu śmierci oraz zapis w historii, bez wzrostu niezadowolenia. Zapis zachowuje pierwotny termin; nowa mapa usuwa oczekiwanie.
+- W drodze na twierdzę bohater może raz poczekać na towarzysza, który został w tyle, najwyżej osiem sekund i tylko gdy jest bezpiecznie.
+- Bohaterowie, którzy pomagają innym, idą najpierw do swoich towarzyszy, jeśli mogą bezpiecznie do nich dojść.
+- Bohater, który stracił towarzysza, przez jakiś czas jest ostrożniejszy w pobliżu tego miejsca.
 
 ### Zrozumieć towarzyszy
 
-Szczegóły bohatera pokazują do trzech towarzyszy, źródło więzi oraz wspólną pracę, pobyt gdzie indziej w królestwie lub w rezerwie. Szczegóły nagrody pokazują odpowiedzi, powody odmowy i pozostały pierwotny czas. Imiona żywych towarzyszy pozwalają ich odnaleźć. Ważne ratunki, współpraca i straty trafiają do kroniki i historii końcowych; powtarzane wiadomości są łączone, śmierć i stałe odejście rozróżniane.
+- Panel bohatera pokazuje do trzech towarzyszy, skąd się znają i gdzie są. Kliknij imię, żeby znaleźć żywego towarzysza.
+- Panel zlecenia pokazuje, kto dostał zaproszenie, co odpowiedział i dlaczego, a także ile zostało czasu.
+- Ratunek, wspólne walki i straty są zapisane w kronice.
 
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Zestawienia bojowe
 
-Każda samodzielna próba zaczyna się od ośmiu bohaterów na 8. poziomie i 7000 zł. łącznego kapitału obejmującego budynki, wymagane ulepszenia, badania, po jednej miksturze na bohatera, ograniczone odczynniki lub zapasy oblężnicze oraz po 200 zł. dla każdego bohatera (reszta leży w skarbcu). Bohaterowie poruszają się i rzucają zaklęcia samodzielnie; kieruj nimi za pomocą budynków i zleceń. Każdy wróg ma co najmniej rangę weterana i maszeruje z daleka spoza pola widzenia; każda próba trwa do 20 minut.
+Każda próba zaczyna się z ośmioma bohaterami na 8. poziomie i budżetem 7000 zł. Obejmuje on budynki, wymagane ulepszenia, badania, ograniczony zapas fiolek lub zapasów szturmowych oraz po jednej miksturze i 200 zł na bohatera. Reszta jest w skarbcu. Bohaterowie sami chodzą i rzucają zaklęcia. Kierujesz nimi budynkami i zleceniami. Wrogowie mają co najmniej rangę weterana i idą na zamek z daleka. Limit to 20 minut.
 
 #### Wytrzymałość tarcz
 
-Tarcze i leczenie wciąż potrzebują zadających obrażenia, by przełamać ciężki pancerz.
+Tarcze i leczenie nie wystarczą. Potrzebujesz też obrażeń, by przebić ciężki pancerz.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -201,7 +274,7 @@ Tarcze i leczenie wciąż potrzebują zadających obrażenia, by przełamać ci�
 
 #### Kontrola trucizną
 
-Trucizna zużywa płatne fiolki i słabnie wobec oczyszczania lub rozproszonych wrogów.
+Trucizna zużywa fiolki, za które płacisz. Jest słaba, gdy wrogowie się oczyszczają albo stoją daleko od siebie.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -210,7 +283,7 @@ Trucizna zużywa płatne fiolki i słabnie wobec oczyszczania lub rozproszonych 
 
 #### Wieże dystansowe
 
-Wieże bronią stałego terenu; łowcy i saperzy karzą odsłonięte tyły.
+Wieże bronią tylko najbliższej okolicy. Łowcy i saperzy atakują niepilnowane tyły.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -219,7 +292,7 @@ Wieże bronią stałego terenu; łowcy i saperzy karzą odsłonięte tyły.
 
 #### Wyprawa ze zwierzętami
 
-Towarzysze zależą od żywych opiekunów; mocna pierwsza linia tępi ich natarcie.
+Zwierzęta są tylko wtedy, gdy opiekun żyje. Mocna pierwsza linia wroga je spowalnia.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -228,7 +301,7 @@ Towarzysze zależą od żywych opiekunów; mocna pierwsza linia tępi ich natarc
 
 #### Szturm wręcz
 
-Szybkie natarcie w zwarciu jest podatne na chmury trucizny i ogień krzyżowy.
+Szybki atak wręcz dużo traci od chmur trucizny i ostrzału z kilku stron.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|
@@ -237,7 +310,7 @@ Szybkie natarcie w zwarciu jest podatne na chmury trucizny i ogień krzyżowy.
 
 #### Przełamanie oblężenia
 
-Zapasy oblężnicze są skończone; chroń linię zaopatrzenia i zrównaj legowisko z ziemią przed przybyciem posiłków.
+Zapasy szturmowe są ograniczone. Pilnuj ich i zniszcz legowisko, zanim przyjdą posiłki.
 
 | # | Bohaterowie | Budynki | Badania | Kapitał | Czas (s) | Żywi | Obrażenia/s | Leczenie / pochłonięcie tarcz |
 |---|---|---|---|---|---|---|---|---|

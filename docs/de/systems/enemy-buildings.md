@@ -5,11 +5,7 @@ description: "Wie stoppe ich die Überfälle?"
 
 ## Wie stoppe ich die Überfälle?
 
-1. Dein Königreich hat ein Nest gesichtet. Klicke auf „Ebenen“ (M), um Kartenüberlagerungen einzublenden: bekannte Bedrohungen, Versorgung, Gold unterwegs, Bauarbeiten und Zauberreichweite.
-
-2. Drücken, dann auf der Karte dorthin klicken, wo die Flagge stehen soll. Die Helden entscheiden selbst, ob die Belohnung den Weg lohnt. Alle Pflichtaufgaben erfüllen
-
-3. Rettungsflaggen locken Begleiter an. Prüfe die Chancen und erlasse einen Jagdbefehl.
+Lass den Weg erkunden, auf dem die Angreifer kamen, bis du die Festung findest, die sie schickt. Behalte Wachen zu Hause und setze einen Tötungsauftrag auf die Festung. Sollst du sie zerstören, reicht es nicht, eine Patrouille zu töten.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
@@ -17,39 +13,44 @@ description: "Wie stoppe ich die Überfälle?"
 
 </nav>
 
+1. Klicke auf „Ebenen“ (M), um bekannte Bedrohungen auf der Karte zu sehen.
+
+2. Ziehe einen Rahmen um mehrere Helden, um zu sehen, wie es ihnen geht. Befehlen kannst du ihnen nichts. Setze eine Warnflagge, wo es gefährlich ist, und eine Verteidigungsflagge, wo du Hilfe brauchst. Klicke auf eine Flagge, um zu sehen, wer kommt.
+
+3. Eine Rettungsflagge bringt Begleiter. Prüfe vor einer Jagd die Gruppe und ihre Chancen. Mit dem Jagdaufruf im Königreich melden sich mehr Helden.
+
 ## Festungen angreifen
 
 ### Angriffsablauf
 
-1. Helden erreichen die Umgebung der Festung
-2. Zuerst bekämpfen sie die **Wächterfeinde** (bis zu 3); die Wächter gehen auch auf jeden los, der den Schatz plündert oder die Mauern angreift, selbst aus der Ferne
-3. In der Nähe der Festung können sie **Gold stehlen**, aber nicht mitten im Kampf: Der Diebstahl wartet, bis der Kampf vorbei ist
-4. Sobald das Gold aufgebraucht ist, können sie die **Mauern angreifen**
-5. Wenn die LP der Mauern null erreichen, wird die Festung zerstört
+1. Die Helden erreichen die Festung
+2. Sie kämpfen gegen die **Wachen**, bis zu 3. Die Wachen gehen auch auf jeden los, der das Gold stiehlt oder die Mauern angreift, selbst aus der Ferne
+3. Nahe der Festung können sie **Gold stehlen**, aber nicht mitten im Kampf
+4. Ist das Gold weg, **greifen sie die Mauern an**
+5. Haben die Mauern 0 LP, ist die Festung zerstört
 
 ### Strategietipps
 
 :::tip[Festungen effektiv zerstören]
-1. Platziere einen **Auftrag** (mit hoher Belohnung) in der Nähe der Festung
-2. Stelle sicher, dass du genug Fernkampf-Helden hast (Magier / Waldläufer)
-3. Magier (Angriffsreichweite 12) und Waldläufer (Angriffsreichweite 11) können aus sicherer Entfernung angreifen
-4. Nimm Wachen mit, um deine Fernkämpfer zu schützen
-5. Halte Baumeister bereit, um beschädigte Gebäude zu reparieren
+1. Setze einen **Tötungsauftrag** mit hoher Belohnung auf die Festung
+2. Du brauchst genug Magier (Angriffsreichweite 12) und Waldläufer (Angriffsreichweite 11). Sie schießen aus sicherer Entfernung
+3. Nimm Wachen mit, die sie schützen
+4. Halte Baumeister bereit, die beschädigte Gebäude reparieren
 :::
 
 :::caution[Hinweis]
-Das Angreifen von Festungsmauern **gewährt keine Erfahrung**. Nur das Besiegen der Wächterfeinde gibt Erfahrung. Das Schleifen einer Festung bringt +25 Ruhm und zahlt eine darauf ausgesetzte Belohnung aus; Beute fällt keine.
+Treffer gegen die Mauern bringen **keine Erfahrung**, getötete Wachen schon. Eine zerstörte Festung bringt +25 Ansehen und die Belohnung, falls ein Auftrag darauf liegt. Außerdem findest du einen Gegenstand, der in die Beutekammer kommt.
 :::
 
 ## Festungstypen
 
-| Festung | Erzeugte Feinde | Größe | Einschränkung |
-|---------|----------------|-------|---------------|
+| Festung | Schickt | Größe | Einschränkung |
+|------------|----------------|------|-------------|
 | **Schleimtümpel** | Schleim / Spaltungsschleim | 11 Felder | -- |
 | **Goblinlager** | Goblin / Schattenwolf / Goblin-Bogenschütze | 11 Felder | -- |
-| **Goblinfestung** | Goblin / Ork-Schläger / Goblin-Bogenschütze / Troll / Pikenier / Schildträger / Sprengmeister / Belagerungsbestie / Goblin-Schamane | 23 Felder | Einmal pro Karte |
+| **Goblinfestung** | Goblin / Ork-Schläger / Goblin-Bogenschütze / Troll / Pikenier / Schildträger / Sprengmeister / Belagerungsbestie / Goblin-Schamane | 23 Felder | Eine pro Karte |
 | **Friedhof** | Skelett / Zombie | 11 Felder | -- |
-| **Untotenborg** | Skelett / Zombie / Dunkler Kultist / Feindlicher Nekromant / Geisterjäger / Vampirfledermaus | 23 Felder | Einmal pro Karte |
+| **Untotenborg** | Skelett / Zombie / Dunkler Kultist / Feindlicher Nekromant / Geisterjäger / Vampirfledermaus | 23 Felder | Eine pro Karte |
 | **Drachennest** | Drache / Harpyie | 16 Felder | -- |
 | **Spinnennest** | Riesenspinne / Riesenratte / Giftspucker | 11 Felder | -- |
 | **Banditenlager** | Bandit / Schattenwolf / Banditensaboteur | 11 Felder | -- |
@@ -73,92 +74,91 @@ Das Angreifen von Festungsmauern **gewährt keine Erfahrung**. Nur das Besiegen 
 | **Giftspuckersumpf** | Giftspucker / Schleim | 11 Felder | -- |
 | **Fluchsteinkreis** | Fluchbinder / Dunkler Kultist | 11 Felder | -- |
 | **Fledermaushöhle** | Vampirfledermaus | 11 Felder | -- |
-| **Rebellengilde** | Bandit | 9 Felder | Nur durch Ereignis |
+| **Rebellengilde** | Bandit | 9 Felder | Nur durch ein Ereignis |
 
-:::note[Einmal pro Karte]
-Die Goblinfestung und die Untotenborg können jeweils höchstens einmal auf der gesamten Karte vorkommen.
-:::
+Panzerkasernen stehen in Wald oder Gebirge, Seuchenbrutstätten in Wald oder Sumpf, Belagerungslager in Wüste oder Grasland.
 
-## Raubzüge der Unterschlüpfe
+## Überfälle der Lager
 
-Jede Festung überfällt nach ihrer Art:
+Beim ersten Überfall eines Lagers kommt die kleinere Zahl an Angreifern. Jedes Mal kommt einer mehr, bis zur größeren Zahl.
 
-| Unterschlupf | Erster Raubzug | Danach alle | Angreifer | Ziel |
+| Lager | Erster Überfall | Danach alle | Angreifer | Ziel |
 |------|------|------|------|------|
-| **Schleimtümpel** | — | — | keine | — |
-| **Goblinlager** | 8:00 | 5:00 | 3, bei jedem Raubzug einer mehr, höchstens 6 | die Stadt |
-| **Banditenlager** | 6:00 | 4:00 | 2, bei jedem Raubzug einer mehr, höchstens 5 | die Handelsstraße (der nächste Handelsposten), sonst die Stadt |
-| **Goblinfestung** | 11:00 | 6:00 | 4, bei jedem Raubzug einer mehr, höchstens 8 | die Stadt |
-| **Ork-Kriegslager** | 10:00 | 6:00 | 2, bei jedem Raubzug einer mehr, höchstens 5 | was gerade gebaut wird, sonst die Burg |
-| **Goblin-Wachturm** | 8:00 | 5:00 | 3, bei jedem Raubzug einer mehr, höchstens 6 | die Stadt |
-| **Dunkler Schrein** | 11:00 | 7:00 | 2, bei jedem Raubzug einer mehr, höchstens 4 | die Stadt |
+| **Goblinlager** | 8:00 | 5:00 | 3 bis 6 | die Stadt |
+| **Banditenlager** | 6:00 | 4:00 | 2 bis 5 | der nächste Handelsposten, sonst die Stadt |
+| **Goblinfestung** | 11:00 | 6:00 | 4 bis 8 | die Stadt |
+| **Untotenborg** | 12:00 | 7:00 | 4 bis 8 | die Stadt |
+| **Drachennest** | 15:00 | 10:00 | 1 | die Stadt |
+| **Ork-Kriegslager** | 10:00 | 6:00 | 2 bis 5 | was gerade gebaut wird, sonst die Burg |
+| **Goblin-Wachturm** | 8:00 | 5:00 | 3 bis 6 | die Stadt |
+| **Dunkler Schrein** | 11:00 | 7:00 | 2 bis 4 | die Stadt |
 | **Trollhöhle** | 14:00 | 10:00 | 1 | die Stadt |
-| **Harpyienhorst** | 9:00 | 6:00 | 2, bei jedem Raubzug einer mehr, höchstens 4 | die Stadt |
-| **Panzerkaserne** | 9:00 | 6:00 | 4, bei jedem Raubzug einer mehr, höchstens 8 | die Stadt |
-| **Seuchenbrutstätte** | 8:00 | 5:30 | 3, bei jedem Raubzug einer mehr, höchstens 7 | die Stadt |
-| **Belagerungslager** | 12:00 | 8:00 | 3, bei jedem Raubzug einer mehr, höchstens 6 | was gerade gebaut wird, sonst die Burg |
-| **Schamanenhütte** | 9:00 | 6:00 | 2, bei jedem Raubzug einer mehr, höchstens 5 | die Stadt |
-| **Saboteursversteck** | 8:00 | 5:00 | 2, bei jedem Raubzug einer mehr, höchstens 4 | was gerade gebaut wird, sonst die Burg |
-| **Skorpionbau** | — | — | keine | — |
-| **Versunkenes Heiligtum** | 12:00 | 8:00 | 2, bei jedem Raubzug einer mehr, höchstens 4 | die Stadt |
-| **Nekromantengruft** | 11:00 | 7:00 | 2, bei jedem Raubzug einer mehr, höchstens 5 | die Stadt |
-| **Geisterhügelgrab** | 10:00 | 6:30 | 2, bei jedem Raubzug einer mehr, höchstens 4 | die Stadt |
-| **Giftspuckersumpf** | 9:00 | 6:00 | 2, bei jedem Raubzug einer mehr, höchstens 4 | die Stadt |
-| **Fluchsteinkreis** | 11:00 | 7:00 | 2, bei jedem Raubzug einer mehr, höchstens 4 | die Stadt |
-| **Fledermaushöhle** | 8:00 | 5:00 | 3, bei jedem Raubzug einer mehr, höchstens 6 | die Stadt |
+| **Harpyienhorst** | 9:00 | 6:00 | 2 bis 4 | die Stadt |
+| **Panzerkaserne** | 9:00 | 6:00 | 4 bis 8 | die Stadt |
+| **Seuchenbrutstätte** | 8:00 | 5:30 | 3 bis 7 | die Stadt |
+| **Belagerungslager** | 12:00 | 8:00 | 3 bis 6 | was gerade gebaut wird, sonst die Burg |
+| **Schamanenhütte** | 9:00 | 6:00 | 2 bis 5 | die Stadt |
+| **Saboteursversteck** | 8:00 | 5:00 | 2 bis 4 | was gerade gebaut wird, sonst die Burg |
+| **Versunkenes Heiligtum** | 12:00 | 8:00 | 2 bis 4 | die Stadt |
+| **Nekromantengruft** | 11:00 | 7:00 | 2 bis 5 | die Stadt |
+| **Geisterhügelgrab** | 10:00 | 6:30 | 2 bis 4 | die Stadt |
+| **Giftspuckersumpf** | 9:00 | 6:00 | 2 bis 4 | die Stadt |
+| **Fluchsteinkreis** | 11:00 | 7:00 | 2 bis 4 | die Stadt |
+| **Fledermaushöhle** | 8:00 | 5:00 | 3 bis 6 | die Stadt |
+| **Friedhof**, **Sandgrab** | 10:00 | 6:40 | 3 bis 6 | die Stadt |
 
-- Jeder Raubzug wird 30 Sekunden vorher in der Chronik angekündigt, mit dem Ort des Unterschlupfs, sobald deine Helden ihn gesehen haben; ein ungesehener wird ohne Ort angekündigt, Erkunden lohnt sich also.
-- Ein zu ruhiges Königreich hört von seinem nächsten Lager: Wird binnen fünf Minuten kein gesichtetes Lager angreifen und steht kein Monster nahe der Burg, greift das nächste gesichtete Lager früher an, wie immer angekündigt.
-- Ein Raubzug bricht als ein Trupp neben dem Unterschlupf auf. Leicht schickt einen Angreifer weniger, schwer zwei mehr.
-- Jeder Unterschlupf hält bis zu 3 Wachen seiner Art, alle 30 Sekunden eine neue.
-- Die Zerstörung beendet die Raubzüge und bringt der Krone die Hälfte des verbliebenen Horts; was Helden vorher geplündert haben, gehört ihnen.
-- Wer einen Unterschlupf auswählt, sieht, wer dort lebt und was dagegen hilft, wann der nächste Raubzug aufbricht und was die Zerstörung einbrächte.
-- Andere Unterschlüpfe überfallen die Stadt nach dem Standard (zuerst nach 10:00, dann alle 6:40, 3 bis 6 Angreifer); Spinnennest, Wolfsbau und Rattenbau schicken keine.
+- Schleimtümpel, Spinnennest, Wolfsbau, Rattenbau und Skorpionbau schicken keine Überfälle
+- Die Chronik kündigt einen Überfall 30 Sekunden vorher an. Den Ort nennt sie nur, wenn deine Helden das Lager schon gesehen haben
+- Greift in den nächsten fünf Minuten kein bekanntes Lager an und ist kein Monster nahe der Burg, greift das nächstgelegene bekannte Lager früher an. Du wirst genauso gewarnt
+- Die Angreifer ziehen gemeinsam vom Lager los. Bei „Leicht“ ist es einer weniger, bei „Schwer“ sind es zwei mehr
+- In einer Kampagne kommen bei Überfällen nur Feinde, die die Kampagne erlaubt
+- Ist ein Lager zerstört, hören seine Überfälle auf. Monster, die schon draußen sind, bleiben. Du bekommst die Hälfte des Goldes, das noch dort liegt. Was Helden gestohlen haben, behalten sie
+- Klicke auf ein Lager, um zu sehen, wer dort lebt, was gegen sie hilft, wann der nächste Überfall loszieht und wie viel Gold du bekommen würdest
 
 ## Die Monster kehren zurück
 
-Steht auf der Karte keine Festung mehr, kehren die Monster zurück, um eine wieder aufzubauen:
+Steht auf der Karte keine Festung mehr, kommen Monster zurück und bauen eine wieder auf:
 
 | Schritt | Was passiert |
 |------|-------------|
-| Verzögerung | Etwa 3 Minuten nach dem Fall der letzten Festung |
-| Trupp | Fünf Monster einer der Festungsarten der Karte kommen vom nächsten Kartenrand herein |
-| Ort | Einer der alten Festungsplätze, weit weg von der Burg und abseits deiner Gebäude |
-| Baustelle | Sobald drei ihn erreichen: die Festung mit etwa einem Drittel ihrer Mauern; sie bringt nichts hervor und schickt keinen Raubzug |
-| Fertig | Nach 2 Minuten steht sie vollständig als gewöhnliche Festung |
-| Gestoppt | Töte den Trupp unterwegs oder schleife die Baustelle; der nächste Versuch folgt 5 Minuten später |
+| Pause | Etwa 3 Minuten nach dem Fall der letzten Festung |
+| Trupp | Fünf Monster kommen vom nächsten Kartenrand |
+| Ort | Ein alter Festungsplatz, weit weg von der Burg und deinen Gebäuden |
+| Baustelle | Die Arbeit beginnt, wenn drei da sind. Die Mauern haben etwa ein Drittel ihrer LP. Es kommen keine Monster heraus und keine Überfälle |
+| Fertig | Nach 2 Minuten ist es eine normale Festung |
+| Verhindert | Töte den Trupp unterwegs oder zerstöre die Baustelle. Der nächste Versuch kommt 5 Minuten später |
 
-Eine Karte bekommt nie mehr Festungen zurück, als sie zu Beginn hatte, und eine Karte, die ohne Festung begann, bekommt nie eine.
+Es werden nie mehr Festungen, als zu Beginn auf der Karte waren. Gab es zu Beginn keine, kommt auch keine.
 
 ## Festungswerte
 
 | Wert | Betrag |
-|------|--------|
-| LP | 2.500 |
-| Maximale Wachen | 3 |
-| Wachen-Nachschub | Eine alle 30 Sekunden bis zum Maximum |
-| Golddiebstahl | 5g × (1 + luck ÷ 10) |
-| Angriffsschaden | 8 + ATK/4 |
-| Diebstahl-Abklingzeit | 9 Sekunden |
+|------|-------|
+| LP | 2.500. Seuchenbrutstätte 2.200, Panzerkaserne 3.200, Belagerungslager 3.800 |
+| Höchstens Wachen | 3 |
+| Neue Wachen | Alle 30 Sekunden eine, bis zum Höchstwert |
+| Gestohlenes Gold | 5 Gold × (1 + Glück ÷ 10) |
+| Angriffsschaden | 8 + ANG/4 pro Treffer auf die Mauern |
+| Wartezeit zwischen Diebstählen | 9 Sekunden |
 
 ## Spawn-Regeln für Festungen
 
 | Regel | Wert |
-|-------|------|
+|------|-------|
 | Mindestabstand zur Burg | 60 Felder |
 | Mindestabstand zwischen Festungen | 30 Felder |
-| Standardanzahl | 3 (in den Schwierigkeitseinstellungen anpassbar) |
+| Standardanzahl | 3 (in den Schwierigkeitseinstellungen änderbar) |
 
 ## Fraktionsgruppen
 
-Festungen sind nach Fraktionen gruppiert. Im Sandkasten-Modus kannst du bestimmte Fraktionen auswählen:
+Im Sandkasten-Modus kannst du wählen, welche Fraktionen vorkommen:
 
-| Fraktion | Enthaltene Festungen |
-|----------|---------------------|
-| **Schleim** | Schleimtümpel, Seuchenbrutstätte, Giftspuckersumpf |
-| **Goblin** | Goblinlager, Goblinfestung, Goblin-Wachturm, Ork-Kriegslager, Schamanenhütte |
+| Fraktion | Festungen |
+|---------|---------------------|
+| **Schleime** | Schleimtümpel, Seuchenbrutstätte, Giftspuckersumpf |
+| **Goblins** | Goblinlager, Goblinfestung, Goblin-Wachturm, Ork-Kriegslager, Schamanenhütte |
 | **Untote** | Friedhof, Untotenborg, Dunkler Schrein, Nekromantengruft, Geisterhügelgrab, Fluchsteinkreis |
-| **Drache** | Drachennest |
+| **Drachen** | Drachennest |
 | **Bestien** | Spinnennest, Wolfsbau, Rattenbau, Trollhöhle, Harpyienhorst, Fledermaushöhle |
 | **Banditen** | Banditenlager, Saboteursversteck |
 | **Wüste** | Sandgrab, Skorpionbau, Versunkenes Heiligtum |

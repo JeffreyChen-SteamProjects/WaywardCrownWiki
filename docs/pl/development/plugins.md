@@ -5,93 +5,213 @@ description: "Dlaczego nie widać zmian?"
 
 ## Dlaczego nie widać zmian?
 
-**Projekty lokalne** → **Zweryfikuj zawartość** → **Test gry**
+Zmiany w twojej zawartości działają od następnej gry. Trwająca gra zostaje przy tym, co wczytała. Zweryfikuj projekt i jego zależności, a potem zacznij nową grę.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
-[Samouczek twórcy](creator-tutorial.md)  ·  [Internacjonalizacja](i18n.md)  ·  [Edytor map i kampanii](editors.md)
+[Samouczek twórcy](creator-tutorial.md)  ·  [Lokalizacja](i18n.md)  ·  [Edytor map i kampanii](editors.md)
 
 </nav>
 
-Zmiany zadziałają od następnej gry. Bieżąca sesja zachowuje wczytaną zawartość.
-
-Nowe definicje wykorzystują identyfikator przestrzeni nazw i wbudowany szablon zachowania. Zastąpienia zachowują wbudowany identyfikator i wpływają na istniejącą zawartość.
+**Projekty lokalne** → **Zweryfikuj zawartość** → **Test gry**
 
 ## Tworzenie i testowanie
 
-Otwórz Creator / Workshop z menu głównego albo menedżera map/wtyczek. Utwórz mapę, kampanię z dwoma poziomami, wtyczkę lub samouczek bossa z powiązaną wtyczką; edytuj, zapisuj, sprawdzaj i testuj offline. Zarządzaj projektami lokalnymi, subskrypcjami, publikacjami, wyszukiwaniem i zadaniami. Szablon „Misja królestwa” tworzy jednopoziomową kampanię królestwa z odprawą, zleceniami, falami i nazwanym bossem. Zaimportuj ZIP, plik mapy lub folder projektu przyciskiem „Importuj zawartość” albo upuszczając go na obszar roboczy; „Eksportuj…” zapisuje ZIP lub folder, a „Otwórz folder” pokazuje pliki projektu. Oba pytają o folder (ostatni jest proponowany ponownie), zajęta tam nazwa zmienia się na nazwa-2, nazwa-3…, a nic nie trafia do zawartości pobranej przez Steam. Każdy projekt ma podgląd, rodzaj, wersję, autora, informację, czy ta gra go wczyta, i wynik ostatniej weryfikacji; każda lista ma wyszukiwanie i filtr rodzaju oraz mówi, dlaczego jest pusta, a szczegóły wybranego projektu podają licencję, wersje gry, zależności i folder. „Nowy projekt” wymienia szablony z tym, co każdy tworzy, i pokazuje, gdzie trafi projekt, zanim cokolwiek zostanie zapisane. Weryfikacja ostrzega przed twierdzami, skrzyniami i rozstawionymi bossami, do których bohaterowie nie dojdą z zamku (błąd, gdy zwycięstwo ich wymaga), i ogranicza mapę do 64 twierdz, 256 skrzyń i 32 rozstawionych bossów; dwukrotne kliknięcie problemu na polu mapy otwiera tam edytor. Edytor map i kampanii otwiera się we własnym oknie, które wczytuje tylko zależności projektu, więc zawartość zainstalowana przez gracza ani się w nim nie pojawia, ani nie przeszkadza; zapisuje prosto do projektu. Weryfikacja, eksport, test i publikacja czekają, dopóki projekt ma niezapisane zmiany w edytorze otwartym z obszaru roboczego: używają zapisanych plików. W edytorze wtyczek fazy bossa to tabela (zdrowie, przy którym zaczyna się każda, jej umiejętności), a liczba, limit i zapowiedź umiejętności mają własne pola. Edytor wtyczek chwilę po każdej zmianie zapisuje szkic niezapisanej pracy obok ustawień i poza projektem; ponowne otwarcie projektu po awarii proponuje jego przywrócenie. W edytorze wtyczek „Powiel” kopiuje definicję pod nowym ID, definicji wskazywanej przez inną nie można usunąć, dopóki to użycie istnieje, a „Kopiuj z gry…” dodaje pełną kopię aktora z gry pod jego własnym ID, która zastępuje oryginał tam, gdzie jest używany, nie ruszając plików gry. Klasy, wrogowie, budynki, twierdze i badania mają formularz właściwości (zakresy i przyrost cech, upuszczane złoto, ceny, klasa rekrutowana przez budynek, kogo wysyła twierdza, czego dotyczy badanie), który wyszarza wartości przejęte z definicji bazowej i od razu oznacza wartość spoza granic gry lub nieznane ID; zależności edytuje się w tabeli. Karta Zasoby przyjmuje upuszczone pliki, pokazuje widoczny obszar każdego obrazu wobec limitów rozmiaru i pamięci gry, podgląda go jako teren lub ikonę, przechowuje wiersz źródła i autorstwa, wylicza i ustawia definicje, które go używają, zmienia nazwę pliku razem ze wszystkimi użyciami, nie usuwa pliku wciąż używanego i przekierowuje pola wskazujące brakujący plik. Test zaczyna się od listy tego, co wczytano (każda wtyczka w kolejności wczytania z dodanymi lub zastąpionymi definicjami oraz pominięte wtyczki z powodem); obszar roboczy pokazuje tę samą listę i umieszcza pominiętą definicję testowanej wtyczki na liście problemów, gdzie otwarcie problemu z tabeli definicji prowadzi do tej definicji w edytorze wtyczek.
+Otwórz **Twórca i Warsztat Steam** z menu głównego, menedżera map lub Menedżera pluginów. [Samouczek twórcy](creator-tutorial.md) omawia każdy szablon. Własne projekty możesz tworzyć, sprawdzać, testować, importować i eksportować bez Steama.
 
-Import folderu lub ZIP-a oraz edytowalna kopia dają kopii własne ID projektu, dopasowują do niego jej własne odwołania, zachowują autora, źródło i licencję i nie pobierają aktualizacji z elementu Warsztatu oryginału. Oryginały Steam są tylko do odczytu. Sprawdzane są ścieżki plików, limity plików, listy i pętle wyzwalaczy. Pusta licencja nie zezwala na redystrybucję. Przy publikowaniu kopii przegląd pokazuje jej pochodzenie (projekt, wersję, autora i stronę oryginału) oraz warunki autora oryginału, a wysłać ją można dopiero po potwierdzeniu, że zachowujesz uznanie autorstwa i przestrzegasz warunków albo, gdy oryginał nie podaje licencji, że masz zgodę autora; niepodana licencja zawsze oznacza brak zgody na udostępnianie. Kopia podaje w szczegółach swój oryginał i informuje, gdy subskrybowany oryginał się zmienił, a podpowiedzi przycisków Utwórz lokalną, edytowalną kopię, Eksportuj… i Anuluj subskrypcję mówią, co każdy z nich robi.
+### Projekty
 
-Publikacja wymaga Steam: przygotuj stronę i podgląd, sprawdź niezmienną migawkę plików i potwierdź wysłanie. Zadania trwają po zamknięciu okna; przygotowanie można anulować. Wyniki wysłane lub nieznane wymagają sprawdzenia/synchronizacji przed ponowieniem. Publikacja należy do jednego konta Steam, jednej aplikacji i jednego projektu. Podgląd poniżej 1 MiB. Najpierw opublikuj wymagane wtyczki i potwierdź ID tej samej aplikacji podczas przeglądu mapy/kampanii. Kreator zapisuje teksty strony dla każdego języka i szczegóły elementu, przycina główny podgląd do kwadratu i porządkuje/usuwa do ośmiu dodatkowych zrzutów. Istniejące publikacje mogą aktualizować tylko stronę i zależności bez ponownego wysyłania zawartości; obrazy są częścią sprawdzanej migawki. Kreator może utworzyć główny podgląd z samego projektu (teren mapy z zamkiem, twierdzami i skrzyniami, pierwsze poziomy kampanii, własne obrazy wtyczki, każdy z tytułem), pokazuje podgląd tak, jak zostanie wysłany, wraz z rozmiarem, rysuje opcjonalny podpis na dole każdego zrzutu i informuje, których obrazów wskazanych w szkicu już nie ma. Jego trzy kroki (strona, zależności i wersje, sprawdzenie) przechodzi się przyciskami Wstecz i Dalej (Alt+←, Alt+→); problem przenosi do swojego kroku i obrysowuje pole do czasu edycji, a sprawdzenie liczy pliki dodane, zmienione i usunięte od ostatniej publikacji. Nieudane zadanie mówi, jaki to rodzaj problemu (uprawnienia, umowa Warsztatu, miejsce, zajęty Steam, przekroczony czas, Steam offline, kontrole, nieznany wynik, przerwanie), co zrobić dalej, i podaje kod jak WS-PERM-R15 bez konta, elementu i nazw plików. Wybranie własnego elementu w Moich publikacjach pokazuje jego widoczność, wersję, czas utworzenia i aktualizacji, rozmiar, powiązany projekt lokalny oraz listę tego, co zmieniłaby aktualizacja z tego projektu: pola strony, pliki i wymagane elementy. Wybranie elementu w przeglądarce pokazuje jego opis (albo informację, że Steam go nie podał) i dwie oddzielne części: co podaje Steam (rodzaj, wymagane elementy, gałęzie gry dozwolone przez autora, wersję zapisaną przy publikacji, czas aktualizacji, rozmiar, głosy) oraz, gdy Steam już go zainstalował, co mówią jego własne szczegóły projektu (projekt i wersja, czy ta kompilacja uruchomi wymagane wersje gry, wymagane projekty, co może zmienić). Niczego, czego Steam nie podał, nie dopisujemy. Subskrybowany element jest używany dopiero, gdy Steam go zainstaluje i przejdzie on sprawdzenie: jego szczegóły projektu da się odczytać w tej grze, a każdy wymagany projekt jest zainstalowany w dozwolonej wersji, bez cyklu (gdy ten sam projekt dają dwa elementy, liczy się twoja własna wtyczka, a w przeciwnym razie najstarszy element). Element aktualizowany przez Steam pozostaje w użyciu w zainstalowanej wersji. Karta Subskrypcje pokazuje, na jakim etapie jest każdy subskrybowany element (czeka na Steam, pobiera się z liczbą bajtów, czeka na sprawdzenie, dostępny, brakuje tego, czego wymaga, albo niepowodzenie i jego powód), a przeglądarka mówi to samo o wybranym elemencie; pobierania, którego Steam nie ukończył, na przykład przy pełnym dysku, nie ponawiamy, dopóki nie naciśniesz Ponów pobieranie. Przed wczytaniem zapisu gra sprawdza treść, z którą go zrobiono: gdy użyty projekt zaktualizowano, wyłączono, przestano subskrybować lub nie da się go użyć, albo włączona jest inna treść, wymienia każdy przypadek i po zapytaniu wczytuje zapis z jego zachowanej kopii albo mówi, dlaczego nie da się go wczytać (brak użytecznej kopii, aktualizacja gry, inne konto lub aplikacja Steam, Steam nie działa) i jak to naprawić; plik zapisu i trwająca gra pozostają bez zmian. „Zachowana treść…” na karcie Subskrypcje pokazuje te kopie i zapisy, które od nich zależą, sprawdza je i usuwa nieużywane; kopia, od której zależy zapis, znika dopiero po potwierdzeniu z nazwami zapisów, a ta, której używa działająca gra, nigdy. Szczegóły elementów i projektów podają też wersję tej gry i jej gałąź Steam, a Otwórz stronę przedmiotu na karcie Subskrypcje pokazuje element, którego nie da się użyć; gdy Steam przełączy grę na inną gałąź w trakcie gry, pojawia się powiadomienie i nic nie uruchamia się ponownie samo. Tagi strony to jej rodzaj plus dowolne z Story, Challenge, Bosses, Classes, Enemies, Buildings, Research, Events, Languages, Art; krok strony pokazuje języki, w których napisano strony (każdy inny język Steam pokazuje stronę domyślną), a dla już opublikowanego elementu „Pobierz stronę ze Steam…” porównuje stronę na Steam ze szkicem pole po polu i bierze tylko zaznaczone pola. Bez Steam subskrybowane elementy nie są ładowane, a zachowane kopie nie są używane, bo jedne i drugie należą do konta i aplikacji Steam (demo i pełna wersja to osobne aplikacje, każda z własnymi elementami, szkicami i profilami treści); zapis, który ich potrzebuje, mówi o tym, a tworzenie, sprawdzanie, testowanie, eksport i import własnych projektów działa offline. Podczas testu gra mierzy czas ticka, pamięć i atlas sprite'ów, a obszar roboczy dodaje je do raportu z oceną w porządku, warto obserwować lub za ciężko oraz podpowiedzią, co pomaga; gdy wysyłanie nie uda się przez treść lub limit, wyjaśnienie podaje limity Steam, a po udanym przypomina, by zasubskrybować i sprawdzić wczytywanie, bo publikacja tego nie sprawdza. Przesyłanie jest przerywane dopiero po pięciu minutach bez postępu, a zakończone lub anulowane zadania znikają z listy po tygodniu; sesje testowe, których nie używa żadna uruchomiona gra, są usuwane przy starcie nowych, Enter na lokalnym projekcie otwiera jego edytor, a te okna mieszczą się na ekranie 1280 × 720 w każdym języku.
+- **Projekty lokalne** pokazują przy każdym projekcie wynik ostatniej weryfikacji i to, czy ta gra może go wczytać. Wybierz projekt, by zobaczyć licencję, wersje gry, wymagania i folder.
+- **Importuj zawartość** przyjmuje ZIP, plik mapy lub folder projektu. Możesz je też upuścić na okno.
+- **Eksportuj…** zapisuje ZIP lub folder. **Otwórz folder** pokazuje pliki projektu.
+- Jeśli w wybranym folderze taka nazwa już jest, nowa będzie brzmieć nazwa-2, nazwa-3 i tak dalej. Nie możesz wybrać folderu, do którego Steam pobiera zawartość.
+- Enter na projekcie lokalnym otwiera jego edytor.
+- Najpierw zapisz w edytorze. Dopóki są niezapisane zmiany, weryfikacja, eksport, test gry i publikacja czekają.
+
+### Weryfikacja i test gry
+
+- Na mapie może być do 64 twierdz, 256 skrzyń i 32 postawionych bossów.
+- Jeśli bohaterowie nie mogą dojść z zamku do twierdzy, skrzyni lub postawionego bossa, dostaniesz ostrzeżenie. Jeśli jest to potrzebne do zwycięstwa, będzie to błąd.
+- Sprawdzane są też ścieżki i limity plików, listy i pętle wyzwalaczy.
+- Kliknij problem dwa razy, by otworzyć pole mapy albo definicję, której dotyczy.
+- Test gry zaczyna się od listy pluginów w kolejności wczytywania. Widać na niej, co każdy dodał lub zastąpił, a także które pominięto i dlaczego.
+- W czasie testu raport ocenia czas tiku, pamięć i atlas grafik jako „w porządku”, „warto obserwować” lub „za ciężko” i podpowiada, co pomoże.
+
+### Edytor pluginów
+
+- **Duplikuj** kopiuje definicję pod nowym ID.
+- Nie usuniesz definicji, dopóki używa jej inna.
+- Klasy, wrogowie, budynki, twierdze i badania mają formularz właściwości: zakresy i przyrost statystyk, złoto z wroga, ceny, klasa, którą rekrutuje budynek, kogo wysyła twierdza i czego dotyczy badanie. Nieznane ID od razu dostaje oznaczenie.
+- Fazy bossa to tabela: zdrowie, przy którym każda się zaczyna, i jej umiejętności. Liczba, limit i czas ostrzeżenia umiejętności mają osobne pola.
+- Niezapisana praca zostaje jako szkic. Po awarii otwórz projekt jeszcze raz, by ją przywrócić.
+
+Na karcie **Zasoby**:
+
+- Upuść pliki, by je zaimportować. Przy każdym obrazie widać jego widoczny obszar oraz limity rozmiaru i pamięci. Możesz go podejrzeć jako teren lub ikonę.
+- Każdy plik ma wiersz ze źródłem i autorem oraz listę definicji, które go używają. Listę możesz zmienić.
+- Gdy zmienisz nazwę pliku, zmieni się wszędzie, gdzie jest używany. Używanego pliku nie da się usunąć.
+- Jeśli pole wskazuje plik, którego nie ma, możesz wskazać inny.
+
+### Kopie
+
+- Zaimportowany folder lub ZIP i kopia zrobiona przez **Utwórz lokalną, edytowalną kopię** dostają własne ID projektu. Autor, źródło i licencja zostają, ale kopia nie dostaje aktualizacji z pozycji oryginału w Warsztacie.
+- Oryginału ze Steama nie można zmieniać.
+- Pusta licencja oznacza, że nie masz zgody na udostępnianie.
+- Przy publikacji kopii przegląd pokazuje projekt, wersję, autora, stronę i warunki oryginału. Przed wysłaniem potwierdź, że podajesz autora i przestrzegasz warunków. Jeśli licencji nie ma, potwierdź, że masz zgodę autora.
+- Szczegóły kopii mówią, gdy zmieni się oryginał, który subskrybujesz.
+
+### Publikacja
+
+Do publikacji potrzebny jest Steam i edycja gry z Warsztatem.
+
+1. Najpierw opublikuj wymagane pluginy.
+2. W kroku strony wpisz tytuł i tekst. Możesz napisać stronę dla każdego języka. Gracze z innym językiem zobaczą stronę domyślną.
+3. Dodaj obraz podglądu mniejszy niż 1 MiB. Możesz go zrobić z projektu albo przyciąć obraz do kwadratu.
+4. Jeśli chcesz, dodaj do ośmiu zrzutów ekranu. Możesz zmienić ich kolejność i dodać podpis na dole.
+5. Oprócz rodzaju projektu wybierz tagi: Story, Challenge, Bosses, Classes, Enemies, Buildings, Research, Events, Languages, Art.
+6. W kroku zależności potwierdź ID pozycji wymaganych pluginów. Muszą należeć do tej samej aplikacji.
+7. W kroku przeglądu sprawdź pliki dodane, zmienione i usunięte od ostatniej publikacji.
+8. Kliknij **Prześlij publikację**. Trafi na Steam dokładnie to, co widać w przeglądzie.
+9. Zasubskrybuj swoją pozycję i sprawdź, czy się wczytuje. Publikacja tego nie sprawdza.
+
+- Wstecz i Dalej (Alt+strzałka w lewo, Alt+strzałka w prawo) przechodzą między krokami. Problem przenosi do swojego kroku i obrysowuje pole.
+- Wysyłanie trwa, nawet gdy zamkniesz okno. Anulować możesz tylko w czasie przygotowania.
+- Po pięciu minutach bez postępu wysyłanie się przerywa.
+- Nieudane zadanie mówi, co poszło nie tak i co zrobić, i podaje kod, na przykład WS-PERM-R15. Jeśli zawartość jest za duża albo przekracza twój limit, wymienia limity Steama.
+- Jeśli wynik jest nieznany, kliknij **Sprawdź na Steam**, zanim spróbujesz jeszcze raz.
+
+Aktualizacja pozycji:
+
+- Wybierz ją na liście **Moje publikacje**. Zobaczysz, które pola strony, pliki i wymagane pozycje się zmienią.
+- Możesz zaktualizować samą stronę, obrazy i zależności, bez ponownego wysyłania zawartości.
+- **Pobierz stronę ze Steam…** porównuje stronę na Steamie z twoim szkicem. Zaznacz pola, które chcesz przejąć.
+
+### Subskrybowane pozycje
+
+- Wybierz pozycję w **Przeglądaj Warsztat**, by zobaczyć jej opis i wymagane pozycje. Gdy jest zainstalowana, widać też, czy ta gra może ją uruchomić i co może zmienić.
+- Gra używa pozycji, gdy Steam ją zainstaluje i przejdzie ona sprawdzenie. Ta gra musi umieć ją odczytać. Każdy projekt, którego wymaga, musi być zainstalowany w pasującej wersji, bez pętli.
+- Jeśli dwie pozycje mają ten sam projekt, najpierw liczy się twój własny plugin, a potem najstarsza pozycja.
+- Gdy Steam aktualizuje pozycję, gra używa zainstalowanej wersji.
+- **Subskrypcje** pokazują stan każdej pozycji: czeka na Steam, pobiera się, czeka na sprawdzenie, dostępna, brakuje czegoś, czego wymaga, albo błąd i jego powód.
+- Jeśli pobieranie się nie uda, na przykład z braku miejsca na dysku, usuń przyczynę i kliknij **Ponów pobieranie**.
+- **Otwórz stronę pozycji** pokazuje pozycję, której nie da się użyć.
+- Bez Steama subskrybowane pozycje się nie wczytują.
+- Demo i pełna gra to osobne aplikacje. Każda ma własne pozycje, szkice i profile treści. Tak samo każde konto Steam.
+
+### Zapisy i zmieniona zawartość
+
+- Zanim wczyta się zapis, gra sprawdza, z jaką zawartością powstał. Wymienia projekty, które się zmieniły, są wyłączone, nie są już subskrybowane albo nie da się ich użyć, oraz inną zawartość, która jest teraz włączona. Jeśli się zgodzisz, zapis wczyta się z zachowanej kopii.
+- Jeśli nie da się go wczytać, gra mówi dlaczego: nie ma dobrej kopii, gra się zaktualizowała, to inne konto Steam lub aplikacja albo Steam nie działa. Plik zapisu i trwająca gra się nie zmieniają.
+- **Zachowana treść…** w **Subskrypcjach** wymienia kopie i zapisy, które ich potrzebują. Niepotrzebne możesz tam usunąć. Przed usunięciem kopii, której potrzebuje zapis, gra zapyta. Kopii, której używa trwająca gra, nie usuniesz.
 
 ## Przykłady
 
-Edytor wtyczek sam zapisuje pliki wtyczki. Jego widok **Zaawansowane** pokazuje każdą definicję jako tekst, na przykład własnego szlama z większym zdrowiem, opartego na szlamie z gry:
+Edytor pluginów sam zapisuje pliki pluginu. **Zaawansowane** pokazuje każdą definicję jako tekst. To szlam z większym zdrowiem, oparty na szlamie z gry:
 
 ```json
 {"id":"sample:slime","base":"SLIME","stats":{"hp":90}}
 ```
 
-umiejętność, która uderza we wszystko w promieniu 5 pól:
+Ta umiejętność trafia wszystko w promieniu 5 pól:
 
 ```json
 {"id":"sample:strike","template":"attack","cooldown":60,"radius":5,"power":10}
 ```
 
-i nazwanego bossa na bazie tego szlama, który zaczyna rzucać tę umiejętność przy połowie zdrowia:
+Ten boss z imieniem używa tego szlamu i zaczyna rzucać tę umiejętność przy połowie zdrowia:
 
 ```json
 {"id":"sample:chief","enemy":"sample:slime","name":"Chief",
  "phases":[{"hp":1,"skills":[]},{"hp":0.5,"skills":["sample:strike"]}],"reward":100}
 ```
 
-Mapa stawia tego bossa jako nazwane spotkanie i wygrywa się ją warunkiem *Pokonać nazwanego bossa*; w **Zależności** wskazuje wtyczkę po jej ID projektu i zakresie wersji, np. `>=1.0.0, <2.0.0`.
+Chcesz użyć bossa na mapie? Postaw go jako starcie z bossem z imieniem i ustaw zwycięstwo *Pokonaj bossa z imieniem*. W sekcji **Zależności** dodaj ID projektu pluginu i zakres wersji, na przykład `>=1.0.0, <2.0.0`.
 
 ## Definicje i zależności
 
-Wersjonowane wtyczki dodają niezależne klasy, wrogów, budynki i placówki z wbudowanych szablonów, a także umiejętności, badania, wydarzenia, nazwanych bossów, zasoby i języki. Nowe ID mają postać `namespace:name`; zachowanie wbudowanego ID nadpisuje własną zawartość gry. Własne pliki gry nigdy nie są zmieniane. Wyglądy zastępują grafiki postaci lub terenu bez zmiany wartości gry. Budynek gracza może mieć efekt: jedną umiejętność ataku, leczenia, tarczy lub stanu, którą od ustalonego poziomu rzuca w stałych odstępach na wrogów lub bohaterów w zasięgu. Pakiet, którego możliwości to tylko zasoby i języki, może zawierać tylko skórki i języki, a obraz lub dźwięk, którego gra nie może użyć, zostawia wbudowany.
+- Plugin może dodać klasy, wrogów, budynki, twierdze, umiejętności, badania, wydarzenia, bossów z imieniem, zasoby i języki.
+- Nowa definicja ma własne ID, `namespace:name`, i opiera się na jednym z szablonów zachowania z gry.
+- Definicja z ID z gry nadpisuje tę z gry. Pliki gry nigdy się nie zmieniają.
+- Skórka zmienia wygląd postaci, budynku lub terenu, ale żadnej liczby.
 
-Aby zmienić tylko niektóre liczby klasy bohatera, potwora lub nazwanego bossa, które gra lub wymagana wtyczka już ma, zachowaj jego ID i oznacz wpis `"adjust": true`: `{"id":"SLIME","adjust":true,"stats":{"hp":90,"gold":8}}`. Zmieniają się tylko podane liczby (statystyki i ich zakresy, skłonności, nagrody i odporności); nazwa, grafika i umiejętności zostają bez zmian. Dostosowania z kilku wtyczek działają w kolejności wczytywania, a projekt deklaruje uprawnienie overrides.
+Chcesz zmienić tylko niektóre liczby klasy bohatera, potwora lub bossa z gry albo z wymaganego pluginu? Zostaw ID i dodaj `"adjust": true`: `{"id":"SLIME","adjust":true,"stats":{"hp":90,"gold":8}}`.
 
-Każdy projekt zapisuje swoje ID projektu, autora, wersję, obsługiwane wersje gry, zasoby i zależności. Zawartość wczytuje się w stałej kolejności, zgodnej z zależnościami; brakująca lub sprzeczna zależność albo ich pętla wstrzymuje wczytywanie. Starsze projekty zachowują swój format i kolejność. Profile pokazują nadpisania i dotyczą następnej gry. Profile treści pokazują wybrane wtyczki w kolejności ładowania, każdą z pochodzeniem oraz wersją zainstalowaną, używaną przez działającą grę i wybraną na następny raz; W górę i W dół zmieniają kolejność tylko tam, gdzie pozwalają zależności, a kolejność obowiązuje przy następnym ładowaniu na tym samym koncie i w tej samej aplikacji Steam. Zanim cokolwiek się zmieni, profil pokazuje, co zastosowanie włączy lub wyłączy, wraz z mapami, kampaniami, wtyczkami i zapisami korzystającymi z wyłączanej wtyczki; dwuklik na problemie znajduje jego wtyczkę, mapa lub kampania może zaproponować potrzebne wtyczki, a subskrybowany element, którego tu nie ma (na przykład kopia twojej własnej wtyczki), mówi dlaczego.
+- Zmienisz tak statystyki i ich zakresy, skłonności, nagrody i odporności. Nazwa, grafika, umiejętności i liczby, których nie podasz, zostają takie same.
+- Zmiany z kilku pluginów działają w kolejności wczytywania.
+- Projekt musi mieć zadeklarowane uprawnienie overrides (nadpisywanie).
+
+Zawartość wczytuje się w kolejności, której wymagają zależności. Jeśli jakiejś zależności brakuje, jest w konflikcie albo tworzy pętlę, zawartość się nie wczyta. Starsze projekty zachowują swój format i kolejność.
+
+**Profile treści** ustalają, co wczyta następna gra:
+
+- Wymieniają wybrane pluginy w kolejności wczytywania, z wersją zainstalowaną, używaną teraz i wybraną na następny raz.
+- **W górę** i **W dół** zmieniają kolejność tam, gdzie pozwalają na to zależności. Kolejność jest pamiętana dla tego samego konta Steam i aplikacji.
+- Zanim zastosujesz zmiany, zobaczysz, co się włączy lub wyłączy oraz które mapy, kampanie, pluginy i zapisy używają wyłączanego pluginu.
+- Kliknij problem dwa razy, by znaleźć jego plugin. Mapa lub kampania może zaproponować pluginy, których potrzebuje.
+- Jeśli subskrybowanej pozycji nie ma do wyboru, widać dlaczego. Na przykład dlatego, że to kopia twojego własnego pluginu.
 
 ## Zasoby i limity
 
 | Co | Zasoby i limity |
 |---|---|
-| Umiejętności | atak, leczenie, tarcza, stan, przywołanie |
-| Drzewko umiejętności klasy | umiejętności pasywne, dowolnie wiele i po kilka na poziom; każdą bohater poznaje na jej poziomie, gdy zna umiejętności, których ona wymaga (umiejętności tej samej klasy, nigdy w pętli) |
-| Umiejętności aktywne klasy | węzły tego samego drzewka: pierwsza (korzeń) i do 12 tych, które wyrastają z drzewka. Każda jest umiejętnością wtyczki (nigdy przywołaniem), poznawaną na swoim poziomie, gdy bohater zna wszystkie umiejętności, których wymaga (do 8 umiejętności klasy, pasywnych lub aktywnych; żadnej dla pierwszej), i każda odczekuje własny czas odnowienia. Bez pierwszej umiejętności aktywnej klasa zachowuje tę z klasy bazowej |
-| Własne umiejętności potwora | do 4 umiejętności, które rzuca zwykły potwór (atak, leczenie, tarcza, stan lub przywołanie; każda z własnym czasem odnowienia, tylko gdy widzi bohatera, poza leczeniem; ostrzegana jest najpierw zaznaczana na ziemi), oraz jedna umiejętność stanu, którą jego ciosy i pociski zostawiają na trafionym bohaterze. Nazwany boss rzuca według swoich faz |
-| Efekt budynku | umiejętność ataku, leczenia, tarczy lub stanu (nigdy przywołania), rzucana co 2 sekundy do 12 minut od poziomu budynku 1–3; stany się nie kumulują |
-| Badania | zmieniają cechę |
-| Drogi zamku | budynki drogi (z gry lub własne wtyczki), jej efekty i to, co dodaje na 3. poziomie zamku, według nazw używanych przez drogi gry, oraz żadna albo dwie i więcej specjalizacji. Droga z ID wbudowanej drogi zastępuje ją w całości; nowe ID dodaje drogę, wymienianą po drogach gry i dostępną wszędzie, gdzie są drogi. Jej teksty wpisuje się w edytorze wtyczek w każdym języku wtyczki. Królestwo, którego droga nie jest już wczytana, gra jak takie, które żadnej nie obrało, a zapis zachowuje wybór |
-| Wydarzenia | złoto, fala wrogów, wzmocnienie cech |
-| Bossowie | 1–8 faz; opcjonalnie własne cechy (zdrowie, atak, obrona); nazwa może być kluczem językowym |
-| Skórki | teren, klasy bohaterów, potwory, budynki, twierdze wrogów; tylko wygląd |
-| Grafika i dźwięk według rodzaju | klasy bohaterów i potwory: arkusz animacji lub sprite oraz dźwięk; budynki: sprite i ikona; twierdze wrogów: sprite; umiejętności: efekt; skórki terenu: sprite (rysowany jako nieprzezroczysty); skórka jednostki lub budynku: jak to, co ubiera; wszystko inne nie jest używane i daje ostrzeżenie |
-| Grafika i dźwięki wtyczek | 256 MiB zdekodowanych obrazów (szerokość × wysokość × 4) dla wszystkich włączonych pakietów, plik liczony raz, ponad to zostaje wbudowana grafika; 64 MiB dźwięków wtyczek w pamięci |
-| Pakiet tylko z grafiką i językami | tylko skórki i języki; inne definicje są odrzucane |
+| Umiejętności | atak, leczenie, tarcza, efekt stanu, przyzwanie |
+| Drzewko umiejętności klasy | dowolna liczba umiejętności pasywnych, także po kilka na tym samym poziomie |
+| Aktywne umiejętności klasy | pierwsza i do 12 następnych w tym samym drzewku |
+| Własne umiejętności potwora | do 4, które rzuca, i jeden efekt stanu, który jego ciosy zostawiają na bohaterze |
+| Efekt budynku | jeden atak, leczenie, tarcza lub efekt stanu, rzucany co 2 sekundy do 12 minut, od poziomu budynku 1–3 |
+| Badania | zmieniają statystykę |
+| Drogi zamku | budynki, efekty, to, co droga dodaje na 3. poziomie zamku, i brak specjalizacji albo co najmniej dwie |
+| Wydarzenia | złoto, fala potworów, premia do statystyki |
+| Bossowie | 1–8 faz. Mogą mieć własne zdrowie, atak i obronę. Nazwa może być kluczem językowym |
+| Skórki | teren, klasy bohaterów, potwory, budynki, twierdze wrogów. Zmieniają tylko wygląd |
+| Grafika i dźwięk według rodzaju | patrz lista niżej |
+| Grafika i dźwięki pluginów | 256 MiB zdekodowanych obrazów na wszystkie włączone pakiety. 64 MiB dźwięków trzymanych w pamięci |
+| Pakiet tylko z grafiką i językami | tylko skórki i języki. Innych definicji gra nie przyjmie |
 | Arkusz animacji | PNG: 24 kolumny × 5 wierszy |
-| Sprite, ikona, efekt umiejętności | PNG; 8192 px na bok, 16 milionów pikseli |
-| Dźwięk | WAV; mono lub stereo, najwyżej 30 sekund |
-| Punkt zaczepienia | 0–1 w poziomie, 0–1 w pionie |
+| Sprite, ikona, efekt umiejętności | PNG, 8192 px na bok, 16 milionów pikseli |
+| Dźwięk | WAV, mono lub stereo, najwyżej 30 sekund |
+| Kotwica | 0–1 w poziomie, 0–1 w pionie |
 | Klatki efektu | 1–64 |
-| Podgląd | poniżej 1 MiB |
-| Przenośny projekt | najwyżej 2048 plików, łącznie 64 MiB, 16 MiB na plik |
+| Podgląd | mniej niż 1 MiB |
+| Przenośny projekt | najwyżej 2048 plików, 64 MiB łącznie, 16 MiB na plik |
 | Mapa | najwyżej 2048 pól na bok |
 | Kampania | najwyżej 127 map poziomów |
-| Fala z wyzwalacza | 1–32 wrogów, maszerujących na zamek lub na drogę |
-| Teren odsłonięty przez wyzwalacz | promień 1–40 pól |
-| Zlecenie z wyzwalacza | nagroda 1–99999 złota, termin 0–6000 ticków (20 minut) |
-| Zasięg eksploracji klasy | 10–400 pól |
-| Próg odwrotu klasy | 15%–50% jej zdrowia |
-| Skłonności klasy (eksploracja, polowanie, kradzież, wsparcie, każdy rodzaj flagi i sprawunku) | 0–3 |
+| Fala z wyzwalacza | 1–32 wrogów, idących na zamek lub drogę |
+| Teren odsłaniany przez wyzwalacz | promień 1–40 pól |
+| Zlecenie z wyzwalacza | nagroda 1–99999 zł, termin 0–6000 tików (20 minut) |
+| Zasięg zwiadu klasy | 10–400 pól |
+| Kiedy klasa ucieka | przy 15%–50% swojego zdrowia |
+| Skłonności klasy (zwiad, polowanie, kradzież, wsparcie, każdy rodzaj flagi i zadania) | 0–3 |
+
+Umiejętności:
+
+- Bohater uczy się umiejętności na jej poziomie, gdy zna już te, których ona wymaga. Muszą być z tej samej klasy i nie mogą tworzyć pętli.
+- Aktywna umiejętność to jedna z umiejętności pluginu, ale nigdy przyzwanie. Może wymagać do 8 umiejętności klasy, pasywnych lub aktywnych. Pierwsza nie może wymagać żadnej. Każda ma własny czas odnowienia.
+- Klasa bez pierwszej aktywnej umiejętności zachowuje tę z klasy bazowej.
+- Potwór może rzucać atak, leczenie, tarczę, efekt stanu lub przyzwanie, każde z własnym czasem odnowienia. Poza leczeniem rzuca tylko wtedy, gdy widzi bohatera. Umiejętność z ostrzeżeniem najpierw zaznacza ziemię. Bossowie z imieniem rzucają według faz.
+- Efekt budynku działa na wrogów lub bohaterów w zasięgu. Efekty stanu się nie sumują.
+
+Drogi zamku:
+
+- Droga może używać budynków z gry lub z pluginu. Efekty nazywają się tak jak w drogach z gry.
+- Droga z ID drogi z gry zastępuje ją całą. Nowe ID dodaje drogę po tych z gry.
+- Jej teksty wpisz w edytorze pluginów, w każdym języku pluginu.
+- Jeśli droga królestwa nie jest już wczytana, gra toczy się tak, jakby drogi nie było. Zapis pamięta wybór.
+
+Grafika i dźwięk według rodzaju:
+
+- Klasy bohaterów i potwory: arkusz animacji lub sprite oraz dźwięk.
+- Budynki: sprite i ikona.
+- Twierdze wrogów: sprite.
+- Umiejętności: efekt.
+- Skórki terenu: sprite, rysowany bez przezroczystości.
+- Skórka jednostki lub budynku: to samo co przy tym, co zmienia.
+- Nic innego nie jest używane, a gra pokaże ostrzeżenie. Jeśli gra nie może użyć grafiki lub dźwięku, bierze własne.
+- Obraz zajmuje z 256 MiB szerokość × wysokość × 4, raz na plik. Powyżej limitu gra używa własnej grafiki.
 
 ## Zgodność z wersją gry
 
-**Obsługiwane wersje gier** ograniczają wydania gry, które projekt przyjmuje. `*` przyjmuje każde, również dla starszych projektów. Konkretny zakres przyjmuje tylko wydanie gry, które podaje swoją wersję i do niego pasuje; w przeciwnym razie sprawdzanie, wczytywanie i publikacja są odrzucane. Na razie używaj `*`: gra nie podaje jeszcze wersji wydania, do której mógłby pasować zakres. Własna wersja projektu i nazwy gałęzi Steam nie są wersją gry.
+**Obsługiwane wersje gry** ustalają, które wydania gry przyjmą projekt. Na razie wpisz `*`, czyli każde. Gra nie podaje jeszcze wersji wydania, więc projektu z zakresem nie da się zweryfikować, wczytać ani opublikować. Wersja samego projektu i nazwy gałęzi na Steamie nie są wersją gry.
 
 ## Czytaj dalej
 

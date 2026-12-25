@@ -5,207 +5,329 @@ description: "Por que a obra parou?"
 
 ## Por que a obra parou?
 
-1. Construções posicionadas começam como canteiros de obras. A equipe da coroa termina uma por vez, com ajuda dos construtores. Selecione uma obra para priorizá-la ou cancelá-la.
-
-2. Há obras na fila. A equipe executa um serviço por vez: abra a aba Reino (K) para definir a prioridade entre novas construções, reparos e melhorias, ou marque qualquer canteiro para construir primeiro.
-
-3. Castelos podem ser melhorados. Cada nível exige uma cidade maior, heróis vivos e impostos trazidos para casa; selecione o castelo para ver o que ainda falta. Níveis mais altos adicionam coletores de impostos, e o Nível 2 desbloqueia o Entreposto comercial, o Caminho do Castelo e o reconhecimento real.
-
-4. Seu castelo já pode escolher um caminho. Selecione-o para comparar cada caminho antes de fazer uma escolha permanente.
+Selecione a obra para ver como ela está. Se a equipe está ocupada em outro lugar, marque a obra com *Construir isto primeiro*. Se você nem consegue posicionar a construção, leia o motivo ao lado da prévia e tente um terreno a que a equipe consiga chegar a pé.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Equipamentos e Lojas](equipment.md)  ·  [Pesquisa e Habilidades](../systems/research.md)  ·  [Mapas e Terreno](../systems/maps.md)
+[Equipamentos e lojas](equipment.md)  ·  [Pesquisa e habilidades](../systems/research.md)  ·  [Mapas e terreno](../systems/maps.md)
 
 </nav>
 
-Câmera: segure o botão direito do mouse e arraste para mover o mapa. Gire a roda do mouse para dar zoom.
+1. Uma construção nova começa como canteiro de obras. A equipe da coroa faz uma por vez, e os construtores ajudam. Selecione uma obra para passá-la na frente ou cancelá-la.
 
-Escolha uma decoração para posicioná-la, ou arraste e solte para pintar estradas. Use Selecionar → Mover para reposicionar objetos colocados. R gira, Esc cancela, Delete remove a decoração selecionada e Ctrl+Z / Ctrl+Y desfazem ou refazem estilos de estrada sem apagar estradas novas. O editor de mapas compartilha essas ferramentas; decorações colocadas no editor não têm reembolso.
+2. Abra a aba Reino (K) para escolher o que a equipe faz primeiro: novas construções, reparos ou melhorias.
 
-## Regras de Posicionamento de Construções
+3. O castelo também pode ser melhorado. Selecione-o para ver o que falta para o próximo nível.
 
-- Não podem ser colocadas sobre **água** nem em terreno inexplorado
-- Devem deixar pelo menos 3 tiles entre sua borda e qualquer outra construção
-- Não podem ser colocadas a menos de 14 tiles do **Castelo**
-- Não podem se sobrepor a **baús de tesouro**, heróis, inimigos ou Fortalezas Inimigas
-- Uma pré-visualização da planta é mostrada ao posicionar (azul = construível, vermelho = não construível)
-- Um lugar recusado é riscado com o motivo ao lado; se falta ouro, diz o preço e quanto falta, e enquanto o jogo está ocupado a pré-visualização mostra *Verificando…* em vez de parecer construível. Ao arrastar uma estrada você vê quantas casas ela põe e a primeira em que não pode, com o motivo (inexplorado, água, já é estrada, terreno do castelo); ao arrastar uma muralha, cada trecho que o ouro alcança em ordem, o total e o primeiro que não pode subir
-- *Ainda não liberado*, recolhido sob os botões de construção, lista cada construção que você ainda não pode posicionar, com para que serve e o que falta: mais tarde nesta fase, um caminho do castelo ainda possível, o de outro caminho, não nesta fase ou não nesta edição
-- Os botões de construção são linhas curtas: a imagem, o nome e o preço de cada construção. Pare o ponteiro em cima de um para ver para que serve e o que faz, ou ligue *Detalhes* ao lado da busca para ver a função embaixo de cada nome; o jogo lembra a escolha
+4. No nível 2 do castelo, você escolhe um caminho. Não dá para mudar depois, então compare todos antes.
 
-## Melhorias de Construções
+Câmera: segure o botão direito do mouse e arraste para mover o mapa. Isso também funciona enquanto você põe estradas ou decorações. Use a roda do mouse para dar zoom.
 
-Algumas construções podem ser melhoradas até **Nv.3**:
+## Regras de posicionamento de construções
 
-- **Mercado** — Aumenta a renda
-- **Ferraria** — Oferece equipamentos de nível superior
-- **Biblioteca** — Desbloqueia habilidades de pesquisa mais avançadas
-- **Quartel**, **Torre do Mago**, **Abrigo do Patrulheiro**, **Posto de Guarda** (Nível 3), **Guilda dos Construtores** (Nível 2) — Cada nível libera as pesquisas seguintes da guilda
-- **Estalagem** — Espaço para 3 / 4 / 5 hóspedes conforme o nível, que se curam ×1 / ×1,2 / ×1,5 mais rápido (o castelo e os edifícios de classe hospedam 3 no ritmo base)
-- **Torre de Flechas** — Aumenta o poder de ataque
-- **Templo**, **Armazém** — Efeito mais forte; **Guilda dos ladrões** — O Nv.2 desbloqueia a pesquisa Lâminas envenenadas (300g): o golpe de um ladrão envenena por 5 s, 1% do HP máximo por segundo, sem acumular; **Casa da vila** — Não pode ser melhorada; **Muralha** — até Nv.2
+- Não pode ser em **água** nem em terreno inexplorado
+- Precisa ficar a pelo menos 3 casas da borda de qualquer outra construção
+- Não pode ficar a menos de 14 casas do **Castelo**
+- Não pode ficar em cima de **baús do tesouro**, heróis, inimigos ou fortalezas inimigas
+- A prévia fica azul onde dá para construir e vermelha onde não dá. O motivo aparece ao lado, com o preço e quanto ouro falta
+- *Verificando…* quer dizer que o jogo ainda está calculando
+- Ao arrastar uma estrada, você vê quantas casas ela terá e a primeira em que ela não pode passar, com o motivo: inexplorado, água, já é estrada ou terreno do castelo
+- Ao arrastar uma muralha, você vê o preço total, até onde seu ouro alcança e o primeiro trecho que não pode ser feito
+- *Ainda não liberado*, embaixo dos botões de construção, lista as construções que você ainda não pode posicionar e o que falta para cada uma
+- Passe o mouse sobre um botão de construção para ver o que ela faz. Ligue *Detalhes*, ao lado da busca, para mostrar isso embaixo de cada nome. O jogo lembra essa escolha
 
-Cada nível adiciona 50% do HP base da construção. A melhoria mantém a proporção de vida da construção (com metade do HP antes, com metade depois), então não a repara. Uma construção melhorada também aparece diferente no mapa: cada nível acrescenta mais do que a construção é (o mercado ganha barracas e bandeirolas, a ferraria uma segunda chaminé e armaduras nos suportes, a biblioteca um globo e depois um telescópio), uma muralha melhorada recebe um adarve coberto e o castelo ganha torres e, no último nível, um grande salão.
+## Melhorias de construções
+
+Algumas construções podem ser melhoradas até o **Nv.3**:
+
+- **Mercado**: mais renda
+- **Ferraria**: vende equipamento melhor
+- **Biblioteca**: pesquisas mais avançadas
+- **Quartel**, **Torre do Mago**, **Abrigo do Patrulheiro**, **Posto de Guarda** (no nível 3), **Guilda dos Construtores** (no nível 2): mais pesquisas daquela guilda
+- **Estalagem**: lugar para 3 / 4 / 5 heróis, que se curam ×1 / ×1,2 / ×1,5 mais rápido. O castelo e as construções das classes têm lugar para 3 e curam a ×1
+- **Torre de Flechas**: ataque mais forte
+- **Templo**, **Armazém**: efeito mais forte
+- **Guilda dos ladrões**: o Nv.2 libera a pesquisa Lâminas envenenadas (300 de ouro)
+- **Muralha**: até o Nv.2
+- **Casa da vila**: não pode ser melhorada
+
+Cada nível soma 50% dos PV base da construção. Melhorar não repara: uma construção com metade dos PV continua com metade depois.
 
 :::note[Custo de construção]
-Cada construção de um tipo que você já possui acrescenta 50% do preço base (a segunda custa 1,5×, a terceira 2×; exceto decorações), e depois os Armazéns aplicam seu desconto.
+Cada construção de um tipo que você já tem soma 50% do preço base: a segunda custa 1,5×, a terceira 2×. Os canteiros de obras também contam. Decorações custam sempre o mesmo. O desconto dos Armazéns entra no preço final.
 :::
 
-## Dano e Reparo de Construções
+## Dano e reparo de construções
 
-- Construções recebem dano dos inimigos e são destruídas quando o HP chega a 0
-- Construções danificadas exibem uma barra de saúde; abaixo de metade da saúde soltam fumaça escura pelo telhado, e abaixo de um quarto pegam fogo
-- Os **Construtores** viajarão automaticamente até construções danificadas para repará-las
-- Construções não se regeneram sozinhas
-- **Obras**: um prédio que você coloca é uma obra até o trabalho terminar. Ele fica de pé desde que é pago e pode ser atacado, defendido e reparado, mas não atende ninguém, não recruta e não atira até ficar pronto. A equipe da coroa termina uma obra por vez (20 de vida por segundo para cada operário no local), a marcada *Construir isto primeiro* antes da mais antiga, e os construtores trabalham nas obras como em qualquer prédio danificado, indo primeiro a uma obra prioritária; ninguém trabalha com monstros por perto, e um construtor volta para casa quando um chega. Cancelar uma obra devolve 75% do preço; uma obra destruída antes de ficar pronta (por monstros ou por um evento) devolve metade do que você pagou. Estradas, decorações e prédios colocados por um mapa ficam prontos na hora, e os preços e a regra de um só entreposto contam as obras. A equipe é vista trabalhando: seus operários com o azul da coroa caminham do castelo até essa obra, martelam na sua frente e voltam para casa quando ela termina; a obra só avança depois que um deles chega, então uma obra distante espera a caminhada. Os operários descansam dentro do castelo enquanto não há trabalho. Um operário corre para casa diante de um monstro e nunca luta; um monstro ao lado dele pode matá-lo, e o castelo contrata outro um minuto depois, até a equipe voltar a estar completa. O painel do castelo tem uma linha para a equipe que diz onde cada operário está. O castelo mantém dois operários e mais um para cada nível seu acima do primeiro, e todos fazem um trabalho por vez, nesta ordem: a obra marcada primeiro; um prédio pronto abaixo de 30% de sua vida; a obra mais antiga; a melhoria em andamento mais antiga; qualquer prédio danificado, o pior primeiro. Uma melhoria também é trabalho: é paga na encomenda, o prédio continua servindo no nível atual e o nível sobe quando a equipe fez um trabalho igual à metade da vida base do prédio. Um operário repara 10 de vida por segundo e anda por uma estrada duas vezes mais rápido. A visão geral do reino define a ordem em que a equipe pega suas obras: novas construções primeiro (o usual), reparos primeiro ou melhorias primeiro; uma obra marcada como prioritária e uma construção muito danificada vêm antes de todo o resto. No mapa, uma obra traz uma barra âmbar que se enche conforme é construída, e uma construção em melhoria uma barra azul que se enche conforme os trabalhos avançam (acima da barra de vida quando também está danificada). Os construtores trabalham numa melhoria como num canteiro: ao lado da equipe, ou sem ela quando a equipe está ocupada em outro lugar. Construções e reparos exigem um trabalhador vivo que tenha chegado ao alcance de trabalho. Quem ainda caminha, foge, está no castelo ou não encontra caminho não gera progresso; uma obra inacessível espera. Construtores comuns reparam o castelo ao chegar ao alcance, e a equipe real também repara edifícios concluídos conforme sua política de obras. Os operários da equipe aparecem nos registros, na equipe (tecla U), depois dos construtores da guilda: clique duas vezes num deles para ver onde está e o que está fazendo.
+- Uma construção é destruída quando os PV chegam a 0
+- Construções danificadas mostram uma barra de vida. Abaixo da metade da vida, sai fumaça do telhado. Abaixo de um quarto, ela pega fogo
+- As construções não se recuperam sozinhas. Os **Construtores** e a equipe da coroa vão até elas para consertar
+
+**Canteiros de obras**
+
+- Você paga ao posicionar a construção. A partir daí, os monstros já podem atacá-la
+- Até ficar pronta, ela não atende ninguém, não recruta ninguém e não atira
+- Se você cancelar, recebe 75% do preço de volta. Se ela for destruída antes de ficar pronta, recebe metade
+- Estradas, decorações e construções que já vêm no mapa ficam prontas na hora
+- Uma obra tem uma barra de progresso âmbar
+
+**Melhorias**
+
+- Você paga ao pedir a melhoria. A construção continua funcionando no nível antigo até o trabalho acabar
+- O trabalho é igual ao de construir metade dos PV base dela
+- Uma construção em melhoria tem uma barra de progresso azul
+
+**A equipe da coroa**
+
+- O castelo tem dois operários, e mais um para cada nível acima do primeiro
+- Eles saem a pé do castelo e só começam quando chegam, então uma obra distante espera mais. Se nenhum caminho leva até lá, a obra fica esperando
+- Eles andam duas vezes mais rápido em uma estrada
+- Cada operário constrói 20 PV por segundo, ou repara 10
+- Todos fazem um trabalho por vez. Primeiro vem a obra marcada com *Construir isto primeiro*, depois uma construção pronta com menos de 30% da vida, depois a obra mais antiga, depois a melhoria mais antiga, depois as outras construções danificadas, começando pela pior
+- Na aba Reino, você pode pôr os reparos ou as melhorias antes das novas construções. Uma obra marcada e uma construção muito danificada continuam vindo primeiro
+- Os operários não lutam. Correm para casa quando veem monstros
+- Se um operário morre, o castelo recebe outro depois de um minuto
+- O painel do castelo diz onde está cada operário. Eles também aparecem nos Registros, em Equipe (U): clique duas vezes em um para ir até ele
+
+Os **Construtores** trabalham em obras, melhorias e reparos, com ou sem a equipe, e vão primeiro às obras marcadas. Ninguém trabalha com monstros por perto.
 
 :::caution[Segurança dos Residentes]
-Quando uma construção é destruída, todos os heróis descansando em seu interior são imediatamente liberados no mapa. Certifique-se de ter Guardas e Torres de Flechas suficientes para proteger construções importantes.
+Quando uma construção é destruída, os heróis que descansavam nela vão parar no mapa na hora. Proteja as construções importantes com Guardas e Torres de Flechas.
 :::
 
 ## Castelo
 
-O Castelo é o núcleo do seu assentamento:
+**Se o Castelo for destruído, o jogo acaba.**
 
 | Propriedade | Valor |
 |-------------|-------|
-| HP | 3000 |
-| Raio de ocupação | 10 tiles |
-| Alcance de visão | 30 tiles no início, depois 5 |
+| PV | 3000 |
+| Raio de ocupação | 10 casas |
+| Alcance de visão | 30 casas no início, depois 5 |
 | Capacidade de hospedagem | 3 |
-
-**Se o Castelo for destruído, o jogo acaba.**
 
 ## Níveis do castelo
 
-O castelo tem nível. Ele define quantos coletores de impostos o castelo mantém e o que ele desbloqueia; não limita nem os heróis (cada guilda recruta até a sua própria capacidade) nem os níveis das construções (qualquer construção pode ser melhorada até o nível máximo do seu tipo):
+O nível do castelo decide quantos coletores de impostos você tem e o que está liberado. Ele não limita os heróis nem os níveis das outras construções.
 
-| Nível | Coletores | Desbloqueia | Para alcançar |
+| Nível | Coletores de impostos | Libera | Para alcançar |
 |---|---|---|---|
 | 1 Torre de Menagem | 1 | — | Início |
-| 2 Castelo | 2 | O entreposto comercial, a escolha do caminho do castelo, o feitiço de reconhecimento | 1200 de ouro; 4 guildas e lojas de pé, 3 heróis vivos, 1500 de ouro em impostos trazidos para casa |
-| 3 Palácio Real | 3 | O próximo passo do caminho | 3000 de ouro; 8 guildas e lojas de pé, um herói que tenha chegado ao nível 8, 1 fortaleza arrasada |
+| 2 Castelo | 2 | O Entreposto comercial, um caminho do castelo, o feitiço de Reconhecimento | 1200 de ouro; 4 guildas e lojas de pé, 3 heróis vivos, 1500 de ouro em impostos trazidos para casa |
+| 3 Palácio Real | 3 | O próximo passo do caminho | 3000 de ouro; 8 guildas e lojas de pé, um herói que tenha chegado ao nível 8, 1 fortaleza destruída |
 
-Selecione o castelo para ver os requisitos do próximo nível e quanto você já tem de cada um, e amplie-o com o botão quando forem cumpridos. Um nível nunca é perdido se construções caírem depois.
+Selecione o castelo para ver quanto falta e para melhorá-lo. O castelo mantém o nível mesmo se você perder construções depois.
 
 ## Feitiços reais
 
-A coroa tem dois feitiços próprios, pagos pelo tesouro, em um painel próprio de Feitiços reais (ele pode ser movido, destacado ou fechado como qualquer outro). Ative um e clique no mapa: um alvo que não serve é recusado com o motivo e não custa nada. Os heróis continuam decidindo por si; um feitiço não dá ordens a ninguém. Com o reconhecimento preparado, o mapa ilumina até onde ele alcança, e Q e W preparam os dois feitiços pelo teclado. Um reino que tomou um caminho do castelo tem também os feitiços próprios desse caminho, cada um liberado por um dos edifícios do caminho (a tabela dos caminhos os lista); E, R e T preparam do terceiro ao quinto do painel. Um feitiço lançado sobre todo o reino não precisa de alvo: seu botão, ou sua tecla, o lança na hora.
+Feitiços reais custam ouro do tesouro. Escolha um no painel Feitiços reais e clique no mapa. Se o alvo não serve, você vê o motivo e não paga nada.
 
-| Feitiço | Desbloqueado por | Alvo | Efeito | Custo | Pronto de novo após |
+- Q e W escolhem os dois primeiros feitiços. E, R e T escolhem do terceiro ao quinto
+- Você pode lançar a até 60 casas do castelo e a até 40 casas de uma Torre Mágica Real pronta, a menos que o feitiço diga outra coisa. O mapa ilumina onde dá para lançar
+- A área embaixo do cursor mostra o que o feitiço vai atingir. Ela fica vermelha fora do alcance
+- Um caminho do castelo traz feitiços próprios. Cada um precisa de uma das construções do caminho. Veja a tabela dos caminhos do castelo abaixo
+- Um feitiço para o reino inteiro não precisa de alvo. Ele é lançado assim que você aperta o botão ou a tecla
+
+| Feitiço | Liberado por | Alvo | Efeito | Custo | Pronto de novo após |
 |---|---|---|---|---|---|
-| Cura de emergência | Um templo pronto | Um ponto ao alcance: todos os heróis feridos a até 3 casas dele que o castelo consegue ver (não os que descansam em um edifício) | Cada um recupera na hora 60% da vida | 250 de ouro | 3 minutos |
-| Reconhecimento | Um castelo de nível 2 | Terreno desconhecido a até 70 tiles do castelo ou 30 de uma torre de arqueiros | O terreno num raio de 8 tiles é revelado | 150 de ouro | 2 minutos |
+| Cura de emergência | Um templo pronto | Um ponto ao alcance. Vale para todos os heróis feridos a até 3 casas que o castelo consegue ver, mas não para os que descansam dentro de uma construção | Cada um recupera na hora 60% da vida | 250 de ouro | 3 minutos |
+| Reconhecimento | Um castelo de nível 2 | Terreno desconhecido a até 70 casas do castelo ou 30 de uma torre de flechas | Revela o terreno a até 8 casas | 150 de ouro | 2 minutos |
 
-Estalagens, poções e o templo continuam o jeito mais barato de curar, e uma recompensa de exploração o mais barato de mapear terreno sem pressa. A espera corre com a velocidade do jogo, para na pausa e fica no salvamento. O feitiço lançado aparece no mapa onde cai: uma coroa de luz sobre o herói curado, um farol e anéis de luz que se espalham sobre o terreno explorado. Todo feitiço é lançado sobre um ponto e age na área ao redor dele, que o mapa mostra sob o ponteiro enquanto o feitiço espera. Um feitiço é lançado a até 60 casas do castelo, ou onde a sua própria regra disser, e a até 40 casas de cada Torre Mágica Real concluída, uma construção que qualquer reino pode erguer desde o início (240 de ouro): o mapa ilumina esse alcance, e a área sob o ponteiro fica vermelha fora dele.
+A espera segue a velocidade do jogo e para na pausa. Estalagens, poções e o templo curam por menos ouro, e uma recompensa “Explorar” faz reconhecimento por menos.
 
-## Visão Geral das Construções
+## Visão geral das construções
 
-### Construções de Recrutamento
+### Construções de recrutamento
 
-| Construção | Custo | HP | Classe Recrutada | Descrição |
+| Construção | Custo (ouro) | PV | Classe Recrutada | Descrição |
 |------------|-------|-----|------------------|-----------|
-| **Quartel** | 150g | 900 | Guerreiro | Lutadores corpo a corpo na linha de frente — recomendado construir primeiro |
-| **Torre do Mago** | 200g | 750 | Mago | Ataques mágicos à distância |
-| **Abrigo do Patrulheiro** | 150g | 750 | Patrulheiro | Ataques com arco à distância, alto impulso de exploração |
-| **Posto de Guarda** | 120g | 1050 | Guarda | Patrulha e protege construções |
-| **Guilda dos Construtores** | 100g | 600 | Construtor | Repara construções danificadas |
-| **Guilda dos ladrões** | 140g | 650 | Ladrão | Ladrões gananciosos e evasivos; pode ser melhorada até Nv.3 (220g → 340g) |
+| **Quartel** | 150 | 900 | Guerreiro | Lutadores corpo a corpo para a linha de frente. Uma boa primeira construção |
+| **Torre do Mago** | 200 | 750 | Mago | Ataques mágicos à distância |
+| **Abrigo do Patrulheiro** | 150 | 750 | Patrulheiro | Atiram com arco e gostam de explorar |
+| **Posto de Guarda** | 120 | 1050 | Guarda | Patrulham e protegem as construções |
+| **Guilda dos Construtores** | 100 | 600 | Construtor | Consertam construções danificadas |
+| **Guilda dos ladrões** | 140 | 650 | Ladrão | Gananciosos e bons em esquivar. Pode ser melhorada até o Nv.3 (220 → 340) |
+| **Guilda de alquimia** | 230 | 750 | Alquimista | Jogam antídotos e venenos. Pode ser melhorada até o Nv.3 (320 → 480) |
 
 :::tip[Mecânicas de Recrutamento]
-Cada construção de recrutamento pode abrigar até **3** heróis. Construa cópias adicionais da mesma construção para recrutar mais. Um substituto é recrutado cerca de 10 segundos depois que uma vaga é liberada. O painel de uma guilda diz quantos de seus heróis vivem ali e quando chega o próximo, ou que ela está cheia.
+Cada construção abriga até **3** heróis. Construa outra para recrutar mais. Quando uma vaga abre, um herói novo chega depois de cerca de 10 segundos. O painel da construção mostra quantos moram lá e quando chega o próximo.
 :::
 
-### Construções Comerciais
+Os **Alquimistas** jogam frascos a até 8 casas:
 
-| Construção | Custo | HP | Nível Máx | Custo de Melhoria | Descrição |
+- Se um aliado está envenenado, o antídoto vem primeiro. Ele tira o veneno e nada mais
+- Um frasco de veneno cobre um raio de 2 casas e atinge até 8 inimigos, 4 PV por segundo durante 5s. Em chefes, o dano tem limite
+- Eles levam 6 frascos e compram mais em um mercado ou guilda por 30 de ouro cada. Sem frascos, atiram dardos
+
+### Construções comerciais
+
+| Construção | Custo (ouro) | PV | Nível Máx | Custo de Melhoria (ouro) | Descrição |
 |------------|-------|-----|-----------|-------------------|-----------|
-| **Mercado** | 300g | 600 | 3 | 400g → 600g | Paga 30g × seu nível a cada 72 segundos de tempo de jogo |
-| **Ferraria** | 200g | 900 | 3 | 300g → 500g | Os heróis compram armas e armaduras aqui |
-| **Biblioteca** | 250g | 750 | 3 | 400g → 600g | Pesquisa habilidades que aprimoram os heróis. Um herói cujo atributo principal não é inteligência ganha a mesma quantidade de inteligência a cada estudo |
-| **Estalagem** | 120g | 600 | 3 | 200g → 350g | Fornece alojamento adicional |
-| **Templo** | 220g | 750 | 3 | 300g → 450g | Cura heróis feridos próximos, mais a cada nível. Os heróis vêm fazer uma oferenda: 8o por uma bênção, um escudo de 15% da saúde por 120s |
-| **Armazém** | 260g | 700 | 3 | 350g → 500g | Deixa novas construções 5% mais baratas por nível, até 30% |
-| **Casa da vila** | 100g | 500 | 1 | — | Abriga aldeões; cada um mantém uma erva crescendo junto à sua casa e semeia outra quando um herói a colhe. O aldeão trabalha a terra com uma enxada para semear; a erva aparece como um broto até crescer, e só a erva crescida é colhida. Os heróis levam consigo as ervas que colhem, até 3, e mastigam uma quando estão feridos: ela recupera 20 PV, metade de uma poção. Uma vez por dia, ao anoitecer ou à noite (pelo relógio do jogo, mesmo quando o dia e a noite não são mostrados), um aldeão sem mais nada para fazer pode ir a uma Estalagem ou um Templo prontos a até 100 casas de onde mora, ficar uns 12 segundos na porta e deixar 3 de ouro no caixa, por uma cerveja na estalagem ou como oferenda no templo; os coletores levam esse ouro ao castelo como o de qualquer outro caixa. Os aldeões também abrem estradas: um de cada vez, ligam cada prédio que nenhuma estrada alcança, o mais perto de casa primeiro, às estradas junto ao castelo, até todo prédio ter a sua. |
-| **Entreposto comercial** | 320g | 500 | 1 | — | Quantos quiser, cada um mais caro que o anterior, a pelo menos 45 casas do castelo: sua caravana vai ao castelo e volta, e cada viagem de ida e volta rende 0,6o por casa entre o entreposto e o castelo ao seu caixa. Ele precisa de um castelo de nível 2 |
-| **Coletoria** | 280g | 650 | 1 | — | Mantém um coletor próprio: ele mora aqui e traz para cá o que arrecada. Se cair, outro assume o posto após 60s |
+| **Mercado** | 300 | 600 | 3 | 400 → 600 | Rende 30 de ouro × seu nível a cada 72 segundos de tempo de jogo |
+| **Ferraria** | 200 | 900 | 3 | 300 → 500 | Os heróis compram armas e armaduras aqui |
+| **Biblioteca** | 250 | 750 | 3 | 400 → 600 | As pesquisas daqui deixam os heróis mais fortes. Um herói cujo atributo principal não é a inteligência ganha a mesma quantidade de inteligência a cada estudo |
+| **Estalagem** | 120 | 600 | 3 | 200 → 350 | Mais lugar para os heróis descansarem |
+| **Templo** | 220 | 750 | 3 | 300 → 450 | Cura heróis feridos por perto, mais a cada nível. Um herói pode pagar 8 de ouro por uma bênção: um escudo de 15% da vida dele por 120s |
+| **Armazém** | 260 | 700 | 3 | 350 → 500 | Deixa novas construções 5% mais baratas por nível, até 30% |
+| **Casa da vila** | 100 | 500 | 1 | — | Aldeões moram aqui. Eles plantam ervas e fazem estradas |
+| **Entreposto comercial** | 320 | 500 | 1 | — | Cada ida e volta da caravana até o castelo põe no caixa 0,6 de ouro por casa. A pelo menos 45 casas do castelo, quantos quiser. Precisa de um castelo de nível 2 |
+| **Coletoria** | 280 | 650 | 1 | — | Tem um coletor de impostos próprio, que traz o ouro para cá. Se ele morrer, outro chega depois de 60s |
 
-### Construções Defensivas
+**Aldeões**
 
-| Construção | Custo | HP | Nível Máx | Custo de Melhoria | Descrição |
+- Cada um planta uma erva ao lado da casa e planta outra quando um herói a colhe. Só dá para colher uma erva crescida
+- Os heróis levam até 3 ervas e comem uma quando estão feridos. Ela recupera 20 PV, metade de uma poção
+- Um aldeão por vez sai para fazer uma estrada de uma construção sem estrada até as estradas do castelo, começando pela construção mais próxima
+- Uma vez por dia, ao anoitecer ou à noite, um aldeão sem nada para fazer pode ir a uma Estalagem ou a um Templo prontos a até 100 casas e deixar 3 de ouro no caixa. Os coletores de impostos também trazem esse ouro para casa
+
+### Construções defensivas
+
+| Construção | Custo (ouro) | PV | Nível Máx | Custo de Melhoria (ouro) | Descrição |
 |------------|-------|-----|-----------|-------------------|-----------|
-| **Torre de Flechas** | 250g | 150 | 3 | 300g → 500g | Ataca automaticamente inimigos em um raio de 20 tiles, 2 a mais para cada nível acima do 1 (dano 16 + 8 × (Nv − 1)) |
-| **Muralha** | 90g | 1400 | 2 | 140g | Trecho de muralha: barato e muito resistente. Trechos e portões ficam rentes em fileiras, e cada trecho custa o mesmo |
-| **Portão** | 160g | 1000 | 2 | 220g | A passagem por uma muralha: a gente da coroa passa por ela, os monstros não. Um portão fica em um trecho reto de muralha, nunca em um canto. O povo da coroa o encontra de qualquer lugar: sai por ele mesmo que esteja do outro lado da vila, e contorna uma vila murada que esteja no caminho. |
-| **Torre Mágica Real** | 240g | 700 | 1 | — | Leva os feitiços reais da coroa: podem ser lançados a até 40 casas dela, como a até 60 casas do castelo |
-| **Taverna** | 160g | 600 | 1 | — | Os heróis passam aqui as horas de folga: 12o, e depois batem 25% mais forte por 60s |
-| **Casa de banhos** | 140g | 500 | 1 | — | Os heróis passam aqui as horas de folga: 10o por 30% da saúde, e veneno, lentidão e fraqueza são lavados |
-| **Arena** | 260g | 900 | 1 | — | Os heróis lutam aqui nas horas de folga: 25o por 30 de experiência e 1 de renome para o reino. Requer o castelo no nível 2 |
-| **Instituto de Feitiços** | 320g | 700 | 3 | 480g → 720g | Aqui se pesquisam os feitiços. Um herói de nível 3 ou mais, de qualquer classe, vem aprender cada um para o qual tenha inteligência e ouro. No primeiro nível pesquisam-se dois feitiços, e mais um a cada nível seguinte. Requer o castelo no nível 2 |
-| **Torre de geada** | 200g | 600 | 1 | — | Deixa lentos os monstros a até 8 casas por 8s, a cada 6s. Não fere nenhum |
-| **Farol de aviso** | 150g | 500 | 1 | — | Enxerga a 30 casas. Uma bandeira de defesa ou de alerta a até 12 casas atrai mais os heróis. Não atira |
-| **Altar de purificação** | 180g | 450 | 1 | — | Lava veneno, lentidão e fraqueza dos heróis a até 7 casas, a cada 8s. Não cura saúde |
-| **Salão anão** | 320g | 900 | 1 | — | Anões vêm para cá. Sem nada pra fazer, descem numa masmorra que a coroa conhece, cavam um forte junto da escada, mobiliam e erguem forjas; descansar lá os cura. O que forjam é comprado aqui ou de qualquer anão. Requer o castelo no nível 2 |
-| **Bosque druida** | 280g | 700 | 1 | — | Druidas vêm para cá. Sem nada pra fazer, plantam mudas, arbustos e flores no terreno aberto em volta do bosque; uma muda cresce até virar um carvalho jovem. Requer o castelo no nível 2 |
+| **Torre de Flechas** | 250 | 150 | 3 | 300 → 500 | Atira em inimigos a até 20 casas, mais 2 para cada nível acima do 1 (dano 16 + 8 × (Nv − 1)) |
+| **Muralha** | 90 | 1400 | 2 | 140 | Um trecho de muralha, barato e muito resistente. Todos os trechos custam o mesmo |
+| **Portão** | 160 | 1000 | 2 | 220 | Sua gente passa por ele, os monstros não. Fica em um trecho reto de muralha, não em um canto |
+| **Torre Mágica Real** | 240 | 700 | 1 | — | Você pode lançar feitiços reais a até 40 casas dela. Qualquer reino pode construí-la |
+| **Taverna** | 160 | 600 | 1 | — | Um herói de folga paga 12 de ouro e bate 25% mais forte por 60s |
+| **Casa de banhos** | 140 | 500 | 1 | — | Um herói de folga paga 10 de ouro, recupera 30% da vida e perde veneno, lentidão e fraqueza |
+| **Arena** | 260 | 900 | 1 | — | Um herói de folga paga 25 de ouro por 30 de experiência, e o reino ganha 1 de renome. Precisa de um castelo de nível 2 |
+| **Instituto de Feitiços** | 320 | 700 | 3 | 480 → 720 | Pesquise aqui feitiços para os heróis aprenderem. Precisa de um castelo de nível 2 |
+| **Torre de geada** | 200 | 600 | 1 | — | A cada 6s, deixa lentos por 8s os monstros a até 8 casas. Não causa dano |
+| **Farol de aviso** | 150 | 500 | 1 | — | Enxerga 30 casas. Bandeiras “Defender” e “Aviso” a até 12 casas dele atraem mais heróis. Não ataca |
+| **Altar de purificação** | 180 | 450 | 1 | — | A cada 8s, tira veneno, lentidão e fraqueza dos heróis a até 7 casas. Não cura |
+| **Salão anão** | 320 | 900 | 1 | — | Anões vêm para cá e vendem equipamento anão. Precisa de um castelo de nível 2 |
+| **Bosque druida** | 280 | 700 | 1 | — | Druidas vêm para cá e plantam no terreno aberto em volta. Precisa de um castelo de nível 2 |
 
-**Muralhas e portões**: Os trechos de muralha e os portões ficam rentes uns aos outros, a 9 casas de distância em qualquer dos eixos, de modo que uma fileira não deixa passagem; qualquer outro edifício mantém seu espaço, e cada trecho custa o mesmo por mais que existam. Com um na mão, arraste no mapa para estender uma fileira (um clique coloca um trecho; cada trecho vai para a grade de muralhas do reino, então ficam sempre alinhados e muralhas começadas separadamente se encontram); as silhuetas mostram a fileira unida como ficará, em vermelho além do que o tesouro alcança, com o preço da fileira, e a ferramenta continua na mão. A passagem de um portão, com três casas de largura atravessando sua muralha, é para a gente da coroa: os monstros procuram caminho como se fosse muralha e precisam derrubar um trecho para entrar. Um trecho é desenhado como muralha lisa conforme os lados em que está unido, com um pilar só onde a muralha termina, vira ou encontra outra, e um portão conforme a direção de sua muralha. Um trecho de muralha não atrai guarda; um portão atrai. Um portão pedido sobre um trecho de muralha de pé toma o lugar dele: o trecho é demolido como qualquer construção, com parte do preço de volta, e o portão sobe no mesmo lugar.
+**O que eles fazem ali**
 
-### Construções Decorativas
+- **Instituto de Feitiços**: você pode pesquisar dois feitiços no primeiro nível e mais um em cada nível seguinte. Qualquer herói de nível 3 ou mais vem aprender os feitiços para os quais tem inteligência e ouro
+- **Salão anão**: anões ociosos descem a uma masmorra que você conhece, cavam um forte junto da escada e constroem forjas. Eles se curam enquanto descansam lá. As forjas fazem o equipamento anão, que qualquer anão também vende
+- **Bosque druida**: druidas ociosos plantam mudas, arbustos e flores. As mudas viram carvalhos jovens
 
-| Construção | Custo | HP | Descrição |
+**Muralhas e portões**
+
+- Arraste no mapa para fazer uma fileira, ou clique para colocar um trecho. A prévia mostra o preço e fica vermelha a partir de onde você não pode pagar
+- Os trechos se encaixam em uma grade de 9 em 9 casas, então não sobra brecha entre eles e muralhas separadas ainda se encontram
+- A passagem de um portão tem três casas de largura. Para os monstros, ela é muralha, e eles precisam quebrar um trecho para entrar
+- Sua gente acha o portão de qualquer lugar, mesmo do outro lado da cidade
+- Você pode colocar um portão sobre um trecho de muralha. O trecho é demolido, parte do preço volta e o portão é construído ali
+- Um portão recebe um guarda. Um trecho de muralha, não
+
+### Construções decorativas
+
+| Construção | Custo (ouro) | PV | Descrição |
 |------------|-------|-----|-----------|
-| **Fonte** | 80g | 300 | Decoração |
-| **Jardim** | 60g | 300 | Decoração |
-| **Campanário** | 70g | 300 | Decoração |
-| **Estrada** | 0g | — | Pintada no chão arrastando o mouse; custo de movimento 1, o mesmo da planície |
+| **Fonte** | 80 | 300 | Decoração |
+| **Jardim** | 60 | 300 | Decoração |
+| **Campanário** | 70 | 300 | Decoração |
+| **Estrada** | 0 | — | Arraste para fazê-la no chão. Custo de movimento 1, o mesmo da planície |
 
 ## Caminhos do castelo
 
-O botão de melhoria do castelo abre o menu do castelo e pausa o jogo: o próximo nível com seu preço e o que traz, cada requisito com uma imagem e se o reino o cumpre, e no nível 2 o caminho (no nível 3 sua especialidade) com uma imagem em cada opção. Escolher uma mostra o que ela faz; **Melhorar** sobe o castelo e toma a opção, **Cancelar** não muda nada, e o jogo segue nos dois casos. O castelo não sobe sem a sua escolha: a melhoria espera até que uma seja escolhida. Com o castelo no nível 2, selecione-o para escolher o caminho do reino. A escolha é para sempre: o primeiro clique em um caminho pergunta de novo, o segundo o escolhe, e um caminho nunca é trocado por outro. Um caminho muda o que os heróis valorizam e quanto as coisas custam, desbloqueia edifícios, heróis, habilidades e pesquisas próprios e dá mais um passo com o castelo no nível 3. Aí o caminho escolhe também uma especialidade, uma das poucas que oferece e para sempre, com os mesmos dois cliques: cada uma dá algo e tem seu preço, e as linhas abaixo dizem as duas coisas. **Comparar caminhos…** no painel do castelo abre uma janela com todos os caminhos lado a lado: o edifício com custo e vida, o que os heróis fazem diferente, o preço, o passo no nível 3 e se pode ser escolhido agora; olhar não custa nada, e escolher um caminho ali são os mesmos dois cliques. A janela continua aberta enquanto o jogo segue, seja o que for selecionado, e pode ser ampliada ou maximizada. Um cartão lista também as habilidades dos heróis do caminho (grátis, com o nível, a espera entre usos e o que cada uma faz), os prédios onde os heróis gastam o próprio ouro, e suas pesquisas e magias reais com o preço para o tesouro e o que cada uma faz.
+No nível 2 do castelo, você escolhe um caminho. No nível 3, uma especialidade desse caminho. As duas escolhas são para sempre.
 
-Os edifícios de um caminho só são construídos nesse caminho, quantos o tesouro pagar: como qualquer outro edifício, cada um custa metade do preço base a mais para cada edifício do mesmo tipo que já está de pé; a lista de construção de uma fase não os esconde. Um guarda invocado não é herói: não ocupa vaga de recrutamento, não abre baús e suas vítimas não pagam ninguém; ele não custa nada ao tesouro e vira pó quando seu tempo acaba ou seu Ossuário cai. Um Necromante tem um esqueleto próprio desde que é recrutado: ele fica enquanto seu mestre viver e morre com ele; se cair antes, o Necromante para e ergue outro. O sabujo de um Guardião das Feras é seu companheiro e também não é herói: não custa nada ao tesouro e fica enquanto seu guardião viver, que chama outro algum tempo depois que um cai.
+- O botão de melhoria do castelo abre o menu do castelo e pausa o jogo. Ele lista o preço, o que o próximo nível traz e o que ainda falta
+- Clique em uma opção para ver o que ela faz. **Melhorar** sobe o nível do castelo e confirma essa opção. **Cancelar** não muda nada. Não dá para melhorar sem escolher
+- **Comparar caminhos…**, no painel do castelo, mostra todos os caminhos lado a lado, com o preço e o passo do nível 3 de cada um. Também lista as habilidades dos heróis, as pesquisas e os feitiços reais
+- Você pode escolher um caminho no painel do castelo ou nessa janela. O primeiro clique pergunta se você tem certeza, o segundo confirma
+- Um caminho muda aquilo a que os heróis dão valor e quanto as coisas custam. Ele libera construções, heróis, habilidades e pesquisas próprios
+- Cada especialidade dá algo e custa algo. As duas coisas estão listadas abaixo
+
+As construções de um caminho só podem ser feitas nesse caminho. Você pode construir quantas puder pagar.
+
+- **Guardas invocados** não são heróis. Não custam nada, não ocupam vaga de recrutamento, não abrem baús, e ninguém é pago pelos abates deles. Eles somem quando o tempo acaba ou o Ossuário cai
+- **Necromante**: sempre tem um esqueleto, que morre junto com o mestre. Se o esqueleto cair antes, o Necromante para e invoca outro
+- **Guardião das Feras**: tem um sabujo que não custa nada e fica enquanto o guardião viver. Se ele cair, o guardião chama outro depois de um tempo
 
 <!-- castle-paths-content:begin (written by tools/path_docs.py from the game's data; do not edit) -->
-- **Guardião** — Uma muralha vale mais que bravata. O Bastião vende poções mais baratas e protege defensores próximos. Heróis ficam mais perto da cidade e preferem recompensas de defesa. *Heróis*: Exploram 20% mais perto de casa e valorizam recompensas de defesa 30% a mais. *Preço*: Expedições demoram mais para se reunir, e recompensas distantes exigem mais ouro. *Com o castelo no nível 3*: O castelo e as torres de flechas sofrem 25% menos dano. *Especialidades (uma, com o castelo no nível 3)*: **Misericórdia** — Dá: Cura das estalagens e do templo +30% · Recuperação dos heróis ao descansar +25%. Preço: Preços das lojas +15%. **Linha de defesa** — Dá: Dano sofrido pelo castelo -25% → -40% · Dano sofrido por torres de flechas -25% → -40% · Prioridade em recompensas de defesa +30% → +60%. Preço: Alcance de exploração dos heróis -20% → -35% · Valor das recompensas de caça -20%.
-- **Ermos** — Muralhas criam joelhos fracos. Erguido no mato, o Acampamento selvagem vende poções e oferece descanso em campo. Heróis vagam mais longe e preferem recompensas de exploração. *Heróis*: Exploram 25% mais longe e valorizam recompensas de exploração 30% a mais. *Preço*: Estalagens e templos da cidade curam mais devagar, e as lojas custam 10% a mais. *Com o castelo no nível 3*: Heróis vagam 50% mais longe do castelo. *Especialidades (uma, com o castelo no nível 3)*: **Trilhas distantes** — Dá: Alcance de exploração dos heróis +50% → +90% · Prioridade em recompensas de exploração +30% → +60%. Preço: Cura das estalagens e do templo -30% → -45%. **Fogo do acampamento** — Dá: Recuperação dos heróis ao descansar +25% · Preços das lojas +10% → 0%. Preço: Alcance de exploração dos heróis +50% → +25%. **A Matilha** — Dá: Vida do companheiro +40%. Preço: Espera para invocar outro companheiro +50%.
-- **Morto-vivo** — Os vivos pechincham; os mortos batem o ponto. O Ossuário mantém até três guardas esqueletos que patrulham e lutam por perto durante um tempo. *Heróis*: Inalterados. Guardas esqueletos não são heróis: sem soldo, sem recompensas, sem vaga em guilda. *Preço*: Heróis vivos se recuperam mais devagar ao descansar. *Com o castelo no nível 3*: Até 5 guardas, cada um durando 50% mais. *Especialidades (uma, com o castelo no nível 3)*: **A Hoste** — Dá: Guardas por ossuário 5 → 7. Preço: Recuperação dos heróis ao descansar -25% → -40%. **A longa vigília** — Dá: Duração dos guardas invocados +50% → +150%. Preço: Parcela de impostos do tesouro -10%.
-- **Ordem** — A virtude é um livro-caixa fechado. A parcela de impostos do tesouro sobe 15%, o Posto de Pedágio cobra taxas das construções vizinhas, e Marechais e Guardas das Estradas mantêm a paz. *Heróis*: Valorizam recompensas de defesa 20% a mais e de exploração 20% a menos. *Preço*: Os heróis dão menos valor a recompensas de exploração. *Com o castelo no nível 3*: A parcela de impostos do tesouro sobe para +25%. *Especialidades (uma, com o castelo no nível 3)*: **O Livro-Razão** — Dá: Parcela de impostos do tesouro +25% → +40%. Preço: Preços das lojas +10%. **A Ronda** — Dá: Prioridade em recompensas de defesa +20% → +50% · Dano sofrido pelo castelo -15% · Dano sofrido por torres de flechas -15%. Preço: Prioridade em recompensas de exploração -20% → -40%.
-- **Bravura** — O sangue compra o que nenhuma prece comprou. Heróis preferem recompensas de caça, expedições se reúnem mais rápido, heróis pagam para treinar no Salão de Guerra nas folgas e a Intendência vende poções. *Heróis*: Valorizam recompensas de caça 30% a mais; expedições esperam 25% menos tempo para se reunir. *Preço*: A parcela de impostos do tesouro cai 10%. *Com o castelo no nível 3*: Heróis valorizam recompensas de caça 50% a mais. *Especialidades (uma, com o castelo no nível 3)*: **Glória** — Dá: Valor das recompensas de caça +50% → +80% · Custo de recompensas distantes -20%. Preço: Parcela de impostos do tesouro -10% → -20%. **A Vanguarda** — Dá: Tempo de espera de reunião da expedição -25% → -50% · Recuperação dos heróis ao descansar +20%. Preço: Prioridade em recompensas de defesa -20%.
-- **Arcano** — Por que sangrar quando o relâmpago obedece? Feitiços reais recarregam 25% mais rápido, o Pináculo fulmina monstros próximos, e Lâminas Arcanas e Adeptos combatem com luz. *Heróis*: Inalterados. *Preço*: O castelo e as torres de flechas sofrem 15% mais dano. *Com o castelo no nível 3*: Feitiços reais recarregam 40% mais rápido. *Especialidades (uma, com o castelo no nível 3)*: **O Conclave** — Dá: Recarga dos feitiços reais -40% → -55%. Preço: Parcela de impostos do tesouro -10%. **As Proteções** — Dá: Dano sofrido pelo castelo +15% → -5% · Dano sofrido por torres de flechas +15% → -5%. Preço: Recarga dos feitiços reais -40% → -30%.
-- **Comércio** — A moeda corre mais depressa que o aço. Caravanas rendem 25% a mais por viagem, lojas custam 10% menos, e Contratos de Frete no Depósito elevam ainda mais o lucro. Escoltas e Caravaneiros seguram as estradas. *Heróis*: Inalterados. *Preço*: Recompensas distantes exigem mais ouro. *Com o castelo no nível 3*: Caravanas pagam 50% a mais por viagem de ida e volta. *Especialidades (uma, com o castelo no nível 3)*: **As Caravanas** — Dá: Rendimento de ida e volta da caravana +50% → +80%. Preço: Preços das lojas -10% → 0%. **O Bazar** — Dá: Preços das lojas -10% → -20% · Parcela de impostos do tesouro +10%. Preço: Rendimento de ida e volta da caravana +50% → +30%.
-- **Tirania** — O medo custa menos que o consentimento. A parcela de impostos do tesouro sobe 25%, o Escritório de Tributos saqueia caixas próximos sem coletor, e Inquisidores e Executores mantêm a cidade calada. *Heróis*: Inalterados. *Preço*: Heróis se recuperam 15% mais devagar ao descansar, e as lojas custam 10% a mais. Éditos e caixas confiscados geram rancor: force um herói demais e ele abandona o reino. *Com o castelo no nível 3*: A parcela de impostos do tesouro sobe para +40%. *Especialidades (uma, com o castelo no nível 3)*: **Extorsão** — Dá: Parcela de impostos do tesouro +40% → +60%. Preço: Recuperação dos heróis ao descansar -15% → -30%. **Mão de Ferro** — Dá: Prioridade em recompensas de defesa +30% · Dano sofrido pelo castelo -15% · Dano sofrido por torres de flechas -15%. Preço: Parcela de impostos do tesouro +40% → +30%.
+- **Guardião**: O Bastião vende poções mais baratas e dá escudo a quem defende por perto. Os heróis ficam mais perto da cidade e gostam mais de recompensas de defesa.
+  - Heróis: Exploram 20% mais perto de casa e gostam 30% mais de recompensas de defesa.
+  - Preço: Expedições demoram mais para se reunir, e recompensas distantes exigem mais ouro.
+  - Com o castelo no nível 3: O castelo e as torres de flechas sofrem 25% menos dano.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **Misericórdia**: Dá: Cura das estalagens e do templo +30% · Recuperação dos heróis ao descansar +25%. Preço: Preços das lojas +15%.
+    - **Linha de defesa**: Dá: Dano sofrido pelo castelo -25% → -40% · Dano sofrido pelas torres de flechas -25% → -40% · Prioridade em recompensas de defesa +30% → +60%. Preço: Alcance de exploração dos heróis -20% → -35% · Prioridade em recompensas de caça -20%.
+- **Ermos**: O Acampamento selvagem fica fora da cidade. Heróis compram poções e descansam nele. Eles vão mais longe e gostam mais de recompensas de exploração.
+  - Heróis: Vão 25% mais longe e gostam 30% mais de recompensas de exploração.
+  - Preço: Estalagens e templos da cidade curam mais devagar, e as lojas custam 10% mais.
+  - Com o castelo no nível 3: Heróis vão 50% mais longe do castelo.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **Trilhas distantes**: Dá: Alcance de exploração dos heróis +50% → +90% · Prioridade em recompensas de exploração +30% → +60%. Preço: Cura das estalagens e do templo -30% → -45%.
+    - **Fogo do acampamento**: Dá: Recuperação dos heróis ao descansar +25% · Preços das lojas +10% → 0%. Preço: Alcance de exploração dos heróis +50% → +25%.
+    - **A Matilha**: Dá: Vida do companheiro +40%. Preço: Espera para invocar outro companheiro +50%.
+- **Morto-vivo**: O Ossuário mantém até três guardas esqueletos. Eles patrulham e lutam por perto durante um tempo.
+  - Heróis: Sem mudança. Guardas esqueletos não são heróis: sem ouro, sem recompensas, sem vaga em guilda.
+  - Preço: Heróis vivos se recuperam mais devagar ao descansar.
+  - Com o castelo no nível 3: Até 5 guardas, cada um durando 50% mais.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **A Hoste**: Dá: Guardas por ossuário 5 → 7. Preço: Recuperação dos heróis ao descansar -25% → -40%.
+    - **A longa vigília**: Dá: Duração dos guardas invocados +50% → +150%. Preço: Parcela de impostos do tesouro -10%.
+- **Ordem**: Você recebe 15% mais impostos. O Posto de Pedágio cobra das construções vizinhas. Você pode recrutar Marechais e Guardas das Estradas.
+  - Heróis: Gostam 20% mais de recompensas de defesa e 20% menos das de exploração.
+  - Preço: Os heróis ligam menos para recompensas de exploração.
+  - Com o castelo no nível 3: O imposto extra sobe para 25%.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **O Livro-Razão**: Dá: Parcela de impostos do tesouro +25% → +40%. Preço: Preços das lojas +10%.
+    - **A Ronda**: Dá: Prioridade em recompensas de defesa +20% → +50% · Dano sofrido pelo castelo -15% · Dano sofrido pelas torres de flechas -15%. Preço: Prioridade em recompensas de exploração -20% → -40%.
+- **Bravura**: Heróis gostam mais de recompensas de caça, e as expedições partem antes. Nas folgas, pagam para treinar no Salão de Guerra. A Intendência vende poções.
+  - Heróis: Gostam 30% mais de recompensas de caça. Expedições esperam 25% menos para se reunir.
+  - Preço: Você recebe 10% menos impostos.
+  - Com o castelo no nível 3: Heróis gostam 50% mais de recompensas de caça.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **Glória**: Dá: Prioridade em recompensas de caça +50% → +80% · Custo de recompensas distantes -20%. Preço: Parcela de impostos do tesouro -10% → -20%.
+    - **A Vanguarda**: Dá: Tempo de espera de reunião da expedição -25% → -50% · Recuperação dos heróis ao descansar +20%. Preço: Prioridade em recompensas de defesa -20%.
+- **Arcano**: Feitiços reais recarregam 25% mais rápido. O Pináculo ataca monstros próximos. Você pode recrutar Lâminas Arcanas e Adeptos.
+  - Heróis: Inalterados.
+  - Preço: O castelo e as torres de flechas sofrem 15% mais dano.
+  - Com o castelo no nível 3: Feitiços reais recarregam 40% mais rápido.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **O Conclave**: Dá: Recarga dos feitiços reais -40% → -55%. Preço: Parcela de impostos do tesouro -10%.
+    - **As Proteções**: Dá: Dano sofrido pelo castelo +15% → -5% · Dano sofrido pelas torres de flechas +15% → -5%. Preço: Recarga dos feitiços reais -40% → -30%.
+- **Comércio**: Caravanas rendem 25% mais por viagem de ida e volta, e as lojas custam 10% menos. Pesquise Contratos de Frete no Depósito para ganhar mais. Escoltas e Caravaneiros protegem as estradas.
+  - Heróis: Inalterados.
+  - Preço: Recompensas distantes custam mais.
+  - Com o castelo no nível 3: Caravanas rendem 50% mais por viagem de ida e volta.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **As Caravanas**: Dá: Rendimento de ida e volta da caravana +50% → +80%. Preço: Preços das lojas -10% → 0%.
+    - **O Bazar**: Dá: Preços das lojas -10% → -20% · Parcela de impostos do tesouro +10%. Preço: Rendimento de ida e volta da caravana +50% → +30%.
+- **Tirania**: Você recebe 25% mais impostos. O Escritório de Tributos esvazia caixas próximos sem esperar um coletor. Você pode recrutar Inquisidores e Executores.
+  - Heróis: Inalterados.
+  - Preço: Heróis se recuperam 15% mais devagar ao descansar, e as lojas custam 10% mais. Éditos e caixas confiscados irritam os heróis. Quem se irrita demais deixa o reino.
+  - Com o castelo no nível 3: O imposto extra sobe para 40%.
+  - Especialidades (uma, no nível 3 do castelo):
+    - **Extorsão**: Dá: Parcela de impostos do tesouro +40% → +60%. Preço: Recuperação dos heróis ao descansar -15% → -30%.
+    - **Mão de Ferro**: Dá: Prioridade em recompensas de defesa +30% · Dano sofrido pelo castelo -15% · Dano sofrido pelas torres de flechas -15%. Preço: Parcela de impostos do tesouro +40% → +30%.
 
-O conteúdo próprio de um caminho: seus edifícios só existem nesse caminho, cada um recruta uma classe de herói própria com uma habilidade ativa, e sua pesquisa é comprada nesses edifícios. Cada herói de um caminho lança sua habilidade desde o nível 1: com metade da força até o nível 3, três quartos a partir do nível 4 e força total a partir do nível 7.
+Cada caminho tem seus próprios edifícios. Cada edifício traz uma classe de herói com uma habilidade ativa, e é lá que se compra a pesquisa do caminho. Esses heróis usam a habilidade desde o nível 1: metade da força até o nível 3, três quartos a partir do 4 e força total a partir do 7.
 
 | Caminho | Seus edifícios | Suas habilidades | Sua pesquisa | Feitiços reais |
 |---|---|---|---|---|
-| **Guardião** | Bastião: 380 de ouro, 1400 PV. Vende poções por 80% do preço padrão. Heróis defendendo a cidade a até 10 casas sofrem apenas 80% de dano. · Recruta Cavaleiro do Escudo (máx 3)<br>Santuário: 320 de ouro, 800 PV. Cura heróis feridos a até 9 casas em 8% da vida a cada 10s · Recruta Hospitalário (máx 3) | Cavaleiro do Escudo — Escudo do Juramento, Juramento do Substituto, Ao Resgate<br>Hospitalário — Prece Curativa | Escudos-torre — Cavaleiro do Escudo: +4 de DEF.<br>Golpe de escudo — Cavaleiro do Escudo: +3 ATQ.<br>Trama protetora — Cavaleiro do Escudo: Escudo do Juramento +20% (limite de 50% dos PV do conjurador); mesma duração, sem acumular.<br>Treino de Baluarte — A aura protetora do Bastião alcança 5 casas a mais.<br>Cirurgia de Campanha — Santuário e Prece Curativa curam 50% a mais.<br>Juramento do curador — Hospitalário: +3 de DEF.<br>Disciplina curativa — Hospitalário: habilidades de cura pessoal +20%; cura coletiva inalterada.<br>Armadura do curador — Hospitalário: +2 DEF. | Mão da Misericórdia (400 de ouro) [Santuário] — Ative e clique em terreno que você já viu: cada herói ferido a até 5 tiles recupera 35% da vida.<br>Guarda Protetora (350 de ouro) [Bastião] — Selecione e clique em terreno explorado: por 30s, heróis a até 5 casas sofrem 40% menos dano. |
-| **Ermos** | Acampamento selvagem: 260 de ouro, 600 PV. Vende poções e permite que heróis descansem fora da cidade. · Recruta Batedor (máx 3)<br>Abrigo das Feras: 280 de ouro, 700 PV. Recruta Guardião das Feras (máx 3) | Batedor — Marca do Caçador<br>Guardião das Feras — Ataque do Falcão, Rastreio de Trilha, Companheiro Animal, Cobertura do Companheiro, Socorro Herbal | Voo certeiro — Batedor: +4 de ATQ.<br>Saber das Trilhas — Heróis exploram 15% mais longe do castelo.<br>Remédios de Ervas — Estalagens e o Templo voltam a curar na velocidade normal.<br>Peles de fera — Guardião das Feras: +3 de DEF.<br>Treino da matilha — Cães, ursos e falcões vivos do Guardião das Feras ganham +2 ATQ enquanto seu mestre viver. Sem invocações extras.<br>Guarda das feras — Guardião das Feras: +3 DEF. | Olho da Floresta (200 de ouro) [Acampamento selvagem] — Selecione e clique a até 100 casas do castelo ou 60 casas de um acampamento selvagem: revela 10 casas e mantém visão clara por 1:20, monstros inclusos.<br>Barreira de Espinhos (300 de ouro) [Abrigo das Feras] — Selecione e clique em terreno explorado: por 40s, monstros a até 5 casas se movem pela metade da velocidade. |
-| **Morto-vivo** | Ossuário: 350 de ouro, 900 PV. Ergue um guarda esqueleto a cada 1:00 (máx. 3). · Recruta Cavaleiro Sepulcral (máx 3)<br>Cripta: 300 de ouro, 750 PV. Recruta Necromante (máx 3) | Cavaleiro Sepulcral — Armadura de Ossos<br>Necromante — Selo do Definhamento, Guarda de Ossos, Dívida da Alma | Couraça imorredoura — Cavaleiro Sepulcral: +4 de DEF.<br>Pacto Sepulcral — Os esqueletos se erguem com 25% mais vida.<br>Vínculo de Medula — Cada Ossuário sustenta 1 guarda adicional.<br>Tomos proibidos — Necromante: +5 de ATQ. | Chamado dos Mortos (300 de ouro) [Ossuário] — Selecione e clique no seu Ossuário: ergue 2 guardas extras acima do limite normal por 2:00. Escolha um ponto: afeta todos a até 3 casas.<br>Véu do Além (300 de ouro) [Cripta] — Selecione e clique em terreno explorado: cada herói e guarda invocado a até 5 casas ganha um escudo de 30% dos seus PV máximos por 24s.<br>Pacto de Morte (150 de ouro) [Cripta] — Selecione e clique em um herói visível: por 2:00, um golpe fatal o deixa de pé com 30% de PV, uma vez. Aciona uma cobrança extra de 300 de ouro do tesouro; se a coroa não puder pagar, ele cai. Escolha um ponto: afeta todos a até 3 casas. |
-| **Ordem** | Chefatura: 320 de ouro, 950 PV. Recruta Marechal (máx 3)<br>Posto de Pedágio: 260 de ouro, 600 PV. Cobra um pedágio de 3 de ouro por cada construção a até 14 casas e deposita no caixa a cada 1:00. · Coletores de impostos depositam os tributos recolhidos aqui, sem precisar carregá-los de volta ao castelo. · Recruta Guarda das Estradas (máx 3) | Marechal — Bloqueio, Ordem de Formar, Ronda de Alarme<br>Guarda das Estradas — Guarda do Comboio | Registros Fiscais — Os caixas das construções comportam 50% mais ouro.<br>Patrulhas das Estradas — Coletores de impostos carregam 50% mais ouro por viagem.<br>Ordens permanentes — Marechal: +3 de ATQ.<br>Treino de besta — Guarda das Estradas: +4 de ATQ. | Selo Protetor (300 de ouro) [Chefatura] — Selecione e clique em uma de suas construções: por 40s, ela sofre 60% menos dano de ataques de monstros. Escolha um ponto: afeta todos a até 3 casas.<br>Rede de Vigia (250 de ouro) [Posto de Pedágio] — Selecione e clique a até 80 casas do castelo ou 40 casas de um posto de pedágio: revela e vigia 8 casas por 1:00, enquanto monstros a até 5 casas sofrem 25% mais dano. |
-| **Bravura** | Salão de Guerra: 340 de ouro, 1000 PV. Heróis podem treinar aqui nas horas de folga: 20 de ouro por 40 EXP. · Recruta Juramentado (máx 3)<br>Intendência: 280 de ouro, 700 PV. Vende poções · Vende suprimentos de assalto por 60 de ouro: os próximos 20 golpes de um herói no muro de uma fortaleza batem 2 vezes mais forte · Recruta Porta-estandarte (máx 3) | Juramentado — Golpe Fendente, Assalto às Muralhas, Frenesi de Sangue<br>Porta-estandarte — Rugido Inabalável | Treinos de Guerra — Heróis ganham 20% mais EXP por abates.<br>Salão de Troféus — Abates rendem 15% mais ouro.<br>Juramento de sangue — Juramentado: +5 de ATQ.<br>Guarda do estandarte — Porta-estandarte: +3 de DEF.<br>Provisão de cerco — Porta-estandartes abastecidos: +25% de dano contra muralhas de fortalezas; cada golpe ainda consome 1 suprimento de assalto. | Bênção do Senhor da Guerra (350 de ouro) [Salão de Guerra] — Selecione e clique em terreno explorado: por 30s, heróis a até 5 casas causam 30% mais dano.<br>Marca de Cerco (300 de ouro) [Intendência] — Selecione e clique em uma fortaleza inimiga descoberta: por 40s, heróis causam 50% mais dano contra ela. Escolha um ponto: afeta todos a até 3 casas. |
-| **Arcano** | Academia: 360 de ouro, 850 PV. Recruta Lâmina Arcana (máx 3)<br>Pináculo: 300 de ouro, 650 PV. Atinge a cada 8s o monstro mais próximo a até 9 casas por 14 · Conduz o Selo do Trovão quando conectado (a até 45 casas do castelo ou de um pináculo conectado). Cada pináculo conectado além do primeiro aumenta o custo do selo em 15%. · Recruta Adepto (máx 3) | Lâmina Arcana — Luz Dilacerante, Passo de Fase, Réplica Rúnica<br>Adepto — Guarda Rúnica | Sintonia Telúrica — Feitiços reais custam 20% menos ouro.<br>Vínculo Rúnico — As habilidades ativas dos heróis ficam prontas 15% mais rápido.<br>Gume rúnico — Lâmina Arcana: +4 de ATQ.<br>Cristal de foco — Adepto: +5 de ATQ. | Carta Estelar (300 de ouro) [Academia] — Selecione e clique em qualquer ponto do mapa, explorado ou não: revela todo o terreno a até 12 casas.<br>Selo do Trovão (350 de ouro) [Pináculo] — Selecione e clique em terreno explorado a até 30 casas de um Pináculo: cada monstro a até 3 casas perde 30% dos PV máximos (10% em chefes nomeados), até o limite de 200. Nunca desfere golpe fatal; o aço termina o serviço.<br>Véu Arcano (200 de ouro) [Academia] — Selecione e clique em um herói visível: concede um escudo equivalente a 50% dos seus PV máximos por 30s. Escolha um ponto: afeta todos a até 3 casas. |
-| **Comércio** | Guilda Mercantil: 360 de ouro, 900 PV. Recruta Escolta (máx 3)<br>Depósito: 280 de ouro, 750 PV. Pesquisa Contratos de Frete: aumenta em 20% o rendimento de cada viagem de caravana. · Caravanas descarregam aqui se ficar mais perto do Entreposto comercial delas do que o castelo, pagando neste caixa por casa percorrida. · Vende poções · Recruta Caravaneiro (máx 3) | Escolta — Guarda da Carga, Marcha Forçada, Serviço de Escolta<br>Caravaneiro — Marca de Rota | Cartas de Comércio — Viagens de ida e volta de caravanas pagam 20% mais ouro.<br>Compras em Atacado — Construções custam 10% menos ouro.<br>Aço contratado — Escolta: +3 de DEF.<br>Calejado pela estrada — Caravaneiro: +3 de DEF.<br>Contratos de Frete — Viagens de ida e volta de caravanas pagam mais 20% de ouro. | Pacto Dourado (200 de ouro) [Guilda Mercantil] — Lançamento instantâneo, sem alvo: por 1:00, seus coletores de impostos, caravanas e a equipe da coroa sofrem 75% menos dano de ataques de monstros.<br>Transferência Urgente (150 de ouro) [Depósito] — Lançamento instantâneo, sem alvo: cada coletor de impostos na estrada teleporta o ouro carregado direto para o tesouro e retoma a rota. O preço é o mesmo, por mais magra que esteja a bolsa. |
-| **Tirania** | Tribunal: 360 de ouro, 1000 PV. Recruta Inquisidor (máx 3)<br>Escritório de Tributos: 300 de ouro, 800 PV. Confisca os caixas de construções a até 12 casas a cada 1:00, enviando 85% direto para o tesouro. · Recruta Executor (máx 3) | Inquisidor — Marca do Pavor, Juramento de Ferro<br>Executor — Veredito das Correntes | Tributo de Ferro — O Escritório de Tributos retém 100% de cada moeda confiscada.<br>Reinado do Medo — O castelo e as torres de flechas sofrem 15% menos dano.<br>Édito de zelo — Inquisidor: +4 de ATQ.<br>Cota pesada — Executor: +4 de DEF. | Édito do Tirano (300 de ouro) [Tribunal] — Lançamento instantâneo, sem alvo: por 40s, o castelo e todas as construções sofrem 40% menos dano de monstros. Heróis descansando curam a apenas 50% do ritmo; sob o édito, ninguém descansa.<br>Leva de Guerra (100 de ouro) [Escritório de Tributos] — Lançamento instantâneo, sem alvo: confisca cada moeda dos caixas de suas construções direto para o tesouro. Pelos 2:00 seguintes, a parcela da coroa nos gastos e saques dos heróis cai para 50% do normal.<br>Marca do Silêncio (250 de ouro) [Tribunal] — Selecione e clique em terreno explorado: por 30s, monstros a até 2 casas causam 50% menos dano e chefes nomeados não podem usar habilidades (chefes se livram da marca mais cedo). |
+| **Guardião** | Bastião: 380 de ouro, 1400 PV. Poções custam 80% do preço normal. Heróis que defendem a cidade a até 10 casas sofrem só 80% do dano. · Recruta Cavaleiro do Escudo (máx 3)<br>Santuário: 320 de ouro, 800 PV. Cura heróis feridos a até 9 casas em 8% da vida a cada 10s · Recruta Hospitalário (máx 3) | Cavaleiro do Escudo — Escudo do Juramento, Juramento do Substituto, Ao Resgate<br>Hospitalário — Prece Curativa | Escudos-torre — Cavaleiro do Escudo: +4 de DEF.<br>Golpe de escudo — Cavaleiro do Escudo: +3 de ATQ.<br>Trama protetora — Cavaleiro do Escudo: Escudo do Juramento +20% (até 50% dos PV do conjurador). Mesma duração, não acumula.<br>Treino de Baluarte — O escudo do Bastião alcança 5 casas a mais.<br>Cirurgia de Campanha — O Santuário e a Prece Curativa curam 50% mais.<br>Juramento do curador — Hospitalário: +3 de DEF.<br>Disciplina curativa — Hospitalário: habilidades de cura próprias +20%. A cura coletiva não muda.<br>Armadura do curador — Hospitalário: +2 de DEF. | Mão da Misericórdia (400 de ouro) [Santuário] — Clique em terreno explorado. Heróis feridos a até 5 casas recuperam 35% dos PV.<br>Guarda Protetora (350 de ouro) [Bastião] — Clique em terreno explorado. Por 30s, heróis a até 5 casas sofrem 40% menos dano. |
+| **Ermos** | Acampamento selvagem: 260 de ouro, 600 PV. Vende poções, e os heróis podem descansar aqui, fora da cidade. · Recruta Batedor (máx 3)<br>Abrigo das Feras: 280 de ouro, 700 PV. Recruta Guardião das Feras (máx 3) | Batedor — Marca do Caçador<br>Guardião das Feras — Ataque do Falcão, Rastreio de Trilha, Companheiro Animal, Cobertura do Companheiro, Socorro Herbal | Voo certeiro — Batedor: +4 de ATQ.<br>Saber das Trilhas — Heróis exploram 15% mais longe do castelo.<br>Remédios de Ervas — Estalagens e templos da cidade voltam a curar na velocidade normal.<br>Peles de fera — Guardião das Feras: +3 de DEF.<br>Treino da matilha — Cães, ursos e falcões do Guardião das Feras ganham +2 de ATQ enquanto ele viver. Sem invocações extras.<br>Guarda das feras — Guardião das Feras: +3 de DEF. | Olho da Floresta (200 de ouro) [Acampamento selvagem] — Clique a até 100 casas do castelo ou 60 de um Acampamento selvagem. Por 1:20, você enxerga 10 casas em volta, inclusive os monstros.<br>Barreira de Espinhos (300 de ouro) [Abrigo das Feras] — Clique em terreno explorado. Por 40s, monstros a até 5 casas andam na metade da velocidade. |
+| **Morto-vivo** | Ossuário: 350 de ouro, 900 PV. Invoca um guarda esqueleto a cada 1:00 (máx. 3). · Recruta Cavaleiro Sepulcral (máx 3)<br>Cripta: 300 de ouro, 750 PV. Recruta Necromante (máx 3) | Cavaleiro Sepulcral — Armadura de Ossos<br>Necromante — Selo do Definhamento, Guarda de Ossos, Dívida da Alma | Couraça imorredoura — Cavaleiro Sepulcral: +4 de DEF.<br>Pacto Sepulcral — Guardas esqueletos têm 25% mais PV.<br>Vínculo de Medula — Cada Ossuário pode manter mais 1 guarda.<br>Tomos proibidos — Necromante: +5 de ATQ. | Chamado dos Mortos (300 de ouro) [Ossuário] — Clique no seu Ossuário para invocar 2 guardas extras por 2:00, mesmo acima do limite. Clique em um ponto. Afeta todos a até 3 casas.<br>Véu do Além (300 de ouro) [Cripta] — Clique em terreno explorado. Cada herói e guarda invocado a até 5 casas ganha um escudo de 30% dos PV máximos por 24s.<br>Pacto de Morte (150 de ouro) [Cripta] — Clique em um herói visível. Por 2:00, um golpe fatal deixa o herói com 30% dos PV. Quando isso acontece, você paga mais 300 de ouro. Se não puder pagar, o herói morre. Clique em um ponto. Afeta todos a até 3 casas. |
+| **Ordem** | Chefatura: 320 de ouro, 950 PV. Recruta Marechal (máx 3)<br>Posto de Pedágio: 260 de ouro, 600 PV. A cada 1:00, põe no caixa 3 de ouro por construção a até 14 casas. · Coletores de impostos podem entregar o dinheiro aqui, sem voltar ao castelo. · Recruta Guarda das Estradas (máx 3) | Marechal — Bloqueio, Ordem de Formar, Ronda de Alarme<br>Guarda das Estradas — Guarda do Comboio | Registros Fiscais — Os caixas das construções comportam 50% mais ouro.<br>Patrulhas das Estradas — Coletores de impostos carregam 50% mais ouro por viagem.<br>Ordens permanentes — Marechal: +3 de ATQ.<br>Treino de besta — Guarda das Estradas: +4 de ATQ. | Selo Protetor (300 de ouro) [Chefatura] — Clique em uma construção sua. Por 40s, ela sofre 60% menos dano de monstros. Clique em um ponto. Afeta todos a até 3 casas.<br>Rede de Vigia (250 de ouro) [Posto de Pedágio] — Clique a até 80 casas do castelo ou 40 de um Posto de Pedágio. Por 1:00, você enxerga 8 casas em volta, e monstros a até 5 casas sofrem 25% mais dano. |
+| **Bravura** | Salão de Guerra: 340 de ouro, 1000 PV. Heróis treinam aqui nas folgas: 20 de ouro por 40 XP. · Recruta Juramentado (máx 3)<br>Intendência: 280 de ouro, 700 PV. Vende poções · Suprimentos de assalto, 60 de ouro: os próximos 20 golpes do herói no muro de uma fortaleza causam 2 vezes o dano · Recruta Porta-estandarte (máx 3) | Juramentado — Golpe Fendente, Assalto às Muralhas, Frenesi de Sangue<br>Porta-estandarte — Rugido Inabalável | Treinos de Guerra — Heróis ganham 20% mais XP por abates.<br>Salão de Troféus — Abates dão 15% mais ouro.<br>Juramento de sangue — Juramentado: +5 de ATQ.<br>Guarda do estandarte — Porta-estandarte: +3 de DEF.<br>Provisão de cerco — Porta-estandartes com suprimentos de assalto: +25% de dano nos muros de fortalezas. Cada golpe ainda gasta 1. | Bênção do Senhor da Guerra (350 de ouro) [Salão de Guerra] — Clique em terreno explorado. Por 30s, heróis a até 5 casas causam 30% mais dano.<br>Marca de Cerco (300 de ouro) [Intendência] — Clique em uma fortaleza inimiga já descoberta. Por 40s, heróis causam 50% mais dano a ela. Clique em um ponto. Afeta todos a até 3 casas. |
+| **Arcano** | Academia: 360 de ouro, 850 PV. Recruta Lâmina Arcana (máx 3)<br>Pináculo: 300 de ouro, 650 PV. A cada 8s, causa 14 de dano ao monstro mais próximo a até 9 casas · Conecta a até 45 casas do castelo ou de um pináculo conectado. Só pináculos conectados lançam o Selo do Trovão. Cada um além do primeiro deixa o selo 15% mais caro. · Recruta Adepto (máx 3) | Lâmina Arcana — Luz Dilacerante, Passo de Fase, Réplica Rúnica<br>Adepto — Guarda Rúnica | Sintonia Telúrica — Feitiços reais custam 20% menos ouro.<br>Vínculo Rúnico — As habilidades ativas dos heróis recarregam 15% mais rápido.<br>Gume rúnico — Lâmina Arcana: +4 de ATQ.<br>Cristal de foco — Adepto: +5 de ATQ. | Carta Estelar (300 de ouro) [Academia] — Clique em qualquer ponto do mapa, explorado ou não, para revelar o terreno a até 12 casas.<br>Selo do Trovão (350 de ouro) [Pináculo] — Clique em terreno explorado a até 30 casas de um Pináculo. Monstros a até 3 casas perdem 30% dos PV máximos (10% em chefes), até 200. Nunca mata: o golpe final é dos heróis.<br>Véu Arcano (200 de ouro) [Academia] — Clique em um herói visível para dar a ele um escudo de 50% dos PV máximos por 30s. Clique em um ponto. Afeta todos a até 3 casas. |
+| **Comércio** | Guilda Mercantil: 360 de ouro, 900 PV. Recruta Escolta (máx 3)<br>Depósito: 280 de ouro, 750 PV. Pesquisa Contratos de Frete: caravanas rendem 20% mais por viagem. · Caravanas descarregam aqui se este depósito ficar mais perto do Entreposto comercial do que o castelo. O pagamento, por casa percorrida, entra neste caixa. · Vende poções · Recruta Caravaneiro (máx 3) | Escolta — Guarda da Carga, Marcha Forçada, Serviço de Escolta<br>Caravaneiro — Marca de Rota | Cartas de Comércio — Caravanas rendem 20% mais por viagem de ida e volta.<br>Compras em Atacado — Construções custam 10% menos ouro.<br>Aço contratado — Escolta: +3 de DEF.<br>Calejado pela estrada — Caravaneiro: +3 de DEF.<br>Contratos de Frete — Caravanas rendem mais 20% por viagem de ida e volta. | Pacto Dourado (200 de ouro) [Guilda Mercantil] — Efeito imediato. Por 1:00, coletores de impostos, caravanas e sua equipe sofrem 75% menos dano de monstros.<br>Transferência Urgente (150 de ouro) [Depósito] — Efeito imediato. O ouro que os coletores carregam vai direto para o tesouro, e eles continuam coletando. O preço é o mesmo, mesmo que seja pouco ouro. |
+| **Tirania** | Tribunal: 360 de ouro, 1000 PV. Recruta Inquisidor (máx 3)<br>Escritório de Tributos: 300 de ouro, 800 PV. Esvazia os caixas a até 12 casas a cada 1:00. 85% vai direto para o tesouro. · Recruta Executor (máx 3) | Inquisidor — Marca do Pavor, Juramento de Ferro<br>Executor — Veredito das Correntes | Tributo de Ferro — Todo o ouro confiscado pelo Escritório de Tributos chega ao tesouro.<br>Reinado do Medo — O castelo e as torres de flechas sofrem 15% menos dano.<br>Édito de zelo — Inquisidor: +4 de ATQ.<br>Cota pesada — Executor: +4 de DEF. | Édito do Tirano (300 de ouro) [Tribunal] — Efeito imediato. Por 40s, o castelo e todas as construções sofrem 40% menos dano de monstros, mas heróis descansando se curam a só 50% da velocidade.<br>Leva de Guerra (100 de ouro) [Escritório de Tributos] — Efeito imediato. Todo o ouro dos caixas das construções vai para o tesouro. Pelos 2:00 seguintes, seu imposto sobre gastos e saques dos heróis cai para 50% do normal.<br>Marca do Silêncio (250 de ouro) [Tribunal] — Clique em terreno explorado. Por 30s, monstros a até 2 casas causam 50% menos dano e chefes não usam habilidades. Os chefes se recuperam antes. |
 <!-- castle-paths-content:end -->
 
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Embelezar a cidade
 
-Dezesseis decorações custam 10, 25 ou 50 de ouro cada, a preço fixo. Oito estilos de estrada são gratuitos. Mover, girar e recolorir não custa nada; remover devolve metade do preço pago, arredondado para baixo por item.
+Há 16 decorações com preço fixo de 10, 25 ou 50 de ouro. Poste com lanterna e pombal custam 10; carroça da colheita e esfera armilar de latão, 25. Essas quatro podem virar para quatro lados. Os oito estilos de estrada são grátis, e mover, girar e recolorir também. Remover devolve metade do preço, arredondado para baixo.
 
-Decoração: sem serviços, colisão, renda ou bônus de combate, mas cada peça enxerga um pouco ao redor. Mover e girar é grátis.
+Decorações são só enfeite. Não bloqueiam nada nem dão renda ou força, mas cada uma enxerga um pouco ao redor. Mover e girar é grátis.
 
-Fontes, jardins e campanários aparecem com ícone e preço em Embelezamento da cidade → Decorações. Selecioná-los usa a colocação normal de edifícios e preserva efeitos, preço e regras de desbloqueio. A estrada padrão fica em Estradas gratuitas.
+Fontes, jardins e campanários ficam em Embelezamento da cidade → Decorações, com ícone e preço. Coloque-os como qualquer construção. Funções, preços e desbloqueios são os mesmos. A estrada padrão fica em Estradas gratuitas.
 
-Escolha uma decoração para posicioná-la, ou arraste e solte para pintar estradas. Use Selecionar → Mover para reposicionar objetos colocados. R gira, Esc cancela, Delete remove a decoração selecionada e Ctrl+Z / Ctrl+Y desfazem ou refazem estilos de estrada sem apagar estradas novas. O editor de mapas compartilha essas ferramentas; decorações colocadas no editor não têm reembolso.
+Escolha uma decoração e clique para colocá-la. Para estradas, arraste e solte. Segure o botão direito e arraste para mover a tela a qualquer momento. Selecionar → Mover muda algo de lugar. R gira, Esc cancela, Delete remove a decoração selecionada. Ctrl+Z / Ctrl+Y desfazem ou refazem estilos de estrada, mas as estradas novas ficam. O editor de mapas tem as mesmas ferramentas. Decorações do autor não têm reembolso.
 
-Estilos gratuitos de estrada mantêm a velocidade padrão. Arraste e solte para pintar; limpar o estilo preserva a estrada. O piso acompanha declives e relevos do terreno.
+Os estilos de estrada são grátis e não mudam a velocidade. Arraste e solte para pintar. Limpar o estilo mantém a estrada. As estradas acompanham o relevo.
 
-O losango verde indica uma entrada ligada ao castelo por estrada. O amarelo indica acesso a pé. Um trecho contínuo fica verde se levar ao castelo.
+Losango verde: a entrada está ligada ao castelo por estrada. Amarelo: heróis chegam a pé. Uma estrada nova fica verde se levar ao castelo.
 
-↺ Últimos 6 tipos construídos · ★ 6 tipos mais solicitados nesta partida
+↺ Os últimos 6 tipos construídos · ★ Os 6 tipos que você mais constrói nesta partida
 
 | Decorações | Ouro |
 | --- | --- |
@@ -228,8 +350,6 @@ O losango verde indica uma entrada ligada ao castelo por estrada. O amarelo indi
 
 Estradas gratuitas: Terra batida, Cascalho, Pedras arredondadas, Lajes, Tijolos vermelhos, Piso claro, Pedras com grama, Passarela de madeira.
 <!-- town-beautification:end -->
-
-**Alquimista · Guilda de alquimia** — 230 Ouro, HP 750, Lv.2 → 320, Lv.3 → 480. Alcance de 8 casas. Prioriza remover somente veneno dos aliados. Veneno em raio 2, até 8 inimigos por 5s a 4 PV/s. Até 6 frascos, 30 de ouro cada no mercado ou guilda. Veneno em chefes tem limite; sem estoque ainda lança agulhas.
 
 ## Leia também
 

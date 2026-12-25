@@ -5,7 +5,7 @@ description: "Dove serve il tuo aiuto?"
 
 ## Dove serve il tuo aiuto?
 
-Inizia con una caserma e una bandiera di esplorazione. Scegli la domanda più vicina alla situazione del tuo regno.
+Tu costruisci la città. Gli eroi decidono da soli dove andare. Se è la tua prima partita, inizia dal tutorial. Poi cerca qui sotto la tua domanda.
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
@@ -39,4 +39,4 @@ Inizia con una caserma e una bandiera di esplorazione. Scegli la domanda più vi
 - **[Come creo una mappa giocabile?](development/editors.md)** · Editor di mappe e campagne
 - **[Come provo la prima missione?](development/creator-tutorial.md)** · Tutorial del creatore
 - **[Perché non vedo le modifiche?](development/plugins.md)** · Sviluppo plugin
-- **[Come cambio lingua?](development/i18n.md)** · Internazionalizzazione
+- **[Come cambio lingua?](development/i18n.md)** · Localizzazione

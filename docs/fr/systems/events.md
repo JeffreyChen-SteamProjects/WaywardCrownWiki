@@ -5,11 +5,7 @@ description: "Quelle décision peut attendre ?"
 
 ## Quelle décision peut attendre ?
 
-1. Les décisions en attente en haut, puis les annales du royaume. Filtrez par sujet ci-dessus, ou appuyez sur N pour les événements du royaume et J pour le journal. Accomplir les tâches obligatoires
-
-2. Le royaume a déclenché une pression active. Ouvrez l'onglet Royaume (K) ou la Chronique pour en connaître la cause, la parade et le temps restant.
-
-3. Vos héros ont découvert un site ancien. Sélectionnez-le (ou consultez la Chronique) pour voir vos options et leurs coûts. Rien n'est prélevé avant votre décision, et l'ignorer ne coûte rien.
+Mettez en pause et ouvrez la page Décisions (N). Regardez laquelle expire en premier et ce qui se passe si vous l'ignorez. Mettez de côté l'or qu'il faut pour défendre la ville avant de payer quoi que ce soit.
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
@@ -17,34 +13,39 @@ description: "Quelle décision peut attendre ?"
 
 </nav>
 
+1. Appuyez sur C pour la Chronique, N pour la page Décisions et J pour le journal.
+
+2. Quand votre royaume est sous pression, l'onglet Royaume (K) et la Chronique montrent la cause, comment y répondre et le temps restant.
+
+3. Quand vos héros découvrent un site ancien, sélectionnez-le pour voir vos choix et leur prix. Vous ne payez rien avant d'avoir choisi, et l'ignorer est gratuit.
+
 ## Stratégies d'adaptation
 
 :::tip[Événements de menace]
-- Maintenez en permanence une défense composée de Gardes et de Tours à flèches
-- Pendant les événements d'invasion, assurez-vous d'avoir suffisamment de puissance de combat autour du Château
-- Envoyez des expéditions de primes pour détruire les Nids de dragons et les Guildes rebelles le plus rapidement possible
-- Les deux sont indiqués sur la carte dès leur apparition : cliquez dessus pour voir leurs points de vie, et mettez-y une prime « Tuer » pour envoyer des héros les raser
+- Ayez toujours quelques Gardes et Tours à flèches
+- Pendant une invasion, ayez assez de combattants près du château
+- Détruisez vite un Nid de dragons ou une Guilde rebelle. Les deux sont marqués sur la carte dès qu'ils apparaissent. Cliquez dessus pour voir leurs PV, et posez-y une prime « Tuer »
 :::
 
 :::tip[Tirer parti des événements bénéfiques]
-- Pendant l'XP doublée, faites combattre vos héros autant que possible pour monter en niveau
-- Pendant la Frénésie de construction, profitez-en pour vous étendre
-- Pendant la Vague de recrutement, assurez-vous d'avoir suffisamment de bâtiments de recrutement en place
+- XP doublée : posez des primes pour que vos héros se battent et gagnent des niveaux
+- Frénésie de construction : construisez ce que vous aviez remis à plus tard
+- Vague de recrutement : ayez assez de bâtiments qui recrutent
 :::
 
 ## Jour, nuit et météo
 
-Une partie libre peut commencer avec le jour qui tourne, avec la météo, ou avec les deux ; chacun se coche à part, et aucun n'est un événement : il n'y a rien à quoi répondre.
+En Mode bac à sable, vous pouvez activer le jour et la nuit, la météo, ou les deux. Ce ne sont pas des événements : il n'y a rien à décider.
 
-- **Une journée** dure 8, 12 ou 16 minutes de jeu, au choix : aube, jour, crépuscule et nuit. La barre du haut indique le jour, son moment et le temps, et son infobulle dit ce qui vient ensuite et quand. La prévision est toujours ce qui arrive.
-- **La pluie et l'orage** arrêtent quiconque marche hors des routes, héros ou monstre, un tour sur dix au plus. Sur les routes, on avance au sec.
-- **La neige** est fréquente en pays froid, là où le sol est surtout enneigé, et rare en pays tempéré ; elle ne tombe jamais sur un désert ni sur un marais. Elle vient d'un ciel couvert, jamais juste après un ciel dégagé ou un orage, et aucun orage ne la suit directement. Comme la pluie, elle arrête quiconque marche hors des routes un tour sur dix au plus (les routes sont tassées par le passage), et la plus forte chute raccourcit de 8 % ce que voient héros et bâtiments ; la brume en retire jusqu'à 15 %. Les flocons descendent sans bruit sur la carte sous une lumière pâle et froide, et le journal note quand elle commence.
-- **La neige tient.** Tant qu'elle tombe, la neige s'accumule au sol : la plus forte chute le couvre en 4 minutes environ et, une fois arrêtée, elle fond en 8 minutes environ, trois fois plus lentement en pays froid. Une couche mince reste en plaques qui s'étendent jusqu'à former un manteau ; l'eau ne blanchit jamais, et les routes piétinées à peine. Bâtiments, château, camps ennemis, décors et arbres portent de la neige sur le dessus ; ceux qui marchent, non. Ce n'est qu'une image : elle ne change rien au jeu et est enregistrée avec la partie.
-- **La brume et la nuit** raccourcissent d'un quart au plus ce que voient héros et bâtiments, neige comprise. Près du château et des bâtiments du royaume, les fenêtres sont éclairées et la nuit ne retire rien ; un archer ne voit jamais moins loin qu'il ne tire.
-- **Le vent** retire un dixième des dégâts des flèches, carreaux et javelots. Les sorts ne sont pas emportés.
-- **Une tempête de sable ou un brouillard épais** prend la place de la météo là où il règle la même chose : les deux ne s'additionnent jamais.
-- **Les monstres ont leurs heures.** Squelettes, zombies, spectres, cultistes, araignées et rats sont lents le jour ; gobelins, orques, bandits, harpies et fantassins de la légion, la nuit. Trolls, loups et le dragon n'en ont pas.
-- **Vu pour la dernière fois.** Un monstre qui sort de la vue de votre royaume laisse un point d'interrogation qui s'estompe là où il a été vu pour la dernière fois. C'est une marque, pas le monstre : elle disparaît quand il est revu ou que l'endroit est regardé.
+- **Une journée** dure 8, 12 ou 16 minutes : aube, jour, crépuscule et nuit. La barre du haut montre le jour, le moment de la journée et la météo. Son infobulle dit ce qui vient ensuite et quand, et elle ne se trompe jamais.
+- **La pluie et les orages** font perdre aux héros et aux monstres hors des routes jusqu'à un tour sur dix. Les routes ne changent pas.
+- **La neige** ralentit les héros et les monstres hors des routes comme la pluie. Quand elle est la plus forte, les héros et les bâtiments voient 8 % moins loin (jusqu'à 15 % dans la brume). Elle est fréquente en pays froid, rare en pays tempéré, et ne tombe jamais dans les déserts ni les marécages.
+- **La neige au sol** ne change que l'aspect de la carte.
+- **La brume et la nuit** réduisent la vue d'un quart au plus, chute de neige comprise. La nuit n'a pas d'effet près du château et de vos bâtiments. Les archers voient toujours aussi loin qu'ils tirent.
+- **Le vent** retire un dixième des dégâts des flèches, des carreaux et des javelots. Les sorts ne changent pas.
+- **Une tempête de sable ou un brouillard épais** remplace la météo quand les deux changent la même chose. Les effets ne s'ajoutent pas.
+- **Les heures des monstres** : squelettes, zombies, spectres, cultistes, araignées et rats sont lents le jour. Gobelins, orques, bandits, harpies et fantassins de la légion sont lents la nuit. Les trolls, les loups et le dragon ne changent pas.
+- **Vu pour la dernière fois** : quand un monstre sort de votre vue, un point d'interrogation qui s'efface reste là où il a été vu. Il disparaît quand vous revoyez le monstre ou regardez l'endroit.
 
 ## Règles de déclenchement
 
@@ -53,207 +54,362 @@ Une partie libre peut commencer avec le jour qui tourne, avec la météo, ou ave
 | Période de grâce initiale | Environ 5 minutes |
 | Intervalle de vérification | Toutes les minutes |
 | Probabilité de déclenchement | 60 % |
-| Temps de recharge | Environ 2 minutes |
+| Attente entre deux événements | Environ 2 minutes |
+
+Dans les tableaux ci-dessous, un événement de poids 2 a deux fois plus de chances de venir qu'un événement de poids 1. Un événement de poids 0 ne vient jamais de lui-même.
 
 ## Événements de menace
 
-Ces événements exercent une pression sur le joueur pendant leur durée et nécessitent une réponse active.
+Ceux-ci nuisent à votre royaume.
 
 | Événement | Durée | Poids | Effet |
 |-----------|-------|-------|-------|
-| **Invasion de monstres** | 50 s | 2 | Les ennemis déferlent sur le château ! |
-| **Peste** | 40 s | 0 | Tous les héros subissent des dégâts périodiques |
-| **Lune de sang** | 70 s | 2 | Les ennemis deviennent plus forts et plus agressifs |
-| **Assaut des morts-vivants** | 60 s | 2 | Squelettes et zombies apparaissent près du château |
-| **Raid gobelin** | 50 s | 2 | Les gobelins attaquent les boutiques et volent de l'or |
-| **Réveil du nid de dragons** | 90 s | 1 | Un nid de dragons apparaît et engendre des dragons. Détruisez-le ! |
-| **Nuit maudite** | 60 s | 2 | Ennemis plus rapides, mais 2x XP par kill |
-| **Tremblement de terre** | Instantané | 1 | Les bâtiments et le château subissent de lourds dégâts et les routes sont détruites |
-| **Traître** | Instantané | 1 | Un héros trahit la guilde et devient ennemi ! Le traître est marqué comme d'élite sur la carte. |
-| **Guilde rebelle** | 80 s | 2 | Une guilde hostile apparaît et génère des ennemis. Détruisez-la ! |
-| **Inflation** | 70 s | 1 | Prix des potions et équipements augmentés de 50 % |
-| **Sceau de mana** | 50 s | 1 | Les mages perdent toute leur puissance d'attaque |
-| **Tempête de sable** | 60 s | 2 | Vitesse et dégâts à distance réduits de moitié |
-| **Brouillard épais** | 50 s | 1 | Le brouillard de guerre recouvre la carte, vision réduite |
-| **Infiltration d'espions** | 70 s | 2 | Des vagues d'ennemis déguisés en héros attaquent le château |
-| **Pluie corrosive** | 60 s | 2 | Les bâtiments perdent des PV en continu (environ la moitié de leurs PV max sur toute la pluie), réparation divisée par deux |
-| **Malédiction des âmes** | 60 s | 1 | Les héros tombés se relèvent en zombies ! |
-| **Usure de l'équipement** | Instantané | 1 | Tous les héros perdent 1 palier d'équipement |
-| **Effacement de mémoire** | Instantané | 1 | Tous les héros perdent 2 niveaux ! |
-| **Désertion** | Instantané | 1 | Un cinquième des héros (au moins un) abandonne la guilde ! |
-| **Armes maudites** | 24 s | 2 | Les héros subissent 30 % de dégâts en s'attaquant |
-| **Défi du champion** | Instantané | 2 | Un monstre champion rôde sur vos terres. Dangereux — et très lucratif |
-| **Soulèvement des monstres** | 70 s | 2 | Tout monstre qui apparaît est désormais vétéran ou pire |
+| **Invasion de monstres** | 50 s | 2 | Une foule d'ennemis marche vers le château |
+| **Peste** | 40 s | 0 | Tous les héros perdent des PV en continu |
+| **Lune de sang** | 70 s | 2 | Les ennemis sont plus forts et plus agressifs |
+| **Assaut des morts-vivants** | 60 s | 2 | Des squelettes et des zombies apparaissent près du château |
+| **Raid gobelin** | 50 s | 2 | Des gobelins attaquent les boutiques et volent de l'or |
+| **Nid de dragons** | 90 s | 1 | Un Nid de dragons apparaît. Des dragons en sortent jusqu'à ce que vous le détruisiez |
+| **Nuit maudite** | 60 s | 2 | Les ennemis vont plus vite, mais les tuer donne deux fois plus d'XP |
+| **Tremblement de terre** | Instantané | 1 | Les bâtiments et le château subissent de lourds dégâts, et les routes sont détruites |
+| **Traître** | Instantané | 1 | Un héros au hasard devient un ennemi, marqué comme élite sur la carte |
+| **Guilde rebelle** | 80 s | 2 | Une guilde hostile apparaît et envoie des ennemis jusqu'à ce que vous la détruisiez |
+| **Inflation** | 70 s | 1 | Les potions et l'équipement coûtent 50 % plus cher |
+| **Sceau de mana** | 50 s | 1 | Les mages n'ont plus aucune attaque |
+| **Tempête de sable** | 60 s | 2 | La vitesse de déplacement et les dégâts à distance sont réduits de moitié |
+| **Brouillard épais** | 50 s | 1 | Le brouillard recouvre à nouveau la carte et on voit moins loin |
+| **Infiltration d'espions** | 70 s | 2 | Des ennemis déguisés en héros attaquent le château par vagues |
+| **Pluie corrosive** | 60 s | 2 | Les bâtiments perdent environ la moitié de leurs PV max sur toute la pluie, et les réparations vont deux fois moins vite |
+| **Malédiction des âmes** | 60 s | 1 | Les héros qui meurent reviennent en zombies |
+| **Usure de l'équipement** | Instantané | 1 | Tous les héros perdent 1 rang d'équipement |
+| **Effacement de mémoire** | Instantané | 1 | Tous les héros perdent 2 niveaux |
+| **Désertion** | Instantané | 1 | Un cinquième de vos héros s'en va, au moins un |
+| **Armes maudites** | 24 s | 2 | Quand les héros attaquent, ils subissent eux-mêmes 30 % des dégâts |
+| **Défi du champion** | Instantané | 2 | Un monstre champion rôde sur vos terres. Il est très dangereux et rapporte beaucoup d'or |
+| **Soulèvement des monstres** | 70 s | 2 | Tous les monstres qui apparaissent sont au moins vétérans |
 
 ## Événements bénéfiques
 
-Ces événements accordent des avantages ou des bonus au joueur.
+Ceux-ci vous aident tant qu'ils durent.
 
 | Événement | Durée | Poids | Effet |
 |-----------|-------|-------|-------|
-| **Pluie de trésors** | 30 s | 1 | Des coffres supplémentaires apparaissent sur la carte |
-| **Hausse d'impôts** | 70 s | 1 | Le taux d'imposition passe à 30 % |
-| **Frénésie de construction** | 60 s | 1 | Coûts de construction divisés par deux, réparation doublée |
-| **Bénédiction du temple** | 60 s | 1 | Tous les héros se soignent lentement partout |
-| **XP doublée** | 70 s | 1 | Tous les gains d'XP sont doublés |
-| **Vague de recrutement** | 60 s | 1 | Recrutement doublé, capacité des bâtiments +1 |
-| **Descente du dieu de la guerre** | 60 s | 1 | Tous les héros gagnent +50 % ATQ |
-| **Mur de fer** | 60 s | 1 | Les bâtiments et le château subissent la moitié des dégâts |
+| **Pluie de trésors** | 30 s | 1 | Des coffres en plus apparaissent sur la carte |
+| **Hausse d'impôts** | 70 s | 1 | Le taux d'imposition est de 30 % |
+| **Frénésie de construction** | 60 s | 1 | Construire coûte moitié prix et les réparations vont deux fois plus vite |
+| **Bénédiction du temple** | 60 s | 1 | Tous les héros se soignent lentement, où qu'ils soient |
+| **XP doublée** | 70 s | 1 | Les héros gagnent deux fois plus d'XP |
+| **Vague de recrutement** | 60 s | 1 | Le recrutement va deux fois plus vite, et chaque bâtiment a 1 place de plus |
+| **Descente du dieu de la guerre** | 60 s | 1 | Tous les héros gagnent +50 % d'ATQ |
+| **Mur de fer** | 60 s | 1 | Les bâtiments et le château subissent moitié moins de dégâts |
 | **Ordre de marche** | 50 s | 1 | Tous les héros se déplacent plus vite |
-| **Étoiles porte-bonheur** | 60 s | 1 | Or et XP des ennemis doublés |
-| **Marché noir** | 60 s | 1 | Pas d'impôts, mais équipements -30 % |
-| **Renforts alliés** | 70 s | 1 | Des alliés temporaires de haut niveau rejoignent la lutte |
-| **Bénédiction de la forge** | 60 s | 1 | Équipement de tous les héros +1 palier |
+| **Étoiles porte-bonheur** | 60 s | 1 | Les ennemis donnent deux fois plus d'or et d'XP |
+| **Marché noir** | 60 s | 1 | L'équipement coûte 30 % moins cher, mais vous ne touchez pas d'impôts |
+| **Renforts alliés** | 70 s | 1 | Des alliés de haut niveau se battent pour vous pendant un temps |
+| **Bénédiction de la forge** | 60 s | 1 | Tous les héros gagnent +1 rang d'équipement |
 | **Barrière sacrée** | 60 s | 0 | Les ennemis sont repoussés loin du château |
-| **Sagesse partagée** | 60 s | 1 | 30 % de l'XP gagnée est partagée avec tous |
-| **Distorsion temporelle** | 60 s | 1 | Tous les minuteurs tournent à 2x — y compris les spawns ennemis ! |
+| **Sagesse partagée** | 60 s | 1 | Tous les héros reçoivent 30 % de toute XP gagnée |
+| **Distorsion temporelle** | 60 s | 1 | Tous les comptes à rebours vont deux fois plus vite, l'arrivée des ennemis aussi |
 
 ## Événements instantanés
 
-Prennent effet immédiatement, sans durée.
+Ceux-ci arrivent d'un coup et sont aussitôt finis.
 
 | Événement | Poids | Effet |
 |-----------|-------|-------|
-| **Mutation d'élite** | 1 | Un ennemi aléatoire mute en puissante élite ! Il est marqué comme d'élite sur la carte. |
-| **Héros égaré** | 1 | Un héros de haut niveau arrive depuis les terres sauvages |
-| **Roue de la fortune** | 1 | Un événement aléatoire se déclenche ! |
-| **Éveil du héros** | 1 | Un héros aléatoire s'éveille en héros de façon permanente ! |
-| **Carte au trésor** | 1 | Révèle une zone cachée et génère des coffres précieux |
-| **Destins entrelacés** | 1 | Deux héros aléatoires échangent toutes leurs stats |
-| **Arsenal divin** | 1 | Plusieurs héros reçoivent de l'équipement de palier maximum |
-| **Âge d'or** | 1 | Recevez de l'or en fonction du nombre de bâtiments |
-| **Dispersion** | 1 | Tous les héros sont téléportés à des endroits aléatoires |
-| **Fortification** | 1 | Tous les bâtiments entièrement soignés, PV max +20 % |
-| **Fontaine de vie** | 1 | Tous les héros entièrement soignés, PV max +10 % |
-| **Roulette des stats** | 1 | Les stats de chaque héros sont mélangées |
-| **Brassage des niveaux** | 1 | Les niveaux des héros sont redistribués aléatoirement |
-| **Clone** | 1 | Un héros aléatoire est dupliqué ! |
-| **Accueil des héros** | 1 | Les bardes chantent votre guilde — un afflux de renommée |
+| **Mutation d'élite** | 1 | Un ennemi au hasard devient une élite puissante, marquée comme élite sur la carte |
+| **Héros égaré** | 1 | Un héros de haut niveau arrive des terres sauvages et vous rejoint |
+| **Roue de la fortune** | 1 | Un autre événement au hasard arrive |
+| **Éveil du héros** | 1 | Un héros au hasard s'éveille pour de bon |
+| **Carte au trésor** | 1 | Une zone cachée se découvre, avec de riches coffres |
+| **Destins noués** | 1 | Deux héros au hasard échangent toutes leurs stats |
+| **Arsenal divin** | 1 | Plusieurs héros reçoivent de l'équipement du meilleur rang |
+| **Âge d'or** | 1 | Vous recevez de l'or pour chacun de vos bâtiments |
+| **Dispersion** | 1 | Tous les héros sont téléportés au hasard sur la carte |
+| **Fortification** | 1 | Tous les bâtiments sont entièrement réparés et gagnent +20 % de PV max |
+| **Fontaine de vie** | 1 | Tous les héros retrouvent tous leurs PV et gagnent +10 % de PV max |
+| **Roulette des stats** | 1 | Les stats de chaque héros sont redistribuées au hasard |
+| **Brassage des niveaux** | 1 | Les niveaux de tous les héros sont redistribués au hasard |
+| **Clone** | 1 | Un héros au hasard est copié |
+| **Accueil des héros** | 1 | Votre guilde gagne beaucoup de renommée |
 
 ## Événements de structure
 
-Font apparaître des structures persistantes sur la carte.
+Ceux-ci placent quelque chose sur la carte tant qu'ils durent. Nid de dragons et Guilde rebelle, plus haut, aussi.
 
 | Événement | Durée | Effet |
 |-----------|-------|-------|
-| **Réveil du nid de dragons** | 90 s | Un nid de dragons apparaît et engendre des dragons. Détruisez-le ! |
-| **Guilde rebelle** | 80 s | Une guilde hostile apparaît et génère des ennemis. Détruisez-la ! |
-| **Ruines antiques** | 90 s | Des ruines apparaissent. Le premier arrivé remporte les récompenses ! |
-| **Faille dimensionnelle** | 60 s | Des portails apparaissent et téléportent aléatoirement les héros |
+| **Ruines antiques** | 90 s | Des ruines apparaissent. Le premier arrivé reçoit une récompense |
+| **Faille dimensionnelle** | 60 s | Des portails apparaissent et téléportent les héros au hasard |
 
 ## Groupes d'événements
 
-Une carte, une campagne ou un niveau peut activer n'importe lequel des cinq groupes d'événements dans l'éditeur. Chaque groupe ajoute les événements ci-dessous aux événements habituels, avec le même tirage et au même rythme, et une offre que tu refuses ou ignores ne coûte jamais rien. Survole un groupe dans l'éditeur pour voir ses événements.
+Une carte, une campagne ou un niveau peut activer dans l'éditeur n'importe lesquels des cinq groupes d'événements. Leurs événements s'ajoutent aux événements habituels, et il n'en arrive pas plus souvent. Passez la souris sur un groupe dans l'éditeur pour voir ses événements.
+
+Ces règles valent pour tous les événements ci-dessous :
+
+- Chaque événement a une carte sur la page Décisions. Elle montre les conditions, le temps restant et ce qui s'est passé jusqu'ici. Ses boutons vous mènent aux lieux et aux personnes que vous avez déjà vus.
+- Si c'est une offre, vous avez 2 minutes pour répondre. Refuser ou ne pas répondre ne coûte rien, et personne ne se venge.
+- Si ce n'est pas une offre, vous êtes seulement prévenu. Vous n'avez rien à faire.
+- L'or que vous avez mis et qui n'est pas dépensé vous revient, même si vous vous retirez, sauf indication contraire ci-dessous.
+- Vous ne pouvez pas ordonner aux héros de participer. Ils décident eux-mêmes, et les combats, les drapeaux et leurs autres tâches passent d'abord.
 
 ## Groupe Économie et services
 
 ### Demande de prêt royal
 
-Avec le groupe « Économie et services » activé, la cour royale d'un royaume voisin peut demander à emprunter dans ton trésor, mais seulement si tu as au moins 400 or. La somme est fixée à l'arrivée de la demande : la moitié de ton trésor, arrondie au multiple de 50 inférieur, entre 200 et 1 000 or. Tu as 2 minutes pour décider. Si tu prêtes, l'or part tout de suite et revient 120 secondes plus tard avec 10 % d'intérêts. Besoin de l'argent plus tôt ? Rappelle le prêt et tu récupères 90 % : au pire, tu perds un dixième. Si tu quittes le niveau avant l'échéance, tu récupères la somme sans intérêts. Refuser ou laisser passer la demande ne coûte rien, et un prêt en cours n'empêche pas les autres événements d'arriver. Sa carte sur la page « Décisions » indique les sommes exactes et les secondes restantes.
+Une cour royale voisine veut vous emprunter de l'or.
+
+- **Quand** : vous avez au moins 400 or.
+- **Montant** : la moitié de votre trésor, arrondie en dessous à un multiple de 50, entre 200 et 1 000 or. Il est fixé quand la demande arrive.
+- **Vous recevez** : l'or prêté après 120 secondes, avec 10 % d'intérêts.
+- **Besoin de l'or plus tôt ?** Rappelez le prêt avant la fin et vous récupérez 90 %. Si vous quittez le niveau avant, vous récupérez tout, sans intérêts.
 
 ### Commande étrangère
 
-Avec le groupe « Économie et services » activé, un acheteur étranger peut passer commande par ton marché, à condition que tu aies un marché terminé et une caravane qui travaille sur une route commerciale reliée à ce marché. Tu as 2 minutes pour accepter. Accepter coûte 150 or d'avance. Tes caravanes remplissent ensuite la commande pendant leurs tournées habituelles : chaque voyage chargé qui part emporte une cargaison et utilise 50 de cet argent, et une cargaison ne compte qu'une fois entièrement déchargée. Fais livrer trois cargaisons en 180 secondes et tu touches 450 or. Si une caravane chargée d'une cargaison est détruite, si le marché tombe, si la route est perdue ou si le temps s'écoule, la commande échoue et tu récupères ce qui n'a pas été dépensé. Tu peux te retirer aux mêmes conditions à tout moment. Refuser est gratuit, et tes revenus de caravane et tes impôts habituels continuent comme avant. Sa carte sur la page « Décisions » indique le marché, la route et combien de cargaisons sont parties et arrivées.
+Un acheteur étranger commande des marchandises à votre marché.
+
+- **Quand** : vous avez un marché terminé, et une caravane qui le dessert sur une route commerciale.
+- **Coût** : 150 or d'avance. Chaque cargaison qui part en utilise 50.
+- **But** : livrer trois cargaisons en 180 secondes. Vos caravanes en portent une à chaque trajet normal. Elle compte une fois entièrement déchargée.
+- **Vous recevez** : 450 or, en plus des revenus de caravane et des impôts habituels.
+- **C'est raté si** une caravane chargée d'une cargaison est détruite, si le marché tombe, si la route est perdue ou si le temps est écoulé. Vous récupérez ce qui n'est pas dépensé. Vous pouvez aussi vous retirer à tout moment, avec le même remboursement.
 
 ### Clinique itinérante
 
-Avec le groupe « Économie et services » activé, une clinique itinérante peut proposer de s'installer près d'une de tes maisons de village quand tu as un héros blessé capable de s'y rendre. Tu as 2 minutes pour choisir. Finance-la pour 120 or et la couronne paie six soins ; ensuite, les héros paient eux-mêmes. Ou laisse-la ouvrir aux frais des patients, ce qui ne te coûte rien : chaque héros paie 20 or de sa propre bourse. Elle soigne deux héros à la fois. Les héros blessés y vont d'eux-mêmes quand rien d'autre ne les retient (un combat, un drapeau, une nuit à l'auberge), et chaque soin dure 5 secondes et rend jusqu'à 60 PV. Un héros touché ou qui part en plein soin récupère ce qu'il a payé. La clinique accueille des patients pendant 180 secondes, puis a jusqu'à 10 secondes pour terminer, et l'argent de la couronne qui reste revient. Refuser est gratuit. Sa carte sur la page « Décisions » liste les patients, et Voir t'y emmène une fois l'endroit découvert.
+Une clinique veut s'installer à côté d'une de vos maisons de village.
+
+- **Quand** : vous avez un héros blessé qui peut y aller.
+- **Votre choix** : payez 120 or pour six soins, et ensuite les héros paient eux-mêmes. Ou laissez les héros payer 20 or chacun dès le début, ce qui ne vous coûte rien.
+- **Soin** : 5 secondes pour regagner jusqu'à 60 PV, deux héros à la fois. Si un héros est frappé ou part avant la fin, le prix est rendu.
+- **Durée** : elle prend des patients pendant 180 secondes, puis a 10 secondes au plus pour finir.
 
 ### Foire des moissons
 
-Avec le groupe « Économie et services » activé, une foire des moissons peut s'installer près d'une de tes maisons de village. Tu es prévenu 20 secondes avant, et elle reste ouverte 120 secondes. Inutile d'envoyer qui que ce soit : les héros blessés, à court de potions ou qui ont envie d'une soirée de détente y vont d'eux-mêmes, tant que rien d'autre ne les retient (un combat, un drapeau, un groupe qu'ils attendent). Elle sert quatre héros à la fois. Chacun se repose 5 secondes et récupère 40 PV gratuitement, achète les potions qui lui manquent au prix habituel (la foire en apporte 24 pour tout son séjour) et paie une soirée de détente s'il en a envie. Un héros qui part avant ne paie rien. Pendant qu'elle est ouverte, tu peux la prolonger une fois de 60 secondes pour 150 or ; les potions ne sont pas réapprovisionnées. Sa carte sur la page « Décisions » indique quand elle ouvre et ferme, qui est aux étals et combien de potions il reste, et Afficher t'y emmène une fois l'endroit découvert.
+Une foire s'installe près d'une de vos maisons de village.
+
+- **Durée** : vous êtes prévenu 20 secondes avant, et elle reste ouverte 120 secondes. Vous pouvez payer 150 or, une seule fois, pour 60 secondes de plus. Les potions ne sont pas réapprovisionnées.
+- **Qui vient** : les héros blessés, à court de potions ou qui veulent une soirée libre. Elle en sert quatre à la fois.
+- **Ils reçoivent** : 5 secondes de repos et 40 PV, gratuitement. Ils achètent les potions qui leur manquent au prix habituel, et paient leur soirée libre s'ils en veulent une. La foire a 24 potions en tout. Un héros qui part plus tôt ne paie rien.
 
 ## Groupe Histoires de héros
 
 ### Guilde rivale en visite
 
-Avec le groupe « Histoires de héros » activé, une petite guilde étrangère peut demander à camper au bord de la carte, à plus de 60 cases de ton château, pour s'attaquer à un coffre exploré ou à un repaire hostile qui n'est pas un objectif de mission et sur lequel tu n'as posé aucune prime. Tu as 2 minutes pour répondre. Trois héros de niveau 1 arrivent, un guerrier, un rôdeur et un mage, avec un budget de 600 or qui couvre déjà leurs frais ; ils ne recrutent jamais personne d'autre et restent 240 secondes. Autoriser l'entrée indépendante est gratuit, et ils gardent ce qu'ils prennent. Coopérer coûte 150 or, versés à leur guilde et jamais remboursés : le butin de cette cible est alors partagé selon le travail, un point par PV retiré à la cible ou à ses gardes et par pièce prise, et la part de tes héros va dans ton trésor. Refuser les tient dehors ; si tu ne réponds pas, ils ne viennent pas non plus et tu ne perds rien. Quand leur temps est écoulé, que leur camp tombe ou qu'ils deviennent hostiles, ils repartent vers la frontière. Sa carte sur la page « Décisions » indique les parts.
+Une petite guilde étrangère demande à camper au bord de la carte, à plus de 60 cases de votre château. Elle vise un coffre exploré ou un repaire hostile qui n'est pas un objectif de mission et ne porte aucune prime de vous.
+
+- **Qui vient** : un guerrier, un rôdeur et un mage, tous de niveau un, avec 600 or à eux. Ils ne recrutent personne d'autre.
+- **Admettre en indépendant** : gratuit. Ils gardent ce qu'ils prennent.
+- **S'associer** : 150 or, jamais remboursés. Le butin de cette cible est partagé selon le travail : un point par PV retiré à la cible ou à ses gardes, et un par pièce prise. La part de vos héros va dans votre trésor.
+- **Durée** : ils restent 240 secondes. Ils partent plus tôt si leur camp tombe ou s'ils deviennent hostiles.
 
 ### Un vieil ami
 
-Avec le groupe « Histoires de héros » activé, un de tes héros peut demander à faire venir un vieil ami de la même classe pour s'attaquer à un repaire hostile exploré qui n'est pas un objectif de mission et n'a pas de prime. Tu as 2 minutes pour répondre. Financer réserve 200 or pour l'affaire. L'ami entre par la frontière et marche jusqu'à l'endroit où se trouvait ton héros ; une fois qu'ils se retrouvent, une prime « Tuer » de 200 or, que seuls ces deux-là peuvent prendre, est posée sur le repaire. Ils ont 180 secondes à partir de ton paiement et décident eux-mêmes d'y aller ou non. Quand le repaire tombe, chacun est payé sur les 200 or pour les dégâts infligés aux murs et aux gardes et pour les soins qui ont vraiment aidé l'autre ; si les deux ont gagné une part, ton trésor reçoit 100 or. Ensuite, pendant 2 minutes, tu peux inviter l'ami à rejoindre une guilde de sa classe si elle a de la place ; sinon, il rentre chez lui. L'argent non versé revient quand il repart ou rejoint la guilde. Refuser ne coûte rien. La carte se trouve sur la page « Décisions ».
+Un de vos héros veut attaquer un repaire hostile exploré avec un vieil ami de la même classe. Le repaire n'est pas un objectif de mission et n'a pas de prime.
+
+- **Coût** : 200 or, réservés pour ce travail.
+- **Ce qui se passe** : l'ami arrive à pied de la frontière et rejoint votre héros. Un drapeau « Tuer » de 200 or, que seuls ces deux-là peuvent prendre, est alors posé sur le repaire.
+- **Durée** : 180 secondes à partir de votre paiement. Ils décident eux-mêmes d'y aller ou non.
+- **Si le repaire tombe** : les 200 or les paient pour les dégâts aux murs et aux gardes, et pour les soins qui ont aidé l'autre. Si les deux ont gagné une part, votre trésor reçoit 100 or.
+- **Ensuite** : vous avez 2 minutes pour inviter l'ami à rester, si une guilde de sa classe a de la place. Sinon, il rentre à pied.
 
 ### Visite d’apprentis
 
-Avec le groupe « Histoires de héros » activé, un héros de niveau 4 ou plus peut se voir demander de prendre deux apprentis, s'il reste deux lits libres au château ou dans une auberge et que deux coffres explorés se trouvent à 24 cases ou moins du mentor. Tu as 2 minutes pour répondre. Paie 100 or pour le logement, remboursés si aucun apprenti n'atteint jamais son lit, et deux apprentis de niveau 1 de la classe du mentor arrivent par la frontière. Pendant les 180 secondes de l'essai, ils choisissent eux-mêmes leur travail : chacun de ces coffres donne 15 XP et son contenu à celui qui l'ouvre. Rester à côté du mentor n'apprend rien, et le mentor continue comme d'habitude. À la fin de l'essai, tu as 2 minutes pour « Admettre les apprentis éligibles » : ceux qui ont ouvert un coffre, veulent toujours rester et trouvent une place dans une guilde de leur classe. Tous les autres rentrent chez eux, plus tôt si le mentor meurt ou si le logement est perdu. Refuser ou ignorer ne coûte rien. La carte sur la page « Décisions » indique les tâches et l'XP de chaque apprenti.
+On demande à un héros de niveau 4 ou plus de prendre deux apprentis.
+
+- **Quand** : deux lits sont libres au château ou dans une auberge, et deux coffres explorés se trouvent à 24 cases ou moins du maître.
+- **Coût** : 100 or pour le logement. Vous les récupérez si aucun apprenti n'atteint son lit.
+- **Épreuve** : deux apprentis de niveau un, de la classe du maître, ont 180 secondes. Celui qui ouvre un de ces coffres gagne 15 XP et le contenu. Rester à côté du maître n'apprend rien.
+- **Ensuite** : vous avez 2 minutes pour appuyer sur « Admettre les apprentis éligibles ». Cela prend ceux qui ont ouvert un coffre, veulent rester et trouvent une place dans une guilde de leur classe. Les autres rentrent à pied.
+- **Cela finit plus tôt si** le maître meurt ou si le logement est perdu.
 
 ### Visite au pays
 
-Avec le groupe « Histoires de héros » activé, un héros qui a un foyer dans ton royaume peut demander à rendre visite à sa famille, à condition qu'au moins quatre héros aient un foyer et que pas plus d'un quart soient absents en même temps. Tu as 2 minutes pour répondre. « Autoriser la visite » lui laisse 20 secondes de préavis, puis jusqu'à 180 secondes pour rejoindre la frontière ; les combats, les drapeaux et les soins passent d'abord, et il ne part pas sous 80 % de santé. S'il n'arrive pas à sortir, la visite est annulée sans frais. Il s'absente 120 secondes, garde son équipement et son or mais ne gagne rien et ne prend pas de niveau, puis revient par le même passage ou par un autre passage sûr. Tu peux « Offrir 150 or pour rester » une seule fois ; l'or ne va dans sa bourse que s'il accepte, et s'il refuse, rien n'est prélevé et tu peux encore autoriser ou refuser la visite. Refuser, ou ne pas répondre, le garde à la maison gratuitement. La carte sur la page « Décisions » le suit pendant son absence.
+Un héros qui a une maison dans votre royaume veut rendre visite à sa famille.
+
+- **Quand** : au moins quatre héros ont une maison, et pas plus d'un quart d'entre eux sont partis en même temps.
+- **Autoriser la visite** : gratuit. Après 20 secondes, le héros a 180 secondes au plus pour marcher jusqu'à la frontière. Il ne part pas à moins de 80 % de ses PV. S'il n'arrive pas à sortir, la visite est annulée.
+- **Absence** : 120 secondes. Il garde son équipement et son or, mais ne gagne ni or ni niveau. Il revient par le même passage ou par un autre qui est sûr.
+- **Offrir 150 or pour rester** : une seule fois. L'or ne va au héros que s'il accepte. S'il refuse, vous ne payez rien et vous pouvez encore autoriser ou refuser la visite.
 
 ### Tournoi des héros
 
-Avec le groupe « Histoires de héros » activé, deux à quatre de tes héros (libres, à 75 % de santé ou plus, et attirés par le prix) peuvent proposer d'organiser un tournoi dans une clairière explorée près d'une maison de village. Tu as 2 minutes pour répondre. Le financer coûte 300 or : 100 pour le lieu, qui ne reviennent pas, et 200 réservés aux prix. Dans les 30 secondes qui suivent ton paiement, ils s'inscrivent par paires, deux combats au plus, et s'y rendent ; le tournoi entier dispose de 120 secondes. Chaque combat dure 30 secondes. Ses coups ne peuvent faire descendre personne sous 1 PV et ne donnent pas d'XP de combat : amener l'adversaire à 1 PV fait gagner, sinon c'est celui à qui il reste le plus de santé qui l'emporte, et une égalité donne un match nul. Chaque vainqueur reçoit 100 or dans sa propre bourse à la clôture, et l'argent des prix que personne n'a gagné te revient. Si personne ne s'est inscrit à la fin de ces 30 secondes, les 200 te reviennent tout de suite ; avant cela, un monstre près de la clairière ne fait que retarder les inscriptions. Une vraie attaque venue de l'extérieur y met fin aussitôt. Refuser ne coûte rien. La carte sur la page « Décisions » liste les combats et l'argent.
+Deux à quatre de vos héros veulent faire un tournoi sur un terrain exploré près d'une maison de village. Ils sont libres, à 75 % de leurs PV ou plus, et veulent le prix.
+
+- **Coût** : 300 or. 100 vont au terrain et ne sont pas remboursés. 200 sont réservés aux prix.
+- **Inscription** : 30 secondes, par paires, pour deux combats au plus. Un monstre près du terrain la retarde. Si personne ne s'inscrit, les 200 or reviennent aussitôt.
+- **Durée** : 120 secondes pour tout le tournoi, 30 secondes par combat.
+- **Pour gagner** : faire tomber l'adversaire à 1 PV. Si le temps est écoulé, celui qui a le plus de PV gagne, et à égalité c'est un match nul. Les coups du tournoi ne tuent pas et ne donnent pas d'XP de combat.
+- **Prix** : à la fin, chaque vainqueur reçoit 100 or dans sa propre bourse.
+- **Cela finit plus tôt si** de vrais ennemis attaquent.
 
 ### La commande du barde
 
-Avec le groupe « Histoires de héros » activé, un barde peut proposer de chanter un exploit accompli par jusqu'à trois héros nommés sur la carte : détruire une structure hostile que tu as explorée, à laquelle l'un d'eux doit infliger des dégâts ; une caravane sur une route commerciale active qui part après ton accord et décharge entièrement ; ou un drapeau de sauvetage pour lequel l'un d'eux fait un nouveau travail d'escorte et se trouve là au moment du paiement. Tu as 2 minutes pour répondre. Financer la commande coûte 150 or, dépensés tout de suite et jamais remboursés, et ouvre une fenêtre de 180 secondes. Personne ne reçoit d'ordres : les héros choisissent leur travail, et une prime de siège coûte en plus. Si l'exploit est accompli et que tous les héros nommés sont en vie, ta renommée augmente de 10, une seule fois, et la chanson entre dans ta chronique avec leurs noms. Si l'un d'eux meurt, si la cible est perdue ou si le temps s'écoule, pas de renommée. Retirer la commande y met fin plus tôt, toujours sans remboursement. Refuser ne coûte rien. La carte se trouve sur la page « Décisions ».
+Un barde propose d'écrire une chanson sur ce que font un à trois héros. La carte les nomme.
+
+- **Coût** : 150 or, jamais remboursés, même si vous appuyez sur « Retirer la commande ».
+- **Durée** : 180 secondes.
+- **Ce qu'ils doivent faire** est l'une de ces choses :
+  - Détruire un bâtiment hostile que vous avez exploré. L'un d'eux doit l'endommager.
+  - Voir une caravane partir sur une route commerciale active après votre accord et tout décharger.
+  - Terminer un drapeau de secours. L'un d'eux doit faire un nouveau travail d'escorte et être là au moment du paiement.
+- **Vous recevez** : 10 de renommée, une seule fois, si c'est fait et que tous les héros nommés sont en vie. La chanson entre dans votre chronique.
+- **C'est raté si** l'un d'eux meurt, si la cible est perdue ou si le temps est écoulé. Une prime sur la cible coûte de l'or en plus.
 
 ## Groupe Affaires frontalières
 
 ### Migration de monstres
 
-Avec le groupe « Affaires frontalières » activé, une harde de huit loups sinistres peut traverser un coin de ta carte, en entrant par un bord et en sortant par le bord voisin, bien loin de ton château, de tes villes et de tes bâtiments. C'est un changement naturel : rien à accepter ni à refuser. Tu es prévenu 30 secondes avant ; ensuite, la harde a 180 secondes pour traverser. Les loups ne sont pas hostiles : ils laissent ton château tranquille, tes tours ne tirent pas sur eux et tes héros les laissent passer. Pour les chasser, pose une prime « Tuer » sur un loup visible. Seuls les héros qui la prennent peuvent frapper les premiers, et chaque loup laisse au plus 20 or. Un loup touché appelle sa harde dans un rayon de 12 cases. Si quelque chose bloque le chemin, la harde attend 20 secondes et cherche un autre itinéraire, deux fois au plus. Quand le temps est écoulé, les loups repartent par où ils sont venus ; une harde encore encerclée environ 390 secondes après l'avertissement reste dans la nature, en simples loups sinistres. Les primes non payées sont remboursées une fois qu'ils sont partis. Sa carte sur la page « Décisions » indique l'itinéraire et les loups que tu vois.
+Huit loups sinistres traversent un coin de votre carte, loin de votre château, de la ville et de vos bâtiments.
+
+- **Durée** : vous êtes prévenu 30 secondes avant, puis ils ont 180 secondes pour traverser.
+- **Ils ne sont pas hostiles** : ils laissent votre château tranquille, et vos tours et vos héros les laissent tranquilles aussi.
+- **Pour les chasser** : posez une prime « Tuer » sur un loup que vous voyez. Seuls les héros qui la prennent frappent en premier. Chaque loup laisse 20 or au plus. Un loup frappé appelle la meute à 12 cases ou moins.
+- **Si le chemin est bloqué** : ils cherchent une autre route ou repartent par où ils sont venus. S'ils sont encore enfermés environ 390 secondes après l'avertissement, ils restent comme de simples loups sinistres.
 
 ### Querelle de repaires
 
-Avec le groupe « Affaires frontalières » activé, deux repaires rivaux de types différents peuvent se disputer le terrain qui les sépare, en dehors des 60 cases autour de ton château. C'est un changement naturel : rien à accepter. Tu es prévenu 30 secondes avant ; ensuite, chaque repaire envoie six de ses monstres vers un point marqué. Ce ne sont pas des monstres en plus : les six de chaque repaire sont pris sur son prochain raid, et personne ne remplace les morts. Le combat dure jusqu'à 180 secondes. Il s'arrête plus tôt si un camp n'a plus de combattants, si un repaire tombe ou si le chemin est bloqué. Les survivants ont ensuite jusqu'à 120 secondes pour rentrer chez eux et reprendre leur garde. Les monstres qui s'entretuent ne te rapportent rien, et attendre ne donne aucune récompense. Tu peux toujours poser des primes ordinaires pour attaquer un repaire ou garder tes routes. Sa carte sur la page « Décisions » compte les combattants visibles de chaque côté, et ses boutons montrent les deux repaires, le lieu de l'affrontement et les combattants une fois que tu les as vus.
+Deux repaires rivaux de types différents se battent pour le terrain entre eux, à plus de 60 cases de votre château.
+
+- **Durée** : vous êtes prévenu 30 secondes avant, puis ils se battent 180 secondes au plus. Cela s'arrête plus tôt si un camp n'a plus de combattants, si un repaire tombe ou si le chemin est bloqué. Les survivants mettent 120 secondes au plus pour rentrer à pied.
+- **Combattants** : six monstres par repaire. Ils sont pris sur son prochain raid, et les morts ne sont pas remplacés.
+- **Vous recevez** : rien pour attendre, ni pour les monstres qui se tuent entre eux. Vous pouvez toujours poser des primes pour attaquer un repaire ou garder vos routes.
 
 ### Captifs évadés
 
-Avec le groupe « Affaires frontalières » activé, deux captifs évadés peuvent atteindre le bord de ta carte et demander asile, avec quatre poursuivants à leurs trousses. Tu as 2 minutes pour répondre. Les accueillir coûte 200 or : deux drapeaux de sauvetage de 100 or, un sur chaque captif. Les héros prennent les drapeaux d'eux-mêmes et escortent les captifs jusqu'à ton auberge ou ton château, qui doit avoir deux lits libres, en 150 secondes. Chaque captif qui arrive sain et sauf obtient un lit et, comme tout drapeau, rapporte 5 de renommée si l'escorte a eu un vrai travail à faire. Un captif qui fuit le danger sans escorte ne compte pas. À la fin du temps d'escorte, les captifs secourus qui le veulent peuvent prendre une place libre dans tes guildes : tu as 2 minutes pour les inviter ou les laisser partir. Tous les autres repartent vers la frontière. L'argent des drapeaux non utilisé revient, moins les frais d'annulation habituels. Refuser ou attendre ne coûte rien et n'envoie aucun poursuivant. Sa carte sur la page « Décisions » suit chaque captif.
+Deux captifs évadés demandent l'asile au bord de votre carte, avec quatre poursuivants derrière eux.
+
+- **Coût** : 200 or pour deux drapeaux de secours de 100 or, un sur chaque captif.
+- **But** : des héros les escortent jusqu'à votre auberge ou votre château en 150 secondes. Il y faut deux lits libres.
+- **Vous recevez** : 5 de renommée par captif bien arrivé, si l'escorte a vraiment eu du travail. Un captif qui s'en sort sans escorte ne compte pas.
+- **Ensuite** : vous avez 2 minutes pour inviter ceux qui veulent rester, si une guilde a de la place. Les autres retournent à la frontière à pied.
+- L'or des drapeaux qui ne sert pas vous revient, moins les frais d'annulation habituels.
 
 ### Déserteur ennemi
 
-Avec le groupe « Affaires frontalières » activé, un pillard d'une guilde rivale qui t'est hostile peut demander asile. Tu as 2 minutes pour répondre. L'accorder réserve 100 or, dépensés seulement si le déserteur atteint un lit libre dans ton auberge ou ton château pendant que jusqu'à deux de ses anciens compagnons de guilde le poursuivent. La protection dure 120 secondes. Dire oui te donne aussi un rapport sur l'emplacement du camp de sa guilde. Ce rapport devient périmé après 120 secondes ou dès que le camp disparaît, et il ne lève pas le brouillard. À la fin de la protection, un déserteur satisfait qui trouve une place libre dans une de tes guildes peut être invité à la rejoindre, avec son équipement. Tu as 2 minutes pour l'inviter ou le laisser partir. Sinon, il s'en va vers sa sortie, et l'or non dépensé revient. Refuser ne coûte rien et n'entraîne aucune vengeance. Sa carte sur la page « Décisions » indique l'or réservé et dépensé, ainsi que le rapport.
+Un pillard d'une guilde rivale qui vous est hostile demande l'asile. Jusqu'à deux anciens camarades le poursuivent.
+
+- **Coût** : 100 or sont réservés. Ils ne sont dépensés que si le déserteur atteint un lit libre dans votre auberge ou votre château.
+- **Vous recevez** : un rapport sur l'endroit où se trouve le camp de sa guilde. Il est valable 120 secondes, ou jusqu'à ce que le camp disparaisse, et il ne dissipe pas le brouillard.
+- **Durée** : la protection dure 120 secondes.
+- **Ensuite** : un déserteur satisfait peut rejoindre une guilde qui a une place pour lui, et il garde son équipement. Vous avez 2 minutes pour l'inviter ou le laisser partir.
 
 ### Des bêtes font leur nid
 
-Avec le groupe « Affaires frontalières » activé, une meute de loups peut essayer de s'installer sur un terrain sauvage dégagé, juste au-delà des 60 cases autour de ton château. C'est un changement naturel : rien à accepter. Tu es prévenu 30 secondes avant ; ensuite, deux loups arrivent. Au moins 30 secondes plus tard, si l'un d'eux est toujours sur place, trois autres arrivent et commencent à creuser une tanière. Creuser demande 40 secondes de travail d'un loup qui reste tranquille à côté, donc les combats le retardent. Tue la meute et c'est fini : jamais plus de cinq loups et d'une tanière, et les morts ne sont pas remplacés. Chaque loup laisse au plus 20 or et une tanière achevée en contient 20, soit 120 or en tout. Si tu les laisses faire, la tanière est achevée mais n'envoie jamais d'autres loups ; tu peux l'attaquer comme n'importe quel repaire. Tout se termine 280 secondes après l'avertissement, et une tanière à moitié creusée disparaît. Si l'emplacement est pris, la meute se déplace, deux fois au plus. Sa carte sur la page « Décisions » indique l'étape, l'avancement du creusement et le temps restant.
+Une meute de loups essaie de creuser une tanière en terrain libre, juste au-delà des 60 cases autour de votre château.
+
+- **Durée** : vous êtes prévenu 30 secondes avant, puis deux loups arrivent. Au moins 30 secondes plus tard, s'il en reste un, trois autres viennent et ils commencent à creuser. Tout finit 280 secondes après l'avertissement, et une tanière à moitié creusée disparaît.
+- **Pour l'empêcher** : tuez la meute. Il n'y a jamais plus de cinq loups et une tanière, et les morts ne sont pas remplacés. Creuser prend 40 secondes avec un loup au calme à côté, donc les combats retardent le travail.
+- **Vous recevez** : 20 or au plus par loup et 20 pour une tanière terminée, 120 en tout.
+- **Si vous laissez faire** : la tanière est terminée, mais aucun loup de plus n'en sort. Vous pouvez l'attaquer comme n'importe quel repaire.
+- Si leur emplacement est pris, la meute change d'endroit, deux fois au plus.
 
 ### Émissaire du duel
 
-Avec le groupe « Affaires frontalières » activé, un héros en bonne santé d'une guilde rivale qui t'est hostile peut venir sous trêve défier l'un des tiens, à un endroit près d'une de tes maisons de village. Tu as 2 minutes pour répondre. Financer le duel coûte 100 or, réservés comme prix. Ensuite, un de tes héros libres peut s'inscrire dans les 30 secondes. Ce n'est pas toi qui choisis : chaque héros met en balance le prix et la gloire face au niveau et à l'équipement de l'émissaire. Il y a un seul combat de 30 secondes au plus, et personne ne meurt. Les dégâts s'arrêtent à 1 PV, et celui qui y fait descendre l'autre gagne. Sinon, c'est le combattant en meilleure santé qui gagne quand le temps est écoulé. Le vainqueur emporte les 100 or, quel que soit son camp. Si personne ne s'inscrit, si le combat se termine par un match nul ou si une attaque extérieure l'interrompt, l'or revient. Le duel ne donne aucune expérience de combat. Ensuite, l'émissaire rentre chez lui. Une fois le combat gagné, une attaque sur le chemin du retour ne change rien au résultat. Refuser ne coûte rien et ne déclenche aucune guerre. Sa carte sur la page « Décisions » indique le challenger, le combat et l'argent.
+Un héros en bonne santé d'une guilde rivale qui vous est hostile vient, sous trêve, défier un des vôtres près d'une maison de village.
+
+- **Coût** : 100 or, réservés pour le prix.
+- **Inscription** : un de vos héros libres a 30 secondes pour s'inscrire. Ce n'est pas vous qui choisissez. Chaque héros compare le prix et la gloire au niveau et à l'équipement de l'émissaire.
+- **Le duel** : un seul combat de 30 secondes au plus. Le premier qui fait tomber l'autre à 1 PV gagne, et les dégâts s'arrêtent là. Si le temps est écoulé, celui qui est en meilleure santé gagne. Pas d'XP de combat.
+- **Prix** : le vainqueur reçoit les 100 or, quel que soit son camp.
+- **L'or vous revient si** personne ne s'inscrit, s'il y a égalité ou si une attaque extérieure interrompt le duel.
+- Une attaque pendant le retour de l'émissaire ne change pas le résultat.
 
 ## Groupe Exploration et environnement
 
 ### Crue de la rivière
 
-Avec le groupe « Exploration et environnement » activé, une rivière peut monter sur une portion de sa rive. C'est un changement naturel : tu es prévenu 30 secondes avant, et la rive (jusqu'à 12 cases) est hachurée d'ambre sur la carte. L'eau ne tombe jamais sur personne. Ceux qui s'y trouvent, héros ou monstres, s'en éloignent d'abord, et l'eau attend que la rive soit vide. Elle reste jusqu'à 120 secondes après l'avertissement, puis redescend d'elle-même ; si la rive ne se vide jamais, la rivière ne monte pas. Personne ne peut marcher sur les cases inondées, mais les crues ne viennent que là où il existe un détour, loin de ton château et de tes bâtiments. Avant la fin de l'avertissement, tu peux payer 150 or une seule fois pour garder 4 de ces cases au sec (les routes d'abord, puis les cases les plus proches du château), sans remboursement même si l'eau ne monte jamais. Si tu l'ignores, l'eau vient et repart, tout simplement. Sa carte sur la page « Décisions » affiche le compte à rebours et passe en revue les cases de la rive et les cases protégées que tu as vues.
+Une rivière monte sur 12 cases de sa rive au plus. Elles sont hachurées en ambre sur la carte.
+
+- **Durée** : vous êtes prévenu 30 secondes avant. L'eau redescend 120 secondes après l'avertissement.
+- **Effet** : personne ne peut marcher sur les cases inondées. Il y a toujours un détour, et votre château et vos bâtiments ne sont pas touchés.
+- **Ceux qui s'y trouvent** s'en vont avant l'arrivée de l'eau. Si la rive ne se vide jamais, la rivière ne monte pas.
+- **Vous pouvez** payer 150 or, une seule fois, avant la fin de l'avertissement, pour garder 4 des cases au sec : d'abord les routes, puis les plus proches du château. Ce n'est pas remboursé, même si l'eau ne monte jamais.
 
 ### Floraison des herbes
 
-Avec le groupe « Exploration et environnement » activé, des herbes sauvages peuvent fleurir près de tes maisons de village. C'est un changement naturel : tu es prévenu 20 secondes avant, et la floraison dure 120 secondes. Il faut un villageois libre et un héros qui a de la place pour des herbes. Jusqu'à 12 plants poussent, entre 8 et 16 cases d'une maison de village et loin du château, chacun formant une botte de 2 herbes (24 au plus). Les héros ne peuvent pas les cueillir sur place. Les villageois inoccupés y vont d'eux-mêmes, cueillent pendant 5 secondes et rapportent la botte chez eux, où les héros de passage prennent les herbes. Si un monstre approche, un villageois lâche sa botte là où il se trouve, et elle y reste. Il n'y a rien à payer ni à choisir : tiens les monstres loin de leurs chemins avec tes défenses habituelles. Quand le temps est écoulé, les plants non cueillis se fanent, mais les herbes cueillies restent. Sa carte sur la page « Décisions » liste les zones que tu as vues et ce qui a été rapporté, et « Voir la prochaine zone connue » les passe en revue une à une.
+Jusqu'à 12 herbes sauvages poussent entre 8 et 16 cases d'une maison de village, loin du château.
+
+- **Quand** : vous avez un villageois libre, et un héros qui a de la place pour des herbes.
+- **Durée** : vous êtes prévenu 20 secondes avant, puis cela dure 120 secondes. Les plantes que personne ne cueille se fanent, mais les herbes cueillies restent.
+- **Ce qui se passe** : les villageois inoccupés cueillent pendant 5 secondes par plante et rapportent un lot de 2 herbes chez eux, 24 au plus en tout. Les héros de passage les prennent là-bas. Ils ne peuvent pas les cueillir sur place.
+- **Attention** : si un monstre s'approche, le villageois lâche son lot, qui reste par terre. Tenez les monstres loin de leurs chemins.
 
 ### Source curative
 
-Avec le groupe « Exploration et environnement » activé, une source curative peut jaillir dans la nature quand un de tes héros est blessé. C'est un changement naturel : tu es prévenu 20 secondes avant, puis elle coule pendant 150 secondes et offre 6 utilisations. Elle apparaît entre 16 et 24 cases d'un héros blessé, et tu ne sais pas où tant qu'aucun héros ne s'en est approché à 8 cases ou moins ; tu l'entends alors, et la carte indique l'endroit. Inutile d'envoyer qui que ce soit : les héros blessés y vont d'eux-mêmes, un à la fois. Chacun s'y repose 5 secondes et récupère jusqu'à 60 PV, gratuitement. Un héros touché, qui se bat ou qui a un monstre tout près part plus tôt sans utiliser de tour ; les héros en pleine santé n'y vont pas. L'ignorer ne coûte rien. Elle se tarit quand le temps ou les utilisations sont épuisés. Sa carte sur la page « Décisions » affiche le compte à rebours, nomme qui s'y repose, et « Montrer la source découverte » t'y emmène une fois qu'elle est trouvée.
+Une source curative apparaît dans la nature, entre 16 et 24 cases d'un de vos héros blessés.
+
+- **Durée** : vous êtes prévenu 20 secondes avant, puis elle dure 150 secondes ou 6 utilisations.
+- **Où** : on ne vous le dit que quand un héros arrive à 8 cases ou moins.
+- **Soin** : les héros blessés y vont d'eux-mêmes, un à la fois. Chacun se repose 5 secondes et regagne jusqu'à 60 PV gratuitement. Un héros frappé, au combat ou avec un monstre tout près part plus tôt, et l'utilisation ne compte pas.
 
 ### Coups souterrains
 
-Avec le groupe « Exploration et environnement » activé, tes gens peuvent entendre frapper sous un terrain dégagé exploré, entre 16 et 24 cases d'un de tes héros. Tu as 2 minutes ; refuser ou laisser passer est gratuit. Enquête pour 100 or et un drapeau d'exploration est posé là-bas : le héros qui le prend travaille 5 secondes sur place sans monstre à 6 cases ou moins, et touche les 100 or. Si personne n'a fini en 120 secondes, les 100 or reviennent. Ensuite, la carte dit ce qu'il y a dessous, et tu choisis avant la fin de ces 120 secondes. Un survivant pris au piège : finance un drapeau de sauvetage de 100 or, et les héros ont 120 secondes pour le ramener au château, pour 5 de renommée. Un ancien passage : explore-le gratuitement ; après 5 secondes de travail d'un héros, trois cases deviennent une route. Une chambre gardée : paie 200 or, bats ses quatre squelettes (sans butin), travailles-y 5 secondes, et le trésor reçoit 300 or. Ou scelle le site gratuitement. « Abandonner le travail inachevé » rend l'or encore réservé. Sa carte sur la page « Décisions » suit chaque étape.
+Vos gens entendent des coups sous un terrain libre exploré, entre 16 et 24 cases d'un de vos héros.
+
+- **Enquêter** : 100 or posent un drapeau « Explorer » à cet endroit. Le héros qui y travaille 5 secondes, sans monstre à 6 cases ou moins, reçoit les 100 or. Si personne ne finit en 120 secondes, ils vous reviennent.
+- **La carte dit ensuite ce qu'il y a dessous**. Choisissez avant la fin de ces 120 secondes :
+  - Un survivant piégé : payez 100 or pour un drapeau de secours. Des héros ont 120 secondes pour le mener au château, contre 5 de renommée.
+  - Un ancien passage : gratuit. Après 5 secondes de travail d'un héros, trois cases deviennent une route.
+  - Une salle gardée : payez 200 or. Des héros battent quatre squelettes, qui ne laissent rien, et y travaillent 5 secondes. Vous recevez 300 or.
+  - Ou scellez l'endroit gratuitement.
 
 ### Lettre à la dérive
 
-Avec le groupe « Exploration et environnement » activé, une lettre peut s'échouer sur une rive explorée près de ton château pour demander de l'aide. Tu as 2 minutes pour répondre, et tout doit être terminé dans les 270 secondes qui suivent son arrivée ; accepter tard n'ajoute pas de temps. La refuser ou l'ignorer est gratuit. Accepter coûte 150 or : 50 pour la recherche, 100 réservés pour deux drapeaux de sauvetage de 50 or. Ensuite, un héros doit arriver à 3 cases ou moins de la rive, en général grâce à un drapeau d'exploration que tu y poses (il coûte en plus). Deux survivants apparaissent, avec deux loups sinistres à 6 cases, et chacun reçoit un drapeau de sauvetage. Les héros qui ramènent un survivant au château sont payés, et chaque retour sain et sauf rapporte 5 de renommée. Parfois, les survivants sont blessés et ont d'abord besoin d'une herbe chacun, qu'un escorteur leur donne ou va chercher à proximité. Si aucun héros n'atteint la rive à temps, les 100 or reviennent ; « Abandonner le sauvetage » rend aussi ce qui n'a pas été dépensé. Sa carte sur la page « Décisions » indique l'indice, le temps restant et qui est en sécurité.
+Une lettre d'appel à l'aide s'échoue sur une rive explorée près de votre château.
+
+- **Coût** : 150 or. 50 paient les recherches, et 100 sont réservés à deux drapeaux de secours de 50 or.
+- **Durée** : tout doit être fini 270 secondes après l'arrivée de la lettre. Répondre tard ne donne pas de temps en plus.
+- **But** : un héros doit s'approcher à 3 cases de la rive. Il y faut en général un drapeau « Explorer », qui coûte de l'or en plus. Deux survivants apparaissent, avec deux loups sinistres à 6 cases. Des héros les escortent ensuite jusqu'au château.
+- **S'ils sont blessés** : il faut d'abord une herbe à chacun. Un membre de l'escorte la donne ou va en chercher une tout près.
+- **Vous recevez** : 5 de renommée par survivant ramené. L'escorte est payée par les drapeaux.
 
 ## Groupe Histoires de guildes
 
 ### La dernière expédition d’un vétéran
 
-Avec le groupe « Histoires de guildes » activé, un héros de niveau 6 ou plus qui a déjà aidé à abattre un ennemi ou un repaire dangereux pendant que le groupe était actif peut demander une dernière expédition contre un repaire qu'il peut atteindre. Tu as 2 minutes pour décider. Le financer coûte 250 or et pose un drapeau sur ce repaire ; d'autres héros peuvent se joindre à lui et attendre le vétéran avant de partir. Ils ont 180 secondes. Si le repaire tombe à temps et que le vétéran survit en l'ayant frappé, les membres survivants se partagent les 250 or selon la part du repaire que chacun a abattue, et le reste revient. Quoi qu'il arrive, un vétéran qui accepte prend sa retraite une fois rentré sain et sauf à sa guilde (ou là où il se trouve, si le niveau se termine avant) ; si tu te retires avant leur départ, tu récupères ton argent, mais il prend quand même sa retraite. Un vétéran qui gagne puis prend sa retraite donne à la prochaine recrue de sa guilde une leçon de 20 secondes qui vaut 30 XP. Celui qui meurt reste dans les mémoires, sans leçon. Refuser, reporter ou ignorer ne coûte rien, et le héros reste. Sa carte sur la page « Décisions » suit chaque étape.
+Un héros de niveau 6 ou plus demande une dernière expédition contre un repaire qu'il peut atteindre. Il doit avoir aidé à abattre un ennemi ou un repaire dangereux pendant que ce groupe d'événements était actif.
+
+- **Coût** : 250 or posent un drapeau sur le repaire. D'autres héros peuvent se joindre à lui, et ils attendent le vétéran avant de partir.
+- **Durée** : 180 secondes.
+- **S'ils gagnent** : le vétéran doit survivre et avoir frappé le repaire. Les membres en vie se partagent les 250 or selon les dégâts que chacun a faits au repaire.
+- **Le vétéran prend sa retraite** une fois rentré à sa guilde, victoire ou non, ou là où il se trouve si le niveau finit avant. Si vous vous retirez avant leur départ, vous récupérez votre or, mais il prend quand même sa retraite.
+- **Ensuite** : un vétéran qui a gagné donne à la prochaine recrue de sa guilde une leçon de 20 secondes qui vaut 30 XP. S'il est mort, il n'y a pas de leçon.
 
 ### Blason familial perdu
 
-Avec le groupe « Histoires de guildes » activé, un héros peut te demander de retrouver le blason perdu de sa famille, à un endroit de la nature qu'il peut atteindre. Tu as 2 minutes pour financer une enquête pour 100 or : un drapeau est posé là-bas, et le héros qui travaille sur place pendant 5 secondes reçoit ces 100 or. Avant la fin du délai de 120 secondes, tu peux financer la récupération pour 150 or. Quatre squelettes gardiens apparaissent et 50 or partent aussitôt en provisions ; une fois les gardiens morts, 5 secondes de travail de plus mettent au jour le blason et paient 100 or à celui qui a travaillé. Ensuite, dans les 120 secondes, un héros libre le porte au château, où son propriétaire doit le retrouver. Le propriétaire gagne un haut fait pour son histoire, et pendant 120 secondes, ses griefs s'apaisent un peu plus vite. Si le porteur meurt, le blason tombe là où il est tombé. Si le propriétaire meurt, tu peux poursuivre en hommage, sans récompense, ou te retirer. Te retirer ou laisser filer le temps rend l'argent non dépensé ; refuser ou reporter est gratuit. Sa carte sur la page « Décisions » indique chaque étape.
+Un héros vous demande de retrouver le blason perdu de sa famille, quelque part en pleine nature, là où il peut aller.
+
+1. **Chercher** : 100 or posent un drapeau à cet endroit. Le héros qui y travaille 5 secondes reçoit les 100 or. Vous avez 120 secondes pour cela et pour payer l'étape suivante.
+2. **Récupérer** : 150 or. 50 partent aussitôt en provisions, et quatre gardes squelettes apparaissent. Une fois qu'ils sont morts, 5 secondes de travail de plus font trouver le blason et paient 100 or à celui qui travaille.
+3. **Rendre** : un héros libre a 120 secondes pour le porter au château, où le propriétaire doit le rejoindre.
+
+Le résultat :
+
+- **Vous recevez** : un haut fait dans l'histoire du propriétaire. Pendant 120 secondes, son grief baisse un peu plus vite.
+- **Si le porteur meurt**, le blason tombe sur place. **Si le propriétaire meurt**, vous pouvez finir en sa mémoire, sans récompense, ou vous retirer.
 
 ### Désaccord sur les idéaux de guilde
 
-Avec le groupe « Histoires de guildes » activé, une guilde peut se diviser sur la conduite à tenir : jusqu'à trois héros prudents veulent défendre, jusqu'à trois plus audacieux veulent attaquer un repaire. Tu as 2 minutes pour soutenir un camp avec 150 or. Soutenir la défense pose un drapeau de défense à la guilde (ou au château) pour l'équipe prudente. Soutenir l'expédition pose un drapeau d'attaque sur le repaire pour l'équipe audacieuse. Seule cette équipe peut prendre le drapeau, et il ne rapporte pas d'or. L'argent sert plutôt à acheter des potions : jusqu'à six, à 25 or chacune, que les membres de l'équipe à court viennent chercher à la guilde. L'équipe a 120 secondes, et une expédition se termine plus tôt quand le repaire tombe. Un vrai combat ou de vrais soins rapportent 2 de renommée par héros et par ennemi, jusqu'à 10 de renommée en tout. Se contenter de monter la garde ne rapporte rien. L'argent inutilisé revient. Rester neutre, refuser ou ignorer ne coûte rien, et l'autre camp reste loyal. Sa carte sur la page « Décisions » nomme les deux équipes et la cible.
+Une guilde est divisée. Jusqu'à trois héros prudents veulent défendre, et jusqu'à trois plus hardis veulent attaquer un repaire.
+
+- **Coût** : 150 or pour soutenir un camp.
+- **Soutenir la défense** : un drapeau « Défendre » à la guilde ou au château, pour l'équipe prudente.
+- **Soutenir l'expédition** : un drapeau « Tuer » sur le repaire, pour l'équipe hardie.
+- **Le drapeau** ne rapporte pas d'or, et seule cette équipe peut le prendre. Votre or achète jusqu'à six potions à 25 or chacune. Les membres qui en manquent viennent les chercher à la guilde.
+- **Durée** : 120 secondes. Une expédition finit plus tôt quand le repaire tombe.
+- **Vous recevez** : 2 de renommée pour chaque ennemi qu'un héros affronte vraiment, en combattant ou en soignant, 10 au plus en tout. Monter la garde ne rapporte rien.
+- L'autre camp reste loyal.
 
 ### Maître de passage
 
-Avec le groupe « Histoires de guildes » activé, un maître retraité peut proposer de venir quand un de tes héros a encore une compétence de classe à apprendre. Le maître s'installe près d'une maison de village ou juste devant le château. Tu as 2 minutes pour choisir : financer trois leçons pour 150 or, ou laisser les héros payer eux-mêmes, ce qui ne te coûte rien. Le maître arrive à pied par la frontière, et les leçons durent jusqu'à 180 secondes après ton choix. Les héros de la classe du maître et de niveau inférieur au sien viennent s'ils le veulent, deux à la fois, une leçon chacun par visite. Une leçon dure 20 secondes et donne 25 XP fixes, que les bonus d'XP n'augmentent pas. Elle coûte 50 or pris dans la bourse du héros, sauf si ton financement la couvre. Un héros blessé en pleine leçon récupère la part inutilisée de ses frais et peut revenir pour finir. Aucune compétence n'est enseignée : elles s'obtiennent toujours gratuitement à leur niveau habituel. Ensuite, les leçons en cours ont encore 20 secondes, le maître s'en va et le financement inutilisé revient. Refuser est gratuit.
+Un maître retraité veut donner des leçons près d'une maison de village ou juste devant le château.
+
+- **Quand** : un de vos héros a encore une compétence de classe à apprendre.
+- **Votre choix** : payez 150 or pour trois leçons, ou laissez les héros payer 50 or chacun, ce qui ne vous coûte rien.
+- **Qui vient** : des héros de la classe du maître, de niveau inférieur au sien. Deux à la fois, une leçon chacun.
+- **Une leçon** : 20 secondes pour 25 XP. Les bonus d'XP ne l'augmentent pas, et elle n'apprend aucune compétence. Un héros blessé en cours de route récupère le reste du prix et peut revenir finir.
+- **Durée** : 180 secondes à partir de votre choix. Les leçons en cours ont ensuite 20 secondes de plus.
 
 ## À lire ensuite
 

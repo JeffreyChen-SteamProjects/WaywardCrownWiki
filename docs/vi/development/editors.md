@@ -5,41 +5,44 @@ description: "Làm sao để tạo bản đồ chơi được?"
 
 ## Làm sao để tạo bản đồ chơi được?
 
-1. Chọn hạng mục, rồi nhấp vào một ô hoặc kéo qua bản đồ.
-
-2. Chọn đồ trang trí để đặt, hoặc kéo thả để tô kiểu đường. Dùng Chọn → Di chuyển để đổi vị trí món đã đặt. R để xoay, Esc để hủy, Delete để xóa món đang chọn, còn Ctrl+Z / Ctrl+Y hoàn tác hoặc làm lại kiểu đường mà không xóa đường mới lát. Trình biên tập bản đồ dùng chung bộ công cụ này; đồ trang trí đặt sẵn từ trình biên tập không có giá trị hoàn tiền.
-
-3. Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chuột để phóng to, thu nhỏ.
+Đặt lâu đài và chừa một lối đi từ cổng lâu đài tới mục tiêu. Lưu bản đồ rồi chơi thử. Khi đã có anh hùng đứng được cạnh mục tiêu, hãy thêm cảnh vật, rương và kẻ địch.
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Bản đồ và địa hình](../systems/maps.md)  ·  [Hướng dẫn cho người sáng tạo](creator-tutorial.md)  ·  [Phát triển Plugin](plugins.md)
+[Bản đồ và địa hình](../systems/maps.md)  ·  [Hướng dẫn cho người sáng tạo](creator-tutorial.md)  ·  [Phát triển plugin](plugins.md)
 
 </nav>
 
+1. Chọn một cọ, rồi nhấp vào một ô hoặc kéo trên bản đồ.
+
+2. Muốn đặt đồ trang trí và kiểu đường, dùng các công cụ ở phần *Làm đẹp thị trấn* bên dưới.
+
+3. Giữ chuột phải và kéo để di chuyển góc nhìn. Lăn chuột để thu phóng.
+
 ## Trình chỉnh sửa bản đồ
 
-Nút **Trình chỉnh sửa bản đồ** ở đầu **Creator & Steam Workshop** (menu chính) mở trình chỉnh sửa với một bản đồ mới; các nút bên cạnh mở "Bản đồ & Chiến dịch" và "Quản lý Plugin", và không gian làm việc này vẫn dùng được khi không có Steam. Các bản đồ đã lưu được liệt kê, chơi, chỉnh sửa, nhập và xuất ở thẻ **Bản đồ** của trình quản lý bản đồ, được mở bằng nút **Chiến dịch** ở menu chính.
+Mở **Sáng tạo & Steam Workshop** ở menu chính và nhấn **Trình chỉnh sửa bản đồ** ở trên cùng. Trình này mở với một bản đồ mới và không cần Steam. Nút **Bản đồ & Chiến dịch** bên cạnh liệt kê các bản đồ đã lưu ở thẻ **Bản đồ**. Chơi, sửa, nhập và xuất bản đồ ở đó.
 
-
-Bản đồ độc lập và chiến dịch dùng chung mục tiêu, điều kiện thua, kích hoạt và tối đa ba kế hoạch thắng, mỗi kế hoạch bốn điều kiện. Lưu và mở lại giữ các quy tắc; hoàn tác giữ ID mục tiêu bảo vệ. Mục tiêu thiếu và vòng phụ thuộc đợt quân ngăn ghi đè.
+Bản đồ và màn chiến dịch dùng chung mục tiêu, điều kiện thua và trình kích hoạt. Mỗi cái có tối đa ba phương án thắng, mỗi phương án tối đa bốn điều kiện. Không lưu được bản đồ thiếu công trình cần bảo vệ, hoặc có các đợt địch gọi nhau thành vòng lặp.
 
 ### Tính năng
 
-- **Vẽ địa hình** — Chọn loại địa hình và vẽ lên bản đồ bằng cọ (kích thước 1 – 20), hoặc tô đầy một vùng
-- **Công trình và đơn vị** — Đặt công trình của người chơi, anh hùng của vương miện, Căn cứ kẻ thù, quái vật và rương kho báu, di chuyển Lâu đài, hoặc xóa. Trình chỉnh sửa chỉ đòi hỏi đất trống: những thứ mà một vương quốc phải có cấp lâu đài, con đường của lâu đài hoặc sự cho phép của màn chơi mới xây được thì ở đây đặt tự do. Đường là một loại địa hình, không phải công trình
-- **Ngẫu nhiên** — Tạo một bản đồ ngẫu nhiên để bắt đầu
-- **Hoàn tác / Làm lại** — Tối đa 30 bước (Ctrl+Z / Ctrl+Y); các nút chuyển sang màu xám khi không còn gì để hoàn tác hay làm lại, và chọn kích thước bản đồ khác sẽ bắt đầu một bản đồ trống, bản đồ cũ chỉ cách một lần Hoàn tác
-- **Phím tắt và phản hồi** — E chọn Xóa, F bật hoặc tắt Tô đầy, [ và ] làm cọ nhỏ đi và to ra, còn Ctrl+S để lưu; chú thích của mỗi nút cọ cho biết nút đó làm gì. Có thể đổi các phím này trong Cài đặt > Phím, ở một nhóm riêng; phím của trò chơi được kiểm tra riêng, nên một phím có thể là phép thuật khi chơi và là cọ trong trình sửa. Khi không đặt được, dòng trạng thái sẽ nói lý do; rương hoặc quái vật chỉ đặt một cái mỗi ô dù kéo dài bao nhiêu, và Xóa vươn xa đúng bằng vùng cọ vẽ (cỡ 1 là một ô). Khi lưu, dòng trạng thái sẽ báo, và **Chơi thử** sẽ lưu bản đồ trước.
-- **Cài đặt bản đồ** — Kích thước (100 – 1000 ô mỗi cạnh), tên, tác giả và các thông tin khác, số vàng khởi đầu và một điều kiện chiến thắng
-- **Lưu/Tải** — Lưu bản đồ dưới tên của nó; Đóng, Esc và Mới sẽ hỏi trước khi bỏ các thay đổi chưa lưu (Lưu / Bỏ / Hủy), và bỏ một chiến dịch chưa từng lưu sẽ xóa luôn thư mục của nó
-- **Đối tượng…** — Chỉnh sửa lớp anh hùng, quái vật, công trình, căn cứ và trùm trong một gói nội dung của riêng bạn, bằng trình biên tập đối tượng. Nút này liệt kê các gói của bạn và **Gói nội dung mới…**, không cần bản đồ đã lưu. Gói là một plugin độc lập; lưu gói sẽ nạp lại nội dung, nên những gì gói định nghĩa có thể đặt ngay. Bản đồ hoặc chiến dịch chỉ yêu cầu một gói khi được lưu với thứ gì đó của gói ấy đặt trên đó
-- **Chơi thử** — Bắt đầu bản đồ đã lưu, hoặc chiến dịch ở màn đang chỉnh sửa, trong một ván riêng, với các gói nội dung mà nó yêu cầu và không kèm nội dung nào khác của bạn
-- **Kích hoạt** — Trình sửa kích hoạt gọi tên điều kiện, hành động và các trường của chúng bằng ngôn ngữ của trò chơi. **Chọn trên bản đồ** ẩn nó đi cho đến khi bạn nhấp vào một ô, rồi điền cột và hàng của ô đó, còn Hủy sẽ hỏi trước khi bỏ các thay đổi của bạn.
-- **Vẽ trên bản đồ** — Trong trình sửa mở rộng sào huyệt, **Khoanh vùng trên bản đồ** ẩn nó đi cho đến khi bạn nhấp vào hai góc trên bản đồ, và vùng đang chọn trong bảng của nó sẽ lấy khung đó. Ở thẻ Bản đồ của một chiến dịch, nhấp vào bản xem trước sẽ đặt nút đang chọn trong bảng vào chỗ bạn nhấp, rồi bản xem trước được vẽ lại.
-- **Bảng** — Cọ vẽ và luật của bản đồ (hoặc chiến dịch) là các bảng có thẻ nằm cạnh bản đồ: kéo một bảng sang bên kia hoặc ra ngoài cửa sổ, đóng nó lại, rồi gọi lại bằng **Bảng**. Địa hình, công trình, căn cứ và trùm được chọn bằng hình ảnh; trình biên tập và các cửa sổ nó mở (trình biên tập đối tượng, trình biên tập trình kích hoạt, chi tiết bản đồ) đều có thể phóng to tối đa
+- **Vẽ địa hình**: vẽ một loại địa hình bằng cọ cỡ 1 – 20, hoặc tô đầy cả một vùng.
+- **Công trình và đơn vị**: đặt công trình, anh hùng, Cứ điểm địch, quái vật và rương kho báu, di chuyển Lâu đài, hoặc xóa. Trình chỉnh sửa chỉ cần đất trống: cấp lâu đài, con đường lâu đài và những gì màn mở khóa không ảnh hưởng ở đây. Đường là địa hình, không phải công trình.
+- **Phe của anh hùng**: ngoài lớp, hãy chọn Vương quốc, Đồng minh, Trung lập hoặc Thù địch.
+- **Ngẫu nhiên địa hình**: bắt đầu từ một bản đồ ngẫu nhiên.
+- **Hoàn tác / Làm lại**: tối đa 30 bước (Ctrl+Z / Ctrl+Y). Đổi kích thước bản đồ thì mở một bản đồ trống, Hoàn tác sẽ lấy lại bản đồ cũ.
+- **Phím**: E để cầm cục tẩy, F để bật hoặc tắt Tô đầy, [ và ] để cọ nhỏ đi và to ra, Ctrl+S để lưu. Bốn phím đầu đổi được trong Cài đặt > Phím. Chúng có thể trùng với phím dùng khi chơi.
+- **Đặt và xóa**: nếu không đặt được ở đó, dòng trạng thái cho biết lý do. Mỗi ô chứa một rương hoặc một quái vật. Cục tẩy rộng bằng cọ (cỡ 1 là một ô).
+- **Cài đặt bản đồ**: kích thước (100 – 1000 ô mỗi cạnh), tên, tác giả và các thông tin khác, vàng ban đầu và một điều kiện thắng.
+- **Lưu/Tải**: bản đồ được lưu theo tên của nó. Đóng, Esc và Mới sẽ hỏi về các thay đổi chưa lưu trước. Bỏ một chiến dịch chưa từng lưu thì thư mục của nó cũng bị xóa.
+- **Đối tượng…**: sửa lớp anh hùng, quái vật, công trình, cứ điểm và trùm trong gói nội dung của riêng bạn. Chọn một gói có sẵn của bạn hoặc **Gói nội dung mới…**. Lưu gói xong thì đặt được những gì gói đó định nghĩa. Bản đồ hoặc chiến dịch chỉ cần gói khi nó được lưu có thứ gì đó của gói.
+- **Chơi thử**: lưu bản đồ, rồi mở nó trong một ván riêng, chỉ có các gói nội dung nó cần. Với chiến dịch, bắt đầu ở màn bạn đang sửa.
+- **Trình kích hoạt**: **Chọn trên bản đồ** ẩn trình sửa kích hoạt đi. Nhấp vào một ô thì cột và hàng của ô đó được điền vào. Hủy sẽ hỏi trước khi bỏ thay đổi của bạn.
+- **Vẽ vùng trên bản đồ**: trong trình sửa mở rộng hang ổ, chọn một vùng trong bảng, nhấn **Khoanh vùng trên bản đồ** rồi nhấp vào hai góc. Ở thẻ bản đồ của chiến dịch, chọn một điểm trong bảng rồi nhấp vào bản xem trước để chuyển nó tới đó.
+- **Bảng**: kéo một bảng sang bên kia hoặc ra ngoài cửa sổ, hoặc đóng lại. **Bảng** gọi nó trở lại.
 
-Bản đồ lưu các anh hùng và quái vật bạn đặt: họ đứng ở đó khi trò chơi bắt đầu. Trong lúc chơi, thêm anh hùng được tuyển mộ và thêm quái vật xuất hiện.
+Anh hùng và quái vật bạn đặt có mặt ngay khi trò chơi bắt đầu. Sau đó vẫn tuyển thêm anh hùng và vẫn có thêm quái vật xuất hiện.
 
 ### Các loại địa hình
 
@@ -47,78 +50,68 @@ Bản đồ lưu các anh hùng và quái vật bạn đặt: họ đứng ở �
 
 ### Những gì một bản đồ lưu giữ
 
-Một bản đồ đã lưu giữ lại:
-
-- Địa hình của nó
-- Độ cao của nó
-- Công trình, Căn cứ kẻ thù, rương kho báu, cùng các anh hùng và quái vật đã đặt
-- Vị trí Lâu đài
-- Thông tin bản đồ, số vàng khởi đầu và điều kiện chiến thắng
+Bản đồ đã lưu giữ địa hình và độ cao, vị trí lâu đài, mọi thứ bạn đã đặt, thông tin của bản đồ, vàng ban đầu và điều kiện thắng.
 
 ## Trình chỉnh sửa chiến dịch
 
-Chiến dịch được tạo, mở, nhập và xuất ở thẻ **Chiến dịch** của trình quản lý bản đồ (nút **Chiến dịch** ở menu chính). Mở một chiến dịch sẽ khởi động trình chỉnh sửa bản đồ cùng một bảng chiến dịch, nên bạn chỉnh sửa bản đồ và thiết lập của từng màn ở cùng một nơi.
+Trong **Bản đồ & Chiến dịch**, dùng thẻ **Chiến dịch** để tạo, mở, nhập và xuất chiến dịch. Bạn cũng mở được từ menu chính bằng **Chiến dịch riêng** → **Quản lý tệp…**. Mở một chiến dịch thì trình chỉnh sửa bản đồ hiện ra kèm bảng chiến dịch, nơi bạn sửa bản đồ và cài đặt của từng màn.
 
 ### Tính năng
 
-- **Sắp xếp màn chơi** — Di chuyển màn lên hoặc xuống bằng các nút mũi tên
-- **Điều kiện chiến thắng** — Đặt điều kiện chiến thắng cho từng màn, bao gồm loại căn cứ cho *Phá hủy mọi công trình thuộc một loại*
-- **Văn bản câu chuyện** — Đặt văn bản mở đầu và kết thúc
-- **Tài nguyên khởi đầu** — Đặt số vàng ban đầu cho từng màn
-- **Chuyển tiếp** — Giữ lại vàng, anh hùng và nghiên cứu từ màn trước
-- **Giới hạn công trình** — Giới hạn loại công trình mà người chơi có thể sử dụng
-- **Kích hoạt** — Tin nhắn kịch bản và mở khóa công trình cho một màn
-- **Trường vương quốc** — Cấp lâu đài khởi đầu của màn, giới hạn thời gian, lời khuyên trong tóm tắt và tối đa hai phát hiện tùy chọn
-- **Mục tiêu bổ sung và điều kiện thua** — Thêm điều kiện thắng, bắt buộc hoặc tùy chọn, và thêm cách thua (anh hùng ngã xuống, công trình hoặc đoàn buôn bị mất), trong hai bảng có Thêm và Gỡ
-- **Nguồn của mục tiêu** — Dưới mục tiêu chiến thắng: trùm được đặt trên bản đồ hay do một trình kích hoạt khởi động, loại thành trì là của trò chơi hay của plugin và có bao nhiêu trên bản đồ; mục tiêu của mục tiêu bổ sung cho biết điều tương tự trong chú thích
+- **Sắp xếp màn**: chuyển màn lên hoặc xuống bằng các nút mũi tên.
+- **Điều kiện chiến thắng**: đặt một điều kiện cho mỗi màn. *Phá hủy mọi công trình thuộc một loại* còn phải chọn loại cứ điểm.
+- **Lời truyện**: đặt lời dẫn và lời kết.
+- **Tài nguyên khởi đầu**: đặt vàng ban đầu của từng màn.
+- **Mang sang màn sau**: giữ vàng, anh hùng và nghiên cứu từ màn trước.
+- **Giới hạn công trình**: chọn những công trình người chơi được dùng.
+- **Trình kích hoạt**: hiện tin nhắn và mở khóa công trình trong lúc chơi màn.
+- **Cài đặt vương quốc**: đặt cấp lâu đài khởi đầu, giới hạn thời gian, lời khuyên tóm tắt và tối đa hai mục tiêu tùy chọn.
+- **Thêm mục tiêu và cách thua**: thêm điều kiện thắng, bắt buộc hoặc không, và thêm cách thua: anh hùng chết, mất công trình hoặc mất đoàn buôn.
+- **Nguồn của mục tiêu**: bên dưới mục tiêu thắng, xem trùm được đặt trên bản đồ hay do trình kích hoạt gọi ra. Với loại cứ điểm, xem nó là của trò chơi hay của plugin và trên bản đồ có bao nhiêu cái. Với mục tiêu bổ sung, trỏ chuột vào đối tượng để xem.
 
 ### Tùy chọn điều kiện chiến thắng
 
-Các trình chỉnh sửa liệt kê chúng theo tên, bằng ngôn ngữ của bạn.
-
-| Điều kiện chiến thắng | Mô tả |
-|------|-------|
-| **Không mục tiêu** | Chế độ tự do, không có điều kiện chiến thắng |
-| **Phá hủy mọi công trình kẻ thù** | Phá hủy tất cả tiền đồn kẻ thù |
-| **Sống sót một thời gian** | Sống sót trong khoảng thời gian quy định |
-| **Tích lũy vàng** | Tích lũy đủ số vàng quy định |
-| **Phá hủy mọi công trình thuộc một loại** | Phá hủy một loại tiền đồn cụ thể |
-| **Giữ lâu đài sống sót một thời gian** | Bảo vệ Lâu đài trong khoảng thời gian quy định |
-| **Mở mọi rương** | Thu thập tất cả rương kho báu |
-| **Đánh bại một trùm có tên** | Đánh bại một trùm có tên, đặt trên bản đồ hoặc được khởi động bởi một trình kích hoạt |
-| **Số chuyến đoàn buôn và quét sạch công trình địch** | Để đoàn buôn hoàn thành một số chuyến khứ hồi và phá hủy tất cả tiền đồn kẻ thù |
-| **Trở về từ hầm ngục cùng chiến lợi phẩm** | Đưa một nhóm trở về từ hầm ngục cùng chiến lợi phẩm một số lần |
-| **Hoàn thành mọi nhiệm vụ bắt buộc** | Thắng khi mọi nhiệm vụ do kích hoạt của màn đặt ra đều xong |
+| Điều kiện thắng | Mô tả |
+|------|-------------|
+| **Không mục tiêu** | Chơi tự do, không có điều kiện thắng |
+| **Phá hủy mọi công trình địch** | Phá mọi cứ điểm địch |
+| **Sống sót một thời gian** | Sống sót đủ thời gian đã đặt |
+| **Tích lũy vàng** | Tích đủ số vàng đã đặt |
+| **Phá hủy mọi công trình thuộc một loại** | Phá mọi cứ điểm của một loại |
+| **Giữ lâu đài trong một thời gian** | Giữ Lâu đài đủ thời gian đã đặt |
+| **Mở mọi rương** | Mở mọi rương kho báu |
+| **Đánh bại một trùm có tên** | Hạ một trùm đặt trên bản đồ hoặc do trình kích hoạt gọi ra |
+| **Đủ số chuyến đoàn buôn và phá hết công trình địch** | Đủ số chuyến khứ hồi được trả tiền và phá mọi cứ điểm địch |
+| **Mang chiến lợi phẩm từ hầm ngục về** | Có đội mang chiến lợi phẩm từ hầm ngục về đủ số lần đã đặt |
+| **Hoàn thành mọi nhiệm vụ bắt buộc** | Làm xong mọi nhiệm vụ do trình kích hoạt của màn đặt ra |
 
 ### Những gì một chiến dịch lưu giữ
 
-Một chiến dịch giữ tên, tác giả và mô tả của nó, thiết lập của mọi màn và một bản đồ cho mỗi màn, tất cả trong một thư mục riêng; trình quản lý bản đồ xuất và nhập trọn vẹn chiến dịch đó.
+Chiến dịch giữ tên, tác giả, mô tả, cài đặt các màn và một bản đồ cho mỗi màn trong một thư mục riêng. Trình quản lý bản đồ xuất và nhập cả thư mục đó.
 
 ## Chia sẻ nội dung tùy chỉnh
 
-- Bản đồ và chiến dịch được chia sẻ bằng chức năng xuất và nhập của trình quản lý bản đồ
-- Bản đồ bạn nhập sẽ được liệt kê ở thẻ **Bản đồ**, sẵn sàng để chơi từ menu chính
-- Chiến dịch bạn nhập sẽ được liệt kê ở thẻ **Chiến dịch** và trong danh sách chiến dịch ở menu chính
-- Khi chạy trò chơi qua Steam, nút **Đăng lên Workshop** của trình quản lý bản đồ đưa bản đồ hoặc chiến dịch của bạn lên Steam Workshop, còn những mục bạn đăng ký sẽ hiện trong danh sách với dấu [Workshop]. Steam tự cập nhật chúng nên không thể sửa, đổi tên hay xóa; **Nhân bản** để có bản đồ của riêng bạn
-- Gói nội dung được cài riêng: hãy phát hành gói hoặc chia sẻ riêng tệp ZIP của nó, và ai cài gói sẽ có các lớp, quái vật, công trình và căn cứ của gói trong các ván chơi của mình mà không cần bản đồ nào. Bản đồ hoặc chiến dịch đặt thứ gì đó từ một gói sẽ yêu cầu plugin đó: hãy phát hành gói trước (cửa sổ phát hành khi đó sẽ gợi ý vật phẩm Workshop của gói làm vật phẩm bắt buộc)
+- Dùng **Nhập** và **Xuất** trong **Bản đồ & Chiến dịch**. Bản đồ đã nhập nằm ở thẻ **Bản đồ**. Chiến dịch đã nhập nằm ở thẻ **Chiến dịch** và trong **Chiến dịch riêng** ở menu chính.
+- Muốn đưa bản đồ hoặc chiến dịch lên Steam Workshop, hãy mở trò chơi qua Steam và nhấn **Đăng lên Workshop** trong **Bản đồ & Chiến dịch**.
+- Mục bạn đăng ký có dấu [Workshop]. Steam tự cập nhật chúng, nên bạn không sửa, đổi tên hoặc xóa được. **Nhân bản** tạo một bản sao của riêng bạn.
+- Gói nội dung được chia sẻ riêng: đăng gói lên hoặc gửi tệp ZIP của nó. Ai cài gói thì có lớp, quái vật, công trình và cứ điểm của gói trong ván chơi của mình, không cần bản đồ nào.
+- Bản đồ hoặc chiến dịch dùng thứ gì đó của một gói thì cần có gói đó. Hãy đăng gói trước. Sau đó cửa sổ đăng sẽ gợi ý mục Workshop của gói làm mục bắt buộc.
 
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Làm đẹp thị trấn
 
 **Công cụ**
 
-Mười sáu món trang trí đồng giá cố định 10, 25 hoặc 50 vàng mỗi món. Tám kiểu đường hoàn toàn miễn phí. Di chuyển, xoay và đổi màu đều miễn phí; tháo gỡ hoàn lại nửa giá đã mua, làm tròn xuống theo từng món.
+Có 16 món trang trí, giá cố định 10, 25 hoặc 50 vàng. Biển chỉ đường treo đèn và chuồng bồ câu sân vườn giá 10 vàng, xe chở nông sản và thiên cầu đồng thau giá 25 vàng. Bốn món này xoay được bốn hướng. Tám kiểu đường miễn phí; di chuyển, xoay và đổi màu cũng miễn phí. Gỡ bỏ được hoàn nửa giá, làm tròn xuống.
 
-Đồ trang trí: không có dịch vụ, va chạm, thu nhập hay thưởng chiến đấu, nhưng mỗi món nhìn được một chút xung quanh. Di chuyển và xoay miễn phí.
+Đồ trang trí chỉ để ngắm. Chúng không cản đường, không tăng thu nhập hay sức mạnh, nhưng mỗi món nhìn được một khoảng nhỏ xung quanh. Di chuyển và xoay miễn phí.
 
-Đài phun nước, Vườn và Tháp chuông hiện kèm biểu tượng và giá trong mục Làm đẹp thị trấn → Đồ trang trí. Chọn một món sẽ dùng cách đặt công trình tiêu chuẩn, giữ nguyên hiệu ứng, giá và điều kiện mở khóa. Đường chuẩn nằm trong mục Đường miễn phí.
+Đài phun nước, Vườn và Tháp chuông nằm ở Làm đẹp thị trấn → Đồ trang trí, có biểu tượng và giá. Đặt như mọi công trình khác. Tác dụng, giá và điều kiện mở khóa không đổi. Đường thường nằm ở Đường miễn phí.
 
-Chọn đồ trang trí để đặt, hoặc kéo thả để tô kiểu đường. Dùng Chọn → Di chuyển để đổi vị trí món đã đặt. R để xoay, Esc để hủy, Delete để xóa món đang chọn, còn Ctrl+Z / Ctrl+Y hoàn tác hoặc làm lại kiểu đường mà không xóa đường mới lát. Trình biên tập bản đồ dùng chung bộ công cụ này; đồ trang trí đặt sẵn từ trình biên tập không có giá trị hoàn tiền.
+Chọn đồ trang trí rồi nhấp để đặt. Với đường thì kéo rồi thả. Giữ chuột phải và kéo để dời màn hình lúc nào cũng được. Dùng Chọn → Di chuyển để dời món đã đặt. R để xoay, Esc để hủy, Delete để gỡ món đang chọn. Ctrl+Z / Ctrl+Y hoàn tác hoặc làm lại kiểu đường, còn đường mới lát vẫn giữ. Trình biên tập bản đồ có cùng bộ công cụ. Đồ trang trí do tác giả đặt không được hoàn tiền.
 
-Kiểu đường miễn phí giữ nguyên tốc độ đường chuẩn. Kéo rồi thả để tô; xóa kiểu vẫn giữ nguyên đường. Mặt đường tự ôm theo độ dốc và cao độ địa hình.
+Kiểu đường miễn phí và không đổi tốc độ đi. Kéo rồi thả để tô. Xóa kiểu thì đường vẫn còn. Mặt đường theo độ cao của đất.
 <!-- town-beautification:end -->
-
-Cọ anh hùng cho phép chọn phe Vương triều, Thân thiện, Trung lập hoặc Thù địch riêng với lớp nhân vật; lưu bản đồ và hoàn tác/làm lại đều giữ danh tính này.
 
 ## Đọc tiếp
 

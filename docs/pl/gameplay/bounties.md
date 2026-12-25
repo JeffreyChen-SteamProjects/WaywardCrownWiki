@@ -5,11 +5,7 @@ description: "Dlaczego nikt nie przyjmuje zlecenia?"
 
 ## Dlaczego nikt nie przyjmuje zlecenia?
 
-1. Wystaw flagę zlecenia, aby podać swoją cenę. Otwórz panel Zlecenia, kliknij Wystaw zlecenie, a potem wskaż pole, wroga lub obóz na mapie. Bohaterowie sami ocenią, czy moneta warta jest ryzyka; zaznacz flagę, by zobaczyć, kto ją podejmie i dlaczego reszta odmawia.
-
-2. Nikt jeszcze nie podjął tego zlecenia. Zaznacz flagę, aby zobaczyć, czego potrzebuje każdy bohater i jaka nagroda go przekona.
-
-3. Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie.
+Zaznacz flagę. Zobaczysz, dlaczego każdy z bohaterów odmawia. Jeśli płacisz za mało, podnieś nagrodę. Jeśli nie chcą iść w pojedynkę, poczekaj, aż inni odpoczną. Gdy chcesz chronić Faktorię, postaw flagę obrony na samym budynku. Blisko niebezpiecznych miejsc postaw flagę „Ostrzeżenie”, żeby nowi bohaterowie je omijali.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
@@ -17,87 +13,89 @@ description: "Dlaczego nikt nie przyjmuje zlecenia?"
 
 </nav>
 
-**Zbadaj** → **Zabij** · Broń · Ostrzeżenie · Ratuj
+1. Otwórz panel Zlecenia, kliknij **Wystaw zlecenie**, a potem pole, wroga albo obóz.
+
+2. Bohaterowie decydują sami. Zaznacz flagę, a zobaczysz, kto pójdzie, czego chcą pozostali i za jaką nagrodę zmienią zdanie.
+
+3. Dekret „Nakaz łowów” na stronie „Królestwo” sprawia, że więcej bohaterów bierze zlecenia zabójstwa.
 
 ## Typy zleceń
 
-| Typ | Domyślna nagroda | Niebezpieczeństwo | Sława | Efekt |
+| Typ | Domyślna nagroda | Niebezpieczeństwo | Sława | Działanie |
 |-----|-----------------|-------------------|-------|-------|
-| **Eksploracja** | 200g | 0,2 | 0,3 | Bohaterowie podróżują do lokalizacji celu, odsłaniając mgłę wojny po drodze; flaga musi stać w miejscu, do którego da się dojść |
-| **Eliminacja** | 200g | 0,8 | 0,9 | Wyeliminuj wyznaczony cel (wroga lub Twierdzę wrogów) |
-| **Obrona** | 200g | 0,5 | 0,6 | Patroluj wokół docelowego budynku do wygaśnięcia timera |
-| **Ostrzeżenie** | opłata 50g | — | — | Oznacza miejsce jako zakazane: nigdy nie jest podejmowane ani wypłacane; bohaterowie poniżej 8. poziomu trzymają się z dala od wszystkiego w promieniu 25 pól od niego |
-| **Ratuj** | — | — | — | Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie. |
+| **Zbadaj** | 200 zł | 0,2 | 0,3 | Bohater idzie w to miejsce i po drodze odsłania mgłę. Musi dać się tam dojść pieszo |
+| **Zabij** | 200 zł | 0,8 | 0,9 | Bohaterowie zabijają wskazanego wroga albo niszczą wskazaną twierdzę wrogów |
+| **Broń** | 200 zł | 0,5 | 0,6 | Bohaterowie patrolują okolice budynku, aż minie czas |
+| **Ostrzeżenie** | opłata 50 zł | — | — | Bohaterowie poniżej 8. poziomu trzymają się co najmniej 25 pól dalej. Nikt go nie bierze i nikt nie dostaje zapłaty |
+| **Ratuj** | 200 zł | 0,6 | 0,7 | Bohaterowie odprowadzają do domu poborcę podatków albo karawanę |
 
 ### Umieszczanie, podnoszenie i anulowanie
 
-- Zlecenie eliminacyjne trzeba umieścić na wrogu lub Twierdzy wrogów, a zlecenie obronne na jednym z twoich budynków lub na Zamku
-- Nagrodę za wystawione zlecenie można podnieść o +100g lub +500g
-- Anulowanie zwraca nagrodę, z wyjątkiem zlecenia obronnego, którego warta już się zaczęła
+- „Zabij” stawiasz na wrogu albo twierdzy wrogów, „Broń” na swoim budynku albo zamku, a „Ratuj” na poborcy podatków albo karawanie. Dwuklik na poborcy lub karawanie od razu wystawia „Ratuj”.
+- Panel pokazuje, ile płacisz teraz. Najedź na mapę, a zobaczysz, co będzie celem. Jeśli celów jest kilka, po kliknięciu pojawia się lista. Z zaklęciami jest tak samo.
+- Nagrodę możesz podnieść o +100 zł albo +500 zł.
+- Możesz ustawić termin: 1, 3 albo 5 minut. Gdy minie, niewypłacone złoto wraca do skarbca.
+- Żeby anulować zlecenie, kliknij flagę prawym przyciskiem albo użyj przycisku w jej panelu. W obu miejscach widać, ile dostaniesz z powrotem.
+- Wraca cała nagroda, z dwoma wyjątkami. Jeśli bohaterowie są już w drodze, dzielą między siebie jedną dziesiątą. Jeśli warta przy zleceniu obrony już trwa, nie dostajesz nic.
+- Nagroda wraca też wtedy, gdy celu już nie ma i nie ma komu zapłacić.
 
 ## Wskazówki strategiczne
 
-1. **Na początku stawiaj zlecenia eksploracyjne** — musisz odsłonić mgłę wojny, aby zlokalizować wrogów i zasoby
-2. **Umieszczaj zlecenia eliminacyjne w pobliżu Twierdz wrogów** — kieruj bohaterów do niszczenia zagrożeń
-3. **Umieszczaj zlecenia obronne w pobliżu ważnych budynków** — podejmują je inni bohaterowie; Strażnicy i tak tam patrolują
-4. **Dostosowuj nagrody do osobowości bohaterów** — nie musisz przepłacać za każde zlecenie
+1. **Zacznij od zleceń eksploracji.** Najpierw trzeba znaleźć wrogów i zasoby.
+2. **Wystawiaj zlecenia zabójstwa na twierdze wrogów**, żeby się ich pozbyć.
+3. **Wystawiaj zlecenia obrony na ważne budynki.** Strażnicy i tak tam patrolują, a zlecenie ściąga innych bohaterów.
+4. **Nie przepłacaj.** Niektórzy bohaterowie pójdą za mniej.
 
 ## Jak bohaterowie wybierają zlecenia
 
-Bohaterowie obliczają atrakcyjność na podstawie swojej **osobowości** i **atrybutów zlecenia**:
+- Do zlecenia zachęcają nagroda i sława, a przy zleceniu eksploracji także ciekawość bohatera.
+- Zniechęcają niebezpieczeństwo, odległość i niskie zdrowie.
+- Chciwy bohater patrzy bardziej na nagrodę, ostrożny na niebezpieczeństwo.
+- Im wyższy poziom bohatera, tym mniej liczą się nagroda i odległość.
+- Bohater zawsze odmawia, gdy nagroda jest niższa niż jego poziom × 10 złota.
+- Bohaterowie poniżej 8. poziomu odmawiają zleceń w strefie ostrzeżenia.
 
-- **Nagroda**, ważona chciwością bohatera
-- **Sława**, ważona jego żądzą chwały
-- **Niebezpieczeństwo**, ważone jego ostrożnością, które odejmuje
-- **Premia za eksplorację**, ważona jego ciekawością
-- **Odległość**, która odejmuje
-- **Niskie zdrowie**, które odejmuje
-
-Nagroda i odległość są skalowane poziomem bohatera, a niektóre zlecenia są od razu odrzucane (nagroda poniżej poziom × 20 złota, znacznik Ostrzeżenie lub zlecenie w strefie ostrzeżenia dla bohaterów poniżej 8. poziomu). Jak liczy się każda część, opisuje strona [Bohaterowie](adventurers.md).
+Dokładne liczby są na stronie [Bohaterowie](adventurers.md).
 
 :::tip[Praktyczne wskazówki]
-- **Łowcy** mają wysoką ciekawość i najlepiej nadają się do zleceń eksploracyjnych
-- **Wojownicy** mają wysoką chwałę i najlepiej nadają się do zleceń eliminacyjnych
-- **Strażnicy** nigdy nie podejmują zleceń: patrolują twoje budynki i biegną do każdego, który zostanie zaatakowany
-- Zwiększenie nagrody może przekonać niechętnych bohaterów do przyjęcia zlecenia
+- **Łowcy** są ciekawscy. Lubią zlecenia eksploracji.
+- **Wojownicy** chcą chwały. Lubią zlecenia zabójstwa.
+- **Strażnicy** nigdy nie biorą zleceń. Patrolują twoje budynki i biegną do tego, który jest atakowany.
 :::
 
 ## Mechanika zlecenia obronnego
 
-Zlecenia obronne wymagają od bohaterów **ciągłego patrolowania** w pobliżu celu:
-
-| Ustawienie | Wartość |
-|-----------|---------|
-| Wymagany czas patrolowania | 12 sekund |
-
-Po przyjęciu zlecenia obronnego bohater patroluje w tę i z powrotem w pobliżu celu. Po nagromadzeniu wystarczającej ilości czasu patrolowania zlecenie zostaje ukończone: bohaterowie na posterunku dzielą się nagrodą, a każdy z nich otrzymuje 25 XP, jeśli podczas warty wróg pojawił się w zasięgu wzroku.
+- Bohaterowie chodzą tam i z powrotem przy budynku. Po 12 sekundach patrolu zlecenie jest wykonane.
+- Bohaterowie na warcie dzielą się nagrodą. Każdy dostaje też 25 PD, jeśli w tym czasie w zasięgu wzroku pojawił się wróg.
 
 ## Mechanika zlecenia eliminacyjnego
 
-Zlecenia eliminacyjne wyznaczają **konkretny cel**:
+- Zlecenie jest wykonane, gdy cel nie żyje. Bohaterowie, którzy je wzięli i są w promieniu 20 pól, dzielą nagrodę po równo i dostają po 30 PD. Cechy nie podnoszą nagrody.
+- Przed atakiem na twierdzę wrogów bohaterowie najpierw się zbierają, około 22 pól od niej, po stronie zamku. Atakują razem, gdy przyjdzie 2–5 bohaterów (więcej przy większej twierdzy) albo po 24 sekundach.
+- Drużyna przyjmuje najwyżej jednego bohatera więcej, niż potrzebuje.
+- Bohaterowie, którym brakuje mikstur, najpierw je kupują, jeśli mogą.
+- Bohater, który zostaje sam, idzie dalej tylko wtedy, gdy się odważy. Inaczej rezygnuje ze zlecenia.
+- Jeśli cała drużyna zginie albo wróci do domu, zbiera się nowa.
+- Panel flagi pokazuje, kto już przyszedł, jak długo drużyna będzie czekać i jakie ma szanse.
 
-- Może to być konkretny wróg
-- Może to być Twierdza wrogów
+## Mechanika zlecenia ratunkowego
 
-Po wyeliminowaniu celu zlecenie zostaje automatycznie ukończone. Bohaterowie, którzy przyjęli zlecenie, priorytetowo podróżują do lokalizacji celu.
-
-- Nagroda jest dzielona po równo między bohaterów, którzy przyjęli zlecenie i są w promieniu 20 pól od celu, a każdy z nich otrzymuje 30 XP; żadna cecha jej nie zwiększa
-- Przeciwko Twierdzy wrogów bohaterowie najpierw zbierają się około 22 pól od niej po stronie Zamku i atakują razem, gdy dotrze ich 2–5 (zależnie od wielkości twierdzy) lub 24 sekundy po tym, jak pierwszy bohater przyjmie nagrodę
+- Flaga idzie razem z poborcą lub karawaną. Bohaterowie, którzy wezmą zlecenie, idą obok.
+- Z eskortą poborca i karawana nie uciekają przed potworami. Idą dalej, a bohaterowie walczą.
+- Bohaterowie obok dostają zapłatę, gdy cel wróci do zamku (karawana: także do swojej Faktorii), po co najmniej 4 sekundach eskorty w drodze, i gdy w promieniu 8 pól nie ma potwora.
+- Dzielą nagrodę po równo. Czekanie przy kimś, kto jeszcze nie wyruszył, się nie liczy.
+- Jeśli cel zginie, nagroda wraca do ciebie.
 
 ## Zasady zleceń
 
-Nagroda leży w zleceniu od chwili wywieszenia:
-
-- **Termin**: zlecenie można wywiesić z terminem 1, 3 lub 5 minut. Gdy minie, niewypłacona nagroda wraca do skarbca.
-- **Zwroty**: anulowanie zwraca nagrodę, z wyjątkiem zlecenia obrony, którego warta już się zaczęła. Zlecenie, którego cel zniknął i nie ma komu zapłacić, też zwraca nagrodę. Flagę usuwa się z jej menu prawego przycisku na mapie albo, gdy jest zaznaczona, przyciskiem w jej panelu; oba mówią, co wraca. Gdy bohaterowie są już w drodze do anulowanej nagrody, dziesiąta część zwrotu trafia do nich za fatygę, w równych częściach.
-- **Kto dostaje zapłatę**: zlecenie eksploracji płaci bohaterowi, który dotrze; zlecenie zabójstwa dzieli się po równo między przyjmujących będących blisko miejsca zabicia; zlecenie obrony między przyjmujących na posterunku. Martwy bohater nigdy nie dostaje zapłaty. Bohater w pobliżu pracy, który w ciągu ostatnich 30 sekund opatrzył, osłonił lub zastąpił innego, dostaje część obok nich.
-- **Renoma wymaga pracy**: złoto jest wypłacane zawsze, ale renomę i doświadczenie daje tylko teren niezbadany w chwili wywieszenia, zabicie celu albo warta, podczas której wróg pojawił się w zasięgu wzroku.
-- **Towarzystwo**: bohaterowie zostawiają zlecenie eksploracji, które ktoś już wziął, dzieloną nagrodę liczą jako swoją część, a twierdza wydaje im się mniej groźna, gdy zgłosili się inni.
-- **Wyprawy**: zlecenie zabójstwa na twierdzę najpierw zbiera drużynę w punkcie zbiórki po stronie zamku. Wyrusza, gdy dotrze dość bohaterów albo po 24 sekundach; ochotnik, który został sam, idzie dalej tylko wtedy, gdy odważy się sam na twierdzę, a w przeciwnym razie rezygnuje ze zlecenia; przyjmuje o jednego bohatera więcej niż wynosi zbiórka i nikogo ponad to; bohater z małym zapasem mikstur najpierw je kupuje, jeśli może; a drużyna, która poległa lub wróciła do domu, zbiera się od nowa. Panel zlecenia pokazuje, kto się zebrał, jak długo czeka się na resztę, oraz szacowane szanse.
-- **Niebezpieczeństwo**: zlecenia zabójstwa, zlecenia zwiadu obok wypatrzonej twierdzy i nieopłacony marsz na twierdzę są ważone względem gotowości każdego bohatera (atak, zdrowie, mikstury, pancerz, bohaterowie, którzy już wzięli zlecenie, i odległość pracy od karczmy lub zamku). Odważni bohaterowie przyjmują gorsze szanse niż ostrożni, a żadna nagroda nie czyni niebezpiecznej roboty bezpieczniejszą. Bohater, który się waha, mówi, co zmieniłoby jego zdanie (mikstury, które może kupić albo których nie zdobędzie, karczma bliżej pracy, drugi bohater przy zleceniu), i idzie, gdy to ma. Bohater ze zleceniem walczy z tym, co go dopadnie, ale wraca do zlecenia, zanim zacznie gonić coś innego, i porzuca niebezpieczną robotę, gdy jego szanse się załamią. Praca, za którą nikt nie płaci (marsz na twierdzę lub jej łupienie), wymaga półtora raza lepszych szans.
-- **Ratunek**: zlecenie ratunku wystawia się na poborcę podatków albo karawanę i podąża ono za nim. Bohaterowie, którzy je przyjmą, idą do niego i trzymają się obok; z eskortą przestaje uciekać przed potworami i kontynuuje swoją trasę, gdy oni walczą. Gdy był eskortowany w drodze przez 4 sekundy i stoi przy zamku (karawana: albo przy swojej faktorii), a w promieniu 8 pól nie ma potwora, zlecenie jest dzielone po równo między posiadaczy stojących obok; czekanie przy takim, który jeszcze nie wyruszył, się nie liczy. Renomę i doświadczenie daje tylko wtedy, gdy był ranny albo potwór pojawił się w zasięgu wzroku, a nagroda wraca, jeśli zostanie utracony. Dwuklik na poborcy podatków albo karawanie wystawia takie zlecenie.
-- **Panel wywieszania**: pokazuje, ile skarbiec płaci teraz, a po wskazaniu mapy — co byłoby celem zlecenia. Gdy kliknięcie mogłoby oznaczać kilka rzeczy (stłoczone potwory przy zleceniu zabicia, tragarze przy zleceniu ratunku, kilku rannych bohaterów pod wskaźnikiem przy zaklęciu wymierzonym w bohatera), pojawia się ich lista, a zlecenie lub zaklęcie trafia do wybranego.
-- **Nadane zlecenia**: mapa lub poziom kampanii może sam wywiesić zlecenie w imieniu korony; nic nie kosztuje skarbca i nic nie zwraca.
+- **Kto dostaje zapłatę**: za zlecenie eksploracji płacisz pierwszemu bohaterowi, który dotrze na miejsce. Martwi bohaterowie nic nie dostają. Swoją część dostaje też bohater w pobliżu, który w ciągu ostatnich 30 sekund kogoś leczył, osłaniał tarczą albo przyjął za kogoś cios.
+- **Renoma i PD**: złoto wypłacasz zawsze. Renomę dla ciebie i PD dla bohaterów daje tylko zlecenie, przy którym teren był nieznany w chwili wystawienia, coś zginęło, podczas warty pojawił się w zasięgu wzroku wróg albo ratowany był ranny lub widział potwora.
+- **Towarzystwo**: bohaterowie nie biorą zlecenia eksploracji, które ktoś już ma. Z dzielonej nagrody liczą tylko swoją część. Mniej boją się twierdzy, gdy zgłosili się też inni.
+- **Niebezpieczeństwo**: przed zleceniem zabójstwa albo zleceniem eksploracji obok twierdzy każdy bohater patrzy na swój atak, zdrowie, mikstury i zbroję, na to, kto jeszcze idzie i jak daleko jest karczma lub zamek. Odważni godzą się na gorsze szanse. Większa nagroda nie zmniejsza niebezpieczeństwa.
+- **Czego brakuje**: bohater, który się waha, mówi, czego mu trzeba, na przykład mikstur, bliższej karczmy albo jeszcze jednego bohatera. Gdy to ma, rusza.
+- **W drodze**: bohater walczy z tym, co go atakuje, a potem wraca do zlecenia. Rezygnuje, gdy szanse są zbyt małe.
+- **Bez zlecenia**: żeby za darmo zaatakować albo okraść twierdzę, bohater chce szans o połowę lepszych.
+- **Darmowe zlecenia**: niektóre mapy i poziomy kampanii wystawiają zlecenia za ciebie. Nic cię nie kosztują i nic nie zwracają.
 
 ## Czytaj dalej
 

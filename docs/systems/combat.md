@@ -1,11 +1,11 @@
 ---
-title: "Combat System"
+title: "Combat"
 description: "Can my heroes survive this fight?"
 ---
 
 ## Can my heroes survive this fight?
 
-Compare the enemy’s reach and speed with the route home. A second group on that road can cut off a retreat. Mages can attack from a distance but have little health. Check that the front line has caught up. An ordinary hit still deals at least 1 damage after defense.
+Check the enemy's range and speed, then the road home. A second group of monsters there can cut your heroes off. Mages hit from far away but have little health. Make sure melee heroes are with them.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
@@ -13,21 +13,18 @@ Compare the enemy’s reach and speed with the route home. A second group on tha
 
 </nav>
 
-1. Temperament, speed and escape routes affect fury. A furious hero drinks potions but will not retreat. Heroes also stand fast when their home is attacked. Protect novices by decree in Kingdom.
-
-2. Heroes who fight side by side remember each other. Check a hero's panel to see their companions and status; companions watch each other's backs.
-
-3. Rescue flags attract escorts. Before a hunt, check the party and its odds. Issue a hunting decree in Kingdom to attract volunteers.
+- Before a hunt, open the bounty's panel to see who has gathered and the odds.
+- A hurt hero can turn furious. It still drinks potions but no longer retreats.
 
 ## Damage Calculation
 
 ### Defense
 
-Damage taken = the damage less the target's DEF, but always at least 1
+Damage taken = the damage minus the target's DEF, but always at least 1.
 
 ## Projectile System
 
-Every unit that fights from a distance shoots a projectile of its own, so a shot is told by what flies. The other classes fight in melee even though they reach 3 tiles:
+These heroes and monsters shoot. All other heroes fight in melee, even with a range of 3 tiles. Some other monsters shoot too; their details say so.
 
 | Class | Projectile Type |
 |-------|----------------|
@@ -36,54 +33,61 @@ Every unit that fights from a distance shoots a projectile of its own, so a shot
 | Roadwarden | Crossbow bolt |
 | Mage | Fireball |
 | Adept | Shard of light |
+| Alchemist | Dart |
+| Druid | Thorn seed |
 | Goblin Archer (enemy) | Crude arrow |
 | Dark Cultist (enemy) | Dark orb |
 | Dragon (enemy) | Gout of flame |
 
-Projectiles fly toward the target after being fired and deal damage on hit. Each is drawn along the heading it flies: one that flies up the map is seen from behind, one that flies across from the side.
-
 ## Arrow Tower
 
-The Arrow Tower is an automated defensive building:
+An Arrow Tower attacks the nearest enemy in range by itself.
 
 | Property | Value |
 |----------|-------|
-| Attack range | 20 tiles |
+| Attack range | 20 tiles, 2 more for each level above 1 |
 | Base damage | 16 + 8 × (Lv − 1) |
-| Upgrade scaling | Increases with level |
-
-Arrow Towers automatically attack the nearest enemy within range.
 
 ## Experience Rewards
 
 | Source | XP |
 |--------|-----|
-| Per hit (Drip) | 1/5 of kill XP |
+| Each hit, melee or ranged | 1/5 of the kill's XP |
 | Kill Slime | 10 XP |
 | Kill Goblin | 25 XP |
 | Kill Skeleton | 40 XP |
 | Kill Zombie | 60 XP |
 | Kill Dragon | 150 XP |
 
-:::note[Drip XP]
-Every time a hero hits an enemy — whether by melee or projectile — they receive 1/5 of that enemy's kill XP. This ensures heroes earn experience even without landing the killing blow.
-:::
-
 ## Combat AI
 
 ### Enemy Target Priority
 
-1. Heroes in combat (non-pacifists)
-2. Builders (pacifists)
-3. Threatening buildings such as Arrow Towers
-4. Castle
+1. Heroes who are fighting
+2. Builders
+3. Buildings that attack, such as Arrow Towers
+4. The Castle
 5. Other buildings
 
-Poison keeps its remaining duration, next bite and kill credit through saving and loading. Thief poison uses the same cleansing as the altar and bathhouse; cleansing leaves shields intact. After a boss's base control resistance, repeated controls within a fixed 10-second window use 100%, 50%, then 25% duration; further attempts are ineffective until the window ends. A shorter reapplication never shortens an existing control, and repeated attempts do not postpone the reset. Ordinary enemies do not gain this immunity.
+## Poison and control effects
 
-Missions may contain up to eight ordered stages, with required and optional objectives in each. Completed stages and optional results survive saving; optional failures do not prevent the basic victory. Named enemies and strongholds must really die, and removing a living target never completes its goal. Friendly protection follows the original unit or building until the mission ends, so a replacement cannot satisfy it. Creators can use renown thresholds, finite scripted waves and target lists; missing references are rejected before play.
+- A Cleansing Altar or a Bathhouse removes poison, a Thief's poison too. Shields stay.
+- Bosses resist slows, silences and other controls. If you repeat them within 10 seconds, the second lasts 50% as long and the third 25%. After that they don't work until the 10 seconds are over.
+- A shorter effect never cuts a longer one short.
 
-**Alchemist · Alchemy Guild** — 230 Gold, HP 750, Lv.2 → 320, Lv.3 → 480. Throws within 8 tiles: antidote first removes only poison from allies; poison covers a 2-tile radius, up to 8 enemies for 5s at 4 HP/s. Carries 6 vials, 30 gold each at a market or guild. Boss poison is capped; empty kits still throw darts.
+## Mission stages
+
+- A mission can have up to eight stages, played in order. Each has required and optional goals.
+- You can fail an optional goal and still win.
+- An enemy or stronghold named in a goal has to be killed or destroyed. If it goes away in some other way, that doesn't count.
+- If you have to protect someone or something, it must last until the mission ends. A replacement doesn't count.
+
+## Alchemist
+
+- The **Alchemy Guild** costs 230 gold and has 750 HP. Lv.2 costs 320, Lv.3 costs 480.
+- Alchemists throw up to 8 tiles. If an ally is poisoned they throw an antidote first. It only removes poison.
+- A poison vial hits up to 8 enemies within 2 tiles, for 4 HP a second over 5 seconds. Bosses take a limited amount.
+- They carry up to 6 vials, 30 gold each at a market or a guild. With none left they throw darts.
 
 ## Read next
 

@@ -5,86 +5,85 @@ description: "Vì sao không đến được mục tiêu?"
 
 ## Vì sao không đến được mục tiêu?
 
-1. Camera: giữ chuột phải và kéo để lia bản đồ. Cuộn con lăn chuột để phóng to, thu nhỏ.
-
-2. Vùng tối là nơi chưa khám phá. Anh hùng đi tới đâu sương tan tới đó, và Xạ thủ đi xa nhất. Địa hình đã lộ sẽ giữ nguyên trên bản đồ, nhưng quái vật chỉ hiện khi nằm trong tầm nhìn hiện tại của anh hùng.
-
-3. Vương quốc đã phát hiện một hang ổ. Bấm Lớp phủ (M) để bật tắt các lớp bản đồ: mối đe dọa đã biết, tiếp tế, vàng đang chuyển, công trình của đội thợ và tầm phép.
+Kiểm tra đường đi từ cổng lâu đài tới một ô trống cạnh mục tiêu. Trước khi đặt việc địa hình, hãy cho người trinh sát lại chỗ đó: đất đã khám phá vẫn hiện trên bản đồ, nhưng kẻ địch ở đó có thể đã đi chỗ khác.
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Công trình](../gameplay/buildings.md)  ·  [Căn cứ kẻ thù](enemy-buildings.md)  ·  [Trình chỉnh sửa bản đồ và chiến dịch](../development/editors.md)
+[Công trình](../gameplay/buildings.md)  ·  [Cứ điểm địch](enemy-buildings.md)  ·  [Trình chỉnh sửa bản đồ và chiến dịch](../development/editors.md)
 
 </nav>
 
-## việc địa hình
+1. Giữ chuột phải và kéo để di chuyển góc nhìn. Lăn chuột để thu phóng.
 
-Đánh dấu ô trên bản đồ và đúng người thợ sẽ lo phần còn lại. Vàng được trừ khi đánh dấu và hoàn đủ nếu hủy trước khi khởi công.
+2. Vùng tối là chỗ chưa khám phá. Anh hùng đi tới đâu thì chỗ đó hiện ra, Xạ thủ đi xa nhất. Bạn chỉ thấy quái vật ở những nơi vương quốc đang nhìn thấy.
 
-Chọn hạng mục, rồi nhấp vào một ô hoặc kéo qua bản đồ.
+3. Nhấp Lớp phủ (M) để xem trên bản đồ: mối đe dọa đã biết, tiếp tế, vàng đang vận chuyển, công việc của đội thợ và tầm phép.
+
+## Việc địa hình
+
+Chọn hạng mục, rồi nhấp vào một ô hoặc kéo trên bản đồ. Đúng loại thợ sẽ tới làm. Đánh dấu ô nào là trả tiền ô đó. Hủy trước khi bắt đầu làm thì được trả lại toàn bộ.
 
 | Tên | Chức năng |
 | --- | --- |
-| Làm đường | Dân làng lát đường đá trên đất trống chưa xây dựng. |
-| Cỏ | Tu sĩ rừng cải tạo cát, tuyết, bùn, đồng hoa hoặc rừng thành đồng cỏ trống. |
-| Trồng cây | Tu sĩ rừng trồng cây, biến ô đất thành rừng làm chậm di chuyển và che khuất tầm nhìn. |
-| Trồng hoa cỏ | Tu sĩ rừng gieo hoa dại và bụi cây trên đất trống. |
-| Đắp núi | Người lùn đắp đất trống thành núi, đi qua được nhưng rất chậm. Các ô núi liền kề nhau sẽ vươn cao hơn. |
-| Đào | Người lùn đào xuyên qua đá liền kề đường hầm hoặc ô đã đánh dấu khác. Chuyển xuống lòng đất để đánh dấu. |
-| Mỏ | Khai thác núi nhận 20 vàng mỗi mùa trong sáu mùa. |
+| Làm đường | Dân làng lát đường trên đất trống không có công trình. |
+| Cỏ | Tu sĩ rừng biến cát, tuyết, bùn, đồng hoa hoặc rừng thành đồng cỏ. |
+| Trồng cây | Tu sĩ rừng biến ô đó thành rừng. Đi chậm hơn và bị che tầm nhìn. |
+| Trồng hoa cỏ | Tu sĩ rừng trồng hoa và bụi cây trên đất trống. |
+| Đắp núi | Người lùn đắp đất trống thành núi, đi qua rất chậm. Các ô núi liền nhau thì cao hơn. |
+| Đào | Người lùn đào đá cạnh đường hầm hoặc cạnh ô đã đánh dấu khác. Hãy chuyển xuống lòng đất trước. |
+| Mỏ | Một ngọn núi cho 20 vàng mỗi mùa, trong sáu mùa. |
 | Đường hầm | Mở đường qua một ô núi. |
-| Phòng thủ đèo | Lát đường giữa hai núi. Đồn và tháp làm chậm địch. Tháp hiệu tăng tầm, pháo đài tăng hiệu lực. |
-| Cầu nâng | Chọn bờ để vượt 1–4 ô nước. Điều khiển trong tổng quan và sửa ở bờ cũ sau bốn mùa. |
+| Phòng thủ đèo | Lát đường ở khoảng giữa hai ngọn núi. Trạm gác hoặc Tháp bắn tên ở gần làm chậm kẻ địch. Đài lửa hiệu thì có tầm xa hơn, Pháo đài thì làm chậm nhiều hơn. |
+| Cầu nâng | Nhấp vào bờ cạnh 1–4 ô nước. Nâng hoặc hạ cầu ở trang Vương quốc. Sau bốn mùa, sửa cầu từ chính bờ đó. |
 
 ## Các loại địa hình
 
-| Địa hình | Đi qua được | Chi phí di chuyển | Địa thế | Kẻ thù sinh ra |
-|----------|-------------|-------------------|---------------|----------------|
+| Địa hình | Đi qua được | Chi phí di chuyển | Địa thế | Kẻ địch xuất hiện |
+|---------|----------|---------------|-------------|--------------|
 | **Đồng cỏ** | Có | 1 | Bằng phẳng | Chuột khổng lồ, Thổ phỉ, Harpy |
-| **Rừng** | Có | 2 | Hơi nhô cao | Slime, Zombie, Sói dữ, Nhện khổng lồ, Giáo đồ bóng tối |
-| **Núi** | Có | 3 | Cao | Goblin, Bộ xương, Rồng, Orc lực lưỡng, Cung thủ Goblin, Troll |
-| **Nước** | Không | -- | Thấp | -- |
-| **Thị trấn** | Có | 1 | Bằng phẳng | -- |
-| **Đường** | Có | 1 | Bằng phẳng | -- |
-| **Đầm lầy** | Có | 3 | Hơi trũng | -- |
-| **Sa mạc** | Có | 2 | Hơi nhô cao | Oan hồn cát |
-| **Bùn** | Có | 2 | Hơi trũng | -- |
-| **Tuyết** | Có | 1 | Hơi nhô cao | Chuột khổng lồ, Thổ phỉ, Harpy |
-| **Đồi** | Có | 1 | Nhô cao | Chuột khổng lồ, Thổ phỉ, Harpy |
-| **Đất cằn** | Có | 2 | Hơi nhô cao | Oan hồn cát |
-| **Đồng hoa** | Có | 1 | Bằng phẳng | Chuột khổng lồ, Thổ phỉ, Harpy |
-| **Thảo nguyên** | Có | 1 | Bằng phẳng | Chuột khổng lồ, Thổ phỉ, Harpy |
+| **Rừng** | Có | 2 | Hơi cao | Slime, Zombie, Sói dữ, Giáo đồ bóng tối, Nhện khổng lồ, Lính phá hoại, Pháp sư Goblin, Thổ phỉ phá hoại, Kẻ trói nguyền |
+| **Núi** | Có | 3 | Cao | Goblin, Bộ xương, Rồng, Orc lực lưỡng, Cung thủ Goblin, Troll, Lính giáo dài, Lính khiên, Quái thú công thành, Thuật sĩ gọi hồn địch, Thợ săn vong hồn, Dơi hút máu |
+| **Nước** | Không | — | Thấp | — |
+| **Thị trấn** | Có | 1 | Bằng phẳng | — |
+| **Đường** | Có | 1 | Bằng phẳng | — |
+| **Đầm lầy** | Có | 3 | Hơi trũng | Kẻ phun nọc, Slime phân đôi |
+| **Sa mạc** | Có | 2 | Hơi cao | Oan hồn cát, Bọ cạp độc, Vệ binh sa thạch |
+| **Bùn** | Có | 2 | Hơi trũng | — |
+| **Tuyết** | Có | 1 | Hơi cao | Như Đồng cỏ |
+| **Đồi** | Có | 1 | Nhô cao | Như Đồng cỏ |
+| **Đất cằn** | Có | 2 | Hơi cao | Như Sa mạc |
+| **Đồng hoa** | Có | 1 | Bằng phẳng | Như Đồng cỏ |
+| **Thảo nguyên** | Có | 1 | Bằng phẳng | Như Đồng cỏ |
 
 :::tip[Chi phí di chuyển]
-Số thấp hơn có nghĩa là di chuyển nhanh hơn. Đường và Thị trấn có chi phí di chuyển thấp nhất (1), trong khi Núi và Đầm lầy có chi phí cao nhất (3). Sử dụng đường đi tốt có thể cải thiện đáng kể hiệu quả di chuyển của anh hùng.
+Số càng thấp đi càng nhanh. Ô nào có đường thì chi phí là 1, nên làm đường ở núi và đầm lầy (3) là có lợi nhất.
 :::
 
 ## Rương kho báu
 
 | Thuộc tính | Giá trị |
-|------------|---------|
-| Số lượng ban đầu | 250 trên bản đồ 1000 × 1000, theo tỉ lệ trên bản đồ nhỏ hơn, ít nhất 10 |
-| Phạm vi vàng | 20 ~ 55g |
-| Vị trí | Khu vực đi qua được bên ngoài Thị trấn |
+|----------|-------|
+| Số lượng ban đầu | 250 trên bản đồ 1000 × 1000, bản đồ nhỏ hơn thì ít hơn, ít nhất 10 |
+| Số vàng | 20 ~ 55g |
+| Vị trí | Chỗ đi qua được, ngoài Thị trấn |
 
-Anh hùng tự động nhặt rương kho báu khi đi qua. Với kỹ năng nghiên cứu "Giác quan kho báu", số vàng được tăng thêm +50%. Rương đã mở vẫn nằm tại chỗ với nắp bật ra sau trong hai phút thời gian trò chơi, rồi biến mất. Nó không cản việc xây dựng, và công trình đặt đè lên sẽ dọn nó đi.
+Anh hùng đi ngang qua rương là mở. Có nghiên cứu "Giác quan kho báu" thì được thêm 50% vàng. Rương đã mở biến mất sau hai phút tính theo giờ trong trò chơi, và bạn xây đè lên được.
 
 ## Thông số bản đồ
 
 | Thuộc tính | Giá trị |
-|------------|---------|
-| Kích thước mặc định | 1000 x 1000 ô |
-| Phạm vi điều chỉnh | 250 ~ 1000 ô |
+|----------|-------|
+| Kích thước mặc định | 1000 × 1000 ô |
+| Phạm vi chỉnh được | 250 ~ 1000 ô |
 
 ## Tạo bản đồ
 
-Bản đồ Chế độ tự do được tạo ngẫu nhiên mỗi lần:
+Bản đồ trong Chế độ tự do luôn ngẫu nhiên:
 
-1. Địa hình được bố trí
-2. Vùng đất được định độ cao: núi cao dần từ chân lên giữa dãy, đồi leo dần về phía dãy núi mà nó bao quanh, và sườn dốc được làm mượt, nên vùng cao trông như sườn dốc chứ không phải những bậc thang. Màn chơi có bản đồ không kèm độ cao riêng (phần hướng dẫn, vương quốc của bản Demo, các chuyến viễn chinh) cũng lấy độ cao từ địa hình theo cùng cách đó. Công trình dựng trên sườn dốc hay trên núi đứng trên nền được san phẳng ở độ cao trung bình của khu đất.
-3. Lâu đài và khu vực Thị trấn của nó được đặt tại một điểm ngẫu nhiên trong nửa trung tâm bản đồ (các địa hình khác đặt theo quy tắc riêng)
-4. Rương kho báu được rải khắp vùng hoang dã: 250 rương trên bản đồ 1000 × 1000 ô, ít hơn trên bản đồ nhỏ hơn theo tỉ lệ diện tích, không bao giờ dưới 10
-5. Căn cứ kẻ thù được đặt xa Lâu đài
+- Lâu đài và Thị trấn nằm ở một chỗ ngẫu nhiên trong nửa giữa bản đồ. Một số kiểu địa hình đặt chúng ở chỗ khác
+- Cứ điểm địch ở xa Lâu đài
+- Núi cao dần về giữa dãy, đồi cao dần về phía dãy núi bên cạnh
+- Công trình xây trên dốc hoặc trên núi thì nền đất bên dưới được san phẳng
 
 <!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
 ### Địa hình
@@ -97,7 +96,7 @@ Bản đồ Chế độ tự do được tạo ngẫu nhiên mỗi lần:
 | Đèo núi | Dãy núi chia đôi bản đồ và chỉ có một con đèo. Các đợt xâm lược chỉ đến từ phía bên kia. |
 | Sông lớn | Con sông chia đôi bản đồ. Chỉ qua được ở ba chỗ nước cạn. |
 | Thung lũng | Lâu đài nằm giữa hai dãy núi. Chỉ ra vào được ở hai đầu thung lũng. |
-| Bờ biển | Sau lâu đài là biển. Không xây được trên biển và không có kẻ địch đến từ biển. |
+| Bờ biển | Sau lâu đài là biển. Không xây được trên biển, địch cũng không tới từ biển. |
 | Đầm lầy | Phần lớn bản đồ là đầm lầy và ao, đi trong đầm lầy rất chậm. Có năm con đường khô từ lâu đài ra rìa bản đồ. |
 | Sa mạc | Cát và đá phủ kín bản đồ, đi trên cát chậm hơn. Rừng và cỏ chỉ có ở ốc đảo. |
 <!-- land-shapes:end -->

@@ -5,7 +5,7 @@ description: "Cosa richiede la prossima missione?"
 
 ## Cosa richiede la prossima missione?
 
-Controlla scorte, soste, obiettivi e condizioni di sconfitta. Seleziona un'unità.
+Scegli un livello sulla mappa della campagna. Quando comincia, trovi in alto a destra gli obiettivi da raggiungere. I 16 livelli del tutorial qui sotto sono nell'ordine del gioco. Il livello 8 insegna la difesa, il 14 le ricerche e gli incantesimi reali.
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
@@ -13,316 +13,438 @@ Controlla scorte, soste, obiettivi e condizioni di sconfitta. Seleziona un'unit�
 
 </nav>
 
+In una spedizione, prima di scegliere la strada guarda se alla prossima tappa puoi riposare. In una sfida, guarda anche gli altri piani di vittoria e i modi in cui si perde. Seleziona un personaggio per vedere se è pronto.
+
 ## Tutorial
 
 | № | Livelli | Consiglio |
 | --- | --- | --- |
-| 1 | **Capitolo: Brucia gli accampamenti** | Tende goblin marciscono a vista delle mura, e i cittadini spariscono dopo il tramonto. Alza sale per eroi così che i mercenari arrivino da soli, poi lascia che il regno bruci ogni struttura nemica sulla mappa. Suggerimento: piazza una bandiera di taglia su un accampamento per radunarvi subito gli eroi inattivi. |
-| 2 | **Capitolo: Oro fra le ossa** | I tuoi esploratori sono tornati in due di meno, pallidi come sego. Vecchi forzieri giacciono sparsi tra gli alberi, ciascuno cerchiato da ossa senza padrone. Apri ogni forziere sulla mappa: chi vi cammina sopra intasca le monete. Suggerimento: i ranger si spingono più a fondo nel buio. Costruisci una Capanna del ranger per accelerare la ricerca. |
-| 3 | **Capitolo: Il registro e la strada** | Al consiglio reale non importa nulla del coraggio che non fa quadrare i conti. La tua città è già in piedi: tieni vivi i suoi eroi e fa' scorrere le monete verso il mastio. Suggerimento: i Mercati producono oro da soli, gli eroi pagano tasse quando comprano e gli esattori lo riportano dalle casse. Tieni sicure le strade e ricorda che ogni moneta spesa va riguadagnata. |
-| 4 | **Squadre reali** | Ci sono lavori di costruzione in coda. La squadra gestisce un incarico alla volta: apri la scheda Regno (K) per impostare la priorità tra nuovi edifici, riparazioni e potenziamenti, oppure segna un cantiere come prioritario. Completa tutti i compiti obbligatori |
-| 5 | **Decoro urbano e lettere** | Solo estetica: nessun servizio, collisione, reddito o bonus in battaglia. Spostamento e rotazione gratuiti. Completa tutti i compiti obbligatori Alla fine arriva una lettera al castello: esercitati a rispondere. |
-| 6 | **Scelte degli eroi** | Gli eroi che combattono fianco a fianco si ricordano l'uno dell'altro. Controlla il pannello di un eroe per vederne i compagni e lo stato; i compagni si guardano le spalle. Completa tutti i compiti obbligatori |
-| 7 | **Taglie e soccorsi** | Premi, poi clicca sulla mappa dove piantare la bandiera. Gli eroi decidono da sé se la ricompensa vale il viaggio. Completa tutti i compiti obbligatori |
-| 8 | **Capitolo: Tieni la pietra** | Un'orda nemica marcia sul mastio, e non viene a parlamentare. Tieni in piedi il castello finché il tempo non si esaurisce. Suggerimento: costruisci Posti di guardia e Torri di frecce proprio accanto al castello per coprirne le mura; le guardie tengono la posizione invece di inseguire gli sbandati. |
-| 9 | **Druidi e nani** | Segna le caselle sulla mappa e al resto penseranno gli operai adatti. L'oro si paga al momento del segno e viene rimborsato per intero se annulli prima dell'inizio dei lavori. Completa tutti i compiti obbligatori |
-| 10 | **Valichi e ponti** | Lastrica un valico. Torri e avamposti rallentano i nemici. I fari estendono la portata, i bastioni aumentano l’effetto. Completa tutti i compiti obbligatori |
-| 11 | **Commercio e decreti** | Gli eroi riservano il costo di due pozioni e depositano fino a un quarto della taglia. Le rotte redditizie pagano interessi. I rimborsi non superano il fondo. Completa tutti i compiti obbligatori |
-| 12 | **Esplorazione e mercato nero** | Mette sulla mappa ciò che il regno sa: dove gli eroi si riforniscono, l'oro in viaggio, i lavori della squadra in ordine, le tane che ha visto e fin dove arrivano gli incantesimi. Verde va bene, ambra merita un'occhiata, rosso sono guai. Completa tutti i compiti obbligatori |
-| 13 | **Crisi ed eredità** | Prima le decisioni in sospeso, poi la memoria del regno. Filtra per argomento in alto, oppure premi N per gli eventi del regno e J per il registro. Completa tutti i compiti obbligatori |
-| 14 | **Vie e specialità** | Il tuo castello ora può scegliere una via. Selezionalo per confrontare tutte le vie prima di compiere una scelta permanente. Completa tutti i compiti obbligatori |
-| 15 | **Capitolo: Verso il profondo** | Vecchi gradini di pietra affondano nelle montagne a nord-est del castello, e nessuno di chi è sceso ha mai detto cosa attenda là sotto. Manda una squadra nel buio e riportane il bottino alla luce del giorno. Suggerimento: eroi meglio armati scendono più in profondità, e le pozioni tengono in vita la squadra più a lungo. |
-| 16 | **Capitolo: Uccidi il drago** | Un drago si è preso le colline, nidificando sulle ossa carbonizzate di interi villaggi. Abbatti ogni Nido di draghi sulla mappa per chiudere questo capitolo. Suggerimento: i draghi puniscono gli sprovveduti. Riempi ogni gilda, arma i tuoi eroi dal Fabbro e acquista ricerche passive in Biblioteca prima di mandarli all'assalto. |
+| 1 | **Capitolo: Brucia gli accampamenti** | Distruggi tutti gli edifici nemici sulla mappa. Costruisci gilde e gli eroi arriveranno da soli. Metti una bandiera di taglia su un accampamento e gli eroi liberi ci andranno. |
+| 2 | **Capitolo: Oro fra le ossa** | Apri tutti i forzieri della mappa. L'oro va all'eroe che apre il forziere. I ranger esplorano più lontano di tutti, quindi costruisci una Capanna del ranger. |
+| 3 | **Capitolo: Il registro e la strada** | Metti da parte oro. I Mercati lo guadagnano, gli eroi pagano le tasse quando comprano e gli esattori lo portano al castello. Tieni in vita gli eroi e sicure le strade. |
+| 4 | **Squadra della corona** | Costruisci una Caserma su terreno libero fuori dal castello. Premi K e metti prima le riparazioni, poi L per vedere i cantieri in coda. Seleziona il Mercato e miglioralo. |
+| 5 | **Decoro urbano e lettere** | Apri il decoro urbano da Edifici. Piazza una decorazione e traccia una strada trascinando. Premi R per girare la decorazione, poi spostala o cambiale colore. Alla fine arriva al castello una lettera a cui rispondere. |
+| 6 | **Scelte degli eroi** | Apri i Registri e seleziona un eroe. Confronta classe, equipaggiamento, personalità, ambizione e compagni. Proteggi i novizi per decreto, poi guarda gli eroi caduti. |
+| 7 | **Taglie e soccorsi** | Trascina un riquadro sugli eroi per vedere come stanno. Non puoi dire loro dove andare. Metti una bandiera «Avviso» vicino a un pericolo e una «Difendi» dove ti serve aiuto. Seleziona una bandiera per vedere chi ci andrà. |
+| 8 | **Capitolo: Difendi le mura** | I nemici marciano sul castello. Tienilo in piedi fino allo scadere del tempo. Costruisci Posti di guardia e Torri di frecce proprio lì accanto. Le guardie restano al loro posto e non inseguono. |
+| 9 | **Druidi e nani** | Premi L per trovare i druidi e i nani. In Terreno, pianta un albero e alza una montagna su terreno libero. Paghi quando dai l'ordine. Se annulli prima dell'inizio dei lavori, l'oro torna. |
+| 10 | **Valichi e ponti** | Segui le frecce. A ovest segna una miniera, una galleria e un valico, poi un ponte levatoio sulla riva est. Un ordine vale appena lo piazzi. |
+| 11 | **Commercio e decreti** | Nella pagina Regno apri una rotta privata, poi confronta l'assicurazione con il libero scambio. Il rischio è dei mercanti, che ti pagano le tasse. Se uno fallisce, puoi pagare per farlo ripartire. |
+| 12 | **Ricognizione e mercato nero** | Premi M per confrontare rotte, gilde, rivali e territorio. Esplora la nebbia con W, poi guarda di nuovo la mappa. I luoghi fuori vista mostrano quello che hai visto l'ultima volta. |
+| 13 | **Crisi ed eredità** | Premi C per la Cronaca, N per la pagina Decisioni e J per il registro. In una crisi, prima metti in pausa. Poi controlla la scadenza, il costo, il tesoro e chi è libero. |
+| 14 | **Vie e specializzazioni** | Confronta le vie del castello, poi scegli una specializzazione. Non potrai cambiare né l'una né l'altra. Compra una ricerca in Biblioteca e apri Incantesimi reali. |
+| 15 | **Capitolo: Verso il profondo** | Manda una squadra giù per la scala a nord-est del castello e riporta su quello che trova. Con un equipaggiamento migliore gli eroi scendono di più, e con le pozioni resistono più a lungo. |
+| 16 | **Capitolo: Uccidi il drago** | Distruggi tutti i Nidi di draghi sulla mappa. Prima riempi le gilde, fai comprare armi agli eroi dal Fabbro e compra ricerche passive in Biblioteca. |
 
 ## Campagna demo
 
 | № | Livelli | Consiglio |
 | --- | --- | --- |
-| 1 | **La prima corona** | I tuoi mezzi: le gilde attirano eroi; un Mercato e un Fabbro li tengono riforniti; una Locanda permette loro di rimettere insieme le ossa; le taglie dicono per cosa sei disposto a pagare il prezzo del sangue. I costruttori riparano i danni delle incursioni e segnare un cantiere come prioritario lo porta in cima alla coda della squadra. Le due rovine vengono ricostruite gratis, coi tempi degli operai. |
-| 2 | **Ombre sulla via commerciale** | I tuoi mezzi: nulla si costruisce su terra inesplorata, quindi la corona ha affisso taglie «Esplora» su entrambi i siti. Guardie, Torri di frecce e taglie «Difendi» o «Soccorri» tengono in vita le carovane; una taglia «Uccidi» recide la minaccia alla radice. |
-| 3 | **La notte di Zannastridente** | I tuoi mezzi: parti con una città già avviata e un Castello di livello 2. Usa le taglie per arricchire e temprare gli eroi prima del suo arrivo: una taglia «Uccidi» sulla fortezza manda una squadra a saccheggiarla, e ciò che guadagnano rientra dalle tue botteghe. Torri e guardie tengono la strada est; ogni assalto viene annunciato. Seleziona il castello per fissarne per sempre la via; gli incantesimi reali attendono in un pannello dedicato. Una fortezza rasa al suolo ferma le incursioni, ma gli eroi in marcia a est non sono in città quando sanguina la strada nord. I predoni scendono da una strada o dall'altra più o meno ogni due minuti, e finché la fortezza resta in piedi la guardia di Zannastridente può raddoppiare. |
+| 1 | **La prima corona** | Le gilde portano eroi. Il Mercato e il Fabbro vendono loro la merce, in Locanda guariscono. Metti taglie per i lavori che vuoi far fare. La squadra ricostruisce gratis due rovine. Segna un cantiere come prioritario e la squadra inizia da lì. |
+| 2 | **Ombre sulla via commerciale** | Non puoi costruire dove nessuno ha esplorato, quindi nei due posti c'è una taglia «Esplora». Guardie, Torri di frecce e taglie «Difendi» o «Soccorri» proteggono le carovane. Una taglia «Uccidi» sull'accampamento ferma le incursioni. |
+| 3 | **La notte di Zannastridente** | Parti con una città e un castello di livello 2. Prima che arrivi il capo, metti taglie, così gli eroi guadagnano oro e salgono di livello. |
+
+In *La notte di Zannastridente*:
+
+- I predoni arrivano dalla strada a est o da quella a nord, più o meno ogni due minuti. Prima di ogni attacco arriva un avviso.
+- Torri e guardie possono tenere la strada a est. Gli eroi partiti verso est non tornano in tempo se viene attaccata la strada a nord.
+- Metti una taglia «Uccidi» sulla fortezza. Se la distruggi, le incursioni finiscono. Finché resta in piedi, la guardia di Zannastridente può raddoppiare.
+- Seleziona il castello per scegliere la sua via. Non potrai cambiarla. Gli incantesimi reali hanno un pannello a parte.
 
 ## Sfide
 
 | № | Livelli | Consiglio |
 | --- | --- | --- |
-| 1 | **Oro scarso** | Gli eroi pesano un accampamento sulla propria preparazione: pozioni, equipaggiamento, compagni e una locanda vicina tengono saldi i nervi, ma nessun mucchio d'oro rende un covo meno mortale. Controlla il pannello della taglia per vedere cosa aspetta ogni eroe. |
-| 2 | **Tieni la strada** | I predoni vogliono la Stazione commerciale, e senza di essa nessuna carovana parte. Torri di frecce e un Posto di guardia lì accanto, una taglia «Difendi» quando viene annunciata un'incursione ed eroi ben riforniti sono la tua risposta. Una carovana in fuga spreca tempo prezioso; una scortata non volta mai le spalle. |
+| 1 | **Oro scarso** | Gli eroi attaccano un accampamento solo se pensano di farcela. Aiutano pozioni, equipaggiamento, compagni e una locanda vicina. L'oro da solo non basta. Il pannello della taglia mostra cosa aspetta ogni eroe. |
+| 2 | **Difendi la strada** | I predoni attaccano la Stazione commerciale, e senza quella non ci sono carovane. Costruisci lì accanto Torri di frecce e un Posto di guardia, e metti una taglia «Difendi» quando viene annunciata un'incursione. Una carovana che scappa perde tempo. Con una scorta non scappa. |
 
 ## Combinazioni di battaglia
 
 | № | Livelli | Consiglio |
 | --- | --- | --- |
-| 1 | **Resistenza con scudi** | Scudi e cure hanno comunque bisogno di chi infligga danni per spaccare le armature pesanti. |
-| 2 | **Torri a distanza** | Le torri presidiano terreno fisso; cacciatori e genieri puniscono le retrovie scoperte. |
-| 3 | **Controllo velenoso** | Il veleno consuma fiale a pagamento e perde efficacia contro purificazione o nemici dispersi. |
-| 4 | **Assalto ravvicinato** | Una carica rapida in mischia è vulnerabile a nubi velenose e fuoco incrociato. |
-| 5 | **Spedizione animale** | I compagni animali dipendono da custodi vivi; prime linee solide ne smorzano lo slancio. |
-| 6 | **Breccia d’assedio** | Le scorte d'assedio sono finite; difendi la linea di rifornimento e radi al suolo il covo prima dei rinforzi. |
+| 1 | **Resistenza con scudi** | Scudi e cure da soli non bastano. Servono eroi che infliggano abbastanza danni da battere le armature pesanti. |
+| 2 | **Torri a distanza** | Le torri coprono solo la zona vicina. Cacciatori e guastatori colpiscono le retrovie scoperte. |
+| 3 | **Controllo con veleno** | Il veleno usa fiale che si pagano. Rende poco contro chi si purifica o sta sparso. |
+| 4 | **Assalto ravvicinato** | Una carica rapida in mischia subisce molti danni da nubi di veleno e tiri incrociati. |
+| 5 | **Spedizione con animali** | Gli animali combattono solo finché vive il loro Custode delle Bestie. Una prima linea robusta li rallenta. |
+| 6 | **Breccia d’assedio** | I rifornimenti d'assalto finiscono. Difendi chi li porta e distruggi la tana prima che arrivino i rinforzi. |
 
 ## Sfide dei boss
 
 | № | Livelli | Consiglio |
 | --- | --- | --- |
-| 1 | **Campo di guerra di Capo Zannastridente** | Lancia avanti le sue guardie, carica un fendente annunciato e, sotto un terzo di salute, si raccoglie per un ultimo assalto disperato. Sfoltisci la scorta con le torri o spezza la sua carica sugli scudi. |
-| 2 | **La conca dello Scorpione delle Dune** | A salute piena il suo carapace respinge i colpi leggeri. Sotto i due terzi avvelena la sabbia e sbuca dal sottosuolo accanto agli eroi (fino a tre volte); sotto un terzo carica dopo un avviso. Tieni vicini i guaritori e stai fuori dal veleno. |
-| 3 | **La vetta del Tiranno di Cenere** | Il suo soffio incenerisce il terreno davanti a sé. Sotto i due terzi sbarra i passaggi col fuoco e richiama guardie dal vicino santuario dei cultisti: radi il santuario per tagliare i rinforzi. Sotto un terzo la sua armatura si incrina. |
+| 1 | **Campo di guerra di Capo Zannastridente** | Manda avanti le guardie e il suo colpo pesante è preceduto da un avviso. Sotto un terzo dei PV fa un ultimo assalto. Riduci le sue guardie con le torri, o ferma la sua carica con gli scudi. |
+| 2 | **La conca dello Scorpione delle Dune** | A PV pieni il guscio ferma i colpi leggeri. Sotto i due terzi avvelena la sabbia e sbuca accanto agli eroi, fino a tre volte. Sotto un terzo carica dopo un avviso. Tieni vicini i guaritori e stai fuori dal veleno. |
+| 3 | **La vetta del Tiranno di Cenere** | Il suo soffio brucia il terreno davanti. Sotto i due terzi dei PV blocca i passaggi col fuoco e chiama guardie dal Santuario oscuro vicino. Distruggi il santuario per impedirlo. Sotto un terzo la sua armatura si rompe. |
 
 ## La spedizione di frontiera
 
-| № | Livelli | Consiglio |
-| --- | --- | --- |
-| 1 | **Campo di frontiera** | Alza qualche gilda prima di appendere taglie pesanti. Il faro in rovina a sud-ovest è facoltativo: riparalo per avere avvisi anticipati, o smantellane le pietre per oro. |
-| 2 | **Scorta sulla via commerciale** | Costruisci la Stazione commerciale in fondo alla strada sud e tieni ferro accanto. Una taglia «Difendi» sulla stazione si ripaga da sola. |
-| 3 | **Stazione perduta** | Ricostruirla rifornisce il campo; trascinare a casa il superstite può fruttarti un Ranger, purché la tua capanna abbia posto. |
-| 4 | **Tomba sigillata** | Sigillala se il cimitero ti dissangua, studiala se schieri maghi, o forzala se i tuoi eroi hanno stomaco per le guardie. |
-| 5 | **Confine nemico** | Sono i corrieri a portare il carico: piazza una taglia «Uccidi» su uno a metà strada, poi radi al suolo l'avamposto prima che lo rattoppino. |
-| 6 | **Passo della Corona** | Tieni prima la strada est, poi scaglia la squadra più affilata contro le mura della fortezza. |
+Sei mappe e quattro percorsi, con quattro mappe per ogni percorso.
+
+| Tappa | Mappa | Obiettivo | Consiglio |
+|---|---|---|---|
+| Partenza | **Campo di frontiera** | Costruisci una città e distruggi l'accampamento goblin a est. | Costruisci qualche gilda prima di mettere taglie alte. Il faro antico a sud-ovest è facoltativo: riparato ti avvisa in anticipo, smantellato rende oro. |
+| Prima | **Scorta sulla via commerciale** | Costruisci una Stazione commerciale in fondo alla strada a sud e fatti pagare due viaggi di carovana di andata e ritorno. La mappa successiva riceve 300 oro. | Tieni delle guardie accanto alla stazione e mettici una taglia «Difendi». Puoi lasciar stare l'accampamento dei banditi. |
+| Prima | **Stazione perduta** | Ricostruisci la stazione o porta al castello il superstite. La mappa successiva riceve 150 oro. | Se la ricostruisci, lì avrai rifornimenti. Il superstite può unirsi come Ranger, se nella tua Capanna del ranger c'è posto. |
+| Seconda | **Tomba sigillata** | Sigilla la tomba, studiala o aprila per il tesoro. | Sigillala se il cimitero ti sta logorando. Studiala se hai dei maghi. Aprila se i tuoi eroi possono battere le guardie. |
+| Seconda | **Confine nemico** | Uccidi un corriere prima che consegni, o distruggi il campo che li manda. Poi distruggi l'avamposto goblin. | Metti una taglia «Uccidi» su un corriere mentre è in viaggio e distruggi l'avamposto prima che lo ricostruiscano. Il faro è facoltativo. |
+| Arrivo | **Passo della Corona** | Respingi due incursioni, poi distruggi la fortezza goblin. | Prima difendi la strada a est, poi manda i tuoi eroi migliori contro la fortezza. Manda una terza ondata, a meno che lungo il percorso tu non abbia vinto Confine nemico. |
 
 ## Condizioni di vittoria
 
-Ogni livello di campagna può avere una delle seguenti condizioni di vittoria:
+Ogni livello di campagna può averne una di queste:
 
-| Condizione | Descrizione |
-|------------|-------------|
-| **Gioco libero** | Nessuna condizione di vittoria specifica; gioca liberamente |
-| **Distruggi tutte le roccaforti** | Elimina tutte le roccaforti nemiche sulla mappa |
-| **Sopravvivi per un tempo stabilito** | Mantieni il Castello in vita per un tempo stabilito |
-| **Accumula oro** | Raggiungi una quantità obiettivo di oro nel tuo tesoro |
-| **Distruggi roccaforte specifica** | Distruggi tutte le roccaforti nemiche di un tipo |
-| **Difendi il Castello** | Impedisci che il Castello venga distrutto entro un tempo stabilito |
-| **Raccogli tutti i forzieri** | Apri tutti i forzieri del tesoro sulla mappa |
-| **Mettere in sicurezza la via commerciale** | Viene pagato un numero stabilito di giri di carovana e tutte le roccaforti nemiche della mappa sono distrutte |
-| **Ripulire un sotterraneo** | Una squadra torna da un sotterraneo con il suo bottino un numero stabilito di volte (almeno una) |
-| **Sconfiggere un boss con nome** | Sconfiggi un boss con nome, posto sulla mappa o fatto comparire da un trigger |
-| **Completa tutti i compiti obbligatori** | Si vince quando ogni compito posto dai trigger del livello è fatto |
+- **Nessun obiettivo**: gioca come vuoi.
+- **Distruggere ogni struttura nemica**
+- **Distruggere ogni edificio di un tipo**: tutte le roccaforti nemiche del tipo indicato dal livello.
+- **Sopravvivere per un certo tempo**
+- **Tenere in piedi il castello per un certo tempo**
+- **Accumulare oro**: avere nel tesoro la somma stabilita.
+- **Aprire ogni forziere**
+- **Viaggi di carovana e nessun edificio nemico rimasto**: il numero stabilito di viaggi è stato pagato e tutte le roccaforti nemiche sono distrutte.
+- **Tornare da un sotterraneo con il bottino**: il numero stabilito di volte, almeno una.
+- **Sconfiggere un boss con nome**: è già sulla mappa o lo fa arrivare un trigger.
+- **Completare tutti i compiti obbligatori**: quelli stabiliti dai trigger del livello.
 
 ## Spedizioni
 
-Una spedizione è un percorso di mappe in cui scegli ogni tappa strada facendo. Si apre dal pulsante **Spedizione** del menu principale.
+Una spedizione è un percorso di più mappe. Dopo ognuna scegli la successiva. Si apre con **Spedizione** nel menu principale.
 
-**La spedizione di frontiera** ha sei mappe e quattro percorsi, ognuno di quattro mappe:
+- Il percorso è disegnato su una mappa di pergamena. Ogni mappa è un sigillo. L'anello intorno dice se l'hai vinta, se sei lì, se puoi andarci o se non puoi ancora.
+- Scegli la mappa successiva dal suo sigillo o dall'elenco accanto alla mappa. Per partire fai doppio clic o premi Invio.
+- In Stazione perduta e Tomba sigillata l'obiettivo sono i lavori della rovina, quindi non puoi lasciarla stare. Se falliscono o ti ritiri, puoi scegliere di nuovo. Perdi la mappa solo se la rovina va distrutta.
 
-| Tappa | Mappa | Cosa chiede |
-|---|---|---|
-| Partenza | **Campo di frontiera** | Costruisci una città e radi al suolo l'accampamento goblin a est. Il vecchio faro a sud-ovest è facoltativo: riparalo oppure smantellalo per recuperarne i materiali. |
-| Prima | **Scorta sulla via commerciale** | Apri una stazione commerciale in fondo alla strada a sud e fai pagare due giri di carovana. L'accampamento dei banditi può restare in piedi. Dà 300 oro alla mappa successiva. |
-| Prima | **Stazione perduta** | Porta a termine il lavoro della stazione: ricostruiscila, oppure riporta a casa il suo sopravvissuto. Dà 150 oro alla mappa successiva. |
-| Seconda | **Tomba sigillata** | Porta a termine il lavoro della tomba: sigillala, studiala o saccheggiala. |
-| Seconda | **Confine nemico** | Taglia la linea di rifornimento goblin (uccidi un trasportatore prima che consegni il carico, oppure radi al suolo l'accampamento che li manda) e radi al suolo l'avamposto goblin. Il vecchio faro è facoltativo. |
-| Arrivo | **Passo della Corona** | Resisti a due incursioni, poi radi al suolo la fortezza goblin. |
+**Tra una mappa e l'altra** vedi le strade possibili, ognuna con il suo briefing e con quello che cambia nell'ultima mappa.
 
-Il percorso è disegnato su una mappa di pergamena della marca. Ogni mappa è un sigillo, cerchiato secondo ciò che è per la tua spedizione: vinta, dove ti trovi e le vie aperte, il resto ancora chiuso. Scegli la via successiva dal suo sigillo o dall'elenco accanto alla mappa; un doppio clic o Invio parte.
-
-La fortezza del passo manda una terza ondata di rinforzi, a meno che la tua partita non abbia spezzato il confine nemico. Anche un percorso che passa per la tomba può vincere; deve solo affrontare un'ondata in più. Nella stazione e nella tomba il lavoro della rovina è l'obiettivo, quindi non puoi lasciarlo perdere. Un lavoro fallito o da cui ti ritiri viene proposto di nuovo, e la mappa si perde solo se si perde il luogo della rovina.
-
-**Tra una mappa e l'altra** la schermata della spedizione mostra il percorso fatto finora e le strade che proseguono, ognuna con il suo briefing e con ciò che cambia alla fine del percorso:
-
-- Scegli il gruppo: fino a **sei** eroi proseguono, gli altri aspettano nelle retrovie. La riserva ne tiene al massimo **dodici**; rimanda qualcuno a casa per fare spazio. Gli eroi tornano con la salute piena. I caduti restano caduti.
-- Il tesoro della mappa successiva è il suo budget, più la **metà** dell'oro rimasto nella mappa precedente (al massimo **1000**), più la ricompensa della mappa precedente. La schermata fa il conto per te prima della partenza.
-- La ricerca e la via del castello restano per tutta la partita. Gli edifici restano indietro.
-
-Una mappa persa si rigioca dalla stessa partenza: stessi eroi, stesso oro, stessa mappa. Una partita resta in attesa tra una mappa e l'altra finché non la riprendi dal menu principale. **Abbandona la partita** vi rinuncia, e **Concludi** chiude una partita arrivata alla fine. Ogni percorso che completi resta nel tuo registro, con il tuo tempo migliore.
+- **Gruppo**: proseguono al massimo **sei** eroi. Altri **dodici** al massimo restano di riserva. Se è piena, rimanda a casa qualcuno. Gli eroi tornano a PV pieni, ma chi è morto resta morto.
+- **Tesoro**: la somma prevista per la mappa successiva, più **metà** dell'oro rimasto dall'ultima mappa (al massimo **1000**), più la ricompensa dell'ultima mappa.
+- **Valgono per tutta la spedizione**: le ricerche e la via del castello. Gli edifici restano indietro.
+- **Se perdi una mappa**, la rigiochi dallo stesso inizio, con gli stessi eroi e lo stesso oro.
+- **Se smetti**, la spedizione aspetta tra una mappa e l'altra finché non la continui dal menu principale. **Abbandona la spedizione** la chiude per sempre. **Concludi** chiude una spedizione arrivata alla fine.
+- Il gioco registra ogni percorso che completi e il tuo tempo migliore.
 
 ### La mappa della demo
 
-I cinque livelli della demo sono disegnati anche su un'unica mappa di pergamena, la **mappa della spedizione**. Si comincia da *La prima corona*; apre insieme *Ombre sulla via commerciale*, *Oro scarso* e *Tieni la strada*, da giocare nell'ordine che preferisci. Due delle tre aprono *La notte di Zannastridente*, e la terza resta aperta finché la fine non è vinta: saltarla non è mai una sconfitta.
+I cinque livelli della demo stanno su un'unica mappa di pergamena, la **Mappa della spedizione**.
 
-| Strada | La sua ricompensa per il livello seguente |
+- Si comincia da *La prima corona*. Apre *Ombre sulla via commerciale*, *Oro scarso* e *Difendi la strada*, da giocare nell'ordine che vuoi.
+- Vincine due su tre per aprire *La notte di Zannastridente*. Puoi ancora giocare il terzo finché non vinci l'ultimo livello.
+
+| Strada | La sua ricompensa per il livello successivo |
 |---|---|
-| **Ombre sulla via commerciale** | 300 d'oro nel tesoro |
-| **Oro scarso** | Edifici scontati di un quarto, fino a 400 d'oro risparmiati |
-| **Tieni la strada** | Tutti gli eroi iniziano con le pozioni piene e si distribuiscono 200 d'oro di rifornimenti |
+| **Ombre sulla via commerciale** | 300 oro nel tesoro |
+| **Oro scarso** | Gli edifici costano un quarto in meno, finché non hai risparmiato 400 oro |
+| **Difendi la strada** | Tutti gli eroi iniziano con le pozioni al massimo e si dividono 200 oro per i rifornimenti |
 
-La ricompensa si usa nel livello seguente e poi sparisce; rigiocare quel livello la ridà. La compagnia, metà del tesoro (al massimo 1000), la ricerca e la via del castello passano come nella Spedizione di frontiera.
-
-Seleziona un sigillo per leggere il suo livello a destra: storia e obiettivi, durata indicativa, tesoro iniziale e ricompensa. Un anello tratteggiato è un livello non ancora aperto (il pannello dice quante strade attende ancora), un anello dorato uno verso cui partire, un anello doppio uno vinto in questa spedizione. **Parti** lo avvia; **Allenamento** gioca da solo un livello già vinto, senza toccare la spedizione. I livelli vinti prima che esistesse la mappa mostrano il loro sigillo. Trascina per spostare, rotella per lo zoom, frecce per passare da un sigillo all'altro, Invio per partire e Home per vedere tutta la mappa.
+- Una ricompensa vale solo per il livello successivo. Se lo rigiochi, la riavrai.
+- Il gruppo, metà del tesoro (al massimo 1000), le ricerche e la via del castello passano al livello dopo come nella Spedizione di frontiera.
+- Seleziona un sigillo per leggere a destra la storia del livello, gli obiettivi, la durata, il tesoro iniziale e la ricompensa.
+- Un anello tratteggiato è un livello non ancora aperto. Il pannello dice quante strade mancano. Un anello dorato è un livello che puoi giocare ora. Un anello doppio è un livello già vinto in questa spedizione.
+- **Parti** avvia il livello. **Allenamento** fa giocare un livello già vinto senza cambiare la spedizione.
+- Trascina per spostare la mappa e usa la rotella per lo zoom. Con le frecce passi da un sigillo all'altro, con Invio parti e con Home vedi tutta la mappa.
 
 ### Creare una mappa
 
-Una tua campagna può disporre i suoi livelli su una mappa come questa: si crea nella scheda **Mappa** dell'editor delle campagne. Ogni luogo sulla mappa è un livello, messo dove si trova sull'immagine, con i luoghi che attende e quanti di essi vanno vinti (tutti, a meno che tu non ne chieda meno). Dagli i minuti stimati dal briefing e, se vuoi, una ricompensa unica per il livello successivo (un sussidio commerciale, uno sconto sulla costruzione o rifornimenti di scorta, ciascuno con un importo). Traccia le linee d'inchiostro tra i luoghi, segna l'ultimo e scegli l'immagine: la frontiera della demo, oppure un'immagine PNG o JPG conservata nella campagna (al massimo 8192 pixel per lato e 16 milioni in tutto; altrimenti pergamena semplice). **Verifica percorso** disegna un'anteprima. L'unico luogo che non attende nulla è la partenza; la mappa deve poter essere giocata fino alla fine in qualche ordine, e il Workshop richiede che ogni luogo sia un livello della stessa campagna o di una fornita dal gioco.
+Nella scheda **Mappa** dell'editor campagne puoi mettere i livelli della tua campagna su una mappa come questa.
+
+- Ogni luogo sulla mappa è un livello. Scegli dove sta, quali luoghi richiede e quanti di questi vanno vinti (tutti, se non ne chiedi meno).
+- Scrivi i minuti mostrati nel briefing. Puoi aggiungere una ricompensa, data una sola volta, per il livello successivo: oro nel tesoro, uno sconto sugli edifici o rifornimenti per la scorta, con la sua quantità.
+- Traccia le linee tra i luoghi e segna l'ultimo.
+- Scegli l'immagine: la frontiera della demo, oppure un'immagine PNG o JPG conservata nella campagna (al massimo 8192 pixel per lato e 16 milioni in tutto). Senza immagine hai la pergamena semplice.
+- Si parte dall'unico luogo che non ne richiede altri. Deve esserci almeno un ordine che porta alla fine.
+- **Verifica percorso** disegna un'anteprima.
+- Per il Workshop, ogni luogo deve essere un livello della stessa campagna o di una inclusa nel gioco.
 
 ### La mappa dei livelli di una campagna
 
-Ogni campagna si sceglie su pergamena. I suoi livelli si dispongono nella scheda **Mappa dei livelli** dell'editor delle campagne: spunta *Disponi i livelli su una mappa personalizzata*, metti ogni livello dove si trova sull'immagine, traccia le linee d'inchiostro tra due livelli e scegli l'immagine (una del gioco, oppure un'immagine PNG o JPG conservata nella campagna, con gli stessi limiti di una mappa di spedizione). Senza una mappa dei livelli, o per un livello che essa lascia fuori, i livelli stanno lungo una strada su pergamena semplice, uniti dai livelli che ciascuno attende, oppure uno dopo l'altro in una campagna giocata in ordine. Se un livello è aperto dipende sempre dai livelli che attende. Un percorso di spedizione dispone le sue mappe allo stesso modo, con un'immagine e un luogo per ogni tappa; un percorso senza di essi viene disposto secondo le sue tappe.
+I livelli di ogni campagna si scelgono su una pergamena. Disponili nella scheda **Mappa dei livelli** dell'editor campagne.
+
+- Spunta *Disponi i livelli su una tua mappa* e metti ogni livello dove vuoi. Traccia le linee tra i livelli e scegli l'immagine: una del gioco, o una tua con gli stessi limiti indicati sopra.
+- I livelli che non disponi stanno lungo una strada su pergamena semplice. Le linee uniscono ogni livello a quelli che richiede. In una campagna da giocare in ordine, stanno uno dopo l'altro.
+- Un livello si apre quando hai vinto quelli che richiede, ovunque sia sulla mappa.
+- Un percorso di spedizione si dispone allo stesso modo, con un'immagine e un posto per ogni tappa. Senza, viene disegnato tappa per tappa.
 
 ### Creare un percorso
 
-Una campagna diventa una spedizione nella scheda **Percorso della spedizione** dell'editor delle campagne: spunta *Esegui i livelli di questa campagna come percorso di spedizione*, assegna a ogni nodo un livello della campagna e l'oro che concede al nodo successivo (da 0 a 2000), elenca i collegamenti da un nodo al successivo, poi scegli partenza e arrivo. **Verifica percorso** ti dice quanti percorsi ne escono e quanti nodi ha ciascuno. I controlli del Workshop richiedono che ogni nodo sia un livello della stessa campagna o di una fornita dal gioco. Una prova di gioco può giocare il percorso dalla partenza.
+Nella scheda **Percorso della spedizione** dell'editor campagne trasformi una campagna in una spedizione.
 
-Un percorso deve portare dalla partenza all'arrivo, senza cicli; ogni nodo deve stare su qualche percorso e tutti i percorsi devono avere la stessa lunghezza. Un percorso il cui livello non è installato, o che richiede qualcosa che questa edizione del gioco non ha (le rovine o l'espansione delle tane goblin), resta comunque nella schermata delle spedizioni, con il motivo, ma non si può avviare. I trigger di un livello possono dipendere dalla spedizione (le condizioni `expedition_won` e `expedition_lacks`, ognuna con un nodo), e gli obiettivi *Completare una rovina* e *Tagliare i rifornimenti nemici* (un certo numero di trasportatori nemici uccisi prima della consegna, oppure tutti i campi che li inviano rasi al suolo) danno un traguardo a un nodo.
+- Spunta *Gioca i livelli di questa campagna come percorso di spedizione*.
+- Dai a ogni nodo un livello della campagna e l'oro che passa al nodo successivo (da 0 a 2000).
+- Elenca i collegamenti da un nodo al successivo, poi scegli l'inizio e la fine.
+- **Verifica percorso** dice quante strade ci sono e quanti nodi ha ciascuna. Una prova di gioco può partire dall'inizio del percorso.
 
-## Faro antico
+Il percorso deve seguire queste regole:
 
-Nelle mappe con un faro antico, seleziona il luogo scoperto per vedere costi, scadenza e scelte nei dettagli. Riparare richiede una squadra o costruttore sul posto e si ferma a metà per finanziare ancora o ritirarsi. Il completamento avvisa di nemici scoperti entro 20 caselle. Recuperare tesoro richiede che un eroe accetti la bandiera di esplorazione, arrivi e lavori; tesoro reale e lavoratore sono pagati una volta. Ignorare non avvia scadenze; ritirarsi restituisce solo fondi inutilizzati. La rovina non recluta né potenzia bandiere. Lasciare il livello abbandona il lavoro accettato su una reliquia e restituisce i fondi non spesi, come un ritiro; gli effetti di una reliquia restano sulla sua mappa e solo ciò che la campagna conserva (oro, eroi, ricerca) passa al livello successivo.
+- Dall'inizio si arriva alla fine, senza cicli.
+- Ogni nodo sta su almeno una strada, e tutte le strade hanno la stessa lunghezza.
+- Per il Workshop, ogni nodo deve essere un livello della stessa campagna o di una inclusa nel gioco.
 
-## Logistica goblin facoltativa
+Se un livello non è installato, o richiede qualcosa che la tua edizione non ha (le rovine o gli avamposti goblin), la schermata delle spedizioni mostra il percorso con il motivo, ma non puoi iniziarlo.
 
-Una mappa o un livello della campagna può attivare l'espansione delle tane goblin per al massimo quattro delle sue tende goblin. Il trasportatore deve arrivare e un lavoratore vivo costruire sul posto. Convogli, scorte, difensori e incursioni condividono un budget finito: massimo quattro cicli e 64 nuove unità per origine. Perdere l’avamposto ritarda e indebolisce le incursioni non partite; distruggere la base ferma la produzione ma lascia superstiti e avamposti facoltativi. Gli avamposti non aggiungono basi obbligatorie alla vittoria. Una tenda lasciata fuori mantiene le sue incursioni abituali. I trasportatori portano casse riconoscibili, con animazioni e suoni propri, e compaiono solo nei convogli assegnati. Dopo la ricognizione puoi mettere una taglia sul trasportatore in movimento. Ucciderlo annulla quel carico e ritarda la produzione; le scorte superstiti restano in battaglia. Carico e taglia si liquidano una sola volta; annullare segue le normali regole di rimborso. Gli avamposti mostrano impalcature, tettoie di rifornimento complete e macerie proprie. Un lavoratore vivo costruisce il sito attaccabile; prima del completamento non genera difensori. Distruggerlo ritarda gli attacchi non partiti e riporta il raduno alla base. Distruggere la base ferma la produzione ma conserva superstiti e avamposti isolati. Ogni origine mantiene al massimo una rovina decorativa, senza difensori né obiettivi di vittoria aggiunti.
+Due cose possono legare un livello al percorso:
 
-Il modulo Espansione delle tane è condiviso da mappe e campagne: fino a quattro tende goblin, tempi di protezione, preparazione, consegna, costruzione, raduno e attesa, cicli, budget condiviso, scorte e otto rettangoli vietati per origine. Tempi in secondi di gioco, a passi di 0,2. Applicare aggiorna la bozza; annullare conserva i valori. Svuotare le origini della mappa disattiva l’espansione. La disattivazione esplicita del livello prevale sulla mappa; altrimenti una lista vuota ne eredita le impostazioni. Origini duplicate o mancanti e zone fuori mappa sono respinte prima del salvataggio.
+- Le condizioni dei trigger `expedition_won` ed `expedition_lacks` indicano un nodo ciascuna e controllano se in questa spedizione è stato vinto.
+- Gli obiettivi *Completare una rovina* e *Tagliare i rifornimenti nemici* danno uno scopo a un nodo. I rifornimenti sono tagliati quando hai ucciso abbastanza corrieri prima che consegnino, o distrutto tutti i campi che li mandano.
 
-Il limite condiviso degli avamposti va da uno a quattro per mappa. Un convoglio per un nuovo sito prenota il posto prima di partire; al limite, le altre origini attendono senza emettere unità o accumulare incursioni. Un avamposto orfano vivo mantiene il posto fino alla distruzione.
+## Rovine
 
-Il livello dei rifornimenti nemici mostra solo punti e siti osservati. Produzione, salute, tesoro e difensori della base, fase/progresso del posto e posizioni del convoglio hanno tempi separati. Fuori vista resta l’ultimo valore; costruzione o demolizione nascosta non cambia l’immagine nota. Un’altra ricognizione aggiorna i dati. La rotta conserva al massimo sedici punti osservati. Avvisi unici dopo il caricamento; briefing sulle quattro strategie contro il budget finito.
+Una rovina è un luogo antico nelle terre selvagge. Selezionane una che hai scoperto per vedere le scelte, i costi, le ricompense e la scadenza. Mentre decidi, il gioco va avanti.
 
-Il gioco libero offre un’espansione finita delle tende goblin, attivata inizialmente. Le partite miste o goblin riservano uno dei posti scelti a una tenda e collegano fino a quattro tende esistenti, senza aumentare i covi totali. Altre razze non ricevono fonti aggiunte. Le campagne usano le impostazioni dell’autore.
+- Paghi solo quando scegli. Lasciare stare una rovina non costa nulla e non fa partire scadenze.
+- Puoi ritirarti dai lavori in ogni momento e riavere quello che non è stato speso.
+- Se ti ritiri o i lavori falliscono, puoi scegliere di nuovo da capo finché la rovina è in piedi. Prendi la stessa scelta o un'altra, finché una non è completata.
+- I mostri non attaccano le rovine, e neanche le guardie della rovina stessa.
+- Se lasci il livello, i lavori non finiti si perdono e l'oro non speso torna. Quello che fa una rovina vale solo sulla sua mappa.
+- La sezione **Facoltativo** della Cronaca elenca le rovine che hai trovato, con la tua scelta, i progressi e il tempo rimasto. **Mostra luogo** ti porta lì.
+- Se i lavori si fermano, ti viene detto perché: nessun eroe li accetta, ci sono mostri vicino, la squadra ha prima altri lavori, o ci sono acqua, dirupi o edifici in mezzo.
 
-Impalcatura, deposito e rovina hanno sagome distinte e stoffa animata, ferma con movimento ridotto. Il corriere martella solo durante lavoro reale. Avvistamento di convoglio e osservazione di cantiere, completamento e rovina hanno icone e suoni propri; cambiamenti nascosti e caricamento non ripetono avvisi. Moduli compatti e informazioni scorrono, il pannello anche da tastiera.
+In Modalità Sandbox, **Numero di rovine** stabilisce quante ce ne sono sulla mappa. Con 0 non ce n'è nessuna. Distano 21–80 caselle dal castello.
 
-I corrieri attendono fino a 10 secondi che le unità mobili liberino l’area del nuovo avamposto, mai oltre la scadenza di consegna; poi consegnano comunque e chi è ancora lì viene spostato sulla casella libera più vicina. Corrieri e scorte si fermano fuori dall’area prevista.
+Le condizioni qui sotto sono quelle normali. L'autore di un livello può cambiarle, quindi guarda il pannello della rovina.
 
-Dopo il recupero dei materiali da un antico faro, le squadre non lo restaurano gratuitamente; recupero e riparazione sono scelte alternative.
+### Faro antico
 
-I mostri lasciano in pace il luogo di una reliquia, comprese le sue stesse guardie: non lo attaccano né lo prendono di mira. Ci lavora solo la tua gente.
+- **Finanzia riparazione**: la squadra o un costruttore devono essere sul posto. A metà i lavori si fermano, finché non paghi ancora o ti ritiri. Quando è finito, il faro ti avvisa dei nemici scoperti entro 20 caselle.
+- **Recupera tesoro**: un eroe deve accettare la bandiera «Esplora», arrivare e lavorare. Il tesoro e l'eroe vengono pagati una volta ciascuno. Dopo non puoi più riparare il faro.
 
-Una reliquia non è una scelta unica. Puoi ritirarti da un lavoro accettato in qualsiasi momento e ciò che non è stato speso torna indietro; poi, come quando il lavoro fallisce, il luogo viene offerto di nuovo, da capo, finché resta in piedi, così puoi scegliere lo stesso ramo o un altro, fino a completarne uno. *Lascia intatto* vuol dire solo: non ora.
+### Tomba sigillata
 
-**Sotterranei.** La mappa di ogni livello (quella di una partita libera, delle campagne e delle sfide, del tutorial, di una mappa personalizzata) ha uno o due ingressi di sotterraneo in mezzo alla natura selvaggia; una mappa in cui l’autore ha messo i propri li conserva. Come ogni antico sito in mezzo alla natura, un ingresso compare sulla mappa solo quando il regno l’ha visto, e prima di allora non si può mandare nessuno. Gli ingressi sono lontani dalla città, niente può danneggiarli e un ingresso non appartiene a nessuno finché il regno non lo trova; allora diventa del regno. Nulla li attacca e non servono nessuno. Le loro scale scendono in un unico mondo sotterraneo che si stende sotto tutta la mappa: grotte unite da gallerie, i mostri che ci vivono e le loro tane, forzieri e, nella grotta più profonda, il guardiano degli abissi. Seleziona un ingresso, spunta da uno a quattro dei tuoi eroi e, prima di mandarli, il pannello mostra la forza del gruppo accanto alla salute e ai colpi del guardiano; un altro gruppo può seguire mentre uno è laggiù. Gli eroi raggiungono a piedi l’ingresso e scendono. Sottoterra si fanno strada verso il guardiano grotta dopo grotta, con le stesse regole della superficie (il loro attacco, la difesa, la schivata e le pozioni), e prendono ciò che contengono i forzieri; tornano indietro verso le scale più vicine prima di uno scontro che perderebbero, o quando uno di loro è gravemente ferito e non ha più nulla da bere. Chi cade laggiù è perduto (un anello antimorte salva comunque una volta chi lo indossa). Ciò che un gruppo uccide resta morto e ciò che apre resta aperto, così il gruppo successivo arriva più lontano, e più i forzieri sono profondi, più belle sono le cose che contengono, fino al tesoro del guardiano stesso. Il gruppo risale con il bottino: equipaggiamento che nessun fabbro vende (la *Lama Ancestrale* o la *Cotta del Custode*, due livelli sopra il meglio del fabbro; l’*Amuleto del Tumulo*, 60 di salute in più) e cose da usare, come un *Tomo della Rivelazione* (un livello subito) o un *Infuso del Rinnovo* (salute piena e cintura di pozioni di nuovo piena). Il bottino aspetta nella pagina **Deposito del bottino** dei rapporti finché non lo dai a un eroe; ogni eroe indossa un solo pezzo d’equipaggiamento da sotterraneo, e uno nuovo rimanda il vecchio al deposito. Gli eroi sottoterra restano nell'elenco degli eroi, segnati come «Sottoterra» e con la salute che hanno laggiù; sceglierne uno nell'elenco porta la mappa alla scala da cui è sceso. Il pulsante «Sottoterra» della barra in alto (Z) porta la mappa al mondo sotterraneo stesso e ritorno: vi sono disegnate le caverne che il regno ha visto, buie tranne attorno alle torce degli eroi e alla luce delle scale, con i mostri e le squadre che li combattono; sottoterra non si costruisce nulla. Mentre guardi, gli eroi laggiù se la cavano da soli: avanzano con la loro squadra di caverna in caverna, combattono ciò che incontrano, aprono i forzieri per il bottino e ripiegano verso la scala quando la squadra non ce la fa più. Sottoterra puoi mettere bandiere di esplorazione e di caccia nelle caverne che il regno ha visto e lanciare gli incantesimi reali che agiscono subito (non quelli che durano né l'esplorazione): le squadre di sotto vanno alle bandiere prima che al guardiano degli abissi, e gli eroi di sopra possono scendere di loro iniziativa per una di esse. Ogni scala è anche un'uscita sottoterra: un eroe che fugge, o che vuole tornare a casa, corre alla più vicina e risale da solo, mentre la squadra prosegue senza di lui. Più si scende, più il sottosuolo cambia: vicino alle scale ci sono caverne di funghi coperte di muschio, a metà grotte di cristallo di pietra chiara e in fondo l'abisso di basalto nero. Le caverne di funghi hanno pozze e le grotte di cristallo laghi; l'acqua bassa si attraversa a piedi, ma più piano, quella profonda non la attraversa nessuno, però nessun lago sbarra la strada. Un gruppo va avanti solo quando tutti i suoi eroi sono arrivati nella caverna: chi arriva prima aspetta gli altri. Ogni scala sbocca in basso in un'ampia sala con larghi tunnel in uscita, così la sua uscita non intralcia mai il passaggio. Un ospitaliere che cammina con un gruppo lo rende saldo tutto, sé compreso: il coraggio di tutti sale di 50 finché gli resta il 30% della salute, così un gruppo con il suo guaritore non si sbanda alla prima ferita. Quando mandi un gruppo scegli anche lo strato da esplorare: fino in fondo, dove aspetta il guardiano, oppure un solo strato (le caverne di funghi, le grotte di cristallo o l'abisso), di cui percorre tutte le caverne prima di risalire. La prima volta scende a piedi fino a quello strato; quando i gruppi del regno ci sono già stati, i successivi partono direttamente da lì. La lista degli eroi si ordina per forza, livello, classe, nome o salute, e si può mandare un altro gruppo mentre uno si sta ancora radunando all'ingresso. Ogni strato ha nelle sue caverne piante e pietre proprie (funghi e muschio luminosi, grappoli di cristallo e stalagmiti, spine di ossidiana, crepe di fuoco e vecchie ossa), e ciò che brilla rischiara il buio intorno. I mostri di sotto esistono solo sottoterra e non compaiono in superficie: striscianti, erranti delle spore e sciamani micelidi nelle caverne di funghi; golem di cristallo, agguati degli abissi presso l'acqua e fuochi fatui nelle grotte di cristallo; predatori ciechi, cuccioli di magma e orrori abissali nell'abisso; e nella caverna più profonda il guardiano degli abissi, che spacca il terreno e richiama i predatori. Ogni strato ha la sua tana: un letto di spore, una cavità di cristallo e una fenditura abissale.
+- **Rafforza il sigillo**: paga ancora quando i lavori lo chiedono. Poi le prossime 2 incursioni previste dal Cimitero o dal Castello dei non-morti a cui è legata non arrivano. Quella tana deve essere ancora in piedi. Le sue guardie, i mostri erranti e le altre tane non cambiano.
+- **Finanzia la ricerca**: sblocca una volta Affinità arcana. Se non puoi averla o la conosci già, ricevi 80 oro. Servono una Torre del mago e le solite ricerche precedenti. A metà i lavori si fermano, finché non paghi ancora o ti ritiri.
+- **Apri la tomba**: 240 oro, una volta sola, dopo che gli eroi hanno esplorato la tomba e battuto 3 guardie Scheletro. Quando paghi, la tomba si apre. Le guardie ancora vive restano lì anche se ti ritiri o scade il tempo.
+
+### Stazione perduta
+
+Puoi ricostruire la stazione o salvare il superstite, non tutte e due le cose.
+
+- **Ricostruisci i rifornimenti**: lì gli eroi possono comprare in tutto 6 rifornimenti di livello 1 ai prezzi normali: cure, pozioni o reagenti alchemici. Non dà entrate fisse e non si può migliorare.
+- **Scorta il superstite**: gli eroi che accettano devono portare il superstite sano e salvo al castello. Ricevi 120 oro. C'è anche il 75% di probabilità, deciso quando paghi, che il superstite si unisca come Ranger. Per questo il livello e la tua via del castello devono permettere i Ranger, e al suo arrivo una Capanna del ranger finita deve avere un posto libero. Altrimenti non si unirà più tardi.
+
+### Piazzare le rovine
+
+Le regole della mappa e i livelli di campagna usano lo stesso editor delle rovine.
+
+- Imposta fino a due rovine, con le loro scelte, i costi, le ricompense, i lavori e le scadenze.
+- Un livello senza rovine proprie usa quelle della mappa. Un livello può anche disattivare le rovine della mappa.
+- **Applica** controlla le rovine. Annulla conserva la bozza.
+- Se svuoti le rovine di una mappa e salvi, spariscono.
+
+## Avamposti goblin
+
+Gli Accampamenti goblin possono mandare rifornimenti per costruire avamposti, e da lì farti incursioni. Lo fanno al massimo quattro accampamenti per mappa. Gli altri fanno le solite incursioni, e le altre razze nemiche non costruiscono avamposti.
+
+- I corrieri portano le casse sul posto con una scorta. Prima di costruire devono arrivare i rifornimenti, e serve un operaio vivo per costruire.
+- Ogni accampamento ha un limite: al massimo quattro cicli e 64 nuove unità in tutto, tra convogli, scorte, difensori e incursioni.
+- Metti una taglia «Uccidi» su un corriere. Se muore, il carico è perso e il successivo dell'accampamento ritarda. La scorta continua a combattere.
+- Puoi attaccare un avamposto mentre lo costruiscono. Non ha difensori propri finché non è finito.
+- Se distruggi un avamposto, le incursioni non ancora partite arrivano più tardi e più deboli. Si radunano di nuovo alla tana principale.
+- Se distruggi la tana principale, non arrivano nuove unità. Restano le unità e gli avamposti che ci sono già.
+- Gli avamposti non si aggiungono agli obiettivi di vittoria di un livello.
+- Una mappa tiene da uno a quattro avamposti per volta. Quando è piena, gli altri accampamenti aspettano e non mandano niente. Un avamposto senza la sua tana principale occupa il posto finché non lo distruggi.
+
+Lo strato della mappa **Informazioni sui rifornimenti nemici** mostra i convogli, i percorsi e i luoghi che hai visto, e quando li hai visti. Fuori vista non cambia: esplora di nuovo per aggiornarlo. Un percorso ricorda al massimo sedici punti.
+
+In Modalità Sandbox con nemici misti o goblin, una delle tane scelte è sempre un Accampamento goblin. Il numero di tane non cambia.
+
+### Impostare gli avamposti
+
+L'editor di mappe e quello di campagne hanno lo stesso modulo **Espansione delle tane**.
+
+- Scegli fino a quattro Accampamenti goblin che sono sulla mappa.
+- Imposta i tempi di protezione, preparazione, consegna, costruzione, raduno e attesa, in secondi di gioco e a passi di 0,2.
+- Imposta i cicli, il limite di unità, le scorte e il limite di avamposti della mappa (da uno a quattro).
+- Segna fino a otto zone per accampamento dove non può costruire.
+- Per disattivare gli avamposti, svuota gli accampamenti della mappa. Un livello con l'elenco vuoto usa le impostazioni della mappa, a meno che tu non li disattivi per quel livello.
+- Se un accampamento manca o è ripetuto, o una zona esce dalla mappa, non puoi salvare.
+
+## Sotterranei
+
+Ogni mappa ha uno o due ingressi di sotterraneo nelle terre selvagge, lontano dalla città. Se l'autore di una mappa ha piazzato gli ingressi, ci sono solo quelli. Portano tutti allo stesso sottosuolo, che sta sotto tutta la mappa.
+
+Un ingresso compare sulla mappa quando il tuo regno lo ha visto. Prima non puoi mandarci una squadra. Niente può danneggiare un ingresso.
+
+### Mandare una squadra
+
+- Seleziona un ingresso e spunta da uno a quattro eroi. Vedi la forza della squadra accanto ai PV e ai danni del guardiano.
+- Scegli fin dove vanno: fino in fondo, dal guardiano, o in un solo strato. In un solo strato attraversano tutte le grotte, poi risalgono.
+- La prima squadra scende a piedi fino a uno strato. Quando i tuoi eroi ci sono già stati, le squadre successive partono da lì.
+- Puoi mandare un'altra squadra mentre una si raduna all'ingresso o è già sotto.
+- Sottoterra gli eroi combattono come in superficie. Una squadra va avanti quando tutti sono arrivati nella grotta.
+- Tornano alla scala più vicina prima di uno scontro che perderebbero, o quando qualcuno è ferito gravemente e senza pozioni.
+- Un eroe che scappa o vuole tornare a casa risale da solo per la scala più vicina. Gli altri proseguono.
+- Gli eroi che muoiono sottoterra sono persi per sempre. Una salvaguardia dalla morte salva una volta chi la porta.
+- I mostri uccisi restano morti e i forzieri restano aperti, quindi la squadra successiva arriva più lontano. I forzieri più profondi contengono cose migliori, e il guardiano ha le migliori.
+- Un Ospitaliere dà 50 di coraggio a tutta la squadra finché ha almeno il 30% dei PV. Così la squadra non si disperde alla prima ferita.
+
+Quello che una squadra riporta aspetta nel **Deposito del bottino** finché non lo dai a un eroe. Quando un eroe indossa un pezzo nuovo, il vecchio torna nel deposito. La tabella qui sotto elenca tutti gli oggetti.
+
+### Sottoterra
+
+**Sottoterra** (Z) nella barra in alto passa dalla mappa al sottosuolo e viceversa. Vedi le grotte che il tuo regno ha visto e gli scontri al loro interno.
+
+- Lì non puoi costruire.
+- Metti bandiere «Esplora» e «Uccidi» nelle grotte che hai visto. Le squadre sottoterra vanno prima alla bandiera e poi dal guardiano. Gli eroi in superficie possono scendere da soli per una bandiera.
+- Puoi lanciare gli incantesimi reali che agiscono subito. Quelli che durano e Ricognizione lì non funzionano.
+- Gli eroi sottoterra restano nell'elenco degli eroi dei Registri, segnati come sottoterra, con i loro PV attuali. Selezionane uno per vedere da quale scala è sceso.
+- L'acqua bassa rallenta gli eroi. Nessuno può attraversare l'acqua profonda, ma un lago non chiude mai la strada.
+
+| Strato | Com'è | Mostri | Tana |
+|---|---|---|---|
+| **Caverne di funghi** | Vicino alle scale: muschio, funghi luminosi e pozze basse | Strisciante delle grotte, Errante delle spore, Sciamano micelide | Letto di spore |
+| **Grotte di cristallo** | A metà: cristallo chiaro, stalagmiti e laghi | Golem di cristallo, Fuoco fatuo di schegge e, vicino all'acqua, Insidiatore degli abissi | Cavità di cristallo |
+| **L'Abisso** | In fondo: basalto nero, punte di ossidiana e crepe di fuoco | Predatore cieco, Cucciolo di magma, Orrore abissale | Fenditura abissale |
+
+Il Guardiano degli abissi vive nella grotta più profonda. Spacca il terreno e chiama Predatori ciechi. Nessuno di questi mostri vive in superficie.
 
 <!-- items:begin (written by tools/item_docs.py from the game's data; do not edit) -->
-Tutti gli oggetti del gioco, scritti dai suoi dati. Aspettano nel deposito del bottino finché non li dai a un eroe: un eroe porta un'arma, un'armatura e un amuleto, e un consumabile si esaurisce quando lo dai. Vendi per oro ciò che non serve; un deposito pieno vende ciò che arriva.
+Gli oggetti restano nel deposito del bottino finché non li dai a un eroe. Ogni eroe porta un'arma, un'armatura e un amuleto. I consumabili si usano appena li dai. Puoi vendere ciò che non ti serve. Se il deposito è pieno, i nuovi oggetti si vendono da soli.
 
 | Oggetto | Livello | Slot | Si trova presso | Effetti |
 |---|---|---|---|---|
-| **Falcione Arrugginito** | 1 | arma | mostri | +1 gradi arma (si cumula con i potenziamenti del Fabbro) |
-| **Randello d'Osso** | 1 | arma | mostri | +1 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+4% probabilità di colpo critico |
-| **Punteruolo Goblin** | 1 | arma | mostri | +1 gradi arma (si cumula con i potenziamenti del Fabbro)<br>5% di probabilità di colpire due volte |
-| **Farsetto Imbottito** | 1 | armatura | mostri | +1 gradi armatura (si cumula con i potenziamenti del Fabbro) |
-| **Gilet di Pelle Grezza** | 1 | armatura | mostri | +1 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+15 PV massimi mentre è equipaggiato |
-| **Zampa di Coniglio** | 1 | ninnolo | mostri | +15% d'oro da forzieri e uccisioni |
-| **Ciondolo d'Osso** | 1 | ninnolo | mostri | +20 PV massimi mentre è equipaggiato |
-| **Perla di Slime** | 1 | ninnolo | mostri | Ripristina 2 PV ogni 5 s |
-| **Unguento Curativo** | 1 | consumabile (usato all'assegnazione) | mostri | Ripristina subito il 50% dei PV massimi |
+| **Falcione Arrugginito** | 1 | arma | mostri | +1 gradi arma (si cumula con i miglioramenti del Fabbro) |
+| **Randello d'Osso** | 1 | arma | mostri | +1 gradi arma (si cumula con i miglioramenti del Fabbro)<br>+4% probabilità di colpo critico |
+| **Punteruolo Goblin** | 1 | arma | mostri | +1 gradi arma (si cumula con i miglioramenti del Fabbro)<br>5% di probabilità di colpire due volte |
+| **Farsetto Imbottito** | 1 | armatura | mostri | +1 gradi armatura (si cumula con i miglioramenti del Fabbro) |
+| **Gilet di Pelle Grezza** | 1 | armatura | mostri | +1 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>+15 PV massimi se equipaggiato |
+| **Zampa di Coniglio** | 1 | ninnolo | mostri | +15% oro da forzieri e uccisioni |
+| **Ciondolo d'Osso** | 1 | ninnolo | mostri | +20 PV massimi se equipaggiato |
+| **Perla di Slime** | 1 | ninnolo | mostri | Recupera 2 PV ogni 5 s |
+| **Unguento Curativo** | 1 | consumabile (usato all'assegnazione) | mostri | Recupera subito il 50% dei PV massimi |
 | **Fagotto di Pozioni** | 1 | consumabile (usato all'assegnazione) | mostri, covi | +2 pozioni trasportate |
-| **Coltello d'Aconito** | 2 | arma | mostri, covi | +1 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+8% probabilità di colpo critico |
-| **Sciabola del Bandito** | 2 | arma | mostri, covi | +2 gradi arma (si cumula con i potenziamenti del Fabbro) |
-| **Lancia Seghettata** | 2 | arma | covi | +2 gradi arma (si cumula con i potenziamenti del Fabbro)<br>6% di probabilità di colpire due volte |
-| **Maglia Rivettata** | 2 | armatura | mostri, covi | +2 gradi armatura (si cumula con i potenziamenti del Fabbro) |
-| **Corazza di Pelle Spinosa** | 2 | armatura | covi | +1 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>Riflette il 15% dei danni in mischia subiti sugli attaccanti |
-| **Stivali Corrivento** | 2 | ninnolo | mostri, covi | Si muove più velocemente su terreno accidentato (+1) |
+| **Coltello d'Aconito** | 2 | arma | mostri, covi | +1 gradi arma (si cumula con i miglioramenti del Fabbro)<br>+8% probabilità di colpo critico |
+| **Sciabola del Bandito** | 2 | arma | mostri, covi | +2 gradi arma (si cumula con i miglioramenti del Fabbro) |
+| **Lancia Seghettata** | 2 | arma | covi | +2 gradi arma (si cumula con i miglioramenti del Fabbro)<br>6% di probabilità di colpire due volte |
+| **Maglia Rivettata** | 2 | armatura | mostri, covi | +2 gradi armatura (si cumula con i miglioramenti del Fabbro) |
+| **Corazza di Pelle Spinosa** | 2 | armatura | covi | +1 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>Rimanda a chi attacca il 15% dei danni in mischia |
+| **Stivali Corrivento** | 2 | ninnolo | mostri, covi | Più veloce sui terreni difficili (+1) |
 | **Pendente Occhio di Falco** | 2 | ninnolo | covi | +6% probabilità di colpo critico |
-| **Sigillo del Mercante** | 2 | ninnolo | covi | +30% d'oro da forzieri e uccisioni |
-| **Diario del Veterano** | 2 | consumabile (usato all'assegnazione) | covi | Concede il 50% degli XP necessari per il livello successivo |
-| **Abbecedario dell'Attaccabrighe** | 2 | consumabile (usato all'assegnazione) | mostri, covi | Insegna permanentemente Colpi Possenti<br>+4 attacco |
-| **Manuale della Pelle di Ferro** | 2 | consumabile (usato all'assegnazione) | covi | Insegna permanentemente Pelle di Ferro<br>+4 difesa |
-| **Trattato del Cacciatore** | 2 | consumabile (usato all'assegnazione) | mostri, covi | Insegna permanentemente Occhio di Lince<br>+6% probabilità di colpo critico |
-| **Martello da Guerra Orchesco** | 3 | arma | covi | +3 gradi arma (si cumula con i potenziamenti del Fabbro)<br>-5% probabilità di schivata (pesante) |
-| **Pugnale Vampirico** | 3 | arma | covi, sotterranei | +1 gradi arma (si cumula con i potenziamenti del Fabbro)<br>Ripristina PV pari al 12% dei danni inflitti |
-| **Spada di Brace** | 3 | arma | covi, sotterranei | +2 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+10% probabilità di colpo critico |
-| **Ascia runica nanica** | 3 | arma | forge dei nani | +3 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+4% probabilità di colpo critico |
-| **Martello da guerra nanico** | 3 | arma | forge dei nani | +2 gradi arma (si cumula con i potenziamenti del Fabbro)<br>8% di probabilità di colpire due volte |
-| **Cuoi dell'Ombra** | 3 | armatura | covi, sotterranei | +1 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+10% probabilità di schivata |
-| **Maglia del Camminamaree** | 3 | armatura | covi | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>Si muove più velocemente su terreno accidentato (+1) |
-| **Piastre del Baluardo** | 3 | armatura | covi | +3 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>-5% probabilità di schivata (pesante) |
-| **Piastre naniche** | 3 | armatura | forge dei nani | +3 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+20 PV massimi mentre è equipaggiato |
-| **Maglia nanica** | 3 | armatura | forge dei nani | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>Riflette il 10% dei danni in mischia subiti sugli attaccanti |
+| **Sigillo del Mercante** | 2 | ninnolo | covi | +30% oro da forzieri e uccisioni |
+| **Diario del Veterano** | 2 | consumabile (usato all'assegnazione) | covi | Dà il 50% degli XP per il livello successivo |
+| **Abbecedario dell'Attaccabrighe** | 2 | consumabile (usato all'assegnazione) | mostri, covi | Insegna per sempre Colpi Possenti<br>+4 attacco |
+| **Manuale della Pelle di Ferro** | 2 | consumabile (usato all'assegnazione) | covi | Insegna per sempre Pelle di Ferro<br>+4 difesa |
+| **Trattato del Cacciatore** | 2 | consumabile (usato all'assegnazione) | mostri, covi | Insegna per sempre Occhio di Lince<br>+6% probabilità di colpo critico |
+| **Martello da Guerra Orchesco** | 3 | arma | covi | +3 gradi arma (si cumula con i miglioramenti del Fabbro)<br>-5% probabilità di schivata (pesante) |
+| **Pugnale Vampirico** | 3 | arma | covi, sotterranei | +1 gradi arma (si cumula con i miglioramenti del Fabbro)<br>Recupera PV pari al 12% dei danni inflitti |
+| **Spada di Brace** | 3 | arma | covi, sotterranei | +2 gradi arma (si cumula con i miglioramenti del Fabbro)<br>+10% probabilità di colpo critico |
+| **Ascia runica nanica** | 3 | arma | forge dei nani | +3 gradi arma (si cumula con i miglioramenti del Fabbro)<br>+4% probabilità di colpo critico |
+| **Martello da guerra nanico** | 3 | arma | forge dei nani | +2 gradi arma (si cumula con i miglioramenti del Fabbro)<br>8% di probabilità di colpire due volte |
+| **Cuoi dell'Ombra** | 3 | armatura | covi, sotterranei | +1 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>+10% probabilità di schivata |
+| **Maglia del Camminamaree** | 3 | armatura | covi | +2 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>Più veloce sui terreni difficili (+1) |
+| **Piastre del Baluardo** | 3 | armatura | covi | +3 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>-5% probabilità di schivata (pesante) |
+| **Piastre naniche** | 3 | armatura | forge dei nani | +3 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>+20 PV massimi se equipaggiato |
+| **Maglia nanica** | 3 | armatura | forge dei nani | +2 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>Rimanda a chi attacca il 10% dei danni in mischia |
 | **Monocolo dell'Erudito** | 3 | ninnolo | covi, sotterranei | +25% XP guadagnati |
-| **Cavigliera Piè Veloce** | 3 | ninnolo | covi | Si muove più velocemente su terreno accidentato (+1)<br>+6% probabilità di schivata |
-| **Pietracuore** | 3 | ninnolo | covi, sotterranei | Ripristina 6 PV ogni 5 s |
-| **Anello runico nanico** | 3 | ninnolo | forge dei nani | 30% meno incline a farsi prendere dal panico e fuggire<br>+20 PV massimi mentre è equipaggiato |
-| **Infuso del Rinnovo** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Ripristina subito il 100% dei PV massimi<br>+3 pozioni trasportate |
-| **Talismano Antimorte** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Concede subito una salvaguardia dalla morte |
+| **Cavigliera Piè Veloce** | 3 | ninnolo | covi | Più veloce sui terreni difficili (+1)<br>+6% probabilità di schivata |
+| **Pietracuore** | 3 | ninnolo | covi, sotterranei | Recupera 6 PV ogni 5 s |
+| **Anello runico nanico** | 3 | ninnolo | forge dei nani | 30% di probabilità in meno di fuggire per paura<br>+20 PV massimi se equipaggiato |
+| **Infuso del Rinnovo** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Recupera subito il 100% dei PV massimi<br>+3 pozioni trasportate |
+| **Talismano Antimorte** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Dà subito una salvaguardia dalla morte |
 | **Infuso della Rapidità** | 3 | consumabile (usato all'assegnazione) | sotterranei | +2 agilità permanente |
-| **Codice della Furia** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Insegna permanentemente Furia Guerriera<br>+10% attacco |
-| **Pergamena del Passo del Vento** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Insegna permanentemente Passo del Vento<br>+6% probabilità di schivata |
-| **Codice della Gilda** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Sblocca la prossima abilità dell'albero di classe dell'eroe in anticipo rispetto al livello richiesto |
-| **Lama Ancestrale** | 4 | arma | sotterranei | +2 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+6% probabilità di colpo critico |
-| **Lame Zanne Gemelle** | 4 | arma | sotterranei | +2 gradi arma (si cumula con i potenziamenti del Fabbro)<br>18% di probabilità di colpire due volte |
-| **Cotta del Custode** | 4 | armatura | sotterranei | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+30 PV massimi mentre è equipaggiato |
-| **Cappotto di Pelle di Troll** | 4 | armatura | covi, sotterranei | +2 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>Ripristina 5 PV ogni 5 s |
-| **Amuleto del Tumulo** | 4 | ninnolo | sotterranei | +60 PV massimi mentre è equipaggiato |
-| **Spilla Cuor di Leone** | 4 | ninnolo | sotterranei | 60% meno incline a farsi prendere dal panico e fuggire<br>+25 PV massimi mentre è equipaggiato |
-| **Egida Specchiata** | 4 | ninnolo | sotterranei | Riflette il 25% dei danni in mischia subiti sugli attaccanti<br>+5% probabilità di schivata |
-| **Elisir della Potenza** | 4 | consumabile (usato all'assegnazione) | sotterranei | +3 permanente alla statistica d'attacco principale dell'eroe |
+| **Codice della Furia** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Insegna per sempre Furia Guerriera<br>+10% attacco |
+| **Pergamena del Passo del Vento** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Insegna per sempre Passo del Vento<br>+6% probabilità di schivata |
+| **Codice della Gilda** | 3 | consumabile (usato all'assegnazione) | covi, sotterranei | Insegna la prossima abilità dell'albero di classe, a qualsiasi livello |
+| **Lama Ancestrale** | 4 | arma | sotterranei | +2 gradi arma (si cumula con i miglioramenti del Fabbro)<br>+6% probabilità di colpo critico |
+| **Lame Zanne Gemelle** | 4 | arma | sotterranei | +2 gradi arma (si cumula con i miglioramenti del Fabbro)<br>18% di probabilità di colpire due volte |
+| **Cotta del Custode** | 4 | armatura | sotterranei | +2 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>+30 PV massimi se equipaggiato |
+| **Cappotto di Pelle di Troll** | 4 | armatura | covi, sotterranei | +2 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>Recupera 5 PV ogni 5 s |
+| **Amuleto del Tumulo** | 4 | ninnolo | sotterranei | +60 PV massimi se equipaggiato |
+| **Spilla Cuor di Leone** | 4 | ninnolo | sotterranei | 60% di probabilità in meno di fuggire per paura<br>+25 PV massimi se equipaggiato |
+| **Egida Specchiata** | 4 | ninnolo | sotterranei | Rimanda a chi attacca il 25% dei danni in mischia<br>+5% probabilità di schivata |
+| **Elisir della Potenza** | 4 | consumabile (usato all'assegnazione) | sotterranei | +3 permanente alla statistica d'attacco principale |
 | **Tomo della Rivelazione** | 4 | consumabile (usato all'assegnazione) | sotterranei | Concede subito +1 livello |
-| **Grimorio delle Arti dell'Ombra** | 4 | consumabile (usato all'assegnazione) | sotterranei | Insegna permanentemente Arti dell'Ombra<br>+8% probabilità di schivata<br>+6% probabilità di colpo critico |
-| **Tomo del Vigore del Gigante** | 4 | consumabile (usato all'assegnazione) | sotterranei | Insegna permanentemente Vigore del Gigante<br>+15% PV massimi |
-| **Spadone d'Osso di Drago** | 5 | arma | sotterranei, boss | +4 gradi arma (si cumula con i potenziamenti del Fabbro)<br>+12% probabilità di colpo critico |
-| **Spezzacorone** | 5 | arma | boss | +3 gradi arma (si cumula con i potenziamenti del Fabbro)<br>15% di probabilità di colpire due volte<br>Ripristina PV pari al 8% dei danni inflitti |
-| **Usbergo di Scaglie di Serpe** | 5 | armatura | sotterranei, boss | +4 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+60 PV massimi mentre è equipaggiato |
-| **Sudario Spettrale** | 5 | armatura | sotterranei, boss | +1 gradi armatura (si cumula con i potenziamenti del Fabbro)<br>+22% probabilità di schivata |
-| **Piuma di Fenice** | 5 | ninnolo | sotterranei, boss | Concede una nuova salvaguardia dalla morte ogni 10 minuti |
-| **Stivali delle Sette Leghe** | 5 | ninnolo | sotterranei, boss | Si muove più velocemente su terreno accidentato (+2)<br>+10% probabilità di schivata |
+| **Grimorio delle Arti dell'Ombra** | 4 | consumabile (usato all'assegnazione) | sotterranei | Insegna per sempre Arti dell'Ombra<br>+8% probabilità di schivata<br>+6% probabilità di colpo critico |
+| **Tomo del Vigore del Gigante** | 4 | consumabile (usato all'assegnazione) | sotterranei | Insegna per sempre Vigore del Gigante<br>+15% PV massimi |
+| **Spadone d'Osso di Drago** | 5 | arma | sotterranei, boss | +4 gradi arma (si cumula con i miglioramenti del Fabbro)<br>+12% probabilità di colpo critico |
+| **Spezzacorone** | 5 | arma | boss | +3 gradi arma (si cumula con i miglioramenti del Fabbro)<br>15% di probabilità di colpire due volte<br>Recupera PV pari al 8% dei danni inflitti |
+| **Usbergo di Scaglie di Serpe** | 5 | armatura | sotterranei, boss | +4 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>+60 PV massimi se equipaggiato |
+| **Sudario Spettrale** | 5 | armatura | sotterranei, boss | +1 gradi armatura (si cumula con i miglioramenti del Fabbro)<br>+22% probabilità di schivata |
+| **Piuma di Fenice** | 5 | ninnolo | sotterranei, boss | Dà una nuova salvaguardia dalla morte ogni 10 minuti |
+| **Stivali delle Sette Leghe** | 5 | ninnolo | sotterranei, boss | Più veloce sui terreni difficili (+2)<br>+10% probabilità di schivata |
 | **Ambrosia della Corona** | 5 | consumabile (usato all'assegnazione) | boss | Concede subito +2 livello |
-| **Breviario del Santo Guerriero** | 5 | consumabile (usato all'assegnazione) | sotterranei, boss | Insegna permanentemente Via del Santo Guerriero<br>+8% attacco<br>+3 difesa |
+| **Breviario del Santo Guerriero** | 5 | consumabile (usato all'assegnazione) | sotterranei, boss | Insegna per sempre Via del Santo Guerriero<br>+8% attacco<br>+3 difesa |
 <!-- items:end -->
 
-Queste sono le condizioni predefinite di tomba e stazione. Seleziona un sito scoperto per costi reali, scadenza originale restante e risultati; il gioco continua durante la scelta.
+## Attivare e disattivare queste funzioni
 
-La sezione facoltativa della cronaca segue le reliquie scoperte, il ramo scelto, i progressi, gli ostacoli, la scadenza originale restante e i risultati reali. Mostra individua il luogo originale senza accettare scelte né spendere oro. Una reliquia che entra in vista è una notizia, come il lavoro accettato che si ferma a metà, fallisce o finisce; un ritiro che scegli è una riga del registro. Un luogo mostra a che punto è: una rovina finché non si accetta un lavoro, impalcature e materiale accatastato mentre la corona vi lavora, ciò che lascia la scelta compiuta (un faro acceso o smantellato, una tomba sigillata o aperta, una stazione ricostruita) oppure macerie se il lavoro è fallito. Ciò che ferma il lavoro è detto con precisione: nessun eroe che lo prenda, il motivo degli eroi per rifiutarlo, mostri vicino al luogo, un altro lavoro della squadra prima (con il posto del luogo nell’ordine) oppure acqua, scogliere o edifici che lo chiudono.
+La demo e il gioco completo le hanno tutte. I salvataggi e le mappe vecchi non le ricevono da soli.
 
-**Siti di reliquie**: Quanti siti di reliquie ci sono sulla mappa; 0 per nessuno. Paghi solo quando scegli cosa farne. Distano 21–80 caselle dal castello.
-
-Regole della mappa e livelli condividono un editor per due siti originali al massimo, opzioni fisse e costi, ricompense, lavoro e scadenze limitati. Annulla conserva la bozza; Applica verifica le fonti senza avviare il gioco. Un livello che non imposta reliquie proprie prende quelle della mappa, e un livello può anche spegnere le reliquie della mappa. Svuotare le reliquie di una mappa le rimuove al salvataggio.
-
-**Tomba sigillata**
-
-- Rafforzare il sigillo: Dopo il finanziamento extra sopprime solo 2 incursioni previste di Cimitero / Castello dei non-morti. Guardie, nemici ambientali e altre fonti restano normali. La fonte originale deve sopravvivere.
-- Finanziare la ricerca: Uno sblocco idoneo di Affinità arcana, oppure 80 oro se non disponibile o già noto. Valgono i requisiti ordinari della torre dei maghi e della ricerca. Pausa a metà: finanziare ancora o ritirarsi.
-- Aprire la tomba: Un tesoro di 240 oro dopo vera esplorazione e la sconfitta di 3 guardie scheletro. Finanziare apre la tomba; le guardie vive restano dopo ritiro o scadenza.
-
-**Stazione perduta**
-
-- Ricostruire i rifornimenti: Ripristina 6 acquisti condivisi a pagamento di livello 1: cure, pozioni o reagenti ai prezzi ordinari. Nessun reddito periodico o potenziamento. Ricostruzione e soccorso si escludono.
-- Scortare il superstite: Volontari devono scortare il superstite originale al castello sicuro. Probabilità di adesione 75%, fissata al finanziamento: un ranger solo con classe e via consentite e posto in un rifugio completato all'arrivo. Il tesoro riceve 120 oro con o senza adesione; nessun reclutamento in attesa. Soccorso e ricostruzione si escludono.
-
-## Espansioni condivise di questa versione
-
-La Demo e il gioco completo hanno tutte e quattro, e ognuna si attiva solo dove una mappa, un livello o un'impostazione la chiede; salvataggi, mappe e plugin vecchi non la attivano da soli.
-
-- **Espansione delle tane**: i corrieri di rifornimento, gli avamposti e le offensive limitate di una tenda goblin. La attiva una mappa o un livello (e un livello può spegnere quella della mappa); nel gioco libero, *I goblin costruiscono avamposti* (accesa di base).
-- **Legami tra eroi**: relazioni, inviti, viaggi insieme e separazioni, l'elenco e il pannello dei motivi. Attivi a meno che un livello spunti *Disattiva legami tra eroi*; nel gioco libero, *Legami tra eroi* (accesi di base).
-- **Rovine**: il faro antico, la tomba sigillata e la stazione perduta, ognuna con due scelte principali. Le piazza una mappa o un livello (e un livello può spegnere quelle della mappa); nel gioco libero, *Siti di reliquie* (0 di base).
-- **Spedizioni**: turni, percorsi, un elenco che passa di mappa in mappa, nuovi tentativi e la *Spedizione di frontiera* di sei mappe e quattro percorsi; se manca qualcosa la spedizione dice cosa e non offre percorsi a metà.
-
-Non in questa versione: l'espansione di altre razze nemiche, altre rovine, spedizioni più lunghe e percorsi casuali.
+| Funzione | In una mappa o un livello | In Modalità Sandbox |
+|---|---|---|
+| **Avamposti goblin** | Li attiva una mappa o un livello. Un livello può disattivare quelli della mappa. | *I goblin costruiscono avamposti*, attivo se non lo cambi |
+| **Legami tra eroi** | Attivi, a meno che un livello spunti *Disattiva legami tra eroi* | *Legami tra eroi*, attivo se non lo cambi |
+| **Rovine** | Le piazza una mappa o un livello. Un livello può disattivare quelle della mappa. | *Numero di rovine*, 0 se non lo cambi |
 
 ## Struttura della campagna
 
-Una campagna è un progetto a sé: nome, autore e descrizione, l'elenco dei livelli e una mappa per ogni livello. Iniziane una con **Nuovo progetto** in **Creatore e workshop su Steam**, oppure con **Nuova campagna** nella scheda Campagne del gestore mappe, e modificala nell'editor delle campagne: il pannello accanto alla mappa contiene la campagna e le impostazioni di ogni livello, e salvando vengono scritte nella campagna.
+Una campagna ha un nome, un autore, una descrizione, un elenco di livelli e una mappa per ogni livello.
+
+Iniziane una con **Nuovo progetto** in Creazione e Steam Workshop, o con **Nuova campagna** nella scheda Campagne di «Mappe e campagne». Modificala nell'editor campagne. Le impostazioni sono nel pannello accanto alla mappa, e quando salvi vengono scritte nella campagna.
 
 ### Impostazioni del livello
 
-L'editor delle campagne chiama ogni impostazione come in questa tabella.
-
 | Impostazione | Descrizione |
 |-------|-------------|
-| **Titolo** | Titolo del livello |
-| **Intro** | Testo introduttivo |
-| **Outro** | Testo di completamento |
-| **Oro iniziale** | Oro iniziale (0 – 10 milioni) |
-| **Condizione di vittoria** | Ciò che fa vincere il livello |
-| **Valore obiettivo** | Il numero della vittoria: il tempo da sopravvivere (in tick, 300 al minuto), l'oro da raggiungere, i giri di carovana da vedere pagati… (0 – 1 miliardo) |
-| **Tipo di obiettivo** | Il tipo di roccaforte per *Distruggi roccaforte specifica*; sotto viene indicato se è del gioco o di un plugin e quante ce ne sono sulla mappa |
-| **Edifici sbloccati (vuoto = tutti)** | Limita le opzioni di costruzione del giocatore. Una lista vuota consente tutti gli edifici; l'azione `unlock_building` di un trigger amplia una lista non vuota. |
-| **Riporta dal livello precedente** | Cosa si conserva dal livello precedente: Oro, Eroi, Ricerca e Via del castello (con la sua specialità), ciascuno spuntato o no. Ciò che un livello riporta viene preso dal livello precedente quando il giocatore prosegue direttamente e annotato in quel momento; ogni nuovo tentativo del livello riparte da quell'annotazione. Un livello avviato dalla mappa della campagna non porta nulla, e ciò che un livello non spunta (nemmeno la ricerca e la via del castello) non sopravvive alla sua mappa. |
-| **Trigger** | Eventi programmati, creati nell'editor dei trigger (**Modifica trigger…**). Ogni trigger ha un **ID**, un **Dopo (ID del trigger)** facoltativo che lo fa attendere un altro trigger, **Attiva una sola volta**, una **Condizione** e un'**Azione**, ciascuna con i propri campi. Le condizioni, come le elenca l'editor: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Le azioni: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` e `bounties_completed` contano dall'inizio del livello. Un trigger che scatta più di una volta agisce in ogni momento in cui vale la sua condizione, quindi la convalida rifiuta quello che genera nemici, paga, pubblica una taglia o avvia un evento; un incontro con un boss inizia una volta e mai solo dopo la propria sconfitta. A un'ondata `spawn_enemies` si può dare un **Obiettivo di marcia** (il castello o la strada): allora marcia sul castello o sulla stazione commerciale più vicina invece di vagare dove compare. `reveal` (una casella e un raggio da 1 a 40) mostra un luogo al giocatore: il terreno entro quel raggio risulta esplorato. `ticks_after_step` conta dal momento in cui è scattato il trigger indicato in **Dopo**. Un `show_message` può indicare una chiave di lingua al posto del suo testo, così un messaggio nomina un pannello o un edificio con le parole del gioco, nella lingua del giocatore. `hero_fallen` vale quando sono caduti tanti eroi; `page_opened` quando il giocatore ha aperto quella pagina di un pannello laterale (ad esempio `tab_vault`, il Deposito del bottino); `dungeon_found`, `dungeon_sent` e `item_given` quando l'ingresso di un sotterraneo è stato visto, una squadra è scesa e un eroe indossa un reperto. `grant_item` mette un oggetto nel Deposito del bottino. |
-| **Livello iniziale del castello** | Il livello del castello con cui inizia il livello (1–3); se omesso, un mastio |
-| **Limite di tempo (tick; 300 = 1 min)** | Quanto può durare il livello; se il tempo finisce senza vittoria, è perso. *Nessuno*: nessun limite |
-| **Consiglio nel briefing** | Ciò che il briefing consiglia |
-| **Obiettivo facoltativo** | Fino a due scoperte facoltative nel livello, ciascuna con la sua casella: una squadra di rifornimento assediata, un deposito sorvegliato o il tesoro di un covo |
-| **Obiettivi extra** | Fino a 8 condizioni di vittoria in più, ciascuna con il suo **Valore** e **Bersaglio**, e **Richiesto** o no; qualsiasi vittoria tranne *Gioco libero*. Il livello è vinto quando la vittoria principale (salvo *Gioco libero*) e tutte quelle richieste sono soddisfatte; quelle facoltative sono contate nella riga dell'obiettivo ed elencate nei risultati |
-| **Condizioni di sconfitta** | Fino a 4 altri modi di perdere: eroi caduti, edifici perduti o carovane perdute che raggiungono il numero stabilito (**Sconfitta a**) dall'inizio del livello |
-| **Disattiva legami tra eroi** | In questo livello gli eroi non stringono nuovi legami e non invitano compagni (i legami già stretti restano) |
+| **Titolo** | Il titolo del livello |
+| **Intro** | Il testo iniziale |
+| **Outro** | Il testo finale |
+| **Oro iniziale** | 0 – 10 milioni |
+| **Condizione di vittoria** | Come si vince il livello |
+| **Valore obiettivo** | Il numero che serve per vincere: oro, viaggi di andata e ritorno o tempo in tick (300 al minuto). 0 – 1 miliardo |
+| **Tipo di obiettivo** | Il tipo di roccaforte per *Distruggere ogni edificio di un tipo*. Sotto vedi se è del gioco o di un plugin e quante ce ne sono sulla mappa |
+| **Edifici sbloccati (vuoto = tutti)** | Gli edifici che il giocatore può costruire. L'azione `unlock_building` di un trigger ne aggiunge all'elenco solo se non è vuoto |
+| **Riporta dal livello precedente** | Oro, Eroi, Ricerca e Via del castello con la sua specializzazione, ciascuno spuntato o no. Vedi più sotto |
+| **Trigger** | Eventi programmati. Vedi più sotto |
+| **Livello iniziale del castello** | 1–3. Se non lo indichi, è un mastio |
+| **Limite di tempo (tick; 300 = 1 min)** | Se il tempo scade e il livello non è vinto, è perso. *Nessuno*: senza limite |
+| **Consiglio nel briefing** | Quello che consiglia il briefing |
+| **Obiettivo facoltativo** | Fino a due ritrovamenti, ciascuno con la sua casella: un convoglio di rifornimenti bloccato, un nascondiglio sorvegliato o un tesoro sotto una tana |
+| **Obiettivi extra** | Fino a 8 condizioni di vittoria in più, ciascuna con un **Valore** e un **Bersaglio**. Tutte tranne *Nessun obiettivo*. Il livello è vinto quando sono soddisfatte la vittoria principale e tutte quelle con **Richiesto**. Le altre vengono solo contate ed elencate nei risultati |
+| **Condizioni di sconfitta** | Fino a 4 modi in più di perdere: eroi caduti, edifici persi o carovane perse dall'inizio del livello. **Sconfitta a** stabilisce il numero |
+| **Disattiva legami tra eroi** | In questo livello gli eroi non stringono nuovi legami e non invitano compagni. I legami che hanno già restano |
 
-Una campagna può anche essere giocata come sfide indipendenti, in cui vincerne una non porta alla successiva; può indicare gli eventi casuali che i suoi livelli non estraggono mai, e i tipi di nemico che vagano e invadono nei suoi livelli (tutti, a meno che non ne indichi alcuni).
+Cosa si riporta:
+
+- Le cose passano solo quando il giocatore va subito avanti dal livello precedente. Un livello avviato dalla mappa della campagna non riporta niente.
+- Ogni volta che riprovi il livello, parti con le stesse cose.
+- Quello che non è spuntato resta indietro.
+
+Una campagna può anche essere una serie di sfide separate, in cui vincerne una non porta alla successiva. Puoi indicare gli eventi casuali che lì non arrivano mai e i tipi di nemici che vagano e invadono. Se non ne indichi nessuno, ci sono tutti.
 
 :::tip[Supporto alla localizzazione]
-Ogni testo di una campagna può essere dato invece come chiave di lingua, e viene allora mostrato nella lingua del giocatore.
+Al posto di un testo puoi mettere una chiave di lingua: i giocatori lo vedranno nella loro lingua.
 :::
+
+### Trigger
+
+I trigger si creano con **Modifica trigger…**. Ognuno ha un **ID**, una **Condizione** e un'**Azione**. Con **Dopo (ID del trigger)** aspetta un altro trigger. Con **Attiva una sola volta** non si ripete.
+
+- **Condizioni**: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`.
+- **Azioni**: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`.
+
+Sulle condizioni:
+
+- `chests_opened`, `enemy_killed_count` e `bounties_completed` contano dall'inizio del livello.
+- `ticks_after_step` conta da quando è scattato il trigger indicato in **Dopo**.
+- `hero_fallen`: sono morti tanti eroi quanti ne indichi.
+- `page_opened`: il giocatore ha aperto quella pagina di un pannello laterale, per esempio `tab_vault` per il Deposito del bottino.
+- `dungeon_found`, `dungeon_sent` e `item_given`: un ingresso è stato visto, una squadra è scesa, un eroe indossa un oggetto trovato.
+
+Sulle azioni:
+
+- `spawn_enemies` può avere un **Obiettivo di marcia**, il castello o la strada. Allora l'ondata marcia sul castello o sulla Stazione commerciale più vicina. Senza, vaga dove è comparsa.
+- `reveal` vuole una casella e un raggio da 1 a 40, ed esplora il terreno al suo interno.
+- `show_message` può usare una chiave di lingua, così il messaggio nomina pannelli ed edifici nella lingua del giocatore.
+- `grant_item` mette un oggetto nel deposito.
+- Un trigger che si ripete agisce finché la sua condizione è vera. Se fa comparire nemici, paga, mette una bandiera o avvia un evento, deve attivarsi una sola volta, altrimenti il controllo lo rifiuta.
+- Un incontro con un boss inizia una volta sola. Non può aspettare la propria sconfitta.
 
 ## Obiettivi
 
-<!-- gameplay-preparation:start -->
-
-Gli eroi confrontano negozi raggiungibili, prezzi e capacità reale degli alloggi. Dopo la ritirata recuperano prima di riprendere lavori pericolosi; i dettagli delle spedizioni mostrano preparativi e riposi raggiungibili. I livelli personalizzati possono offrire fino a tre piani di vittoria completi, mantenendo i requisiti comuni. Un livello con una sola condizione di vittoria si vince ancora se il suo obiettivo è raggiunto nell'ultimo istante del suo limite di tempo; i piani alternativi mantengono la precedenza della sconfitta.
-
-Nelle regole dell'editor, *Completa un piano intero a scelta* dà a un livello fino a tre piani di vittoria, ciascuno con un **ID piano**, un titolo e fino a quattro obiettivi propri (per esempio un piano di due giri di carovana pagati e un altro che rade al suolo la tenda goblin); il livello è vinto dal piano completato per primo. Gli obiettivi comuni a tutti i piani, come *Proteggere un edificio indicato*, devono comunque reggere. Ogni edificio piazzato sulla mappa ha un ID obiettivo proprio, che un obiettivo di protezione indica come bersaglio.
-
-I dettagli della spedizione collegano negozi di pozioni e riposi raggiungibili e contano cure e scudi alleati appresi. I negozi registrano arrivi totali, viaggio medio e attacchi. I risultati indicano un piano di vittoria principale e imprese simultanee, con un solo saldo di base.
-
-<!-- gameplay-preparation:end -->
+- Nelle regole dell'editor, **Completa un piano intero a scelta** dà a un livello fino a tre piani di vittoria. Ognuno ha un **ID piano**, un titolo e fino a quattro obiettivi. Un piano può chiedere due viaggi di carovana di andata e ritorno, un altro di distruggere l'accampamento goblin. Completane uno qualsiasi per vincere.
+- Gli obiettivi comuni a tutti i piani, come **Proteggere un edificio indicato**, valgono sempre.
+- Ogni edificio sulla mappa ha un ID obiettivo. Un obiettivo di protezione lo usa per dire quale edificio proteggere.
+- Un livello con una sola condizione di vittoria è vinto anche se la soddisfi nell'ultimo istante del limite di tempo. Con più piani, vincere e perdere nello stesso momento conta come sconfitta.
+- I risultati dicono quale piano hai completato ed elencano gli altri soddisfatti nello stesso momento. La ricompensa si paga una volta sola.
 
 ## Continua a leggere
 

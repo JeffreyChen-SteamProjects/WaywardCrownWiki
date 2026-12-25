@@ -5,11 +5,7 @@ description: "Comment arrêter les raids ?"
 
 ## Comment arrêter les raids ?
 
-1. Votre royaume a repéré un repaire. Cliquez sur Calques (M) pour afficher les surcouches de carte : menaces connues, ravitaillement, or en transit, travaux de l'équipe et portée des sorts.
-
-2. Appuyez, puis cliquez sur la carte à l'endroit où planter la bannière. Les héros décident eux-mêmes si la récompense vaut le déplacement. Accomplir les tâches obligatoires
-
-3. Les drapeaux de secours attirent des escortes. Vérifie les chances et décrète la chasse.
+Remontez la route par laquelle les pillards sont venus, jusqu'à la forteresse qui les envoie. Gardez des gardes chez vous et posez une prime « Tuer » sur la forteresse. Si l'objectif est de la détruire, tuer une patrouille ne suffit pas.
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
@@ -17,28 +13,33 @@ description: "Comment arrêter les raids ?"
 
 </nav>
 
+1. Cliquez sur Calques (M) pour voir les menaces connues sur la carte.
+
+2. Faites glisser la souris pour sélectionner un groupe de héros et voir leur état. Vous ne pouvez pas leur donner d'ordres. Placez un drapeau d'avertissement près du danger et un drapeau de défense là où il faut de l'aide. Sélectionnez un drapeau pour voir qui viendra.
+
+3. Un drapeau de secours fait venir une escorte. Avant une chasse, regardez le groupe et ses chances. Dans Royaume, le décret « Appel à la chasse » vous donne plus de volontaires.
+
 ## Attaquer les forteresses
 
 ### Séquence d'attaque
 
-1. Les héros atteignent les environs de la forteresse
-2. Ils affrontent d'abord les **ennemis gardes** (jusqu'à 3) ; les gardes s'en prennent aussi à quiconque pille le trésor ou frappe les murs, même de loin
-3. À proximité de la forteresse, ils peuvent **voler de l'or**, mais pas en plein combat : le vol attend la fin du combat
-4. Une fois l'or épuisé, ils peuvent **attaquer les murs**
-5. Lorsque les PV des murs atteignent zéro, la forteresse est détruite
+1. Les héros arrivent à la forteresse
+2. Ils combattent ses **gardes**, 3 au plus. Les gardes s'en prennent aussi à ceux qui volent l'or ou frappent les murs, même de loin
+3. Près de la forteresse, ils peuvent **voler de l'or**, mais pas pendant un combat
+4. Quand il n'y a plus d'or, ils **attaquent les murs**
+5. Quand les murs tombent à 0 PV, la forteresse est détruite
 
 ### Conseils stratégiques
 
 :::tip[Comment détruire efficacement les forteresses]
-1. Placez une **prime** (avec une récompense élevée) près de la forteresse
-2. Assurez-vous d'avoir suffisamment de héros à distance (Mages / Rôdeurs)
-3. Les Mages (portée d'attaque 12) et les Rôdeurs (portée d'attaque 11) peuvent tirer à distance de sécurité
-4. Emmenez des Gardes pour protéger vos unités à distance
-5. Ayez des Bâtisseurs prêts à réparer les bâtiments endommagés
+1. Posez une **prime « Tuer »** élevée sur la forteresse
+2. Ayez assez de Mages (portée d'attaque 12) et de Rôdeurs (portée d'attaque 11). Ils tirent sans se mettre en danger
+3. Emmenez des Gardes pour les protéger
+4. Ayez des Bâtisseurs prêts à réparer les bâtiments endommagés
 :::
 
 :::caution[Remarque]
-Attaquer les murs de la forteresse **ne donne pas d'expérience**. Seule la mise à mort des ennemis gardes rapporte de l'expérience. Raser une forteresse rapporte +25 de renommée et paie la prime posée dessus ; rien n'est lâché.
+Frapper les murs ne donne **pas d'expérience**. Tuer les gardes, si. Raser une forteresse rapporte +25 de renommée et paie la prime posée dessus. Vous trouvez aussi un objet, qui va dans la salle du butin.
 :::
 
 ## Types de forteresses
@@ -75,83 +76,82 @@ Attaquer les murs de la forteresse **ne donne pas d'expérience**. Seule la mise
 | **Grotte aux chauves-souris** | Chauve-souris vampire | 11 cases | -- |
 | **Guilde rebelle** | Bandit | 9 cases | Par événement uniquement |
 
-:::note[Une par carte]
-La Forteresse gobeline et le Château mort-vivant ne peuvent apparaître qu'une seule fois sur l'ensemble de la carte.
-:::
+La Caserne blindée apparaît en Forêt ou en Montagne, l'Écloserie pestilentielle en Forêt ou en Marécage, le Camp de siège en Désert ou en Prairie.
 
 ## Raids des repaires
 
-Chaque forteresse lance des raids selon sa nature :
+Le premier raid d'un repaire a le plus petit nombre de pillards. Chaque raid suivant en a un de plus, jusqu'au plus grand nombre.
 
 | Repaire | Premier raid | Puis toutes les | Pillards | Cible |
 |------|------|------|------|------|
-| **Mare à Slimes** | — | — | aucun | — |
-| **Camp gobelin** | 8:00 | 5:00 | 3, un de plus à chaque raid, 6 au plus | la ville |
-| **Camp de bandits** | 6:00 | 4:00 | 2, un de plus à chaque raid, 5 au plus | la route commerciale (le Comptoir commercial le plus proche), sinon la ville |
-| **Forteresse gobeline** | 11:00 | 6:00 | 4, un de plus à chaque raid, 8 au plus | la ville |
-| **Camp de guerre orque** | 10:00 | 6:00 | 2, un de plus à chaque raid, 5 au plus | ce qui est en construction, sinon le château |
-| **Tour de guet gobeline** | 8:00 | 5:00 | 3, un de plus à chaque raid, 6 au plus | la ville |
-| **Sanctuaire sombre** | 11:00 | 7:00 | 2, un de plus à chaque raid, 4 au plus | la ville |
+| **Camp gobelin** | 8:00 | 5:00 | 3 à 6 | la ville |
+| **Camp de bandits** | 6:00 | 4:00 | 2 à 5 | le Comptoir commercial le plus proche, sinon la ville |
+| **Forteresse gobeline** | 11:00 | 6:00 | 4 à 8 | la ville |
+| **Château mort-vivant** | 12:00 | 7:00 | 4 à 8 | la ville |
+| **Nid de dragons** | 15:00 | 10:00 | 1 | la ville |
+| **Camp de guerre orque** | 10:00 | 6:00 | 2 à 5 | ce qui est en construction, sinon le château |
+| **Tour de guet gobeline** | 8:00 | 5:00 | 3 à 6 | la ville |
+| **Sanctuaire sombre** | 11:00 | 7:00 | 2 à 4 | la ville |
 | **Caverne du troll** | 14:00 | 10:00 | 1 | la ville |
-| **Aire des harpies** | 9:00 | 6:00 | 2, un de plus à chaque raid, 4 au plus | la ville |
-| **Caserne blindée** | 9:00 | 6:00 | 4, un de plus à chaque raid, 8 au plus | la ville |
-| **Écloserie pestilentielle** | 8:00 | 5:30 | 3, un de plus à chaque raid, 7 au plus | la ville |
-| **Camp de siège** | 12:00 | 8:00 | 3, un de plus à chaque raid, 6 au plus | ce qui est en construction, sinon le château |
-| **Hutte du chaman** | 9:00 | 6:00 | 2, un de plus à chaque raid, 5 au plus | la ville |
-| **Planque des saboteurs** | 8:00 | 5:00 | 2, un de plus à chaque raid, 4 au plus | ce qui est en construction, sinon le château |
-| **Terrier de scorpions** | — | — | aucun | — |
-| **Sanctuaire ensablé** | 12:00 | 8:00 | 2, un de plus à chaque raid, 4 au plus | la ville |
-| **Crypte du nécromancien** | 11:00 | 7:00 | 2, un de plus à chaque raid, 5 au plus | la ville |
-| **Tumulus spectral** | 10:00 | 6:30 | 2, un de plus à chaque raid, 4 au plus | la ville |
-| **Marais des cracheurs** | 9:00 | 6:00 | 2, un de plus à chaque raid, 4 au plus | la ville |
-| **Cercle des maléfices** | 11:00 | 7:00 | 2, un de plus à chaque raid, 4 au plus | la ville |
-| **Grotte aux chauves-souris** | 8:00 | 5:00 | 3, un de plus à chaque raid, 6 au plus | la ville |
+| **Aire des harpies** | 9:00 | 6:00 | 2 à 4 | la ville |
+| **Caserne blindée** | 9:00 | 6:00 | 4 à 8 | la ville |
+| **Écloserie pestilentielle** | 8:00 | 5:30 | 3 à 7 | la ville |
+| **Camp de siège** | 12:00 | 8:00 | 3 à 6 | ce qui est en construction, sinon le château |
+| **Hutte du chaman** | 9:00 | 6:00 | 2 à 5 | la ville |
+| **Planque des saboteurs** | 8:00 | 5:00 | 2 à 4 | ce qui est en construction, sinon le château |
+| **Sanctuaire ensablé** | 12:00 | 8:00 | 2 à 4 | la ville |
+| **Crypte du nécromancien** | 11:00 | 7:00 | 2 à 5 | la ville |
+| **Tumulus spectral** | 10:00 | 6:30 | 2 à 4 | la ville |
+| **Marais des cracheurs** | 9:00 | 6:00 | 2 à 4 | la ville |
+| **Cercle des maléfices** | 11:00 | 7:00 | 2 à 4 | la ville |
+| **Grotte aux chauves-souris** | 8:00 | 5:00 | 3 à 6 | la ville |
+| **Cimetière**, **Tombeau des sables** | 10:00 | 6:40 | 3 à 6 | la ville |
 
-- Chaque raid est annoncé 30 secondes à l'avance dans la chronique, avec l'emplacement du repaire dès que vos héros l'ont vu ; un repaire jamais vu est annoncé sans emplacement : explorer est payant.
-- Un royaume trop calme reçoit des nouvelles de son repaire le plus proche : si aucun repaire repéré ne doit attaquer dans les cinq minutes et qu'aucun monstre ne rôde près du château, le repaire repéré le plus proche attaque plus tôt, annoncé comme toujours.
-- Un raid part en une seule troupe depuis les abords du repaire. En facile, un pillard de moins ; en difficile, deux de plus.
-- Chaque repaire garde jusqu'à 3 gardes de son espèce, un nouveau toutes les 30 secondes.
-- Raser un repaire met fin à ses raids et rapporte à la couronne la moitié de ce qui reste de son butin ; ce que les héros ont pillé avant leur appartient.
-- Sélectionner un repaire montre qui y vit et ce qui lui répond, quand part le prochain raid et ce que le raser rapporterait.
-- Les autres repaires attaquent la ville selon le profil par défaut (le premier après 10:00, puis toutes les 6:40, 3 à 6 pillards) ; un Nid d'araignées, une Tanière de loups et un Terrier de rats n'en envoient aucun.
+- La Mare à Slimes, le Nid d'araignées, la Tanière de loups, le Terrier de rats et le Terrier de scorpions n'envoient pas de raids
+- La Chronique annonce un raid 30 secondes avant. Elle ne donne l'endroit que si vos héros ont vu le repaire
+- Si aucun repaire que vous avez vu ne doit attaquer dans les cinq minutes et qu'aucun monstre n'est près du château, le plus proche de ceux que vous avez vus attaque plus tôt. Vous êtes prévenu de la même façon
+- Les pillards partent ensemble, depuis les abords du repaire. En facile, il y en a un de moins ; en difficile, deux de plus
+- Dans une campagne, les raids n'utilisent que les ennemis que cette campagne autorise
+- Raser un repaire met fin à ses raids. Les monstres déjà sortis restent. Vous recevez la moitié de l'or qu'il contient encore, et les héros gardent ce qu'ils ont volé
+- Sélectionnez un repaire pour voir qui y vit, comment le combattre, quand part le prochain raid et combien d'or vous recevriez
 
 ## Le retour des monstres
 
-Quand plus aucune forteresse de la carte n'est debout, les monstres reviennent en reconstruire une :
+Quand il ne reste plus aucune forteresse sur la carte, les monstres reviennent en reconstruire une :
 
 | Étape | Ce qui se passe |
 |------|-------------|
 | Délai | Environ 3 minutes après la chute de la dernière forteresse |
-| Groupe | Cinq monstres de l'un des types de forteresse de la carte arrivent par le bord de carte le plus proche |
-| Emplacement | L'un des anciens emplacements de forteresse, loin du château et à l'écart de vos bâtiments |
-| Chantier | Quand trois l'atteignent : la forteresse à environ un tiers de ses murs ; elle ne fait rien apparaître et n'envoie aucun raid |
-| Achevée | Au bout de 2 minutes, elle se dresse entière, comme une forteresse ordinaire |
-| Arrêtée | Tuez le groupe en chemin ou rasez le chantier ; la tentative suivante vient 5 minutes plus tard |
+| Groupe | Cinq monstres arrivent à pied par le bord de carte le plus proche |
+| Emplacement | Un ancien emplacement de forteresse, loin du château et à l'écart de vos bâtiments |
+| Chantier | Les travaux commencent quand trois sont arrivés. Les murs en sont à un tiers environ. Aucun monstre n'en sort et aucun raid n'en part |
+| Achevée | Après 2 minutes, c'est une forteresse ordinaire |
+| Arrêtée | Tuez le groupe en chemin ou rasez le chantier. La tentative suivante vient 5 minutes plus tard |
 
-Une carte ne récupère jamais plus de forteresses qu'elle n'en avait au départ, et une carte qui n'en avait aucune n'en reçoit jamais.
+Une carte ne retrouve jamais plus de forteresses qu'elle n'en avait au départ. Si elle n'en avait aucune, aucune n'apparaît.
 
 ## Statistiques des forteresses
 
 | Statistique | Valeur |
 |-------------|--------|
-| PV | 2 500 |
+| PV | 2 500. Écloserie pestilentielle 2 200, Caserne blindée 3 200, Camp de siège 3 800 |
 | Gardes max. | 3 |
 | Renfort de gardes | Un toutes les 30 secondes jusqu'au maximum |
-| Vol d'or | 5g × (1 + luck ÷ 10) |
-| Dégâts d'attaque | 8 + ATK/4 |
+| Vol d'or | 5 or × (1 + chance ÷ 10) |
+| Dégâts d'attaque | 8 + ATQ/4 à chaque coup sur les murs |
 | Temps de recharge du vol | 9 secondes |
 
 ## Règles d'apparition des forteresses
 
 | Règle | Valeur |
 |-------|--------|
-| Distance minimale du Château | 60 cases |
+| Distance minimale du château | 60 cases |
 | Distance minimale entre forteresses | 30 cases |
-| Nombre par défaut | 3 (ajustable dans les paramètres de difficulté) |
+| Nombre par défaut | 3 (réglable dans les paramètres de difficulté) |
 
 ## Groupes de factions
 
-Les forteresses sont regroupées par faction. En mode bac à sable, vous pouvez sélectionner des factions spécifiques :
+En Mode bac à sable, vous pouvez choisir les factions qui apparaissent :
 
 | Faction | Forteresses incluses |
 |---------|---------------------|

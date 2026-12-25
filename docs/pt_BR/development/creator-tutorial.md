@@ -5,95 +5,131 @@ description: "Como testar a primeira missão?"
 
 ## Como testar a primeira missão?
 
-**Exemplo Frostfang (pacote de conteúdo + mapa)** → **Validar conteúdo** → **Teste de jogo**
+Copie um exemplo e deixe só uma condição de vitória. Faça algo que não deveria vencer e depois cumpra o objetivo. Se só o segundo vencer, adicione outra onda.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Editores de Mapas e Campanhas](editors.md)  ·  [Desenvolvimento de Plugins](plugins.md)  ·  [Internacionalização](i18n.md)
+[Editor de mapas e campanhas](editors.md)  ·  [Desenvolvimento de plugins](plugins.md)  ·  [Localização](i18n.md)
 
 </nav>
 
-Revise os arquivos e o destino. Nada é enviado ao Steam até você clicar em Enviar publicação.
+**Exemplo Frostfang (pacote de conteúdo + mapa)** → **Validar conteúdo** → **Testar**
 
-Todo modelo começa em **Criador e Workshop Steam** (menu principal, gerenciador de mapas ou gerenciador de plugins) e segue o mesmo caminho de **Novo projeto** até um item privado da Oficina. Só o último passo precisa da Steam.
+Comece em **Criação e Oficina Steam** (menu principal, gerenciador de mapas ou gerenciador de plugins). Só publicar precisa do Steam.
 
 ## Os passos comuns
 
-1. **Novo projeto**: escolha um modelo, um nome e uma pasta. A janela mostra onde o projeto vai ficar antes de gravar qualquer coisa.
-2. **Editar projeto**: um plugin abre no editor de plugins; um mapa ou campanha abre com **Abrir editor de mapas / campanhas**, numa janela própria que só carrega o que o projeto exige. Salve antes do próximo passo: verificações, testes e publicação usam os arquivos salvos.
-3. **Validar conteúdo**: cada problema diz onde está; clicar duas vezes abre o editor ali.
-4. **Teste de jogo**: uma partida separada só com este projeto e o que ele exige. O relatório lista o que carregou e, enquanto roda, o tempo de tick, a memória e o atlas de sprites, classificados de ok a pesado demais.
-5. **Exportar…**: um ZIP ou uma pasta com o mesmo ID de projeto, para guardar ou compartilhar.
-6. **Publicar na Oficina**: com a Steam aberta, escolha **Privado** num primeiro teste e depois **Verificar e revisar** e **Enviar publicação**. Publicar não testa o carregamento: encontre o item em **Navegar pela Oficina**, use **Inscrever-se** e acompanhe-o em **Assinaturas** até ficar disponível.
+1. **Novo projeto**: escolha um modelo, um nome e uma pasta. A janela mostra onde o projeto vai ficar.
+2. **Editar projeto**: mude o que quiser e salve. Verificações, testes e publicação usam os arquivos salvos.
+   - Um plugin abre no editor de plugins.
+   - Um mapa ou uma campanha abre com **Abrir editor de mapas / campanhas**, em outra janela, só com o conteúdo de que o projeto precisa.
+3. **Validar conteúdo**: cada problema diz onde está. Clique duas vezes em um para abrir o editor ali.
+4. **Testar**: uma partida separada, só com este projeto e o que ele exige. O relatório lista o que carregou. Enquanto a partida roda, ele também avalia o tempo de tick, a memória e o atlas de sprites, de “ok” a “pesado demais”.
+5. **Exportar…**: salva um ZIP ou uma pasta para guardar ou compartilhar. O ID do projeto continua o mesmo.
+6. **Publicar na Oficina**: abra o Steam antes.
+   - Escolha **Privado** para um primeiro teste.
+   - Clique em **Verificar e revisar** e depois em **Enviar publicação**. Nada vai para o Steam antes disso.
+   - Publicar não testa se o item carrega. Ache-o em **Navegar pela Oficina**, clique em **Inscrever-se** e espere **Inscrições** mostrar que ele está disponível.
 
 ## Exemplo Frostfang (um pacote de conteúdo pronto e seu mapa)
 
-O modelo é um exemplo pronto para desmontar: um pacote de conteúdo com uma classe de herói (o Guardião da Geada), um monstro (o Yeti da Geada), o salão que recruta a classe, o covil de onde vem o monstro, duas habilidades, uma pesquisa e um chefe nomeado, cada um com imagem e som próprios, e um mapa que exige o pacote e é vencido ao derrotar o chefe. A mesma janela também oferece um exemplo pronto para outras categorias da Oficina, cada um como **Exemplo: <categoria>** (entre eles um mapa, uma campanha, uma história, um conjunto de desafios e pacotes de pesquisa, de eventos e de um idioma): ele é copiado como projeto seu, para jogar, desmontar e alterar.
+- O pacote tem uma classe de herói (o Guardião da Geada), um monstro (o Yeti da Geada), o salão que recruta a classe, o covil de onde o monstro vem, duas habilidades, uma pesquisa e um chefe nomeado. Cada um tem imagem e som próprios.
+- O mapa exige o pacote. Você vence ao derrotar o chefe.
+- **Novo projeto** também tem exemplos prontos de outras categorias da Oficina, chamados **Exemplo:** e o nome da categoria. Cada um é copiado como um projeto seu.
 
-1. Abra o mapa no editor de terreno e pressione **Objetos…** para ver como cada definição se baseia em uma do jogo; mude um número ou um nome, salve e coloque o resultado no mapa.
-2. Pressione **Testar** para jogar o mapa com o pacote e nada mais seu (ele salva o mapa antes).
-3. Publique primeiro o pacote e depois o mapa: a janela de publicação sugere o item da Oficina do pacote como item necessário.
+1. Abra o mapa no editor de terreno e clique em **Objetos…** para ver em que definição do jogo cada definição do pacote se baseia. Mude um número ou um nome, salve e coloque o resultado no mapa.
+2. Clique em **Testar**. Isso salva o mapa e depois o joga com o pacote e nada mais seu.
+3. Publique primeiro o pacote e depois o mapa. A janela de publicação sugere o item da Oficina do pacote como item necessário.
 
 ## Mapa
 
-O modelo é um mapa de 32×32 com um castelo, um baú de 100 de ouro duas casas a leste, 500 de ouro inicial e vitória ao coletar os baús.
+Um mapa de 32×32 com um castelo, um baú de 100 de ouro duas casas a leste dele e 500 de ouro inicial. Você vence ao coletar os baús.
 
-1. Pinte o terreno e coloque construções, fortalezas e baús no editor de terreno, depois salve.
-2. **Validar conteúdo** avisa de uma fortaleza, baú ou chefe que os heróis não alcançam a partir do castelo.
-3. Versão: aumente **Versão do projeto** sempre que publicar uma mudança. Saves feitos com a versão antiga guardam uma cópia dela.
+1. No editor de terreno, pinte o terreno e coloque construções, fortalezas e baús. Salve.
+2. **Validar conteúdo** avisa se os heróis não conseguem chegar do castelo a uma fortaleza, um baú ou um chefe.
+3. Aumente a **Versão do projeto** sempre que publicar uma mudança. Saves feitos com a versão antiga guardam uma cópia dela.
 
 ## Campanha
 
-O modelo tem duas fases, cada uma com o próprio mapa com o mesmo castelo e baú; o arquivo da campanha as ordena e dá a cada uma um título, texto de história e ouro inicial.
+Duas fases, cada uma com o próprio mapa. Os dois mapas têm o mesmo castelo e o mesmo baú. O arquivo da campanha define a ordem e o título, a história e o ouro inicial de cada fase.
 
-1. Abra o painel da campanha no editor de terreno para ordenar as fases e definir vitórias, texto de história, o que passa adiante e gatilhos.
-2. **Teste de jogo** pode começar em qualquer fase.
-3. Dependências: quando uma fase usa unidades de um plugin, adicione o projeto desse plugin em **Dependências** com uma faixa de versões como `>=1.0.0, <2.0.0`.
+1. Abra o painel da campanha no editor de terreno. Defina a ordem das fases, as vitórias, a história, o que passa de uma fase para outra e os gatilhos.
+2. **Testar** pode começar em qualquer fase.
+3. Se uma fase usa unidades de um plugin, adicione o projeto desse plugin em **Dependências**, com uma faixa de versões como `>=1.0.0, <2.0.0`.
 
 ## Missão de reino (fase única: instruções, recompensas, ondas, chefe)
 
-O modelo é uma fase de reino com um briefing, uma cidade, um covil, as bandeiras de Explorar, Matar e Defender da coroa, duas ondas anunciadas, um chefe com nome e um achado opcional. Desmonte-o fase por fase no painel da campanha e depois siga os passos comuns.
+Uma fase de reino com instruções, uma cidade, um covil, as bandeiras “Explorar”, “Matar” e “Defender” da coroa, duas ondas anunciadas, um chefe nomeado e um achado opcional. Abra-a no painel da campanha e siga os passos comuns.
 
-## Plug-in
+## Plugin
 
-O modelo tem uma classe de herói, um inimigo, uma construção que recruta a classe, uma fortaleza que envia o inimigo, uma habilidade, uma pesquisa, um evento, um chefe com nome, uma aparência de tile e um arquivo de idioma inglês, tudo no espaço de nomes do próprio projeto.
+O modelo tem uma classe de herói, um inimigo, uma construção que recruta a classe, uma fortaleza que envia o inimigo, uma habilidade, uma pesquisa, um evento, um chefe nomeado, uma aparência de terreno e um arquivo de idioma em inglês. Tudo usa o namespace do próprio projeto.
 
-1. Edite na aba **Objetos**. A barra escolhe um tipo; cada definição aparece com o nome e a imagem que o jogo lhe daria, e a selecionada é pré-visualizada (um andarilho anda). **Novo…** adiciona uma pelo que ela se baseia e pelo nome; a imagem e o som são escolhidos ou importados nas próprias linhas dela; o formulário de propriedades deixa em cinza os valores vindos da definição base e marca na hora um valor fora dos limites do jogo. **Avançado** mostra a linha que adiciona por ID e o JSON da definição. O nome é dado em cada idioma do plugin, nas linhas abaixo dele (**Adicionar idioma** dá outro ao plugin); um caminho do castelo tem tabelas para seus efeitos e suas especialidades, e linhas para seus outros textos.
-2. Recursos: a aba **Recursos** aceita arquivos de imagem soltos nela e compara cada um com os limites de tamanho e memória. A aparência de tile do modelo usa `preview.png` como imagem de exemplo; troque-a ali.
-3. Substituições: **Copiar do jogo…** adiciona uma cópia completa de um personagem do jogo com o seu próprio ID, que substitui o original onde ele é usado. Uma definição com um ID embutido (por exemplo `SLIME` com base `SLIME`) muda o slime do próprio jogo enquanto o plugin está ligado; **Perfis de conteúdo** mostra qual substituição vale.
-4. Versões: **Versão do projeto** é a versão do próprio projeto; **Versões de jogos suportadas** é a faixa de versões do jogo que ele aceita (`*` para qualquer uma).
+1. Edite na aba **Objetos**.
+   - Escolha um tipo na barra. As definições aparecem com o nome e a imagem que o jogo dá a elas, e a selecionada tem uma prévia.
+   - **Novo…** adiciona uma definição: escolha em que ela se baseia e dê um nome.
+   - Escolha ou importe a arte e o som nas linhas da própria definição.
+   - No formulário de propriedades, os valores em cinza vêm da definição base. Um valor fora dos limites do jogo é marcado na hora.
+   - Cada idioma do plugin tem uma linha embaixo do nome. **Adicionar idioma** adiciona um idioma ao plugin.
+   - Um caminho do castelo tem tabelas para os efeitos e as especialidades, e linhas para os outros textos.
+   - **Avançado** mostra a linha para adicionar por ID e o JSON da definição.
+2. Solte arquivos de imagem na aba **Recursos**. Cada um é comparado com os limites de tamanho e memória. A aparência de terreno do modelo usa `preview.png` como sprite de exemplo. Troque-a ali.
+3. Substitua o conteúdo do próprio jogo, se precisar.
+   - **Copiar do jogo…** adiciona uma cópia completa de um personagem do jogo com o ID original. Sua cópia toma o lugar do original onde ele for usado.
+   - Uma definição com um ID do jogo (por exemplo, `SLIME` com base `SLIME`) muda o slime do próprio jogo enquanto o plugin está ligado.
+   - **Perfis de conteúdo** mostra a substituição de qual plugin vale.
+4. Defina as versões. **Versão do projeto** é a do próprio projeto. **Versões do jogo compatíveis** é a faixa de versões do jogo que ele aceita (`*` para qualquer uma).
 
 ## Tutorial de chefes (plugin + campanha de duas fases)
 
-O modelo é uma pasta com um plugin e uma campanha de duas fases que o exige; a segunda fase é vencida derrotando o chefe com nome do plugin.
+Uma pasta com um plugin e uma campanha de duas fases que o exige. Você vence a segunda fase ao derrotar o chefe nomeado do plugin.
 
-1. As **Dependências** da campanha citam o projeto e a versão do plugin, então um teste leva o plugin junto.
-2. Publique primeiro o plugin e depois a campanha: a janela de publicação sugere o item da Oficina do plugin como item necessário.
-3. Aumente a **Versão do projeto** do plugin a cada mudança; mantenha a faixa da campanha larga o bastante para aceitá-la.
+1. As **Dependências** da campanha indicam o projeto e a versão do plugin, então um teste também o carrega.
+2. Publique primeiro o plugin e depois a campanha. A janela de publicação sugere o item da Oficina do plugin como item necessário.
+3. Aumente a **Versão do projeto** do plugin a cada mudança. A faixa de versões da campanha precisa ser larga o bastante para aceitá-la.
 
 ## Dados opcionais de ruínas
 
-Um mapa ou uma fase de campanha pode ter até dois sítios de relíquia, feitos no editor de relíquias (**Ramificações de relíquias**): cada um é um farol antigo, uma tumba selada ou uma estação perdida, posto sobre uma construção já colocada no mapa. Um sítio oferece no máximo duas decisões entre as suas opções fixas; qualquer outra coisa é recusada. Descobrir não cobra nem inicia um prazo. As partidas salvas guardam escolhas aceitas, custos, reembolsos e recompensas únicas.
+Um mapa ou uma fase de campanha pode ter até duas ruínas. Defina-as no editor de ruínas (**Opções das ruínas**).
+
+- Uma ruína é um farol antigo, uma tumba selada ou uma estação perdida, posta em uma construção que já está no mapa.
+- Cada ruína oferece no máximo duas decisões, tiradas das opções fixas dela. Qualquer outra coisa é recusada.
+- Achar uma ruína não custa nada e não inicia prazo.
 
 ## Logística goblin opcional
 
-Um mapa ou uma fase de campanha pode ligar a expansão de covis dos goblins para até quatro das suas tendas goblin. O transportador precisa chegar e um trabalhador vivo construir no local. Comboios, escoltas, defensores e ataques dividem orçamento finito: no máximo quatro ciclos e 64 novas unidades por origem. Perder o posto atrasa e enfraquece ataques que ainda não saíram; destruir a base interrompe a produção sem apagar sobreviventes nem postos opcionais. Postos não acrescentam bases obrigatórias à vitória. Uma tenda deixada de fora mantém seus ataques de sempre. Transportadores carregam caixas próprias, com animações e sons exclusivos, e só aparecem em comboios designados. Após reconhecimento, ofereça recompensa pelo transportador em movimento. Matá-lo cancela essa carga e atrasa a produção; escoltas sobreviventes ficam no combate. Carga e recompensa são liquidadas uma vez; cancelar segue as regras normais de reembolso. Os postos têm andaimes, coberturas de suprimentos concluídas e destroços próprios. Um trabalhador vivo constrói o local atacável; inacabado, ele não gera novos defensores. Destruí-lo atrasa ataques não iniciados e leva a reunião à base principal. Destruir a base para a produção, mas preserva sobreviventes e postos isolados. Cada origem conserva no máximo uma ruína decorativa, sem defensores ou objetivos de vitória adicionais.
+Um mapa ou uma fase de campanha pode deixar até quatro dos seus Acampamentos Goblin construírem postos avançados. Um acampamento que você deixa de fora ataca como sempre.
 
-O formulário Expansão de covis serve para mapas e campanhas: escolha até quatro tendas goblin, tempos de proteção, preparação, entrega, construção, reunião e espera, ciclos, orçamento compartilhado, escoltas e oito retângulos proibidos por origem. Tempos em segundos de jogo, em passos de 0,2. Aplicar atualiza o rascunho; cancelar preserva os valores. Esvaziar as origens do mapa desativa a expansão. Desativar explicitamente no nível prevalece sobre o mapa; caso contrário uma lista vazia herda seus ajustes. Origens duplicadas ou ausentes e áreas fora do mapa são rejeitadas antes de salvar.
+O que os goblins fazem:
 
-O limite compartilhado de postos do mapa vai de um a quatro. Um comboio para um novo local reserva a vaga antes de sair; ao atingir o limite, outras origens esperam sem emitir unidades ou acumular ataques. Um posto órfão vivo ocupa sua vaga até ser destruído.
+- Um transportador de suprimentos e a escolta dele andam até o local. A obra começa quando o transportador chega e precisa de um trabalhador vivo.
+- Comboios, escoltas, defensores e ataques dividem um só limite: no máximo quatro ciclos e 64 unidades novas por origem.
+- O jogador pode pôr uma recompensa “Matar” em um transportador que já avistou. Matá-lo cancela essa carga e atrasa a produção. A escolta continua lutando.
+- Um posto pode ser atacado durante a obra. Ele não tem defensores novos até ficar pronto.
+- Destruir um posto atrasa e enfraquece os ataques que ainda não partiram. Eles voltam a se reunir no covil principal.
+- Destruir o covil principal para a produção. As unidades vivas e os postos ficam.
+- Os postos e os destroços deles não contam para a vitória.
 
-Em habilidades anunciadas de monstros e chefes, um alcance de conjuração opcional (1–32 casas) seleciona o alvo; o raio continua sendo a área de impacto. Um conjurador morto cancela seu aviso.
+Configure isso no formulário **Expansão de covis**, no editor de mapas ou de campanhas:
 
-A camada de informações de suprimentos inimigos só mostra pontos e locais observados. Produção, vida, tesouro e defensores da base, etapa/progresso do posto e posições do comboio guardam horários separados. Fora da visão mantêm o último valor; construção ou destruição oculta não muda a imagem conhecida. Reconhecer novamente atualiza os dados. A rota guarda até dezesseis pontos observados. Avisos não duplicam após carregar e o briefing explica quatro estratégias contra orçamento finito.
+- Escolha até quatro Acampamentos Goblin que já estão no mapa.
+- Defina os tempos de proteção, preparação, entrega, construção, reunião e espera, em segundos de jogo e passos de 0,2.
+- Defina os ciclos, o limite compartilhado de unidades e as escoltas.
+- Marque até oito retângulos proibidos por origem.
+- Defina o limite de postos do mapa, de um a quatro. Um comboio ocupa uma vaga antes de partir, e o posto fica com ela até ser destruído. Sem vaga livre, as outras origens esperam e não enviam unidades.
+- Limpe todas as origens de um mapa para desligar a expansão.
+- Uma fase de campanha pode desligar a expansão mesmo que o mapa dela a use. Se não desligar e a lista dela estiver vazia, valem os ajustes do mapa.
+- Origens repetidas ou ausentes e retângulos fora do mapa são recusados antes de salvar.
 
-O jogo livre oferece expansão finita das tendas goblins, desligada por padrão. Partidas mistas ou de goblins reservam uma das vagas escolhidas para uma tenda e vinculam até quatro tendas existentes, sem aumentar o total de covis. Outras raças não recebem fontes extras. Campanhas usam a configuração do autor.
+Uma habilidade com aviso, de um monstro ou chefe, pode ter um alcance (1–32 casas) para escolher o alvo. O raio continua sendo a área atingida. Se o conjurador morre, o aviso é cancelado.
 
-Andaime, depósito e ruína têm silhuetas distintas e tecido animado, parado com movimento reduzido. O mensageiro martela apenas durante trabalho real. Descoberta de comboio e observação de obra, conclusão e ruína têm ícones e sons próprios; mudanças ocultas e carregar não repetem avisos. Formulários compactos e painel de informações permitem rolagem, também pelo teclado no painel.
+A camada do mapa **Informações de suprimentos inimigos** mostra os covis, postos, comboios e rotas como o reino os viu pela última vez, com no máximo dezesseis pontos por rota. Explorar de novo atualiza tudo.
+
+No Modo Sandbox, **Goblins erguem postos avançados** vem ligado. As campanhas usam os próprios ajustes.
 
 ## O que um modelo nunca tem
 
-Um modelo não tem nenhum ID real de item da Oficina, nenhuma conta da Steam e nenhum caminho absoluto: os IDs de projeto são criados novos no seu computador e cada arquivo é nomeado em relação ao projeto.
+Um modelo não tem ID real de item da Oficina, conta do Steam nem caminho absoluto. O seu computador cria o ID do projeto, e os nomes dos arquivos são relativos ao projeto.
 
 ## Leia também
 

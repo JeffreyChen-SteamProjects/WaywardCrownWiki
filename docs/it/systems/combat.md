@@ -5,11 +5,7 @@ description: "C’è una via di fuga?"
 
 ## C’è una via di fuga?
 
-1. Temperamento, velocità e vie di fuga influenzano la furia. Gli eroi furiosi non fuggono. Proteggi i novizi per decreto.
-
-2. Gli eroi che combattono fianco a fianco si ricordano l'uno dell'altro. Controlla il pannello di un eroe per vederne i compagni e lo stato; i compagni si guardano le spalle.
-
-3. Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia.
+Guarda la portata e la velocità del nemico, poi la strada di casa. Un secondo gruppo di mostri lì può tagliare fuori i tuoi eroi. I maghi colpiscono da lontano ma hanno pochi PV. Assicurati che con loro ci siano eroi da mischia.
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
@@ -17,71 +13,81 @@ description: "C’è una via di fuga?"
 
 </nav>
 
+- Prima di una caccia apri il pannello della taglia per vedere chi si è radunato e le probabilità.
+- Un eroe ferito può infuriarsi. Beve ancora pozioni, ma non si ritira più.
+
 ## Calcolo dei danni
 
 ### Difesa
 
-Danno subito = il danno meno la DEF del bersaglio, ma sempre almeno 1
+Danno subito = il danno meno la DIF del bersaglio, ma sempre almeno 1.
 
 ## Sistema di proiettili
 
-Ogni unità che combatte a distanza scaglia un proiettile tutto suo, così un colpo si riconosce da ciò che vola. Le altre classi combattono in mischia anche se arrivano a 3 caselle:
+Questi eroi e mostri tirano a distanza. Tutti gli altri eroi combattono in mischia, anche con una portata di 3 caselle. Tirano anche alcuni altri mostri: è scritto nei loro dettagli.
 
 | Classe | Tipo di proiettile |
-|--------|-------------------|
+|--------|--------------------|
 | Ranger | Freccia |
 | Battistrada | Giavellotto |
 | Guardia delle Strade | Dardo di balestra |
 | Mago | Palla di fuoco |
 | Adepto | Scheggia di luce |
+| Alchimista | Dardo |
+| Druido | Seme spinoso |
 | Arciere goblin (nemico) | Freccia rozza |
 | Cultista oscuro (nemico) | Globo oscuro |
 | Drago (nemico) | Vampata di fuoco |
 
-I proiettili volano verso il bersaglio dopo essere stati lanciati e infliggono danni all'impatto. Ognuno è disegnato secondo la direzione in cui vola: quello che risale la mappa si vede da dietro, quello che la attraversa si vede di lato.
-
 ## Torre di frecce
 
-La Torre di frecce è un edificio difensivo automatizzato:
+Una Torre di frecce attacca da sola il nemico più vicino a portata.
 
 | Proprietà | Valore |
 |-----------|--------|
-| Raggio d'attacco | 20 caselle |
+| Portata d'attacco | 20 caselle, 2 in più per ogni livello oltre l'1 |
 | Danno base | 16 + 8 × (Lv − 1) |
-| Scalatura del potenziamento | Aumenta con il livello |
-
-Le Torri di frecce attaccano automaticamente il nemico più vicino nel raggio d'azione.
 
 ## Ricompense in esperienza
 
 | Fonte | XP |
 |-------|-----|
-| Per colpo (a goccia) | 1/5 degli XP per uccisione |
-| Uccisione Slime | 10 XP |
-| Uccisione Goblin | 25 XP |
-| Uccisione Scheletro | 40 XP |
-| Uccisione Zombie | 60 XP |
-| Uccisione Drago | 150 XP |
-
-:::note[XP a goccia]
-Ogni volta che un eroe colpisce un nemico — sia in mischia che con un proiettile — riceve 1/5 degli XP per uccisione di quel nemico. Questo garantisce che gli eroi guadagnino esperienza anche senza sferrare il colpo finale.
-:::
+| Ogni colpo, in mischia o a distanza | 1/5 degli XP dell'uccisione |
+| Uccisione di uno Slime | 10 XP |
+| Uccisione di un Goblin | 25 XP |
+| Uccisione di uno Scheletro | 40 XP |
+| Uccisione di uno Zombie | 60 XP |
+| Uccisione di un Drago | 150 XP |
 
 ## IA di combattimento
 
 ### Priorità dei bersagli nemici
 
-1. Eroi in combattimento (non pacifisti)
-2. Costruttori (pacifisti)
-3. Edifici minacciosi come le Torri di frecce
-4. Castello
+1. Eroi che stanno combattendo
+2. Costruttori
+3. Edifici che attaccano, come le Torri di frecce
+4. Il castello
 5. Altri edifici
 
-Il veleno conserva durata residua, prossimo danno e attribuzione della morte nei salvataggi. Il veleno del ladro si purifica con altare o bagni senza rimuovere scudi. Dopo la resistenza base del boss, i controlli ripetuti in una finestra fissa di 10 secondi durano il 100%, 50% e 25%; i tentativi successivi sono inefficaci fino alla fine. Una riapplicazione più breve non abbrevia il controllo esistente e i tentativi non rimandano il ripristino. I nemici ordinari non ottengono questa immunità.
+## Veleno ed effetti di controllo
 
-Le missioni consentono fino a otto fasi ordinate con obiettivi obbligatori e facoltativi. Fasi completate e risultati facoltativi si salvano; fallire un extra non impedisce la vittoria di base. Nemici e fortezze designati devono morire davvero: rimuovere un bersaglio vivo non completa nulla. La protezione segue l’unità o edificio alleato originale fino alla fine, senza sostituti. Gli autori possono usare fama, ondate finite e liste di bersagli; riferimenti mancanti sono rifiutati prima di giocare.
+- Un Altare della purificazione o i Bagni tolgono il veleno, anche quello di un Ladro. Gli scudi restano.
+- I boss resistono a rallentamenti, silenzi e altri effetti di controllo. Se li ripeti entro 10 secondi, il secondo dura il 50% e il terzo il 25%. Poi non funzionano più finché non finiscono i 10 secondi.
+- Un effetto più breve non accorcia mai uno più lungo.
 
-**Alchimista · Gilda degli alchimisti** — 230 Oro, HP 750, Lv.2 → 320, Lv.3 → 480. Gittata 8 caselle. Prima rimuove solo il veleno dagli alleati. Veleno in raggio 2, fino a 8 nemici per 5s a 4 PV/s. Massimo 6 fiale, 30 monete ciascuna al mercato o in gilda. Veleno sui boss limitato; senza scorte usa aghi.
+## Fasi della missione
+
+- Una missione può avere fino a otto fasi, da giocare in ordine. Ognuna ha obiettivi obbligatori e facoltativi.
+- Puoi fallire un obiettivo facoltativo e vincere lo stesso.
+- Un nemico o una roccaforte indicati in un obiettivo vanno uccisi o distrutti. Se spariscono in un altro modo, non conta.
+- Se devi proteggere qualcuno o qualcosa, deve resistere fino alla fine della missione. Un sostituto non conta.
+
+## Alchimista
+
+- La **Gilda degli alchimisti** costa 230 oro e ha 750 PV. Il Lv.2 costa 320 oro, il Lv.3 480.
+- Gli Alchimisti lanciano fino a 8 caselle. Se un alleato è avvelenato lanciano prima un antidoto, che toglie solo il veleno.
+- Una fiala di veleno colpisce fino a 8 nemici entro 2 caselle: 4 PV al secondo per 5 secondi. I boss subiscono danni limitati.
+- Portano fino a 6 fiale, 30 oro l'una al mercato o in gilda. Finite le fiale, lanciano dardi.
 
 ## Continua a leggere
 

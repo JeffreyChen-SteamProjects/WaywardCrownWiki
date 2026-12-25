@@ -5,11 +5,7 @@ description: "Perché nessuno accetta la taglia?"
 
 ## Perché nessuno accetta la taglia?
 
-1. Piazza una bandiera di taglia per fissare il tuo prezzo. Apri il pannello Taglie, clicca Piazza taglia, poi clicca una casella, un nemico o un accampamento sulla mappa. Gli eroi decidono da sé se l'oro vale il rischio; seleziona la bandiera per vedere chi l'accetta e perché gli altri rifiutano.
-
-2. Nessuno ha ancora accettato la tua taglia. Seleziona la bandiera per vedere cosa serve a ciascun eroe e quale ricompensa lo convincerebbe.
-
-3. Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia.
+Seleziona la bandiera: mostra perché ogni eroe rifiuta. Se la paga è troppo bassa, aumentala. Se nessuno vuole andare da solo, aspetta che altri eroi abbiano riposato. Per proteggere una Stazione commerciale, metti la bandiera «Difendi» proprio sull'edificio. Vicino a un pericolo metti una bandiera «Avviso»: tiene lontani gli eroi nuovi.
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
@@ -17,87 +13,89 @@ description: "Perché nessuno accetta la taglia?"
 
 </nav>
 
-**Esplora** → **Uccidi** · Difendi · Avviso · Soccorri
+1. Apri il pannello Taglie, clicca **Piazza taglia**, poi una casella, un nemico o un accampamento.
+
+2. Gli eroi decidono da soli. Seleziona la bandiera per vedere chi ci andrà, cosa vogliono gli altri e quale ricompensa li convincerebbe.
+
+3. Con l'Ordine di caccia, nella pagina Regno, più eroi accettano le taglie «Uccidi».
 
 ## Tipi di taglie
 
-| Tipo | Ricompensa predefinita | Pericolo | Fama | Effetto |
-|------|----------------------|----------|------|---------|
-| **Esplorazione** | 200g | 0,2 | 0,3 | Gli eroi viaggiano verso la posizione obiettivo, rivelando la nebbia di guerra lungo il percorso; la bandiera deve trovarsi in un punto raggiungibile a piedi |
-| **Eliminazione** | 200g | 0,8 | 0,9 | Elimina un bersaglio designato (nemico o Roccaforte nemica) |
-| **Difesa** | 200g | 0,5 | 0,6 | Pattuglia intorno all'edificio obiettivo fino allo scadere del timer |
-| **Avviso** | Costo di 50g | — | — | Segna un punto come zona vietata: non viene mai accettato né pagato; gli eroi sotto il livello 8 si tengono lontani da tutto ciò che si trova entro 25 caselle |
-| **Soccorri** | — | — | — | Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia. |
+| Tipo | Ricompensa predefinita | Pericolo | Prestigio | Effetto |
+|------|------------------------|----------|-----------|---------|
+| **Esplora** | 200 oro | 0,2 | 0,3 | Un eroe va a piedi in quel punto e toglie la nebbia lungo la strada. Il punto deve essere raggiungibile a piedi |
+| **Uccidi** | 200 oro | 0,8 | 0,9 | Gli eroi uccidono il nemico o distruggono la roccaforte nemica che hai cliccato |
+| **Difendi** | 200 oro | 0,5 | 0,6 | Gli eroi pattugliano intorno all'edificio finché il tempo non scade |
+| **Avviso** | Costa 50 oro | — | — | Gli eroi sotto il livello 8 stanno ad almeno 25 caselle di distanza. Nessuno la accetta e nessuno viene pagato |
+| **Soccorri** | 200 oro | 0,6 | 0,7 | Gli eroi scortano a casa un esattore o una carovana |
 
 ### Piazzare, aumentare e annullare
 
-- Una taglia di eliminazione va piazzata su un nemico o su una Roccaforte nemica, e una taglia di difesa su uno dei tuoi edifici o sul Castello
-- La ricompensa di una taglia già pubblicata può essere aumentata di +100g o +500g
-- L'annullamento rimborsa la ricompensa, tranne per una taglia di difesa la cui guardia è iniziata
+- «Uccidi» va su un nemico o una roccaforte nemica, «Difendi» su un tuo edificio o sul castello, «Soccorri» su un esattore o una carovana. Con un doppio clic su un esattore o una carovana metti una taglia «Soccorri».
+- Il pannello mostra quanto paghi adesso. Punta la mappa per vedere il bersaglio della bandiera. Se ce n'è più di uno, cliccando appare un elenco. Con gli incantesimi funziona allo stesso modo.
+- Puoi aumentare la ricompensa di 100 o 500 oro.
+- Puoi impostare una scadenza di 1, 3 o 5 minuti. Quando scade, l'oro non pagato torna al tesoro.
+- Per annullare, fai clic destro sulla bandiera o usa il pulsante nel suo pannello. Tutti e due mostrano quanto oro riavrai.
+- Riavrai tutta la ricompensa, tranne in due casi. Se degli eroi sono già in viaggio, si dividono un decimo. Se la guardia di una taglia «Difendi» è già iniziata, non riavrai niente.
+- Riavrai la ricompensa anche se il bersaglio non c'è più e non c'è nessuno da pagare.
 
 ## Consigli strategici
 
-1. **Inizia con le taglie di esplorazione** — devi dissipare la nebbia di guerra per localizzare nemici e risorse
-2. **Piazza taglie di eliminazione vicino alle Roccaforti nemiche** — guida gli eroi a distruggere le minacce
-3. **Piazza taglie di difesa vicino agli edifici importanti** — le accettano gli altri eroi; le Guardie vi pattugliano già senza taglia
-4. **Regola le ricompense in base alla personalità degli eroi** — non devi pagare troppo per ogni taglia
+1. **Inizia con le taglie «Esplora».** Prima devi trovare nemici e risorse.
+2. **Metti taglie «Uccidi» sulle roccaforti nemiche** per eliminarle.
+3. **Metti taglie «Difendi» sugli edifici importanti.** Le Guardie ci pattugliano comunque: la taglia fa venire altri eroi.
+4. **Non pagare troppo.** Alcuni eroi si accontentano di meno.
 
 ## Come gli eroi scelgono le taglie
 
-Gli eroi calcolano l'attrattiva in base alla loro **personalità** e agli **attributi della taglia**:
+- La ricompensa e il prestigio rendono una taglia più attraente. Per le taglie «Esplora» conta anche la curiosità dell'eroe.
+- Il pericolo, la distanza e i pochi PV la rendono meno attraente.
+- Un eroe avido guarda di più la ricompensa, uno prudente di più il pericolo.
+- Più alto è il livello dell'eroe, meno contano ricompensa e distanza.
+- Un eroe rifiuta sempre una ricompensa più bassa del suo livello × 10 oro.
+- Gli eroi sotto il livello 8 rifiutano le taglie nella zona di una bandiera «Avviso».
 
-- **La ricompensa**, pesata dall'avidità dell'eroe
-- **La fama**, pesata dalla sua gloria
-- **Il pericolo**, pesato dalla sua prudenza, che sottrae
-- **Un bonus per l'esplorazione**, pesato dalla sua curiosità
-- **La distanza**, che sottrae
-- **La salute bassa**, che sottrae
-
-Ricompense e distanza sono scalate in base al livello dell'eroe, e alcune taglie vengono rifiutate subito (una ricompensa inferiore a livello × 20 oro, un segnalino Avviso o una taglia all'interno di una zona di avviso per gli eroi sotto il livello 8). Quanto conta ciascuna parte si trova nella pagina [Eroi](adventurers.md).
+I numeri esatti sono nella pagina [Eroi](adventurers.md).
 
 :::tip[Consigli pratici]
-- I **Ranger** hanno alta curiosità e sono i più adatti per le taglie di esplorazione
-- I **Guerrieri** hanno alta gloria e sono i più adatti per le taglie di eliminazione
-- Le **Guardie** non accettano mai taglie: pattugliano i tuoi edifici e accorrono verso quello attaccato
-- Aumentare la ricompensa può persuadere gli eroi riluttanti ad accettare una taglia
+- I **Ranger** sono curiosi. Amano le taglie «Esplora».
+- I **Guerrieri** cercano gloria. Amano le taglie «Uccidi».
+- Le **Guardie** non accettano mai taglie. Pattugliano i tuoi edifici e corrono verso quello sotto attacco.
 :::
 
 ## Meccaniche della taglia di difesa
 
-Le taglie di difesa richiedono agli eroi di **pattugliare continuamente** vicino al bersaglio:
-
-| Impostazione | Valore |
-|-------------|--------|
-| Tempo di pattuglia richiesto | 12 secondi |
-
-Dopo aver accettato una taglia di difesa, l'eroe pattuglia avanti e indietro vicino al bersaglio. Una volta accumulato abbastanza tempo di pattuglia, la taglia viene completata: gli eroi al loro posto si dividono la ricompensa, e ciascuno guadagna 25 XP se durante la guardia un nemico è arrivato a vista.
+- Gli eroi vanno avanti e indietro vicino all'edificio. Dopo 12 secondi di pattuglia la taglia è completata.
+- Gli eroi di guardia si dividono la ricompensa. Se hanno visto un nemico, ognuno riceve anche 25 XP.
 
 ## Meccaniche della taglia di eliminazione
 
-Le taglie di eliminazione designano un **bersaglio specifico**:
+- La taglia è completata quando il bersaglio è morto. Gli eroi che l'hanno accettata e sono entro 20 caselle si dividono la ricompensa in parti uguali e ricevono 30 XP ciascuno. I tratti non aumentano la ricompensa.
+- Contro una roccaforte nemica gli eroi prima si radunano a circa 22 caselle, dal lato del castello. Attaccano insieme quando ne sono arrivati 2–5 (di più per una roccaforte più grande), o dopo 24 secondi.
+- Il gruppo prende un eroe in più di quelli che servono, non di più.
+- Gli eroi con poche pozioni prima ne comprano, se possono.
+- Un eroe rimasto solo continua solo se ha abbastanza coraggio. Altrimenti lascia la taglia.
+- Se tutto il gruppo muore o torna a casa, se ne raduna un altro.
+- Il pannello della bandiera mostra chi è arrivato, quanto aspetteranno e le probabilità stimate.
 
-- Può essere un nemico specifico
-- Può essere una Roccaforte nemica
+## Meccaniche della taglia di soccorso
 
-Una volta eliminato il bersaglio, la taglia viene completata automaticamente. Gli eroi che hanno accettato la taglia daranno priorità al viaggio verso la posizione del bersaglio.
-
-- La ricompensa viene divisa equamente tra gli eroi che detengono la taglia entro 20 caselle dal bersaglio, e ciascuno di loro guadagna 30 XP; nessun tratto la aumenta
-- Contro una Roccaforte nemica, gli eroi si radunano prima a circa 22 caselle di distanza sul lato del Castello e attaccano insieme quando ne sono arrivati 2–5 (in base alla dimensione della roccaforte), oppure 24 secondi dopo che il primo eroe ha accettato la taglia
+- La bandiera segue l'esattore o la carovana. Gli eroi che la accettano gli camminano accanto.
+- Con una scorta, l'esattore o la carovana non scappa più dai mostri. Va avanti mentre gli eroi combattono.
+- Gli eroi che gli stanno accanto vengono pagati quando arriva al castello (una carovana anche quando arriva alla sua Stazione commerciale). Devono averlo scortato per almeno 4 secondi lungo la strada e non devono esserci mostri entro 8 caselle.
+- Si dividono la ricompensa in parti uguali. Aspettare accanto a chi non è ancora partito non conta.
+- Se viene ucciso, riavrai la ricompensa.
 
 ## Regole delle taglie
 
-La ricompensa resta nella taglia dal momento dell'affissione:
-
-- **Scadenza**: una taglia può essere affissa con una scadenza di 1, 3 o 5 minuti. Quando passa, la ricompensa non pagata torna al tesoro.
-- **Rimborsi**: annullare restituisce la ricompensa, tranne per una taglia di difesa la cui guardia è iniziata. Anche una taglia il cui bersaglio non c'è più e senza nessuno da pagare la restituisce. Una bandiera si rimuove dal suo menu del clic destro sulla mappa o, una volta selezionata, con il pulsante del suo pannello; entrambi dicono che cosa torna indietro. Se degli eroi sono già in cammino verso una taglia annullata, un decimo di ciò che torna va a loro per la strada fatta, in parti uguali.
-- **Chi viene pagato**: una taglia di esplorazione paga l'eroe che la raggiunge; una di caccia è divisa in parti uguali tra chi l'ha accettata ed è vicino all'uccisione; una di difesa tra chi è al suo posto. Un eroe morto non viene mai pagato. Un eroe vicino al lavoro che negli ultimi 30 secondi ha curato, protetto o coperto un altro riceve una parte accanto a loro.
-- **La fama richiede lavoro**: l'oro viene sempre pagato, ma fama ed esperienza arrivano solo per un terreno inesplorato al momento dell'affissione, un'uccisione o una guardia durante la quale un nemico è arrivato a vista.
-- **Compagnia**: gli eroi lasciano una taglia di esplorazione che qualcuno ha già preso, contano una ricompensa divisa come la loro parte e trovano una roccaforte meno temibile quando altri si sono già fatti avanti.
-- **Spedizioni**: una taglia di caccia su una roccaforte raduna prima il gruppo in un punto di raduno dal lato del castello. Parte quando sono arrivati abbastanza eroi o dopo 24 secondi; un volontario rimasto solo prosegue solo se osa affrontare la roccaforte da solo, altrimenti rinuncia alla taglia; accetta un eroe in più rispetto al raduno e nessun altro; un eroe a corto di pozioni ne compra prima, se può; e un gruppo caduto o tornato a casa si raduna di nuovo. Il pannello della taglia mostra chi si è radunato, quanto si aspettano gli altri e le probabilità stimate.
-- **Pericolo**: le taglie di caccia, le taglie di esplorazione vicino a una roccaforte avvistata e una marcia non pagata su una roccaforte vengono valutate rispetto alla preparazione di ciascun eroe (attacco, salute, pozioni, armatura, gli eroi già sulla taglia e quanto il lavoro dista da una locanda o dal castello). Gli eroi coraggiosi accettano probabilità peggiori di quelli prudenti, e nessuna ricompensa rende più sicuro un lavoro pericoloso. Un eroe che si trattiene dice cosa gli farebbe cambiare idea (pozioni che può comprare o non può procurarsi, una locanda più vicina al lavoro, un altro eroe sulla taglia) e parte appena ce l'ha. Un eroe con una taglia combatte ciò che lo raggiunge, ma torna alla taglia prima di inseguire altro, e rinuncia a un lavoro pericoloso quando le sue probabilità crollano. Il lavoro che nessuno paga (marciare contro una roccaforte o saccheggiarla) richiede probabilità una volta e mezza migliori.
-- **Soccorso**: una taglia di soccorso si pone su un esattore o una carovana e lo segue. Gli eroi che la accettano lo raggiungono e gli restano accanto; con una scorta smette di fuggire dai mostri e prosegue il suo giro mentre loro combattono. Quando è stato scortato per 4 secondi lungo la strada e si trova al castello (una carovana: o alla sua stazione commerciale) senza mostri entro 8 caselle, la taglia viene divisa in parti uguali tra chi la detiene e gli sta accanto; aspettare accanto a uno che non è partito non conta. Dà fama ed esperienza solo se era ferito o se un mostro è arrivato a vista, e restituisce la ricompensa se viene perduto. Un doppio clic su un esattore o una carovana ne pone una.
-- **Pannello di affissione**: mostra quanto paga ora il tesoro e, puntando la mappa, quale sarebbe il bersaglio della taglia. Quando un clic potrebbe indicare più cose (mostri ammassati per una taglia di uccisione, portatori per una di soccorso, più eroi feriti sotto il puntatore per un incantesimo rivolto a un eroe), compare un elenco e la taglia o l'incantesimo va a quello scelto.
-- **Taglie concesse**: una mappa o un livello di campagna può affiggere da sé una taglia per la corona; non costa nulla al tesoro e non restituisce nulla.
+- **Chi viene pagato**: una taglia «Esplora» paga il primo eroe che arriva. Gli eroi morti non vengono mai pagati. Riceve una parte anche un eroe vicino che negli ultimi 30 secondi ha curato un altro, gli ha dato uno scudo o ha preso un colpo al suo posto.
+- **Fama e XP**: l'oro viene pagato sempre. Tu ricevi fama e gli eroi XP solo se il terreno era inesplorato quando hai messo la bandiera, se è stato ucciso qualcosa, se durante la guardia si è visto un nemico, o se chi veniva soccorso era ferito o ha visto un mostro.
+- **Compagnia**: gli eroi lasciano una taglia «Esplora» che qualcuno ha già accettato. Di una ricompensa divisa contano solo la propria parte. Una roccaforte fa meno paura quando altri hanno già accettato.
+- **Pericolo**: prima di una taglia «Uccidi», o di una «Esplora» vicino a una roccaforte, ogni eroe guarda il proprio attacco, i PV, le pozioni e l'armatura, chi altro ci va e quanto è lontana una locanda o il castello. Gli eroi coraggiosi accettano probabilità peggiori. Più oro non rende il lavoro più sicuro.
+- **Cosa manca**: un eroe che esita dice cosa gli serve, per esempio pozioni, una locanda più vicina o un altro eroe. Quando ce l'ha, parte.
+- **Lungo la strada**: un eroe combatte chi lo attacca, poi torna alla taglia. La lascia quando le probabilità diventano troppo basse.
+- **Senza taglia**: per attaccare o derubare una roccaforte gratis, un eroe vuole probabilità più alte del 50% rispetto al solito.
+- **Taglie gratuite**: alcune mappe e alcuni livelli di campagna mettono taglie al posto tuo. Non ti costano niente e non danno rimborso.
 
 ## Continua a leggere
 

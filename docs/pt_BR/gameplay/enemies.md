@@ -5,27 +5,33 @@ description: "Qual inimigo é mais perigoso?"
 
 ## Qual inimigo é mais perigoso?
 
-1. Seu reino avistou um covil. Clique em Camadas (M) para alternar sobreposições no mapa: ameaças conhecidas, abastecimento, ouro em trânsito, obras da equipe e alcance de feitiços.
-
-2. Personalidade, velocidade e rotas de fuga influenciam a fúria. Heróis furiosos não fogem. Proteja os novatos por decreto.
+Pause, clique no inimigo e veja a patente dele. Depois procure-o na tabela abaixo. O alcance de ataque diz quem acerta primeiro. A velocidade diz se um herói ferido consegue escapar. Se for um chefe, veja também de onde vêm os reforços dele.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Sistema de Combate](../systems/combat.md)  ·  [Fortalezas Inimigas](../systems/enemy-buildings.md)  ·  [Modo Campanha](../systems/campaigns.md)
+[Sistema de combate](../systems/combat.md)  ·  [Fortalezas inimigas](../systems/enemy-buildings.md)  ·  [Modo Campanha](../systems/campaigns.md)
 
 </nav>
 
+1. Clique em Camadas (M) para ver no mapa as ameaças conhecidas.
+
+2. Um herói ferido pode entrar em fúria. A personalidade, a velocidade e as rotas de fuga decidem. Um herói furioso toma poções, mas não recua. Os heróis também não recuam quando a casa deles é atacada. Em Reino, você pode publicar um decreto que protege os novatos.
+
 ## Desafios de chefe
 
-| № | Níveis | Conselho |
+| № | Fases | Conselho |
 | --- | --- | --- |
-| 1 | **Acampamento de Guerra do Chefe Presa-Rangente** | Ele lança guardas à frente, prepara um golpe largo telegrafado e se reagrupa para uma investida desesperada abaixo de um terço da vida. Desbaste a escolta com torres ou quebre a carga dele contra escudos. |
-| 2 | **Depressão do Escorpião das Dunas** | Sua carapaça ignora golpes leves com a vida cheia. Abaixo de dois terços, envenena a areia e emerge do subsolo ao lado dos heróis (até três vezes); abaixo de um terço, investe após um aviso. Mantenha curandeiros por perto e saia do veneno. |
-| 3 | **Pico do Tirano das Cinzas** | Seu sopro calcina o chão à frente. Abaixo de dois terços, bloqueia passagens com fogo e convoca guardas do santuário sectário próximo: arrase o santuário para cortar o reforço. Abaixo de um terço, sua armadura racha. |
+| 1 | **Acampamento de Guerra do Chefe Presa-Rangente** | Ele manda guardas na frente, e o golpe largo dele avisa antes. Abaixo de um terço da vida, ele faz um último ataque. Reduza a guarda dele com torres ou segure-o com escudos. |
+| 2 | **Baixada do Escorpião das Dunas** | Com a vida cheia, a carapaça segura os golpes leves. Abaixo de dois terços, ele envenena a areia e sai do chão ao lado dos heróis, até três vezes. Abaixo de um terço, ele investe depois de um aviso. Mantenha os curandeiros por perto e fique longe do veneno. |
+| 3 | **Pico do Tirano das Cinzas** | O sopro dele queima o chão à frente. Abaixo de dois terços, ele fecha passagens com fogo e chama guardas do Santuário Sombrio ali perto. Destrua o santuário para acabar com eles. Abaixo de um terço, a armadura dele racha. |
 
-## Tipos de Inimigos
+- O Presa-Rangente chama seis guardas por vez: um piqueiro, um porta-escudo, um arqueiro goblin, um xamã goblin, um sapador e uma besta de cerco. Ele pode chamar doze ao todo, ou vinte e quatro enquanto a Fortaleza Goblin dele estiver de pé, então destrua-a primeiro. Os guardas continuam lutando depois que ele morre
+- O golpe largo dele avisa por 2,4s e atinge um raio de 3 casas. Abaixo de um terço da vida, ele chama mais dois arqueiros
+- O Escorpião das Dunas desenterra quatro escorpiões venenosos por vez, doze ao todo. Leve antídotos e mantenha os heróis de longo alcance longe dos buracos
 
-| Inimigo | HP | ATK | DEF | Velocidade | XP | Ouro | Alcance de Ataque | Visão | Terreno de Surgimento | Nível de Perigo | Medo |
+## Tipos de inimigos
+
+| Inimigo | PV | ATQ | DEF | Velocidade | XP | Ouro | Alcance de Ataque | Visão | Terreno de Surgimento | Nível de Perigo | Medo |
 |---------|-----|-----|-----|------------|-----|------|-------------------|-------|----------------------|-----------------|------|
 | **Slime** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Floresta | 1 | 2 |
 | **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Montanha | 2 | 3 |
@@ -68,139 +74,128 @@ description: "Qual inimigo é mais perigoso?"
 | **Horror abissal** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Basalto | 8 | 15 |
 | **Guardião das profundezas** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Basalto | 9 | 20 |
 
-**A hoste**: quatro inimigos lutam como linha e como tropa de cerco. O golpe de um Piqueiro segura por um momento o herói atingido. Um Porta-escudo ergue de vez em quando um escudo sobre si e os monstros ao lado. Um Sapador planta uma carga que é marcada no chão antes de explodir (nunca explode se ele cair antes) e atinge construções três vezes mais forte. Uma Besta de cerco é lenta, difícil de derrubar e atinge construções quatro vezes mais forte.
+Um alcance de ataque de 3 quer dizer que o inimigo luta de perto. Qualquer valor maior é ataque à distância.
 
-Dragão, Arqueiro goblin, Cultista sombrio, Cuspidor de veneno, Vinculador de maldições — disparam projéteis próprios; os outros tipos comuns lutam a até 3 casas.
+Um inimigo age a cada 0,8 segundo: é um turno. A velocidade decide quantas vezes ele dá um passo:
 
-Um inimigo tem a sua vez a cada 0,8 segundo. A velocidade lhe dá um passo a cada 3 ÷ velocidade turnos, arredondado para baixo (no mínimo 1), e todo inimigo anda ainda três décimos mais rápido: essa espera é dividida por 1.3, a fração passa para os passos seguintes e nunca fica abaixo de um turno. Assim, há um passo por turno com velocidade 1.6 ou mais, cerca de dois passos em 3 turnos com 1.1–1.4, cerca de três em 7 com 0.8–1.0, mais ou menos um a cada 3 turnos para o Troll e um a cada 4 ou 5 com 0.5–0.6.
+- 1.6 ou mais: um passo por turno
+- 1.1–1.5: cerca de dois passos em 3 turnos
+- 0.8–1.0: cerca de três passos em 7 turnos
+- 0.65–0.7: cerca de um passo em 3 turnos
+- 0.6 ou menos: cerca de um passo em 4 ou 5 turnos
 
 ### Patentes
 
-Conforme sua guilda cresce (heróis mais Mercados), alguns monstros surgem com uma patente que multiplica seus atributos e recompensas. No máximo um quarto dos monstros vivos tem patente, exceto durante uma Revolta dos monstros, quando todo monstro que surge é pelo menos Veterano.
+Some seus heróis e seus Mercados: esse é o tamanho da sua guilda. Conforme ele cresce, alguns monstros surgem com uma patente, que multiplica os atributos e as recompensas. No máximo um quarto dos monstros vivos tem patente. Durante uma Revolta dos monstros, todo monstro novo é pelo menos Veterano.
 
-| Patente | A partir de um tamanho de guilda de | Chance | HP | ATK | DEF | XP | Ouro | Visão |
+| Patente | A partir de um tamanho de guilda de | Chance | PV | ATQ | DEF | XP | Ouro | Visão |
 |---------|-------------------------------------|--------|----|-----|-----|----|------|-------|
 | **Veterano** | 8 | 16% | ×1.5 | ×1.25 | ×1.2 | ×1.6 | ×1.8 | +2 |
 | **Elite** | 22 | 8% | ×2.5 | ×1.6 | ×1.5 | ×2.5 | ×3 | +4 |
 | **Campeão** | 45 | 3% | ×4.5 | ×2.2 | ×2 | ×4 | ×6 | +6 |
 
-## Comportamento Inimigo
+## Comportamento inimigo
 
 ### Perambulação
 
-- Os inimigos vagam perto de seu ponto de surgimento
-- Eles têm um alcance de visão e perseguirão ativamente heróis que detectarem
-- Cada inimigo decide de novo para onde perambular a cada 0,8 segundo, aproximadamente
+- Os inimigos andam perto de onde surgiram e escolhem uma nova direção mais ou menos a cada 0,8 segundo
+- Eles perseguem qualquer herói que virem
 
-### Prioridade de Alvos
+### Prioridade de alvos
 
-Os inimigos atacam alvos na seguinte ordem:
+Os inimigos atacam nesta ordem:
 
-1. **Heróis prontos para combate** (não pacifistas)
-2. **Construtores** (heróis pacifistas)
-3. **Torres de flechas** (construções ameaçadoras)
+1. **Heróis que podem lutar**
+2. **Construtores**
+3. **Torres de flechas**
 4. **Castelo**
 5. **Outras construções**
 
-### Rota de Invasão
+### Rota de invasão
 
-Quando um evento de invasão é acionado, os inimigos seguem direto para o castelo do jogador pelo caminho mais curto.
+Os monstros de um evento de invasão seguem o caminho mais curto até o seu castelo.
 
-## Surgimento de Inimigos
+## Surgimento de inimigos
 
 | Configuração | Valor |
 |--------------|-------|
-| Intervalo de surgimento | 35 segundos de tempo de jogo, 1 segundo a menos por herói ou Mercado, no mínimo 5 segundos (pela metade nos níveis de campanha de Defesa) |
-| Quantidade máxima | O dobro do número de heróis e Mercados (ajustável nas configurações de dificuldade), diminuindo conforme Fortalezas Inimigas são destruídas, até apenas 25% |
-| Mínimo base | Pelo menos 6 inimigos |
+| Intervalo de surgimento | 35 segundos de tempo de jogo, 1 segundo a menos por herói ou Mercado, no mínimo 5 segundos. Metade disso nas fases de campanha de defesa |
+| Quantidade máxima | O dobro dos seus heróis e Mercados (ajustável nas configurações de dificuldade). Diminui conforme você destrói fortalezas inimigas, até 25% no mínimo |
+| Mínimo base | O máximo é sempre de pelo menos 6 |
 
-Os inimigos surgem com base no **tipo de terreno**:
+Quais inimigos surgem depende do **tipo de terreno**:
 
-- **Floresta** — Slime, Zumbi, Lobo atroz, Cultista sombrio, Aranha gigante, Sapador, Xamã goblin, Sabotador bandido, Vinculador de maldições
-- **Montanha** — Goblin, Esqueleto, Dragão, Bruto orc, Arqueiro goblin, Troll, Piqueiro, Porta-escudo, Besta de cerco, Necromante inimigo, Caçador espectral, Morcego vampiro
-- **Planície** — Rato gigante, Bandido, Harpia
-- **Deserto** — Espectro da areia, Escorpião venenoso, Guardião de arenito
-- **Pântano** — Cuspidor de veneno, Limo físsil
-- **Basalto** — Caçador cego, Filhote de magma, Horror abissal, Guardião das profundezas
-- **Chão de cristal** — Golem de cristal, Espreitador profundo, Fogo-fátuo de estilhaços
-- **Musgo** — Rastejador da caverna, Errante de esporos, Xamã micélido
+- **Floresta**: Slime, Zumbi, Lobo atroz, Cultista sombrio, Aranha gigante, Sapador, Xamã goblin, Sabotador bandido, Vinculador de maldições
+- **Montanha**: Goblin, Esqueleto, Dragão, Bruto orc, Arqueiro goblin, Troll, Piqueiro, Porta-escudo, Besta de cerco, Necromante inimigo, Caçador espectral, Morcego vampiro
+- **Planície**: Rato gigante, Bandido, Harpia
+- **Deserto**: Espectro da areia, Escorpião venenoso, Guardião de arenito
+- **Pântano**: Cuspidor de veneno, Limo físsil
+- **Basalto**: Caçador cego, Filhote de magma, Horror abissal, Guardião das profundezas
+- **Chão de cristal**: Golem de cristal, Espreitador profundo, Fogo-fátuo de estilhaços
+- **Musgo**: Rastejador da caverna, Errante de esporos, Xamã micélido
 
 :::note[Dragões]
-Os dragões e os trolls são os inimigos mais perigosos (nível de perigo 5). Com alcance de ataque de 16, 550 HP e jatos de chamas como projéteis, a melhor forma de enfrentar os dragões é com heróis de longo alcance e torres de flechas; o Troll tem mais HP e ataque, mas precisa se aproximar.
+Ataque os Dragões com heróis de longo alcance e torres de flechas. Um Troll tem mais PV e mais ataque, mas precisa chegar perto.
 :::
 
-## Mecânicas Especiais do Dragão
+## Mecânicas especiais do dragão
 
-- **Ataque à Distância**: Alcance de ataque de 16, cospe jatos de chamas
-- **Alta Mobilidade**: Velocidade de 1.4, cerca de dois passos a cada 3 turnos: tão rápido quanto Ratos gigantes, Aranhas gigantes e Bandidos; só Harpias e Lobos atrozes (um passo por turno) são mais rápidos
-- **Visão Ampla**: Alcance de visão de 32 tiles, capaz de detectar heróis a grande distância
-- **Evasão**: Todos os inimigos têm uma taxa de esquiva base de 5%
+- **Ataque à Distância**: cospe fogo a 16 casas de distância
+- **Alta Mobilidade**: velocidade 1.4, tão rápido quanto Ratos gigantes, Aranhas gigantes e Bandidos. Harpias, Morcegos vampiros e Lobos atrozes são mais rápidos
+- **Visão Ampla**: vê heróis a 32 casas de distância
+- **Evasão**: esquiva de 5% dos ataques, como todo inimigo
 
-**Pressões**: três ameaças nascem de como o reino é mantido, não de um covil. Cada uma é anunciada um minuto antes na crônica e no resumo, envia um bando de 3 (nunca mais de 6 de seus monstros vivos, seja qual for a sua força) e é cancelada quando sua causa é corrigida. *Imundície*: uma cidade de 16 prédios sem fonte nem jardim atrai ratos gigantes; cada fonte ou jardim responde por 6 prédios. *Os mortos sem descanso*: 3 heróis mortos sem templo se erguem como esqueletos onde o último caiu; um templo, ou revivê-los, os mantém no chão, e um reino no caminho dos Mortos-vivos com um Ossuário os toma como guardas. *O ermo*: um prédio a mais de 60 casas do castelo sem torre de flechas nem posto de guarda a até 12 atrai lobos atrozes; entrepostos não contam, nem os acampamentos de um reino Selvagem. Nada pressiona um reino em seus primeiros 5 minutos, nem em uma fase que não permite o prédio que responde a isso. Acampamentos de guerra orcs atacam o que está sendo construído: a obra ou melhoria em andamento mais próxima.
+## Pressões
 
-**Invasões de além do mapa** (só em partidas livres): depois que o reino resiste por 12 minutos, vem uma invasão a cada 7 minutos. Primeiro vem um grande aviso, 45 s antes: uma crise na fileira de avisos e o estandarte da coroa no ponto da borda do mapa por onde a onda vai entrar, dizendo contra o que ela foi escolhida e quais monstros traz. Depois a onda inteira entra de uma vez e marcha sobre o castelo. Quantos vêm depende de quantos heróis o reino tem quando ela chega: 0,6 monstro por herói (no mínimo 3, no máximo 24), e a cada 5 heróis vêm espécies mais perigosas. As espécies são escolhidas contra como o reino está: muitos arqueiros e magos enfrentam monstros rápidos ou blindados, uma linha de frente corpo a corpo enfrenta monstros que atacam de longe ou envenenam, muitas torres e muralhas enfrentam monstros de cerco e rápidos, e um reino sem templo enfrenta veneno. Uma onda nunca traz mais monstros do que a terra comporta. Os invasores carregam a bênção da invasão: movem-se três vezes mais rápido que sua espécie, e os detalhes deles mostram isso.
+Estas três ameaças vêm do jeito como você cuida do reino. A Crônica e a aba Reino avisam um minuto antes. Resolva a causa a tempo, e nada vem.
 
-**Xamã goblin** — Cura 18 PV de até quatro aliados feridos em 4 casas a cada 20s, no máximo seis vezes durante sua vida. Elimine o apoio primeiro ou esgote os remédios.
+| Pressão | O que causa | O que vem | Como evitar |
+|----------|----------------|------------|----------------|
+| *Sujeira* | 16 construções sem fonte nem jardim | Ratos gigantes | Construa fontes ou jardins. Cada um atende 6 construções |
+| *Mortos sem descanso* | 3 heróis mortos e nenhum templo | Esqueletos, onde o último herói caiu | Construa um templo ou reviva os heróis |
+| *Terras selvagens* | Uma construção a mais de 60 casas do castelo, sem torre de flechas nem posto de guarda a até 12 | Lobos atrozes | Construa uma torre ou um posto perto dela |
 
-**Sabotador bandido** — Prioriza construções próximas e causa 2,5× dano normal às estruturas. Revida contra um herói que o intercepta; a armadura leve facilita a interceptação.
+- Cada uma manda um bando de 3, por mais forte que você seja. Nunca há mais de 6 desses monstros vivos ao mesmo tempo
+- No caminho Morto-vivo, um reino com um Ossuário recebe os esqueletos como guardas
+- Entrepostos comerciais e os acampamentos de um reino no caminho Ermos não contam para *Terras selvagens*
+- Nada vem nos primeiros 5 minutos, nem em uma fase em que você não pode construir o que evita isso
 
-**Escorpião venenoso** — Uma ferroada acertada deixa veneno de 3 PV/s por 5s, sem acumular. Antídotos e purificação o removem; escolte heróis frágeis em áreas de escorpiões.
+## Invasões de fora do mapa
 
-**Guardião de arenito** — Lento e bem blindado. Com metade da vida recebe uma única vez um escudo próprio de 80 PV por 10s. Use desgaste à distância ou veneno contra a frente resistente.
+Só em jogos livres. A primeira invasão vem depois de 12 minutos, e depois uma a cada 7 minutos.
 
-**Necromante inimigo** — Invoca dois esqueletos comuns a cada 30s ao ver um herói hostil: quatro por vida, no máximo 32 invocados vivos no mundo. Um anel verde de ossos marca a magia. Mate cedo o invocador frágil; os esqueletos existentes ficam e não invocam mais.
+- Você recebe um aviso 45s antes. Ele diz contra o que a onda foi escolhida e quais monstros vêm nela. Um estandarte na borda do mapa mostra por onde vão entrar
+- A onda inteira entra de uma vez e marcha para o castelo
+- Ela traz 0,6 monstro para cada herói que você tem quando ela chega, no mínimo 3 e no máximo 24. A cada 5 heróis, vêm tipos mais perigosos
+- Os invasores andam três vezes mais rápido que o normal
 
-**Caçador espectral** — Caçador corpo a corpo rápido e frágil que persegue primeiro heróis visíveis de alcance, cura ou comando. Intercepte com a frente ou desacelere. Guardas mantêm o raio; o espectro usa caminhos terrestres e não cruza água.
+| Seu reino | O que vem |
+|--------------|------------|
+| Muitos arqueiros e magos | Monstros rápidos ou com armadura |
+| Muitos lutadores corpo a corpo | Monstros que atacam de longe ou envenenam |
+| Muitas torres e muralhas | Monstros de cerco e monstros rápidos |
+| Nenhum templo | Monstros que envenenam |
 
-**Reforços táticos em ataques**: Fortaleza Goblin → Xamã goblin; Acampamento de Bandidos → Sabotador bandido; Tumba de Areia → Escorpião venenoso, Guardião de arenito; Castelo dos Mortos-Vivos → Necromante inimigo, Caçador espectral.
+## Habilidades dos inimigos
 
-Ataques de campanha respeitam sua lista de inimigos; o Modo Sandbox usa todas as tropas do covil.
+- **Xamã goblin**: a cada 20s, cura 18 PV de até quatro aliados feridos a até 4 casas, no máximo seis vezes. Mate-o primeiro
+- **Sabotador bandido**: vai atrás das construções próximas e causa 2,5× mais dano a elas. Revida se um herói o para, mas a armadura é leve
+- **Escorpião venenoso**: a ferroada envenena, 3 PV/s durante 5s, sem acumular. Antídotos e purificação resolvem. Dê uma escolta aos heróis frágeis
+- **Guardião de arenito**: lento, com armadura pesada. Uma única vez, com metade da vida, ganha um escudo de 80 PV por 10s. Desgaste-o à distância ou com veneno
+- **Necromante inimigo**: invoca dois esqueletos a cada 30s enquanto vê um herói, no máximo quatro. Nunca há mais de 32 esqueletos invocados vivos ao mesmo tempo. Um anel verde de ossos mostra que ele está conjurando. Mate-o cedo: os esqueletos ficam, mas não vêm outros
+- **Caçador espectral**: rápido, mas frágil. Vai primeiro atrás dos heróis de longo alcance, dos curandeiros e dos comandantes. Segure-o com a linha de frente ou deixe-o lento. Ele não cruza água
+- **Cuspidor de veneno**: a cada 18s, marca uma área de 2 casas a até 8 casas. Depois de 3s, a área envenena, 4 PV/s durante 5s. Saia da área ou mate o cuspidor antes disso. Antídotos e purificação tiram o veneno
+- **Vinculador de maldições**: a cada 20s, marca uma área de 2 casas a até 9 casas. Depois de 2s, os heróis dentro dela sofrem 25% mais dano por 4s. Não acumula, e a purificação resolve
+- **Morcego vampiro**: rápido, mas frágil. Cada golpe cura até 4 PV dele, 60 PV na vida toda. Ele não se cura com um herói que tem escudo. Tem asas, mas anda como os outros, então atire nele ou deixe-o lento
+- **Limo físsil**: ao morrer, divide-se uma vez em até dois slimes, com 35% dos PV máximos e metade do ataque e da defesa dele. Eles não se dividem de novo e não dão ouro nem XP. Nunca há mais de 64 vivos ao mesmo tempo. Dano em área funciona melhor
+- **Piqueiro**: um golpe deixa o alvo lento por 3s. A purificação resolve
+- **Porta-escudo**: a cada 24s, dá a até quatro aliados a até 2 casas um escudo de 40 PV por 8s, no máximo seis vezes. Mate-o primeiro ou use veneno
+- **Sapador**: frágil. A cada 18s, mira uma carga em um herói a até 3 casas. Depois de 3s, ela causa 40 de dano em um raio de 2 casas. Mate o sapador antes, e nada explode. Ele causa três vezes mais dano a construções
+- **Besta de cerco**: lenta e difícil de matar. Causa quatro vezes mais dano a construções. Segure-a com a linha de frente e atire nela
 
-**Cuspidor de veneno** — Avisa por 3s antes de envenenar raio de 2 casas a até 8 casas: 4 PV/s por 5s, a cada 18s. Mate o frágil cuspidor antes do impacto, saia do aviso ou prepare antídotos e purificação.
+Para limpar uma onda indicada, você também precisa matar os esqueletos invocados e os slimes que se dividiram.
 
-**Vinculador de maldições** — Marca raio de 2 a até 9 casas, avisa por 2s e aumenta dano recebido em 25% por 4s, a cada 20s. Não acumula e pode ser purificado. Priorize o vinculador ou apoie a frente.
-
-**Morcego vampiro** — Rápido e frágil. A perda real de PV por seu golpe corpo a corpo cura no máximo 4 PV por golpe e 60 por vida, sem passar do máximo. Escudos negam a cura. As asas ainda usam caminhos terrestres; foco à distância e lentidão ajudam.
-
-**Limo físsil** — Na morte divide uma vez em até dois limos comuns, cada um com 35% dos PV máximos e metade do ataque e defesa da mãe, incluindo patente. Filhos não dividem nem dão ouro ou XP por morte. Até 64 filhos vivos no mundo. Use dano em área e espere uma segunda frente.
-
-Limpar uma onda nomeada também exige derrotar seus esqueletos invocados e limos filhos; matar só a fonte não basta.
-
-**Piqueiro** — Um golpe de lança acertado desacelera o alvo por 3s. Proteja heróis frágeis atrás da frente; purificação remove a lentidão.
-
-**Porta-escudo** — Escudo de 40 PV por 8s em raio 2, no máximo quatro aliados por magia e seis magias por vida, a cada 24s. A patente não o multiplica. Escudos mais fortes ficam. Foque o portador ou use veneno.
-
-**Sapador** — Apoio explosivo frágil: mira até 3 casas, avisa 3s e causa 40 de dano em raio 2, a cada 18s. Sua morte cancela o aviso. Golpes em edifícios usam ataque já ajustado pela patente e ×3 uma vez.
-
-**Besta de cerco** — Pesado lento que atinge estruturas a ×4 do meio ataque já ajustado pela patente. Intercepte com a frente e foque à distância; a defesa pune ataques corpo a corpo sem apoio.
-
-Gnashfang convoca a legião inteira a cada chamado — um lanceiro, um escudeiro, um arqueiro goblin, um xamã goblin, um sapador e uma fera de cerco —, doze por vida. Seguem seu centro de guarda e sobrevivem à sua morte. O golpe avisa 2,4s, mira a até 4 casas e atinge raio 3; os dois últimos arqueiros são outro chamado limitado. Enquanto a fortaleza goblin dele estiver de pé, ele pode chamar até vinte e quatro, então arrasá-la antes corta a guarda pela metade.
-
-O Escorpião das Dunas desenterra sua ninhada em todas as fases: quatro escorpiões venenosos por chamado, doze por vida. Leve antídotos e mantenha os atiradores longe dos buracos.
-
-**Quartel blindado** — Frente blindada, arqueiros e cura limitada. Mate o curador primeiro ou use alcance e veneno. 3200 HP. Guarnição: Porta-escudo, Arqueiro goblin, Xamã goblin. Ciclo de ataque: Porta-escudo, Piqueiro, Arqueiro goblin, Xamã goblin, Piqueiro, Arqueiro goblin. Terreno nativo: Floresta, Montanha. Primeiro ataque 9:00, depois a cada 6:00; 4 tropas iniciais, uma a mais até 8. Destruir para novos guardas e ataques; tropas vivas ficam.
-
-**Incubadora de praga** — Frente que se divide com zonas de veneno avisadas e maldições. Evite áreas, purifique e prepare os filhos limitados. 2200 HP. Guarnição: Limo físsil, Cuspidor de veneno, Vinculador de maldições. Ciclo de ataque: Limo físsil, Cuspidor de veneno, Vinculador de maldições, Morcego vampiro, Cuspidor de veneno, Limo físsil. Terreno nativo: Floresta, Pântano. Primeiro ataque 8:00, depois a cada 5:30; 3 tropas iniciais, uma a mais até 7. Destruir para novos guardas e ataques; tropas vivas ficam.
-
-**Acampamento de cerco** — Fera de cerco, arqueiros e escudos guardam o acampamento. Sapadores atacam obras, ou o castelo se não houver obras. Intercepte e destrua a fonte. 3800 HP. Guarnição: Besta de cerco, Arqueiro goblin, Porta-escudo. Ciclo de ataque: Besta de cerco, Sapador, Arqueiro goblin, Porta-escudo, Sapador, Arqueiro goblin. Terreno nativo: Deserto, Planície. Primeiro ataque 12:00, depois a cada 8:00; 3 tropas iniciais, uma a mais até 6. Destruir para novos guardas e ataques; tropas vivas ficam.
-
-**Cabana do Xamã** — Um xamã goblin mantém o bando da cabana de pé e cura os feridos no máximo seis vezes; goblins e arqueiros marcham em seus ataques. Mate o xamã primeiro.
-
-**Esconderijo do Sabotador** — Os sabotadores atacam o que está em construção, e o castelo quando nada está: derrubam muros depressa, mas usam armadura leve. Guarde a obra distante ou intercepte-os no caminho.
-
-**Toca de Escorpiões** — Os escorpiões venenosos caçam perto da toca e deixam a cidade em paz. A ferroada envenena: leve antídotos, ou um altar de purificação, antes de limpá-la.
-
-**Santuário Soterrado** — Os guardiões de arenito despertam no santuário e marcham devagar sobre a cidade. Cada um se protege uma vez com metade da vida: desgaste-os à distância ou com veneno.
-
-**Cripta do Necromante** — Os necromantes erguem esqueletos enquanto veem heróis, e seus ataques crescem na marcha. Mate primeiro quem invoca; os esqueletos dele não erguem outros.
-
-**Túmulo Espectral** — Os caçadores espectrais passam pela linha de frente atrás de arqueiros, magos e curandeiros. Mantenha os frágeis atrás de uma parede de escudos ou deixe os caçadores lentos.
-
-**Pântano dos Cuspidores** — Os cuspidores de veneno contaminam o chão de longe, três segundos depois do aviso. Saia da marca, leve antídotos e mate os cuspidores primeiro.
-
-**Círculo de Maldições** — Os vinculadores de maldições marcam heróis para receberem mais dano por um momento, e sectários marcham com eles. Uma purificação remove a maldição; ataque os vinculadores antes que ela caia.
-
-**Caverna de Morcegos** — Os morcegos vampiros saem rápido em bando e se curam com o que mordem. Escudos negam o banquete; arqueiros e torres os derrubam.
+Qual fortaleza manda quais monstros, e de quanto em quanto tempo, está em [Fortalezas inimigas](../systems/enemy-buildings.md).
 
 ## Leia também
 

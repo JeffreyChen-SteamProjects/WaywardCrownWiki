@@ -5,9 +5,7 @@ description: "Który wróg jest groźniejszy?"
 
 ## Który wróg jest groźniejszy?
 
-1. Twoje królestwo wykryło legowisko. Kliknij Warstwy (M), aby przełączać nakładki mapy: znane zagrożenia, zaopatrzenie, złoto w drodze, prace ekipy i zasięg zaklęć.
-
-2. Charakter, szybkość i droga ucieczki wpływają na szał. Rozwścieczony bohater nie ucieka. Chroń nowicjuszy dekretem.
+Włącz pauzę, kliknij wroga i sprawdź jego rangę, a potem znajdź go w tabeli niżej. Zasięg ataku mówi, kto uderzy pierwszy. Szybkość mówi, czy ranny bohater zdąży uciec. Przy bossie sprawdź też, skąd przychodzą jego posiłki.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
@@ -15,17 +13,25 @@ description: "Który wróg jest groźniejszy?"
 
 </nav>
 
+1. Kliknij Warstwy (M), żeby zobaczyć na mapie znane zagrożenia.
+
+2. Ranny bohater może wpaść w szał. Zależy to od charakteru, szybkości i drogi ucieczki. Bohater w szale pije mikstury, ale się nie wycofuje. Bohaterowie nie wycofują się też, gdy ktoś atakuje ich dom. Na stronie „Królestwo” możesz wydać dekret, który chroni nowicjuszy.
+
 ## Wyzwania z bossami
 
 | № | Poziomy | Rada |
 | --- | --- | --- |
-| 1 | **Obóz wojenny Wodza Zgrzytokła** | Rzuca przed sobą strażników, zamierza się sygnalizowanym ciosem, a poniżej jednej trzeciej zdrowia zbiera się do desperackiego natarcia. Przerzedź jego eskortę wieżami albo złam szarżę na tarczach. |
-| 2 | **Kotlina Wydmowego skorpiona** | Jego pancerz przy pełnym zdrowiu zbywa lekkie ciosy. Poniżej dwóch trzecich zatruwa piasek i wynurza się spod ziemi obok bohaterów (do trzech razy); poniżej jednej trzeciej szarżuje po ostrzeżeniu. Trzymaj uzdrowicieli blisko i schodź z jadu. |
-| 3 | **Szczyt Popielnego tyrana** | Jego oddech wypala ziemię przed sobą. Poniżej dwóch trzecich odcina przejścia ogniem i wzywa strażników z pobliskiej kapliczki kultystów: zburz kapliczkę, by odciąć posiłki. Poniżej jednej trzeciej pęka mu pancerz. |
+| 1 | **Obóz wojenny Wodza Zgrzytokła** | Wysyła przodem straż, a przed jego ciosem widać ostrzeżenie. Poniżej jednej trzeciej zdrowia atakuje ostatni raz z całej siły. Zabijaj jego straż wieżami albo zatrzymaj go tarczami. |
+| 2 | **Kotlina Wydmowego skorpiona** | Przy pełnym zdrowiu jego pancerz zatrzymuje lekkie ciosy. Poniżej dwóch trzecich zatruwa piasek i wychodzi spod ziemi obok bohaterów, najwyżej trzy razy. Poniżej jednej trzeciej szarżuje po ostrzeżeniu. Trzymaj uzdrowicieli blisko i nie stój w jadzie. |
+| 3 | **Szczyt Popielnego tyrana** | Jego oddech pali ziemię przed nim. Poniżej dwóch trzecich zamyka przejścia ogniem i wzywa straż z pobliskiej Mrocznej kaplicy. Zniszcz kaplicę, a straż nie przyjdzie. Poniżej jednej trzeciej pęka mu pancerz. |
+
+- Zgrzytokieł wzywa naraz sześciu strażników: pikiniera, tarczownika, goblina łucznika, goblińskiego szamana, sapera i bestię oblężniczą. Razem może wezwać dwunastu, a dopóki stoi jego Forteca goblinów, dwudziestu czterech, więc najpierw ją zniszcz. Po jego śmierci walczą dalej
+- Jego cios ostrzega 2,4 s wcześniej i trafia w promieniu 3 pól. Poniżej jednej trzeciej zdrowia wzywa jeszcze dwóch łuczników
+- Wydmowy skorpion wykopuje naraz cztery jadowite skorpiony, razem dwanaście. Weź odtrutki i trzymaj bohaterów strzelających z dala od dziur
 
 ## Typy wrogów
 
-| Wróg | HP | ATK | DEF | Szybkość | XP | Złoto | Zasięg ataku | Wizja | Teren pojawienia | Poziom zagrożenia | Strach |
+| Wróg | PŻ | ATK | OBR | Szybkość | PD | Złoto | Zasięg ataku | Wzrok | Teren | Poziom zagrożenia | Strach |
 |------|-----|-----|-----|----------|-----|-------|-------------|-------|-----------------|-------------------|------|
 | **Szlam** | 72 | 1 | 2 | 0.6 | 10 | 5 | 3 | 12 | Las | 1 | 2 |
 | **Goblin** | 132 | 2 | 2 | 1.0 | 25 | 12 | 3 | 20 | Góry | 2 | 3 |
@@ -52,11 +58,11 @@ description: "Który wróg jest groźniejszy?"
 | **Piaskowcowy strażnik** | 432 | 3 | 5 | 0.5 | 82 | 42 | 3 | 14 | Pustynia | 4 | 10 |
 | **Gobliński przewoźnik** | 132 | 1 | 2 | 1.0 | 15 | 12 | 3 | 12 | — | 2 | 2 |
 | **Wrogi nekromanta** | 216 | 2 | 2 | 0.7 | 55 | 30 | 3 | 16 | Góry | 4 | 11 |
-| **Łowca widm** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Góry | 4 | 11 |
+| **Widmowy łowca** | 150 | 4 | 2 | 1.5 | 50 | 26 | 3 | 18 | Góry | 4 | 11 |
 | **Plujnik jadu** | 180 | 2 | 2 | 0.65 | 48 | 28 | 8 | 16 | Bagno | 4 | 7 |
 | **Wiązacz klątw** | 132 | 2 | 2 | 0.8 | 52 | 32 | 9 | 16 | Las | 4 | 9 |
 | **Nietoperz wampir** | 96 | 3 | 2 | 1.8 | 30 | 16 | 3 | 16 | Góry | 3 | 5 |
-| **Dzielący się śluz** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Bagno | 3 | 6 |
+| **Dzielący się szlam** | 288 | 3 | 2 | 0.6 | 58 | 28 | 3 | 12 | Bagno | 3 | 6 |
 | **Jaskiniowy pełzacz** | 84 | 2 | 2 | 1.2 | 14 | 6 | 3 | 12 | Mech | 2 | 3 |
 | **Zarodnikowy truposz** | 216 | 2 | 3 | 0.55 | 32 | 14 | 3 | 12 | Mech | 3 | 6 |
 | **Grzybni szaman** | 132 | 3 | 2 | 0.65 | 34 | 18 | 9 | 16 | Mech | 3 | 5 |
@@ -68,139 +74,128 @@ description: "Który wróg jest groźniejszy?"
 | **Otchłanna groza** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Bazalt | 8 | 15 |
 | **Strażnik głębin** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Bazalt | 9 | 20 |
 
-**Zastęp**: czterech wrogów walczy jako szyk i oddział oblężniczy. Cios, który zadaje Pikinier, na chwilę spowalnia trafionego bohatera. Tarczownik co jakiś czas wznosi tarczę nad sobą i potworami obok. Saper podkłada ładunek, który przed wybuchem jest zaznaczony na ziemi (nie wybucha, jeśli Saper padnie wcześniej), i uderza w budynki trzy razy mocniej. Bestia oblężnicza jest powolna, trudna do powalenia i uderza w budynki cztery razy mocniej.
+Zasięg ataku 3 oznacza, że wróg walczy wręcz. Każdy większy to atak z daleka.
 
-Smok, Goblin łucznik, Mroczny kultysta, Plujnik jadu, Wiązacz klątw — strzelają własnymi pociskami; pozostałe zwykłe typy atakują do 3 pól.
+Wróg ma swoją turę co 0,8 sekundy. Od szybkości zależy, jak często robi krok:
 
-Wróg ma swoją turę co 0,8 sekundy. Jego szybkość daje mu krok co 3 ÷ szybkość tur, w zaokrągleniu w dół (co najmniej 1), a każdy wróg chodzi potem o trzy dziesiąte szybciej: to czekanie dzieli się przez 1,3, ułamek przechodzi na następne kroki i nigdy nie jest krótsze niż jedna tura. Krok przypada więc w każdej turze przy szybkości od 1,6, około dwóch kroków na 3 tury przy 1,1–1,4, około trzech na 7 przy 0,8–1,0, mniej więcej krok co 3 tury u Trolla i krok co 4–5 tur przy 0,5–0,6.
+- 1,6 i więcej: w każdej turze
+- 1,1–1,5: około dwóch kroków na 3 tury
+- 0,8–1,0: około trzech kroków na 7 tur
+- 0,65–0,7: około jednego kroku na 3 tury
+- 0,6 i mniej: około jednego kroku na 4 lub 5 tur
 
 ### Rangi
 
-Wraz z rozwojem twojej gildii (bohaterowie plus Targi) niektóre potwory pojawiają się z rangą, która mnoży ich statystyki i nagrody. Rangę może mieć najwyżej ćwierć żyjących potworów, z wyjątkiem wydarzenia Powstanie potworów, podczas którego każdy nowy potwór jest co najmniej Weteranem.
+Policz razem swoich bohaterów i Targi: to wielkość twojej gildii. Gdy rośnie, niektóre potwory pojawiają się z rangą, która mnoży ich statystyki i nagrody. Rangę ma najwyżej jedna czwarta żywych potworów. Podczas wydarzenia Powstanie potworów każdy nowy potwór jest co najmniej Weteranem.
 
-| Ranga | Od wielkości gildii | Szansa | HP | ATK | DEF | XP | Złoto | Wizja |
+| Ranga | Od wielkości gildii | Szansa | PŻ | ATK | OBR | PD | Złoto | Wzrok |
 |-------|--------------------|--------|----|-----|-----|----|-------|-------|
 | **Weteran** | 8 | 16% | ×1,5 | ×1,25 | ×1,2 | ×1,6 | ×1,8 | +2 |
-| **Elitarny** | 22 | 8% | ×2,5 | ×1,6 | ×1,5 | ×2,5 | ×3 | +4 |
+| **Elita** | 22 | 8% | ×2,5 | ×1,6 | ×1,5 | ×2,5 | ×3 | +4 |
 | **Czempion** | 45 | 3% | ×4,5 | ×2,2 | ×2 | ×4 | ×6 | +6 |
 
 ## Zachowanie wrogów
 
 ### Wędrowanie
 
-- Wrogowie wędrują w pobliżu swojego punktu pojawienia
-- Mają zasięg widzenia i aktywnie gonią wykrytych bohaterów
-- Każdy wróg na nowo decyduje, dokąd wędrować, mniej więcej co 0,8 sekundy
+- Wrogowie chodzą blisko miejsca, w którym się pojawili, i mniej więcej co 0,8 sekundy wybierają nowy kierunek
+- Gonią każdego bohatera, którego zobaczą
 
 ### Priorytet celów
 
-Wrogowie atakują cele w następującej kolejności:
+Wrogowie atakują w tej kolejności:
 
-1. **Bohaterowie gotowi do walki** (nie-pacyfiści)
-2. **Budowniczowie** (pacyfistyczni bohaterowie)
-3. **Wieże strzelnicze** (groźne budynki)
+1. **Bohaterowie, którzy walczą**
+2. **Budowniczowie**
+3. **Wieże strzelnicze**
 4. **Zamek**
 5. **Inne budynki**
 
 ### Ścieżka inwazji
 
-Gdy wydarzenie inwazji się uruchomi, wrogowie kierują się prosto do zamku gracza najkrótszą drogą.
+Potwory z wydarzenia inwazji idą do twojego zamku najkrótszą drogą.
 
 ## Pojawianie się wrogów
 
 | Ustawienie | Wartość |
 |-----------|---------|
-| Interwał pojawiania | 35 sekund czasu gry, o 1 sekundę mniej na każdego bohatera lub Targ, co najmniej 5 sekund (o połowę krócej w poziomach kampanii typu Obrona) |
-| Maksymalna liczba | Dwukrotność liczby bohaterów i targów (regulowane w ustawieniach trudności), maleje wraz z niszczeniem Twierdz wrogów, nawet do 25% |
-| Bazowe minimum | Co najmniej 6 wrogów |
+| Co ile się pojawiają | Co 35 sekund czasu gry, o 1 sekundę krócej za każdego bohatera i każdy Targ, najmniej 5 sekund. Na poziomach kampanii z obroną o połowę krócej |
+| Najwyższa liczba | Dwa razy tyle, ile masz bohaterów i Targów (zmienisz to w ustawieniach trudności). Spada, gdy niszczysz twierdze wrogów, najniżej do 25% |
+| Podstawa | Najwyższa liczba to zawsze co najmniej 6 |
 
-Wrogowie pojawiają się na podstawie **typu terenu**:
+To, jacy wrogowie się pojawiają, zależy od **typu terenu**:
 
-- **Las** — Szlam, Zombie, Wilkor, Mroczny kultysta, Olbrzymi pająk, Saper, Gobliński szaman, Bandycki sabotażysta, Wiązacz klątw
-- **Góry** — Goblin, Szkielet, Smok, Ork siłacz, Goblin łucznik, Troll, Pikinier, Tarczownik, Bestia oblężnicza, Wrogi nekromanta, Łowca widm, Nietoperz wampir
-- **Łąka** — Olbrzymi szczur, Bandyta, Harpia
-- **Pustynia** — Piaskowa zjawa, Jadowity skorpion, Piaskowcowy strażnik
-- **Bagno** — Plujnik jadu, Dzielący się śluz
-- **Bazalt** — Ślepy łowca, Magmowe smoczę, Otchłanna groza, Strażnik głębin
-- **Kryształowe dno** — Kryształowy golem, Głębinowy czatownik, Odłamkowy ognik
-- **Mech** — Jaskiniowy pełzacz, Zarodnikowy truposz, Grzybni szaman
+- **Las**: Szlam, Zombie, Wilkor, Mroczny kultysta, Olbrzymi pająk, Saper, Gobliński szaman, Bandycki sabotażysta, Wiązacz klątw
+- **Góry**: Goblin, Szkielet, Smok, Ork siłacz, Goblin łucznik, Troll, Pikinier, Tarczownik, Bestia oblężnicza, Wrogi nekromanta, Widmowy łowca, Nietoperz wampir
+- **Łąka**: Olbrzymi szczur, Bandyta, Harpia
+- **Pustynia**: Piaskowa zjawa, Jadowity skorpion, Piaskowcowy strażnik
+- **Bagno**: Plujnik jadu, Dzielący się szlam
+- **Bazalt**: Ślepy łowca, Magmowe smoczę, Otchłanna groza, Strażnik głębin
+- **Kryształowe dno**: Kryształowy golem, Głębinowy czatownik, Odłamkowy ognik
+- **Mech**: Jaskiniowy pełzacz, Zarodnikowy truposz, Grzybni szaman
 
 :::note[Smoki]
-Smoki i Trolle to najgroźniejsi wrogowie (poziom zagrożenia 5). Ze Smokami, które mają zasięg ataku 16, 550 HP i strugi ognia jako pociski, najlepiej radzić sobie za pomocą bohaterów dystansowych i wież strzelniczych; Troll ma więcej HP i ataku, ale musi podejść blisko.
+Na Smoki najlepsi są bohaterowie, którzy strzelają, i Wieże strzelnicze. Troll ma więcej PŻ i mocniejszy atak, ale musi podejść blisko.
 :::
 
 ## Specjalne mechaniki smoka
 
-- **Atak dystansowy**: Zasięg ataku 16, zionie strugami ognia
-- **Wysoka mobilność**: Szybkość 1,4, około dwóch kroków na 3 tury: tak szybko jak Olbrzymie szczury, Olbrzymie pająki i Bandyci; szybsze są tylko Harpie i Wilkory (krok w każdej turze)
-- **Szeroka wizja**: Zasięg widzenia 32 kafelki, zdolny do wykrycia bohaterów z dużej odległości
-- **Unik**: Wszyscy wrogowie mają bazową 5% szansę na unik
+- **Atak z daleka**: zionie ogniem z odległości 16 pól
+- **Szybki**: szybkość 1,4, tyle co Olbrzymie szczury, Olbrzymie pająki i Bandyci. Harpie, Nietoperze wampiry i Wilkory są szybsze
+- **Dobry wzrok**: widzi bohaterów z 32 pól
+- **Unik**: unika 5% ataków, tak jak każdy wróg
 
-**Naciski**: trzy zagrożenia biorą się z tego, jak prowadzone jest królestwo, a nie z leża. Każde jest zapowiadane minutę wcześniej w kronice i przeglądzie, wysyła stado 3 (nigdy więcej niż 6 jego potworów naraz, niezależnie od waszej siły) i jest odwoływane, gdy usunie się jego przyczynę. *Brud*: miasto z 16 budynkami bez fontanny i ogrodu ściąga olbrzymie szczury; każda fontanna lub ogród dba o 6 budynków. *Niespokojni umarli*: 3 bohaterów leżących martwych bez świątyni powstaje jako szkielety tam, gdzie padł ostatni; świątynia albo ich wskrzeszenie zatrzyma ich w ziemi, a królestwo na drodze Nieumarłych z Ossuarium bierze ich na strażników. *Dzicz*: budynek dalej niż 60 pól od zamku bez wieży strzelniczej lub posterunku w promieniu 12 ściąga straszne wilki; faktorie się nie liczą, podobnie obozy królestwa Dziczy. Nic nie naciska na królestwo przez pierwsze 5 minut ani na poziomie, który nie pozwala na budynek będący odpowiedzią. Orcze obozy wojenne napadają na to, co się buduje: najbliższą budowę lub trwające ulepszenie.
+## Skutki zaniedbań
 
-**Najazdy zza mapy** (tylko w wolnej grze): gdy królestwo przetrwa 12 minut, co 7 minut nadchodzi najazd. Najpierw, 45 s wcześniej, przychodzi wielkie ostrzeżenie: kryzys w rzędzie powiadomień i sztandar korony w miejscu na krawędzi mapy, którędy wkroczy fala, z informacją, przeciw czemu ją dobrano i jakie potwory w niej są. Potem cała fala wkracza naraz i rusza na zamek. Liczba zależy od liczby bohaterów królestwa w chwili przybycia: 0,6 potwora na bohatera (co najmniej 3, najwyżej 24), a każde 5 bohaterów sprowadza groźniejsze rodzaje. Rodzaje dobiera się przeciw temu, jak stoi królestwo: wielu łuczników i magów spotyka szybkie lub opancerzone potwory, linia frontu w zwarciu potwory atakujące z daleka lub trujące, wiele wież i murów potwory oblężnicze i szybkie, a królestwo bez świątyni truciznę. Fala nigdy nie przyprowadza więcej potworów, niż ziemia pomieści. Najeźdźcy niosą łaskę najazdu: poruszają się trzy razy szybciej niż ich rodzaj, co widać w ich szczegółach.
+Te trzy zagrożenia zależą od tego, jak rządzisz królestwem. Kronika i strona „Królestwo” ostrzegają minutę wcześniej. Usuń przyczynę na czas, a nic nie przyjdzie.
 
-**Gobliński szaman** — Co 20s leczy do czterech rannych sojuszników w 4 polach o 18 PŻ, najwyżej sześć razy za życia. Zabij wsparcie albo wyczerp jego lekarstwa.
+| Zaniedbanie | Przyczyna | Co przychodzi | Jak to zatrzymać |
+|----------|----------------|------------|----------------|
+| *Brud* | 16 budynków bez fontanny i ogrodu | Olbrzymie szczury | Zbuduj fontanny albo ogrody. Każda fontanna i każdy ogród wystarcza na 6 budynków |
+| *Niespokojni umarli* | 3 poległych bohaterów i brak świątyni | Szkielety, tam, gdzie padł ostatni bohater | Zbuduj świątynię albo wskrześ bohaterów |
+| *Dzikie okolice* | Budynek dalej niż 60 pól od zamku, bez wieży strzelniczej i posterunku strażnika w promieniu 12 pól | Wilkory | Zbuduj obok wieżę albo posterunek |
 
-**Bandycki sabotażysta** — Najpierw podchodzi do pobliskich budynków i zadaje im 2,5× zwykłych obrażeń. Walczy z przechwytującym bohaterem; lekki pancerz ułatwia przechwycenie.
+- Za każdym razem przychodzi stado 3 potworów, bez względu na to, jak silne jest królestwo. Z tego samego powodu żyje naraz najwyżej 6 potworów
+- Na drodze Nieumarłych królestwo z Ossuarium dostaje te szkielety jako strażników
+- Faktorie i obozy królestwa na drodze Dziczy nie liczą się do *dzikich okolic*
+- Nic nie przychodzi przez pierwsze 5 minut ani na poziomach, na których nie możesz zbudować tego, co pomaga
 
-**Jadowity skorpion** — Trafione żądło zostawia truciznę 3 PŻ/s na 5s, bez kumulacji. Antidotum i oczyszczenie ją usuwają; eskortuj słabych bohaterów na ziemiach skorpionów.
+## Najazdy zza mapy
 
-**Piaskowcowy strażnik** — Wolny i ciężko opancerzony. Przy połowie zdrowia raz za życia otrzymuje własną tarczę 80 PŻ na 10s. Korzystaj z ostrzału lub trucizny.
+Tylko w wolnej grze. Pierwszy najazd przychodzi po 12 minutach, potem jeden co 7 minut.
 
-**Wrogi nekromanta** — Gdy widzi wrogiego bohatera, co 30s przyzywa dwa zwykłe szkielety: cztery za życia, najwyżej 32 żywe przyzwane szkielety na świecie. Rzut oznacza zielony krąg kości. Zabij słabego przyzywacza wcześnie; istniejące szkielety zostają i nie przyzywają kolejnych.
+- Ostrzeżenie pojawia się 45 s wcześniej. Mówi, przeciw czemu dobrano falę i jakie są w niej potwory. Sztandar na skraju mapy pokazuje, którędy wejdą
+- Cała fala wchodzi naraz i idzie na zamek
+- W fali jest 0,6 potwora na każdego bohatera, którego wtedy masz, co najmniej 3 i najwyżej 24. Co 5 bohaterów przychodzą groźniejsze rodzaje
+- Najeźdźcy poruszają się trzy razy szybciej niż zwykle
 
-**Łowca widm** — Szybki, słaby wojownik wręcz, który najpierw ściga widocznych strzelców, medyków i dowódców. Przechwyć go pierwszą linią lub spowolnij. Straż trzyma zasięg; widmo używa naziemnych ścieżek i nie przekracza wody.
+| Twoje królestwo | Co przychodzi |
+|--------------|------------|
+| Głównie strzelcy i magowie | Szybkie albo opancerzone potwory |
+| Głównie bohaterowie walczący wręcz | Potwory, które strzelają albo zatruwają |
+| Dużo wież i murów | Potwory oblężnicze i szybkie |
+| Brak świątyni | Potwory, które zatruwają |
 
-**Taktyczne posiłki najazdów**: Forteca goblinów → Gobliński szaman; Obóz bandytów → Bandycki sabotażysta; Piaskowy grobowiec → Jadowity skorpion, Piaskowcowy strażnik; Zamek nieumarłych → Wrogi nekromanta, Łowca widm.
+## Zdolności wrogów
 
-Najazdy kampanii stosują jej listę wrogów; tryb piaskownicy używa wszystkich oddziałów kryjówki.
+- **Gobliński szaman**: co 20 s leczy do czterech rannych sojuszników w promieniu 4 pól o 18 PŻ, najwyżej sześć razy. Zabij go najpierw
+- **Bandycki sabotażysta**: atakuje pobliskie budynki i bije je 2,5× mocniej. Gdy zatrzyma go bohater, walczy, ale ma lekki pancerz
+- **Jadowity skorpion**: jego żądło zatruwa: 3 PŻ/s przez 5 s, bez kumulacji. Pomagają odtrutki i oczyszczenie. Dawaj słabym bohaterom eskortę
+- **Piaskowcowy strażnik**: powolny, z ciężkim pancerzem. Raz, przy połowie zdrowia, dostaje tarczę 80 PŻ na 10 s. Osłabiaj go z daleka albo trucizną
+- **Wrogi nekromanta**: co 30 s przywołuje dwa szkielety, dopóki widzi bohatera, razem najwyżej cztery. Na mapie żyją naraz najwyżej 32 przywołane szkielety. Gdy czaruje, widać zielony krąg z kości. Zabij go szybko: szkielety zostaną, ale nie przywołają następnych
+- **Widmowy łowca**: szybki, ale kruchy. Najpierw atakuje bohaterów, którzy strzelają, leczą albo dowodzą. Zatrzymaj go pierwszą linią albo spowolnij. Nie przejdzie przez wodę
+- **Plujnik jadu**: co 18 s zaznacza strefę o promieniu 2 pól, do 8 pól od siebie. Po 3 s strefa zatruwa: 4 PŻ/s przez 5 s. Wyjdź z niej albo zabij go wcześniej. Truciznę usuwają odtrutki i oczyszczenie
+- **Wiązacz klątw**: co 20 s zaznacza strefę o promieniu 2 pól, do 9 pól od siebie. Po 2 s bohaterowie w środku dostają o 25% więcej obrażeń przez 4 s. Bez kumulacji, oczyszczenie to zdejmuje
+- **Nietoperz wampir**: szybki, ale kruchy. Każde trafienie leczy go o najwyżej 4 PŻ, a przez całe życie o 60 PŻ. Gdy bohater ma tarczę, nie leczy się wcale. Ma skrzydła, ale chodzi jak inni, więc strzelaj do niego albo go spowolnij
+- **Dzielący się szlam**: po śmierci raz dzieli się na najwyżej dwa szlamy, które mają 35% jego maks. PŻ i połowę jego ataku i obrony. One już się nie dzielą i nie dają złota ani PD. Naraz żyje ich najwyżej 64. Najlepsze są obrażenia obszarowe
+- **Pikinier**: trafienie spowalnia cel na 3 s. Oczyszczenie to usuwa
+- **Tarczownik**: co 24 s daje najwyżej czterem sojusznikom w promieniu 2 pól tarczę 40 PŻ na 8 s, najwyżej sześć razy. Zabij go najpierw albo użyj trucizny
+- **Saper**: kruchy. Co 18 s celuje ładunkiem w bohatera w promieniu 3 pól. Po 3 s ładunek zadaje 40 obrażeń w promieniu 2 pól. Zabij sapera, a wybuchu nie będzie. Budynki bije trzy razy mocniej
+- **Bestia oblężnicza**: powolna i trudna do zabicia. Budynki bije cztery razy mocniej. Zatrzymaj ją pierwszą linią i strzelaj do niej
 
-**Plujnik jadu** — Ostrzega przez 3s przed trucizną w promieniu 2 pól z odległości do 8: 4 PŻ/s na 5s, co 18s. Zabij słabego plujnika przed trafieniem, opuść ostrzeżenie lub przygotuj antidotum i oczyszczenie.
+Żeby pokonać falę z nazwą, trzeba zabić też przywołane szkielety i szlamy z podziału.
 
-**Wiązacz klątw** — Zaznacza promień 2 z odległości do 9, ostrzega 2s i zwiększa otrzymywany obrażenia o 25% na 4s, co 20s. Bez kumulacji, możliwe oczyszczenie. Najpierw zabij wiązacza lub wspieraj front.
-
-**Nietoperz wampir** — Szybki i słaby. Faktyczna utrata PŻ od jego ciosu wręcz leczy do 4 PŻ na cios i 60 za życia, nigdy ponad maksimum. Tarcze blokują leczenie. Skrzydła nadal korzystają z dróg naziemnych; skupiony ostrzał i spowolnienie pomagają.
-
-**Dzielący się śluz** — Przy śmierci raz dzieli się na najwyżej dwa zwykłe śluzy, każdy z 35% maksymalnych PŻ i połową ataku i obrony matki, z rangą. Nie dzielą się i nie dają złota ani PD za zabicie. Najwyżej 64 żywe dzieci na świecie. Użyj obrażeń obszarowych i przygotuj drugi front.
-
-Pokonanie nazwanej fali obejmuje jej przyzwane szkielety i małe śluzy; zabicie samego źródła nie kończy fali.
-
-**Pikinier** — Trafiona pika spowalnia cel na 3s. Osłoń słabych bohaterów frontem; oczyszczenie usuwa spowolnienie.
-
-**Tarczownik** — Tarcza 40 PŻ na 8s w promieniu 2, do czterech sojuszników na rzut i sześciu rzutów za życia, co 24s. Ranga jej nie mnoży. Silniejsze tarcze zostają. Skup atak na tarczowniku lub użyj trucizny.
-
-**Saper** — Słaby saper: cel do 3 pól, ostrzeżenie 3s, potem 40 obrażeń w promieniu 2, co 18s. Jego śmierć anuluje wybuch. Ciosy w budynki używają ataku już zmienionego rangą i jednego ×3.
-
-**Bestia oblężnicza** — Wolny ciężki wojownik uderza w budynki za ×4 połowy ataku już zmienionego rangą. Zatrzymaj frontem i skup ostrzał; wysoka obrona utrudnia szturm wręcz bez wsparcia.
-
-Gnashfang przy każdym wezwaniu zbiera cały legion — pikiniera, tarczownika, goblińskiego łucznika, goblińskiego szamana, sapera i bestię oblężniczą — dwunastu za życia. Śledzą środek jego straży i przeżywają jego śmierć. Cios ostrzega 2,4s, wybiera do 4 pól i uderza promień 3; ostatni dwaj łucznicy to osobne ograniczone wezwanie. Dopóki stoi jego gobliński fort, może wezwać aż dwudziestu czterech, więc zburzenie go najpierw zmniejsza jego straż o połowę.
-
-Wydmowy skorpion w każdej fazie wykopuje swój miot: cztery jadowite skorpiony na wezwanie, dwanaście za życia. Weź antidota i trzymaj strzelców z dala od nor.
-
-**Pancerne koszary** — Pancerny front, łucznicy i ograniczone leczenie. Najpierw zabij medyka lub użyj ostrzału i trucizny. 3200 HP. Garnizon: Tarczownik, Goblin łucznik, Gobliński szaman. Cykl najazdu: Tarczownik, Pikinier, Goblin łucznik, Gobliński szaman, Pikinier, Goblin łucznik. Rodzima ziemia: Las, Góry. Pierwszy najazd 9:00, potem co 6:00; początkowo 4 żołnierzy, po jednym więcej do 8. Zburzenie zatrzymuje nowe straże i najazdy; żywi żołnierze zostają.
-
-**Wylęgarnia zarazy** — Dzielący się front z ostrzeganym jadem i klątwami. Omijaj strefy, oczyszczaj i przygotuj się na ograniczone dzieci. 2200 HP. Garnizon: Dzielący się śluz, Plujnik jadu, Wiązacz klątw. Cykl najazdu: Dzielący się śluz, Plujnik jadu, Wiązacz klątw, Nietoperz wampir, Plujnik jadu, Dzielący się śluz. Rodzima ziemia: Las, Bagno. Pierwszy najazd 8:00, potem co 5:30; początkowo 3 żołnierzy, po jednym więcej do 7. Zburzenie zatrzymuje nowe straże i najazdy; żywi żołnierze zostają.
-
-**Obóz oblężniczy** — Bestia oblężnicza, łucznicy i tarcze pilnują obozu. Saperzy atakują budowy, a bez budów zamek. Przechwyć i zniszcz źródło. 3800 HP. Garnizon: Bestia oblężnicza, Goblin łucznik, Tarczownik. Cykl najazdu: Bestia oblężnicza, Saper, Goblin łucznik, Tarczownik, Saper, Goblin łucznik. Rodzima ziemia: Pustynia, Łąka. Pierwszy najazd 12:00, potem co 8:00; początkowo 3 żołnierzy, po jednym więcej do 6. Zburzenie zatrzymuje nowe straże i najazdy; żywi żołnierze zostają.
-
-**Chata szamana** — Gobliński szaman trzyma bandę chaty na nogach i leczy jej rannych najwyżej sześć razy; gobliny i łucznicy idą z jego najazdami. Najpierw zabij szamana.
-
-**Kryjówka sabotażystów** — Sabotażyści napadają na to, co się buduje, a na zamek, gdy nic się nie buduje: szybko burzą mury, ale noszą lekki pancerz. Pilnuj dalekiej budowy albo przechwyć ich po drodze.
-
-**Nora skorpionów** — Jadowite skorpiony polują blisko nory i zostawiają miasto w spokoju. Ich żądło truje: przed oczyszczeniem nory weź odtrutki albo ołtarz oczyszczenia.
-
-**Zasypane sanktuarium** — Piaskowcowi strażnicy budzą się w sanktuarium i powoli maszerują na miasto. Każdy raz osłania się przy połowie zdrowia: wykrwaw ich z dystansu albo trucizną.
-
-**Krypta nekromanty** — Nekromanci przywołują szkielety, póki widzą bohaterów, więc ich najazdy rosną w marszu. Najpierw zabij przywołującego; jego szkielety nie przywołają kolejnych.
-
-**Kurhan widm** — Łowcy widm mijają pierwszą linię i biegną do łuczników, magów i uzdrowicieli. Trzymaj słabszych za ścianą tarcz albo spowolnij łowców.
-
-**Bagno plujników** — Plujniki jadu zatruwają ziemię z daleka, trzy sekundy po ostrzeżeniu. Wyjdź z oznaczenia, miej odtrutki i najpierw zabij plujniki.
-
-**Krąg klątw** — Wiązacze klątw znaczą bohaterów, którzy przez chwilę dostają więcej obrażeń, a kultyści maszerują obok nich. Oczyszczenie zmywa klątwę; uderz w wiązaczy, zanim spadnie.
-
-**Jaskinia nietoperzy** — Nietoperze wampiry szybko wylatują roją i leczą się tym, co ugryzą. Tarcze odbierają im posiłek; łucznicy i wieże je strącają.
+O tym, która twierdza wysyła jakie potwory i jak często, przeczytasz na stronie [Twierdze wrogów](../systems/enemy-buildings.md).
 
 ## Czytaj dalej
 

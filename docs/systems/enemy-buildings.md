@@ -5,7 +5,7 @@ description: "Why do the raids keep coming?"
 
 ## Why do the raids keep coming?
 
-Scout back along the attackers’ route. Keep guards at home and put a Kill bounty on the source once you can see it. If the objective calls for destroying the stronghold, defeating a patrol leaves the job unfinished.
+Scout back along the way the raiders came until you find the stronghold that sends them. Keep guards at home and put a Kill bounty on the stronghold. If the goal is to destroy it, killing a patrol isn't enough.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
@@ -13,34 +13,33 @@ Scout back along the attackers’ route. Keep guards at home and put a Kill boun
 
 </nav>
 
-1. Your kingdom has spotted a lair. Click Layers (M) to toggle map overlays: known threats, supply, gold in transit, crew works, and spell reach.
+1. Click Layers (M) to see known threats on the map.
 
-2. Drag to inspect a group. Heroes decide where to go. Place a warning flag near danger and a defence flag where you need help. Select a flag to see who will answer.
+2. Drag to select a group of heroes and check on them. You can't order them around. Put a warning flag near danger and a defend flag where you need help. Select a flag to see who will come.
 
-3. Rescue flags attract escorts. Before a hunt, check the party and its odds. Issue a hunting decree in Kingdom to attract volunteers.
+3. A rescue flag brings escorts. Before a hunt, check the party and its odds. A hunt order in Kingdom gets you more volunteers.
 
 ## Attacking Strongholds
 
 ### Attack Sequence
 
-1. Heroes reach the vicinity of the stronghold
-2. They first engage the **guard enemies** (up to 3); the guards also come for anyone who robs the vault or strikes the walls, even from a distance
-3. While near the stronghold, they can **steal gold**, but not in the middle of a fight: the theft waits until the fight is over
-4. Once the gold is depleted, they can **attack the walls**
-5. When wall HP reaches zero, the stronghold is destroyed
+1. Heroes reach the stronghold
+2. They fight its **guards**, up to 3. The guards also go after anyone who steals the gold or hits the walls, even from far away
+3. Near the stronghold they can **steal gold**, but not during a fight
+4. Once the gold is gone, they **attack the walls**
+5. When the walls reach 0 HP, the stronghold is destroyed
 
 ### Strategy Tips
 
 :::tip[How to Destroy Strongholds Effectively]
-1. Place a **bounty quest** (with a high reward) near the stronghold
-2. Make sure you have enough ranged heroes (Mages / Rangers)
-3. Mages (attack range 12) and Rangers (attack range 11) can fire from a safe distance
-4. Bring Guards along to protect your ranged units
-5. Have Builders ready to repair any damaged buildings
+1. Put a **Kill bounty** with a high reward on the stronghold
+2. Have enough Mages (attack range 12) and Rangers (attack range 11). They can shoot from a safe distance
+3. Bring Guards to protect them
+4. Have Builders ready to repair damaged buildings
 :::
 
 :::caution[Note]
-Attacking stronghold walls **does not grant experience**. Only killing guard enemies yields experience. Razing a stronghold gives +25 renown and pays any bounty on it; nothing drops.
+Hitting the walls gives **no experience**. Killing the guards does. Razing a stronghold gives +25 renown and pays any bounty on it. You also find one item, which goes to the vault.
 :::
 
 ## Stronghold Types
@@ -77,70 +76,69 @@ Attacking stronghold walls **does not grant experience**. Only killing guard ene
 | **Bat Cave** | Vampire Bat | 11 tiles | -- |
 | **Rebel Guild** | Bandit | 9 tiles | Event only |
 
-:::note[One Per Map]
-The Goblin Fortress and Undead Castle can each appear at most once on the entire map.
-:::
+Armored Barracks appear in Forest or Mountain, Plague Hatcheries in Forest or Swamp, Siege Camps in Desert or Grassland.
 
 ## Lair Raids
 
-Each stronghold raids by its kind:
+A lair's first raid has the lower number of raiders. Each raid after that has one more, up to the higher number.
 
 | Lair | First raid | Then every | Raiders | Target |
 |------|------|------|------|------|
-| **Slime Pool** | — | — | none | — |
-| **Goblin Tent** | 8:00 | 5:00 | 3, one more each raid, 6 at most | the town |
-| **Bandit Camp** | 6:00 | 4:00 | 2, one more each raid, 5 at most | the trade road (the nearest Trading Post), else the town |
-| **Goblin Fortress** | 11:00 | 6:00 | 4, one more each raid, 8 at most | the town |
-| **Orc War Camp** | 10:00 | 6:00 | 2, one more each raid, 5 at most | what is being built, else the castle |
-| **Goblin Watchtower** | 8:00 | 5:00 | 3, one more each raid, 6 at most | the town |
-| **Dark Shrine** | 11:00 | 7:00 | 2, one more each raid, 4 at most | the town |
+| **Goblin Tent** | 8:00 | 5:00 | 3 to 6 | the town |
+| **Bandit Camp** | 6:00 | 4:00 | 2 to 5 | the nearest Trading Post, else the town |
+| **Goblin Fortress** | 11:00 | 6:00 | 4 to 8 | the town |
+| **Undead Castle** | 12:00 | 7:00 | 4 to 8 | the town |
+| **Dragon Nest** | 15:00 | 10:00 | 1 | the town |
+| **Orc War Camp** | 10:00 | 6:00 | 2 to 5 | what is being built, else the castle |
+| **Goblin Watchtower** | 8:00 | 5:00 | 3 to 6 | the town |
+| **Dark Shrine** | 11:00 | 7:00 | 2 to 4 | the town |
 | **Troll Cave** | 14:00 | 10:00 | 1 | the town |
-| **Harpy Roost** | 9:00 | 6:00 | 2, one more each raid, 4 at most | the town |
-| **Armored Barracks** | 9:00 | 6:00 | 4, one more each raid, 8 at most | the town |
-| **Plague Hatchery** | 8:00 | 5:30 | 3, one more each raid, 7 at most | the town |
-| **Siege Camp** | 12:00 | 8:00 | 3, one more each raid, 6 at most | what is being built, else the castle |
-| **Shaman Hut** | 9:00 | 6:00 | 2, one more each raid, 5 at most | the town |
-| **Saboteur Hideout** | 8:00 | 5:00 | 2, one more each raid, 4 at most | what is being built, else the castle |
-| **Scorpion Burrow** | — | — | none | — |
-| **Sunken Sanctum** | 12:00 | 8:00 | 2, one more each raid, 4 at most | the town |
-| **Necromancer's Crypt** | 11:00 | 7:00 | 2, one more each raid, 5 at most | the town |
-| **Wraith Barrow** | 10:00 | 6:30 | 2, one more each raid, 4 at most | the town |
-| **Spitter Bog** | 9:00 | 6:00 | 2, one more each raid, 4 at most | the town |
-| **Hex Circle** | 11:00 | 7:00 | 2, one more each raid, 4 at most | the town |
-| **Bat Cave** | 8:00 | 5:00 | 3, one more each raid, 6 at most | the town |
+| **Harpy Roost** | 9:00 | 6:00 | 2 to 4 | the town |
+| **Armored Barracks** | 9:00 | 6:00 | 4 to 8 | the town |
+| **Plague Hatchery** | 8:00 | 5:30 | 3 to 7 | the town |
+| **Siege Camp** | 12:00 | 8:00 | 3 to 6 | what is being built, else the castle |
+| **Shaman Hut** | 9:00 | 6:00 | 2 to 5 | the town |
+| **Saboteur Hideout** | 8:00 | 5:00 | 2 to 4 | what is being built, else the castle |
+| **Sunken Sanctum** | 12:00 | 8:00 | 2 to 4 | the town |
+| **Necromancer's Crypt** | 11:00 | 7:00 | 2 to 5 | the town |
+| **Wraith Barrow** | 10:00 | 6:30 | 2 to 4 | the town |
+| **Spitter Bog** | 9:00 | 6:00 | 2 to 4 | the town |
+| **Hex Circle** | 11:00 | 7:00 | 2 to 4 | the town |
+| **Bat Cave** | 8:00 | 5:00 | 3 to 6 | the town |
+| **Graveyard**, **Sand Tomb** | 10:00 | 6:40 | 3 to 6 | the town |
 
-- Every raid is announced 30 seconds ahead in the chronicle, with the lair's place once your heroes have seen it; an unseen lair is announced without one, so scouting pays.
-- A kingdom left quiet hears from its nearest lair: when no lair you have seen will raid within five minutes and no monster stands near the castle, the nearest lair you have seen raids early, announced as ever.
-- A raid sets out as one party from beside the lair. Easy sends one raider fewer, hard two more.
-- Each lair keeps up to 3 guards of its own kind, one new guard every 30 seconds.
-- Razing a lair ends its raids and brings the crown half of what is left of its hoard; what heroes plundered before is theirs.
-- Selecting a lair shows who lives there and what answers them, when the next raid sets out and what razing it would recover.
-- Other lairs raid the town like the default (first after 10:00, then every 6:40, 3 to 6 raiders); a Spider Nest, a Wolf Den and a Rat Warren send none.
+- The Slime Pool, Spider Nest, Wolf Den, Rat Warren and Scorpion Burrow send no raids
+- The Chronicle announces a raid 30 seconds ahead. It gives the place only if your heroes have seen the lair
+- If no lair you've seen will raid within five minutes and no monster is near the castle, the nearest one you've seen raids early. You get the same warning
+- The raiders set out together from beside the lair. Easy sends one fewer, hard two more
+- In a campaign, raids use only the enemies that campaign allows
+- Razing a lair ends its raids. Monsters already out stay. You get half of the gold it still holds, and heroes keep what they stole
+- Select a lair to see who lives there, how to fight them, when the next raid leaves and how much gold you'd get
 
 ## Monsters Coming Back
 
-Once no stronghold of the map is left standing, the monsters come back to rebuild one:
+When no stronghold is left on the map, monsters come back to rebuild one:
 
 | Step | What happens |
 |------|-------------|
 | Delay | About 3 minutes after the last stronghold falls |
-| Party | Five monsters of one of the map's stronghold kinds walk in from the nearest map edge |
-| Site | One of the old stronghold sites, far from the castle and clear of your buildings |
-| Worksite | When three reach it: the stronghold at about a third of its walls; it spawns nothing and sends no raid |
-| Done | After 2 minutes it stands whole as an ordinary stronghold |
-| Stopped | Kill the party on the way or raze the worksite; the next attempt comes 5 minutes later |
+| Party | Five monsters walk in from the nearest map edge |
+| Site | An old stronghold site, far from the castle and clear of your buildings |
+| Worksite | Work starts when three have arrived. The walls are at about a third. It spawns nothing and sends no raid |
+| Done | After 2 minutes it's an ordinary stronghold |
+| Stopped | Kill the party on the way or raze the worksite. The next attempt comes 5 minutes later |
 
-A map never gets more strongholds back than it began with, and one that began with none never gets any.
+A map never gets back more strongholds than it began with. If it began with none, none appear.
 
 ## Stronghold Stats
 
 | Stat | Value |
 |------|-------|
-| HP | 2,500 |
+| HP | 2,500. Plague Hatchery 2,200, Armored Barracks 3,200, Siege Camp 3,800 |
 | Max Guards | 3 |
 | Guard Refill | One every 30 seconds up to the maximum |
 | Gold Theft | 5g × (1 + luck ÷ 10) |
-| Attack Damage | 8 + ATK/4 |
+| Attack Damage | 8 + ATK/4 for each hit on the walls |
 | Theft Cooldown | 9 seconds |
 
 ## Stronghold Spawn Rules
@@ -153,7 +151,7 @@ A map never gets more strongholds back than it began with, and one that began wi
 
 ## Faction Groups
 
-Strongholds are grouped by faction. In sandbox mode, you can select specific factions:
+In sandbox mode you can choose which factions appear:
 
 | Faction | Included Strongholds |
 |---------|---------------------|

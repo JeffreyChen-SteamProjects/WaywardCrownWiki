@@ -1,90 +1,89 @@
 ---
-title: "Mapas y Terreno"
+title: "Mapas y terreno"
 description: "¿Por qué no llegan al objetivo?"
 ---
 
 ## ¿Por qué no llegan al objetivo?
 
-1. Cámara: mantén pulsado el botón derecho del ratón y arrastra para moverte. Gira la rueda para acercar o alejar.
-
-2. El terreno oscuro está sin explorar. Los héroes despejan la niebla al caminar, y los exploradores llegan más lejos. El terreno descubierto permanece en el mapa, pero los monstruos solo aparecen donde un héroe puede verlos ahora.
-
-3. Tu reino ha avistado una guarida. Pulsa Capas (M) para alternar vistas sobre el mapa: amenazas conocidas, abastecimiento, oro en tránsito, obras de la cuadrilla y alcance de hechizos.
+Comprueba el camino desde la puerta del castillo hasta una casilla libre junto al objetivo. Haz que alguien lo explore otra vez antes de encargar obras: el terreno explorado se queda en el mapa, pero los enemigos que había allí pueden haberse movido.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Edificios](../gameplay/buildings.md)  ·  [Fortalezas Enemigas](enemy-buildings.md)  ·  [Editores de Mapas y Campañas](../development/editors.md)
+[Edificios](../gameplay/buildings.md)  ·  [Fortalezas enemigas](enemy-buildings.md)  ·  [Editor de mapas y campañas](../development/editors.md)
 
 </nav>
 
-## obras de terreno
+1. Mantén pulsado el botón derecho del ratón y arrastra para mover el mapa. Gira la rueda para acercar o alejar.
 
-Marca casillas en el mapa y los trabajadores adecuados se encargarán del resto. El oro se cobra al marcar y se reembolsa íntegro si anulas la orden antes de que empiecen.
+2. El terreno oscuro está sin explorar. Los héroes lo descubren al andar, y los exploradores son los que llegan más lejos. Solo ves monstruos donde tu reino puede ver ahora mismo.
 
-Elige una obra y haz clic en una casilla o arrastra por el mapa.
+3. Haz clic en Capas (M) para mostrar en el mapa las amenazas conocidas, los suministros, el oro en camino, las obras de la cuadrilla y hasta dónde llegan los hechizos.
+
+## Obras de terreno
+
+Elige una obra y haz clic en una casilla o arrastra por el mapa. Van a hacerla los trabajadores adecuados. Pagas al marcar una casilla. Si la cancelas antes de que empiecen, lo recuperas todo.
 
 | Nombre | Función |
 | --- | --- |
-| Camino | Los aldeanos tienden camino de piedra sobre terreno libre sin edificar. |
-| Hierba | Los druidas convierten arena, nieve, barro, prado florido o bosque en pradera abierta. |
-| Árbol | Los druidas alzan árboles, convirtiendo la casilla en bosque que frena el paso y bloquea la vista. |
-| Plantas | Los druidas siembran flores silvestres y maleza en terreno libre. |
-| Montaña | Los enanos alzan terreno libre en montañas que se cruzan despacio. Las casillas de montaña adyacentes se elevan más juntas. |
-| Excavar | Los enanos excavan roca junto a un túnel u otra casilla marcada. Cambia al subsuelo para marcar. |
-| Mina | Extrae 20 de oro por estación durante seis estaciones. |
-| Túnel | Abre un camino por una casilla de montaña. |
-| Paso fortificado | Pavimenta un paso. Puestos y torres frenan al enemigo. Las almenaras amplían el alcance y los bastiones el efecto. |
-| Puente levadizo | Elige la orilla para salvar 1–4 casillas. Maneja el puente en el resumen y repáralo allí tras cuatro estaciones. |
+| Camino | Lo hacen los aldeanos en terreno libre sin edificios. |
+| Hierba | Los druidas convierten arena, nieve, barro, prado florido o bosque en pradera. |
+| Árbol | Los druidas convierten la casilla en bosque. Se pasa más despacio y tapa la vista. |
+| Plantas | Los druidas plantan flores y arbustos en terreno libre. |
+| Montaña | Los enanos levantan una montaña en terreno libre, y se cruza despacio. Las casillas de montaña juntas crecen más. |
+| Excavar | Los enanos cavan la roca que esté junto a un túnel o a otra casilla marcada. Cambia antes al subsuelo. |
+| Mina | Una montaña da 20 de oro por estación durante seis estaciones. |
+| Túnel | Abre un camino a través de una casilla de montaña. |
+| Paso fortificado | Pavimenta un paso entre montañas. Un Puesto de guardia o una Torre de arqueros cercanos frenan al enemigo. Una Almenara llega más lejos y un Bastión frena más. |
+| Puente levadizo | Haz clic en una orilla con 1–4 casillas de agua. Súbelo o bájalo en el resumen del reino. Repáralo desde la misma orilla tras cuatro estaciones. |
 
-## Tipos de Terreno
+## Tipos de terreno
 
-| Terreno | Transitable | Coste de Movimiento | Relieve | Generación de Enemigos |
-|---------|-------------|---------------------|-------------|------------------------|
-| **Pradera** | Sí | 1 | A nivel | Rata gigante, Bandido, Arpía |
-| **Bosque** | Sí | 2 | Algo elevado | Limo, Zombi, Lobo huargo, Araña gigante, Cultista oscuro |
-| **Montaña** | Sí | 3 | Alto | Goblin, Esqueleto, Dragón, Bruto orco, Arquero goblin, Trol |
-| **Agua** | No | -- | Bajo | -- |
-| **Pueblo** | Sí | 1 | A nivel | -- |
-| **Camino** | Sí | 1 | A nivel | -- |
-| **Pantano** | Sí | 3 | Algo hundido | -- |
-| **Desierto** | Sí | 2 | Algo elevado | Espectro de arena |
-| **Barro** | Sí | 2 | Algo hundido | -- |
-| **Nieve** | Sí | 1 | Algo elevado | Rata gigante, Bandido, Arpía |
-| **Colinas** | Sí | 1 | Elevado | Rata gigante, Bandido, Arpía |
-| **Tierras baldías** | Sí | 2 | Algo elevado | Espectro de arena |
-| **Prado florido** | Sí | 1 | A nivel | Rata gigante, Bandido, Arpía |
-| **Pastizal** | Sí | 1 | A nivel | Rata gigante, Bandido, Arpía |
+| Terreno | Transitable | Coste de movimiento | Relieve | Enemigos que salen |
+|---------|----------|---------------|-------------|--------------|
+| **Pradera** | Sí | 1 | Llano | Rata gigante, Bandido, Arpía |
+| **Bosque** | Sí | 2 | Algo elevado | Limo, Zombi, Lobo huargo, Cultista oscuro, Araña gigante, Zapador, Chamán goblin, Saboteador bandido, Ligador de maleficios |
+| **Montaña** | Sí | 3 | Alto | Goblin, Esqueleto, Dragón, Bruto orco, Arquero goblin, Trol, Piquero, Portaescudo, Bestia de asedio, Nigromante enemigo, Cazador espectral, Murciélago vampiro |
+| **Agua** | No | — | Bajo | — |
+| **Pueblo** | Sí | 1 | Llano | — |
+| **Camino** | Sí | 1 | Llano | — |
+| **Pantano** | Sí | 3 | Algo hundido | Escupidor de veneno, Limo fisible |
+| **Desierto** | Sí | 2 | Algo elevado | Espectro de arena, Escorpión venenoso, Guardián de arenisca |
+| **Barro** | Sí | 2 | Algo hundido | — |
+| **Nieve** | Sí | 1 | Algo elevado | Los mismos que en Pradera |
+| **Colinas** | Sí | 1 | Elevado | Los mismos que en Pradera |
+| **Tierras baldías** | Sí | 2 | Algo elevado | Los mismos que en Desierto |
+| **Prado florido** | Sí | 1 | Llano | Los mismos que en Pradera |
+| **Pastizal** | Sí | 1 | Llano | Los mismos que en Pradera |
 
 :::tip[Coste de Movimiento]
-Los números más bajos significan movimiento más rápido. Camino y Pueblo tienen el menor coste de movimiento (1), mientras que Montaña y Pantano tienen el mayor (3). Hacer buen uso de los caminos puede mejorar enormemente la eficiencia de desplazamiento de los héroes.
+Cuanto más bajo, más rápido. Un camino hace que su casilla cueste 1, así que donde más ayuda es en montañas y pantanos (3).
 :::
 
-## Cofres del Tesoro
+## Cofres del tesoro
 
 | Propiedad | Valor |
-|-----------|-------|
-| Cantidad inicial | 250 en un mapa de 1000 × 1000, en proporción en uno más pequeño, al menos 10 |
-| Rango de oro | 20 ~ 55o |
-| Ubicación | Áreas transitables fuera de los Pueblos |
+|----------|-------|
+| Cantidad inicial | 250 en un mapa de 1000 × 1000, menos en uno más pequeño, al menos 10 |
+| Cantidad de oro | 20 ~ 55 de oro |
+| Dónde están | Zonas transitables fuera de los pueblos |
 
-Los héroes recogen automáticamente los cofres del tesoro al pasar sobre ellos. Con la habilidad de investigación "Sentido del tesoro", el oro se incrementa en un +50%. Un cofre abierto se queda donde estaba, con la tapa echada hacia atrás, durante dos minutos de juego y luego desaparece. No impide construir, y el edificio que se coloca encima lo retira.
+Un héroe abre un cofre al pasar por encima. Con la investigación «Sentido del tesoro» se lleva un 50% más de oro. Un cofre abierto desaparece a los dos minutos de juego, y puedes construir encima.
 
-## Especificaciones del Mapa
+## Especificaciones del mapa
 
 | Propiedad | Valor |
-|-----------|-------|
-| Tamaño predeterminado | 1000 x 1000 casillas |
-| Rango ajustable | 250 ~ 1000 casillas |
+|----------|-------|
+| Tamaño normal | 1000 × 1000 casillas |
+| Tamaños posibles | 250 ~ 1000 casillas |
 
-## Generación de Mapas
+## Generación de mapas
 
-Los mapas del modo libre se crean al azar cada vez:
+Cada mapa del Modo libre es al azar:
 
-1. Se distribuye el terreno
-2. Se dan alturas al terreno: las montañas se elevan desde su base hacia el centro de la cordillera, las colinas suben hacia las montañas que rodean y las laderas se suavizan, así que las tierras altas se ven como pendientes y no como escalones. Un nivel cuyo mapa no trae alturas propias (el tutorial, el reino de la Demo, las expediciones) las obtiene de su terreno de la misma manera. Un edificio levantado en una ladera o en una montaña queda sobre suelo nivelado a la altura media de su planta.
-3. El Castillo y su área de Pueblo se colocan en un punto aleatorio de la mitad central del mapa (las demás formas del terreno lo colocan según su propia regla)
-4. Se dispersan cofres del tesoro por la naturaleza: 250 en un mapa de 1000 × 1000 casillas, menos en un mapa más pequeño en proporción a su superficie, nunca menos de 10
-5. Las fortalezas enemigas se colocan lejos del Castillo
+- El castillo y su pueblo están en un punto al azar de la mitad central del mapa. Algunas formas del terreno los ponen en otro sitio
+- Las fortalezas enemigas están lejos del castillo
+- Las montañas son más altas hacia el centro de la sierra, y las colinas suben hacia las montañas que tienen al lado
+- Un edificio en una ladera o en una montaña allana el suelo que tiene debajo
 
 <!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
 ### Forma del terreno
@@ -97,7 +96,7 @@ Los mapas del modo libre se crean al azar cada vez:
 | Paso de montaña | Una sierra parte el mapa y solo la cruza un paso. Las invasiones vienen solo del otro lado. |
 | Gran río | Un río parte el mapa. Solo se cruza por tres vados. |
 | Valle | El castillo está entre dos sierras. El valle solo se abre en sus dos extremos. |
-| Costa | El mar queda detrás del castillo. No se puede construir en él y de él no viene ningún enemigo. |
+| Costa | Detrás del castillo está el mar. No se puede construir en él y de ahí no vienen enemigos. |
 | Pantano | Casi todo el mapa es pantano y charcas, y por el pantano se camina despacio. Cinco caminos secos van del castillo a los bordes. |
 | Desierto | Arena y roca cubren el mapa, y por la arena se camina despacio. Bosque y hierba solo crecen en los oasis. |
 <!-- land-shapes:end -->

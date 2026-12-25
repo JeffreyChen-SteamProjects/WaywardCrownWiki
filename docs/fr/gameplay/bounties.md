@@ -5,11 +5,7 @@ description: "Pourquoi personne ne prend la prime ?"
 
 ## Pourquoi personne ne prend la prime ?
 
-1. Placez un drapeau de prime pour afficher votre prix. Ouvrez le panneau Primes, cliquez sur Placer une prime, puis sur une case, un ennemi ou un camp sur la carte. Les héros jugent seuls si l'or vaut le risque ; sélectionnez le drapeau pour voir qui l'accepte et pourquoi les autres refusent.
-
-2. Personne n'a encore pris votre prime. Sélectionnez le drapeau pour voir ce que chaque héros exige et quelle récompense le déciderait.
-
-3. Les drapeaux de secours attirent des escortes. Vérifie les chances et décrète la chasse.
+Sélectionnez le drapeau. Il montre pourquoi chaque héros refuse. Si la récompense est trop basse, augmentez-la. S'ils ne veulent pas y aller seuls, attendez que d'autres héros se soient reposés. Pour protéger un Comptoir commercial, placez le drapeau « Défendre » sur le bâtiment lui-même. Placez un drapeau « Avertissement » près d'un danger pour en éloigner les nouveaux héros.
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
@@ -17,87 +13,89 @@ description: "Pourquoi personne ne prend la prime ?"
 
 </nav>
 
-**Explorer** → **Tuer** · Défendre · Avertissement · Secourir
+1. Ouvrez le panneau Primes, cliquez sur **Poser une prime**, puis sur une case, un ennemi ou un camp.
+
+2. Les héros décident seuls. Sélectionnez le drapeau pour voir qui ira, ce que veulent les autres et quelle récompense les ferait changer d'avis.
+
+3. Avec le décret « Appel à la chasse », sur la page Royaume, plus de héros prennent les primes « Tuer ».
 
 ## Types de primes
 
-| Type | Récompense par défaut | Danger | Gloire | Effet |
+| Type | Récompense par défaut | Danger | Prestige | Effet |
 |------|----------------------|--------|--------|--------|
-| **Explorer** | 200g | 0,2 | 0,3 | Les héros se rendent à l'emplacement cible, révélant le brouillard de guerre en chemin ; le drapeau doit être sur un terrain qu'ils peuvent atteindre à pied |
-| **Tuer** | 200g | 0,8 | 0,9 | Éliminer une cible désignée (ennemi ou forteresse ennemie) |
-| **Défendre** | 200g | 0,5 | 0,6 | Patrouiller autour du bâtiment cible jusqu'à expiration du délai |
-| **Avertissement** | 50g de frais | — | — | Marque un endroit comme interdit : jamais pris ni payé ; les héros de niveau inférieur à 8 se tiennent à l'écart de tout ce qui se trouve à moins de 25 cases |
-| **Secourir** | — | — | — | Les drapeaux de secours attirent des escortes. Vérifie les chances et décrète la chasse. |
+| **Explorer** | 200 or | 0,2 | 0,3 | Un héros y va à pied et dissipe le brouillard en chemin. L'endroit doit être accessible à pied |
+| **Tuer** | 200 or | 0,8 | 0,9 | Les héros tuent l'ennemi ou détruisent la forteresse ennemie que vous avez désignés |
+| **Défendre** | 200 or | 0,5 | 0,6 | Les héros patrouillent autour du bâtiment jusqu'à la fin du temps prévu |
+| **Avertissement** | 50 or de frais | — | — | Les héros sous le niveau 8 restent à 25 cases au moins. Personne ne la prend et personne n'est payé |
+| **Secourir** | 200 or | 0,6 | 0,7 | Les héros escortent un percepteur ou une caravane jusqu'à la maison |
 
 ### Placer, augmenter et annuler
 
-- Une prime Tuer doit être placée sur un ennemi ou une forteresse ennemie, et une prime Défendre sur l'un de vos bâtiments ou sur le Château
-- La récompense d'une prime publiée peut être augmentée de +100g ou +500g
-- L'annulation rembourse la récompense, sauf pour une prime Défendre dont la garde a commencé
+- « Tuer » se pose sur un ennemi ou une forteresse ennemie, « Défendre » sur un de vos bâtiments ou sur le château, « Secourir » sur un percepteur ou une caravane. Un double-clic sur un percepteur ou une caravane pose une prime « Secourir ».
+- Le panneau indique ce que vous payez maintenant. Pointez la carte pour voir ce que le drapeau viserait. S'il y a plusieurs cibles, une liste s'affiche quand vous cliquez. C'est pareil pour les sorts.
+- Vous pouvez augmenter la récompense de +100 or ou +500 or.
+- Vous pouvez fixer un délai de 1, 3 ou 5 minutes. À la fin, l'or non versé retourne au trésor.
+- Pour annuler, faites un clic droit sur le drapeau ou utilisez le bouton de son panneau. Les deux indiquent combien vous récupérez.
+- Toute la récompense vous est rendue, avec deux exceptions. Si des héros sont déjà en route, ils s'en partagent un dixième. Si une garde « Défendre » a commencé, vous ne récupérez rien.
+- Si la cible a disparu et qu'il n'y a personne à payer, la récompense revient aussi.
 
 ## Conseils stratégiques
 
-1. **Commencez tôt avec les primes d'exploration** — vous devez dissiper le brouillard de guerre pour localiser ennemis et ressources
-2. **Placez des primes d'élimination près des forteresses ennemies** — guidez les héros pour détruire les menaces
-3. **Placez des primes de défense près des bâtiments importants** — d'autres héros les prennent ; les Gardes y patrouillent déjà sans prime
-4. **Ajustez les récompenses selon la personnalité des héros** — vous n'avez pas besoin de surpayer chaque prime
+1. **Commencez par des primes « Explorer ».** Il faut d'abord trouver les ennemis et les ressources.
+2. **Posez des primes « Tuer » sur les forteresses ennemies** pour vous en débarrasser.
+3. **Posez des primes « Défendre » sur les bâtiments importants.** Les Gardes y patrouillent de toute façon ; la prime fait venir d'autres héros.
+4. **Ne payez pas trop.** Certains héros y vont pour moins.
 
 ## Comment les héros choisissent les primes
 
-Les héros calculent l'attractivité en fonction de leur **personnalité** et des **attributs de la prime** :
+- La récompense, le prestige et, pour les primes « Explorer », la curiosité du héros rendent une prime plus attirante.
+- Le danger, la distance et des PV bas la rendent moins attirante.
+- Un héros cupide regarde surtout la récompense, un héros prudent surtout le danger.
+- Plus le niveau d'un héros est haut, moins la récompense et la distance comptent.
+- Un héros refuse toujours une récompense sous son niveau × 10 or.
+- Les héros sous le niveau 8 refusent les primes placées dans une zone d'avertissement.
 
-- **La récompense**, pondérée par la cupidité du héros
-- **La renommée**, pondérée par son goût de la gloire
-- **Le danger**, pondéré par sa prudence, qui retranche
-- **Un bonus d'exploration**, pondéré par sa curiosité
-- **La distance**, qui retranche
-- **Des points de vie bas**, qui retranchent
-
-La récompense et la distance sont pondérées par le niveau de le héros, et certaines primes sont refusées d'emblée (une récompense inférieure à niveau × 20 pièces d'or, un marqueur Avertissement, ou une prime située dans une zone d'avertissement pour les héros de niveau inférieur à 8). Le poids de chaque élément est détaillé sur la page [Héros](adventurers.md).
+Les chiffres exacts sont sur la page [Héros](adventurers.md).
 
 :::tip[Conseils pratiques]
-- Les **Rôdeurs** ont une grande curiosité et sont les mieux adaptés aux primes d'exploration
-- Les **Guerriers** ont une grande gloire et sont les mieux adaptés aux primes d'élimination
-- Les **Gardes** ne prennent jamais de primes : ils patrouillent autour de vos bâtiments et accourent vers celui qui est attaqué
-- Augmenter la récompense peut persuader les héros réticents d'accepter une prime
+- Les **Rôdeurs** sont curieux. Ils aiment les primes « Explorer ».
+- Les **Guerriers** cherchent la gloire. Ils aiment les primes « Tuer ».
+- Les **Gardes** ne prennent jamais de primes. Ils patrouillent autour de vos bâtiments et courent vers celui qui est attaqué.
 :::
 
 ## Mécaniques de la prime de défense
 
-Les primes de défense exigent que les héros **patrouillent en continu** près de la cible :
-
-| Paramètre | Valeur |
-|-----------|--------|
-| Temps de patrouille requis | 12 secondes |
-
-Après avoir accepté une prime de défense, le héros patrouille autour de la cible. Une fois suffisamment de temps de patrouille accumulé, la prime est complétée : les héros à leur poste se partagent la récompense, et chacun gagne 25 XP si un ennemi est arrivé en vue pendant la garde.
+- Les héros vont et viennent près du bâtiment. Après 12 secondes de patrouille, la prime est accomplie.
+- Les héros de garde se partagent la récompense. Chacun gagne aussi 25 XP si un ennemi est arrivé en vue.
 
 ## Mécaniques de la prime d'élimination
 
-Les primes d'élimination désignent une **cible spécifique** :
+- La prime est accomplie quand la cible est morte. Les héros qui l'ont prise et qui sont à 20 cases ou moins se partagent la récompense à parts égales et gagnent 30 XP chacun. Les traits n'augmentent pas la récompense.
+- Contre une forteresse ennemie, les héros se rassemblent d'abord à environ 22 cases, du côté du château. Ils attaquent ensemble quand 2 à 5 d'entre eux sont là (plus la forteresse est grande, plus il en faut), ou après 24 secondes.
+- Le groupe prend un héros de plus que nécessaire, pas davantage.
+- Les héros à court de potions en achètent d'abord s'ils le peuvent.
+- Un héros resté seul ne continue que s'il l'ose. Sinon, il abandonne la prime.
+- Si tout le groupe meurt ou rentre, un nouveau groupe se rassemble.
+- Le panneau du drapeau montre qui est arrivé, combien de temps ils vont attendre et les chances estimées.
 
-- Peut être un ennemi particulier
-- Peut être une forteresse ennemie
+## Mécaniques de la prime de secours
 
-Une fois la cible éliminée, la prime est automatiquement complétée. Les héros ayant accepté la prime priorisent le déplacement vers l'emplacement de la cible.
-
-- La récompense est partagée à parts égales entre les héros qui tiennent la prime à moins de 20 cases de la cible, et chacun d'eux gagne 30 XP ; aucun trait ne l'augmente
-- Contre une forteresse ennemie, les héros se rassemblent d'abord à environ 22 cases, du côté du Château, puis attaquent ensemble dès que 2 à 5 d'entre eux (selon la taille de la forteresse) sont arrivés, ou 24 secondes après que le premier héros a pris la prime
+- Le drapeau suit le percepteur ou la caravane. Les héros qui le prennent marchent à côté.
+- Avec une escorte, le percepteur ou la caravane ne fuit plus les monstres. Il continue sa route pendant que les héros se battent.
+- Les héros à ses côtés sont payés quand il est de retour au château (pour une caravane, ou à son Comptoir commercial), après au moins 4 secondes d'escorte sur la route et sans monstre à 8 cases ou moins.
+- Ils se partagent la récompense à parts égales. Attendre à côté de quelqu'un qui n'est pas encore parti ne compte pas.
+- S'il est tué, la récompense vous revient.
 
 ## Règles des primes
 
-La récompense est placée dans la prime dès son affichage :
-
-- **Échéance** : une prime peut être affichée avec une échéance de 1, 3 ou 5 minutes. Passé ce délai, la récompense non versée retourne au trésor.
-- **Remboursements** : annuler rend la récompense, sauf pour une prime de défense dont la garde a commencé. Une prime dont la cible a disparu sans personne à payer rend aussi sa récompense. Un drapeau se retire depuis son menu de clic droit sur la carte ou, une fois sélectionné, avec le bouton de son propre panneau ; les deux indiquent ce qui est rendu. Si des héros sont déjà en route vers une prime annulée, un dixième de ce qui revient leur est versé pour la marche, à parts égales.
-- **Qui est payé** : une prime d'exploration paie le héros qui l'atteint ; une prime de chasse est partagée à parts égales entre les preneurs proches de la mise à mort ; une prime de défense entre les preneurs à leur poste. Un héros mort n'est jamais payé. Un héros proche du travail qui a soigné, protégé ou couvert un autre dans les 30 dernières secondes reçoit une part à leurs côtés.
-- **La renommée se mérite** : l'or est toujours versé, mais la renommée et l'expérience ne viennent que pour un terrain inexploré au moment de l'affichage, une mise à mort, ou une garde pendant laquelle un ennemi est arrivé en vue.
-- **Compagnie** : les héros laissent une prime d'exploration que quelqu'un tient déjà, comptent une récompense partagée pour leur part, et trouvent une forteresse moins redoutable une fois que d'autres se sont engagés.
-- **Expéditions** : une prime de chasse sur une forteresse rassemble d'abord le groupe à un point de ralliement côté château. Il part quand assez de héros sont arrivés ou après 24 secondes ; un volontaire resté seul ne continue que s'il ose affronter la forteresse seul, et renonce sinon à la prime ; il accepte un héros de plus que son effectif de rassemblement et pas davantage ; un héros à court de potions en achète d'abord s'il le peut ; et un groupe entièrement tombé ou rentré se rassemble de nouveau. Le panneau de la prime indique qui est rassemblé, combien de temps on attend les autres, et les chances estimées.
-- **Danger** : les primes de chasse, les primes d'exploration près d'une forteresse repérée et une marche non payée sur une forteresse sont pesées face à la préparation de chaque héros (attaque, santé, potions, armure, les héros déjà sur la prime, et la distance entre le travail et une auberge ou le château). Les héros braves acceptent de pires chances que les prudents, et aucune prime ne rend un travail dangereux plus sûr. Un héros qui hésite dit ce qui le ferait changer d'avis (des potions qu'il peut acheter ou ne peut pas obtenir, une auberge plus proche du travail, un autre héros sur la prime) et part dès qu'il l'a. Un héros sur une prime combat tout ce qui l'atteint, mais revient à la prime avant de poursuivre autre chose, et renonce à un travail dangereux quand ses chances s'effondrent. Le travail que personne ne paie (marcher sur une forteresse ou la piller) demande des chances une fois et demie meilleures.
-- **Secours** : une prime de secours se pose sur un percepteur ou une caravane et le suit. Les héros qui la prennent le rejoignent et restent à ses côtés ; escorté, il cesse de fuir les monstres et poursuit sa tâche pendant qu'ils combattent. Une fois escorté 4 secondes sur la route et arrivé au château (une caravane : ou à son comptoir) sans monstre à moins de 8 cases, la prime est partagée à parts égales entre les preneurs à ses côtés ; attendre près d'un porteur qui n'est pas parti ne compte pas. Elle ne rapporte renommée et expérience que si le porteur était blessé ou si un monstre est venu en vue, et elle est remboursée si le porteur est perdu. Un double-clic sur un percepteur ou une caravane en pose une.
-- **Panneau d'affichage** : indique ce que le trésor paie maintenant et, quand vous pointez la carte, ce que la prime viserait. Quand un clic pourrait désigner plusieurs choses (des monstres serrés pour une prime de mise à mort, des porteurs pour une prime de sauvetage, plusieurs héros blessés sous le pointeur pour un sort visant un héros), une liste apparaît et la prime ou le sort va à celui qui est choisi.
-- **Primes accordées** : une carte ou un niveau de campagne peut afficher de lui-même une prime pour la couronne ; elle ne coûte rien au trésor et ne lui rend rien.
+- **Qui est payé** : une prime « Explorer » paie le premier héros arrivé. Un héros mort n'est jamais payé. Un héros proche qui a soigné un autre héros, lui a donné un bouclier ou a pris un coup à sa place dans les 30 dernières secondes reçoit aussi une part.
+- **Renommée et XP** : l'or est toujours versé. Vous ne gagnez de la renommée, et les héros de l'XP, que si le terrain était inexploré quand vous avez posé le drapeau, si quelque chose a été tué, si un ennemi est arrivé en vue pendant la garde, ou si celui qu'on secourt a été blessé ou a vu un monstre.
+- **Compagnie** : les héros laissent une prime « Explorer » que quelqu'un a déjà prise. Ils ne comptent que leur propre part d'une récompense partagée. Une forteresse leur fait moins peur quand d'autres se sont engagés.
+- **Danger** : avant une prime « Tuer », ou une prime « Explorer » à côté d'une forteresse, chaque héros regarde son attaque, ses PV, ses potions et son armure, qui d'autre y va, et à quelle distance se trouve une auberge ou le château. Les héros braves acceptent de moins bonnes chances. Payer plus ne rend pas le travail plus sûr.
+- **Ce qui manque** : un héros qui hésite dit ce qu'il lui faut, par exemple des potions, une auberge plus proche ou un héros de plus. Il part dès qu'il l'a.
+- **En route** : un héros se bat contre tout ce qui l'attaque, puis revient à la prime. Il abandonne quand ses chances deviennent trop mauvaises.
+- **Sans prime** : pour attaquer ou piller une forteresse sans être payé, un héros veut des chances une fois et demie meilleures.
+- **Primes gratuites** : certaines cartes et certains niveaux de campagne posent des primes pour vous. Elles ne vous coûtent rien et ne rendent rien.
 
 ## À lire ensuite
 

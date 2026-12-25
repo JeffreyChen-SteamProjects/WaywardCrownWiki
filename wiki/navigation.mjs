@@ -160,7 +160,7 @@ export const sidebar = [
           "pl": "Wrogowie",
           "tr": "Düşmanlar",
           "th": "ศัตรู",
-          "vi": "Kẻ thù"
+          "vi": "Kẻ địch"
         },
         "slug": "gameplay/enemies"
       },
@@ -193,32 +193,32 @@ export const sidebar = [
           "ko": "현상금 시스템",
           "de": "Auftragssystem",
           "fr": "Système de primes",
-          "es": "Sistema de recompensas",
-          "it": "Sistema taglie",
+          "es": "Sistema de misiones",
+          "it": "Sistema di taglie",
           "pt-BR": "Sistema de recompensas",
-          "ru": "Система поручений",
+          "ru": "Система заданий",
           "pl": "System zleceń",
           "tr": "Ödül Sistemi",
           "th": "ระบบค่าหัว",
-          "vi": "Hệ thống tiền thưởng"
+          "vi": "Hệ thống treo thưởng"
         },
         "slug": "gameplay/bounties"
       },
       {
-        "label": "Equipment & Shops",
+        "label": "Equipment and Shops",
         "translations": {
           "zh-TW": "裝備與商店",
           "zh": "装备与商店",
           "ja": "装備とショップ",
           "ko": "장비와 상점",
-          "de": "Ausrüstung & Läden",
-          "fr": "Équipement & Boutiques",
+          "de": "Ausrüstung und Läden",
+          "fr": "Équipement et boutiques",
           "es": "Equipamiento y tiendas",
           "it": "Equipaggiamento e negozi",
           "pt-BR": "Equipamentos e lojas",
           "ru": "Снаряжение и магазины",
           "pl": "Wyposażenie i sklepy",
-          "tr": "Teçhizat ve Dükkanlar",
+          "tr": "Ekipman ve Dükkânlar",
           "th": "อุปกรณ์และร้านค้า",
           "vi": "Trang bị và cửa hàng"
         },
@@ -286,21 +286,21 @@ export const sidebar = [
         "slug": "systems/events"
       },
       {
-        "label": "Research & Skills",
+        "label": "Research and Skills",
         "translations": {
           "zh-TW": "研究與技能",
           "zh": "研究与技能",
           "ja": "研究とスキル",
           "ko": "연구와 스킬",
-          "de": "Forschung & Fähigkeiten",
-          "fr": "Recherche & Compétences",
+          "de": "Forschung und Fähigkeiten",
+          "fr": "Recherche et compétences",
           "es": "Investigación y habilidades",
-          "it": "Ricerca e abilità",
+          "it": "Ricerche e abilità",
           "pt-BR": "Pesquisa e habilidades",
           "ru": "Исследования и навыки",
           "pl": "Badania i umiejętności",
           "tr": "Araştırma ve Yetenekler",
-          "th": "วิจัยและทักษะ",
+          "th": "การวิจัยและสกิล",
           "vi": "Nghiên cứu và kỹ năng"
         },
         "slug": "systems/research"
@@ -315,13 +315,13 @@ export const sidebar = [
           "de": "Feindliche Festungen",
           "fr": "Forteresses ennemies",
           "es": "Fortalezas enemigas",
-          "it": "Fortezze nemiche",
+          "it": "Roccaforti nemiche",
           "pt-BR": "Fortalezas inimigas",
-          "ru": "Вражеские крепости",
+          "ru": "Вражеские логова",
           "pl": "Twierdze wrogów",
           "tr": "Düşman Kaleleri",
-          "th": "ฐานที่มั่นของศัตรู",
-          "vi": "Căn cứ địch"
+          "th": "ฐานที่มั่นศัตรู",
+          "vi": "Cứ điểm địch"
         },
         "slug": "systems/enemy-buildings"
       },
@@ -335,27 +335,27 @@ export const sidebar = [
           "de": "Kampagnenmodus",
           "fr": "Mode Campagne",
           "es": "Modo Campaña",
-          "it": "Modalità Campagna",
+          "it": "Modalità campagna",
           "pt-BR": "Modo Campanha",
           "ru": "Режим кампании",
           "pl": "Tryb kampanii",
           "tr": "Kampanya Modu",
-          "th": "โหมดรณรงค์",
+          "th": "โหมดแคมเปญ",
           "vi": "Chế độ chiến dịch"
         },
         "slug": "systems/campaigns"
       },
       {
-        "label": "Maps & Terrain",
+        "label": "Maps and Terrain",
         "translations": {
           "zh-TW": "地圖與地形",
           "zh": "地图与地形",
           "ja": "マップと地形",
-          "ko": "맵과 지형",
-          "de": "Karten & Gelände",
-          "fr": "Cartes & Terrains",
+          "ko": "지도와 지형",
+          "de": "Karten und Gelände",
+          "fr": "Cartes et terrain",
           "es": "Mapas y terreno",
-          "it": "Mappe e terreni",
+          "it": "Mappe e terreno",
           "pt-BR": "Mapas e terreno",
           "ru": "Карты и местность",
           "pl": "Mapy i teren",
@@ -399,7 +399,7 @@ export const sidebar = [
           "it": "Sviluppo plugin",
           "pt-BR": "Desenvolvimento de plugins",
           "ru": "Разработка плагинов",
-          "pl": "Tworzenie wtyczek",
+          "pl": "Tworzenie pluginów",
           "tr": "Eklenti Geliştirme",
           "th": "การพัฒนาปลั๊กอิน",
           "vi": "Phát triển plugin"
@@ -410,9 +410,9 @@ export const sidebar = [
         "label": "Creator Tutorial",
         "translations": {
           "zh-TW": "創作者教學",
-          "zh": "创作者教程",
+          "zh": "创作者教学",
           "ja": "クリエイターチュートリアル",
-          "ko": "창작자 튜토리얼",
+          "ko": "제작자 튜토리얼",
           "de": "Ersteller-Tutorial",
           "fr": "Tutoriel du créateur",
           "es": "Tutorial del creador",
@@ -427,22 +427,22 @@ export const sidebar = [
         "slug": "development/creator-tutorial"
       },
       {
-        "label": "Map & Campaign Editor",
+        "label": "Map and Campaign Editors",
         "translations": {
           "zh-TW": "地圖與戰役編輯器",
           "zh": "地图与战役编辑器",
-          "ja": "マップ・キャンペーンエディタ",
-          "ko": "맵 · 캠페인 에디터",
-          "de": "Karten- & Kampagneneditor",
-          "fr": "Éditeur de cartes & campagnes",
+          "ja": "マップとキャンペーンのエディター",
+          "ko": "지도와 캠페인 편집기",
+          "de": "Karten- und Kampagneneditor",
+          "fr": "Éditeur de cartes et de campagnes",
           "es": "Editor de mapas y campañas",
-          "it": "Editor mappe e campagne",
+          "it": "Editor di mappe e campagne",
           "pt-BR": "Editor de mapas e campanhas",
           "ru": "Редактор карт и кампаний",
           "pl": "Edytor map i kampanii",
           "tr": "Harita ve Kampanya Editörü",
-          "th": "ตัวแก้ไขแผนที่และรณรงค์",
-          "vi": "Trình biên tập bản đồ & chiến dịch"
+          "th": "ตัวแก้ไขแผนที่และแคมเปญ",
+          "vi": "Trình chỉnh sửa bản đồ và chiến dịch"
         },
         "slug": "development/editors"
       },
@@ -450,8 +450,8 @@ export const sidebar = [
         "label": "Localization",
         "translations": {
           "zh-TW": "多語系",
-          "zh": "多语系",
-          "ja": "ローカライゼーション",
+          "zh": "多语言",
+          "ja": "ローカライズ",
           "ko": "현지화",
           "de": "Lokalisierung",
           "fr": "Localisation",

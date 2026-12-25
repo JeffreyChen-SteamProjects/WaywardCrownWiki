@@ -5,38 +5,38 @@ description: "¿Qué necesita tu reino?"
 
 ## ¿Qué necesita tu reino?
 
-Empieza con un cuartel y una bandera de exploración. Busca la pregunta que mejor describa tu partida.
+Tú construyes el pueblo. Los héroes deciden adónde van. Si eres nuevo, empieza por el tutorial. Después busca aquí tu pregunta.
 
 <nav class="guide-links" data-search="Buscar" aria-label="Sigue leyendo">
 
-[Primeros Pasos](gameplay/getting-started.md)  ·  [Modo Campaña](systems/campaigns.md)  ·  [Sistema de Recompensas](gameplay/bounties.md)
+[Primeros pasos](gameplay/getting-started.md)  ·  [Modo Campaña](systems/campaigns.md)  ·  [Sistema de misiones](gameplay/bounties.md)
 
 </nav>
 
-## Primeros Pasos
+## Primeros pasos
 
-- **[¿Qué construyo primero?](gameplay/getting-started.md)** · Primeros Pasos
+- **[¿Qué construyo primero?](gameplay/getting-started.md)** · Primeros pasos
 - **[¿Qué pide la siguiente misión?](systems/campaigns.md)** · Modo Campaña
-- **[¿Por qué no llegan al objetivo?](systems/maps.md)** · Mapas y Terreno
+- **[¿Por qué no llegan al objetivo?](systems/maps.md)** · Mapas y terreno
 - **[¿Por qué se paró la obra?](gameplay/buildings.md)** · Edificios
 
-## Sistema de Recompensas
+## Sistema de misiones
 
-- **[¿Por qué nadie acepta el encargo?](gameplay/bounties.md)** · Sistema de Recompensas
+- **[¿Por qué nadie acepta la misión?](gameplay/bounties.md)** · Sistema de misiones
 - **[¿Por qué se separa un héroe del grupo?](gameplay/adventurers.md)** · Héroes
-- **[¿Hay una salida segura?](systems/combat.md)** · Sistema de Combate
+- **[¿Hay una salida segura?](systems/combat.md)** · Sistema de combate
 - **[¿Qué enemigo es más peligroso?](gameplay/enemies.md)** · Enemigos
-- **[¿Cómo detengo los asaltos?](systems/enemy-buildings.md)** · Fortalezas Enemigas
+- **[¿Cómo detengo los asaltos?](systems/enemy-buildings.md)** · Fortalezas enemigas
 
-## Equipamiento y Tiendas
+## Equipamiento y tiendas
 
-- **[¿Cuándo llega el dinero al tesoro?](gameplay/equipment.md)** · Equipamiento y Tiendas
-- **[¿Dónde compro una investigación?](systems/research.md)** · Investigación y Habilidades
-- **[¿Qué decisión puede esperar?](systems/events.md)** · Eventos Aleatorios
+- **[¿Cuándo llega el dinero al tesoro?](gameplay/equipment.md)** · Equipamiento y tiendas
+- **[¿Dónde compro una investigación?](systems/research.md)** · Investigación y habilidades
+- **[¿Qué decisión puede esperar?](systems/events.md)** · Eventos aleatorios
 
-## Editores de Mapas y Campañas
+## Editor de mapas y campañas
 
-- **[¿Cómo creo un mapa jugable?](development/editors.md)** · Editores de Mapas y Campañas
+- **[¿Cómo creo un mapa jugable?](development/editors.md)** · Editor de mapas y campañas
 - **[¿Cómo pruebo mi primera misión?](development/creator-tutorial.md)** · Tutorial del creador
-- **[¿Por qué no se ven los cambios?](development/plugins.md)** · Desarrollo de Plugins
-- **[¿Cómo cambio el idioma?](development/i18n.md)** · Internacionalización
+- **[¿Por qué no se ven los cambios?](development/plugins.md)** · Desarrollo de plugins
+- **[¿Cómo cambio el idioma?](development/i18n.md)** · Localización

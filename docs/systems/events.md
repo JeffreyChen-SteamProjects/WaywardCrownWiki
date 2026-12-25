@@ -5,7 +5,7 @@ description: "Which decision can wait?"
 
 ## Which decision can wait?
 
-Pause and open the pending events. Compare deadlines and the consequences of ignoring each offer. Set aside the reward you need for town defense before spending gold on a deal.
+Pause and open the Decisions page (N). Check which one runs out first and what happens if you ignore it. Set aside the gold you need to defend the town before you pay for anything.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
@@ -13,40 +13,39 @@ Pause and open the pending events. Compare deadlines and the consequences of ign
 
 </nav>
 
-1. Open the Chronicle with C. Use N for pending events and J for the log. Pause during a crisis and check the deadline, cost, treasury and available heroes.
+1. Press C for the Chronicle, N for the Decisions page and J for the log.
 
-2. The kingdom has triggered an active pressure. Open the Kingdom tab (K) or Chronicle to see its cause, counter, and time remaining.
+2. When your kingdom is under pressure, the Kingdom tab (K) and the Chronicle show the cause, how to counter it and the time left.
 
-3. Your heroes discovered an ancient site. Select it (or check the Chronicle) to see your options and costs. Nothing is charged until you decide, and ignoring it costs nothing.
+3. When your heroes find an ancient site, select it to see your choices and what they cost. You pay nothing until you choose, and ignoring it is free.
 
 ## Coping Strategies
 
 :::tip[Threat Events]
-- Keep a standing defense of Guards and Arrow Towers at all times
-- During invasion events, make sure there is enough fighting power around the Castle
-- Send bounty expeditions to destroy Dragon Nests and Rebel Guilds as soon as possible
-- Both are marked on the map the moment they appear: click one to see its health, and put a Kill bounty on it to send heroes to raze it
+- Always keep some Guards and Arrow Towers
+- In an invasion, have enough fighters near the castle
+- Destroy a Dragon Nest or a Rebel Guild quickly. Both are marked on the map as soon as they appear. Click one to see its health, and put a Kill bounty on it
 :::
 
 :::tip[Making Use of Buffs]
-- During Double EXP, have your heroes fight as much as possible to level up
-- During Building Frenzy, take the opportunity to expand
-- During Recruitment Wave, make sure you have enough recruitment buildings in place
+- Double XP: post bounties so your heroes fight and level up
+- Building Frenzy: build what you've been waiting to build
+- Recruitment Wave: have enough buildings that recruit
 :::
 
 ## Day, Night and Weather
 
-A free game may be started with a turning day, with weather, or with both; each is ticked by itself, and neither is an event: nothing has to be answered.
+In Sandbox Mode you can turn on day and night, weather, or both. They aren't events, so there's nothing to answer.
 
-- **A day** lasts 8, 12 or 16 minutes of game time, as chosen: dawn, day, dusk and night. The top bar names the day, its part and the weather, and its tooltip says what comes next and when. The forecast is always what comes.
-- **Rain and thunderstorms** hold anyone walking off the roads, hero or monster, one turn in ten at the most. Roads are dry going.
-- **Snow** is common in a cold land, where the ground is mostly snow, and seldom falls in a temperate one; a desert or a fen never sees it. It comes out of a clouded sky, never straight after a clear sky or a thunderstorm, and no thunderstorm follows it straight away. Like rain, it holds anyone walking off the roads one turn in ten at the most (the roads are trodden clear), and the heaviest fall shortens what heroes and buildings see by 8%; mist takes up to 15%. Flakes drift silently over the map under a pale, cold light, and the log notes when it begins.
-- **Lying snow.** While snow falls it gathers on the ground: the heaviest fall covers it in about 4 minutes, and once it stops it melts in about 8, three times as long in a cold land. A thin cover lies in patches that spread into a blanket; water never whitens, and the trodden roads only a little. Buildings, the castle, enemy camps, decorations and trees carry a cap of snow along their tops; walkers don't. It is only a picture: it changes nothing in play, and it is kept in a save.
-- **Mist and night** shorten what heroes and buildings see by a quarter at the most, falling snow included. Near the castle and the kingdom's buildings the windows are lit and the night takes nothing; an archer never sees less than it can shoot.
-- **Wind** takes a tenth of the damage of arrows, bolts and javelins. Spells are not blown about.
-- **A sandstorm or a dense fog** takes the weather's place where it rules the same thing: the two are never added together.
-- **Monsters keep hours.** Skeletons, zombies, wraiths, cultists, spiders and rats are sluggish by day; goblins, orcs, bandits, harpies and the legion's foot by night. Trolls, wolves and the dragon keep none.
-- **Last seen.** A monster that walks out of your kingdom's sight leaves a fading question mark where it was last seen. It is a mark, not the monster: it goes when the monster is seen again or the place is looked at.
+- **A day** lasts 8, 12 or 16 minutes: dawn, day, dusk and night. The top bar shows the day, the time of day and the weather. Its tooltip says what comes next and when, and it's always right.
+- **Rain and thunderstorms** cost heroes and monsters off the roads up to one turn in ten. Roads aren't affected.
+- **Snow** holds up heroes and monsters off the roads as rain does. At its heaviest, heroes and buildings see 8% less far (up to 15% in mist). It's common in cold lands, rare in temperate ones and never falls in deserts or swamps.
+- **Lying snow** only changes how the map looks.
+- **Mist and night** shorten sight by up to a quarter, falling snow included. Night has no effect near the castle and your buildings. Archers always see as far as they can shoot.
+- **Wind** takes a tenth off the damage of arrows, bolts and javelins. Spells aren't affected.
+- **A sandstorm or a dense fog** replaces the weather where both change the same thing. They don't add up.
+- **Monster hours**: skeletons, zombies, wraiths, cultists, spiders and rats are slow by day. Goblins, orcs, bandits, harpies and the legion's foot soldiers are slow at night. Trolls, wolves and the dragon don't change.
+- **Last seen**: when a monster leaves your sight, a fading question mark stays where it was last seen. It goes when you see the monster again or look at the place.
 
 ## Event Trigger Rules
 
@@ -57,205 +56,360 @@ A free game may be started with a turning day, with weather, or with both; each 
 | Trigger Chance | 60% |
 | Event Cooldown | About 2 minutes |
 
+In the tables below, an event of weight 2 is twice as likely to come as one of weight 1. An event of weight 0 never comes on its own.
+
 ## Threat Events
 
-These apply pressure on the player for their duration and require an active response.
+These hurt your kingdom.
 
 | Event | Duration | Weight | Effect |
 |-------|----------|--------|--------|
-| **Monster Invasion** | 50 s | 2 | Enemies swarm toward the castle! |
-| **Plague** | 40 s | 0 | All heroes take periodic damage |
-| **Blood Moon** | 70 s | 2 | Enemies become stronger and more aggressive |
-| **Undead Assault** | 60 s | 2 | Skeletons and zombies spawn near the castle |
+| **Monster Invasion** | 50 s | 2 | A crowd of enemies heads for the castle |
+| **Plague** | 40 s | 0 | All heroes keep losing health |
+| **Blood Moon** | 70 s | 2 | Enemies are stronger and more aggressive |
+| **Undead Assault** | 60 s | 2 | Skeletons and zombies appear near the castle |
 | **Goblin Raid** | 50 s | 2 | Goblins attack shops and steal gold |
-| **Dragon Nest Awakening** | 90 s | 1 | A dragon nest appears and spawns dragons. Destroy it! |
-| **Cursed Night** | 60 s | 2 | Enemies move faster, but kill XP is doubled |
+| **Dragon Nest** | 90 s | 1 | A Dragon Nest appears and keeps sending dragons until you destroy it |
+| **Cursed Night** | 60 s | 2 | Enemies move faster, but kills give double XP |
 | **Earthquake** | Instant | 1 | Buildings and the castle take heavy damage, and roads are destroyed |
-| **Traitor** | Instant | 1 | A random hero betrays the guild and becomes an enemy! The turncoat is marked as an Elite on the map. |
-| **Rebel Guild** | 80 s | 2 | A hostile guild appears and spawns enemies. Destroy it! |
-| **Inflation** | 70 s | 1 | Potion and equipment prices increase by 50% |
+| **Traitor** | Instant | 1 | A random hero becomes an enemy, marked as an Elite on the map |
+| **Rebel Guild** | 80 s | 2 | A hostile guild appears and keeps sending enemies until you destroy it |
+| **Inflation** | 70 s | 1 | Potions and equipment cost 50% more |
 | **Mana Seal** | 50 s | 1 | Mages lose all attack power |
-| **Sandstorm** | 60 s | 2 | Move speed and ranged damage halved |
-| **Dense Fog** | 50 s | 1 | Fog of war re-covers the map, vision reduced |
+| **Sandstorm** | 60 s | 2 | Movement speed and ranged damage are halved |
+| **Dense Fog** | 50 s | 1 | Fog covers the map again and sight is shorter |
 | **Spy Infiltration** | 70 s | 2 | Waves of enemies disguised as heroes rush the castle |
-| **Corrosive Rain** | 60 s | 2 | Buildings lose HP steadily (about half their max HP over the whole rain), repair speed halved |
-| **Soul Curse** | 60 s | 1 | Fallen heroes rise again as zombies! |
+| **Corrosive Rain** | 60 s | 2 | Buildings lose about half their max HP over the whole rain, and repairs are half as fast |
+| **Soul Curse** | 60 s | 1 | Heroes who die come back as zombies |
 | **Equipment Decay** | Instant | 1 | All heroes lose 1 equipment tier |
-| **Memory Wipe** | Instant | 1 | All heroes lose 2 levels! |
-| **Desertion** | Instant | 1 | A fifth of the heroes (at least one) abandon the guild! |
-| **Cursed Arms** | 24 s | 2 | Heroes take 30% self-damage when attacking |
-| **Champion's Challenge** | Instant | 2 | A champion monster stalks your lands. Dangerous — and worth a fortune |
-| **Monster Uprising** | 70 s | 2 | Every monster that appears now is a veteran or worse |
+| **Memory Wipe** | Instant | 1 | All heroes lose 2 levels |
+| **Desertion** | Instant | 1 | A fifth of your heroes leave, at least one |
+| **Cursed Arms** | 24 s | 2 | When heroes attack, they take 30% of the damage themselves |
+| **Champion's Challenge** | Instant | 2 | A champion monster roams your lands. It's very dangerous and worth a lot of gold |
+| **Monster Uprising** | 70 s | 2 | Every monster that appears is at least a veteran |
 
 ## Buff Events
 
-These grant the player benefits or power-ups.
+These help you while they last.
 
 | Event | Duration | Weight | Effect |
 |-------|----------|--------|--------|
-| **Treasure Rain** | 30 s | 1 | Bonus treasure chests appear across the map |
-| **Tax Boost** | 70 s | 1 | Tax rate increased to 30% |
-| **Building Frenzy** | 60 s | 1 | Building costs halved, repair speed doubled |
-| **Temple Blessing** | 60 s | 1 | All heroes slowly heal everywhere |
-| **Double XP** | 70 s | 1 | All XP gains are doubled |
-| **Recruitment Wave** | 60 s | 1 | Recruit speed doubled, building capacity +1 |
+| **Treasure Rain** | 30 s | 1 | Extra chests appear across the map |
+| **Tax Boost** | 70 s | 1 | The tax rate is 30% |
+| **Building Frenzy** | 60 s | 1 | Building costs half as much and repairs are twice as fast |
+| **Temple Blessing** | 60 s | 1 | All heroes slowly heal wherever they are |
+| **Double XP** | 70 s | 1 | Heroes gain double XP |
+| **Recruitment Wave** | 60 s | 1 | Recruiting is twice as fast, and each building has room for 1 more |
 | **War God's Descent** | 60 s | 1 | All heroes gain +50% ATK |
-| **Iron Wall** | 60 s | 1 | Buildings and castle take half damage |
+| **Iron Wall** | 60 s | 1 | Buildings and the castle take half damage |
 | **March Order** | 50 s | 1 | All heroes move faster |
-| **Lucky Stars** | 60 s | 1 | Enemy gold and XP drops doubled |
-| **Black Market** | 60 s | 1 | No tax income, but equipment prices reduced by 30% |
-| **Allied Reinforcements** | 70 s | 1 | Temporary high-level allies join the fight |
-| **Forge Blessing** | 60 s | 1 | All heroes' equipment tier +1 |
+| **Lucky Stars** | 60 s | 1 | Enemies drop double gold and XP |
+| **Black Market** | 60 s | 1 | Equipment costs 30% less, but you get no tax |
+| **Allied Reinforcements** | 70 s | 1 | High-level allies fight for you for a while |
+| **Forge Blessing** | 60 s | 1 | All heroes gain +1 equipment tier |
 | **Holy Barrier** | 60 s | 0 | Enemies are pushed away from the castle |
-| **Shared Wisdom** | 60 s | 1 | 30% of XP gained is shared with all heroes |
-| **Time Warp** | 60 s | 1 | All timers run at 2x speed — including enemy spawns! |
+| **Shared Wisdom** | 60 s | 1 | All heroes get 30% of any XP gained |
+| **Time Warp** | 60 s | 1 | All timers run twice as fast, enemy spawns too |
 
 ## Instant Events
 
-Take effect immediately with no duration.
+These happen at once and are over.
 
 | Event | Weight | Effect |
 |-------|--------|--------|
-| **Elite Mutation** | 1 | A random enemy mutates into a powerful elite! It is marked as an Elite on the map. |
-| **Lost Hero** | 1 | A high-level hero joins from the wilds |
-| **Wheel of Fortune** | 1 | A random event is triggered! |
-| **Hero Awakening** | 1 | A random hero permanently awakens! |
-| **Treasure Map** | 1 | Reveals a hidden area and spawns valuable chests |
-| **Fate Intertwine** | 1 | Two random heroes swap all their stats |
-| **Divine Arsenal** | 1 | Several heroes receive max-tier equipment |
-| **Golden Age** | 1 | Receive gold based on the number of buildings |
-| **Scatter** | 1 | All heroes are teleported to random locations |
-| **Fortification** | 1 | All buildings fully healed, max HP +20% |
-| **Fountain of Life** | 1 | All heroes fully healed, max HP +10% |
-| **Stat Roulette** | 1 | Each hero's stats are randomly shuffled |
-| **Level Shuffle** | 1 | All hero levels are randomly redistributed |
-| **Clone** | 1 | A random hero is duplicated! |
-| **Heroes' Welcome** | 1 | Travelling bards sing of your guild — a windfall of renown |
+| **Elite Mutation** | 1 | A random enemy turns into a powerful elite, marked as an Elite on the map |
+| **Lost Hero** | 1 | A high-level hero joins you from the wilds |
+| **Wheel of Fortune** | 1 | Another random event happens |
+| **Hero Awakening** | 1 | A random hero awakens for good |
+| **Treasure Map** | 1 | A hidden area is revealed, with valuable chests in it |
+| **Knotted Fates** | 1 | Two random heroes swap all their stats |
+| **Divine Arsenal** | 1 | Several heroes get max-tier equipment |
+| **Golden Age** | 1 | You get gold for every building you have |
+| **Scatter** | 1 | All heroes are teleported to random places |
+| **Fortification** | 1 | All buildings are fully repaired and gain +20% max HP |
+| **Fountain of Life** | 1 | All heroes are fully healed and gain +10% max HP |
+| **Stat Roulette** | 1 | Each hero's stats are shuffled at random |
+| **Level Shuffle** | 1 | All heroes' levels are dealt out again at random |
+| **Clone** | 1 | A random hero is copied |
+| **Heroes' Welcome** | 1 | Your guild gains a lot of renown |
 
 ## Structure Events
 
-Spawn persistent map structures.
+These put something on the map while they last. Dragon Nest and Rebel Guild above do too.
 
 | Event | Duration | Effect |
 |-------|----------|--------|
-| **Dragon Nest Awakening** | 90 s | A dragon nest appears and spawns dragons. Destroy it! |
-| **Rebel Guild** | 80 s | A hostile guild appears and spawns enemies. Destroy it! |
-| **Ancient Ruins** | 90 s | Ruins appear on the map. First to arrive gets rewards! |
-| **Dimensional Rift** | 60 s | Portals appear and randomly teleport heroes |
+| **Ancient Ruins** | 90 s | Ruins appear. The first to get there gets a reward |
+| **Dimensional Rift** | 60 s | Portals appear and teleport heroes at random |
 
 ## Event Pools
 
-A map, campaign or level can switch on any of five event pools in the editor. Each pool adds the events below to the usual ones, through the same roll and at the same pace, and an offer you turn down or ignore never costs anything. Point at a pool in the editor to see its events.
+A map, campaign or level can switch on any of five event pools in the editor. The pool's events are added to the usual ones and come just as often. Point at a pool in the editor to see its events.
+
+These rules hold for all the events below:
+
+- Each event has a card on the Decisions page. It shows the terms, the time left and what has happened so far. Its buttons take you to places and people you've already seen.
+- If it's an offer, you have 2 minutes to answer. Declining or not answering costs nothing, and nobody takes revenge.
+- If it isn't an offer, you only get a warning. You don't have to do anything.
+- Gold you put in that isn't spent comes back, even if you withdraw, unless it says otherwise below.
+- You can't order heroes to take part. They decide for themselves, and fights, flags and other work come first.
 
 ## Economy and Services Pool
 
 ### Royal Loan Invitation
 
-With the Economy and services pool on, a neighbouring royal court can ask to borrow from your treasury, but only while you hold at least 400 gold. The sum is fixed when the request arrives: half your treasury, rounded down to a multiple of 50, between 200 and 1,000 gold. You have 2 minutes to decide. If you lend, the gold leaves at once and comes back 120 seconds later with 10% interest. Need it sooner? Recall it early and you get 90% back, so the most you can lose is a tenth. If you leave the level before it's due, you get the sum back without interest. Turning the request down or letting it lapse costs nothing, and once you've lent, the loan doesn't stop other events from coming. Its card on the Decisions page shows the exact sums and the seconds left.
+A neighboring royal court asks to borrow gold.
+
+- **When**: you have at least 400 gold.
+- **Amount**: half your treasury, rounded down to a multiple of 50, between 200 and 1,000 gold. It's fixed when the request arrives.
+- **You get**: the gold back after 120 seconds, with 10% interest.
+- **Need it sooner?** Recall it early and you get 90% back. If you leave the level first, you get it all back without interest.
 
 ### Foreign Order
 
-With the Economy and services pool on, a foreign buyer can place an order through your market, as long as you have a finished market and a caravan working a trade route that connects to it. You have 2 minutes to accept. Accepting costs 150 gold up front. Your caravans then fill the order on their normal rounds: each loaded trip that sets out carries one shipment and uses 50 of that money, and a shipment counts once it's fully unloaded. Get three shipments delivered within 180 seconds and you're paid 450 gold. If a caravan carrying a shipment is destroyed, the market falls, the route is lost or time runs out, the order fails and you get back whatever hasn't been spent. You can withdraw on the same terms at any time. Declining is free, and your usual caravan income and taxes carry on as before. Its card on the Decisions page shows the market, the route, and how many shipments have gone out and arrived.
+A foreign buyer orders goods through your market.
 
-### Travelling Clinic
+- **When**: you have a finished market, and a caravan working a trade route to it.
+- **Cost**: 150 gold up front. Each shipment that sets out uses 50 of it.
+- **Goal**: deliver three shipments within 180 seconds. Your caravans carry one on each normal trip. It counts once it's fully unloaded.
+- **You get**: 450 gold, on top of the usual caravan income and taxes.
+- **It fails if** a caravan carrying a shipment is destroyed, the market falls, the route is lost or time runs out. You get back what isn't spent. You can also withdraw at any time and get the same.
 
-With the Economy and services pool on, a travelling clinic can offer to set up by one of your village houses while you have a wounded hero who can reach it. You have 2 minutes to choose. Sponsor it for 120 gold and the crown pays for six treatments; after those, heroes pay their own way. Or let it open self-paid, which costs you nothing: each hero pays 20 gold from their own purse. It treats two heroes at a time. Hurt heroes walk over on their own when nothing else holds them (a fight, a flag, a night at the inn), and each treatment takes 5 seconds and restores up to 60 HP. A hero who's hit or leaves mid-treatment gets the fee back. The clinic takes patients for 180 seconds, then has up to 10 seconds to finish, and any crown money left over comes back. Declining is free. Its card on the Decisions page lists the patients, and Show takes you there once you've seen the spot.
+### Traveling Clinic
+
+A clinic wants to open beside one of your village houses.
+
+- **When**: you have a wounded hero who can reach it.
+- **Your choice**: pay 120 gold for six treatments, and after those heroes pay for themselves. Or let heroes pay 20 gold each from the start, which costs you nothing.
+- **Treatment**: 5 seconds for up to 60 HP, two heroes at a time. A hero who's hit or leaves halfway gets the fee back.
+- **Time**: it takes patients for 180 seconds, then has up to 10 seconds to finish.
 
 ### Harvest Fair
 
-With the Economy and services pool on, a harvest fair can come to one of your village houses. You hear about it 20 seconds ahead, and it stays open for 120 seconds. You don't send anyone: heroes who are hurt, short of potions or after an evening off walk over on their own, as long as nothing else holds them (a fight, a flag, a party they're waiting for). It serves four at a time. Each guest rests for 5 seconds and gets 40 HP back for free, buys the potions it's missing at the usual price (the fair brings 24 for its whole stay) and pays for an evening off if it wants one. A hero that leaves early pays nothing. While the fair is open, you can keep it open 60 seconds longer once, for 150 gold; the potions aren't restocked. Its card on the Decisions page shows when it opens and closes, who's at the stalls and how many potions are left, and Show takes you there once you've seen the spot.
+A fair comes to one of your village houses.
+
+- **Time**: you hear about it 20 seconds ahead, and it stays open for 120 seconds. You can pay 150 gold once to keep it open 60 seconds longer. The potions aren't restocked.
+- **Who comes**: heroes who are hurt, short of potions or want an evening off. It serves four at a time.
+- **They get**: 5 seconds' rest and 40 HP for free. They buy the potions they're missing at the usual price, and pay for an evening off if they want one. The fair has 24 potions in all. A hero who leaves early pays nothing.
 
 ## Hero Stories Pool
 
 ### Visiting Rival Guild
 
-With the Hero stories pool on, a small guild from abroad can ask to camp at the edge of the map, more than 60 tiles from your castle, and go after one explored chest or hostile lair that isn't a mission goal and has no bounty of yours. You have 2 minutes to answer. Three level-one heroes come, a warrior, a ranger and a mage, on a 600-gold budget that already pays for them; they never recruit more, and they stay 240 seconds. Allow independent entry is free, and they keep what they take. Cooperate costs 150 gold, paid to their guild and never refunded: that target's loot is then split by work, a point per HP taken off it or its guards and per coin taken, and your heroes' part goes to your treasury. Decline keeps them out, and so does silence, which costs nothing. When their time is up, their camp falls or they turn hostile, they walk back to the border. Its card on the Decisions page shows the shares.
+A small foreign guild asks to camp at the edge of the map, more than 60 tiles from your castle. It wants one explored chest or hostile lair that isn't a mission goal and has no bounty of yours.
+
+- **Who comes**: a warrior, a ranger and a mage, all level one, with 600 gold of their own. They don't recruit more.
+- **Admit independently**: free. They keep what they take.
+- **Partner**: 150 gold, never refunded. The loot from that target is split by work: one point for each HP taken off it or its guards, and for each coin taken. Your heroes' share goes to your treasury.
+- **Time**: they stay 240 seconds. They leave early if their camp falls or they turn hostile.
 
 ### An Old Friend
 
-With the Hero stories pool on, one of your heroes can ask to bring in an old friend of the same class to take on an explored hostile lair that isn't a mission goal and has no bounty on it. You have 2 minutes to answer. Sponsor holds 200 gold for the job. The friend comes in at the border and walks to where your hero stood; once they meet, a 200-gold kill flag only those two can take goes up on the lair. They have 180 seconds from your payment and choose for themselves whether to go. When the lair falls, each is paid from the 200 for wall and guard damage and for healing that really helped the other; if both earned a share, your treasury gets 100. Then, for 2 minutes, you can invite the friend to join if a guild of their class has room; otherwise they walk home. Unpaid money returns when they leave or join. Declining costs nothing. The card is on the Decisions page.
+One of your heroes wants to attack an explored hostile lair with an old friend of the same class. The lair isn't a mission goal and has no bounty on it.
+
+- **Cost**: 200 gold, held for the job.
+- **What happens**: the friend walks in from the border and meets your hero. Then a 200-gold Kill flag that only those two can take goes up on the lair.
+- **Time**: 180 seconds from your payment. They choose for themselves whether to go.
+- **If the lair falls**: the two are paid from the 200 for damage to walls and guards, and for healing that helped the other. If both earned a share, your treasury gets 100.
+- **Afterward**: you have 2 minutes to invite the friend to join, if a guild of their class has room. Otherwise they walk home.
 
 ### Apprentice Visit
 
-With the Hero stories pool on, a hero of level 4 or higher can be asked to take on two apprentices, if two beds are free at the castle or an inn and two explored chests lie within 24 tiles of the mentor. You have 2 minutes to answer. Pay 100 gold for lodging (returned if no trainee ever reaches the bed), and two level-one trainees of the mentor's class come in from the border. During the 180-second trial they pick their own work: each of those chests gives whoever opens it 15 XP and its contents. Standing beside the mentor teaches nothing, and the mentor goes on as usual. When the trial ends, you get 2 minutes to Admit eligible trainees: those who opened a chest, still want to stay and find room in a guild of their class. Everyone else walks home, early if the mentor dies or the lodging is lost. Declining or ignoring costs nothing. The card on the Decisions page shows each trainee's jobs and XP.
+A hero of level 4 or higher is asked to take on two apprentices.
+
+- **When**: two beds are free at the castle or an inn, and two explored chests lie within 24 tiles of the mentor.
+- **Cost**: 100 gold for lodging. You get it back if no trainee ever reaches the bed.
+- **Trial**: two level-one trainees of the mentor's class have 180 seconds. Whoever opens one of those chests gets 15 XP and what's inside. Standing beside the mentor teaches nothing.
+- **Afterward**: you have 2 minutes to press Admit eligible trainees. It takes those who opened a chest, want to stay and find room in a guild of their class. Everyone else walks home.
+- **It ends early if** the mentor dies or the lodging is lost.
 
 ### Home Visit
 
-With the Hero stories pool on, a hero with a home in your kingdom can ask to visit family, as long as at least four heroes have homes and no more than a quarter are away at once. You have 2 minutes to answer. Allow visit gives 20 seconds' notice, then up to 180 seconds to walk to the border; fights, flags and healing come first, and they won't set off below 80% health. If they don't make it out, the visit is called off for free. They're away 120 seconds, keeping gear and gold but earning nothing and gaining no levels, and return through the same crossing or another safe one. Offer 150 gold to stay can be made once; the gold goes into their purse only if they agree, and if they refuse nothing is charged and you can still allow or decline. Declining, or not answering, keeps them home for free. The card on the Decisions page follows them while they're away.
+A hero with a home in your kingdom wants to visit family.
+
+- **When**: at least four heroes have homes, and no more than a quarter of them are away at once.
+- **Allow visit**: free. After 20 seconds' notice, the hero has up to 180 seconds to walk to the border. They won't set off below 80% health. If they don't make it out, the visit is called off.
+- **Away**: 120 seconds. They keep their gear and gold, but earn nothing and gain no levels. They return by the same crossing or another safe one.
+- **Offer 150g to stay**: you can do this once. The gold goes to the hero only if they agree. If they refuse, you pay nothing and can still allow or decline.
 
 ### Hero Tournament
 
-With the Hero stories pool on, two to four of your heroes (free, at 75% health or more, and keen on the prize) can offer to hold a tournament on an explored clearing beside a village house. You have 2 minutes to answer. Sponsor costs 300 gold: 100 for the venue, kept, and 200 held for prizes. In the 30 seconds after you pay, they sign up in pairs, at most two matches, and walk over; the whole tournament has 120 seconds. Each match lasts 30 seconds. Its blows can't take anyone below 1 HP and give no combat XP: knocking your opponent to 1 HP wins, otherwise more health left wins, and a tie is a draw. Each winner gets 100 gold in their own purse at the close, and prize money nobody won comes back to you. If nobody has signed up when those 30 seconds end, the 200 comes back at once; a monster near the clearing before then only holds the signing up off. A real attack from outside ends it at once. Declining costs nothing. The card on the Decisions page lists the matches and the money.
+Two to four of your heroes want to hold a tournament on an explored clearing beside a village house. They're free, at 75% health or more, and want the prize.
+
+- **Cost**: 300 gold. 100 is for the venue and isn't refunded. 200 is held for prizes.
+- **Signing up**: 30 seconds, in pairs, for at most two matches. A monster near the clearing holds it up. If nobody signs up, the 200 comes back at once.
+- **Time**: 120 seconds for the whole tournament, 30 seconds for each match.
+- **Winning**: knock your opponent down to 1 HP. If time runs out, the one with more health wins, and equal health is a draw. Match blows can't kill and give no combat XP.
+- **Prize**: each winner gets 100 gold in their own purse at the end.
+- **It ends early if** real enemies attack.
 
 ### Bard’s Commission
 
-With the Hero stories pool on, a bard can offer to make a song of a deed by up to three heroes named on the card: destroying a hostile structure you've explored, which one of them must damage; a caravan on a working trade route setting out after you accept and fully unloading; or a rescue flag where one of them does new escort work and is there when it pays. You have 2 minutes to answer. Fund commission costs 150 gold, spent at once and never refunded, and opens a 180-second window. Nobody gets orders: heroes choose their own work, and a siege bounty costs extra. If the deed is done and every named hero is alive, your renown rises by 10, once, and the song goes into your chronicle with their names. If one dies, the target is lost or time runs out, there's no renown. Withdraw commission ends it early, still without refund. Declining costs nothing. The card is on the Decisions page.
+A bard offers to write a song about something up to three heroes do. The card names them.
+
+- **Cost**: 150 gold, never refunded, even if you press Withdraw commission.
+- **Time**: 180 seconds.
+- **What they have to do** is one of these:
+  - Destroy a hostile structure you've explored. One of them must damage it.
+  - See a caravan on a working trade route set out after you accept and unload everything.
+  - Finish a rescue flag. One of them must do new escort work and be there when it pays.
+- **You get**: 10 renown, once, if it's done and every named hero is alive. The song goes into your chronicle.
+- **It fails if** one of them dies, the target is lost or time runs out. A bounty on the target costs extra.
 
 ## Border Affairs Pool
 
 ### Monster Migration
 
-With the Border affairs pool on, a herd of eight dire wolves can cut across a corner of your map, in on one edge and out by the next, well away from your castle, towns and buildings. It's a natural change: nothing to accept or decline. You hear about it 30 seconds ahead; then the herd has 180 seconds to cross. The wolves aren't hostile: they leave your castle alone, your towers don't shoot them and your heroes let them pass. To hunt them, put a Kill bounty on a visible wolf. Only the heroes who take it may strike first, and each wolf drops at most 20 gold. A wolf that's hit calls in its herd within 12 tiles. If something blocks the way, the herd waits 20 seconds and looks for another route, twice at most. When time's up, they walk back the way they came; a herd still walled in about 390 seconds after the warning stays in the wild as ordinary dire wolves. Unpaid bounties are refunded once they're gone. Its card on the Decisions page shows the route and the wolves you can see.
+Eight dire wolves cross a corner of your map, away from your castle, towns and buildings.
+
+- **Time**: 30 seconds' warning, then 180 seconds to cross.
+- **They aren't hostile**: they leave your castle alone, and your towers and heroes leave them alone.
+- **To hunt them**: put a Kill bounty on a wolf you can see. Only heroes who take it strike first. Each wolf drops at most 20 gold. A wolf that's hit calls in the herd within 12 tiles.
+- **If the way is blocked**: they look for another route or go back the way they came. If they're still shut in about 390 seconds after the warning, they stay as ordinary dire wolves.
 
 ### Lair Dispute
 
-With the Border affairs pool on, two rival lairs of different kinds can fight over ground between them, outside the 60 tiles around your castle. It's a natural change: nothing to accept. You hear about it 30 seconds ahead; then each lair sends six of its monsters to a marked spot. They aren't extra monsters: each lair's six come out of its next raid, and nobody replaces the fallen. The fight lasts up to 180 seconds. It stops sooner if one side runs out of fighters, a lair falls or the way is blocked. Then the survivors take up to 120 seconds to walk home and go back to guarding. Monsters killing each other earns you nothing, and waiting gets you no reward. You can still post ordinary bounties to attack a lair or guard your roads. Its card on the Decisions page counts the fighters you can see on each side, and its buttons show both lairs, the contest spot and the fighters once you've seen them.
+Two rival lairs of different kinds fight over the ground between them, more than 60 tiles from your castle.
+
+- **Time**: 30 seconds' warning, then up to 180 seconds of fighting. It stops sooner if one side has no fighters left, a lair falls or the way is blocked. The survivors take up to 120 seconds to walk home.
+- **Fighters**: six monsters from each lair. They come out of its next raid, and the dead aren't replaced.
+- **You get**: nothing for waiting or for monsters killing each other. You can still post bounties to attack a lair or guard your roads.
 
 ### Escaped Captives
 
-With the Border affairs pool on, two escaped captives can reach the edge of your map and ask for asylum, with four pursuers behind them. You have 2 minutes to answer. Taking them in costs 200 gold: two 100-gold rescue flags, one on each captive. Heroes take the flags on their own and escort the captives to your inn or castle, which needs two free beds, within 150 seconds. Each captive who arrives safely gets a bed, and like any flag it's worth 5 renown if the escort had real work to do. A captive who runs from danger without an escort doesn't count. When the escort time ends, rescued captives who are willing can take a free place in your guilds: you have 2 minutes to invite them or let them leave. Everyone else walks back out to the border. Unused flag money comes back, less the usual cancellation fee. Declining or waiting costs nothing and sends no pursuers. Its card on the Decisions page tracks each captive.
+Two escaped captives ask for asylum at the edge of your map, with four pursuers behind them.
+
+- **Cost**: 200 gold for two 100-gold rescue flags, one on each captive.
+- **Goal**: heroes escort them to your inn or castle within 150 seconds. You need two free beds there.
+- **You get**: 5 renown for each captive who arrives safely, if the escort had real work to do. A captive who gets away without an escort doesn't count.
+- **Afterward**: you have 2 minutes to invite the rescued ones who want to stay, if a guild has room. Everyone else walks back to the border.
+- Flag money that isn't used comes back, less the usual cancellation fee.
 
 ### Enemy Deserter
 
-With the Border affairs pool on, a raider from a rival guild that's hostile to you can ask for asylum. You have 2 minutes to answer. Granting it holds 100 gold, spent only if the deserter reaches a free bed at your inn or castle while up to two old guild-mates chase it. Protection lasts 120 seconds. Saying yes also gets you one report on where its guild's camp stands. It goes stale after 120 seconds or once the camp is gone, and doesn't lift the fog. When the protection ends, a deserter who's content and fits a free place in one of your guilds can be asked to join, keeping its gear. You have 2 minutes to invite it or let it go. Otherwise it walks off to its exit, and any unspent gold comes back. Declining costs nothing and brings no revenge. Its card on the Decisions page shows the gold held and spent, and the report.
+A raider from a rival guild that's hostile to you asks for asylum. Up to two old guild-mates chase it.
+
+- **Cost**: 100 gold is held. It's spent only if the deserter reaches a free bed at your inn or castle.
+- **You get**: one report on where its guild's camp stands. It's good for 120 seconds or until the camp is gone, and it doesn't lift the fog.
+- **Time**: protection lasts 120 seconds.
+- **Afterward**: a deserter who's content can join a guild with the right free place, and keeps its gear. You have 2 minutes to invite it or let it go.
 
 ### Beasts Nesting
 
-With the Border affairs pool on, a wolf pack can try to settle on open wild ground just past the 60 tiles around your castle. It's a natural change: nothing to accept. You hear about it 30 seconds ahead; then two wolves arrive. At least 30 seconds later, if one is still at the site, three more come and start digging a den. Digging takes 40 seconds of work from a wolf standing quietly nearby, so fighting holds it up. Kill the pack and it's over: never more than five wolves and one den, and the dead aren't replaced. Each wolf drops at most 20 gold and a finished den holds 20, 120 gold in all. Left alone, the den gets finished but never sends out more wolves; you can attack it like any lair. Everything ends 280 seconds after the warning, and a half-dug den disappears. If the site gets taken, the pack moves, twice at most. Its card on the Decisions page shows the stage, digging and time left.
+A wolf pack tries to dig a den on open ground just past the 60 tiles around your castle.
+
+- **Time**: 30 seconds' warning, then two wolves arrive. At least 30 seconds later, if one is still there, three more come and start digging. It all ends 280 seconds after the warning, and a half-dug den disappears.
+- **To stop it**: kill the pack. There are never more than five wolves and one den, and the dead aren't replaced. Digging takes 40 seconds with a wolf standing quietly nearby, so fighting holds it up.
+- **You get**: at most 20 gold a wolf and 20 from a finished den, 120 in all.
+- **If you leave it alone**: the den gets finished but never sends out more wolves. You can attack it like any lair.
+- If their site is taken, the pack moves, twice at most.
 
 ### Duel Envoy
 
-With the Border affairs pool on, a healthy hero from a rival guild that's hostile to you can come under truce to challenge one of yours, at a spot beside one of your village houses. You have 2 minutes to answer. Sponsoring costs 100 gold, held as the prize. Then one of your free heroes may sign up within 30 seconds. You don't pick: each hero weighs prize and glory against the envoy's level and gear. There's one bout of up to 30 seconds and nobody dies. Damage stops at 1 HP, and whoever brings the other down to it wins. Otherwise the healthier fighter wins when time runs out. The winner takes the 100 gold, whichever side it's on. If nobody signs up, the bout is a draw or an outside attack breaks it up, the gold comes back. It gives no combat experience. Then the envoy walks home. Once the bout is won, an attack on the way home doesn't change the result. Declining costs nothing and starts no war. Its card on the Decisions page shows the challenger, the bout and the money.
+A healthy hero from a rival guild that's hostile to you comes under truce to challenge one of yours, beside a village house.
+
+- **Cost**: 100 gold, held as the prize.
+- **Signing up**: one of your free heroes has 30 seconds to sign up. You don't pick. Each hero weighs the prize and glory against the envoy's level and gear.
+- **The duel**: one bout of up to 30 seconds. Whoever brings the other down to 1 HP wins, and damage stops there. If time runs out, the healthier one wins. It gives no combat XP.
+- **Prize**: the winner gets the 100 gold, whichever side it's on.
+- **You get the gold back if** nobody signs up, it's a draw or an outside attack breaks it up.
+- An attack on the envoy's way home doesn't change the result.
 
 ## Exploration and Environment Pool
 
 ### River Flood
 
-With the Exploration and environment pool on, a river can rise over a stretch of its bank. It's a natural change: you get 30 seconds' warning, and the bank (up to 12 tiles) is hatched in amber on the map. The water never lands on anyone. Whoever stands there, hero or monster, walks off first, and the water waits until the bank is empty. It stays until 120 seconds after the warning, then goes down by itself; if the bank never empties, the river doesn't rise. Nobody can walk on flooded tiles, but floods only come where there's a way around, away from your castle and buildings. Before the warning ends, you can pay 150 gold once to keep 4 of those tiles dry (roads first, then the ones nearest the castle), with no refund even if the water never rises. Ignore it and the water just comes and goes. Its card on the Decisions page shows the countdown and steps through the bank and protected tiles you've seen.
+A river rises over up to 12 tiles of its bank. They're hatched in amber on the map.
+
+- **Time**: 30 seconds' warning. The water goes down 120 seconds after the warning.
+- **Effect**: nobody can walk on the flooded tiles. There's always a way around, and your castle and buildings aren't touched.
+- **Anyone standing there** walks off before the water comes. If the bank never empties, the river doesn't rise.
+- **You can** pay 150 gold once, before the warning ends, to keep 4 of the tiles dry: roads first, then the ones nearest the castle. There's no refund, even if the water never rises.
 
 ### Herb Bloom
 
-With the Exploration and environment pool on, wild herbs can bloom near your village houses. It's a natural change: you hear about it 20 seconds ahead, and the bloom lasts 120 seconds. It needs a free villager and a hero with room for herbs. Up to 12 plants come up, 8 to 16 tiles from a village house and away from the castle, each a bundle of 2 herbs (24 at most). Heroes can't pick them in the field. Idle villagers go out on their own, gather for 5 seconds and carry the bundle home, where passing heroes take the herbs. If a monster comes near, a villager drops the bundle where they stand, and it stays there. There's nothing to pay or choose: keep monsters off their paths with your usual defences. When time runs out, unpicked plants wither, but gathered herbs stay. Its card on the Decisions page lists the plots you've seen and how much has come in, and Show steps through them.
+Up to 12 wild herbs come up 8 to 16 tiles from a village house, away from the castle.
+
+- **When**: you have a free villager, and a hero with room for herbs.
+- **Time**: 20 seconds' warning, then 120 seconds. Plants nobody picked wither, but gathered herbs stay.
+- **What happens**: idle villagers gather for 5 seconds a plant and carry a bundle of 2 herbs home, 24 at most in all. Passing heroes take them there. Heroes can't pick them in the field.
+- **Watch out**: if a monster comes near, the villager drops the bundle and it stays there. Keep monsters off their paths.
 
 ### Healing Spring
 
-With the Exploration and environment pool on, a healing spring can come up in the wild while one of your heroes is hurt. It's a natural change: you're warned 20 seconds ahead, then it flows for 150 seconds and holds 6 uses. It turns up 16 to 24 tiles from a wounded hero, and you aren't told where until a hero comes within 8 tiles of it; then you hear it, and the card shows the spot. You don't send anyone: hurt heroes walk over on their own, one at a time. Each rests there for 5 seconds and gets up to 60 HP back, for free. A hero who gets hit, fights or has a monster close leaves early without using a turn; heroes at full health don't go. Ignoring it costs nothing. It dries up when the time or the uses run out. Its card on the Decisions page counts down, names who's resting there, and Show takes you to the spring once found.
+A healing spring comes up in the wild, 16 to 24 tiles from one of your wounded heroes.
+
+- **Time**: 20 seconds' warning, then 150 seconds or 6 uses.
+- **Where**: you aren't told until a hero comes within 8 tiles of it.
+- **Healing**: hurt heroes go there on their own, one at a time. Each rests 5 seconds and gets up to 60 HP back for free. A hero who's hit, fights or has a monster close leaves early, and that doesn't count as a use.
 
 ### Knocks Underground
 
-With the Exploration and environment pool on, your people can hear knocking under explored open ground 16 to 24 tiles from one of your heroes. You have 2 minutes; declining or letting it pass is free. Investigate for 100 gold and an explore flag goes up there: the hero who takes it works 5 seconds there with no monster within 6 tiles, and is paid the 100. If nobody finishes within 120 seconds, the 100 comes back. Then the card says what's below, and you choose before those 120 seconds end. A trapped survivor: fund a 100-gold rescue flag, and heroes have 120 seconds to walk them to the castle, for 5 renown. An old passage: explore for free; after 5 seconds of a hero's work, three tiles become road. A guarded chamber: pay 200 gold, beat its four skeletons (no loot), work there 5 seconds, and the treasury gets 300. Or seal it for free. Withdraw returns gold still held. Its card on the Decisions page tracks each step.
+Your people hear knocking under explored open ground, 16 to 24 tiles from one of your heroes.
+
+- **Investigate**: 100 gold puts an Explore flag there. The hero who works there for 5 seconds, with no monster within 6 tiles, is paid the 100. If nobody finishes within 120 seconds, it comes back.
+- **Then the card says what's below**. Choose before those 120 seconds end:
+  - A trapped survivor: pay 100 gold for a rescue flag. Heroes have 120 seconds to walk them to the castle, for 5 renown.
+  - An old passage: free. After 5 seconds of a hero's work, three tiles become road.
+  - A guarded chamber: pay 200 gold. Heroes beat four skeletons, which drop nothing, and work there for 5 seconds. You get 300 gold.
+  - Or seal it for free.
 
 ### Drifting Letter
 
-With the Exploration and environment pool on, a letter can wash up on an explored riverbank near your castle, asking for help. You have 2 minutes to reply, and everything must be over within 270 seconds of its arrival; accepting late adds no time. Declining or ignoring it is free. Accepting costs 150 gold: 50 for the search, 100 held for two 50-gold rescue flags. Then a hero has to get within 3 tiles of the bank, usually through an explore flag you post there (that costs extra). Two survivors turn up, with two dire wolves 6 tiles off, and each gets a rescue flag. Heroes who walk a survivor to the castle are paid, and each safe return earns 5 renown. Sometimes they're hurt and need a herb each first, which an escort gives or fetches nearby. If no hero reaches the bank in time, the 100 comes back; Withdraw also returns what isn't spent. Its card on the Decisions page shows the clue, the time left and who's safe.
+A letter asking for help washes up on an explored riverbank near your castle.
+
+- **Cost**: 150 gold. 50 pays for the search, and 100 is held for two 50-gold rescue flags.
+- **Time**: it must all be over within 270 seconds of the letter's arrival. Answering late gives you no extra time.
+- **Goal**: a hero has to get within 3 tiles of the bank. You'll usually need an Explore flag there, which costs extra. Two survivors turn up, with two dire wolves 6 tiles away. Heroes then escort them to the castle.
+- **If they're hurt**: each needs a herb first. An escort gives one or fetches one nearby.
+- **You get**: 5 renown for each survivor brought home. The escorts are paid from the flags.
 
 ## Guild Stories Pool
 
 ### A Veteran’s Last Expedition
 
-With the Guild stories pool on, a hero of level 6 or higher who has already helped bring down a dangerous foe or lair while the pool was on can ask for one last expedition against a lair they can reach. You have 2 minutes to decide. Sponsoring costs 250 gold and puts a flag on that lair; other heroes may join and wait for the veteran before setting out. They have 180 seconds. If the lair falls in time and the veteran survives and struck it, the surviving members share the 250 gold by how much of the lair each knocked down, and the rest comes back. Whatever happens, a veteran who accepts retires once safely back at their guild (or where they stand, if the level ends first); withdraw before they set out and you get your money back, but they still retire. A veteran who wins and retires gives their guild's next recruit one 20-second lesson worth 30 XP. One who dies is remembered, with no lesson. Declining, deferring or ignoring costs nothing and the hero stays. Its card on the Decisions page tracks every step.
+A hero of level 6 or higher asks for one last expedition against a lair they can reach. They must have helped bring down a dangerous foe or lair while this pool was on.
+
+- **Cost**: 250 gold puts a flag on the lair. Other heroes may join, and they wait for the veteran before setting out.
+- **Time**: 180 seconds.
+- **If they win**: the veteran has to survive and strike the lair. The surviving members share the 250 by how much of the lair each knocked down.
+- **The veteran retires** once back at their guild, win or lose, or where they stand if the level ends first. Withdraw before they set out and you get your money back, but they still retire.
+- **Afterward**: a veteran who won gives their guild's next recruit one 20-second lesson worth 30 XP. If the veteran died, there's no lesson.
 
 ### Lost Family Crest
 
-With the Guild stories pool on, a hero can ask you to find their lost family crest at a spot in the wild they can reach. You have 2 minutes to fund an investigation for 100 gold: a flag goes up there, and the hero who works the spot for 5 seconds is paid that 100. Before the 120-second clock runs out, you can fund the retrieval for 150 gold. Four skeleton guards appear and 50 goes on supplies at once; once the guards are dead, 5 more seconds of work turns up the crest and pays the worker 100. Then, within 120 seconds, a free hero carries it to the castle, where its owner has to meet them. The owner gets a deed for their story, and for 120 seconds their grievances fade a little faster. If the carrier dies, the crest drops where they fell. If the owner dies, you can go on as a memorial, with no reward, or withdraw. Withdrawing or running out of time returns unspent money; declining or deferring is free. Its card on the Decisions page shows each step.
+A hero asks you to find their lost family crest, somewhere in the wild they can reach.
+
+1. **Search**: 100 gold puts a flag there. The hero who works there for 5 seconds is paid the 100. You have 120 seconds for this and for funding the next step.
+2. **Recover**: 150 gold. 50 goes on supplies at once, and four skeleton guards appear. Once they're dead, 5 more seconds of work turns up the crest and pays the worker 100.
+3. **Return**: a free hero has 120 seconds to carry it to the castle, and its owner has to meet them there.
+
+The result:
+
+- **You get**: a deed in the owner's story. For 120 seconds, their grievances fade a little faster.
+- **If the carrier dies**, the crest drops there. **If the owner dies**, you can finish it as a memorial with no reward, or withdraw.
 
 ### Guild Ideals in Dispute
 
-With the Guild stories pool on, a guild can split over what to do: up to three cautious heroes want to defend, up to three bolder ones want to strike a lair. You have 2 minutes to back one side for 150 gold. Backing the defense puts a defend flag at the guild (or at the castle) for the cautious team. Backing the expedition puts an attack flag on the lair for the bold team. Only that team can take the flag, and it pays no gold. Instead, the money buys potions: up to six, at 25 gold each, collected at the guild by team members who are running low. The team has 120 seconds, and an expedition ends early when the lair falls. Real fighting or healing earns 2 renown for each hero and foe, up to 10 renown in all. Just standing guard earns nothing. Unused money comes back. Staying neutral, declining or ignoring costs nothing, and the other side stays loyal. Its card on the Decisions page names both teams and the target.
+A guild is split. Up to three cautious heroes want to defend, and up to three bolder ones want to attack a lair.
+
+- **Cost**: 150 gold to back one side.
+- **Back defense**: a Defend flag at the guild or the castle, for the cautious team.
+- **Back expedition**: a Kill flag on the lair, for the bold team.
+- **The flag** pays no gold, and only that team can take it. Your money buys up to six potions at 25 gold each. Team members who run low collect them at the guild.
+- **Time**: 120 seconds. An expedition ends early when the lair falls.
+- **You get**: 2 renown for each foe a hero really fights, or heals against, up to 10 in all. Standing guard earns nothing.
+- The other side stays loyal.
 
 ### Visiting Teacher
 
-With the Guild stories pool on, a retired master can offer to visit when one of your heroes still has a class skill to learn. The teacher sets up by a village house or just outside the castle. You have 2 minutes to choose: fund three lessons for 150 gold, or let heroes pay their own way, which costs you nothing. The teacher walks in from the border, and lessons run until 180 seconds after your choice. Heroes of the teacher's class and below the teacher's level come over by choice, two at a time, one lesson each per visit. A lesson takes 20 seconds and gives a fixed 25 XP that XP bonuses don't raise. It costs 50 gold from the hero's purse unless your funding covers it. A hero hurt mid-lesson gets back the unused part of the fee and can come back to finish. No skills are taught: those still come free at their usual level. Then lessons under way get 20 more seconds, the teacher leaves and unused funding comes back. Declining is free.
+A retired master wants to teach beside a village house or just outside the castle.
+
+- **When**: one of your heroes still has a class skill to learn.
+- **Your choice**: pay 150 gold for three lessons, or let heroes pay 50 gold each, which costs you nothing.
+- **Who comes**: heroes of the teacher's class, below the teacher's level. Two at a time, one lesson each.
+- **A lesson**: 20 seconds for 25 XP. XP bonuses don't raise it, and it teaches no skills. A hero hurt halfway gets back the rest of the fee and can come back to finish.
+- **Time**: 180 seconds from your choice. Lessons under way then get 20 more seconds.
 
 ## Read next
 

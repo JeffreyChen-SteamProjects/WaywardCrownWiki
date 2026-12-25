@@ -5,95 +5,131 @@ description: "Comment tester ma première mission ?"
 
 ## Comment tester ma première mission ?
 
-**Exemple Frostfang (pack de contenu + carte)** → **Valider le contenu** → **Test de jeu**
+Copiez un exemple et gardez une seule condition de victoire. Faites d'abord quelque chose qui ne doit pas faire gagner, puis remplissez l'objectif. Si seul le second fait gagner, ajoutez une autre vague.
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
-[Éditeurs de cartes et de campagnes](editors.md)  ·  [Développement de plugins](plugins.md)  ·  [Internationalisation](i18n.md)
+[Éditeur de cartes et de campagnes](editors.md)  ·  [Développement de plugins](plugins.md)  ·  [Localisation](i18n.md)
 
 </nav>
 
-Vérifiez les fichiers et la destination. Rien n'est envoyé à Steam tant que vous ne cliquez pas sur « Envoyer la publication ».
+**Exemple Frostfang (pack de contenu + carte)** → **Valider le contenu** → **Tester**
 
-Chaque modèle commence dans **Créateur et Atelier Steam** (menu principal, gestionnaire de cartes ou gestionnaire de plugins) et suit le même chemin de **Nouveau projet** jusqu'à un élément privé du Workshop. Seule la dernière étape demande Steam.
+Commencez dans **Création et Workshop Steam** (menu principal, gestionnaire de cartes ou gestionnaire de plugins). Seule la publication demande Steam.
 
 ## Les étapes communes
 
-1. **Nouveau projet** : choisissez un modèle, un nom et un dossier. La fenêtre montre où ira le projet avant d'écrire quoi que ce soit.
-2. **Modifier le projet** : un plugin s'ouvre dans l'éditeur de plugins ; une carte ou une campagne s'ouvre avec **Ouvrir l'éditeur de carte / campagne**, dans une fenêtre à part qui ne charge que ce que le projet requiert. Enregistrez avant l'étape suivante : vérifications, parties test et publication utilisent les fichiers enregistrés.
-3. **Valider le contenu** : chaque problème dit où il se trouve ; un double-clic ouvre l'éditeur à cet endroit.
-4. **Test de jeu** : une partie séparée avec seulement ce projet et ce qu'il requiert. Son rapport liste ce qui s'est chargé et, pendant qu'elle tourne, le temps de tick, la mémoire et l'atlas de sprites, notés de correct à trop lourd.
-5. **Exporter…** : un ZIP ou un dossier avec le même ID de projet, à garder ou à partager.
-6. **Publier sur le Workshop** : avec Steam lancé, choisissez **Privé** pour un premier test, puis **Vérifier et relire** et **Soumettre la publication**. La publication ne teste pas le chargement : trouvez l'élément dans **Parcourir l'atelier**, utilisez **Abonnez-vous** et suivez-le dans **Abonnements** jusqu'à ce qu'il soit disponible.
+1. **Nouveau projet** : choisissez un modèle, un nom et un dossier. La fenêtre montre où ira le projet.
+2. **Modifier le projet** : modifiez-le, puis enregistrez. La validation, les tests et la publication utilisent les fichiers enregistrés.
+   - Un plugin s'ouvre dans l'éditeur de plugins.
+   - Une carte ou une campagne s'ouvre avec **Ouvrir l'éditeur de carte / campagne**, dans sa propre fenêtre, avec seulement le contenu que le projet requiert.
+3. **Valider le contenu** : chaque problème dit où il se trouve. Double-cliquez dessus pour y ouvrir l'éditeur.
+4. **Tester** : une partie à part, avec seulement ce projet et ce qu'il requiert. Le rapport liste ce qui s'est chargé. Pendant la partie, il note aussi le temps de tick, la mémoire et l'atlas de sprites, de correct à trop lourd.
+5. **Exporter…** : enregistre un ZIP ou un dossier, à garder ou à partager. L'ID du projet reste le même.
+6. **Publier sur le Workshop** : lancez d'abord Steam.
+   - Choisissez **Privé** pour un premier test.
+   - Cliquez sur **Vérifier et relire**, puis sur **Soumettre la publication**. Rien ne part vers Steam avant cela.
+   - La publication ne teste pas si l'élément se charge. Trouvez-le dans **Parcourir le Workshop**, cliquez sur **S'abonner**, et attendez que **Abonnements** l'affiche comme disponible.
 
 ## Exemple Frostfang (un pack de contenu terminé et sa carte)
 
-Le modèle est un exemple terminé à démonter : un pack de contenu avec une classe de héros (le Gardien du givre), un monstre (le Yéti de givre), la halle qui recrute la classe, la tanière d'où vient le monstre, deux compétences, une recherche et un boss nommé, chacun avec son image et son son, et une carte qui exige le pack et se gagne en battant le boss. La même fenêtre propose aussi un exemple terminé pour d'autres catégories du Workshop, chacun sous le nom **Exemple : <catégorie>** (dont une carte, une campagne, une histoire, une série de défis et des packs de recherches, d'événements et d'une langue) : il est copié comme projet à vous, pour y jouer, le démonter et le modifier.
+- Le pack a une classe de héros (le Gardien du givre), un monstre (le Yéti de givre), la guilde qui recrute la classe, la tanière d'où vient le monstre, deux compétences, une recherche et un boss nommé. Chacun a ses propres images et ses propres sons.
+- La carte a besoin du pack. Vous gagnez en battant le boss.
+- **Nouveau projet** propose aussi des exemples terminés d'autres catégories du Workshop, nommés **Exemple :** suivi de la catégorie. Chacun est copié comme votre propre projet.
 
-1. Ouvrez la carte dans l'éditeur de terrain et appuyez sur **Objets…** pour voir comment chaque définition s'appuie sur un élément du jeu ; changez un nombre ou un nom, enregistrez, puis placez le résultat sur la carte.
-2. Appuyez sur **Tester** pour jouer la carte avec le pack et rien d'autre de vos contenus (la carte est d'abord enregistrée).
-3. Publiez d'abord le pack, puis la carte : la fenêtre de publication propose l'élément Workshop du pack comme élément requis.
+1. Ouvrez la carte dans l'éditeur de terrain et appuyez sur **Objets…** pour voir sur quelle définition du jeu chacune est basée. Changez un nombre ou un nom, enregistrez, et placez le résultat sur la carte.
+2. Appuyez sur **Tester**. La carte est enregistrée, puis lancée avec le pack et rien d'autre de vos contenus.
+3. Publiez d'abord le pack, puis la carte. La fenêtre de publication propose l'élément Workshop du pack comme élément requis.
 
 ## Carte
 
-Le modèle est une carte de 32×32 avec un château, un coffre de 100 or deux cases à l'est, 500 or de départ et une victoire en ramassant les coffres.
+Une carte de 32×32 avec un château, un coffre de 100 or deux cases à l'est et 500 or de départ. Vous gagnez en ramassant les coffres.
 
-1. Peignez le terrain et placez bâtiments, places fortes et coffres dans l'éditeur de terrain, puis enregistrez.
-2. **Valider le contenu** avertit d'une place forte, d'un coffre ou d'un boss que les héros ne peuvent pas atteindre depuis le château.
-3. Version : augmentez **Version du projet** à chaque changement publié. Les sauvegardes faites avec l'ancienne version en gardent une copie conservée.
+1. Dans l'éditeur de terrain, peignez le terrain et placez des bâtiments, des forteresses et des coffres. Enregistrez.
+2. **Valider le contenu** vous avertit si les héros ne peuvent pas atteindre une forteresse, un coffre ou un boss depuis le château.
+3. Augmentez **Version du projet** chaque fois que vous publiez un changement. Les sauvegardes faites avec l'ancienne version en gardent une copie.
 
 ## Campagne
 
-Le modèle compte deux niveaux, chacun avec sa propre carte au même château et au même coffre ; le fichier de campagne les ordonne et donne à chacun un titre, un texte d'histoire et de l'or de départ.
+Deux niveaux, chacun avec sa propre carte. Les deux cartes ont le même château et le même coffre. Le fichier de campagne fixe l'ordre, ainsi que le titre, l'histoire et l'or de départ de chaque niveau.
 
-1. Ouvrez le panneau de campagne dans l'éditeur de terrain pour régler l'ordre des niveaux, les victoires, le texte d'histoire, ce qui est conservé et les déclencheurs.
-2. **Test de jeu** peut commencer à n'importe quel niveau.
-3. Dépendances : quand un niveau utilise les unités d'un plugin, ajoutez le projet de ce plugin dans **Dépendances** avec une plage de versions comme `>=1.0.0, <2.0.0`.
+1. Ouvrez le panneau de campagne dans l'éditeur de terrain. Réglez l'ordre des niveaux, les victoires, l'histoire, ce qui est conservé et les déclencheurs.
+2. **Tester** peut commencer à n'importe quel niveau.
+3. Si un niveau utilise les unités d'un plugin, ajoutez le projet de ce plugin dans **Dépendances**, avec une plage de versions comme `>=1.0.0, <2.0.0`.
 
 ## Mission de royaume (un niveau : briefing, primes, vagues, boss)
 
-Le modèle est un niveau de royaume avec un briefing, une ville, un repaire, les drapeaux Explorer, Tuer et Défendre de la couronne, deux vagues annoncées, un boss nommé et une trouvaille facultative. Démontez-le niveau par niveau dans le panneau de campagne, puis suivez les étapes communes.
+Un niveau de royaume avec un briefing, une ville, un repaire, les drapeaux « Explorer », « Tuer » et « Défendre » de la couronne, deux vagues annoncées, un boss nommé et une découverte facultative. Ouvrez-le dans le panneau de campagne, puis suivez les étapes communes.
 
 ## Plugin
 
-Le modèle contient une classe de héros, un ennemi, un bâtiment qui recrute la classe, une place forte qui envoie l'ennemi, une compétence, une recherche, un événement, un boss nommé, un habillage de case et un fichier de langue anglais, le tout dans l'espace de noms propre au projet.
+Le modèle a une classe de héros, un ennemi, un bâtiment qui recrute la classe, une forteresse qui envoie l'ennemi, une compétence, une recherche, un événement, un boss nommé, une apparence de case et un fichier de langue anglais. Tous utilisent l'espace de noms du projet.
 
-1. Modifiez dans l'onglet **Objets**. La barre choisit un type ; chaque définition est listée sous le nom et avec l'image que le jeu lui donnerait, et celle qui est sélectionnée est prévisualisée (un marcheur marche). **Nouveau…** en ajoute une selon ce sur quoi elle est basée et son nom ; son image et son son se choisissent ou s'importent dans ses propres lignes ; le formulaire de propriétés grise les valeurs reprises de la définition de base et signale aussitôt une valeur hors des limites du jeu. **Avancé** affiche la ligne d'ajout par ID et le JSON de la définition. Le nom se donne dans chaque langue du plugin, dans les lignes en dessous (**Ajouter une langue** en donne une autre au plugin) ; une voie du château a des tableaux pour ses effets et ses spécialités, et des lignes pour ses autres textes.
-2. Ressources : l'onglet **Ressources** accepte les images qu'on y dépose et compare chacune aux limites de taille et de mémoire. L'habillage de case du modèle utilise `preview.png` comme image d'exemple ; remplacez-la là.
-3. Remplacements : **Copier un élément du jeu…** ajoute une copie complète d'un personnage du jeu sous votre propre ID, qui remplace l'original là où il est utilisé. Une définition avec un ID intégré (par exemple `SLIME` avec la base `SLIME`) modifie le slime du jeu tant que le plugin est actif ; **Profils de contenu** montre quel remplacement l'emporte.
-4. Versions : **Version du projet** est la version propre du projet ; **Versions de jeu prises en charge** est la plage de versions du jeu qu'il accepte (`*` pour toutes).
+1. Modifiez dans l'onglet **Objets**.
+   - Choisissez un type dans la barre. Les définitions sont listées avec le nom et l'image que le jeu leur donne, et celle qui est sélectionnée a un aperçu.
+   - **Nouveau…** ajoute une définition : choisissez sur quoi elle est basée et donnez-lui un nom.
+   - Choisissez ou importez les images et les sons dans les lignes de la définition.
+   - Dans le formulaire des propriétés, les valeurs grises viennent de la définition de base. Une valeur hors des limites du jeu est aussitôt signalée.
+   - Chaque langue du plugin a une ligne sous le nom. **Ajouter une langue** ajoute une langue au plugin.
+   - Une voie du château a des tableaux pour ses effets et ses spécialités, et des lignes pour ses autres textes.
+   - **Avancé** montre la ligne pour ajouter par ID et le JSON de la définition.
+2. Déposez des images dans l'onglet **Ressources**. Chacune est comparée aux limites de taille et de mémoire. L'apparence de case du modèle utilise `preview.png` comme image d'exemple ; remplacez-la ici.
+3. Remplacez le contenu du jeu si vous en avez besoin.
+   - **Copier un élément du jeu…** ajoute une copie complète d'une unité ou d'un bâtiment du jeu sous son ID d'origine. Votre copie remplace l'original partout où il est utilisé.
+   - Une définition avec un ID intégré (par exemple `SLIME` avec la base `SLIME`) change le slime du jeu tant que le plugin est actif.
+   - **Profils de contenu** montre quel plugin l'emporte.
+4. Réglez les versions. **Version du projet** est celle du projet. **Versions de jeu prises en charge** est la plage de versions du jeu qu'il accepte (`*` pour toutes).
 
-## Tutoriel de boss (extension + campagne à deux niveaux)
+## Tutoriel de boss (plugin + campagne à deux niveaux)
 
-Le modèle est un dossier avec un plugin et une campagne de deux niveaux qui le requiert ; le second niveau se gagne en battant le boss nommé du plugin.
+Un dossier avec un plugin et une campagne de deux niveaux qui en a besoin. Vous gagnez le second niveau en battant le boss nommé du plugin.
 
-1. Les **Dépendances** de la campagne nomment le projet et la version du plugin, donc une partie test emporte le plugin.
-2. Publiez d'abord le plugin, puis la campagne : la fenêtre de publication propose l'élément du Workshop du plugin comme élément requis.
-3. Augmentez la **Version du projet** du plugin à chaque changement ; gardez la plage de la campagne assez large pour l'accepter.
+1. Les **Dépendances** de la campagne nomment le projet et la version du plugin : un test charge donc aussi le plugin.
+2. Publiez d'abord le plugin, puis la campagne. La fenêtre de publication propose l'élément Workshop du plugin comme élément requis.
+3. Augmentez la **Version du projet** du plugin à chaque changement. Gardez la plage de versions de la campagne assez large pour l'accepter.
 
 ## Données facultatives de ruines
 
-Une carte ou un niveau de campagne peut contenir jusqu’à deux sites de reliques, créés dans l’éditeur de reliques (**Branches des reliques**) : chacun est un ancien phare, un tombeau scellé ou une station perdue, posé sur un bâtiment déjà placé sur la carte. Un site propose au plus deux décisions parmi ses options fixes ; tout le reste est refusé. La découverte seule ne coûte rien et ne lance aucun délai. Les sauvegardes conservent les choix acceptés, les coûts, les remboursements et les récompenses uniques.
+Une carte ou un niveau de campagne peut avoir jusqu'à deux ruines. Réglez-les dans l'éditeur de ruines (**Branches des ruines**).
+
+- Un site est un phare ancien, une tombe scellée ou un relais perdu, posé sur un bâtiment déjà présent sur la carte.
+- Un site propose au plus deux décisions, parmi ses options fixes. Tout le reste est refusé.
+- Trouver un site ne coûte rien et ne lance aucun délai.
 
 ## Logistique gobeline facultative
 
-Une carte ou un niveau de campagne peut activer l’expansion des repaires gobelins pour quatre de ses tentes gobelines au plus. Le transporteur doit arriver et un travailleur vivant doit construire sur place. Convois, escortes, défenseurs et raids partagent un budget fini : quatre cycles et 64 nouvelles unités par source au plus. Perdre l’avant-poste retarde et affaiblit un raid non parti ; détruire la base arrête la production sans supprimer les survivants ni les avant-postes facultatifs. Ces postes n’ajoutent pas de bases obligatoires à la victoire. Une tente non retenue garde ses raids habituels. Les transporteurs portent des caisses distinctives, avec leurs propres animations et sons, et apparaissent uniquement dans les convois affectés. Après reconnaissance, une prime peut viser le transporteur mobile. Le tuer annule cette cargaison et retarde la production ; les escortes survivantes restent au combat. Cargaison et prime sont réglées une seule fois ; l’annulation suit les remboursements habituels. Les postes ont leurs propres échafaudages, auvents de ravitaillement terminés et débris. Un travailleur vivant construit le chantier attaquable ; il ne crée aucun nouveau défenseur avant sa fin. Le détruire retarde les attaques non parties et ramène leur rassemblement à la base. Détruire la base arrête la production mais garde survivants et postes isolés. Chaque source conserve au plus un débris décoratif, sans défenseurs ni objectifs de victoire ajoutés.
+Une carte ou un niveau de campagne peut laisser jusqu'à quatre de ses Camps gobelins construire des avant-postes. Un camp que vous ne choisissez pas fait des raids comme d'habitude.
 
-Le formulaire Expansion des repaires est commun aux cartes et campagnes : choisissez quatre tentes gobelines au plus, les durées de protection, préparation, livraison, construction, rassemblement et attente, les cycles, le budget partagé, les escortes et huit rectangles interdits par source. Les durées sont en secondes de jeu, par pas de 0,2. Appliquer met à jour le brouillon ; annuler garde les valeurs. Vider les sources de la carte désactive l’expansion. La désactivation explicite du niveau prime sur la carte ; sinon une liste vide hérite de ses réglages. Sources en double ou absentes et zones hors carte sont refusées avant enregistrement.
+Ce que font les gobelins :
 
-La limite commune des postes de la carte va de un à quatre. Un convoi finançant un nouveau chantier réserve sa place avant de partir ; à capacité pleine, les autres sources attendent sans produire d’unités ni accumuler de raids. Un poste isolé vivant garde sa place jusqu’à sa destruction.
+- Un coursier et son escorte marchent jusqu'au site. Les travaux commencent quand le coursier arrive, et il faut un ouvrier vivant.
+- Les convois, les escortes, les défenseurs et les raids partagent une même limite d'unités : quatre cycles et 64 nouvelles unités par source au plus.
+- Les joueurs peuvent poser une prime « Tuer » sur un coursier qu'ils ont repéré. Le tuer annule cette cargaison et retarde la production. Son escorte continue le combat.
+- Un avant-poste peut être attaqué pendant sa construction. Il n'a pas de nouveaux défenseurs avant d'être terminé.
+- Détruire un avant-poste retarde et affaiblit les raids qui ne sont pas encore partis. Ils se rassemblent de nouveau au repaire principal.
+- Détruire le repaire principal arrête toute nouvelle production. Les unités en vie et les avant-postes restent.
+- Les avant-postes et leurs ruines ne comptent pas pour la victoire.
 
-Pour les compétences annoncées des monstres et BOSS, une portée de lancement optionnelle (1–32 cases) sélectionne la cible ; le rayon reste la zone d’impact. Un lanceur mort annule son avertissement.
+Réglez tout cela dans le formulaire **Expansion des repaires**, dans l'éditeur de cartes ou de campagnes :
 
-La couche de renseignements sur le ravitaillement montre uniquement les points et sites observés. Production, santé, trésor et défenseurs de la base, stade/progrès du poste et positions du convoi gardent des heures séparées. Hors de vue, la dernière valeur reste ; construction ou démolition cachée ne change pas l’image connue. Une nouvelle reconnaissance actualise les données. La route retient seize points observés au plus. Les avis restent uniques après chargement et le briefing explique les quatre stratégies à budget fini.
+- Choisissez jusqu'à quatre Camps gobelins déjà sur la carte.
+- Réglez les durées de protection, de préparation, de livraison, de construction, de rassemblement et d'attente, en secondes de jeu et par pas de 0,2.
+- Réglez les cycles, la limite d'unités commune et les escortes.
+- Marquez jusqu'à huit rectangles interdits par source.
+- Réglez la limite d'avant-postes sur la carte, de un à quatre. Un convoi prend une place avant de partir, et un avant-poste la garde jusqu'à sa destruction. Sans place libre, les autres sources attendent et n'envoient aucune unité.
+- Videz toutes les sources d'une carte pour désactiver l'expansion.
+- Un niveau de campagne peut désactiver l'expansion même si sa carte l'a activée. S'il ne le fait pas et que sa propre liste est vide, il utilise les réglages de la carte.
+- Les sources absentes ou en double et les rectangles hors de la carte sont refusés avant l'enregistrement.
 
-Le jeu libre propose une expansion limitée des tentes gobelines, désactivée par défaut. Les parties mixtes ou gobelines réservent une des places de repaire choisies à une tente et relient au plus quatre tentes existantes, sans augmenter le total. Les autres races ne reçoivent aucune source ajoutée. Les campagnes utilisent les réglages de leur auteur.
+Une compétence annoncée d'un monstre ou d'un boss peut avoir une portée de lancement (1–32 cases) pour choisir sa cible. Le rayon reste la zone touchée. Si le lanceur meurt, l'avertissement est annulé.
 
-Échafaudage, dépôt et ruine ont des silhouettes distinctes et une étoffe animée, fixe en mouvement réduit. Le messager martèle seulement pendant le travail réel. Découverte de convoi et observation de chantier, achèvement ou ruine ont leurs icônes et sons ; changements cachés et chargement ne répètent pas les avis. Les formulaires compacts et les renseignements défilent, aussi au clavier dans le panneau.
+Le calque **Renseignements sur le ravitaillement ennemi** montre les repaires, les avant-postes, les convois et les routes tels que le royaume les a vus la dernière fois, avec seize points par route au plus. Une nouvelle reconnaissance le met à jour.
+
+En Mode bac à sable, **Les gobelins bâtissent des avant-postes** est activé par défaut. Les campagnes utilisent leurs propres réglages.
 
 ## Ce qu'un modèle ne contient jamais
 
-Un modèle ne contient aucun vrai ID d'élément du Workshop, aucun compte Steam et aucun chemin absolu : les ID de projet sont créés à neuf sur votre ordinateur et chaque fichier est nommé relativement au projet.
+Un modèle n'a aucun vrai ID d'élément Workshop, aucun compte Steam et aucun chemin absolu. Votre ordinateur crée l'ID du projet, et les noms de fichiers sont relatifs au projet.
 
 ## À lire ensuite
 

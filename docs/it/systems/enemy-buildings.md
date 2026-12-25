@@ -5,11 +5,7 @@ description: "Come fermo le incursioni?"
 
 ## Come fermo le incursioni?
 
-1. Il tuo regno ha individuato una tana. Clicca Livelli (M) per attivare le sovrapposizioni della mappa: minacce note, rifornimenti, oro in transito, lavori della squadra e portata degli incantesimi.
-
-2. Premi, poi clicca sulla mappa dove piantare la bandiera. Gli eroi decidono da sé se la ricompensa vale il viaggio. Completa tutti i compiti obbligatori
-
-3. Le bandiere di soccorso attirano scorte. Controlla le probabilità e decreta la caccia.
+Esplora lungo la strada da cui sono venuti i predoni, finché non trovi la roccaforte che li manda. Tieni delle guardie in città e metti una taglia «Uccidi» sulla roccaforte. Se l'obiettivo è distruggerla, uccidere una pattuglia non basta.
 
 <nav class="guide-links" data-search="Cerca" aria-label="Continua a leggere">
 
@@ -17,28 +13,33 @@ description: "Come fermo le incursioni?"
 
 </nav>
 
+1. Clicca Strati (M) per vedere sulla mappa le minacce note.
+
+2. Trascina per selezionare un gruppo di eroi e vedere come stanno. Non puoi dare loro ordini. Metti una bandiera «Avviso» vicino a un pericolo e una «Difendi» dove ti serve aiuto. Seleziona una bandiera per vedere chi ci andrà.
+
+3. Una bandiera «Soccorri» porta una scorta. Prima di una caccia, controlla il gruppo e le sue probabilità. Con l'Ordine di caccia, nella pagina Regno, si offrono più eroi.
+
 ## Attaccare le roccaforti
 
 ### Sequenza d'attacco
 
-1. Gli eroi raggiungono le vicinanze della roccaforte
-2. Prima affrontano le **guardie nemiche** (fino a 3); le guardie vanno anche contro chiunque saccheggi il tesoro o colpisca le mura, anche da lontano
-3. Mentre si trovano vicino alla roccaforte, possono **rubare oro**, ma non nel mezzo di un combattimento: il furto aspetta che lo scontro finisca
-4. Una volta esaurito l'oro, possono **attaccare le mura**
-5. Quando i PV delle mura raggiungono zero, la roccaforte viene distrutta
+1. Gli eroi arrivano alla roccaforte
+2. Combattono le sue **guardie**, 3 al massimo. Le guardie inseguono anche chi ruba l'oro o colpisce le mura, pure da lontano
+3. Vicino alla roccaforte possono **rubare oro**, ma non durante uno scontro
+4. Finito l'oro, **attaccano le mura**
+5. Quando le mura arrivano a 0 PV, la roccaforte è distrutta
 
 ### Consigli strategici
 
 :::tip[Come distruggere le roccaforti efficacemente]
-1. Posiziona una **taglia** (con una ricompensa alta) vicino alla roccaforte
-2. Assicurati di avere abbastanza eroi a distanza (Maghi / Ranger)
-3. I Maghi (raggio d'attacco 12) e i Ranger (raggio d'attacco 11) possono colpire da distanza di sicurezza
-4. Porta delle Guardie per proteggere le tue unità a distanza
-5. Tieni pronti dei Costruttori per riparare gli edifici danneggiati
+1. Metti sulla roccaforte una **taglia «Uccidi»** con una ricompensa alta
+2. Abbi abbastanza Maghi (raggio d'attacco 12) e Ranger (raggio d'attacco 11). Possono colpire da lontano, al sicuro
+3. Porta delle Guardie per proteggerli
+4. Tieni pronti dei Costruttori per riparare gli edifici danneggiati
 :::
 
 :::caution[Nota]
-Attaccare le mura della roccaforte **non concede esperienza**. Solo uccidere le guardie nemiche fornisce esperienza. Radere al suolo una roccaforte dà +25 di fama e paga l'eventuale taglia; non rilascia bottino.
+Colpire le mura **non dà esperienza**. Uccidere le guardie sì. Distruggere una roccaforte dà +25 fama e paga la taglia, se ce n'è una. Trovi anche un oggetto, che va nel Deposito del bottino.
 :::
 
 ## Tipi di roccaforti
@@ -73,92 +74,91 @@ Attaccare le mura della roccaforte **non concede esperienza**. Solo uccidere le 
 | **Palude degli sputatori** | Sputatore di veleno / Slime | 11 caselle | -- |
 | **Cerchio dei malefici** | Vincolatore di malefici / Cultista oscuro | 11 caselle | -- |
 | **Grotta dei pipistrelli** | Pipistrello vampiro | 11 caselle | -- |
-| **Gilda ribelle** | Bandito | 9 caselle | Solo tramite evento |
+| **Gilda ribelle** | Bandito | 9 caselle | Solo con un evento |
 
-:::note[Una per mappa]
-La Fortezza goblin e il Castello dei non-morti possono apparire al massimo una volta sull'intera mappa.
-:::
+La Caserma corazzata compare in Foresta o Montagna, l'Incubatrice pestilenziale in Foresta o Palude, il Campo d’assedio in Deserto o Prateria.
 
-## Incursioni dei covi
+## Incursioni delle tane
 
-Ogni roccaforte fa incursioni secondo il suo tipo:
+La prima incursione di una tana ha il numero più basso di predoni. Ogni incursione successiva ne ha uno in più, fino al numero più alto.
 
-| Covo | Prima incursione | Poi ogni | Predoni | Bersaglio |
+| Tana | Prima incursione | Poi ogni | Predoni | Bersaglio |
 |------|------|------|------|------|
-| **Pozza di slime** | — | — | nessuno | — |
-| **Accampamento goblin** | 8:00 | 5:00 | 3, uno in più a ogni incursione, 6 al massimo | la città |
-| **Accampamento dei banditi** | 6:00 | 4:00 | 2, uno in più a ogni incursione, 5 al massimo | la strada commerciale (la Stazione commerciale più vicina), altrimenti la città |
-| **Fortezza goblin** | 11:00 | 6:00 | 4, uno in più a ogni incursione, 8 al massimo | la città |
-| **Accampamento di guerra orchesco** | 10:00 | 6:00 | 2, uno in più a ogni incursione, 5 al massimo | ciò che è in costruzione, altrimenti il castello |
-| **Torre di guardia goblin** | 8:00 | 5:00 | 3, uno in più a ogni incursione, 6 al massimo | la città |
-| **Santuario oscuro** | 11:00 | 7:00 | 2, uno in più a ogni incursione, 4 al massimo | la città |
+| **Accampamento goblin** | 8:00 | 5:00 | da 3 a 6 | la città |
+| **Accampamento dei banditi** | 6:00 | 4:00 | da 2 a 5 | la Stazione commerciale più vicina, altrimenti la città |
+| **Fortezza goblin** | 11:00 | 6:00 | da 4 a 8 | la città |
+| **Castello dei non-morti** | 12:00 | 7:00 | da 4 a 8 | la città |
+| **Nido di draghi** | 15:00 | 10:00 | 1 | la città |
+| **Accampamento di guerra orchesco** | 10:00 | 6:00 | da 2 a 5 | ciò che è in costruzione, altrimenti il castello |
+| **Torre di guardia goblin** | 8:00 | 5:00 | da 3 a 6 | la città |
+| **Santuario oscuro** | 11:00 | 7:00 | da 2 a 4 | la città |
 | **Caverna del troll** | 14:00 | 10:00 | 1 | la città |
-| **Nido delle arpie** | 9:00 | 6:00 | 2, uno in più a ogni incursione, 4 al massimo | la città |
-| **Caserma corazzata** | 9:00 | 6:00 | 4, uno in più a ogni incursione, 8 al massimo | la città |
-| **Incubatrice pestilenziale** | 8:00 | 5:30 | 3, uno in più a ogni incursione, 7 al massimo | la città |
-| **Campo d’assedio** | 12:00 | 8:00 | 3, uno in più a ogni incursione, 6 al massimo | ciò che è in costruzione, altrimenti il castello |
-| **Capanna dello sciamano** | 9:00 | 6:00 | 2, uno in più a ogni incursione, 5 al massimo | la città |
-| **Covo dei sabotatori** | 8:00 | 5:00 | 2, uno in più a ogni incursione, 4 al massimo | ciò che è in costruzione, altrimenti il castello |
-| **Tana degli scorpioni** | — | — | nessuno | — |
-| **Santuario sepolto** | 12:00 | 8:00 | 2, uno in più a ogni incursione, 4 al massimo | la città |
-| **Cripta del necromante** | 11:00 | 7:00 | 2, uno in più a ogni incursione, 5 al massimo | la città |
-| **Tumulo spettrale** | 10:00 | 6:30 | 2, uno in più a ogni incursione, 4 al massimo | la città |
-| **Palude degli sputatori** | 9:00 | 6:00 | 2, uno in più a ogni incursione, 4 al massimo | la città |
-| **Cerchio dei malefici** | 11:00 | 7:00 | 2, uno in più a ogni incursione, 4 al massimo | la città |
-| **Grotta dei pipistrelli** | 8:00 | 5:00 | 3, uno in più a ogni incursione, 6 al massimo | la città |
+| **Nido delle arpie** | 9:00 | 6:00 | da 2 a 4 | la città |
+| **Caserma corazzata** | 9:00 | 6:00 | da 4 a 8 | la città |
+| **Incubatrice pestilenziale** | 8:00 | 5:30 | da 3 a 7 | la città |
+| **Campo d’assedio** | 12:00 | 8:00 | da 3 a 6 | ciò che è in costruzione, altrimenti il castello |
+| **Capanna dello sciamano** | 9:00 | 6:00 | da 2 a 5 | la città |
+| **Covo dei sabotatori** | 8:00 | 5:00 | da 2 a 4 | ciò che è in costruzione, altrimenti il castello |
+| **Santuario sepolto** | 12:00 | 8:00 | da 2 a 4 | la città |
+| **Cripta del necromante** | 11:00 | 7:00 | da 2 a 5 | la città |
+| **Tumulo spettrale** | 10:00 | 6:30 | da 2 a 4 | la città |
+| **Palude degli sputatori** | 9:00 | 6:00 | da 2 a 4 | la città |
+| **Cerchio dei malefici** | 11:00 | 7:00 | da 2 a 4 | la città |
+| **Grotta dei pipistrelli** | 8:00 | 5:00 | da 3 a 6 | la città |
+| **Cimitero**, **Tomba delle sabbie** | 10:00 | 6:40 | da 3 a 6 | la città |
 
-- Ogni incursione è annunciata 30 secondi prima nella cronaca, con la posizione del covo quando i tuoi eroi l'hanno visto; un covo mai visto è annunciato senza posizione, quindi esplorare paga.
-- Un regno troppo tranquillo riceve notizie dal covo più vicino: se nessun covo avvistato attaccherà entro cinque minuti e nessun mostro è vicino al castello, il covo avvistato più vicino attacca in anticipo, annunciato come sempre.
-- Un'incursione parte come un'unica squadra da accanto al covo. A facile un predone in meno, a difficile due in più.
-- Ogni covo mantiene fino a 3 guardie del suo tipo, una nuova ogni 30 secondi.
-- Radere al suolo un covo pone fine alle sue incursioni e dà alla corona metà di ciò che resta del suo tesoro; ciò che gli eroi hanno saccheggiato prima è loro.
-- Selezionare un covo mostra chi ci vive e cosa gli tiene testa, quando parte la prossima incursione e quanto si recupererebbe radendolo al suolo.
-- Gli altri covi attaccano la città con il profilo predefinito (la prima dopo 10:00, poi ogni 6:40, da 3 a 6 predoni); un Nido di ragni, una Tana dei lupi e una Tana dei ratti non ne mandano.
+- La Pozza di slime, il Nido di ragni, la Tana dei lupi, la Tana dei ratti e la Tana degli scorpioni non fanno incursioni
+- La Cronaca annuncia un'incursione 30 secondi prima. Dice da dove parte solo se i tuoi eroi hanno visto la tana
+- Se nessuna tana che hai visto farà un'incursione entro cinque minuti e nessun mostro è vicino al castello, la più vicina tra quelle viste attacca prima. L'avviso è lo stesso
+- I predoni partono insieme da accanto alla tana. A Facile ce n'è uno in meno, a Difficile due in più
+- In una campagna, le incursioni usano solo i nemici ammessi da quella campagna
+- Distruggere una tana mette fine alle sue incursioni. I mostri già usciti restano. Ricevi metà dell'oro che contiene ancora, e gli eroi tengono quello che hanno rubato
+- Seleziona una tana per vedere chi ci vive, come combatterlo, quando parte la prossima incursione e quanto oro riceveresti
 
 ## Il ritorno dei mostri
 
-Quando sulla mappa non resta in piedi nessuna roccaforte, i mostri tornano a ricostruirne una:
+Quando sulla mappa non resta nessuna roccaforte, i mostri tornano per ricostruirne una:
 
 | Fase | Cosa succede |
 |------|-------------|
 | Attesa | Circa 3 minuti dopo la caduta dell'ultima roccaforte |
-| Gruppo | Cinque mostri di uno dei tipi di roccaforte della mappa entrano dal bordo della mappa più vicino |
-| Luogo | Uno dei vecchi siti delle roccaforti, lontano dal castello e dai tuoi edifici |
-| Cantiere | Quando tre ci arrivano: la roccaforte con circa un terzo delle sue mura; non genera nulla e non manda incursioni |
-| Completata | Dopo 2 minuti si erge intera come una roccaforte normale |
-| Fermata | Uccidi il gruppo per strada o rada al suolo il cantiere; il tentativo successivo arriva 5 minuti dopo |
+| Gruppo | Cinque mostri entrano dal bordo più vicino della mappa |
+| Luogo | Dove c'era una vecchia roccaforte, lontano dal castello e dai tuoi edifici |
+| Cantiere | I lavori iniziano quando ne sono arrivati tre. Le mura sono a circa un terzo. Non genera mostri e non fa incursioni |
+| Finita | Dopo 2 minuti è una roccaforte normale |
+| Fermata | Uccidi il gruppo per strada o distruggi il cantiere. Il tentativo successivo arriva 5 minuti dopo |
 
-Una mappa non riottiene mai più roccaforti di quante ne avesse all'inizio, e una che è partita senza non ne riceve mai.
+Una mappa non riavrà mai più roccaforti di quante ne aveva all'inizio. Se all'inizio non ne aveva, non ne compaiono.
 
 ## Statistiche delle roccaforti
 
 | Statistica | Valore |
 |------------|--------|
-| PV | 2.500 |
-| Guardie massime | 3 |
-| Rinforzo guardie | Una ogni 30 secondi fino al massimo |
-| Furto d'oro | 5g × (1 + luck ÷ 10) |
-| Danno d'attacco | 8 + ATK/4 |
-| Cooldown del furto | 9 secondi |
+| PV | 2.500. Incubatrice pestilenziale 2.200, Caserma corazzata 3.200, Campo d’assedio 3.800 |
+| Guardie al massimo | 3 |
+| Nuove guardie | Una ogni 30 secondi, fino al massimo |
+| Furto d'oro | 5 oro × (1 + Fortuna ÷ 10) |
+| Danni d'attacco | 8 + ATT/4 per ogni colpo alle mura |
+| Attesa tra due furti | 9 secondi |
 
 ## Regole di generazione delle roccaforti
 
 | Regola | Valore |
 |--------|--------|
-| Distanza minima dal Castello | 60 caselle |
-| Distanza minima tra roccaforti | 30 caselle |
-| Quantità predefinita | 3 (regolabile nelle impostazioni di difficoltà) |
+| Distanza minima dal castello | 60 caselle |
+| Distanza minima tra due roccaforti | 30 caselle |
+| Quantità normale | 3 (si cambia nelle impostazioni di difficoltà) |
 
 ## Gruppi di fazione
 
-Le roccaforti sono raggruppate per fazione. Nella modalità sandbox puoi selezionare fazioni specifiche:
+In Modalità Sandbox puoi scegliere quali fazioni compaiono:
 
-| Fazione | Roccaforti incluse |
+| Fazione | Le sue roccaforti |
 |---------|-------------------|
 | **Slime** | Pozza di slime, Incubatrice pestilenziale, Palude degli sputatori |
 | **Goblin** | Accampamento goblin, Fortezza goblin, Torre di guardia goblin, Accampamento di guerra orchesco, Capanna dello sciamano |
 | **Non-morti** | Cimitero, Castello dei non-morti, Santuario oscuro, Cripta del necromante, Tumulo spettrale, Cerchio dei malefici |
-| **Drago** | Nido di draghi |
+| **Draghi** | Nido di draghi |
 | **Bestie** | Nido di ragni, Tana dei lupi, Tana dei ratti, Caverna del troll, Nido delle arpie, Grotta dei pipistrelli |
 | **Banditi** | Accampamento dei banditi, Covo dei sabotatori |
 | **Deserto** | Tomba delle sabbie, Tana degli scorpioni, Santuario sepolto |

@@ -1,160 +1,160 @@
 ---
-title: "Fortalezas Inimigas"
+title: "Fortalezas inimigas"
 description: "Como impedir novos ataques?"
 ---
 
 ## Como impedir novos ataques?
 
-1. Seu reino avistou um covil. Clique em Camadas (M) para alternar sobreposições no mapa: ameaças conhecidas, abastecimento, ouro em trânsito, obras da equipe e alcance de feitiços.
-
-2. Pressione e clique no mapa onde a bandeira deve ficar. Os heróis decidem por si mesmos se a recompensa vale a caminhada. Conclua todas as tarefas obrigatórias
-
-3. Bandeiras de resgate atraem escoltas. Confira as chances e decrete uma caçada.
+Explore de volta o caminho por onde os saqueadores vieram, até achar a fortaleza que os envia. Deixe guardas em casa e ponha uma recompensa “Matar” na fortaleza. Se o objetivo é destruí-la, matar uma patrulha não basta.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Sistema de Recompensas](../gameplay/bounties.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Mapas e Terreno](maps.md)
+[Sistema de recompensas](../gameplay/bounties.md)  ·  [Inimigos](../gameplay/enemies.md)  ·  [Mapas e terreno](maps.md)
 
 </nav>
 
-## Atacando Fortalezas
+1. Clique em Camadas (M) para ver as ameaças conhecidas no mapa.
 
-### Sequência de Ataque
+2. Arraste para selecionar um grupo de heróis e ver como eles estão. Você não pode dar ordens a eles. Ponha uma bandeira “Aviso” perto do perigo e uma “Defender” onde precisa de ajuda. Selecione uma bandeira para ver quem vai.
 
-1. Os heróis chegam às proximidades da fortaleza
-2. Primeiro enfrentam os **inimigos guardiões** (até 3); os guardiões também vão atrás de quem rouba o cofre ou ataca as muralhas, mesmo de longe
-3. Enquanto estão perto da fortaleza, podem **roubar ouro**, mas não no meio de uma luta: o roubo espera a luta acabar
-4. Quando o ouro se esgota, podem **atacar as muralhas**
-5. Quando o HP das muralhas chega a zero, a fortaleza é destruída
+3. Uma bandeira “Resgatar” traz escoltas. Antes de uma caçada, veja o grupo e as chances. O decreto “Ordem de caça”, em Reino, traz mais voluntários.
 
-### Dicas Estratégicas
+## Como atacar fortalezas
+
+### Sequência de ataque
+
+1. Os heróis chegam à fortaleza
+2. Eles lutam contra os **guardas** dela, até 3. Os guardas também vão atrás de quem rouba o ouro ou ataca as muralhas, mesmo de longe
+3. Perto da fortaleza, eles podem **roubar ouro**, mas não no meio de uma luta
+4. Quando o ouro acaba, eles **atacam as muralhas**
+5. Quando as muralhas chegam a 0 PV, a fortaleza é destruída
+
+### Dicas estratégicas
 
 :::tip[Como Destruir Fortalezas de Forma Eficaz]
-1. Coloque uma **recompensa** (com uma recompensa alta) perto da fortaleza
-2. Certifique-se de ter heróis à distância suficientes (Magos / Patrulheiros)
-3. Magos (alcance de ataque 12) e Patrulheiros (alcance de ataque 11) podem atacar a uma distância segura
-4. Leve Guardas junto para proteger suas unidades à distância
-5. Tenha Construtores prontos para reparar construções danificadas
+1. Ponha na fortaleza uma **recompensa “Matar”** alta
+2. Tenha Magos (alcance de ataque 12) e Patrulheiros (alcance de ataque 11) suficientes. Eles atiram de uma distância segura
+3. Leve Guardas para protegê-los
+4. Deixe Construtores prontos para reparar construções danificadas
 :::
 
 :::caution[Observação]
-Atacar as muralhas da fortaleza **não concede experiência**. Apenas derrotar inimigos guardiões concede experiência. Arrasar uma fortaleza concede +25 de renome e paga a recompensa colocada nela; nada é deixado cair.
+Atacar as muralhas **não dá XP**. Matar os guardas dá. Destruir uma fortaleza dá +25 de renome e paga a recompensa que houver nela. Você também acha um item, que vai para a câmara do espólio.
 :::
 
-## Tipos de Fortalezas
+## Tipos de fortalezas
 
 | Fortaleza | Inimigos Gerados | Tamanho | Restrição |
-|-----------|------------------|---------|-----------|
-| **Poça de Slime** | Slime / Limo físsil | 11 tiles | -- |
-| **Acampamento Goblin** | Goblin / Lobo atroz / Arqueiro goblin | 11 tiles | -- |
-| **Fortaleza Goblin** | Goblin / Bruto orc / Arqueiro goblin / Troll / Piqueiro / Porta-escudo / Sapador / Besta de cerco / Xamã goblin | 23 tiles | Uma por mapa |
-| **Cemitério** | Esqueleto / Zumbi | 11 tiles | -- |
-| **Castelo dos Mortos-Vivos** | Esqueleto / Zumbi / Cultista sombrio / Necromante inimigo / Caçador espectral / Morcego vampiro | 23 tiles | Uma por mapa |
-| **Ninho de Dragão** | Dragão / Harpia | 16 tiles | -- |
-| **Ninho de Aranhas** | Aranha gigante / Rato gigante / Cuspidor de veneno | 11 tiles | -- |
-| **Acampamento de Bandidos** | Bandido / Lobo atroz / Sabotador bandido | 11 tiles | -- |
-| **Tumba de Areia** | Espectro da areia / Esqueleto / Escorpião venenoso / Guardião de arenito | 13 tiles | -- |
-| **Covil de Lobos** | Lobo atroz | 11 tiles | -- |
-| **Acampamento de Guerra Orc** | Bruto orc / Goblin / Piqueiro / Porta-escudo / Sapador / Besta de cerco | 13 tiles | -- |
-| **Torre de Vigia Goblin** | Arqueiro goblin / Goblin | 9 tiles | -- |
-| **Santuário Sombrio** | Cultista sombrio / Esqueleto / Vinculador de maldições | 11 tiles | -- |
-| **Caverna do Troll** | Troll | 13 tiles | -- |
-| **Toca de Ratos** | Rato gigante | 9 tiles | -- |
-| **Ninho de Harpias** | Harpia | 11 tiles | -- |
-| **Quartel blindado** | Porta-escudo / Piqueiro / Arqueiro goblin / Xamã goblin | 13 tiles | -- |
-| **Incubadora de praga** | Limo físsil / Cuspidor de veneno / Vinculador de maldições / Morcego vampiro | 11 tiles | -- |
-| **Acampamento de cerco** | Besta de cerco / Sapador / Arqueiro goblin / Porta-escudo | 15 tiles | -- |
-| **Cabana do Xamã** | Xamã goblin / Goblin / Arqueiro goblin | 9 tiles | -- |
-| **Esconderijo do Sabotador** | Sabotador bandido / Bandido | 9 tiles | -- |
-| **Toca de Escorpiões** | Escorpião venenoso | 11 tiles | -- |
-| **Santuário Soterrado** | Guardião de arenito / Esqueleto | 13 tiles | -- |
-| **Cripta do Necromante** | Necromante inimigo / Esqueleto / Zumbi | 11 tiles | -- |
-| **Túmulo Espectral** | Caçador espectral / Esqueleto | 11 tiles | -- |
-| **Pântano dos Cuspidores** | Cuspidor de veneno / Slime | 11 tiles | -- |
-| **Círculo de Maldições** | Vinculador de maldições / Cultista sombrio | 11 tiles | -- |
-| **Caverna de Morcegos** | Morcego vampiro | 11 tiles | -- |
-| **Guilda Rebelde** | Bandido | 9 tiles | Somente por evento |
+|------------|----------------|------|-------------|
+| **Poça de Slime** | Slime / Limo físsil | 11 casas | -- |
+| **Acampamento Goblin** | Goblin / Lobo atroz / Arqueiro goblin | 11 casas | -- |
+| **Fortaleza Goblin** | Goblin / Bruto orc / Arqueiro goblin / Troll / Piqueiro / Porta-escudo / Sapador / Besta de cerco / Xamã goblin | 23 casas | Uma por mapa |
+| **Cemitério** | Esqueleto / Zumbi | 11 casas | -- |
+| **Castelo dos Mortos-Vivos** | Esqueleto / Zumbi / Cultista sombrio / Necromante inimigo / Caçador espectral / Morcego vampiro | 23 casas | Um por mapa |
+| **Ninho de Dragão** | Dragão / Harpia | 16 casas | -- |
+| **Ninho de Aranhas** | Aranha gigante / Rato gigante / Cuspidor de veneno | 11 casas | -- |
+| **Acampamento de Bandidos** | Bandido / Lobo atroz / Sabotador bandido | 11 casas | -- |
+| **Tumba de Areia** | Espectro da areia / Esqueleto / Escorpião venenoso / Guardião de arenito | 13 casas | -- |
+| **Covil de Lobos** | Lobo atroz | 11 casas | -- |
+| **Acampamento de Guerra Orc** | Bruto orc / Goblin / Piqueiro / Porta-escudo / Sapador / Besta de cerco | 13 casas | -- |
+| **Torre de Vigia Goblin** | Arqueiro goblin / Goblin | 9 casas | -- |
+| **Santuário Sombrio** | Cultista sombrio / Esqueleto / Vinculador de maldições | 11 casas | -- |
+| **Caverna do Troll** | Troll | 13 casas | -- |
+| **Toca de Ratos** | Rato gigante | 9 casas | -- |
+| **Ninho de Harpias** | Harpia | 11 casas | -- |
+| **Quartel blindado** | Porta-escudo / Piqueiro / Arqueiro goblin / Xamã goblin | 13 casas | -- |
+| **Incubadora de praga** | Limo físsil / Cuspidor de veneno / Vinculador de maldições / Morcego vampiro | 11 casas | -- |
+| **Acampamento de cerco** | Besta de cerco / Sapador / Arqueiro goblin / Porta-escudo | 15 casas | -- |
+| **Cabana do Xamã** | Xamã goblin / Goblin / Arqueiro goblin | 9 casas | -- |
+| **Esconderijo do Sabotador** | Sabotador bandido / Bandido | 9 casas | -- |
+| **Toca de Escorpiões** | Escorpião venenoso | 11 casas | -- |
+| **Santuário Soterrado** | Guardião de arenito / Esqueleto | 13 casas | -- |
+| **Cripta do Necromante** | Necromante inimigo / Esqueleto / Zumbi | 11 casas | -- |
+| **Túmulo Espectral** | Caçador espectral / Esqueleto | 11 casas | -- |
+| **Pântano dos Cuspidores** | Cuspidor de veneno / Slime | 11 casas | -- |
+| **Círculo de Maldições** | Vinculador de maldições / Cultista sombrio | 11 casas | -- |
+| **Caverna de Morcegos** | Morcego vampiro | 11 casas | -- |
+| **Guilda Rebelde** | Bandido | 9 casas | Só por evento |
 
-:::note[Uma por Mapa]
-A Fortaleza Goblin e o Castelo dos Mortos-Vivos podem aparecer no máximo uma vez em todo o mapa.
-:::
+O Quartel blindado aparece em Floresta ou Montanha, a Incubadora de praga em Floresta ou Pântano, e o Acampamento de cerco em Deserto ou Planície.
 
 ## Ataques dos covis
 
-Cada fortaleza ataca conforme o seu tipo:
+O primeiro ataque de um covil tem o menor número de saqueadores. Cada ataque seguinte tem um a mais, até o maior número.
 
 | Covil | Primeiro ataque | Depois a cada | Saqueadores | Alvo |
 |------|------|------|------|------|
-| **Poça de Slime** | — | — | nenhum | — |
-| **Acampamento Goblin** | 8:00 | 5:00 | 3, mais um a cada ataque, 6 no máximo | a cidade |
-| **Acampamento de Bandidos** | 6:00 | 4:00 | 2, mais um a cada ataque, 5 no máximo | a estrada comercial (o Entreposto comercial mais próximo); senão, a cidade |
-| **Fortaleza Goblin** | 11:00 | 6:00 | 4, mais um a cada ataque, 8 no máximo | a cidade |
-| **Acampamento de Guerra Orc** | 10:00 | 6:00 | 2, mais um a cada ataque, 5 no máximo | o que está em construção, senão o castelo |
-| **Torre de Vigia Goblin** | 8:00 | 5:00 | 3, mais um a cada ataque, 6 no máximo | a cidade |
-| **Santuário Sombrio** | 11:00 | 7:00 | 2, mais um a cada ataque, 4 no máximo | a cidade |
+| **Acampamento Goblin** | 8:00 | 5:00 | 3 a 6 | a cidade |
+| **Acampamento de Bandidos** | 6:00 | 4:00 | 2 a 5 | o Entreposto comercial mais próximo; senão, a cidade |
+| **Fortaleza Goblin** | 11:00 | 6:00 | 4 a 8 | a cidade |
+| **Castelo dos Mortos-Vivos** | 12:00 | 7:00 | 4 a 8 | a cidade |
+| **Ninho de Dragão** | 15:00 | 10:00 | 1 | a cidade |
+| **Acampamento de Guerra Orc** | 10:00 | 6:00 | 2 a 5 | o que está em obras; senão, o castelo |
+| **Torre de Vigia Goblin** | 8:00 | 5:00 | 3 a 6 | a cidade |
+| **Santuário Sombrio** | 11:00 | 7:00 | 2 a 4 | a cidade |
 | **Caverna do Troll** | 14:00 | 10:00 | 1 | a cidade |
-| **Ninho de Harpias** | 9:00 | 6:00 | 2, mais um a cada ataque, 4 no máximo | a cidade |
-| **Quartel blindado** | 9:00 | 6:00 | 4, mais um a cada ataque, 8 no máximo | a cidade |
-| **Incubadora de praga** | 8:00 | 5:30 | 3, mais um a cada ataque, 7 no máximo | a cidade |
-| **Acampamento de cerco** | 12:00 | 8:00 | 3, mais um a cada ataque, 6 no máximo | o que está em construção, senão o castelo |
-| **Cabana do Xamã** | 9:00 | 6:00 | 2, mais um a cada ataque, 5 no máximo | a cidade |
-| **Esconderijo do Sabotador** | 8:00 | 5:00 | 2, mais um a cada ataque, 4 no máximo | o que está em construção, senão o castelo |
-| **Toca de Escorpiões** | — | — | nenhum | — |
-| **Santuário Soterrado** | 12:00 | 8:00 | 2, mais um a cada ataque, 4 no máximo | a cidade |
-| **Cripta do Necromante** | 11:00 | 7:00 | 2, mais um a cada ataque, 5 no máximo | a cidade |
-| **Túmulo Espectral** | 10:00 | 6:30 | 2, mais um a cada ataque, 4 no máximo | a cidade |
-| **Pântano dos Cuspidores** | 9:00 | 6:00 | 2, mais um a cada ataque, 4 no máximo | a cidade |
-| **Círculo de Maldições** | 11:00 | 7:00 | 2, mais um a cada ataque, 4 no máximo | a cidade |
-| **Caverna de Morcegos** | 8:00 | 5:00 | 3, mais um a cada ataque, 6 no máximo | a cidade |
+| **Ninho de Harpias** | 9:00 | 6:00 | 2 a 4 | a cidade |
+| **Quartel blindado** | 9:00 | 6:00 | 4 a 8 | a cidade |
+| **Incubadora de praga** | 8:00 | 5:30 | 3 a 7 | a cidade |
+| **Acampamento de cerco** | 12:00 | 8:00 | 3 a 6 | o que está em obras; senão, o castelo |
+| **Cabana do Xamã** | 9:00 | 6:00 | 2 a 5 | a cidade |
+| **Esconderijo do Sabotador** | 8:00 | 5:00 | 2 a 4 | o que está em obras; senão, o castelo |
+| **Santuário Soterrado** | 12:00 | 8:00 | 2 a 4 | a cidade |
+| **Cripta do Necromante** | 11:00 | 7:00 | 2 a 5 | a cidade |
+| **Túmulo Espectral** | 10:00 | 6:30 | 2 a 4 | a cidade |
+| **Pântano dos Cuspidores** | 9:00 | 6:00 | 2 a 4 | a cidade |
+| **Círculo de Maldições** | 11:00 | 7:00 | 2 a 4 | a cidade |
+| **Caverna de Morcegos** | 8:00 | 5:00 | 3 a 6 | a cidade |
+| **Cemitério**, **Tumba de Areia** | 10:00 | 6:40 | 3 a 6 | a cidade |
 
-- Cada ataque é anunciado 30 segundos antes na crônica, com o lugar do covil quando seus heróis já o viram; um covil nunca visto é anunciado sem lugar, então explorar compensa.
-- Um reino quieto demais ouve falar do covil mais próximo: se nenhum covil já visto for atacar em cinco minutos e não houver monstros perto do castelo, o covil visto mais próximo ataca antes, anunciado como sempre.
-- Um ataque parte como um único grupo de junto ao covil. No fácil, um saqueador a menos; no difícil, dois a mais.
-- Cada covil mantém até 3 guardas do seu tipo, um novo a cada 30 segundos.
-- Arrasar um covil encerra seus ataques e dá à coroa metade do que resta do seu tesouro; o que os heróis saquearam antes é deles.
-- Selecionar um covil mostra quem vive ali e o que lhe faz frente, quando parte o próximo ataque e quanto se recuperaria ao arrasá-lo.
-- Os outros covis atacam a cidade com o perfil padrão (o primeiro após 10:00, depois a cada 6:40, de 3 a 6 saqueadores); um Ninho de Aranhas, um Covil de Lobos e uma Toca de Ratos não enviam nenhum.
+- Poça de Slime, Ninho de Aranhas, Covil de Lobos, Toca de Ratos e Toca de Escorpiões não enviam ataques
+- A Crônica anuncia cada ataque 30 segundos antes. Ela só diz o lugar se seus heróis já viram o covil
+- Se nenhum covil que você viu for atacar em cinco minutos e não houver monstros perto do castelo, o mais próximo que você viu ataca antes. O aviso é o mesmo
+- Os saqueadores partem juntos, do lado do covil. No fácil vem um a menos, no difícil, dois a mais
+- Em uma campanha, os ataques só usam os inimigos que a campanha permite
+- Destruir um covil acaba com os ataques dele. Os monstros que já saíram ficam. Você recebe metade do ouro que ainda houver nele, e os heróis ficam com o que roubaram
+- Selecione um covil para ver quem vive nele, como lutar contra eles, quando parte o próximo ataque e quanto ouro você receberia
 
-## A Volta dos Monstros
+## A volta dos monstros
 
-Quando nenhuma fortaleza do mapa continua de pé, os monstros voltam para reconstruir uma:
+Quando não sobra nenhuma fortaleza no mapa, os monstros voltam para reconstruir uma:
 
 | Etapa | O que acontece |
 |------|-------------|
 | Espera | Cerca de 3 minutos depois que a última fortaleza cai |
-| Grupo | Cinco monstros de um dos tipos de fortaleza do mapa entram pela borda do mapa mais próxima |
-| Local | Um dos antigos locais de fortaleza, longe do castelo e afastado das suas construções |
-| Canteiro de obras | Quando três chegam: a fortaleza com cerca de um terço das muralhas; não gera nada e não envia ataques |
-| Concluída | Depois de 2 minutos, fica inteira como uma fortaleza comum |
-| Interrompida | Mate o grupo no caminho ou arrase o canteiro de obras; a próxima tentativa vem 5 minutos depois |
+| Grupo | Cinco monstros entram pela borda do mapa mais próxima |
+| Local | O lugar de uma fortaleza antiga, longe do castelo e das suas construções |
+| Obra | Começa quando três chegam. As muralhas têm cerca de um terço dos PV. Não gera monstros nem envia ataques |
+| Concluída | Depois de 2 minutos, é uma fortaleza comum |
+| Interrompida | Mate o grupo no caminho ou destrua a obra. A próxima tentativa vem 5 minutos depois |
 
-Um mapa nunca recupera mais fortalezas do que tinha no começo, e um mapa que começou sem nenhuma nunca ganha uma.
+Um mapa nunca recupera mais fortalezas do que tinha no começo. Se começou sem nenhuma, nenhuma aparece.
 
-## Atributos das Fortalezas
+## Atributos das fortalezas
 
 | Atributo | Valor |
-|----------|-------|
-| HP | 2.500 |
-| Guardas Máximos | 3 |
-| Reposição de guardas | Um a cada 30 segundos até o máximo |
-| Roubo de Ouro | 5g × (1 + luck ÷ 10) |
-| Dano de Ataque | 8 + ATK/4 |
-| Intervalo de Roubo | 9 segundos |
+|------|-------|
+| PV | 2.500. Incubadora de praga 2.200, Quartel blindado 3.200, Acampamento de cerco 3.800 |
+| Máximo de guardas | 3 |
+| Reposição de guardas | Um a cada 30 segundos, até o máximo |
+| Roubo de ouro | 5 de ouro × (1 + sorte ÷ 10) |
+| Dano de ataque | 8 + ATQ/4 por golpe nas muralhas |
+| Intervalo entre roubos | 9 segundos |
 
-## Regras de Geração de Fortalezas
+## Regras de geração de fortalezas
 
 | Regra | Valor |
-|-------|-------|
-| Distância Mínima do Castelo | 60 tiles |
-| Distância Mínima entre Fortalezas | 30 tiles |
-| Quantidade Padrão | 3 (ajustável nas configurações de dificuldade) |
+|------|-------|
+| Distância mínima do castelo | 60 casas |
+| Distância mínima entre fortalezas | 30 casas |
+| Quantidade padrão | 3 (dá para mudar nas configurações de dificuldade) |
 
-## Grupos de Facção
+## Grupos de facção
 
-As fortalezas são agrupadas por facção. No modo sandbox, você pode selecionar facções específicas:
+No Modo Sandbox, você pode escolher quais facções aparecem:
 
 | Facção | Fortalezas Incluídas |
-|--------|---------------------|
+|---------|---------------------|
 | **Slime** | Poça de Slime, Incubadora de praga, Pântano dos Cuspidores |
 | **Goblin** | Acampamento Goblin, Fortaleza Goblin, Torre de Vigia Goblin, Acampamento de Guerra Orc, Cabana do Xamã |
 | **Mortos-Vivos** | Cemitério, Castelo dos Mortos-Vivos, Santuário Sombrio, Cripta do Necromante, Túmulo Espectral, Círculo de Maldições |
@@ -166,7 +166,7 @@ As fortalezas são agrupadas por facção. No modo sandbox, você pode seleciona
 
 ## Leia também
 
-- [Por que ninguém aceita a missão?](../gameplay/bounties.md)
+- [Por que ninguém aceita a recompensa?](../gameplay/bounties.md)
 - [Qual inimigo é mais perigoso?](../gameplay/enemies.md)
 - [Por que ninguém chega ao destino?](maps.md)
 - [Wayward Crown](../index.md)

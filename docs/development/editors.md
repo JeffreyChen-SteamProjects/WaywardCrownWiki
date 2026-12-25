@@ -5,7 +5,7 @@ description: "How do I make a playable map?"
 
 ## How do I make a playable map?
 
-Place the castle and leave a route from its gate to the goal. Save and play the map. Check that a hero can stand beside the target before adding scenery, chests and extra enemies.
+Place the castle and leave a path from its gate to the goal. Save the map and play it. Once a hero can stand beside the goal, add scenery, chests and extra enemies.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
@@ -13,35 +13,36 @@ Place the castle and leave a route from its gate to the goal. Save and play the 
 
 </nav>
 
-1. Choose a project, then click a tile or drag across the map.
+1. Choose a brush, then click a tile or drag across the map.
 
-2. Pick a decoration to place it, or drag and release to paint roads. Use Select → Move to reposition placed objects. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road styles without deleting new roads. The map editor shares these tools; editor-placed decorations have no refund value.
+2. For decorations and road styles, use the tools under *Town beautification* below.
 
-3. Camera: hold the right mouse button and drag to pan. Scroll the mouse wheel to zoom.
+3. Hold the right mouse button and drag to pan. Scroll the mouse wheel to zoom.
 
 ## Map Editor
 
-The **Map Editor** button at the top of **Creator & Steam Workshop** (main menu) opens the editor on a new map; the buttons beside it open the maps and campaigns and the plugin manager, and the workspace works without Steam. Saved maps are listed, played, edited, imported and exported on the Maps tab of the map manager, which the main menu's **Campaigns** button opens.
+Open **Creator & Steam Workshop** in the main menu and click **Map Editor** at the top. It starts with a new map and works without Steam. **Maps & Campaigns**, beside it, lists your saved maps on its **Maps** tab. Play, edit, import and export them there.
 
-
-Standalone maps and campaign levels share objectives, defeat rules, triggers and up to three alternative victory plans with four conditions each. The rules panel keeps them when saving or reopening. Protection targets retain their stable IDs through undo; missing targets and cyclic wave sources prevent overwriting the map.
+Maps and campaign levels have the same objectives, defeat rules and triggers. Each can have up to three alternative victory plans, with up to four conditions a plan. You can't save a map with a missing protection target or with waves that start each other in a loop.
 
 ### Features
 
-- **Terrain Painting** — Select a terrain type and paint it onto the map with a brush (size 1 – 20), or flood-fill a region
-- **Buildings and units** — Place player buildings, heroes of the crown, Enemy Strongholds, monsters and treasure chests, move the Castle, or erase. The editor asks only for open ground: what a kingdom would first need a castle level, a castle path or a level's leave for is placed freely. A road is one of the terrains, not a building
-- **Randomize** — Generate a random map to start from
-- **Undo / Redo** — Up to 30 steps (Ctrl+Z / Ctrl+Y); the buttons are greyed when there is nothing to undo or redo, and choosing another map size starts a blank map with the old one an Undo away
-- **Keys and feedback** — E takes up the eraser, F turns Fill on or off, [ and ] make the brush smaller and larger, and Ctrl+S saves; each brush button's tooltip says what it does. They can be changed under Settings > Keys, in a group of their own; the game's keys are checked apart, so a key may be a spell in play and a brush in the editor. A refused placement says why on the status line, a chest or a monster goes one to a tile however long the drag, and the eraser reaches as far as the brush paints (size 1 is one tile). Saving says so on the status line, and **Test play** saves the map first.
-- **Map Settings** — Size (100 – 1000 tiles per side), name, author and other details, starting gold and a victory condition
-- **Save/Load** — Save the map under its name; Close, Esc and New ask before dropping unsaved changes (Save / Discard / Cancel), and discarding a campaign that was never saved removes its folder again
-- **Objects…** — Edit hero classes, monsters, buildings, strongholds and bosses in a content pack of your own, in the object editor. The button lists your packs and **New content pack…**, and needs no saved map. A pack is a plugin that stands by itself; saving it loads the content again, so what it defines can be placed at once. A map or campaign comes to require a pack only when it is saved with something of the pack's on it
-- **Test play** — Start the saved map, or the campaign at the level being edited, in a game of its own, with the content packs it requires and nothing else of yours
-- **Triggers** — The trigger editor names conditions, actions and their fields in the game's language. **Pick on the map** hides it until you click a tile, whose column and row it fills in, and Cancel asks before it lets your changes go.
-- **Drawing on the map** — In the lair expansion editor, **Draw the zone on the map** hides it until you click two corners on the map, and the zone chosen in its table takes that box. On a campaign's map tab, a click on the preview puts the node chosen in the table where you clicked, and the preview is drawn again.
-- **Panels** — The brushes and the map's rules (or the campaign) are panels of tabs beside the map: drag one to the other side or out of the window, close it, and bring it back with **Panels**. Terrains, buildings, strongholds and bosses are chosen by their pictures, and the editor and the windows it opens (the object editor, the trigger editor, the map's details) can be maximised
+- **Terrain Painting**: Paint a terrain with a brush of size 1 – 20, or fill a whole region.
+- **Buildings and units**: Place buildings, heroes, Enemy Strongholds, monsters and treasure chests, move the Castle, or erase. The editor only needs open ground: castle level, castle path and level unlocks don't matter here. Roads are a terrain, not a building.
+- **A hero's side**: Besides the class, choose Crown, Friendly, Neutral or Hostile.
+- **Randomize Terrain**: Start from a random map.
+- **Undo / Redo**: Up to 30 steps (Ctrl+Z / Ctrl+Y). Changing the map size starts a blank map; Undo brings the old one back.
+- **Keys**: E takes up the eraser, F turns Fill on or off, [ and ] make the brush smaller and larger, and Ctrl+S saves. Change the first four under Settings > Keys. They can be the same as keys used in play.
+- **Placing and erasing**: If something can't go there, the status line says why. A tile holds one chest or one monster. The eraser is as wide as the brush (size 1 is one tile).
+- **Map Settings**: Size (100 – 1000 tiles per side), name, author and other details, starting gold and a victory condition.
+- **Save/Load**: The map is saved under its name. Close, Esc and New ask about unsaved changes first. Discarding a campaign you never saved also deletes its folder.
+- **Objects…**: Edit hero classes, monsters, buildings, strongholds and bosses in a content pack of your own. Pick one of your packs or **New content pack…**. Once you save the pack, you can place what it defines. A map or campaign requires a pack only when it's saved with something from it.
+- **Test play**: Saves the map, then starts it in a separate game with only the content packs it requires. For a campaign, it starts the level you're editing.
+- **Triggers**: **Pick on the map** hides the trigger editor. Click a tile, and its column and row are filled in. Cancel asks before dropping your changes.
+- **Drawing on the map**: In the lair expansion editor, choose a zone in the table, press **Draw the zone on the map** and click two corners. On a campaign's map tab, choose a node in the table and click the preview to move it there.
+- **Panels**: Drag a panel to the other side or out of the window, or close it. **Panels** brings it back.
 
-A map holds the heroes and the monsters you place: they stand there when the game starts. More heroes are recruited and more monsters spawn as it runs.
+Heroes and monsters you place are there when the game starts. More heroes are still recruited and more monsters still spawn.
 
 ### Terrain Types
 
@@ -49,79 +50,67 @@ A map holds the heroes and the monsters you place: they stand there when the gam
 
 ### What a Map Keeps
 
-A saved map keeps:
-
-- Its terrain
-- Its heights
-- Buildings, Enemy Strongholds, treasure chests, and the heroes and monsters placed
-- Castle position
-- Map details, starting gold and victory condition
-
----
-
-The hero brush lets you choose Crown, Friendly, Neutral or Hostile separately from the class; saved maps and undo/redo retain that identity.
+A saved map keeps its terrain and heights, the castle's position, everything you placed, the map's details, the starting gold and the victory condition.
 
 ## Campaign Editor
 
-Campaigns are created, opened, imported and exported on the Campaigns tab of the map manager (the main menu's **Campaigns** button). Opening a campaign starts the map editor with a campaign panel, so you edit each level's map and its settings in one place.
+In **Maps & Campaigns**, use the **Campaigns** tab to create, open, import and export campaigns. **Custom Campaigns** → **Manage files…** in the main menu also opens it. Opening a campaign starts the map editor with a campaign panel, where you edit each level's map and settings.
 
 ### Features
 
-- **Level Ordering** — Move levels up and down with the arrow buttons
-- **Victory Conditions** — Set victory conditions for each level, including the stronghold type for *Destroy every structure of a kind*
-- **Story Text** — Set intro and completion text
-- **Starting Resources** — Set the initial gold for each level
-- **Carry-over** — Keep gold, adventurers and research from the previous level
-- **Building Restrictions** — Restrict which building types the player can use
-- **Triggers** — Script messages and building unlocks for a level
-- **Kingdom fields** — The level's starting castle level, time limit, the briefing's advice and up to two optional finds
-- **Further objectives and defeats** — More victory conditions, each required or optional, and more ways to lose (heroes fallen, buildings or caravans lost), in two tables with Add and Remove
-- **Target source** — Under a victory target, whether the boss is placed on the map or started by a trigger, and whether the stronghold type is the game's or a plugin's and how many stand on the map; an objective's target says the same in its tooltip
+- **Level Ordering**: Move levels up and down with the arrow buttons.
+- **Victory Conditions**: Set one for each level. *Destroy every building of one kind* also needs a stronghold type.
+- **Story Text**: Set the intro and completion text.
+- **Starting Resources**: Set each level's starting gold.
+- **Carry-over**: Keep gold, heroes and research from the previous level.
+- **Building Restrictions**: Choose which buildings the player can use.
+- **Triggers**: Show messages and unlock buildings during a level.
+- **Kingdom fields**: Set the starting castle level, the time limit, the briefing's advice and up to two optional finds.
+- **Further objectives and defeats**: Add more victory conditions, each required or optional, and more ways to lose: heroes fallen, buildings lost or caravans lost.
+- **Target source**: Under a victory target, see whether the boss is placed on the map or started by a trigger. For a stronghold type, see whether it's the game's or a plugin's and how many are on the map. A further objective shows this in its target's tooltip.
 
 ### Victory Condition Options
 
-The editors list these by name, in your language.
-
 | Victory condition | Description |
 |------|-------------|
-| **No objective** | Free mode, no victory condition |
-| **Destroy every enemy structure** | Destroy all enemy outposts |
-| **Survive for a time** | Survive for a specified duration |
-| **Accumulate gold** | Accumulate a specified amount of gold |
-| **Destroy every structure of a kind** | Destroy a specific type of outpost |
-| **Keep the castle alive for a time** | Defend the Castle for a specified duration |
-| **Open every chest** | Collect all treasure chests |
-| **Defeat a named boss** | Defeat a named boss, placed on the map or started by a trigger |
-| **Caravan round trips and no enemy structures left** | See a number of caravan round trips paid and destroy all enemy outposts |
-| **Return from a dungeon with loot** | Bring a party back from a dungeon with its finds a number of times |
-| **Complete all required tasks** | Win once every task the level's triggers set is done |
+| **No objective** | Free mode, nothing to win |
+| **Destroy every enemy structure** | Destroy every enemy stronghold |
+| **Survive for a time** | Survive for the set time |
+| **Accumulate gold** | Save up the set amount of gold |
+| **Destroy every building of one kind** | Destroy every stronghold of one type |
+| **Keep the castle standing for a time** | Defend the Castle for the set time |
+| **Open every chest** | Open every treasure chest |
+| **Defeat a named boss** | Defeat a boss placed on the map or started by a trigger |
+| **Caravan trips and no enemy structures left** | Get paid for the set number of caravan round trips and destroy every enemy stronghold |
+| **Return from a dungeon with loot** | Bring a party back from a dungeon with loot the set number of times |
+| **Complete all required tasks** | Finish every task set by the level's triggers |
 
 ### What a Campaign Keeps
 
-A campaign keeps its name, author and description, every level's settings and one map for each level together, in a folder of its own; the map manager exports and imports it whole.
+A campaign keeps its name, author, description, level settings and one map for each level in a folder of its own. The map manager exports and imports the whole folder.
 
 ## Sharing Custom Content
 
-- Maps and campaigns are shared with the map manager's export and import
-- A map you import is listed on the Maps tab, ready to play from the main menu
-- A campaign you import is listed on the Campaigns tab and in the main menu's campaigns
-- When the game runs through Steam, the map manager's **Publish to Workshop** puts one of your maps or campaigns on the Steam Workshop, and the ones you subscribe to appear in its lists marked [Workshop]. Steam keeps those up to date, so they cannot be edited, renamed or deleted; **Duplicate** makes a map of your own
-- A content pack is installed by itself: publish it or share its ZIP on its own, and whoever installs it finds its classes, monsters, buildings and strongholds in their own games, with no map needed. A map or campaign that places something from a pack requires that plugin: publish the pack first (the publish window then suggests the pack's Workshop item as a required item)
+- Use **Import** and **Export** in **Maps & Campaigns**. Imported maps are on the **Maps** tab. Imported campaigns are on the **Campaigns** tab and in the main menu's **Custom Campaigns**.
+- To put a map or campaign on the Steam Workshop, start the game through Steam and click **Publish to Workshop** in **Maps & Campaigns**.
+- Items you subscribe to are marked [Workshop]. Steam keeps them up to date, so you can't edit, rename or delete them. **Duplicate** makes a copy of your own.
+- A content pack is shared by itself: publish it or send its ZIP. Players who install it get its classes, monsters, buildings and strongholds in their own games, with no map needed.
+- A map or campaign that uses something from a pack requires that pack. Publish the pack first. The publish window then suggests its Workshop item as a required item.
 
 <!-- town-beautification:begin (written by tools/town_docs.py; do not edit) -->
 ### Town beautification
 
 **Tools**
 
-Choose from 16 decorations at fixed prices of 10, 25 or 50g. A lantern signpost or courtyard dovecote costs 10g. A harvest cart or brass armillary sphere costs 25g. Each has four orientations. Eight road appearances are free. Moving, turning and recolouring are free. Removing an object refunds half its purchase price, rounded down.
+There are 16 decorations at a fixed 10, 25 or 50g. A lantern signpost or courtyard dovecote costs 10g. A harvest cart or brass armillary sphere costs 25g. These four can face four ways. The eight road styles are free, and so are moving, turning and recoloring. Removing one refunds half its price, rounded down.
 
-Decorations: no services, collision, income or combat benefits, but each one sees a little way around it. Move and rotate for free.
+Decorations are for looks. They block nothing and add no income or strength, but each sees a little way around. Moving and turning are free.
 
-Fountains, gardens and belfries appear as icon-and-price entries in the same Town beautification → Decorations list. Selecting one uses normal building placement and retains its functions, prices and unlock restrictions. The standard road is in Free roads.
+Fountains, gardens and belfries are under Town beautification → Decorations, with icons and prices. Place them like any building. Functions, prices and unlocks are the same. The standard road is in Free roads.
 
-Select a decoration to place it, or drag a road stroke and release to apply. Hold the right mouse button and drag to pan without leaving the tool. Select → Move edits an existing object. R rotates, Esc cancels, Delete removes the selected decoration, and Ctrl+Z / Ctrl+Y undo or redo road appearance edits. New roads remain after undo. The map editor uses the same tools and saves authored decorations with no refund value.
+Pick a decoration and click to place it. For roads, drag and release. Hold the right mouse button and drag to pan at any time. Select → Move moves something already placed. R rotates, Esc cancels, Delete removes the selected decoration. Ctrl+Z / Ctrl+Y undo or redo road styles, but new roads stay. The map editor has the same tools. An author's decorations have no refund.
 
-Free road appearances use ordinary road speed. Drag and release to paint; clearing keeps the road. Road surfaces follow slopes and changes in terrain height.
+Road styles are free and don't change speed. Drag and release to paint. Clearing a style keeps the road. Roads follow the slopes.
 <!-- town-beautification:end -->
 
 ## Read next

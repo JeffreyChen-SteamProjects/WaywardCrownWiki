@@ -5,7 +5,7 @@ description: "Où intervenir dans votre royaume ?"
 
 ## Où intervenir dans votre royaume ?
 
-Commencez par une caserne et un drapeau d’exploration. Choisissez ensuite la question qui correspond à votre partie.
+Vous construisez la ville. Les héros décident où aller. Si vous débutez, commencez par le tutoriel. Ensuite, cherchez votre question ci-dessous.
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
@@ -34,9 +34,9 @@ Commencez par une caserne et un drapeau d’exploration. Choisissez ensuite la q
 - **[Où acheter une recherche ?](systems/research.md)** · Recherche et compétences
 - **[Quelle décision peut attendre ?](systems/events.md)** · Événements aléatoires
 
-## Éditeurs de cartes et de campagnes
+## Éditeur de cartes et de campagnes
 
-- **[Comment créer une carte jouable ?](development/editors.md)** · Éditeurs de cartes et de campagnes
+- **[Comment créer une carte jouable ?](development/editors.md)** · Éditeur de cartes et de campagnes
 - **[Comment tester ma première mission ?](development/creator-tutorial.md)** · Tutoriel du créateur
 - **[Pourquoi les changements restent-ils invisibles ?](development/plugins.md)** · Développement de plugins
-- **[Comment changer de langue ?](development/i18n.md)** · Internationalisation
+- **[Comment changer de langue ?](development/i18n.md)** · Localisation

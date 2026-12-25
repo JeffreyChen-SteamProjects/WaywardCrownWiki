@@ -5,75 +5,167 @@ description: "Why did enabling a pack change nothing?"
 
 ## Why did enabling a pack change nothing?
 
-Validate the local project and its dependencies, then start a fresh game. Give new content its own ID. Use an override only when you intend to change an existing definition. Steam Workshop steps apply to editions that include Workshop.
+Changes to your content start with the next game. The game you're in keeps what it loaded. Validate the project and its dependencies, then start a new game.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
-[Creator Tutorial](creator-tutorial.md)  ·  [Internationalization](i18n.md)  ·  [Map and Campaign Editors](editors.md)
+[Creator Tutorial](creator-tutorial.md)  ·  [Localization](i18n.md)  ·  [Map and Campaign Editors](editors.md)
 
 </nav>
 
 **Local projects** → **Validate content** → **Playtest**
 
-Changes take effect on your next game. The current session keeps its loaded content.
-
-New definitions use a namespaced ID and a built-in behavior template. Overrides keep the built-in ID and affect existing content.
-
 ## Create and test
 
-Open Creator / Workshop from the main menu, Map Manager or Plugin Manager. Create a single map, two-level campaign, plugin or linked boss tutorial; edit, save, validate and test offline. The workspace includes local projects, subscriptions, your publications, the browser and tasks. The Kingdom mission template creates a one-level kingdom campaign with a briefing, flags, waves and a named boss. Import a ZIP, a map file or a project folder with Import content or by dropping it on the workspace; Export… writes a ZIP or a folder, and Open folder shows a project's files. Both ask for a folder (the last one is offered again), a name already used there becomes name-2, name-3…, and nothing is written into content Steam downloaded. Each project is listed with its preview, kind, version, author, whether this game can load it and how its last check went; every list has a search and a kind filter and says why it is empty, and the selected project's details give its licence, game versions, requirements and folder. New project lists the templates with what each creates and shows where the project will go before anything is written. Validation warns about strongholds, chests and placed bosses heroes cannot walk to from the castle (an error when the victory needs them) and keeps a map to 64 strongholds, 256 chests and 32 placed bosses; double-clicking a problem on a map tile opens the editor there. The map and campaign editor opens in a window of its own that loads only the project's dependencies, so content the player has installed neither shows up in it nor gets in the way; it saves to the project itself. Validation, export, playtest and publishing wait while the project has unsaved changes in an editor the workspace opened: they use the saved files. In the plugin editor a boss's phases are a table (the health at which each begins, its skills), and a skill's count, limit and telegraph have fields of their own. The plugin editor keeps a draft of unsaved work a moment after each edit, beside the settings and outside the project; opening the project again after a crash offers it back. In the plugin editor, Duplicate copies a definition under a new ID, a definition another one names cannot be deleted until that use is gone, and Copy built-in… adds a complete copy of one of the game's actors under its own ID, which replaces the original where it is used without touching the game's files. Classes, enemies, buildings, strongholds and research have a properties form (stat ranges and growth, gold dropped, prices, the class a building recruits, who a stronghold sends, what a research applies to) that greys values taken from the base definition and marks one out of the game's bounds or naming an unknown ID at once; dependencies are edited in a table. The Assets tab takes files dropped on it, shows each image's visible area against the game's size and memory limits, previews it as terrain or icons, keeps a source and credit line, lists and sets which definitions use it, renames a file with all its uses, refuses to remove one still in use, and re-points fields that name a missing file. A playtest opens with a list of what it loaded (each plugin in load order with the definitions it added or replaced, and any plugin skipped with why); the workspace shows the same list and puts a skipped definition of the tested plugin in its problem list, where opening a problem in a definition table takes you to that definition in the plugin editor.
+Open **Creator & Steam Workshop** from the main menu, the Map Manager or the Plugin Manager. The [Creator Tutorial](creator-tutorial.md) goes through each template. You can make, check, playtest, import and export your own projects without Steam.
 
-Importing a folder or a ZIP, and making an editable copy, give the copy a project ID of its own, rename its own references to match, keep the author, source and licence, and take no updates from the original's Workshop item. Steam originals stay read-only. File paths, file budgets, lists and trigger loops are checked; an empty license grants no redistribution permission. Publishing a copy shows in its review where it came from (the original's project, version, author and item page) and the original author's terms, and it is submitted only once you confirm that you keep that attribution and follow those terms or, when the original gives no license, that you have its author's permission; a license that was not given always reads as no permission to share. A copy names its original in its details and says when the subscribed original has moved on, and the tooltips of Create local editable copy, Export… and Unsubscribe say what each one does.
+### Projects
 
-Publishing requires Steam: prepare the page and preview, review a fixed snapshot of the files, then explicitly submit. Tasks continue when the view closes; preparation can be cancelled, while submitted/unknown results need task status or resynchronization before retry. A publication belongs to one Steam account, app and project. Preview images must be smaller than 1 MiB. The publishing wizard saves separate page text for each language and the item's details, can crop the main preview to a square, and manages up to eight additional screenshots with ordering/removal. Existing publications support page/dependency-only updates without resending content; previews are included in the reviewed snapshot. Publish required plugins first and confirm their same-app item IDs in the map/campaign review. The wizard can make the main preview from the project itself (a map's terrain with its castle, strongholds and chests, a campaign's first levels, a plugin's own pictures, each with the title), shows the preview as it will be uploaded with its size, draws an optional caption along the bottom of each screenshot, and says which images a draft named are gone. Its three steps (page, dependencies and versions, review) are walked with Back and Next (Alt+Left, Alt+Right); a problem takes you to its step and outlines the field until it is edited, and the review counts the files added, changed and removed since the last publication. A failed task says what kind of trouble it hit (permission, the Workshop agreement, space, a busy Steam, a timeout, Steam offline, the checks, an unknown result, an interruption), what to do next, and a code such as WS-PERM-R15 that names no account, item or file. Selecting one of your items under My publications shows its visibility, version, creation and update times and size, the local project linked to it, and one list of what an update from that project would change: page fields, files and required items. Selecting an item in the browser shows its description (or that Steam gave none) and two parts kept apart: what Steam says (kind, required items, the game branches the author allows, the version its publication recorded, update time, size, votes) and, once Steam has installed it, what its own project details say (project and version, whether this build can run its game versions, the projects it requires, what it may change). Nothing Steam did not give is filled in. A subscribed item is used only after Steam has installed it and it passes a check: its project details read for this game, and every project it requires is installed at an accepted version without a cycle (a project two items give is kept by your own plugin, else by the oldest item). An item Steam is updating stays in use at its installed version. The Subscriptions tab lists every subscribed item with where it stands (waiting for Steam, downloading with its bytes, waiting to be checked, available, missing what it requires, or failed and why), and the browser says the same for the selected item; a download Steam could not finish, such as on a full disk, is not asked for again until you press Retry download. Before a save loads, the game checks the content it was made with: when a project it used was updated, turned off, unsubscribed or cannot be used, or other content is enabled, it names each one and, after asking, loads the save from its retained copy, or says why it cannot load (no usable copy, a game update, another Steam account or app, Steam not running) and where to put it right; the save file and the game in progress stay as they were. Retained content… in the Subscriptions tab lists those copies with the saves that rely on them, checks them and removes the unused ones; a copy a save relies on goes only after a confirmation naming the saves, and the one the running game uses never. Item and project details also name this game's own version and its Steam branch, and Open item page in the Subscriptions tab shows an item that cannot be used; when Steam switches the game to another branch while it runs, a notice says so and nothing restarts on its own. A page's tags are its kind plus any of Story, Challenge, Bosses, Classes, Enemies, Buildings, Research, Events, Languages, Art; the page step lists the languages you wrote pages for (any other Steam language shows the default page), and for an item you already published, Import page from Steam… compares Steam's page with your draft field by field and takes only the fields you tick. Without Steam, subscribed items are not loaded and retained copies are not used, since both belong to a Steam account and app (the Demo and the full game are separate apps, each with its own items, drafts and content profiles); a save that needs them says so, and making, checking, playtesting, exporting and importing your own projects all work offline. While a playtest runs it measures its tick time, memory and sprite atlas, and the workspace adds them to the playtest report graded as fine, worth watching or too heavy, with what helps; a failed upload's explanation names Steam's limits when the content or the quota is the trouble, and a finished one reminds you to subscribe and check that it loads, since publishing does not test that. An upload is given up only after five minutes without progress, and finished or cancelled tasks leave the list a week later; playtest sessions no running game uses are removed as new ones start, Enter on a local project opens its editor, and these windows fit a 1280 × 720 screen in every language.
+- **Local projects** shows each project's last check and whether this game can load it. Select one to see its license, game versions, requirements and folder.
+- **Import content** takes a ZIP, a map file or a project folder. You can also drop one on the workspace.
+- **Export…** saves a ZIP or a folder. **Open folder** shows a project's files.
+- If a name is already used in the folder you choose, the new one becomes name-2, name-3 and so on. You can't choose the folder Steam downloads content to.
+- Press Enter on a local project to open its editor.
+- Save in the editor first. Validation, export, playtest and publishing wait while there are unsaved changes.
+
+### Validation and playtest
+
+- A map can have up to 64 strongholds, 256 chests and 32 placed bosses.
+- If heroes can't walk from the castle to a stronghold, chest or placed boss, you get a warning. It's an error if the victory needs it.
+- File paths, file limits, lists and trigger loops are checked too.
+- Double-click a problem to open the map tile or the definition it's about.
+- A playtest starts with a list of the plugins in load order, what each added or replaced, and which were skipped and why.
+- While the playtest runs, its report grades tick time, memory and the sprite atlas as fine, worth watching or too heavy, and says what helps.
+
+### The plugin editor
+
+- **Duplicate** copies a definition under a new ID.
+- You can't delete a definition while another one uses it.
+- Classes, enemies, buildings, strongholds and research have a properties form for stat ranges and growth, gold dropped, prices, the class a building recruits, who a stronghold sends and what a research applies to. An unknown ID is marked at once.
+- A boss's phases are a table: the health each one starts at, and its skills. A skill's count, limit and telegraph delay have their own fields.
+- Unsaved work is kept as a draft. After a crash, open the project again to restore it.
+
+On the **Assets** tab:
+
+- Drop files to import them. Each image's visible area is shown against the size and memory limits, and you can preview it as terrain or an icon.
+- Each file has a source and credit line, and a list of the definitions that use it. You can change that list.
+- Renaming a file updates everything that uses it. A file in use can't be removed.
+- If a field names a missing file, you can point it at another one.
+
+### Copies
+
+- An imported folder or ZIP, or a copy made with **Create local editable copy**, gets its own project ID. It keeps the author, source and license, and gets no updates from the original's Workshop item.
+- The Steam original stays read-only.
+- An empty license means you have no permission to share it.
+- When you publish a copy, the review shows the original's project, version, author, item page and terms. To submit, confirm that you keep the attribution and follow the terms. If there's no license, confirm that you have the author's permission.
+- A copy's details say when an original you subscribe to has been updated.
+
+### Publish
+
+Publishing needs Steam and an edition of the game with Workshop.
+
+1. Publish any required plugins first.
+2. On the page step, write the title and text. You can write a page for each language. Players using any other language see the default page.
+3. Add a preview image under 1 MiB. You can make one from the project or crop one to a square.
+4. Add up to eight more screenshots if you like. You can reorder them and put a caption along the bottom.
+5. Pick tags besides the project's kind: Story, Challenge, Bosses, Classes, Enemies, Buildings, Research, Events, Languages, Art.
+6. On the dependencies step, confirm the item IDs of the required plugins. They must belong to the same app.
+7. On the review step, check the files added, changed and removed since the last publication.
+8. Click **Submit publication**. It sends exactly what you reviewed.
+9. Subscribe to your item and check that it loads. Publishing doesn't test that.
+
+- Back and Next (Alt+Left, Alt+Right) move between the steps. A problem takes you to its step and outlines the field.
+- The upload goes on if you close the window. You can cancel only while it's preparing.
+- An upload is given up after five minutes without progress.
+- A failed task says what went wrong and what to do next, with a code such as WS-PERM-R15. If the content or your quota is too big, it lists Steam's limits.
+- If the result is unknown, click **Check on Steam** before you retry.
+
+To update an item:
+
+- Select it under **My publications**. You see which page fields, files and required items an update would change.
+- You can update only the page, previews and dependencies, without sending the content again.
+- **Import page from Steam…** compares Steam's page with your draft. Tick the fields you want to take.
+
+### Subscribed items
+
+- Select an item in **Browse Workshop** to see its description and required items. Once it's installed, you also see whether this game can run it and what it may change.
+- An item is used once Steam has installed it and it passes a check. This game must be able to read it, and every project it requires must be installed at an accepted version, without a loop.
+- If two items have the same project, your own plugin is used first, then the oldest item.
+- While Steam updates an item, the installed version stays in use.
+- **Subscriptions** shows each item's state: waiting for Steam, downloading, waiting to be checked, available, missing something it requires, or failed and why.
+- If a download fails, for example on a full disk, fix the cause and press **Retry download**.
+- **Open item page** shows an item that can't be used.
+- Without Steam, subscribed items aren't loaded.
+- The Demo and the full game are separate apps. Each has its own items, drafts and content profiles, and so does each Steam account.
+
+### Saves and changed content
+
+- Before a save loads, the game checks the content it was made with. It lists every project that was updated, turned off, unsubscribed or can't be used, and any other content that's now on. If you agree, the save loads from its retained copy.
+- If it can't load, the game says why: no usable copy, a game update, another Steam account or app, or Steam isn't running. The save file and the game in progress don't change.
+- **Retained content…** in **Subscriptions** lists the copies and the saves that need them. Remove the ones you don't need there. Removing one that a save needs asks first. You can't remove the copy the running game uses.
 
 ## Examples
 
-The plugin editor writes a plugin's files for you. Its **Advanced** view shows each definition as text, for example a slime of your own with more health, built on the game's:
+The plugin editor writes a plugin's files for you. **Advanced** shows each definition as text. This is a slime with more health, built on the game's own:
 
 ```json
 {"id":"sample:slime","base":"SLIME","stats":{"hp":90}}
 ```
 
-a skill that strikes everything within 5 tiles:
+This skill hits everything within 5 tiles:
 
 ```json
 {"id":"sample:strike","template":"attack","cooldown":60,"radius":5,"power":10}
 ```
 
-and a named boss on that slime, which starts casting the skill at half its health:
+This named boss uses that slime, and starts casting the skill at half its health:
 
 ```json
 {"id":"sample:chief","enemy":"sample:slime","name":"Chief",
  "phases":[{"hp":1,"skills":[]},{"hp":0.5,"skills":["sample:strike"]}],"reward":100}
 ```
 
-A map places that boss as a named encounter and wins with *Defeat a named boss*; under **Dependencies** it asks for the plugin by its project ID and a version range such as `>=1.0.0, <2.0.0`.
+To use the boss on a map, place it as a named encounter and set the victory to *Defeat a named boss*. Under **Dependencies**, add the plugin's project ID and a version range such as `>=1.0.0, <2.0.0`.
 
 ## Definitions and dependencies
 
-Versioned plugins add independent namespaced classes, enemies, buildings and strongholds using built-in behavior templates, plus skills, research, events, named bosses, assets and languages. New IDs take the form `namespace:name`; keeping a built-in ID overrides the game's own content. The game's own files are never changed. Appearance-only skins replace actor or terrain art while keeping gameplay values unchanged. A player building can carry an effect: one attack, heal, shield or status skill that it casts on the enemies or heroes in range on a fixed schedule once it reaches a set level. A pack whose capabilities are only assets and languages may hold only skins and languages, and art or a sound the game cannot use leaves the built-in one in place.
+- A plugin can add classes, enemies, buildings, strongholds, skills, research, events, named bosses, assets and languages.
+- A new definition has its own ID, `namespace:name`, and builds on one of the game's behavior templates.
+- A definition that keeps a built-in ID overrides the game's own. The game's files never change.
+- A skin changes how an actor or terrain looks, and none of its numbers.
 
-To change only some numbers of a hero class, a monster or a named boss that the game or a required plugin already has, keep its ID and mark the entry `"adjust": true`: `{"id":"SLIME","adjust":true,"stats":{"hp":90,"gold":8}}`. Only the numbers given change (stats and their ranges, leanings, rewards and resistances); its name, art and skills stay as they are. Adjustments from several plugins apply in load order, and the project declares the overrides capability.
+To change only some numbers of a hero class, monster or named boss from the game or a required plugin, keep its ID and add `"adjust": true`: `{"id":"SLIME","adjust":true,"stats":{"hp":90,"gold":8}}`.
 
-Every project records its project ID, author, version, supported game versions, assets and dependencies. Content loads in a fixed order that follows its dependencies; a missing or conflicting dependency, or a loop of them, stops it loading. Older projects keep their format and order. Profiles preview overrides and apply to the next game. Content profiles list the selected plugins in load order, each with where it comes from and which version is installed, used by the running game and selected next; Move up and Move down change the order only where dependencies allow, and the order applies to the next load in the same Steam account and app. Before anything changes the profile lists what applying would enable or disable, with the maps, campaigns, plugins and saves that use a plugin being disabled; double-clicking a problem finds its plugin, a map or campaign can suggest the plugins it needs, and a subscribed item that is not offered, such as a copy of one of your own plugins, says why.
+- You can change stats and their ranges, leanings, rewards and resistances. Name, art, skills and any number you leave out stay the same.
+- Adjustments from several plugins apply in load order.
+- The project must declare the overrides capability.
+
+Content loads in the order its dependencies need. If a dependency is missing, conflicts or forms a loop, the content doesn't load. Older projects keep their format and order.
+
+**Content profiles** sets what the next game loads:
+
+- It lists the selected plugins in load order, with the version installed, in use now and selected next.
+- **Move up** and **Move down** change the order where dependencies allow it. The order is kept for the same Steam account and app.
+- Before you apply, it lists what turns on or off, and which maps, campaigns, plugins and saves use a plugin you're turning off.
+- Double-click a problem to find its plugin. A map or campaign can suggest the plugins it needs.
+- If a subscribed item isn't offered, it says why. For example, it's a copy of one of your own plugins.
 
 ## Assets and budgets
 
 | What | Assets and budgets |
 |---|---|
 | Skills | attack, heal, shield, status, summon |
-| A class's skill tree | passive skills, any number and several at a level; each is learnt at its level once the hero has the skills it requires (skills of the same class, never in a ring) |
-| A class's active skills | nodes of the same tree: a first one (a root) and up to 12 that grow from the tree. Each is a skill of the plugin's (never a summon), learnt at its level once the hero has every skill it requires (up to 8 of the class's skills, passive or active; none for the first), and each waits on its own cooldown. Without a first active skill the class keeps its base class's |
-| A monster's own skills | up to 4 skills an ordinary monster casts (attack, heal, shield, status or summon; each on its own cooldown, only with a hero in its sight, a heal excepted; a warned one is marked on the ground first), and one status skill its blows and its shots leave on the hero they land on. A named boss casts by its phases instead |
-| A building's effect | a skill with attack, heal, shield or status (never summon), cast every 2 seconds to 12 minutes from building level 1–3; statuses do not stack |
+| A class's skill tree | any number of passive skills, several at the same level if you like |
+| A class's active skills | a first one, and up to 12 more in the same tree |
+| A monster's own skills | up to 4 it casts, and one status skill its hits leave on a hero |
+| A building's effect | one attack, heal, shield or status skill, cast every 2 seconds to 12 minutes from building level 1–3 |
 | Research | changes a stat |
-| Castle paths | a path's buildings (the game's or the plugin's own), its effects and what it adds at castle level 3, by the names the game's own paths use, and none or two or more specialities. A path with a built-in path's ID replaces that path whole; a new ID adds a path, listed after the game's and offered wherever paths are. Its texts are written in the plugin editor in each of the plugin's languages. A kingdom whose path is no longer loaded plays as one that has taken none, and its save keeps the choice |
+| Castle paths | buildings, effects, what it adds at castle level 3, and either no specialities or two or more |
 | Events | gold, enemy wave, stat boost |
-| Bosses | 1–8 phases; optional stats of its own (health, attack, defence); a name may be a language key |
+| Bosses | 1–8 phases; optional health, attack and defense of its own; a name may be a language key |
 | Skins | terrain, hero classes, monsters, buildings, enemy strongholds; appearance only |
-| Art and sound by kind | hero classes and monsters: an animation sheet or a sprite, and a sound; buildings: a sprite and an icon; enemy strongholds: a sprite; skills: an effect; terrain skins: a sprite (drawn opaque); a skin of a unit or a building: as what it dresses; anything else is unused and warned about |
-| Plugin art and sounds | 256 MiB of decoded images (width × height × 4) for all enabled packs, a file counted once, past it the built-in art; 64 MiB of plugin sounds kept in memory |
+| Art and sound by kind | see the list below |
+| Plugin art and sounds | 256 MiB of decoded images for all enabled packs; 64 MiB of sounds kept in memory |
 | A pack of art and languages only | skins and languages only; other definitions are refused |
 | Animation sheet | PNG: 24 columns × 5 rows |
 | Sprite, icon, skill effect | PNG; 8192 px a side, 16 million pixels |
@@ -91,9 +183,35 @@ Every project records its project ID, author, version, supported game versions, 
 | A class's retreat point | 15%–50% of its health |
 | A class's leanings (exploring, hunting, stealing, supporting, each kind of flag and errand) | 0–3 |
 
+Skills:
+
+- A hero learns a skill at its level, once they have the skills it requires. Those must be skills of the same class, and can't form a loop.
+- An active skill is one of the plugin's skills, but never a summon. It can require up to 8 of the class's skills, passive or active. The first one can't require any. Each has its own cooldown.
+- A class with no first active skill keeps its base class's.
+- A monster's cast skills can be attack, heal, shield, status or summon, each with its own cooldown. Except for heals, it casts only with a hero in sight. A warned skill marks the ground first. Named bosses cast by phase instead.
+- A building's effect is cast on enemies or heroes in range. Statuses don't stack.
+
+Castle paths:
+
+- A path can use the game's buildings or the plugin's own. Effects have the names the game's own paths use.
+- A path with a built-in path's ID replaces that whole path. A new ID adds a path after the game's.
+- Write its texts in the plugin editor, in each of the plugin's languages.
+- If a kingdom's path is no longer loaded, it plays as if it has no path. The save keeps the choice.
+
+Art and sound by kind:
+
+- Hero classes and monsters: an animation sheet or a sprite, and a sound.
+- Buildings: a sprite and an icon.
+- Enemy strongholds: a sprite.
+- Skills: an effect.
+- Terrain skins: a sprite, drawn opaque.
+- A skin of a unit or building: the same as what it dresses.
+- Anything else isn't used, and gives a warning. If the game can't use a picture or sound, it uses the built-in one.
+- An image counts as width × height × 4 toward the 256 MiB, once per file. Past the limit, the built-in art is used.
+
 ## Game version compatibility
 
-**Supported game versions** limits the releases of the game a project accepts. `*` accepts any, older projects included. A particular range is accepted only by a release of the game that states its version and matches it; otherwise checking, loading and publishing are refused. For now, use `*`: the game does not yet state a release version that a range could match. A project's own version and Steam branch names are not the game's version.
+**Supported game versions** sets which releases of the game accept the project. For now, use `*`, which accepts any. The game doesn't state a release version yet, so a project with a range can't be checked, loaded or published. The project's own version and Steam branch names don't count as the game's version.
 
 ## Read next
 

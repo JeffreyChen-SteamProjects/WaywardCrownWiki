@@ -5,27 +5,26 @@ description: "Geri çekilmek mümkün mü?"
 
 ## Geri çekilmek mümkün mü?
 
-1. Kişilik, hız ve kaçış yolları öfkeyi etkiler. Öfkeli kahraman kaçmaz. Acemileri fermanla koru.
-
-2. Omuz omuza savaşan kahramanlar birbirini unutmaz. Bir kahramanın panelinden yoldaşlarını ve durumlarını görebilirsiniz; yoldaşlar birbirinin sırtını kollar.
-
-3. Kurtarma bayrakları muhafız çeker. Şansı kontrol et ve av fermanı çıkar.
+Önce düşmanın menziline ve hızına, sonra eve dönüş yoluna bak. Yolda ikinci bir canavar grubu varsa kahramanlarının önünü kesebilir. Büyücüler uzaktan vurur ama canları azdır. Yanlarında yakın dövüşçü olsun.
 
 <nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
 
-[Maceraperestler](../gameplay/adventurers.md)  ·  [Düşmanlar](../gameplay/enemies.md)  ·  [Görev Sistemi](../gameplay/bounties.md)
+[Kahramanlar](../gameplay/adventurers.md)  ·  [Düşmanlar](../gameplay/enemies.md)  ·  [Ödül Sistemi](../gameplay/bounties.md)
 
 </nav>
+
+- Ava başlamadan ödülün panelini aç. Kimlerin toplandığı ve kazanma şansı orada yazar.
+- Yaralı kahraman öfkelenebilir. Yine iksir içer ama artık geri çekilmez.
 
 ## Hasar Hesaplama
 
 ### Savunma
 
-Alınan hasar = hasardan hedefin DEF değeri düşülür, ama her zaman en az 1'dir
+Alınan hasar = hasar eksi hedefin SVN'si, ama en az 1.
 
 ## Mermi Sistemi
 
-Uzaktan savaşan her birim kendine özgü bir mermi fırlatır; böylece bir atış, uçan şeye bakılarak tanınır. Diğer sınıflar 3 karoya ulaşsa da yakın dövüşte savaşır:
+Aşağıdaki kahramanlar ve canavarlar uzaktan ateş eder. Diğer bütün kahramanlar, menzilleri 3 kare olsa bile yakın dövüşür. Başka canavarlardan da ateş edenler vardır, ayrıntılarında yazar.
 
 | Sınıf | Mermi Türü |
 |-------|------------|
@@ -34,58 +33,65 @@ Uzaktan savaşan her birim kendine özgü bir mermi fırlatır; böylece bir at�
 | Yol Bekçisi | Arbalet oku |
 | Büyücü | Ateş topu |
 | Tılsım Ustası | Işık kıymığı |
+| Simyacı | İğne |
+| Druid | Diken tohumu |
 | Goblin Okçu (düşman) | Kaba ok |
 | Karanlık Tarikatçı (düşman) | Karanlık küre |
 | Ejderha (düşman) | Alev püskürtüsü |
 
-Mermiler ateşlendikten sonra hedefe doğru uçar ve isabet ettiğinde hasar verirler. Her biri uçtuğu yöne göre çizilir: haritada yukarı doğru uçan arkadan, enine uçan yandan görünür.
-
 ## Ok Kulesi
 
-Ok Kulesi otomatik bir savunma binasıdır:
+Ok Kulesi menzilindeki en yakın düşmana kendiliğinden saldırır.
 
 | Özellik | Değer |
 |---------|-------|
-| Saldırı menzili | 20 karo |
-| Temel hasar | 16 + 8 × (Lv − 1) |
-| Yükseltme ölçeklemesi | Seviye ile artar |
-
-Ok Kuleleri menzil içindeki en yakın düşmana otomatik olarak saldırır.
+| Saldırı menzili | 20 kare, 1'in üstündeki her seviyede 2 kare daha |
+| Temel hasar | 16 + 8 × (Sv − 1) |
 
 ## Deneyim Ödülleri
 
-| Kaynak | XP |
+| Kaynak | TP |
 |--------|-----|
-| Vuruş başına (Damlama) | Öldürme XP'sinin 1/5'i |
-| Slime Öldürme | 10 XP |
-| Goblin Öldürme | 25 XP |
-| İskelet Öldürme | 40 XP |
-| Zombi Öldürme | 60 XP |
-| Ejderha Öldürme | 150 XP |
-
-:::note[Damlama XP]
-Bir maceraperest her düşmana vurduğunda — yakın dövüş veya mermiyle — o düşmanın öldürme XP'sinin 1/5'ini alır. Bu, son darbeyi vurmasa bile maceraperestlerin deneyim kazanmasını sağlar.
-:::
+| Yakın ya da uzak her vuruş | Öldürme TP'sinin 1/5'i |
+| Balçık öldürmek | 10 TP |
+| Goblin öldürmek | 25 TP |
+| İskelet öldürmek | 40 TP |
+| Zombi öldürmek | 60 TP |
+| Ejderha öldürmek | 150 TP |
 
 ## Savaş Yapay Zekası
 
 ### Düşman Hedef Önceliği
 
-1. Savaştaki maceraperestler (pasifist olmayanlar)
-2. İnşaatçılar (pasifistler)
-3. Ok Kuleleri gibi tehdit oluşturan binalar
-4. Kale
+1. Savaşan kahramanlar
+2. İnşaatçılar
+3. Ok Kulesi gibi saldıran binalar
+4. Şato
 5. Diğer binalar
 
-Zehir, kayıtta kalan süresini, sonraki hasar anını ve öldürme sahibini korur. Hırsız zehri sunak veya hamamda arındırılır; kalkanlar kalır. Bossun temel kontrol direncinden sonra sabit 10 saniyelik aralıkta tekrarlanan kontroller %100, %50 ve %25 süreyle işler; sonraki denemeler aralık bitene kadar etkisizdir. Daha kısa yeniden uygulama mevcut kontrolü kısaltmaz; denemeler sıfırlamayı ertelemez. Normal düşmanlar bu bağışıklığı kazanmaz.
+## Zehir ve engelleyici etkiler
 
-Görevler, zorunlu ve isteğe bağlı hedefler içeren en fazla sekiz sıralı aşamaya sahip olabilir. Tamamlanan aşamalar ve ek sonuçlar kaydedilir; ek hedefin başarısızlığı temel zaferi engellemez. Adlandırılmış düşman ve kaleler gerçekten ölmelidir: yaşayan hedefi kaldırmak tamamlanma sayılmaz. Koruma, görev sonuna kadar ilk dost birimi veya binayı izler; yerine konanı kabul etmez. Yazarlar şöhret, sonlu dalgalar ve hedef listeleri kullanabilir; eksik başvurular oyundan önce reddedilir.
+- Arınma Sunağı ve Hamam zehri giderir, Hırsızın zehrini de. Kalkanlar kalır.
+- Boss'lar yavaşlatmaya, susturmaya ve diğer engelleyici etkilere dirençlidir. 10 saniye içinde tekrarlarsan ikincisi %50, üçüncüsü %25 sürer. Sonra 10 saniye dolana kadar işe yaramazlar.
+- Kısa bir etki, daha uzun olanı kısaltmaz.
 
-**Simyacı · Simyacılar loncası** — 230 Altın, HP 750, Lv.2 → 320, Lv.3 → 480. Menzil 8 kare. Önce müttefiklerden yalnızca zehri temizler. Zehir, 2 kare yarıçapında en fazla 8 düşmana 5sn boyunca 4 can/sn uygular. En fazla 6 şişe, pazar veya loncada tanesi 30 altın. Boss zehri sınırlıdır; malzemesiz iğne atar.
+## Görev aşamaları
+
+- Bir görevin sırayla oynanan en çok sekiz aşaması olabilir. Her birinin zorunlu ve isteğe bağlı hedefleri vardır.
+- İsteğe bağlı bir hedefi kaçırsan da kazanabilirsin.
+- Hedefte adı geçen düşmanı öldürmen, kaleyi yıkman gerekir. Başka bir şekilde ortadan kalkarsa sayılmaz.
+- Birini ya da bir şeyi koruman gerekiyorsa görev bitene kadar ayakta kalmalı. Yerine gelen yenisi sayılmaz.
+
+## Simyacı
+
+- **Simyacılar Loncası** 230 altın tutar, 750 CP'si vardır. Sv.2 320, Sv.3 480 altındır.
+- Simyacılar 8 kareye kadar şişe fırlatır. Bir müttefik zehirlendiyse önce panzehir atarlar. Panzehir yalnızca zehri giderir.
+- Zehir şişesi 2 kare içinde en çok 8 düşmanı vurur, 5 saniye boyunca saniyede 4 CP. Boss'lar bundan sınırlı hasar alır.
+- En çok 6 şişe taşırlar, tanesi pazarda ya da loncada 30 altındır. Şişeleri bitince iğne atarlar.
 
 ## Sırada ne var?
 
 - [Kahraman gruptan neden ayrıldı?](../gameplay/adventurers.md)
 - [Hangi düşman daha tehlikeli?](../gameplay/enemies.md)
-- [Görevi neden kimse almıyor?](../gameplay/bounties.md)
+- [Ödülü neden kimse almıyor?](../gameplay/bounties.md)
 - [Wayward Crown](../index.md)

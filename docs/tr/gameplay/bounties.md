@@ -1,103 +1,101 @@
 ---
-title: "Görev Sistemi"
-description: "Görevi neden kimse almıyor?"
+title: "Ödül Sistemi"
+description: "Ödülü neden kimse almıyor?"
 ---
 
-## Görevi neden kimse almıyor?
+## Ödülü neden kimse almıyor?
 
-1. Fiyatını koymak için bir ödül bayrağı dik. Ödüller panelini aç, Ödül Koy'a tıkla, sonra haritada bir kareyi, düşmanı ya da kampı seç. Sikkenin riske değip değmeyeceğine kahramanlar kendileri karar verir; kimin kabul edeceğini ve kalanların neden yanaşmadığını görmek için bayrağı seç.
-
-2. Ödülünüzü henüz kimse üstlenmedi. Her kahramanın neye ihtiyaç duyduğunu ve ne kadar ödülle ikna olacağını görmek için bayrağı seçin.
-
-3. Kurtarma bayrakları muhafız çeker. Şansı kontrol et ve av fermanı çıkar.
+Bayrağı seç. Her kahramanın neden istemediği orada yazar. Para azsa ödülü artır. Tek başına gitmek istemiyorlarsa diğer kahramanlar dinlenene kadar bekle. Bir Ticaret Karakolunu korumak için Savun bayrağını binanın üstüne koy. Yeni kahramanları uzak tutmak için tehlikenin yakınına bir Uyarı bayrağı koy.
 
 <nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
 
-[Maceraperestler](adventurers.md)  ·  [Düşman Kaleleri](../systems/enemy-buildings.md)  ·  [Savaş Sistemi](../systems/combat.md)
+[Kahramanlar](adventurers.md)  ·  [Düşman Kaleleri](../systems/enemy-buildings.md)  ·  [Savaş Sistemi](../systems/combat.md)
 
 </nav>
 
-**Keşfet** → **Öldür** · Savun · Uyarı · Kurtar
+1. Ödüller panelini aç, **Ödül koy**'a tıkla, sonra bir kareye, düşmana ya da kampa tıkla.
 
-## Görev Türleri
+2. Kahramanlar kendileri karar verir. Kimin gideceğini, diğerlerinin ne istediğini ve hangi ödüle razı olacaklarını görmek için bayrağı seç.
+
+3. Krallık sayfasındaki av emri, daha çok kahramanın Öldür ödüllerini almasını sağlar.
+
+## Ödül Türleri
 
 | Tür | Varsayılan Ödül | Tehlike | Şan | Etki |
 |-----|-----------------|---------|-----|------|
-| **Keşif** | 200a | 0.2 | 0.3 | Maceraperestler hedef konuma gider, yol boyunca savaş sisini dağıtır; bayrak yürüyerek ulaşılabilen bir yere konmalıdır |
-| **Öldürme** | 200a | 0.8 | 0.9 | Belirlenmiş bir hedefi (düşman veya Düşman Kalesi) yok eder |
-| **Savunma** | 200a | 0.5 | 0.6 | Zamanlayıcı dolana kadar hedef binanın çevresinde devriye gezer |
-| **Uyarı** | 50a ücret | — | — | Bir noktayı yasak bölge olarak işaretler: hiç kabul edilmez ve ödeme yapılmaz; 8. seviyenin altındaki kahramanlar çevresindeki 25 karo içindeki her şeyden uzak durur |
-| **Kurtar** | — | — | — | Kurtarma bayrakları muhafız çeker. Şansı kontrol et ve av fermanı çıkar. |
+| **Keşfet** | 200 altın | 0.2 | 0.3 | Bir kahraman oraya yürür ve yol boyunca sisi açar. Yer yürüyerek ulaşılabilir olmalı |
+| **Öldür** | 200 altın | 0.8 | 0.9 | Kahramanlar tıkladığın düşmanı öldürür ya da düşman kalesini yıkar |
+| **Savun** | 200 altın | 0.5 | 0.6 | Kahramanlar süre dolana kadar binanın çevresinde devriye gezer |
+| **Uyarı** | 50 altın ücret | — | — | 8. seviyenin altındaki kahramanlar en az 25 kare uzak durur. Kimse almaz, kimseye ödeme yapılmaz |
+| **Kurtar** | 200 altın | 0.6 | 0.7 | Kahramanlar bir vergi tahsildarına ya da kervana eve kadar eşlik eder |
 
 ### Yerleştirme, artırma ve iptal
 
-- Öldürme görevi bir düşmana veya bir Düşman Kalesine, Savunma görevi ise binalarınızdan birine veya Kaleye yerleştirilmelidir
-- Verilmiş bir görevin ödülü +100a veya +500a artırılabilir
-- İptal etmek ödülü iade eder; nöbeti başlamış bir Savunma görevi hariç
+- Öldür bir düşmana ya da düşman kalesine, Savun binalarından birine ya da şatoya, Kurtar bir vergi tahsildarına ya da kervana konur. Bir tahsildara ya da kervana çift tıklarsan Kurtar ödülü konur.
+- Panel şimdi ne ödediğini gösterir. Haritayı işaret edince bayrağın hedefi yazar. Birden çok hedef varsa tıklayınca bir liste çıkar. Büyülerde de böyledir.
+- Ödülü +100 ya da +500 altın artırabilirsin.
+- 1, 3 ya da 5 dakikalık süre koyabilirsin. Süre dolunca ödenmemiş altın hazineye döner.
+- İptal etmek için bayrağa sağ tıkla ya da panelindeki düğmeyi kullan. İkisinde de ne kadar geri alacağın yazar.
+- Ödülün tamamını geri alırsın, iki istisna dışında. Kahramanlar yola çıktıysa onda birini aralarında bölüşürler. Savun nöbeti başladıysa hiçbir şey geri gelmez.
+- Hedef ortadan kalktıysa ve ödenecek kimse yoksa ödül yine geri gelir.
 
 ## Strateji İpuçları
 
-1. **Oyunun başlarında Keşif Görevleri ile başlayın** — düşmanları ve kaynakları bulmak için savaş sisini dağıtmanız gerekir
-2. **Düşman Kaleleri yakınına Öldürme Görevleri yerleştirin** — maceraperestleri tehditleri yok etmeye yönlendirin
-3. **Önemli binaların yakınına Savunma Görevleri yerleştirin** — bunları diğer kahramanlar alır; Muhafızlar zaten orada devriye gezer
-4. **Ödülleri maceraperest kişiliğine göre ayarlayın** — her görev için fazla ödeme yapmanız gerekmez
+1. **Keşfet ödülleriyle başla.** Önce düşmanları ve kaynakları bulman gerekir.
+2. **Düşman kalelerine Öldür ödülü koy** ki kahramanlar onları yıksın.
+3. **Önemli binalara Savun ödülü koy.** Muhafızlar orada zaten devriye gezer, ödül başka kahramanları getirir.
+4. **Gereğinden fazla ödeme.** Bazı kahramanlar daha azına da gider.
 
-## Maceraperestler Görevleri Nasıl Seçer
+## Kahramanlar Ödülleri Nasıl Seçer
 
-Maceraperestler **kişiliklerine** ve **görev özelliklerine** göre çekicilik hesaplar:
+- Ödülün parası, şan ve Keşfet ödüllerinde kahramanın merakı onu daha çekici yapar.
+- Tehlike, mesafe ve düşük can onu daha az çekici yapar.
+- Açgözlü kahraman paraya, temkinli kahraman tehlikeye daha çok bakar.
+- Kahramanın seviyesi yükseldikçe para ve mesafe daha az önemli olur.
+- Kahraman, seviyesi × 10 altından az ödülü hep reddeder.
+- 8. seviyenin altındaki kahramanlar Uyarı bölgesindeki ödülleri almaz.
 
-- **Ödül**, kahramanın açgözlülüğüyle tartılır
-- **Şan**, şeref isteğiyle tartılır
-- **Tehlike**, temkiniyle tartılır ve eksiltir
-- **Keşif bonusu**, merakıyla tartılır
-- **Mesafe**, eksiltir
-- **Düşük can**, eksiltir
-
-Ödüller ve mesafe maceraperestin seviyesine göre ölçeklenir ve bazı görevler doğrudan reddedilir (seviye × 20 altından düşük bir ödül, bir Uyarı işareti veya 8. seviyenin altındaki kahramanlar için bir uyarı bölgesi içindeki görev). Her parçanın nasıl sayıldığı [Maceraperestler](adventurers.md) sayfasındadır.
+Kesin sayılar [Kahramanlar](adventurers.md) sayfasında.
 
 :::tip[Pratik İpuçları]
-- **Kolcular** yüksek meraka sahiptir ve Keşif Görevleri için en uygunudur
-- **Savaşçılar** yüksek şerefe sahiptir ve Öldürme Görevleri için en uygunudur
-- **Muhafızlar** asla görev almaz: binalarınızın çevresinde devriye gezer ve saldırıya uğrayan binaya koşarlar
-- Ödülü artırmak isteksiz maceraperestleri bir görevi kabul etmeye ikna edebilir
+- **Kolcular** meraklıdır. Keşfet ödüllerini sever.
+- **Savaşçılar** şan ister. Öldür ödüllerini sever.
+- **Muhafızlar** hiç ödül almaz. Binalarının çevresinde devriye gezer, saldırıya uğrayana koşar.
 :::
 
-## Savunma Görevi Mekanikleri
+## Savun Ödülünün Kuralları
 
-Savunma Görevleri, maceraperestlerin hedefin yakınında **sürekli devriye gezmesini** gerektirir:
+- Kahramanlar binanın yakınında gidip gelir. 12 saniye devriye gezince ödül tamamlanır.
+- Nöbetteki kahramanlar ödülü bölüşür. Görüş alanına bir düşman girdiyse her biri 25 TP de alır.
 
-| Ayar | Değer |
-|------|-------|
-| Gerekli devriye süresi | 12 saniye |
+## Öldür Ödülünün Kuralları
 
-Bir Savunma Görevini kabul ettikten sonra maceraperest hedefin yakınında ileri geri devriye gezer. Yeterli devriye süresi biriktiğinde görev tamamlanır: nöbet yerindeki kahramanlar ödülü paylaşır ve nöbet sırasında bir düşman görüş alanına girdiyse her biri 25 XP kazanır.
+- Hedef ölünce ödül tamamlanır. Ödülü almış ve 20 kare içindeki kahramanlar parayı eşit bölüşür, her biri 30 TP alır. Özellikler ödülü artırmaz.
+- Düşman kalesinde kahramanlar önce şato tarafında, yaklaşık 22 kare uzakta toplanır. 2–5 kahraman gelince (kale büyüdükçe daha çok) ya da 24 saniye sonra birlikte saldırırlar.
+- Ekip gerekenden en çok bir kahraman fazla alır.
+- İksiri az olan kahramanlar alabiliyorsa önce iksir alır.
+- Tek kalan kahraman ancak cesaret ederse devam eder. Etmezse ödülü bırakır.
+- Bütün ekip ölür ya da eve dönerse yeni bir ekip toplanır.
+- Bayrağın panelinde kimin geldiği, ne kadar bekleyecekleri ve tahmini şansları yazar.
 
-## Öldürme Görevi Mekanikleri
+## Kurtar Ödülünün Kuralları
 
-Öldürme Görevleri **belirli bir hedef** belirler:
+- Bayrak tahsildarı ya da kervanı izler. Ödülü alan kahramanlar yanında yürür.
+- Yanında refakatçi olan artık canavarlardan kaçmaz. Kahramanlar dövüşürken yoluna devam eder.
+- Şatoya (kervan için Ticaret Karakolu da olur) varınca yanındaki kahramanlara ödeme yapılır. Yolda en az 4 saniye eşlik etmiş olmalılar ve 8 kare içinde canavar olmamalı.
+- Ödülü eşit bölüşürler. Henüz yola çıkmamış birinin yanında beklemek sayılmaz.
+- Ölürse ödül sana geri döner.
 
-- Belirli bir düşman olabilir
-- Bir Düşman Kalesi olabilir
+## Ödül Kuralları
 
-Hedef yok edildiğinde görev otomatik olarak tamamlanır. Görevi kabul eden maceraperestler hedefin konumuna gitmeyi öncelikli olarak hedefler.
-
-- Ödül, hedefin 20 karo çevresindeki, görevi üstlenmiş kahramanlar arasında eşit olarak bölünür ve her biri 30 XP kazanır; hiçbir özellik ödülü artırmaz
-- Bir Düşman Kalesine karşı maceraperestler önce Kale tarafında yaklaşık 22 karo uzakta toplanır ve (kalenin büyüklüğüne göre) 2–5 tanesi vardığında ya da ilk maceraperest ödülü aldıktan 24 saniye sonra birlikte saldırır
-
-## Ödül kuralları
-
-Ödül, asıldığı andan itibaren ilanın içinde durur:
-
-- **Süre**: bir ödül 1, 3 veya 5 dakikalık süreyle asılabilir. Süre dolunca ödenmemiş ödül hazineye döner.
-- **İadeler**: iptal etmek ödülü geri verir; nöbeti başlamış bir savunma ödülü hariç. Hedefi ortadan kalkan ve ödenecek kimsesi olmayan ödül de geri döner. Bir bayrak haritadaki sağ tık menüsünden ya da seçildiğinde kendi panelindeki düğmeyle kaldırılır; ikisi de neyin geri geldiğini söyler. İptal edilen bir ödüle kahramanlar zaten yürüyorsa, geri gelenin onda biri yol parası olarak onlara eşit paylarla gider.
-- **Kime ödenir**: keşif ödülü oraya varan kahramana ödenir; av ödülü, öldürme yerinin yakınındaki üstlenenler arasında eşit paylaşılır; savunma ödülü, nöbet yerindeki üstlenenler arasında paylaşılır. Ölü bir kahramana asla ödeme yapılmaz. İşin yakınında olup son 30 saniyede bir başkasını iyileştiren, koruyan ya da onun yerine duran kahraman da onlarla birlikte pay alır.
-- **İtibar emek ister**: altın her zaman ödenir, ama itibar ve deneyim yalnızca asıldığında keşfedilmemiş olan arazi, bir öldürme ya da bir düşmanın görüş alanına girdiği nöbet için verilir.
-- **Yoldaşlık**: kahramanlar birinin zaten üstlendiği keşif ödülünü bırakır, paylaşılan ödülü kendi payı olarak sayar ve başkaları katıldıkça bir kaleyi daha az korkutucu bulur.
-- **Seferler**: bir kaleye asılan av ödülü, ekibi önce şato tarafındaki toplanma noktasında toplar. Yeterli kahraman gelince ya da 24 saniye sonra yola çıkar; yalnız kalan gönüllü kaleye tek başına girmeyi göze alırsa devam eder, yoksa ödülden vazgeçer; toplanma sayısından bir fazla kahraman alır, daha fazlasını almaz; iksiri az olan kahraman alabiliyorsa önce satın alır; tamamı düşen ya da eve dönen ekip yeniden toplanır. Ödül paneli kimlerin toplandığını, diğerlerinin ne kadar bekleneceğini ve tahmini şansı gösterir.
-- **Tehlike**: av ödülleri, görülmüş bir kalenin yanındaki keşif ödülleri ve ücretsiz bir kale yürüyüşü, her kahramanın hazırlığına (saldırı, can, iksirler, zırh, ödülü zaten almış kahramanlar ve işin bir handan ya da şatodan ne kadar uzak olduğu) göre tartılır. Cesur kahramanlar temkinlilerden daha kötü şansları kabul eder ve hiçbir ödül tehlikeli bir işi daha güvenli yapmaz. Çekinen bir kahraman fikrini neyin değiştireceğini söyler (alabileceği ya da bulamadığı iksirler, işe daha yakın bir han, ödülde bir kahraman daha) ve bu olunca gider. Ödülü olan bir kahraman ona ulaşan her şeyle savaşır, ama başka bir şeyin peşine düşmeden önce ödüle döner ve şansı çöken tehlikeli işten vazgeçer. Kimsenin ödemediği işler (bir kaleye yürümek ya da onu yağmalamak) bir buçuk kat daha iyi şans ister.
-- **Kurtarma**: kurtarma ödülü bir vergi tahsildarına ya da kervana asılır ve onu izler. Ödülü alan kahramanlar yanına yürür ve yanında kalır; refakatçisi varken canavarlardan kaçmayı bırakır ve onlar savaşırken işine devam eder. Yolda 4 saniye boyunca eşlik edildikten sonra şatoda (kervan: ya da ticaret karakolunda) durduğunda ve 8 kare içinde canavar yoksa, ödül yanındaki sahipleri arasında eşit paylaşılır; henüz yola çıkmamış birinin yanında beklemek sayılmaz. Yalnızca yaralıysa ya da bir canavar görüş alanına girdiyse itibar ve deneyim kazandırır; kaybedilirse ödül geri döner. Bir vergi tahsildarına ya da kervana çift tıklamak bu ödülü asar.
-- **Asma paneli**: hazinenin şimdi ne ödediğini ve haritayı işaret ederken ödülün neyi hedefleyeceğini gösterir. Bir tıklamanın birkaç şeyi kastedebileceği yerde (öldürme ödülü için bir noktaya üşüşmüş canavarlar, kurtarma ödülü için taşıyıcılar, bir kahramana yönelen büyü için imlecin altındaki birkaç yaralı kahraman) bunların listesi çıkar ve ödül ya da büyü seçilene gider.
-- **Bahşedilen ödüller**: bir harita ya da kampanya bölümü taç adına kendiliğinden ödül asabilir; hazineye maliyeti yoktur ve hiçbir şey geri dönmez.
+- **Kime ödenir**: Keşfet ödülü ilk varan kahramana ödenir. Ölen kahramana ödeme yapılmaz. Yakında olup son 30 saniyede birini iyileştiren, ona kalkan veren ya da onun yerine darbe alan kahraman da pay alır.
+- **İtibar ve TP**: altın her zaman ödenir. İtibar ve kahramanların TP'si ise ancak şu durumlarda gelir: bayrağı koyduğunda orası keşfedilmemişse, bir şey öldürüldüyse, nöbette bir düşman göründüyse ya da kurtarılan yaralandıysa veya bir canavar gördüyse.
+- **Başkaları**: kahramanlar, birinin zaten aldığı Keşfet ödülünü bırakır. Bölüşülen ödülde yalnızca kendi paylarını hesaplarlar. Başkaları da katıldıysa kaleden daha az korkarlar.
+- **Tehlike**: Öldür ödülünden ya da kale yanındaki bir Keşfet ödülünden önce her kahraman saldırısına, canına, iksirlerine, zırhına, başka kimin gittiğine ve hana ya da şatoya olan uzaklığa bakar. Cesur kahramanlar daha kötü şansı kabul eder. Daha çok altın işi daha güvenli yapmaz.
+- **Eksik olan**: çekinen kahraman neye ihtiyacı olduğunu söyler: iksir, daha yakın bir han ya da bir kahraman daha. Bu olunca gider.
+- **Yolda**: kahraman kendisine saldıranla dövüşür, sonra ödüle döner. Şansı çok kötüleşirse vazgeçer.
+- **Ödül yokken**: kahraman bir kaleye parasız saldırmak ya da onu soymak için bir buçuk kat daha iyi şans ister.
+- **Ücretsiz ödüller**: bazı haritalar ve kampanya bölümleri senin yerine ödül koyar. Sana bir maliyeti yoktur, geri dönen altın da olmaz.
 
 ## Sırada ne var?
 

@@ -5,38 +5,38 @@ description: "Onde seu reino precisa de ajuda?"
 
 ## Onde seu reino precisa de ajuda?
 
-Comece com um quartel e uma bandeira de exploração. Escolha a pergunta que combina com a sua partida.
+Você constrói a cidade. Os heróis decidem para onde ir. Se é a sua primeira vez, comece pelo tutorial. Depois, procure sua dúvida aqui embaixo.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Primeiros Passos](gameplay/getting-started.md)  ·  [Modo Campanha](systems/campaigns.md)  ·  [Sistema de Recompensas](gameplay/bounties.md)
+[Primeiros passos](gameplay/getting-started.md)  ·  [Modo Campanha](systems/campaigns.md)  ·  [Sistema de recompensas](gameplay/bounties.md)
 
 </nav>
 
-## Primeiros Passos
+## Primeiros passos
 
-- **[O que construir primeiro?](gameplay/getting-started.md)** · Primeiros Passos
+- **[O que construir primeiro?](gameplay/getting-started.md)** · Primeiros passos
 - **[O que a próxima missão exige?](systems/campaigns.md)** · Modo Campanha
-- **[Por que ninguém chega ao destino?](systems/maps.md)** · Mapas e Terreno
+- **[Por que ninguém chega ao destino?](systems/maps.md)** · Mapas e terreno
 - **[Por que a obra parou?](gameplay/buildings.md)** · Construções
 
-## Sistema de Recompensas
+## Sistema de recompensas
 
-- **[Por que ninguém aceita a missão?](gameplay/bounties.md)** · Sistema de Recompensas
+- **[Por que ninguém aceita a recompensa?](gameplay/bounties.md)** · Sistema de recompensas
 - **[Por que o herói saiu do grupo?](gameplay/adventurers.md)** · Heróis
-- **[Há uma rota de fuga?](systems/combat.md)** · Sistema de Combate
+- **[Há uma rota de fuga?](systems/combat.md)** · Sistema de combate
 - **[Qual inimigo é mais perigoso?](gameplay/enemies.md)** · Inimigos
-- **[Como impedir novos ataques?](systems/enemy-buildings.md)** · Fortalezas Inimigas
+- **[Como impedir novos ataques?](systems/enemy-buildings.md)** · Fortalezas inimigas
 
-## Equipamentos e Lojas
+## Equipamentos e lojas
 
-- **[Quando a receita chega ao tesouro?](gameplay/equipment.md)** · Equipamentos e Lojas
-- **[Onde comprar uma pesquisa?](systems/research.md)** · Pesquisa e Habilidades
-- **[Qual decisão pode esperar?](systems/events.md)** · Eventos Aleatórios
+- **[Quando a receita chega ao tesouro?](gameplay/equipment.md)** · Equipamentos e lojas
+- **[Onde comprar uma pesquisa?](systems/research.md)** · Pesquisa e habilidades
+- **[Qual decisão pode esperar?](systems/events.md)** · Eventos aleatórios
 
-## Editores de Mapas e Campanhas
+## Editor de mapas e campanhas
 
-- **[Como criar um mapa jogável?](development/editors.md)** · Editores de Mapas e Campanhas
+- **[Como criar um mapa jogável?](development/editors.md)** · Editor de mapas e campanhas
 - **[Como testar a primeira missão?](development/creator-tutorial.md)** · Tutorial do criador
-- **[Por que as mudanças não aparecem?](development/plugins.md)** · Desenvolvimento de Plugins
-- **[Como mudar o idioma?](development/i18n.md)** · Internacionalização
+- **[Por que as mudanças não aparecem?](development/plugins.md)** · Desenvolvimento de plugins
+- **[Como mudar o idioma?](development/i18n.md)** · Localização

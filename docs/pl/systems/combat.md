@@ -5,11 +5,7 @@ description: "Czy jest droga odwrotu?"
 
 ## Czy jest droga odwrotu?
 
-1. Charakter, szybkość i droga ucieczki wpływają na szał. Rozwścieczony bohater nie ucieka. Chroń nowicjuszy dekretem.
-
-2. Bohaterowie walczący ramię w ramię pamiętają o sobie. Zajrzyj do panelu bohatera, by zobaczyć jego towarzyszy i ich stan; towarzysze osłaniają sobie plecy.
-
-3. Flagi ratunkowe przyciągają eskortę. Sprawdź szanse i ogłoś polowanie.
+Sprawdź zasięg i szybkość wroga, a potem drogę do domu. Druga grupa potworów na tej drodze może odciąć bohaterom powrót. Magowie biją z daleka, ale mają mało zdrowia. Niech idą z nimi bohaterowie walczący wręcz.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
@@ -17,15 +13,18 @@ description: "Czy jest droga odwrotu?"
 
 </nav>
 
+- Przed polowaniem otwórz panel zlecenia. Zobaczysz, kto już przyszedł i jakie są szanse.
+- Ranny bohater może wpaść w szał. Nadal pije mikstury, ale już się nie wycofuje.
+
 ## Obliczanie obrażeń
 
 ### Obrona
 
-Otrzymane obrażenia = obrażenia minus DEF celu, ale zawsze co najmniej 1
+Otrzymane obrażenia = obrażenia minus OBR celu, ale zawsze co najmniej 1.
 
 ## System pocisków
 
-Każda jednostka walcząca na dystans wystrzeliwuje własny pocisk, więc strzał rozpoznaje się po tym, co leci. Pozostałe klasy walczą wręcz, choć sięgają na 3 kafelki:
+Ci bohaterowie i te potwory strzelają. Pozostali bohaterowie walczą wręcz, nawet jeśli mają zasięg 3 pól. Strzelają też niektóre inne potwory. Jest to napisane w ich szczegółach.
 
 | Klasa | Typ pocisku |
 |-------|------------|
@@ -34,54 +33,61 @@ Każda jednostka walcząca na dystans wystrzeliwuje własny pocisk, więc strza�
 | Strażnik Traktów | Bełt kuszy |
 | Mag | Kula ognia |
 | Adept | Odłamek światła |
+| Alchemik | Strzałka |
+| Druid | Cierniste nasiono |
 | Goblin łucznik (wróg) | Prymitywna strzała |
 | Mroczny kultysta (wróg) | Mroczna kula |
 | Smok (wróg) | Struga ognia |
 
-Pociski lecą w kierunku celu po wystrzeleniu i zadają obrażenia przy trafieniu. Każdy jest rysowany zgodnie z kierunkiem lotu: ten, który leci w górę mapy, widać od tyłu, a ten, który leci w poprzek, z boku.
-
 ## Wieża strzelnicza
 
-Wieża strzelnicza to zautomatyzowany budynek obronny:
+Wieża strzelnicza sama atakuje najbliższego wroga w zasięgu.
 
 | Właściwość | Wartość |
 |-----------|---------|
-| Zasięg ataku | 20 kafelków |
-| Bazowe obrażenia | 16 + 8 × (Lv − 1) |
-| Skalowanie ulepszenia | Wzrasta z poziomem |
-
-Wieże strzelnicze automatycznie atakują najbliższego wroga w zasięgu.
+| Zasięg ataku | 20 pól i 2 więcej za każdy poziom powyżej 1 |
+| Bazowe obrażenia | 16 + 8 × (poziom − 1) |
 
 ## Nagrody doświadczenia
 
-| Źródło | XP |
+| Źródło | PD |
 |--------|-----|
-| Za trafienie (kroplowe) | 1/5 XP za zabójstwo |
-| Zabicie Szlama | 10 XP |
-| Zabicie Goblina | 25 XP |
-| Zabicie Szkieleta | 40 XP |
-| Zabicie Zombie | 60 XP |
-| Zabicie Smoka | 150 XP |
-
-:::note[Kroplowe XP]
-Za każdym razem, gdy bohater trafia wroga — czy to wręcz, czy pociskiem — otrzymuje 1/5 XP za zabójstwo tego wroga. Dzięki temu bohaterowie zdobywają doświadczenie nawet bez zadania ostatecznego ciosu.
-:::
+| Każde trafienie, wręcz lub z daleka | 1/5 PD za zabójstwo |
+| Zabicie Szlama | 10 PD |
+| Zabicie Goblina | 25 PD |
+| Zabicie Szkieleta | 40 PD |
+| Zabicie Zombie | 60 PD |
+| Zabicie Smoka | 150 PD |
 
 ## AI walki
 
 ### Priorytet celów wroga
 
-1. Bohaterowie w walce (nie-pacyfiści)
-2. Budowniczowie (pacyfiści)
-3. Groźne budynki, takie jak Wieże strzelnicze
+1. Bohaterowie w walce
+2. Budowniczowie
+3. Budynki, które atakują, np. Wieże strzelnicze
 4. Zamek
 5. Inne budynki
 
-Trucizna zachowuje w zapisie pozostały czas, termin następnych obrażeń i przypisanie zabójstwa. Truciznę złodzieja usuwa oczyszczenie przy ołtarzu lub w łaźni, pozostawiając tarcze. Po bazowej odporności bossa powtarzane kontrole w stałym oknie 10 sekund trwają 100%, 50% i 25%; dalsze próby są nieskuteczne do końca okna. Krótsze ponowne nałożenie nie skraca istniejącej kontroli, a próby nie opóźniają resetu. Zwykli wrogowie nie zyskują tej odporności.
+## Trucizna i efekty kontroli
 
-Misje mogą mieć osiem kolejnych etapów z celami obowiązkowymi i dodatkowymi. Ukończone etapy i wyniki dodatkowe są zapisywane; porażka dodatkowego celu nie blokuje podstawowego zwycięstwa. Nazwani wrogowie i twierdze muszą rzeczywiście paść: usunięcie żywego celu nie wystarcza. Ochrona śledzi oryginalną sojuszniczą jednostkę lub budynek do końca misji, bez zamienników. Autorzy mogą używać sławy, skończonych fal i list celów; brakujące odwołania są odrzucane przed grą.
+- Truciznę, także złodziejską, usuwa Ołtarz oczyszczenia albo Łaźnia. Tarcze zostają.
+- Bossowie są odporni na spowolnienie, uciszenie i inne efekty kontroli. Gdy powtarzasz je w ciągu 10 sekund, drugi trwa 50% czasu, a trzeci 25%. Następne nie działają, dopóki te 10 sekund nie minie.
+- Krótszy efekt nigdy nie skraca dłuższego.
 
-**Alchemik · Gildia alchemików** — 230 Złoto, HP 750, Lv.2 → 320, Lv.3 → 480. Zasięg 8 pól. Najpierw usuwa tylko truciznę z sojuszników. Trucizna w promieniu 2 trafia do 8 wrogów przez 5s po 4 PŻ/s. Do 6 fiolek, każda za 30 złota na rynku lub w gildii. Trucizna na bossach ma limit; bez zapasu rzuca igłami.
+## Etapy misji
+
+- Misja może mieć do ośmiu etapów, w ustalonej kolejności. Każdy ma cele obowiązkowe i opcjonalne.
+- Możesz nie wykonać celu opcjonalnego i mimo to wygrać.
+- Wroga albo twierdzę z celu trzeba zabić albo zniszczyć. Jeśli znikną w inny sposób, to się nie liczy.
+- Osoba lub budynek, które masz chronić, muszą przetrwać do końca misji. Zastępstwo się nie liczy.
+
+## Alchemik
+
+- **Gildia alchemików** kosztuje 230 zł i ma 750 PŻ. Poz. 2 kosztuje 320 zł, poz. 3 kosztuje 480 zł.
+- Alchemicy rzucają na odległość do 8 pól. Gdy sojusznik jest zatruty, najpierw rzucają odtrutkę. Usuwa ona tylko truciznę.
+- Fiolka z trucizną trafia do 8 wrogów w promieniu 2 pól i zabiera im 4 PŻ na sekundę przez 5 sekund. Dla bossów te obrażenia mają limit.
+- Alchemik nosi do 6 fiolek, po 30 zł na targu albo w gildii. Gdy je zużyje, rzuca strzałkami.
 
 ## Czytaj dalej
 

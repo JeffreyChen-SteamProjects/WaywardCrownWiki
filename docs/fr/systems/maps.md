@@ -5,86 +5,85 @@ description: "Pourquoi la cible est-elle inaccessible ?"
 
 ## Pourquoi la cible est-elle inaccessible ?
 
-1. Caméra : maintenez le bouton droit de la souris et faites glisser pour déplacer la vue. Utilisez la molette pour zoomer.
-
-2. Le terrain sombre est inexploré. Les héros dissipent le brouillard en marchant, et les rôdeurs vont le plus loin. Le terrain révélé demeure sur la carte, mais les monstres n'apparaissent que là où un héros les voit actuellement.
-
-3. Votre royaume a repéré un repaire. Cliquez sur Calques (M) pour afficher les surcouches de carte : menaces connues, ravitaillement, or en transit, travaux de l'équipe et portée des sorts.
+Vérifiez le chemin de la porte du château jusqu'à une case libre à côté de la cible. Envoyez quelqu'un revoir l'endroit avant de commander des travaux de terrain : le sol exploré reste sur la carte, mais les ennemis ont pu bouger.
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
-[Bâtiments](../gameplay/buildings.md)  ·  [Forteresses ennemies](enemy-buildings.md)  ·  [Éditeurs de cartes et de campagnes](../development/editors.md)
+[Bâtiments](../gameplay/buildings.md)  ·  [Forteresses ennemies](enemy-buildings.md)  ·  [Éditeur de cartes et de campagnes](../development/editors.md)
 
 </nav>
 
-## ouvrages de terrain
+1. Maintenez le bouton droit de la souris et faites glisser pour déplacer la vue. Utilisez la molette pour zoomer.
 
-Marquez des cases sur la carte et les ouvriers compétents se chargent du reste. L'or est versé au marquage et intégralement remboursé en cas d'annulation avant le début des travaux.
+2. Le terrain sombre est inexploré. Les héros le découvrent en marchant, et les rôdeurs vont le plus loin. Vous ne voyez les monstres que là où votre royaume voit en ce moment.
 
-Choisissez un ouvrage, puis cliquez sur une case ou glissez sur la carte.
+3. Cliquez sur Calques (M) pour voir sur la carte les menaces connues, le ravitaillement, l'or en transit, les travaux de l'équipe et la portée des sorts.
+
+## Ouvrages de terrain
+
+Choisissez des travaux, puis cliquez sur une case ou glissez sur la carte. Les ouvriers qu'il faut viennent les faire. Vous payez quand vous marquez une case. Annulez avant le début des travaux et tout vous est rendu.
 
 | Nom | Fonction |
 | --- | --- |
-| Route | Les villageois pavent une route de pierre sur un terrain libre et non bâti. |
-| Herbe | Les druides rendent sable, neige, boue, pré fleuri ou forêt à la prairie ouverte. |
-| Arbre | Les druides font lever des arbres, changeant la case en forêt qui ralentit la marche et coupe la vue. |
-| Plantes | Les druides sèment fleurs sauvages et broussailles sur terrain libre. |
-| Montagne | Les nains élèvent un terrain libre en montagnes lentes à franchir. Les cases de montagne adjacentes montent plus haut ensemble. |
-| Creuser | Les nains creusent la roche adjacente à un tunnel ou à une autre case marquée. Passez en vue souterraine pour marquer. |
-| Mine | Une montagne rapporte 20 pièces par saison pendant six saisons. |
-| Tunnel | Percez une route sur une case de montagne. |
-| Col fortifié | Pavez un col. Postes et tours freinent les ennemis. Les balises étendent la portée et les bastions renforcent l’effet. |
-| Pont-levis | Choisissez la rive pour franchir 1 à 4 cases. Commandez le pont depuis le bilan et réparez-le sur cette rive après quatre saisons. |
+| Route | Les villageois la posent en terrain libre et sans bâtiment. |
+| Herbe | Les druides changent sable, neige, boue, pré fleuri ou forêt en prairie. |
+| Arbre | Les druides changent la case en forêt. Elle ralentit la marche et cache la vue. |
+| Plantes | Les druides plantent des fleurs et des buissons en terrain libre. |
+| Montagne | Les nains changent un terrain libre en montagne, lente à traverser. Des cases de montagne côte à côte montent plus haut. |
+| Creuser | Les nains creusent la roche à côté d'un tunnel ou d'une autre case marquée. Passez d'abord sous terre. |
+| Mine | Une montagne rapporte 20 or par saison pendant six saisons. |
+| Tunnel | Perce une route à travers une case de montagne. |
+| Col fortifié | Pave un passage entre deux montagnes. Un Poste de garde ou une Tour à flèches proche ralentit les ennemis. Un Fanal porte plus loin, un Bastion les ralentit davantage. |
+| Pont-levis | Cliquez sur une rive devant 1 à 4 cases d'eau. Levez ou abaissez le pont depuis la vue d'ensemble du Royaume. Réparez-le depuis la même rive après quatre saisons. |
 
 ## Types de terrain
 
 | Terrain | Praticable | Coût de déplacement | Relief | Apparition d'ennemis |
 |---------|------------|---------------------|-------------------|----------------------|
 | **Prairie** | Oui | 1 | Plat | Rat géant, Bandit, Harpie |
-| **Forêt** | Oui | 2 | Un peu surélevé | Slime, Zombie, Loup sinistre, Araignée géante, Cultiste sombre |
-| **Montagne** | Oui | 3 | Haut | Gobelin, Squelette, Dragon, Brute orque, Archer gobelin, Troll |
+| **Forêt** | Oui | 2 | Un peu surélevé | Slime, Zombie, Loup sinistre, Cultiste sombre, Araignée géante, Sapeur, Chaman gobelin, Saboteur bandit, Lie-sorts |
+| **Montagne** | Oui | 3 | Haut | Gobelin, Squelette, Dragon, Brute orque, Archer gobelin, Troll, Piquier, Porte-bouclier, Bête de siège, Nécromancien ennemi, Chasseur spectral, Chauve-souris vampire |
 | **Eau** | Non | -- | Bas | -- |
 | **Ville** | Oui | 1 | Plat | -- |
 | **Route** | Oui | 1 | Plat | -- |
-| **Marécage** | Oui | 3 | Un peu enfoncé | -- |
-| **Désert** | Oui | 2 | Un peu surélevé | Spectre des sables |
+| **Marécage** | Oui | 3 | Un peu enfoncé | Cracheur de venin, Gelée fissile |
+| **Désert** | Oui | 2 | Un peu surélevé | Spectre des sables, Scorpion venimeux, Gardien de grès |
 | **Boue** | Oui | 2 | Un peu enfoncé | -- |
-| **Neige** | Oui | 1 | Un peu surélevé | Rat géant, Bandit, Harpie |
-| **Collines** | Oui | 1 | Surélevé | Rat géant, Bandit, Harpie |
-| **Terres arides** | Oui | 2 | Un peu surélevé | Spectre des sables |
-| **Pré fleuri** | Oui | 1 | Plat | Rat géant, Bandit, Harpie |
-| **Hautes herbes** | Oui | 1 | Plat | Rat géant, Bandit, Harpie |
+| **Neige** | Oui | 1 | Un peu surélevé | Comme la Prairie |
+| **Collines** | Oui | 1 | Surélevé | Comme la Prairie |
+| **Terres arides** | Oui | 2 | Un peu surélevé | Comme le Désert |
+| **Pré fleuri** | Oui | 1 | Plat | Comme la Prairie |
+| **Hautes herbes** | Oui | 1 | Plat | Comme la Prairie |
 
 :::tip[Coût de déplacement]
-Plus le nombre est bas, plus le déplacement est rapide. La Route et la Ville ont le coût de déplacement le plus bas (1), tandis que la Montagne et le Marécage ont le plus élevé (3). Bien utiliser les routes peut considérablement améliorer l'efficacité des déplacements des héros.
+Plus il est bas, plus on va vite. Une route fait passer le coût de sa case à 1 : elle aide surtout en montagne et dans les marécages (3).
 :::
 
 ## Coffres au trésor
 
 | Propriété | Valeur |
 |-----------|--------|
-| Nombre initial | 250 sur une carte de 1000 × 1000, en proportion sur une plus petite, au moins 10 |
-| Plage d'or | 20 ~ 55 po |
+| Nombre initial | 250 sur une carte de 1000 × 1000, moins sur une plus petite, au moins 10 |
+| Or par coffre | 20 ~ 55 or |
 | Emplacement | Zones praticables en dehors des Villes |
 
-Les héros ramassent automatiquement les coffres au trésor lorsqu'ils marchent dessus. Avec la compétence de recherche « Sens du trésor », l'or est augmenté de +50 %. Un coffre ouvert reste en place, couvercle rabattu, pendant deux minutes de jeu, puis disparaît. Il ne gêne aucun chantier, et le bâtiment posé dessus le fait disparaître.
+Les héros ouvrent un coffre en marchant dessus. Avec la recherche « Sens du trésor », ils reçoivent 50 % d'or en plus. Un coffre ouvert disparaît après deux minutes de jeu, et vous pouvez construire dessus.
 
 ## Spécifications de la carte
 
 | Propriété | Valeur |
 |-----------|--------|
-| Taille par défaut | 1000 x 1000 cases |
+| Taille par défaut | 1000 × 1000 cases |
 | Plage ajustable | 250 ~ 1000 cases |
 
 ## Génération de carte
 
-Les cartes du mode bac à sable sont créées au hasard à chaque fois :
+Chaque carte du Mode bac à sable est faite au hasard :
 
-1. Le terrain est disposé
-2. Le sol reçoit ses hauteurs : les montagnes s'élèvent de leur pied vers le cœur de la chaîne, les collines montent vers les montagnes qu'elles entourent et les pentes sont adoucies : les hauteurs se lisent comme des pentes et non comme des marches. Un niveau dont la carte n'a pas ses propres hauteurs (le tutoriel, le royaume de la démo, les expéditions) les tire de son terrain de la même façon. Un bâtiment construit sur une pente ou une montagne repose sur un sol nivelé à la hauteur moyenne de son emprise.
-3. Le Château et sa zone de Ville sont placés à un endroit aléatoire de la moitié centrale de la carte (les autres formes du pays le placent selon leur propre règle)
-4. Les coffres au trésor sont dispersés dans la nature : 250 sur une carte de 1000 × 1000 cases, moins sur une carte plus petite en proportion de sa surface, jamais moins de 10
-5. Les forteresses ennemies sont placées loin du Château
+- Le château et sa Ville sont à un endroit au hasard dans la moitié centrale de la carte. Certaines formes du pays les placent ailleurs
+- Les forteresses ennemies sont loin du château
+- Les montagnes sont plus hautes vers le milieu de la chaîne, et les collines montent vers les montagnes voisines
+- Un bâtiment sur une pente ou une montagne aplanit le sol sous lui
 
 <!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
 ### Forme du pays
@@ -97,7 +96,7 @@ Les cartes du mode bac à sable sont créées au hasard à chaque fois :
 | Col de montagne | Des montagnes coupent la carte et un seul col les traverse. Les invasions ne viennent que de l'autre côté. |
 | Grand fleuve | Un fleuve coupe la carte. On ne le passe qu'à trois gués. |
 | Vallée | Le château est entre deux chaînes de montagnes. La vallée n'est ouverte qu'à ses deux bouts. |
-| Côte | La mer est derrière le château. Rien ne s'y construit et aucun ennemi n'en vient. |
+| Côte | La mer est derrière le château. On ne peut pas y construire et aucun ennemi n'en vient. |
 | Marais | Marais et étangs couvrent la carte, et on marche lentement dans le marais. Cinq routes sèches mènent du château aux bords. |
 | Désert | Sable et roche couvrent la carte, et on marche lentement dans le sable. Forêt et herbe ne poussent qu'aux oasis. |
 <!-- land-shapes:end -->

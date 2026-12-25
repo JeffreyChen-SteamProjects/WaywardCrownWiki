@@ -5,324 +5,446 @@ description: "O que a próxima missão exige?"
 
 ## O que a próxima missão exige?
 
-Confira provisões, paradas, objetivos e condições de derrota. Selecione uma unidade.
+Escolha uma fase no mapa da campanha. Quando ela começa, os objetivos que você precisa cumprir aparecem no canto superior direito. As 16 fases do tutorial abaixo estão na ordem do jogo. A fase 8 ensina a defender, e a 14 ensina pesquisa e feitiços reais.
 
 <nav class="guide-links" data-search="Pesquisa" aria-label="Leia também">
 
-[Primeiros Passos](../gameplay/getting-started.md)  ·  [Sistema de Combate](combat.md)  ·  [Tutorial do criador](../development/creator-tutorial.md)
+[Primeiros passos](../gameplay/getting-started.md)  ·  [Sistema de combate](combat.md)  ·  [Tutorial do criador](../development/creator-tutorial.md)
 
 </nav>
 
+Em uma expedição, veja se dá para descansar na próxima parada antes de escolher o caminho. Em um desafio, veja também os outros planos de vitória e as formas de perder. Selecione uma unidade para saber se ela está pronta.
+
 ## Tutorial
 
-| № | Níveis | Conselho |
+| № | Fase | Conselho |
 | --- | --- | --- |
-| 1 | **Capítulo: Queimar os Acampamentos** | Tendas goblins apodrecem à vista das muralhas, e moradores somem toda vez que escurece. Erga alojamentos de heróis para que mercenários cheguem por conta própria e deixe o reino incendiar todas as estruturas inimigas do mapa. Dica: coloque uma bandeira de recompensa em um acampamento para reunir heróis ociosos direto sobre ele. |
-| 2 | **Capítulo: Ouro Entre os Ossos** | Seus batedores voltaram com dois a menos e pálidos como cera. Velhos baús se espalham pela mata, cada um cercado de ossos sem dono. Abra todos os baús do mapa; quem pisa em um baú embolsa suas moedas. Dica: patrulheiros caminham mais fundo no escuro. Construa um Abrigo do Patrulheiro para acelerar a busca. |
-| 3 | **Capítulo: O Livro-Caixa e a Estrada** | O conselho real não dá valor à coragem incapaz de fechar um livro-caixa. Sua cidade já está de pé: mantenha seus heróis respirando e faça o ouro marchar até a fortaleza. Dica: Mercados geram ouro próprio, heróis pagam impostos ao comprar e coletores trazem esse ouro dos caixas para casa. Mantenha as estradas seguras e lembre-se de que cada moeda gasta precisa ser recuperada. |
-| 4 | **Equipes reais** | Há obras na fila. A equipe executa um serviço por vez: abra a aba Reino (K) para definir a prioridade entre novas construções, reparos e melhorias, ou marque qualquer canteiro para construir primeiro. Conclua todas as tarefas obrigatórias |
-| 5 | **Decoração urbana e cartas** | Apenas cosmético: sem serviços, colisão, renda ou bônus de combate. Mover e girar é grátis. Conclua todas as tarefas obrigatórias No fim, chega uma carta ao castelo: pratique como responder. |
-| 6 | **Decisões dos heróis** | Heróis que lutam lado a lado lembram uns dos outros. Confira o painel de um herói para ver seus companheiros e situação; companheiros protegem as costas uns dos outros. Conclua todas as tarefas obrigatórias |
-| 7 | **Recompensas e resgates** | Pressione e clique no mapa onde a bandeira deve ficar. Os heróis decidem por si mesmos se a recompensa vale a caminhada. Conclua todas as tarefas obrigatórias |
-| 8 | **Capítulo: Segurar a Pedra** | Uma hoste inimiga marcha sobre a fortaleza, e não vem para negociar. Mantenha o castelo de pé até o relógio zerar. Dica: construa Postos de Guarda e Torres de Flechas colados ao castelo para cobrir suas muralhas; guardas seguram posição em vez de perseguir retardatários. |
-| 9 | **Druidas e anões** | Marque casas no mapa e os trabalhadores certos cuidam do resto. O ouro é cobrado ao marcar e devolvido integralmente se você cancelar antes de a obra começar. Conclua todas as tarefas obrigatórias |
-| 10 | **Passagens e pontes** | Pavimente a passagem. Postos e torres atrasam inimigos. Faróis ampliam o alcance e bastiões reforçam o efeito. Conclua todas as tarefas obrigatórias |
-| 11 | **Comércio e decretos** | Heróis reservam o valor de duas poções e depositam até um quarto da recompensa. Rotas lucrativas pagam juros. O seguro só paga até o saldo do fundo. Conclua todas as tarefas obrigatórias |
-| 12 | **Reconhecimento e mercado negro** | Põe sobre o mapa o que o reino sabe: onde os heróis se abastecem, o ouro a caminho, as obras da equipe em ordem, os covis que ele viu e até onde os feitiços alcançam. Verde vai bem, âmbar pede uma olhada, vermelho é problema. Conclua todas as tarefas obrigatórias |
-| 13 | **Crises e legados** | Decisões pendentes no topo; abaixo, o registro do reino. Filtre por assunto acima, ou pressione N para eventos do reino e J para o registro. Conclua todas as tarefas obrigatórias |
-| 14 | **Caminhos e especialidades** | Seu castelo já pode escolher um caminho. Selecione-o para comparar cada caminho antes de fazer uma escolha permanente. Conclua todas as tarefas obrigatórias |
-| 15 | **Capítulo: Rumo às profundezas** | Velhos degraus de pedra descem montanha adentro a nordeste do castelo, e ninguém que desceu jamais contou o que espera lá embaixo. Mande um grupo para o escuro e traga o espólio de volta à luz do dia. Dica: heróis melhor armados avançam mais fundo, e poções mantêm o grupo respirando por mais tempo. |
-| 16 | **Capítulo: Matar o Dragão** | Um dragão tomou as colinas e fez ninho sobre os ossos calcinados de aldeias inteiras. Derrube cada Ninho de Dragão no mapa para encerrar este capítulo. Dica: dragões punem quem improvisa. Encha todas as guildas, arme seus heróis na Ferraria e compre pesquisas passivas na Biblioteca antes de mandá-los ao ataque. |
+| 1 | **Capítulo: Queimar os Acampamentos** | Destrua todas as construções inimigas do mapa. Construa guildas, e os heróis chegam sozinhos. Ponha uma bandeira de recompensa em um acampamento para mandar heróis parados até lá. |
+| 2 | **Capítulo: Ouro Entre os Ossos** | Abra todos os baús do mapa. O herói que abre um baú fica com o ouro. Patrulheiros são os que exploram mais longe, então construa um Abrigo do Patrulheiro. |
+| 3 | **Capítulo: O Livro-Caixa e a Estrada** | Junte ouro. Mercados dão dinheiro, heróis pagam imposto quando compram, e coletores levam os impostos ao castelo. Mantenha os heróis vivos e as estradas seguras. |
+| 4 | **Equipes reais** | Construa um Quartel em terreno aberto fora do castelo. Pressione K para pôr os reparos primeiro e L para ver a fila. Selecione o Mercado e melhore-o. |
+| 5 | **Decoração urbana e cartas** | Abra “Embelezar a cidade” em Construções. Coloque uma decoração e arraste para fazer uma estrada. Pressione R para girar a decoração, depois mova-a ou mude a cor. No fim, chega ao castelo uma carta para você responder. |
+| 6 | **Decisões dos heróis** | Abra os Registros e selecione um herói. Compare classe, equipamento, personalidade, ambição e companheiros. Proteja os novatos por decreto e depois veja os heróis caídos. |
+| 7 | **Recompensas e resgates** | Arraste uma caixa sobre os heróis para ver como eles estão. Você não pode mandá-los andar. Ponha uma bandeira “Aviso” perto do perigo e uma “Defender” onde precisa de ajuda. Selecione uma bandeira para ver quem vai. |
+| 8 | **Capítulo: Segurar a Muralha** | Inimigos marcham contra o castelo. Mantenha-o de pé até o tempo acabar. Construa Postos de Guarda e Torres de Flechas colados nele. Guardas ficam no posto e não perseguem ninguém. |
+| 9 | **Druidas e anões** | Pressione L para achar os druidas e os anões. Em Terreno, plante uma árvore e erga uma montanha em terreno aberto. Você paga ao dar a ordem. Se cancelar antes de a obra começar, o ouro volta. |
+| 10 | **Passagens e pontes** | Siga as setas. Marque uma mina, um túnel e um passo fortificado a oeste, depois uma ponte levadiça na margem leste. Basta marcar, não precisa esperar a obra. |
+| 11 | **Comércio e decretos** | Abra uma rota privada em Reino e compare o seguro com o livre comércio. Os mercadores assumem o risco e pagam imposto. Se um falir, você pode pagar para ele recomeçar. |
+| 12 | **Reconhecimento e mercado negro** | Pressione M para comparar rotas, guildas, rivais e território. Explore a névoa com W e olhe o mapa de novo. Fora da sua visão, ele mostra o que foi visto por último. |
+| 13 | **Crises e legados** | Pressione C para abrir a Crônica, N para a página Decisões e J para o registro. Em uma crise, pause primeiro. Depois veja o prazo, o custo, o tesouro e quem está livre. |
+| 14 | **Caminhos e especialidades** | Compare os caminhos do castelo e depois escolha uma especialidade. Nenhum dos dois pode ser trocado. Compre uma pesquisa na Biblioteca e abra Feitiços reais. |
+| 15 | **Capítulo: Rumo às profundezas** | Mande um grupo descer a escada a nordeste do castelo e trazer o que achar. Com equipamento melhor, os heróis vão mais fundo. Com poções, aguentam mais tempo. |
+| 16 | **Capítulo: Matar o Dragão** | Destrua todos os Ninhos de Dragão do mapa. Antes, encha todas as guildas, equipe os heróis na Ferraria e compre pesquisas passivas na Biblioteca. |
 
 ## Campanha da Demo
 
-| № | Níveis | Conselho |
+| № | Fase | Conselho |
 | --- | --- | --- |
-| 1 | **A primeira coroa** | Seus meios: guildas atraem heróis; Mercado e Ferraria os mantêm abastecidos; uma Estalagem deixa que remendem os ossos; recompensas dizem pelo que você aceita pagar preço de sangue. Construtores reparam o estrago dos ataques, e marcar uma obra como prioritária a joga para o topo da fila. As duas ruínas são reconstruídas sem custo, no ritmo da equipe. |
-| 2 | **Sombras na rota comercial** | Seus meios: nada se constrói em chão inexplorado, por isso a coroa pendurou recompensas “Explorar” nos dois locais. Guardas, Torres de Flechas e recompensas “Defender” ou “Resgatar” mantêm as caravanas vivas; uma recompensa “Matar” arranca a ameaça pela raiz. |
-| 3 | **A noite de Presa-Rangente** | Seus meios: você começa com uma cidade de pé e um Castelo de nível 2. Use recompensas para deixar seus heróis ricos e calejados antes que ele chegue: uma recompensa “Matar” na fortaleza envia um grupo para saqueá-la, e o que ganham volta pelas suas lojas. Torres e guardas seguram a estrada leste; todo ataque é anunciado. Selecione o castelo para selar seu caminho de vez; os feitiços reais aguardam num painel próprio. Uma fortaleza arrasada encerra os ataques, mas heróis marchando para o leste não estarão em casa quando a estrada norte sangrar. Saqueadores descem por uma estrada ou outra mais ou menos a cada dois minutos, e enquanto a fortaleza estiver de pé a guarda de Presa-Rangente pode dobrar. |
+| 1 | **A primeira coroa** | Guildas trazem heróis. O Mercado e a Ferraria vendem para eles, e na Estalagem eles se curam. Ofereça recompensas pelo que você quer que façam. A equipe reconstrói duas ruínas de graça. Marque uma obra como prioridade, e a equipe começa por ela. |
+| 2 | **Sombras na rota comercial** | Não dá para construir onde ninguém explorou, por isso os dois locais já têm uma recompensa “Explorar”. Guardas, Torres de Flechas e recompensas “Defender” ou “Resgatar” protegem as caravanas. Uma recompensa “Matar” no acampamento acaba com os ataques. |
+| 3 | **A noite de Presa-Rangente** | Você começa com uma cidade e um castelo de nível 2. Ofereça recompensas para seus heróis ganharem ouro e subirem de nível antes de o chefe chegar. |
+
+Em *A noite de Presa-Rangente*:
+
+- Saqueadores vêm pela estrada leste ou pela norte mais ou menos a cada dois minutos. Você é avisado antes de cada ataque.
+- Torres e guardas podem segurar a estrada leste. Heróis que foram para o leste não voltam a tempo se o ataque vier pelo norte.
+- Ponha uma recompensa “Matar” na fortaleza. Destruí-la acaba com os ataques. Enquanto ela estiver de pé, a guarda de Presa-Rangente pode dobrar de tamanho.
+- Selecione o castelo para escolher o caminho dele. Não dá para mudar depois. Os feitiços reais têm um painel próprio.
 
 ## Desafios
 
-| № | Níveis | Conselho |
+| № | Fase | Conselho |
 | --- | --- | --- |
-| 1 | **Ouro escasso** | Os heróis pesam o risco de um acampamento contra o próprio preparo: poções, equipamento, companhia e uma estalagem por perto firmam o ânimo, embora pilha nenhuma de ouro torne um covil menos letal. Consulte o painel da recompensa para ver o que cada herói espera. |
-| 2 | **Segure a estrada** | Os saqueadores miram o Entreposto Comercial, e sem ele nenhuma caravana sai do lugar. Torres de Flechas e um Posto de Guarda ao lado, uma recompensa “Defender” quando o ataque for anunciado e heróis bem abastecidos são a sua resposta. Caravana em fuga desperdiça tempo precioso; caravana escoltada não dá meia-volta. |
+| 1 | **Ouro escasso** | Os heróis só atacam um acampamento se acham que vencem. Poções, equipamento, companhia e uma estalagem por perto ajudam. Só ouro não basta. O painel da recompensa mostra o que cada herói está esperando. |
+| 2 | **Segure a estrada** | Os saqueadores atacam o Entreposto comercial, e sem ele não há caravanas. Construa Torres de Flechas e um Posto de Guarda ao lado, e ponha uma recompensa “Defender” quando um ataque for anunciado. Uma caravana que foge perde tempo. Com escolta, ela não foge. |
 
 ## Combinações de combate
 
-| № | Níveis | Conselho |
+| № | Fase | Conselho |
 | --- | --- | --- |
-| 1 | **Sustentação com escudos** | Escudos e cura ainda precisam de causadores de dano para quebrar armaduras pesadas. |
-| 2 | **Torres a distância** | Torres vigiam terreno fixo; caçadores e sapadores punem uma retaguarda exposta. |
-| 3 | **Controle venenoso** | Veneno consome frascos pagos e perde força contra purificação ou inimigos espalhados. |
-| 4 | **Avanço corpo a corpo** | Uma investida corpo a corpo rápida fica vulnerável a nuvens de veneno e fogo cruzado. |
-| 5 | **Expedição animal** | Companheiros dependem de guardiões vivos; linhas de frente resistentes amortecem sua explosão. |
-| 6 | **Ruptura de cerco** | Suprimentos de cerco são finitos; proteja a linha de suprimentos e arrase o covil antes dos reforços. |
+| 1 | **Sustentação com escudos** | Escudos e cura não vencem sozinhos. Junte heróis que causem dano suficiente para furar armadura pesada. |
+| 2 | **Torres a distância** | Torres só cobrem o terreno em volta delas. Caçadores e sapadores vão atrás de uma retaguarda aberta. |
+| 3 | **Controle venenoso** | O veneno gasta frascos que você paga. Faz pouco efeito em inimigos que se purificam ou se espalham. |
+| 4 | **Avanço corpo a corpo** | Um ataque corpo a corpo rápido sofre em nuvens de veneno e fogo cruzado. |
+| 5 | **Expedição animal** | As feras só lutam enquanto o Guardião das Feras delas estiver vivo. Uma linha de frente resistente as atrasa. |
+| 6 | **Ruptura de cerco** | Os suprimentos de cerco acabam. Proteja a linha de suprimentos e destrua o covil antes que cheguem reforços. |
 
 ## Desafios de chefe
 
-| № | Níveis | Conselho |
+| № | Fase | Conselho |
 | --- | --- | --- |
-| 1 | **Acampamento de Guerra do Chefe Presa-Rangente** | Ele lança guardas à frente, prepara um golpe largo telegrafado e se reagrupa para uma investida desesperada abaixo de um terço da vida. Desbaste a escolta com torres ou quebre a carga dele contra escudos. |
-| 2 | **Depressão do Escorpião das Dunas** | Sua carapaça ignora golpes leves com a vida cheia. Abaixo de dois terços, envenena a areia e emerge do subsolo ao lado dos heróis (até três vezes); abaixo de um terço, investe após um aviso. Mantenha curandeiros por perto e saia do veneno. |
-| 3 | **Pico do Tirano das Cinzas** | Seu sopro calcina o chão à frente. Abaixo de dois terços, bloqueia passagens com fogo e convoca guardas do santuário sectário próximo: arrase o santuário para cortar o reforço. Abaixo de um terço, sua armadura racha. |
+| 1 | **Acampamento de Guerra do Chefe Presa-Rangente** | Ele manda guardas na frente e avisa antes do golpe pesado. Com menos de um terço da vida, faz um último avanço. Reduza os guardas com torres ou pare a investida com escudos. |
+| 2 | **Baixada do Escorpião das Dunas** | Com a vida cheia, a carapaça segura golpes leves. Com menos de dois terços, envenena a areia e sai de debaixo da terra ao lado dos heróis, até três vezes. Com menos de um terço, investe depois de um aviso. Mantenha curandeiros por perto e saia do veneno. |
+| 3 | **Pico do Tirano das Cinzas** | O sopro dele queima o chão à frente. Com menos de dois terços da vida, ele fecha passagens com fogo e chama guardas do Santuário Sombrio ali perto. Destrua o santuário para impedir isso. Com menos de um terço, a armadura dele racha. |
 
 ## A expedição da fronteira
 
-| № | Níveis | Conselho |
-| --- | --- | --- |
-| 1 | **Acampamento da Fronteira** | Erga algumas guildas antes de pendurar ouro grosso. O farol em ruínas a sudoeste é opcional: conserte-o para receber avisos antecipados ou desmonte suas pedras por moeda. |
-| 2 | **Escolta na rota comercial** | Construa o Entreposto Comercial no fim da estrada sul e mantenha ferro ao lado dele. Uma recompensa “Defender” no entreposto se paga sozinha. |
-| 3 | **Estação perdida** | Reconstruir estoca suprimentos de campo; trazer o sobrevivente para casa pode render um Patrulheiro, desde que seu abrigo tenha vaga. |
-| 4 | **Tumba selada** | Sele-a se o cemitério estiver sangrando seu reino, estude-a se contar com magos, ou arrombe a tampa se seus heróis aguentarem os guardas. |
-| 5 | **Fronteira inimiga** | Mensageiros carregam a carga: pendure uma recompensa “Matar” em um deles no meio da estrada e depois arrase o posto antes que o remendem. |
-| 6 | **Passo da Coroa** | Segure a estrada leste primeiro e depois jogue seu grupo mais afiado contra as muralhas da fortaleza. |
+São seis mapas e quatro rotas, com quatro mapas em cada rota.
 
-## Condições de Vitória
+| Etapa | Mapa | Objetivo | Conselho |
+|---|---|---|---|
+| Início | **Acampamento da Fronteira** | Construa uma cidade e destrua o acampamento goblin a leste. | Construa algumas guildas antes de oferecer recompensas altas. O farol antigo a sudoeste é opcional: consertado, ele avisa mais cedo; desmontado, dá ouro. |
+| Primeira | **Escolta na rota comercial** | Construa um Entreposto comercial no fim da estrada sul e receba por duas viagens de caravana, ida e volta. O próximo mapa ganha 300 de ouro. | Deixe guardas ao lado do entreposto e uma recompensa “Defender” nele. Você pode deixar o acampamento de bandidos em paz. |
+| Primeira | **Estação perdida** | Reconstrua a estação ou leve o sobrevivente para casa. O próximo mapa ganha 150 de ouro. | Se reconstruir, você tem suprimentos ali. O sobrevivente pode virar Patrulheiro se o seu abrigo tiver vaga. |
+| Segunda | **Tumba selada** | Sele, estude ou saqueie a tumba. | Sele se o cemitério está desgastando você. Estude se tem magos. Saqueie se seus heróis conseguem vencer os guardas. |
+| Segunda | **Fronteira inimiga** | Mate um transportador antes da entrega ou destrua o acampamento que os envia. Depois destrua o posto avançado goblin. | Ponha uma recompensa “Matar” em um transportador enquanto ele está na estrada e destrua o posto antes que o reconstruam. O farol é opcional. |
+| Fim | **Passo da Coroa** | Resista a dois ataques e depois destrua a fortaleza goblin. | Segure primeiro a estrada leste, depois mande seus melhores heróis à fortaleza. Ela envia uma terceira onda se você não venceu Fronteira inimiga no caminho. |
 
-Cada nível de campanha pode ter uma das seguintes condições de vitória:
+## Condições de vitória
 
-| Condição | Descrição |
-|----------|-----------|
-| **Modo Livre** | Sem condição de vitória específica; jogue livremente |
-| **Destruir Todas as Fortalezas** | Elimine todas as Fortalezas Inimigas no mapa |
-| **Sobreviver por um Tempo Determinado** | Mantenha o Castelo vivo por um tempo determinado |
-| **Acumular Ouro** | Alcance uma quantidade alvo de ouro no seu tesouro |
-| **Destruir Fortaleza Específica** | Destrua todas as Fortalezas Inimigas de um tipo |
-| **Defender o Castelo** | Impeça que o Castelo seja destruído dentro de um tempo determinado |
-| **Coletar Todos os Baús** | Abra todos os baús de tesouro no mapa |
-| **Garantir a rota comercial** | Um número definido de viagens de caravana é pago e todas as fortalezas inimigas do mapa são destruídas |
-| **Limpar uma masmorra** | Um grupo volta de uma masmorra com o espólio um número definido de vezes (ao menos uma) |
-| **Derrotar um chefe nomeado** | Derrote um chefe nomeado, posto no mapa ou trazido por um gatilho |
-| **Conclua todas as tarefas obrigatórias** | Vence quando cada tarefa que os gatilhos do nível dão estiver feita |
+Cada fase de campanha pode ter uma destas:
+
+- **Sem objetivo**: jogue como quiser.
+- **Destruir todas as construções inimigas**
+- **Destruir todas as construções de um tipo**: todas as fortalezas inimigas do tipo que a fase indica.
+- **Sobreviver por um tempo**
+- **Manter o castelo de pé por um tempo**
+- **Acumular ouro**: ter no tesouro a quantia definida.
+- **Abrir todos os baús**
+- **Viagens de caravana e nenhuma construção inimiga**: o número definido de viagens é pago, e todas as fortalezas inimigas são destruídas.
+- **Voltar de uma masmorra com saque**: o número definido de vezes, pelo menos uma.
+- **Derrotar um chefe nomeado**: ele está no mapa ou é chamado por um gatilho.
+- **Concluir todas as tarefas obrigatórias**: as que os gatilhos da fase passam.
 
 ## Expedições
 
-Uma expedição é uma rota de mapas em que você escolhe cada passo pelo caminho. Ela é aberta pelo botão **Expedição** do menu principal.
+Uma expedição é uma rota de vários mapas. Depois de cada um, você escolhe o próximo. Abra-a em **Expedição**, no menu principal.
 
-**A expedição da fronteira** tem seis mapas e quatro rotas, com quatro mapas em cada uma:
+- A rota é desenhada em um mapa de pergaminho. Cada mapa é um selo. O anel em volta mostra se você já venceu, está nele, pode ir ou ainda não pode.
+- Escolha o próximo mapa pelo selo ou na lista ao lado. Clique duas vezes ou pressione Enter para partir.
+- Na Estação perdida e na Tumba selada, o trabalho na ruína é o objetivo, então você não pode deixá-lo de lado. Se falhar ou você se retirar, ele é oferecido de novo. Você só perde o mapa se a ruína for perdida.
 
-| Etapa | Mapa | O que pede |
-|---|---|---|
-| Início | **Acampamento da Fronteira** | Erga uma cidade e arrase o acampamento goblin a leste. O velho farol a sudoeste é opcional: conserte-o ou desmonte-o para aproveitar o material. |
-| Primeira | **Escolta na rota comercial** | Abra um entreposto comercial no fim da estrada do sul e faça duas viagens de caravana serem pagas. O acampamento de bandidos pode ficar de pé. Dá 300 de ouro ao mapa seguinte. |
-| Primeira | **Estação perdida** | Conclua o trabalho da estação: reconstrua-a ou leve o sobrevivente dela para casa. Dá 150 de ouro ao mapa seguinte. |
-| Segunda | **Tumba selada** | Conclua o trabalho da tumba: sele-a, estude-a ou saqueie-a. |
-| Segunda | **Fronteira inimiga** | Corte a linha de suprimentos goblin (mate um transportador antes que ele entregue a carga, ou arrase o acampamento que os envia) e arrase o posto avançado goblin. O velho farol é opcional. |
-| Fim | **Passo da Coroa** | Resista a dois ataques e depois arrase a fortaleza goblin. |
+**Entre os mapas**, a tela mostra os caminhos possíveis, cada um com suas instruções e o que ele muda no último mapa.
 
-A rota é desenhada num mapa de pergaminho da fronteira. Cada mapa é um selo, contornado conforme o que ele é para a sua expedição: vencido, onde você está e os caminhos abertos, o resto ainda fechado. Escolha o próximo passo pelo selo ou na lista ao lado do mapa; um clique duplo ou Enter parte.
-
-A fortaleza do passo manda uma terceira onda de reforços, a menos que sua jornada tenha rompido a fronteira inimiga. Uma rota pela tumba ainda pode vencer; ela só enfrenta uma onda a mais. Na estação e na tumba, o trabalho da ruína é o objetivo, então não há a opção de deixá-lo de lado. Um trabalho que fracassa ou do qual você se retira é oferecido de novo, e só perder o local da ruína faz perder o mapa.
-
-**Entre os mapas**, a tela da expedição mostra a rota percorrida até ali e os caminhos à frente, cada um com suas instruções e o que ele muda no fim da rota:
-
-- Escolha o grupo: até **seis** heróis seguem em frente, e o resto espera na retaguarda. A reserva comporta no máximo **doze**; mande alguém para casa para abrir espaço. Os heróis voltam com a vida cheia. Quem caiu continua caído.
-- O tesouro do mapa seguinte é o orçamento dele, mais **metade** do ouro que sobrou no mapa anterior (no máximo **1000**), mais a recompensa do mapa anterior. A tela faz a conta para você antes de partir.
-- A pesquisa e o caminho do castelo são mantidos durante toda a jornada. Os edifícios ficam para trás.
-
-Um mapa perdido é jogado de novo a partir do mesmo início: os mesmos heróis, o mesmo ouro e o mesmo mapa. Uma jornada fica esperando entre os mapas até você continuá-la pelo menu principal. **Abandonar a jornada** desiste dela, e **Concluir** encerra uma jornada que chegou ao fim. Cada rota que você termina fica no seu histórico, com o seu melhor tempo.
+- **Grupo**: até **seis** heróis seguem em frente. Até **doze** esperam na reserva. Quando ela enche, mande alguém para casa. Os heróis recuperam toda a vida, mas os mortos não voltam.
+- **Tesouro**: o orçamento do próximo mapa, mais **metade** do ouro que sobrou do último (no máximo **1000**), mais a recompensa do último.
+- **O que vale a jornada toda**: a pesquisa e o caminho do castelo. As construções ficam para trás.
+- **Se perder um mapa**, você joga de novo do mesmo começo, com os mesmos heróis e o mesmo ouro.
+- **Parar**: a jornada fica esperando entre os mapas até você continuar pelo menu principal. **Abandonar a jornada** desiste dela. **Concluir** encerra a que chegou ao fim.
+- O jogo guarda cada rota que você termina e o seu melhor tempo.
 
 ### O mapa da demo
 
-As cinco fases da demo também estão desenhadas num só mapa de pergaminho, o **mapa da expedição**. Primeiro vem *A primeira coroa*; ela abre ao mesmo tempo *Sombras na rota comercial*, *Ouro escasso* e *Segure a estrada*, na ordem que você quiser. Dois dos três abrem *A noite de Presa-Rangente*, e o terceiro fica aberto até o final ser vencido — pular ele nunca é derrota.
+As cinco fases da Demo ficam em um só mapa de pergaminho, o **Mapa da expedição**.
 
-| Caminho | Sua recompensa para a fase seguinte |
+- *A primeira coroa* vem antes. Ela abre *Sombras na rota comercial*, *Ouro escasso* e *Segure a estrada*, que você joga na ordem que quiser.
+- Vença duas das três para abrir *A noite de Presa-Rangente*. Você ainda pode jogar a terceira enquanto não vencer a última fase.
+
+| Caminho | Recompensa para a próxima fase |
 |---|---|
 | **Sombras na rota comercial** | 300 de ouro no tesouro |
-| **Ouro escasso** | Construções 25% mais baratas, até economizar 400 de ouro |
-| **Segure a estrada** | Todos os heróis começam com poções cheias, e 200 de ouro são distribuídos em suprimentos |
+| **Ouro escasso** | Construções custam um quarto a menos, até você economizar 400 de ouro |
+| **Segure a estrada** | Todos os heróis começam com as poções cheias, e 200 de ouro são divididos para suprimentos |
 
-A recompensa é usada na fase seguinte e some; repetir essa fase dá ela de novo. O grupo, metade do tesouro (no máximo 1000), a pesquisa e o caminho do castelo seguem como na Expedição da fronteira.
-
-Selecione um selo para ler a fase dele à direita: história e objetivos, quanto tempo leva mais ou menos, o tesouro inicial e a recompensa. Um anel tracejado é uma fase ainda fechada (o painel diz quantos caminhos ainda faltam), um anel dourado uma fase para onde dá para partir, um anel duplo uma fase vencida nesta expedição. **Partir** começa; **Praticar** joga sozinha uma fase já vencida, sem mexer na expedição. As fases vencidas antes do mapa existir mostram o selo. Arraste para mover, use a roda para o zoom, as setas para passar de um selo a outro, Enter para partir e Home para ver o mapa todo.
+- A recompensa só vale na próxima fase. Se repetir essa fase, você a recebe de novo.
+- O grupo, metade do tesouro (no máximo 1000), a pesquisa e o caminho do castelo seguem com você, como na Expedição da fronteira.
+- Selecione um selo para ver à direita a história da fase, os objetivos, a duração, o tesouro inicial e a recompensa.
+- O anel tracejado é uma fase ainda fechada. O painel diz quantos caminhos faltam. O anel dourado é uma fase que dá para jogar agora. O anel duplo é uma fase vencida nesta jornada.
+- **Partir** começa a fase. **Praticar** joga uma fase que você já venceu, sem mexer na jornada.
+- Arraste para mover e use a roda do mouse para o zoom. As setas passam de um selo a outro, Enter parte e Home mostra o mapa todo.
 
 ### Criando um mapa
 
-Uma campanha sua pode pôr as fases num mapa como este: ele é feito na aba **Mapa** do editor de campanhas. Cada lugar do mapa é uma fase, posta onde fica na imagem, com os lugares que ela espera e quantos deles precisam ser vencidos (todos, a menos que você peça menos). Dê a ela os minutos que o briefing estima e, se quiser, uma recompensa única para a fase seguinte (um subsídio comercial, um desconto de construção ou suprimentos de escolta, cada um com um valor). Trace as linhas de tinta entre os lugares, marque o último e escolha a imagem: a fronteira da Demo, ou uma imagem PNG ou JPG guardada na campanha (no máximo 8192 pixels por lado e 16 milhões no total; senão, pergaminho liso). **Verificar rota** desenha uma prévia. O único lugar que não espera nenhum outro é o início; o mapa precisa ser jogável até o fim em alguma ordem, e a Oficina exige que cada lugar seja uma fase da mesma campanha ou de uma que vem com o jogo.
+Você pode pôr as fases da sua própria campanha em um mapa assim, na aba **Mapa** do editor de campanhas.
+
+- Cada lugar do mapa é uma fase. Defina onde ele fica, quais lugares ele espera e quantos deles precisam ser vencidos (todos, se você não pedir menos).
+- Preencha os minutos que as instruções mostram. Você pode dar uma recompensa única para a próxima fase: um subsídio comercial, um desconto em construções ou suprimentos de escolta, cada um com uma quantidade.
+- Trace linhas entre os lugares e marque o último.
+- Escolha a imagem: a fronteira da Demo ou uma imagem PNG ou JPG guardada na campanha (no máximo 8192 pixels por lado e 16 milhões no total). Sem imagem, fica o pergaminho liso.
+- O único lugar que não espera nenhum outro é o início. Precisa existir uma ordem que chegue ao fim.
+- **Verificar rota** desenha uma prévia.
+- Para a Oficina, cada lugar precisa ser uma fase da mesma campanha ou uma que vem com o jogo.
 
 ### O mapa das fases de uma campanha
 
-Toda campanha é escolhida num pergaminho. As fases dela são postas na aba **Mapa das fases** do editor de campanhas: marque *Posicionar fases em um mapa personalizado*, ponha cada fase onde ela fica na imagem, trace as linhas de tinta entre duas fases e escolha a imagem (uma do jogo, ou uma imagem PNG ou JPG guardada na campanha, com os mesmos limites de um mapa de expedição). Sem mapa das fases, ou para uma fase que ele deixa de fora, as fases ficam ao longo de uma estrada em pergaminho liso, ligadas pelas fases que cada uma espera, ou uma depois da outra numa campanha jogada em ordem. Se uma fase está aberta continua dependendo das fases que ela espera. Uma rota de expedição põe seus mapas do mesmo jeito, com uma imagem e um lugar para cada passo; uma rota sem eles é disposta pelos seus passos.
+As fases de toda campanha são escolhidas em um pergaminho. Coloque-as na aba **Mapa das fases** do editor de campanhas.
+
+- Marque *Posicionar as fases no seu próprio mapa* e ponha cada fase onde quiser. Trace linhas entre as fases e escolha a imagem: uma do jogo ou uma sua, com os mesmos limites acima.
+- As fases que você não coloca ficam ao longo de uma estrada em pergaminho liso. Linhas ligam cada fase às que ela espera. Em uma campanha jogada em ordem, uma segue a outra.
+- Uma fase abre quando as que ela espera são vencidas, esteja onde estiver no mapa.
+- Uma rota de expedição é posicionada do mesmo jeito, com uma imagem e um lugar para cada etapa. Sem isso, ela é desenhada etapa por etapa.
 
 ### Criando uma rota
 
-Uma campanha vira expedição na aba **Rota da expedição** do editor de campanhas: marque *Executar as fases desta campanha como rota de expedição*, dê a cada nó uma fase da campanha e o ouro que ele concede ao nó seguinte (de 0 a 2000), liste os caminhos de um nó ao seguinte e depois escolha o início e o fim. **Verificar rota** diz quantas rotas isso forma e quantos nós cada uma tem. As verificações da Oficina exigem que cada nó aponte para uma fase da mesma campanha ou de uma que vem com o jogo. Um teste de jogo pode jogar a rota desde o início.
+Transforme uma campanha em expedição na aba **Rota da expedição** do editor de campanhas.
 
-Uma rota precisa chegar do início ao fim, sem laços; todo nó precisa estar em alguma rota, e todas as rotas precisam ter o mesmo comprimento. Uma rota cuja fase não está instalada, ou que precisa de algo que esta edição do jogo não tem (relíquias, ou a expansão de covis dos goblins), continua listada na tela da expedição, com o motivo, mas não pode ser iniciada. Os gatilhos de uma fase podem depender do que aconteceu na jornada (as condições `expedition_won` e `expedition_lacks`, cada uma nomeando um nó), e os objetivos *Concluir uma ruína* e *Cortar o suprimento inimigo* (um número de transportadores de suprimentos inimigos mortos antes de entregarem, ou todos os acampamentos que os enviam arrasados) dão uma meta a um nó.
+- Marque *Jogar as fases desta campanha como rota de expedição*.
+- Dê a cada nó uma fase da campanha e o ouro que ele passa ao próximo nó (de 0 a 2000).
+- Liste os caminhos de um nó ao próximo e escolha o início e o fim.
+- **Verificar rota** diz quantas rotas isso forma e quantos nós cada uma tem. Em um teste, dá para jogar a rota desde o início.
 
-## Farol antigo
+A rota precisa seguir estas regras:
 
-Em mapas com um farol antigo, selecione o local descoberto para ver custos, prazo e escolhas nos detalhes. Reparar exige equipe ou construtor no local e pausa na metade para financiar mais ou retirar-se. A conclusão avisa sobre inimigos descobertos em 20 casas. Recuperar tesouro exige que um herói aceite a bandeira de exploração, chegue e trabalhe; tesouro real e trabalhador recebem uma vez. Ignorar não inicia prazo; retirar-se devolve só fundos não usados. A ruína não recruta nem melhora bandeiras. Sair do nível abandona o trabalho aceito numa relíquia e devolve os fundos não gastos, como uma retirada; os efeitos de uma relíquia ficam no seu mapa, e só o que a campanha carrega (ouro, heróis, pesquisa) passa para o próximo nível.
+- Dá para chegar do início ao fim, sem voltas em círculo.
+- Todo nó está em alguma rota, e todas as rotas têm o mesmo tamanho.
+- Para a Oficina, cada nó precisa ser uma fase da mesma campanha ou uma que vem com o jogo.
 
-## Logística goblin opcional
+Se uma fase não está instalada, ou precisa de algo que a sua edição não tem (ruínas ou postos avançados goblins), a tela da expedição lista a rota com o motivo, mas você não pode começá-la.
 
-Um mapa ou uma fase de campanha pode ligar a expansão de covis dos goblins para até quatro das suas tendas goblin. O transportador precisa chegar e um trabalhador vivo construir no local. Comboios, escoltas, defensores e ataques dividem orçamento finito: no máximo quatro ciclos e 64 novas unidades por origem. Perder o posto atrasa e enfraquece ataques que ainda não saíram; destruir a base interrompe a produção sem apagar sobreviventes nem postos opcionais. Postos não acrescentam bases obrigatórias à vitória. Uma tenda deixada de fora mantém seus ataques de sempre. Transportadores carregam caixas próprias, com animações e sons exclusivos, e só aparecem em comboios designados. Após reconhecimento, ofereça recompensa pelo transportador em movimento. Matá-lo cancela essa carga e atrasa a produção; escoltas sobreviventes ficam no combate. Carga e recompensa são liquidadas uma vez; cancelar segue as regras normais de reembolso. Os postos têm andaimes, coberturas de suprimentos concluídas e destroços próprios. Um trabalhador vivo constrói o local atacável; inacabado, ele não gera novos defensores. Destruí-lo atrasa ataques não iniciados e leva a reunião à base principal. Destruir a base para a produção, mas preserva sobreviventes e postos isolados. Cada origem conserva no máximo uma ruína decorativa, sem defensores ou objetivos de vitória adicionais.
+Duas coisas podem ligar uma fase à rota:
 
-O formulário Expansão de covis serve para mapas e campanhas: escolha até quatro tendas goblin, tempos de proteção, preparação, entrega, construção, reunião e espera, ciclos, orçamento compartilhado, escoltas e oito retângulos proibidos por origem. Tempos em segundos de jogo, em passos de 0,2. Aplicar atualiza o rascunho; cancelar preserva os valores. Esvaziar as origens do mapa desativa a expansão. Desativar explicitamente no nível prevalece sobre o mapa; caso contrário uma lista vazia herda seus ajustes. Origens duplicadas ou ausentes e áreas fora do mapa são rejeitadas antes de salvar.
+- As condições de gatilho `expedition_won` e `expedition_lacks` indicam um nó cada e verificam se ele foi vencido nesta jornada.
+- Os objetivos *Concluir uma ruína* e *Cortar o suprimento inimigo* dão uma meta a um nó. O suprimento é cortado quando transportadores suficientes morrem antes da entrega, ou quando todos os acampamentos que os enviam são destruídos.
 
-O limite compartilhado de postos do mapa vai de um a quatro. Um comboio para um novo local reserva a vaga antes de sair; ao atingir o limite, outras origens esperam sem emitir unidades ou acumular ataques. Um posto órfão vivo ocupa sua vaga até ser destruído.
+## Ruínas
 
-A camada de informações de suprimentos inimigos só mostra pontos e locais observados. Produção, vida, tesouro e defensores da base, etapa/progresso do posto e posições do comboio guardam horários separados. Fora da visão mantêm o último valor; construção ou destruição oculta não muda a imagem conhecida. Reconhecer novamente atualiza os dados. A rota guarda até dezesseis pontos observados. Avisos não duplicam após carregar e o briefing explica quatro estratégias contra orçamento finito.
+Uma ruína é um lugar antigo nas terras selvagens. Selecione uma que você já descobriu para ver as escolhas, os custos, as recompensas e o prazo. O jogo não para enquanto você decide.
 
-O jogo livre oferece expansão finita das tendas goblins, ligada por padrão. Partidas mistas ou de goblins reservam uma das vagas escolhidas para uma tenda e vinculam até quatro tendas existentes, sem aumentar o total de covis. Outras raças não recebem fontes extras. Campanhas usam a configuração do autor.
+- Você só paga ao escolher. Deixar uma ruína em paz não custa nada e não inicia prazo.
+- Você pode se retirar de um trabalho a qualquer momento e receber de volta o que não foi gasto.
+- Se você se retirar ou o trabalho falhar, a ruína é oferecida de novo desde o começo, enquanto estiver de pé. Escolha a mesma opção ou outra, até concluir uma.
+- Monstros não atacam ruínas, e os guardas delas também não.
+- Sair da fase abandona o trabalho inacabado e devolve o ouro não gasto. O efeito de uma ruína fica no mapa dela.
+- A seção **Opcional** da Crônica lista as ruínas que você achou, com a sua escolha, o progresso e o tempo restante. **Mostrar local** leva você até lá.
+- Se o trabalho para, você fica sabendo por quê: nenhum herói aceita, há monstros por perto, a equipe tem outro trabalho antes, ou água, penhascos ou construções bloqueiam o caminho.
 
-Andaime, depósito e ruína têm silhuetas distintas e tecido animado, parado com movimento reduzido. O mensageiro martela apenas durante trabalho real. Descoberta de comboio e observação de obra, conclusão e ruína têm ícones e sons próprios; mudanças ocultas e carregar não repetem avisos. Formulários compactos e painel de informações permitem rolagem, também pelo teclado no painel.
+No Modo Sandbox, **Número de ruínas** define quantas há no mapa. 0 é nenhuma. Elas ficam a 21–80 casas do castelo.
 
-Os mensageiros esperam até 10 segundos que as unidades móveis deixem a área do novo posto, nunca além do prazo de entrega; depois entregam mesmo assim e quem ainda estiver lá vai para a casa livre mais próxima. Mensageiros e escoltas param fora da área planejada.
+As condições abaixo são as padrão. O autor de uma fase pode mudá-las, então confira o painel da própria ruína.
 
-Depois de recuperar materiais de um farol antigo, as equipes não o restauram de graça; recuperação e reparo são escolhas mutuamente exclusivas.
+### Farol antigo
 
-Os monstros deixam em paz o local de uma relíquia, inclusive os próprios guardas dela: não o atacam nem o tomam como alvo. Só o seu pessoal trabalha nele.
+- **Financiar reparo**: a equipe ou um construtor precisa estar no local. O trabalho para na metade até você pagar mais ou se retirar. Pronto, o farol avisa sobre inimigos descobertos a até 20 casas.
+- **Recuperar tesouro**: um herói precisa aceitar a bandeira “Explorar”, chegar lá e trabalhar. O tesouro e o herói recebem uma vez cada. Depois disso, não dá para consertar o farol.
 
-Uma relíquia não é uma escolha única. Você pode se retirar de um trabalho aceito a qualquer momento, e o que não foi gasto volta; depois, como quando o trabalho fracassa, o local é oferecido de novo, do zero, enquanto continuar de pé, então você pode escolher a mesma opção ou outra até que uma seja concluída. *Deixar intacto* só quer dizer: agora não.
+### Tumba selada
 
-**Masmorras.** O mapa de todo nível (o de um jogo livre, os das campanhas e dos desafios, o do tutorial, o de um mapa personalizado) ganha uma ou duas entradas de masmorra em terras selvagens; um mapa em que o autor pôs as suas próprias fica com elas. Como qualquer sítio antigo nas terras selvagens, uma entrada só aparece no mapa depois que o reino a vê, e antes disso ninguém pode ser mandado para lá. As entradas ficam longe da cidade, nada consegue danificá-las e uma entrada não pertence a ninguém até o reino encontrá-la; aí ela passa a ser do reino. Nada as ataca e elas não servem a ninguém. Suas escadas descem para um único subterrâneo sob o mapa inteiro: cavernas ligadas por túneis, os monstros que vivem lá e seus covis, baús e, na caverna mais funda, o guardião das profundezas. Selecione uma entrada, marque de um a quatro dos seus heróis e, antes de enviá-los, o painel mostra a força do grupo ao lado da vida e dos golpes do guardião; outro grupo pode ir atrás enquanto um está lá embaixo. Os heróis caminham até a entrada e descem. Debaixo da terra, abrem caminho até o guardião caverna por caverna, pelas mesmas regras da superfície (ataque, defesa, esquiva e poções), e pegam o que os baús guardam; voltam para a escada mais próxima antes de uma luta que perderiam, ou quando um deles está muito ferido e sem nada para beber. Quem cai lá embaixo está perdido (um anel de proteção contra morte ainda salva uma vez quem o usa). O que um grupo mata continua morto e o que ele abre continua aberto, então o próximo grupo vai mais longe, e os baús mais fundos guardam coisas melhores, até o tesouro do próprio guardião. O grupo volta à superfície com o espólio: equipamento que nenhuma ferraria vende (a *Lâmina Ancestral* ou a *Cota do Guardião*, dois níveis acima do melhor da ferraria; o *Amuleto do Túmulo*, 60 de vida a mais) e coisas para usar, como um *Tomo da Revelação* (um nível na hora) ou um *Elixir da Renovação* (vida cheia e o cinto de poções completo). O espólio espera na página **Câmara do espólio** dos relatórios até você entregá-lo a um herói; cada herói usa uma única peça de equipamento de masmorra, e uma nova manda a antiga de volta para a câmara. Os heróis no subterrâneo continuam na lista de heróis, marcados como “No subterrâneo” e com a vida que têm lá embaixo; escolher um na lista leva o mapa até a escada por onde ele desceu. O botão “Subterrâneo” da barra de cima (Z) leva o mapa ao próprio subterrâneo e de volta: lá aparecem as cavernas que o reino já viu, escuras a não ser pelas tochas dos heróis e pela luz das escadas, com os monstros e os grupos que lutam contra eles; nada é construído no subterrâneo. Enquanto você olha, os heróis de lá resolvem tudo sozinhos: andam com o grupo de caverna em caverna, lutam contra o que encontram, abrem os baús em busca de espólio e recuam para a escada quando o grupo não aguenta mais. No subterrâneo você pode pôr bandeiras de explorar e de matar nas cavernas que o reino já viu e lançar os feitiços reais que agem na hora (não os duradouros nem o de explorar): os grupos lá embaixo vão às bandeiras antes do guardião das profundezas, e heróis da superfície podem descer por uma por conta própria. Cada escada também é uma saída no subterrâneo: um herói que foge, ou que quer voltar para casa, corre até a mais próxima e sobe sozinho, e o grupo segue sem ele. Quanto mais fundo, mais o subterrâneo muda: perto das escadas ficam as cavernas de fungos cobertas de musgo, no meio as grutas de cristal de pedra clara e lá no fundo o abismo de basalto negro. As cavernas de fungos têm poças e as grutas de cristal têm lagos; a água rasa dá para atravessar a pé, só que mais devagar, e a água funda ninguém atravessa, mas nenhum lago fecha o caminho. Um grupo só segue em frente quando todos os seus heróis chegaram à caverna: quem chega primeiro espera os outros. Cada escada dá lá embaixo num salão amplo, com túneis largos saindo dele, então a saída nunca atrapalha o caminho. Um hospitalário que anda com um grupo firma o grupo inteiro, ele incluído: a coragem de todos sobe 50 enquanto ele ainda tiver 30% da vida, então um grupo com seu curandeiro não se espalha na primeira ferida. Ao mandar um grupo você também escolhe a camada que ele explora: até o fundo, onde está o guardião, ou uma só camada (as cavernas de fungos, as grutas de cristal ou o abismo), passando por todas as cavernas dela antes de voltar. Na primeira vez ele desce a pé até a camada; depois que grupos do reino já estiveram lá, os seguintes começam direto nela. A lista de heróis pode ser ordenada por força, nível, classe, nome ou vida, e dá para mandar outro grupo enquanto um ainda se reúne na entrada. Cada camada tem nas cavernas plantas e pedras próprias (fungos e musgo luminosos, cachos de cristal e estalagmites, espinhos de obsidiana, rachaduras de fogo e ossos velhos), e o que brilha ilumina o escuro ao redor. Os monstros lá de baixo são só do subterrâneo e não aparecem em cima: rastejadores, errantes de esporos e xamãs micélidos nas cavernas de fungos; golens de cristal, espreitadores junto à água e fogos-fátuos nas grutas de cristal; caçadores cegos, filhotes de magma e horrores abissais no abismo; e na caverna mais funda o guardião das profundezas, que racha o chão e chama os caçadores. Cada camada tem seu covil: um leito de esporos, um oco de cristal e uma fenda abissal.
+- **Reforçar o selo**: pague mais quando o trabalho pedir. Com isso, os próximos 2 ataques marcados do Cemitério ou Castelo dos Mortos-Vivos ligado a ela não acontecem. Esse covil precisa continuar de pé. Os guardas dele, os monstros soltos e os outros covis seguem como sempre.
+- **Financiar pesquisa**: libera Afinidade Arcana uma vez. Se você não pode tê-la ou já a conhece, recebe 80 de ouro. É preciso ter uma Torre do Mago e as pesquisas anteriores de sempre. O trabalho para na metade até você pagar mais ou se retirar.
+- **Abrir a tumba**: 240 de ouro, uma vez, depois que heróis explorarem a tumba e vencerem 3 Esqueletos guardas. Pagar já abre a tumba. Os guardas que estiverem vivos ficam lá se você se retirar ou o tempo acabar.
+
+### Estação perdida
+
+Você pode reconstruir a estação ou resgatar o sobrevivente, não os dois.
+
+- **Reconstruir o posto**: os heróis podem comprar ali 6 suprimentos de nível 1 no total, a preço normal: cura, poções ou reagentes de alquimia. A estação não dá renda fixa nem pode ser melhorada.
+- **Escoltar o sobrevivente**: heróis voluntários precisam levar o sobrevivente em segurança ao castelo. Você recebe 120 de ouro. Há também 75% de chance, definida quando você paga, de ele virar Patrulheiro. Para isso, a fase e o caminho do castelo precisam permitir Patrulheiros, e um Abrigo do Patrulheiro pronto precisa ter vaga quando eles chegarem. Se não, ele não entra depois.
+
+### Colocando ruínas
+
+As regras do mapa e as fases de campanha usam o mesmo editor de ruínas.
+
+- Coloque até duas ruínas, com suas escolhas, custos, recompensas, trabalho e prazos.
+- Uma fase sem ruínas próprias usa as do mapa. Uma fase também pode desligar as ruínas do mapa.
+- **Aplicar** verifica as ruínas. Cancelar mantém o seu rascunho.
+- Se você limpar as ruínas de um mapa e salvar, elas somem.
+
+## Postos avançados goblins
+
+Acampamentos Goblin podem enviar suprimentos para construir postos avançados e depois atacar você a partir deles. Até quatro acampamentos de um mapa fazem isso. Os outros atacam como sempre, e as outras raças inimigas não constroem postos.
+
+- Transportadores levam caixas até o local, com uma escolta. A obra só começa quando os suprimentos chegam, e um trabalhador vivo precisa construir.
+- Cada acampamento tem um limite: no máximo quatro viagens de suprimentos e 64 unidades novas, somando comboios, escoltas, defensores e ataques.
+- Ponha uma recompensa “Matar” em um transportador. Se ele morre, a carga se perde e a próxima daquele acampamento atrasa. A escolta continua lutando.
+- Você pode atacar um posto durante a obra. Ele só tem defensores próprios depois de pronto.
+- Se você destruir um posto, os ataques que ainda não partiram vêm mais tarde e mais fracos. Eles voltam a se reunir no covil principal.
+- Se você destruir o covil principal, não vêm mais unidades novas. As unidades e os postos que já existem ficam.
+- Os postos não entram nos objetivos de vitória da fase.
+- Um mapa tem no máximo de um a quatro postos ao mesmo tempo. Quando está cheio, os outros acampamentos esperam e não enviam nada. Um posto sem o covil principal ainda ocupa a vaga até você destruí-lo.
+
+A camada do mapa **Informações de suprimentos inimigos** mostra os comboios, as rotas e os locais que você viu, e quando os viu. Fora da sua visão, nada muda ali, então explore de novo para atualizar. Uma rota guarda até dezesseis pontos.
+
+No Modo Sandbox com inimigos mistos ou goblins, um dos covis escolhidos é sempre um Acampamento Goblin. O número de covis não muda.
+
+### Configurando os postos avançados
+
+Os editores de mapas e de campanhas têm o mesmo formulário **Expansão de covis**.
+
+- Escolha até quatro Acampamentos Goblin que já estão no mapa.
+- Defina os tempos de proteção, preparação, entrega, construção, reunião e espera, em segundos de jogo e passos de 0,2.
+- Defina as viagens, o limite de unidades, as escoltas e o limite de postos do mapa (de um a quatro).
+- Marque até oito áreas por acampamento onde ele não pode construir.
+- Limpe os acampamentos do mapa para desligar os postos. Uma fase com a lista vazia usa os ajustes do mapa, a menos que você os desative nela.
+- Acampamentos ausentes ou repetidos e áreas fora do mapa impedem de salvar.
+
+## Masmorras
+
+Todo mapa tem uma ou duas entradas de masmorra nas terras selvagens, longe da cidade. Se o autor do mapa colocou entradas, só existem essas. Todas levam ao mesmo subterrâneo, que fica embaixo do mapa inteiro.
+
+A entrada só aparece no mapa depois que o seu reino a vê. Antes disso, você não pode mandar um grupo. Nada danifica uma entrada.
+
+### Enviando um grupo
+
+- Selecione uma entrada e marque de um a quatro heróis. Você vê a força do grupo ao lado da vida e do dano do guardião.
+- Escolha até onde eles vão: até o fundo, onde está o guardião, ou uma só camada. Em uma só camada, eles passam por todas as cavernas dela e depois sobem.
+- O primeiro grupo desce a pé até a camada. Depois que seus heróis já estiveram lá, os próximos grupos começam nela.
+- Você pode mandar outro grupo enquanto um se reúne na entrada ou já está lá embaixo.
+- Os heróis lutam lá embaixo como na superfície. O grupo só segue em frente quando todos chegaram à caverna.
+- Eles voltam para a escada mais próxima antes de uma luta que perderiam, ou quando alguém está muito ferido e sem poções.
+- Um herói que foge ou quer ir para casa sobe sozinho pela escada mais próxima. Os outros continuam.
+- Quem morre lá embaixo não volta. Uma proteção contra a morte salva o herói uma vez.
+- Os monstros mortos continuam mortos e os baús continuam abertos, então o próximo grupo vai mais longe. Baús mais fundos têm coisas melhores, e o guardião tem as melhores.
+- Um Hospitalário dá 50 de coragem ao grupo inteiro enquanto estiver com 30% da vida ou mais. Assim o grupo não se espalha no primeiro ferimento.
+
+O que um grupo traz fica na **Câmara do espólio** até você dar a um herói. Quando um herói veste uma peça nova, a antiga volta para a câmara. A tabela abaixo lista todos os itens.
+
+### Subterrâneo
+
+O botão **Subterrâneo** (Z), na barra superior, leva o mapa para debaixo da terra e de volta. Você vê as cavernas que o seu reino já viu e as lutas nelas.
+
+- Não dá para construir lá.
+- Ponha bandeiras “Explorar” e “Matar” em cavernas que você já viu. Os grupos lá embaixo vão a uma bandeira antes de ir ao guardião. Heróis da superfície podem descer por conta própria por causa de uma.
+- Dá para lançar os feitiços reais que agem na hora. Os que duram um tempo e o Reconhecimento não funcionam lá.
+- Os heróis lá embaixo continuam nos Registros, marcados “No subterrâneo”, com a vida atual. Selecione um para ver a escada por onde ele desceu.
+- Água rasa deixa os heróis lentos. Ninguém atravessa água funda, mas um lago nunca fecha o caminho.
+
+| Camada | Como é | Monstros | Covil |
+|---|---|---|---|
+| **Cavernas de fungos** | Perto das escadas: musgo, fungos brilhantes e poças rasas | Rastejador da caverna, Errante de esporos, Xamã micélido | Leito de esporos |
+| **Grutas de cristal** | No meio: cristal claro, estalagmites e lagos | Golem de cristal, Fogo-fátuo de estilhaços e, perto da água, Espreitador profundo | Oco de cristal |
+| **O Abismo** | No fundo: basalto negro, pontas de obsidiana e fendas de fogo | Caçador cego, Filhote de magma, Horror abissal | Fenda abissal |
+
+O Guardião das profundezas vive na caverna mais funda. Ele racha o chão e chama Caçadores cegos. Nenhum desses monstros vive na superfície.
 
 <!-- items:begin (written by tools/item_docs.py from the game's data; do not edit) -->
-Todos os itens do jogo, escritos a partir dos seus dados. Os itens esperam na câmara do espólio até você dá-los a um herói: cada herói usa uma arma, uma armadura e um amuleto, e um consumível é gasto ao ser dado. Venda o que não precisar por ouro; com a câmara cheia, o que chega é vendido.
+Os itens ficam na câmara do espólio até você dá-los a um herói. Cada herói usa uma arma, uma armadura e um amuleto. Os consumíveis são gastos na hora. Você pode vender o que não precisar. Com a câmara cheia, os itens novos são vendidos sozinhos.
 
 | Item | Nível | Espaço | Encontrado em | Efeitos |
 |---|---|---|---|---|
 | **Alfanje Enferrujado** | 1 | arma | monstros | +1 níveis de arma (acumula com melhorias da Ferraria) |
 | **Porrete de Osso** | 1 | arma | monstros | +1 níveis de arma (acumula com melhorias da Ferraria)<br>+4% de chance de acerto crítico |
-| **Estilete Goblin** | 1 | arma | monstros | +1 níveis de arma (acumula com melhorias da Ferraria)<br>5% de chance de golpear duas vezes |
+| **Estilete Goblin** | 1 | arma | monstros | +1 níveis de arma (acumula com melhorias da Ferraria)<br>5% de chance de acertar duas vezes |
 | **Gibão Acolchoado** | 1 | armadura | monstros | +1 níveis de armadura (acumula com melhorias da Ferraria) |
 | **Colete de Couro Cru** | 1 | armadura | monstros | +1 níveis de armadura (acumula com melhorias da Ferraria)<br>+15 de PV máximos enquanto equipado |
 | **Pé de Coelho** | 1 | adorno | monstros | +15% de ouro de baús e abates |
 | **Berloque de Osso** | 1 | adorno | monstros | +20 de PV máximos enquanto equipado |
 | **Pérola de Slime** | 1 | adorno | monstros | Recupera 2 PV a cada 5s |
-| **Unguento Curativo** | 1 | consumível (usado ao conceder) | monstros | Restaura instantaneamente 50% dos PV máximos |
-| **Trouxa de Poções** | 1 | consumível (usado ao conceder) | monstros, covis | +2 poções carregadas |
+| **Unguento Curativo** | 1 | consumível (usado na hora) | monstros | Recupera na hora 50% dos PV máximos |
+| **Trouxa de Poções** | 1 | consumível (usado na hora) | monstros, covis | +2 poções carregadas |
 | **Faca de Acônito** | 2 | arma | monstros, covis | +1 níveis de arma (acumula com melhorias da Ferraria)<br>+8% de chance de acerto crítico |
 | **Sabre de Bandido** | 2 | arma | monstros, covis | +2 níveis de arma (acumula com melhorias da Ferraria) |
-| **Lança Serrilhada** | 2 | arma | covis | +2 níveis de arma (acumula com melhorias da Ferraria)<br>6% de chance de golpear duas vezes |
+| **Lança Serrilhada** | 2 | arma | covis | +2 níveis de arma (acumula com melhorias da Ferraria)<br>6% de chance de acertar duas vezes |
 | **Cota Rebitada** | 2 | armadura | monstros, covis | +2 níveis de armadura (acumula com melhorias da Ferraria) |
-| **Couraça de Couro Espinhoso** | 2 | armadura | covis | +1 níveis de armadura (acumula com melhorias da Ferraria)<br>Devolve 15% do dano corpo a corpo recebido aos atacantes |
-| **Botas Corre-Vento** | 2 | adorno | monstros, covis | Move-se mais rápido em terreno acidentado (+1) |
+| **Couraça de Couro Espinhoso** | 2 | armadura | covis | +1 níveis de armadura (acumula com melhorias da Ferraria)<br>Devolve 15% do dano corpo a corpo a quem ataca |
+| **Botas Corre-Vento** | 2 | adorno | monstros, covis | Anda mais rápido em terreno difícil (+1) |
 | **Pingente Olho de Falcão** | 2 | adorno | covis | +6% de chance de acerto crítico |
 | **Sinete do Mercador** | 2 | adorno | covis | +30% de ouro de baús e abates |
-| **Diário do Veterano** | 2 | consumível (usado ao conceder) | covis | Concede 50% da XP necessária para o próximo nível |
-| **Cartilha do Brigão** | 2 | consumível (usado ao conceder) | monstros, covis | Ensina Golpes Brutais permanentemente<br>+4 de ataque |
-| **Manual da Pele de Ferro** | 2 | consumível (usado ao conceder) | covis | Ensina Pele de Ferro permanentemente<br>+4 de defesa |
-| **Tratado do Caçador** | 2 | consumível (usado ao conceder) | monstros, covis | Ensina Olhar Aguçado permanentemente<br>+6% de chance de acerto crítico |
+| **Diário do Veterano** | 2 | consumível (usado na hora) | covis | Dá 50% do XP necessário para o próximo nível |
+| **Cartilha do Brigão** | 2 | consumível (usado na hora) | monstros, covis | Ensina Golpes Brutais para sempre<br>+4 de ataque |
+| **Manual da Pele de Ferro** | 2 | consumível (usado na hora) | covis | Ensina Pele de Ferro para sempre<br>+4 de defesa |
+| **Tratado do Caçador** | 2 | consumível (usado na hora) | monstros, covis | Ensina Olhar Aguçado para sempre<br>+6% de chance de acerto crítico |
 | **Martelo de Guerra Orc** | 3 | arma | covis | +3 níveis de arma (acumula com melhorias da Ferraria)<br>-5% de chance de esquiva (pesado) |
-| **Adaga Vampírica** | 3 | arma | covis, masmorras | +1 níveis de arma (acumula com melhorias da Ferraria)<br>Recupera PV equivalentes a 12% do dano causado |
+| **Adaga Vampírica** | 3 | arma | covis, masmorras | +1 níveis de arma (acumula com melhorias da Ferraria)<br>Cura 12% do dano causado |
 | **Espada das Brasas** | 3 | arma | covis, masmorras | +2 níveis de arma (acumula com melhorias da Ferraria)<br>+10% de chance de acerto crítico |
 | **Machado rúnico anão** | 3 | arma | forjas anãs | +3 níveis de arma (acumula com melhorias da Ferraria)<br>+4% de chance de acerto crítico |
-| **Martelo de guerra anão** | 3 | arma | forjas anãs | +2 níveis de arma (acumula com melhorias da Ferraria)<br>8% de chance de golpear duas vezes |
+| **Martelo de guerra anão** | 3 | arma | forjas anãs | +2 níveis de arma (acumula com melhorias da Ferraria)<br>8% de chance de acertar duas vezes |
 | **Couros Sombrios** | 3 | armadura | covis, masmorras | +1 níveis de armadura (acumula com melhorias da Ferraria)<br>+10% de chance de esquiva |
-| **Malha do Andarilho das Marés** | 3 | armadura | covis | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Move-se mais rápido em terreno acidentado (+1) |
+| **Malha do Andarilho das Marés** | 3 | armadura | covis | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Anda mais rápido em terreno difícil (+1) |
 | **Armadura do Baluarte** | 3 | armadura | covis | +3 níveis de armadura (acumula com melhorias da Ferraria)<br>-5% de chance de esquiva (pesado) |
 | **Placas anãs** | 3 | armadura | forjas anãs | +3 níveis de armadura (acumula com melhorias da Ferraria)<br>+20 de PV máximos enquanto equipado |
-| **Malha anã** | 3 | armadura | forjas anãs | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Devolve 10% do dano corpo a corpo recebido aos atacantes |
+| **Malha anã** | 3 | armadura | forjas anãs | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Devolve 10% do dano corpo a corpo a quem ataca |
 | **Monóculo do Erudito** | 3 | adorno | covis, masmorras | +25% de XP ganho |
-| **Tornozeleira Pés-Ligeiros** | 3 | adorno | covis | Move-se mais rápido em terreno acidentado (+1)<br>+6% de chance de esquiva |
+| **Tornozeleira Pés-Ligeiros** | 3 | adorno | covis | Anda mais rápido em terreno difícil (+1)<br>+6% de chance de esquiva |
 | **Pedra-Coração** | 3 | adorno | covis, masmorras | Recupera 6 PV a cada 5s |
 | **Anel rúnico anão** | 3 | adorno | forjas anãs | 30% menos chance de entrar em pânico e fugir<br>+20 de PV máximos enquanto equipado |
-| **Elixir da Renovação** | 3 | consumível (usado ao conceder) | covis, masmorras | Restaura instantaneamente 100% dos PV máximos<br>+3 poções carregadas |
-| **Talismã de Proteção contra Morte** | 3 | consumível (usado ao conceder) | covis, masmorras | Concede proteção contra a morte imediatamente |
-| **Tônico da Presteza** | 3 | consumível (usado ao conceder) | masmorras | +2 de agilidade permanente |
-| **Códice da Fúria** | 3 | consumível (usado ao conceder) | covis, masmorras | Ensina Fúria Guerreira permanentemente<br>+10% de ataque |
-| **Pergaminho do Passo do Vento** | 3 | consumível (usado ao conceder) | covis, masmorras | Ensina Passo do Vento permanentemente<br>+6% de chance de esquiva |
-| **Códice da Guilda** | 3 | consumível (usado ao conceder) | covis, masmorras | Desbloqueia a próxima habilidade da árvore da classe do herói antes do requisito de nível |
+| **Elixir da Renovação** | 3 | consumível (usado na hora) | covis, masmorras | Recupera na hora 100% dos PV máximos<br>+3 poções carregadas |
+| **Talismã de Proteção contra Morte** | 3 | consumível (usado na hora) | covis, masmorras | Dá uma proteção contra a morte na hora |
+| **Tônico da Presteza** | 3 | consumível (usado na hora) | masmorras | +2 de agilidade permanente |
+| **Códice da Fúria** | 3 | consumível (usado na hora) | covis, masmorras | Ensina Fúria Guerreira para sempre<br>+10% de ataque |
+| **Pergaminho do Passo do Vento** | 3 | consumível (usado na hora) | covis, masmorras | Ensina Passo do Vento para sempre<br>+6% de chance de esquiva |
+| **Códice da Guilda** | 3 | consumível (usado na hora) | covis, masmorras | Ensina a próxima habilidade da árvore da classe, em qualquer nível |
 | **Lâmina Ancestral** | 4 | arma | masmorras | +2 níveis de arma (acumula com melhorias da Ferraria)<br>+6% de chance de acerto crítico |
-| **Lâminas Presas Gêmeas** | 4 | arma | masmorras | +2 níveis de arma (acumula com melhorias da Ferraria)<br>18% de chance de golpear duas vezes |
+| **Lâminas Presas Gêmeas** | 4 | arma | masmorras | +2 níveis de arma (acumula com melhorias da Ferraria)<br>18% de chance de acertar duas vezes |
 | **Cota do Guardião** | 4 | armadura | masmorras | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>+30 de PV máximos enquanto equipado |
 | **Casaco de Couro de Troll** | 4 | armadura | covis, masmorras | +2 níveis de armadura (acumula com melhorias da Ferraria)<br>Recupera 5 PV a cada 5s |
 | **Amuleto do Túmulo** | 4 | adorno | masmorras | +60 de PV máximos enquanto equipado |
 | **Broche Coração de Leão** | 4 | adorno | masmorras | 60% menos chance de entrar em pânico e fugir<br>+25 de PV máximos enquanto equipado |
-| **Égide Espelhada** | 4 | adorno | masmorras | Devolve 25% do dano corpo a corpo recebido aos atacantes<br>+5% de chance de esquiva |
-| **Elixir do Poderio** | 4 | consumível (usado ao conceder) | masmorras | +3 permanente no atributo principal de ataque do herói |
-| **Tomo da Revelação** | 4 | consumível (usado ao conceder) | masmorras | Concede imediatamente +1 nível |
-| **Grimório das Artes Sombrias** | 4 | consumível (usado ao conceder) | masmorras | Ensina Artes Sombrias permanentemente<br>+8% de chance de esquiva<br>+6% de chance de acerto crítico |
-| **Tomo do Vigor do Gigante** | 4 | consumível (usado ao conceder) | masmorras | Ensina Vigor do Gigante permanentemente<br>+15% de PV máximos |
+| **Égide Espelhada** | 4 | adorno | masmorras | Devolve 25% do dano corpo a corpo a quem ataca<br>+5% de chance de esquiva |
+| **Elixir do Poderio** | 4 | consumível (usado na hora) | masmorras | +3 no principal atributo de ataque do herói, para sempre |
+| **Tomo da Revelação** | 4 | consumível (usado na hora) | masmorras | +1 nível na hora |
+| **Grimório das Artes Sombrias** | 4 | consumível (usado na hora) | masmorras | Ensina Artes Sombrias para sempre<br>+8% de chance de esquiva<br>+6% de chance de acerto crítico |
+| **Tomo do Vigor do Gigante** | 4 | consumível (usado na hora) | masmorras | Ensina Vigor do Gigante para sempre<br>+15% de PV máximos |
 | **Montante de Osso de Dragão** | 5 | arma | masmorras, chefes | +4 níveis de arma (acumula com melhorias da Ferraria)<br>+12% de chance de acerto crítico |
-| **Quebra-Coroas** | 5 | arma | chefes | +3 níveis de arma (acumula com melhorias da Ferraria)<br>15% de chance de golpear duas vezes<br>Recupera PV equivalentes a 8% do dano causado |
+| **Quebra-Coroas** | 5 | arma | chefes | +3 níveis de arma (acumula com melhorias da Ferraria)<br>15% de chance de acertar duas vezes<br>Cura 8% do dano causado |
 | **Lorigão de Escamas de Serpe** | 5 | armadura | masmorras, chefes | +4 níveis de armadura (acumula com melhorias da Ferraria)<br>+60 de PV máximos enquanto equipado |
 | **Mortalha Espectral** | 5 | armadura | masmorras, chefes | +1 níveis de armadura (acumula com melhorias da Ferraria)<br>+22% de chance de esquiva |
-| **Pena de Fênix** | 5 | adorno | masmorras, chefes | Concede uma nova proteção contra a morte a cada 10 minutos |
-| **Botas de Sete Léguas** | 5 | adorno | masmorras, chefes | Move-se mais rápido em terreno acidentado (+2)<br>+10% de chance de esquiva |
-| **Ambrosia da Coroa** | 5 | consumível (usado ao conceder) | chefes | Concede imediatamente +2 nível |
-| **Breviário do Santo Guerreiro** | 5 | consumível (usado ao conceder) | masmorras, chefes | Ensina Caminho do Santo Guerreiro permanentemente<br>+8% de ataque<br>+3 de defesa |
+| **Pena de Fênix** | 5 | adorno | masmorras, chefes | Dá uma nova proteção contra a morte a cada 10 minutos |
+| **Botas de Sete Léguas** | 5 | adorno | masmorras, chefes | Anda mais rápido em terreno difícil (+2)<br>+10% de chance de esquiva |
+| **Ambrosia da Coroa** | 5 | consumível (usado na hora) | chefes | +2 nível na hora |
+| **Breviário do Santo Guerreiro** | 5 | consumível (usado na hora) | masmorras, chefes | Ensina Caminho do Santo Guerreiro para sempre<br>+8% de ataque<br>+3 de defesa |
 <!-- items:end -->
 
-Estes são os termos padrão da tumba e estação. Selecione um local descoberto para ver custos reais, prazo original restante e resultados; o jogo continua durante as escolhas.
+## Ligar e desligar estes recursos
 
-A seção opcional da crônica acompanha relíquias descobertas, a opção escolhida, o progresso, os obstáculos, o prazo original restante e os resultados reais. Mostrar localiza o lugar original sem aceitar uma opção ou gastar ouro. Uma relíquia que entra no campo de visão vira notícia, assim como o trabalho aceito que para na metade, fracassa ou termina; uma retirada que você escolhe vira uma linha do registro. Um local mostra como está: uma ruína até que um trabalho seja aceito, andaimes e material empilhado enquanto a coroa trabalha ali, o que a escolha concluída deixa (um farol aceso ou desmontado, uma tumba selada ou aberta, uma estação reconstruída) ou escombros se o trabalho fracassou. O que segura o trabalho é dito com precisão: nenhum herói para aceitá-lo, o motivo dos heróis para recusá-lo, monstros perto do local, outra obra da equipe primeiro (com a posição do local na ordem) ou água, penhascos ou construções que o cercam.
+A Demo e o jogo completo têm todos eles. Saves e mapas antigos não os ligam sozinhos.
 
-**Locais de relíquias**: Quantos locais de relíquias há no mapa; 0 para nenhum. Você só paga ao escolher o que fazer com um deles. Ficam a 21–80 casas do castelo.
+| Recurso | Em um mapa ou em uma fase | No Modo Sandbox |
+|---|---|---|
+| **Postos avançados goblins** | Um mapa ou uma fase os liga. Uma fase pode desligar os do mapa. | *Goblins erguem postos avançados*, ligado por padrão |
+| **Laços dos heróis** | Ligados, a menos que a fase marque *Desativar laços de heróis* | *Laços dos heróis*, ligado por padrão |
+| **Ruínas** | Um mapa ou uma fase as coloca. Uma fase pode desligar as do mapa. | *Número de ruínas*, 0 por padrão |
 
-Regras de mapa e fases compartilham um editor para até dois locais originais, opções fixas e custos, recompensas, trabalho e prazos limitados. Cancelar mantém o rascunho; Aplicar valida fontes sem executar o jogo. Uma fase que não define relíquias próprias usa as do mapa, e uma fase também pode desligar as relíquias do mapa. Esvaziar as relíquias de um mapa as remove ao salvar.
+## Estrutura da campanha
 
-**Tumba selada**
+Uma campanha tem nome, autor, descrição, uma lista de fases e um mapa para cada fase.
 
-- Reforçar o selo: Após financiamento extra, suprime apenas 2 incursões previstas de Cemitério / Castelo dos Mortos-Vivos. Guardas, inimigos ambientais e outras fontes seguem normais. A fonte original deve sobreviver.
-- Financiar pesquisa: Um desbloqueio elegível de Afinidade Arcana, ou 80 ouro se indisponível ou já conhecido. Valem os requisitos normais da torre de magos e da pesquisa. Pausa na metade: financiar mais ou desistir.
-- Abrir a tumba: Um tesouro de 240 ouro após exploração real e derrotar 3 guardas esqueletos. Financiar abre a tumba; guardas vivos permanecem após desistência ou vencimento.
+Comece uma com **Novo projeto** em Criação e Oficina Steam, ou com **Nova Campanha** na aba Campanhas do gerenciador de mapas. Edite-a no editor de campanhas. As configurações ficam no painel ao lado do mapa, e salvar as grava na campanha.
 
-**Estação perdida**
-
-- Reconstruir suprimentos: Restaura 6 compras pagas compartilhadas de nível 1: cura, poções ou reagentes a preços normais. Sem renda periódica ou melhorias. Reconstrução e resgate são exclusivos.
-- Escoltar o sobrevivente: Voluntários devem escoltar o sobrevivente original ao castelo seguro. Chance de ingresso 75%, fixada ao financiar: um patrulheiro somente com classe e caminho permitidos e vaga em alojamento concluído na chegada. O tesouro recebe 120 ouro com ou sem ingresso; sem recrutamento em espera. Resgate e reconstrução são exclusivos.
-
-## Expansões compartilhadas desta versão
-
-A Demo e o jogo completo têm as quatro, e cada uma só se liga onde um mapa, uma fase ou uma configuração pede; saves, mapas e plugins antigos não as ligam sozinhos.
-
-- **Expansão de covis**: os mensageiros de suprimento, postos avançados e ofensivas limitadas de uma tenda goblin. Ligada por um mapa ou uma fase (e uma fase pode desligar a do mapa); no jogo livre, *Goblins erguem postos avançados* (ligada por padrão).
-- **Laços dos heróis**: relações, convites, viajar juntos e se separar, a lista e o painel de motivos. Ligados a menos que a fase marque *Desativar laços de heróis*; no jogo livre, *Laços dos heróis* (ligados por padrão).
-- **Ruínas**: o farol antigo, a tumba selada e a estação perdida, cada uma com duas escolhas principais. Postas por um mapa ou uma fase (e uma fase pode desligar as do mapa); no jogo livre, *Locais de relíquias* (0 por padrão).
-- **Expedições**: rodadas, rotas, uma lista levada de mapa em mapa, novas tentativas e a *Expedição da fronteira* de seis mapas e quatro rotas. Uma rota à qual falte uma fase, ou algo que esta edição do jogo não tem, diz qual, e não é oferecida pela metade.
-
-Fora desta versão: a expansão de outras raças inimigas (só a tenda goblin se expande), mais modelos de ruínas e construções de ruína além do farol, expedições mais longas, mais modelos de expedição e rotas aleatórias.
-
-## Estrutura da Campanha
-
-Uma campanha é um projeto próprio: o nome, o autor e a descrição, a lista de fases e um mapa para cada fase. Comece uma com **Novo projeto** em **Criador e Workshop Steam**, ou com **Nova Campanha** na aba Campanhas do gerenciador de mapas, e edite-a no editor de campanhas: o painel ao lado do mapa guarda a campanha e as configurações de cada fase, e salvar as grava na campanha.
-
-### Configurações de Nível
-
-O editor de campanhas nomeia cada configuração como abaixo.
+### Configurações da fase
 
 | Configuração | Descrição |
-|-------|-----------|
-| **Título** | Título do nível |
+|-------|-------------|
+| **Título** | Título da fase |
 | **Introdução** | Texto de abertura |
 | **Desfecho** | Texto de conclusão |
-| **Ouro Inicial** | Ouro inicial (0 – 10 milhões) |
-| **Condição de Vitória** | O que vence o nível |
-| **Valor Alvo** | O número da vitória: o tempo a sobreviver (em ticks, 300 por minuto), o ouro a alcançar, as viagens a ver pagas… (0 – 1 bilhão) |
-| **Tipo de Alvo** | O tipo de fortaleza para *Destruir Fortaleza Específica*; logo abaixo aparece se ele é do jogo ou de um plugin e quantas há no mapa |
-| **Construções Desbloqueadas (vazio = todas)** | Restringe as opções de construção do jogador. Uma lista vazia permite todas as construções; o `unlock_building` de um gatilho amplia uma lista que não está vazia. |
-| **Transferir do Nível Anterior** | O que é mantido do nível anterior: **Ouro**, **Heróis**, **Pesquisa** e o **Caminho do castelo** (com sua especialidade), cada um marcado ou não. O que um nível transfere é trazido do nível anterior quando o jogador segue direto, e anotado nesse momento; cada nova tentativa do nível começa dessa anotação. Um nível iniciado pelo mapa da campanha não traz nada, e o que um nível não marca (nem a pesquisa nem o caminho do castelo) não sobrevive ao seu mapa. |
-| **Gatilhos** | Eventos programados, feitos no editor de gatilhos (**Editar gatilhos…**). Cada gatilho tem um **ID**, um **Depois de (ID do gatilho)** opcional que o faz esperar outro gatilho, **Disparar apenas uma vez**, uma **Condição** e uma **Ação**, cada uma com seus próprios campos. As condições, como o editor as lista: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. As ações: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` e `bounties_completed` contam a partir do início do nível. Um gatilho que dispara mais de uma vez age a cada momento em que sua condição vale, então a validação recusa o que gera inimigos, paga, publica uma recompensa ou inicia um evento; um encontro com chefe começa uma vez e nunca só depois da própria derrota. Uma onda `spawn_enemies` pode receber um **Alvo de marcha** (o castelo, ou a estrada): ela então marcha sobre o castelo ou sobre o entreposto mais próximo em vez de vagar onde aparece. `reveal` (uma casa e um raio de 1 a 40) mostra um lugar ao jogador: o terreno dentro desse raio fica explorado. `ticks_after_step` conta a partir do momento em que o gatilho indicado em **Depois de** disparou. Um `show_message` pode dar uma chave de idioma em vez do texto, de modo que a mensagem nomeia um painel ou um edifício com as palavras do próprio jogo, no idioma do jogador. `hero_fallen` vale quando tantos heróis caíram; `page_opened`, quando o jogador abriu essa página de um painel lateral (como `tab_vault`, a Câmara do espólio); `dungeon_found`, `dungeon_sent` e `item_given`, quando a entrada de uma masmorra foi vista, um grupo desceu e um herói usa um achado. `grant_item` põe um item na Câmara do espólio. |
-| **Nível inicial do castelo** | O nível do castelo com que a fase começa (1–3); se omitido, uma torre de menagem |
-| **Limite de tempo (ticks; 300 = 1 min)** | Quanto a fase pode durar; se o tempo acabar sem vitória, ela é perdida. *Nenhum*: sem limite |
-| **Conselho das instruções** | O que as instruções aconselham |
-| **Objetivo opcional** | Até dois achados opcionais na fase, cada um com sua casa: um comboio de suprimentos sitiado, um esconderijo guardado ou o tesouro de um covil |
-| **Objetivos extras** | Até 8 condições de vitória adicionais, cada uma com seu **Valor** e seu **Alvo**, e **Obrigatório** ou não; qualquer vitória exceto *Modo Livre*. A fase é vencida quando a vitória principal (exceto *Modo Livre*) e todas as obrigatórias são cumpridas; as opcionais são contadas na linha de objetivo e listadas nos resultados |
-| **Condições de derrota** | Até 4 outras formas de perder: heróis caídos, construções perdidas ou caravanas perdidas atingindo o número definido (**Derrota em**) desde o início da fase |
-| **Desativar laços de heróis** | Nesta fase os heróis não criam laços novos nem convidam companheiros (os laços anteriores continuam) |
+| **Ouro Inicial** | 0 – 10 milhões |
+| **Condição de Vitória** | O que vence a fase |
+| **Valor Alvo** | O número que a vitória pede: ouro, viagens de ida e volta ou tempo em ticks (300 por minuto). 0 – 1 bilhão |
+| **Tipo de Alvo** | O tipo de fortaleza para *Destruir todas as construções de um tipo*. Logo abaixo, você vê se ele é do jogo ou de um plugin e quantas há no mapa |
+| **Construções Desbloqueadas (vazio = todas)** | As construções que o jogador pode fazer. O `unlock_building` de um gatilho só acrescenta à lista se ela não estiver vazia |
+| **Trazer da Fase Anterior** | Ouro, Heróis, Pesquisa e o Caminho do castelo com a especialidade dele, cada um marcado ou não. Mais abaixo |
+| **Gatilhos** | Eventos programados. Mais abaixo |
+| **Nível inicial do castelo** | 1–3. Em branco, é uma Torre de Menagem |
+| **Limite de tempo (ticks; 300 = 1 min)** | Se o tempo acabar sem vitória, a fase é perdida. *Nenhum*: sem limite |
+| **Conselho das instruções** | O que as instruções sugerem |
+| **Objetivo opcional** | Até dois achados, cada um na sua casa: um grupo de suprimentos isolado, um esconderijo guardado ou um tesouro embaixo de um covil |
+| **Objetivos extras** | Até 8 condições de vitória a mais, cada uma com **Valor** e **Alvo**. Qualquer uma, menos *Sem objetivo*. A fase é vencida quando a vitória principal e todas as marcadas como **Obrigatório** são cumpridas. As outras só são contadas e aparecem nos resultados |
+| **Condições de derrota** | Até 4 formas a mais de perder: heróis caídos, construções perdidas ou caravanas perdidas desde o início da fase. **Derrota em** define o número |
+| **Desativar laços de heróis** | Nesta fase, os heróis não criam laços novos nem convidam companheiros. Os laços que já têm continuam |
 
-Uma campanha também pode ser jogada como desafios independentes, em que vencer um não leva ao próximo; ela pode nomear eventos aleatórios que suas fases nunca sorteiam e os tipos de inimigo que vagam e invadem em suas fases (todos, a menos que nomeie alguns).
+O que é trazido:
+
+- As coisas só passam quando o jogador segue direto da fase anterior. Uma fase iniciada pelo mapa da campanha não traz nada.
+- Cada nova tentativa da fase começa com as mesmas coisas.
+- O que não está marcado fica para trás.
+
+Uma campanha também pode ser um conjunto de desafios separados, em que vencer um não leva ao próximo. Você pode indicar eventos aleatórios que nunca aparecem nela e os tipos de inimigos que vagam e invadem. Se não indicar nenhum, todos os tipos aparecem.
 
 :::tip[Suporte a Localização]
-Todo texto de uma campanha pode ser dado como uma chave de idioma, e então aparece no idioma do jogador.
+Escreva uma chave de idioma no lugar de qualquer texto, e cada jogador o vê no próprio idioma.
 :::
+
+### Gatilhos
+
+Crie gatilhos em **Editar gatilhos…**. Cada um tem um **ID**, uma **Condição** e uma **Ação**. **Depois de (ID do gatilho)** faz um gatilho esperar outro. **Disparar apenas uma vez** impede que ele se repita.
+
+- **Condições**: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`.
+- **Ações**: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`.
+
+Sobre as condições:
+
+- `chests_opened`, `enemy_killed_count` e `bounties_completed` contam desde o início da fase.
+- `ticks_after_step` conta a partir do disparo do gatilho indicado em **Depois de**.
+- `hero_fallen`: esse número de heróis morreu.
+- `page_opened`: o jogador abriu essa página de um painel lateral, como `tab_vault`, a Câmara do espólio.
+- `dungeon_found`, `dungeon_sent` e `item_given`: uma entrada foi vista, um grupo desceu, um herói usa um achado.
+
+Sobre as ações:
+
+- `spawn_enemies` pode ter um **Destino da marcha**, o castelo ou a estrada. A onda então marcha contra o castelo ou o entreposto mais próximo. Sem destino, ela vaga por onde aparece.
+- `reveal` recebe uma casa e um raio de 1 a 40, e o terreno dentro dele fica explorado.
+- `show_message` pode usar uma chave de idioma. Assim a mensagem chama painéis e construções pelo nome que têm no idioma do jogador.
+- `grant_item` põe um item na câmara do espólio.
+- Um gatilho que se repete age enquanto a condição dele valer. Se ele gera inimigos, paga, põe uma bandeira ou inicia um evento, precisa disparar apenas uma vez, ou a verificação o recusa.
+- Um encontro com chefe começa uma vez. Ele não pode esperar a própria derrota.
 
 ## Objetivos
 
-<!-- gameplay-preparation:start -->
-
-Os heróis comparam lojas acessíveis, preços e vagas reais de hospedagem. Após recuar, recuperam-se antes de voltar ao trabalho perigoso; os detalhes da expedição mostram a preparação e os descansos acessíveis. Fases personalizadas podem oferecer até três planos completos de vitória, mantendo os requisitos comuns. Uma fase com uma única condição de vitória ainda é vencida quando o objetivo é alcançado no último instante do seu limite de tempo; planos alternativos mantêm a prioridade da derrota.
-
-Nas regras do editor, *Conclua qualquer plano completo* dá a uma fase até três planos de vitória, cada um com um **ID do plano**, um título e até quatro objetivos próprios (por exemplo, um plano de duas viagens de caravana pagas, outro que arrasa o acampamento goblin); a fase é vencida pelo plano que se completar primeiro. Objetivos que todos os planos compartilham, como *Proteger um edifício indicado*, continuam tendo de ser cumpridos. Toda construção colocada no mapa tem um ID de objetivo próprio, que um objetivo de proteção nomeia como alvo.
-
-Os detalhes da expedição indicam lojas de poções e descansos acessíveis, além da cura e dos escudos aliados aprendidos. As lojas registram visitas totais, trajeto médio e ataques. Os resultados mostram um plano principal e feitos simultâneos, com uma única liquidação básica.
-
-<!-- gameplay-preparation:end -->
+- Nas regras do editor, **Conclua qualquer plano completo** dá a uma fase até três planos de vitória. Cada um tem um **ID do plano**, um título e até quatro objetivos. Um plano pode ser duas viagens de caravana, e outro, destruir o acampamento goblin. Conclua qualquer um deles para vencer.
+- Objetivos comuns a todos os planos, como **Proteger uma construção indicada**, continuam valendo.
+- Cada construção do mapa tem um ID de objetivo. Um objetivo de proteção usa esse ID para dizer qual construção proteger.
+- Uma fase com uma só condição de vitória ainda é vencida se você a cumprir no último instante do limite de tempo. Com vários planos, vencer e perder no mesmo instante conta como derrota.
+- Os resultados dizem qual plano você concluiu e listam os outros que você cumpriu ao mesmo tempo. A recompensa é paga uma vez.
 
 ## Leia também
 

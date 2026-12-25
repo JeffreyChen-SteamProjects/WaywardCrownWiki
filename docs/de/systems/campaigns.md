@@ -5,7 +5,7 @@ description: "Was verlangt die nächste Mission?"
 
 ## Was verlangt die nächste Mission?
 
-Prüfe Vorräte, Rastplätze, Ziele und Niederlagenbedingungen. Wähle eine Einheit.
+Wähle ein Level auf der Kampagnenkarte. Sobald es läuft, stehen die Pflichtziele oben rechts. Die 16 Tutorial-Level unten stehen in der Reihenfolge des Spiels. Level 8 zeigt die Verteidigung, Level 14 Forschung und königliche Zauber.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
@@ -13,316 +13,438 @@ Prüfe Vorräte, Rastplätze, Ziele und Niederlagenbedingungen. Wähle eine Einh
 
 </nav>
 
+Sieh auf einer Expedition nach, ob du an der nächsten Station rasten kannst, bevor du einen Weg wählst. Sieh dir bei einer Herausforderung auch die anderen Siegpläne an und wodurch du verlieren kannst. Klicke eine Einheit an, um zu sehen, ob sie bereit ist.
+
 ## Tutorial
 
-| № | Stufen | Rat |
+| № | Level | Rat |
 | --- | --- | --- |
-| 1 | **Kapitel: Brennt die Lager nieder** | In Sichtweite der Mauern faulen Goblinzelte, und nach Einbruch der Dunkelheit verschwinden weiter Bürger. Errichte Gildenhallen, damit Söldner von selbst herbeiströmen, und lass das Königreich jedes feindliche Bauwerk auf der Karte niederbrennen. Tipp: Setze eine Auftragsfahne auf ein Lager, um müßige Helden unmittelbar dorthin zu ziehen. |
-| 2 | **Kapitel: Gold zwischen Gebein** | Deine Späher kamen um zwei Mann ärmer und bleich wie Talg zurück. Alte Truhen liegen im Gehölz verstreut, jede umkränzt von herrenlosem Gebein. Öffne jede Truhe auf der Karte; wer darauf tritt, steckt ihr Gold ein. Tipp: Waldläufer wagen sich am tiefsten ins Dunkel. Eine Waldläuferhütte beschleunigt die Suche. |
-| 3 | **Kapitel: Hauptbuch und Heerstraße** | Der königliche Rat gibt nichts auf Mut, der kein Hauptbuch ausgleicht. Deine Stadt steht bereits: Halte ihre Helden am Atmen und ihr Gold auf dem Weg zur Burg. Tipp: Märkte verdienen selbst Gold, Helden zahlen beim Einkauf Steuern, und Steuereintreiber tragen es aus den Kassen heim. Halte die Straßen sicher, und bedenke: Jede ausgegebene Münze muss erst wieder verdient werden. |
-| 4 | **Königliche Bautrupps** | Bauaufträge warten in der Reihe. Der Bautrupp erledigt einen nach dem anderen: Öffne den Reiter „Königreich“ (K), um Neubauten, Reparaturen und Ausbauten zu gewichten, oder markiere eine Baustelle als vorrangig. Alle Pflichtaufgaben erfüllen |
-| 5 | **Stadtgestaltung und Briefe** | Rein kosmetisch: keine Dienste, Kollision, Einkünfte oder Kampfboni. Verschieben und Drehen sind kostenlos. Alle Pflichtaufgaben erfüllen Am Ende kommt ein Brief zur Burg: Übe, ihn zu beantworten. |
-| 6 | **Entscheidungen der Helden** | Helden, die Seite an Seite kämpfen, merken sich einander. Im Fenster eines Helden siehst du seine Gefährten und ihren Zustand; Gefährten decken einander den Rücken. Alle Pflichtaufgaben erfüllen |
-| 7 | **Kopfgelder und Rettung** | Drücken, dann auf der Karte dorthin klicken, wo die Flagge stehen soll. Die Helden entscheiden selbst, ob die Belohnung den Weg lohnt. Alle Pflichtaufgaben erfüllen |
-| 8 | **Kapitel: Haltet den Stein** | Ein feindliches Heer marschiert auf die Burg zu, und es kommt nicht zum Gespräch. Halte die Burg aufrecht, bis die Zeit abläuft. Tipp: Errichte Wachposten und Pfeiltürme dicht an der Burg, um ihre Mauern zu decken; Wachen halten ihren Posten, statt Nachzüglern nachzujagen. |
-| 9 | **Druiden und Zwerge** | Markiere Felder auf der Karte, und die passenden Arbeiter erledigen den Rest. Das Gold wird beim Markieren gezahlt und bei Abbruch vor Arbeitsbeginn vollständig erstattet. Alle Pflichtaufgaben erfüllen |
-| 10 | **Pässe und Übergänge** | Pass pflastern. Posten und Türme verlangsamen Feinde. Leuchtfeuer erhöhen die Reichweite, Bastionen die Wirkung. Alle Pflichtaufgaben erfüllen |
-| 11 | **Handel und Erlasse** | Helden sparen bis zu einem Viertel der Prämie, wenn zwei Tränke gesichert sind. Handelsgewinne bringen Zinsen. Der Versicherungserlass zahlt nur bis zum Fondsbestand. Alle Pflichtaufgaben erfüllen |
-| 12 | **Aufklärung und Schwarzmarkt** | Legt über die Karte, was das Königreich weiß: wo Helden versorgt werden, Gold unterwegs, die Arbeiten des Bautrupps der Reihe nach, gesichtete Unterschlüpfe und die Reichweite der Zauber. Grün ist gut, Gelb verdient einen Blick, Rot bedeutet Ärger. Alle Pflichtaufgaben erfüllen |
-| 13 | **Krisen und Erbe** | Zuerst offene Entscheidungen, darunter die Aufzeichnungen des Reiches. Oben nach Thema filtern, oder N für Reichsereignisse und J für das Protokoll drücken. Alle Pflichtaufgaben erfüllen |
-| 14 | **Wege und Spezialisierungen** | Deine Burg kann nun einen Pfad wählen. Wähle sie aus, um alle Pfade zu vergleichen, bevor du eine endgültige Entscheidung triffst. Alle Pflichtaufgaben erfüllen |
-| 15 | **Kapitel: In die Tiefe** | Alte Steinstufen sinken nordöstlich der Burg in den Berg hinab, und niemand, der hinunterstieg, sprach je von dem, was unten wartet. Schicke eine Gruppe ins Dunkel und hole ihre Beute zurück ans Tageslicht. Hinweis: Besser gerüstete Helden dringen tiefer vor, und Tränke halten eine Gruppe länger am Leben. |
-| 16 | **Kapitel: Erschlage den Drachen** | Ein Drache beansprucht die Hügel und nistet auf den verkohlten Knochen ganzer Dörfer. Schleife jedes Drachennest auf der Karte, um dieses Kapitel abzuschließen. Tipp: Drachen bestrafen Nachlässigkeit. Besetze jede Gilde voll, rüste deine Helden in der Schmiede aus und kaufe passive Forschung in der Bibliothek, ehe du sie losschickst. |
+| 1 | **Kapitel: Brenn die Lager nieder** | Zerstöre alle feindlichen Gebäude auf der Karte. Baue Gilden, dann kommen Helden von selbst. Setze eine Auftragsflagge auf ein Lager, um freie Helden hinzuschicken. |
+| 2 | **Kapitel: Gold zwischen Knochen** | Öffne alle Truhen auf der Karte. Wer eine Truhe öffnet, behält das Gold. Waldläufer gehen am weitesten, baue also eine Waldläuferhütte. |
+| 3 | **Kapitel: Kassenbuch und Straße** | Spare Gold an. Märkte verdienen es, Helden zahlen beim Einkaufen Steuern, und Steuereintreiber bringen es zur Burg. Halte die Helden am Leben und die Straßen sicher. |
+| 4 | **Königliche Bautrupps** | Baue eine Kaserne auf freiem Gelände vor der Burg. Drücke K und stelle „Reparaturen zuerst“ ein, dann L, um die Baustellen zu sehen. Klicke auf den Markt und baue ihn aus. |
+| 5 | **Stadtgestaltung und Briefe** | Öffne unter „Gebäude“ die Stadtverschönerung. Platziere eine Dekoration und ziehe eine Straße. Drehe die Dekoration mit R, dann verschiebe sie oder ändere ihre Farbe. Am Ende kommt ein Brief zur Burg, den du beantwortest. |
+| 6 | **Entscheidungen der Helden** | Öffne die Verzeichnisse und wähle einen Helden. Vergleiche Klasse, Ausrüstung, Charakter, Lebensziel und Gefährten. Schütze Anfänger per Erlass, dann sieh dir die gefallenen Helden an. |
+| 7 | **Aufträge und Rettung** | Ziehe einen Rahmen um Helden, um zu sehen, wie es ihnen geht. Bewegen kannst du sie nicht. Setze eine Warnflagge an eine gefährliche Stelle und eine Verteidigungsflagge, wo du Hilfe brauchst. Klicke auf eine Flagge, um zu sehen, wer kommt. |
+| 8 | **Kapitel: Halte die Mauern** | Feinde marschieren auf die Burg zu. Halte sie, bis die Zeit um ist. Baue Wachposten und Pfeiltürme direkt neben die Burg. Wachen bleiben auf ihrem Posten und verfolgen niemanden. |
+| 9 | **Druiden und Zwerge** | Drücke L, um die Druiden und Zwerge zu finden. Pflanze unter „Gelände“ einen Baum und lege auf freiem Boden einen Berg an. Du zahlst beim Bestellen. Brichst du vor Arbeitsbeginn ab, kommt das Gold zurück. |
+| 10 | **Pässe und Übergänge** | Folge den Pfeilen. Markiere im Westen eine Mine, einen Tunnel und einen Pass, dann am Ostufer eine Zugbrücke. Ein Auftrag zählt, sobald du ihn gesetzt hast. |
+| 11 | **Handel und Erlasse** | Eröffne im Königreich eine private Handelsroute, dann vergleiche Versicherung und Freihandel. Das Risiko tragen die Händler, und du bekommst Steuern. Geht einer pleite, kannst du für einen Neustart zahlen. |
+| 12 | **Aufklärung und Schwarzmarkt** | Drücke M, um Routen, Gilden, Rivalen und Gebiete zu vergleichen. Erkunde den Nebel mit W, dann sieh wieder auf die Karte. Außer Sicht zeigt sie, was du zuletzt gesehen hast. |
+| 13 | **Krisen und Erbe** | Drücke C für die Chronik, N für die Seite „Entscheidungen“ und J für das Protokoll. Halte in einer Krise zuerst das Spiel an. Prüfe dann die Frist, die Kosten, die Schatzkammer und wer frei ist. |
+| 14 | **Pfade und Spezialisierungen** | Vergleiche die Burgpfade, dann wähle eine Spezialisierung. Beides kannst du später nicht ändern. Kaufe in der Bibliothek eine Forschung und öffne die Königlichen Zauber. |
+| 15 | **Kapitel: In die Tiefe** | Schicke eine Gruppe die Treppe nordöstlich der Burg hinunter und bring ihre Beute herauf. Mit besserer Ausrüstung kommen Helden tiefer, mit Tränken überleben sie länger. |
+| 16 | **Kapitel: Töte den Drachen** | Zerstöre alle Drachennester auf der Karte. Fülle zuerst alle Gilden, rüste deine Helden in der Schmiede aus und kaufe in der Bibliothek passive Forschung. |
 
 ## Demo-Kampagne
 
-| № | Stufen | Rat |
+| № | Level | Rat |
 | --- | --- | --- |
-| 1 | **Die erste Krone** | Eure Werkzeuge: Gilden ziehen Helden an; ein Markt und eine Schmiede halten sie versorgt; ein Gasthaus lässt sie ihre Knochen flicken; Aufträge zeigen ihnen, wofür ihr Blutgeld zahlt. Baumeister bessern Schäden nach Überfällen aus, und eine als vorrangig markierte Baustelle rückt an die Spitze der Warteschlange. Die beiden Ruinen werden vom Bautrupp nach und nach kostenlos wiedererrichtet. |
-| 2 | **Schatten auf dem Handelsweg** | Eure Werkzeuge: Auf unerforschtem Grund lässt sich nichts errichten, daher hat die Krone an beiden Stellen Erkundungsaufträge ausgehängt. Wachen, Pfeiltürme sowie Verteidigungs- oder Rettungsaufträge halten Karawanen am Leben; ein Jagdauftrag reißt die Bedrohung mit der Wurzel aus. |
-| 3 | **Die Nacht des Knirschzahn** | Eure Werkzeuge: Ihr beginnt mit einer bestehenden Stadt und einer Burg der Stufe 2. Nutzt Aufträge, um eure Helden reich und abgehärtet zu machen, bevor er eintrifft: Ein Jagdauftrag auf die Festung schickt eine Gruppe zum Plündern, und was sie verdient, fließt über eure Läden zurück. Türme und Wachen halten die Oststraße; jeder Angriff wird angekündigt. Wählt die Burg aus, um ihren Pfad dauerhaft festzulegen; königliche Zauber warten in einem eigenen Feld. Eine geschleifte Festung beendet die Überfälle, doch Helden auf dem Marsch nach Osten fehlen daheim, wenn die Nordstraße blutet. Etwa alle zwei Minuten kommen Plünderer die eine oder andere Straße herab, und solange die Festung steht, kann Knirschzahns Wache doppelt so groß werden. |
+| 1 | **Die erste Krone** | Gilden bringen Helden. Markt und Schmiede verkaufen ihnen etwas, und im Gasthaus heilen sie. Setze Aufträge aus, wenn etwas erledigt werden soll. Der Bautrupp baut zwei Ruinen kostenlos wieder auf. Ziehst du eine Baustelle vor, fängt er dort an. |
+| 2 | **Schatten auf dem Handelsweg** | Wo niemand erkundet hat, kannst du nicht bauen. Deshalb steht an beiden Stellen ein Erkundungsauftrag. Wachen, Pfeiltürme sowie Verteidigungs- und Rettungsaufträge schützen Karawanen. Ein Tötungsauftrag auf das Lager beendet die Überfälle. |
+| 3 | **Die Nacht des Knirschzahn** | Du beginnst mit einer Stadt und einer Burg der Stufe 2. Setze Aufträge aus, damit deine Helden Gold verdienen und aufsteigen, bevor der Häuptling kommt. |
+
+In *Die Nacht des Knirschzahn*:
+
+- Etwa alle zwei Minuten kommen Plünderer über die Ost- oder die Nordstraße. Vor jedem Angriff wirst du gewarnt.
+- Türme und Wachen können die Oststraße halten. Wird die Nordstraße angegriffen, sind Helden, die nach Osten gezogen sind, nicht rechtzeitig zurück.
+- Setze einen Tötungsauftrag auf die Festung. Ist sie zerstört, hören die Überfälle auf. Solange sie steht, kann Knirschzahns Wache auf das Doppelte wachsen.
+- Klicke auf die Burg, um ihren Pfad zu wählen. Du kannst ihn später nicht ändern. Die Königlichen Zauber haben ein eigenes Fenster.
 
 ## Herausforderungen
 
-| № | Stufen | Rat |
+| № | Level | Rat |
 | --- | --- | --- |
-| 1 | **Dünnes Gold** | Helden wägen ein Lager gegen ihre eigene Bereitschaft ab: Tränke, Ausrüstung, Gefährten und ein nahes Gasthaus festigen ihren Mut, doch kein Haufen Gold macht einen Unterschlupf weniger tödlich. Prüft das Auftragsfeld, um zu sehen, worauf jeder Held noch wartet. |
-| 2 | **Halte die Straße** | Die Plünderer wollen den Handelsposten, und ohne ihn rollt keine Karawane. Pfeiltürme und ein Wachposten daneben, ein Verteidigungsauftrag bei angekündigtem Überfall und gut versorgte Helden sind eure Antwort. Eine fliehende Karawane vergeudet kostbare Zeit; eine geleitete Karawane kehrt niemals um. |
+| 1 | **Leere Kasse** | Helden greifen ein Lager nur an, wenn sie glauben, dass sie gewinnen. Tränke, Ausrüstung, Begleiter und ein Gasthaus in der Nähe helfen. Gold allein reicht nicht. Im Auftragsfenster siehst du, worauf jeder Held wartet. |
+| 2 | **Halte die Straße** | Plünderer greifen den Handelsposten an, und ohne ihn gibt es keine Karawanen. Baue Pfeiltürme und einen Wachposten daneben, und setze einen Verteidigungsauftrag aus, wenn ein Überfall angekündigt wird. Eine Karawane, die flieht, verliert Zeit. Mit Geleit flieht sie nicht. |
 
-## Kampfzusammenstellungen
+## Kampfaufstellungen
 
-| № | Stufen | Rat |
+| № | Level | Rat |
 | --- | --- | --- |
-| 1 | **Schildausdauer** | Schilde und Heilung brauchen dennoch Schadensquellen, um schwere Rüstung zu knacken. |
-| 2 | **Fernkampftürme** | Türme sichern festes Gelände; Jäger und Pioniere bestrafen eine offene Rückseite. |
-| 3 | **Giftkontrolle** | Gift verbraucht bezahlte Phiolen und verliert gegen Reinigung oder verstreute Feinde an Wirkung. |
-| 4 | **Nahkampfsturm** | Ein rascher Nahkampfvorstoß ist anfällig für Giftwolken und Kreuzfeuer. |
-| 5 | **Begleiterexpedition** | Begleittiere hängen an lebenden Tierhütern; standhafte Fronten stumpfen ihren Ausbruch ab. |
-| 6 | **Belagerungsdurchbruch** | Belagerungsvorräte sind endlich; schütze die Nachschublinie und schleife das Lager, ehe Verstärkung eintrifft. |
+| 1 | **Schildausdauer** | Schilde und Heilung allein gewinnen nicht. Nimm Helden dazu, die schwere Rüstung durchschlagen. |
+| 2 | **Fernkampftürme** | Türme decken nur ihre Umgebung. Geisterjäger und Sprengmeister greifen an, was hinten ungeschützt ist. |
+| 3 | **Giftkontrolle** | Gift verbraucht Phiolen, die du bezahlst. Gegen Feinde, die es entfernen oder sich verteilen, bringt es wenig. |
+| 4 | **Nahkampfsturm** | Ein schneller Nahkampfangriff leidet unter Giftwolken und Beschuss von allen Seiten. |
+| 5 | **Gefährten-Expedition** | Tiere kämpfen nur, solange ihr Tierhüter lebt. Eine zähe Front hält sie auf. |
+| 6 | **Belagerungsdurchbruch** | Sturmvorräte gehen zu Ende. Schütze den Nachschub und zerstöre das Lager, bevor Verstärkung kommt. |
 
 ## Bosskämpfe
 
-| № | Stufen | Rat |
+| № | Level | Rat |
 | --- | --- | --- |
-| 1 | **Häuptling Knirschzahns Kriegslager** | Er schickt Wachen voraus, holt zu einem angekündigten Rundumschlag aus und sammelt sich unter einem Drittel seiner Lebenspunkte zu einem verzweifelten Vorstoß. Dünnt sein Gefolge mit Türmen aus oder brecht seinen Ansturm an Schilden. |
-| 2 | **Die Senke des Dünenskorpions** | Bei voller Gesundheit prallen leichte Hiebe an seinem Panzer ab. Unter zwei Dritteln vergiftet er den Sand und gräbt sich neben Helden hervor (bis zu dreimal); unter einem Drittel stürmt er nach Vorwarnung los. Haltet Heiler nahebei und meidet das Gift. |
-| 3 | **Der Gipfel des Aschentyrannen** | Sein Atem versengt den Boden vor ihm. Unter zwei Dritteln sperrt er Wege mit Feuer und ruft Wachen vom nahen Kultistenschrein: Reißt den Schrein ein, um den Nachschub abzuschneiden. Unter einem Drittel bricht seine Rüstung. |
+| 1 | **Häuptling Knirschzahns Kriegslager** | Er schickt Wachen voraus und warnt vor seinem schweren Schlag. Unter einem Drittel seiner LP greift er ein letztes Mal heftig an. Nimm Türme gegen seine Wachen oder halte seinen Ansturm mit Schilden auf. |
+| 2 | **Die Senke des Dünenskorpions** | Mit vollen LP hält sein Panzer leichte Schläge ab. Unter zwei Dritteln vergiftet er den Sand und gräbt sich neben Helden heraus, bis zu dreimal. Unter einem Drittel stürmt er nach einer Warnung los. Halte Heiler in der Nähe und bleib aus dem Gift. |
+| 3 | **Der Gipfel des Aschetyrannen** | Sein Atem verbrennt den Boden vor ihm. Unter zwei Dritteln seiner LP versperrt er Wege mit Feuer und ruft Wachen aus dem Dunklen Schrein in der Nähe. Zerstöre den Schrein, dann kommen keine mehr. Unter einem Drittel bricht seine Rüstung. |
 
 ## Die Grenzexpedition
 
-| № | Stufen | Rat |
-| --- | --- | --- |
-| 1 | **Grenzlager** | Errichte erst einige Gilden, ehe du großes Gold aussetzt. Das verfallene Leuchtfeuer im Südwesten ist Kür: Instand setzen bringt Frühwarnung, Abbruch bringt Münze. |
-| 2 | **Geleit auf der Handelsstraße** | Errichte den Handelsposten am Ende der Südstraße und halte Eisen daneben. Ein Verteidigungsauftrag am Posten macht sich selbst bezahlt. |
-| 3 | **Verlorene Station** | Ein Wiederaufbau füllt Feldvorräte; holst du den Überlebenden heim, gewinnst du womöglich einen Waldläufer, sofern deine Waldläuferhütte Platz bietet. |
-| 4 | **Versiegelte Gruft** | Versiegele sie, wenn der Friedhof dich ausblutet; erforsche sie, wenn du Magier führst; oder brich sie auf, wenn deine Helden die Wächter verkraften. |
-| 5 | **Feindliche Grenze** | Kuriere schleppen die Fracht: Setze mitten auf dem Weg einen Jagdauftrag auf einen an, dann schleife den Vorposten, ehe er geflickt wird. |
-| 6 | **Kronenpass** | Halte zuerst die Oststraße, dann wirf deine schärfste Truppe gegen die Festungsmauern. |
+Sechs Karten und vier Routen, auf jeder Route vier Karten.
+
+| Schritt | Karte | Ziel | Rat |
+|---|---|---|---|
+| Start | **Grenzlager** | Baue eine Stadt und zerstöre das Goblinlager im Osten. | Baue ein paar Gilden, bevor du hohe Belohnungen aussetzt. Das alte Leuchtfeuer im Südwesten ist freiwillig. Reparierst du es, warnt es dich früh. Birgst du den Schatz, bekommst du Gold. |
+| Erster | **Geleit auf der Handelsstraße** | Baue einen Handelsposten am Ende der Südstraße und lass dir zwei Karawanenrundfahrten bezahlen. Die nächste Karte bekommt 300 Gold. | Halte Wachen neben dem Posten und setze einen Verteidigungsauftrag darauf. Das Banditenlager kannst du in Ruhe lassen. |
+| Erster | **Verlorene Station** | Baue die Station wieder auf oder bring ihren Überlebenden heim. Die nächste Karte bekommt 150 Gold. | Baust du sie auf, bekommst du dort Vorräte. Der Überlebende tritt vielleicht als Waldläufer bei, wenn deine Waldläuferhütte Platz hat. |
+| Zweiter | **Versiegelte Gruft** | Versiegle die Gruft, erforsche sie oder öffne sie. | Versiegle sie, wenn dir der Friedhof zusetzt. Erforsche sie, wenn du Magier hast. Öffne sie, wenn deine Helden die Wachen besiegen können. |
+| Zweiter | **Feindliche Grenze** | Töte einen Kurier, bevor er liefert, oder zerstöre das Lager, das die Kuriere schickt. Zerstöre dann den Goblin-Vorposten. | Setze unterwegs einen Tötungsauftrag auf einen Kurier und zerstöre den Vorposten, bevor er wieder aufgebaut ist. Das Leuchtfeuer ist freiwillig. |
+| Ende | **Kronenpass** | Wehre zwei Überfälle ab, dann zerstöre die Goblinfestung. | Halte zuerst die Oststraße, dann schicke deine besten Helden gegen die Festung. Sie schickt eine dritte Welle, außer du hast unterwegs „Feindliche Grenze“ gewonnen. |
 
 ## Siegbedingungen
 
-Jedes Kampagnen-Level kann eine der folgenden Siegbedingungen haben:
+Jedes Kampagnenlevel kann eine davon haben:
 
-| Bedingung | Beschreibung |
-|-----------|-------------|
-| **Freies Spiel** | Keine spezifische Siegbedingung; frei spielen |
-| **Alle Festungen zerstören** | Alle feindlichen Festungen auf der Karte vernichten |
-| **Bestimmte Zeit überleben** | Die Burg eine festgelegte Zeit lang am Leben halten |
-| **Gold ansammeln** | Einen Zielbetrag an Gold in der Schatzkammer erreichen |
-| **Bestimmte Festung zerstören** | Jede feindliche Festung einer Art zerstören |
-| **Burg verteidigen** | Verhindern, dass die Burg innerhalb einer bestimmten Zeit zerstört wird |
-| **Alle Truhen einsammeln** | Jede Schatztruhe auf der Karte öffnen |
-| **Handelsweg sichern** | Eine festgelegte Zahl von Karawanenrunden wurde bezahlt und jede feindliche Festung der Karte ist zerstört |
-| **Ein Verlies räumen** | Eine Gruppe kehrt eine festgelegte Zahl von Malen (mindestens einmal) mit ihren Funden aus einem Verlies zurück |
-| **Einen benannten Boss besiegen** | Einen benannten Boss besiegen, der auf der Karte steht oder von einem Auslöser gerufen wird |
-| **Alle Pflichtaufgaben erfüllen** | Gewonnen, sobald jede Aufgabe erledigt ist, die die Auslöser des Levels stellen |
+- **Kein Ziel**: Spiele, wie du willst.
+- **Alle feindlichen Gebäude zerstören**
+- **Alle Gebäude einer Art zerstören**: jede feindliche Festung der Art, die das Level nennt.
+- **Eine Zeit lang überleben**
+- **Die Burg eine Zeit lang halten**
+- **Gold ansammeln**: Hab die eingestellte Menge in der Schatzkammer.
+- **Alle Truhen öffnen**
+- **Karawanenfahrten schaffen und alle feindlichen Gebäude zerstören**: Die eingestellte Zahl an Fahrten ist bezahlt, und jede feindliche Festung ist zerstört.
+- **Mit Beute aus einem Verlies zurückkehren**: so oft wie eingestellt, mindestens einmal.
+- **Einen Boss besiegen**: Er steht auf der Karte oder kommt durch einen Auslöser.
+- **Alle Pflichtaufgaben erfüllen**: die Aufgaben, die die Auslöser des Levels stellen.
 
 ## Expeditionen
 
-Eine Expedition ist eine Route aus Karten, deren nächste Etappe du jedes Mal selbst wählst. Du startest sie über die Schaltfläche **Expedition** im Hauptmenü.
+Eine Expedition ist eine Route aus mehreren Karten. Nach jeder wählst du die nächste. Öffne sie im Hauptmenü mit **Expedition**.
 
-**Die Grenzexpedition** hat sechs Karten und vier Routen mit jeweils vier Karten:
+- Die Route ist auf eine Pergamentkarte gezeichnet. Jede Karte ist ein Siegel. Sein Ring zeigt, ob du sie gewonnen hast, gerade dort bist, hingehen kannst oder noch nicht.
+- Wähle die nächste Karte über ihr Siegel oder in der Liste daneben. Mit Doppelklick oder Enter brichst du auf.
+- Auf den Karten „Verlorene Station“ und „Versiegelte Gruft“ ist die Arbeit an der Ruine das Ziel. Unberührt lassen kannst du sie also nicht. Scheitert sie oder ziehst du dich zurück, wird sie wieder angeboten. Du verlierst die Karte nur, wenn der Ort verloren geht.
 
-| Etappe | Karte | Was sie verlangt |
-|---|---|---|
-| Start | **Grenzlager** | Baue eine Stadt auf und schleife das Goblinlager im Osten. Das alte Leuchtfeuer im Südwesten ist optional: Repariere es oder schlachte es aus. |
-| Erste | **Geleit auf der Handelsstraße** | Eröffne am Ende der Südstraße einen Handelsposten und sorge dafür, dass zwei Karawanenrunden bezahlt werden. Das Banditenlager darf stehen bleiben. Gibt der nächsten Karte 300 Gold mit. |
-| Erste | **Verlorene Station** | Bring die Arbeit an der Station zu Ende: Baue sie wieder auf oder bring ihren Überlebenden nach Hause. Gibt der nächsten Karte 150 Gold mit. |
-| Zweite | **Versiegelte Gruft** | Bring die Arbeit an der Gruft zu Ende: Versiegle sie, erforsche sie oder plündere sie. |
-| Zweite | **Feindliche Grenze** | Kappe den Nachschub der Goblins (töte einen Nachschubboten, bevor er seine Ladung abliefert, oder schleife das Lager, das sie losschickt) und schleife den Goblin-Außenposten. Das alte Leuchtfeuer ist optional. |
-| Ende | **Kronenpass** | Wehre zwei Überfälle ab und schleife dann die Goblinfestung. |
+**Zwischen den Karten** siehst du die möglichen Wege, jeden mit seinem Briefing und dem, was er auf der letzten Karte ändert.
 
-Die Route ist auf einer Pergamentkarte der Grenzmark gezeichnet. Jede Karte ist ein Siegel, umrandet danach, was sie für deinen Durchgang ist: gewonnen, wo du stehst und die offenen nächsten Wege, der Rest noch zu. Den nächsten Weg wählst du an seinem Siegel oder in der Liste neben der Karte; Doppelklick oder Enter bricht auf.
-
-Die Festung am Pass schickt eine dritte Welle Verstärkung, es sei denn, dein Lauf hat die feindliche Grenze gebrochen. Auch eine Route über die Gruft kann gewinnen; sie muss nur eine Welle mehr abwehren. Auf der Station und in der Gruft ist die Arbeit an der Ruine das Ziel, deshalb kannst du sie nicht liegen lassen. Gescheiterte oder zurückgezogene Arbeit wird erneut angeboten, und verloren ist die Karte erst, wenn der Ort der Ruine verloren geht.
-
-**Zwischen den Karten** zeigt der Expeditionsbildschirm die bisherige Route und die Wege, die weiterführen, jeden mit seiner Besprechung und dem, was er am Ende der Route ändert:
-
-- Stell den Trupp zusammen: Bis zu **sechs** Helden ziehen weiter, der Rest wartet zurück. Die Reserve fasst höchstens **zwölf**; schick jemanden nach Hause, um Platz zu schaffen. Helden kehren mit voller Gesundheit zurück. Gefallene bleiben gefallen.
-- Die Schatzkammer der nächsten Karte ist ihr eigenes Budget plus die **Hälfte** des Golds, das die letzte Karte übrig gelassen hat (höchstens **1000**), plus die Belohnung der letzten Karte. Der Bildschirm rechnet dir das vor dem Aufbruch zusammen.
-- Forschung und der Burgweg bleiben für den ganzen Lauf erhalten. Gebäude bleiben zurück.
-
-Eine verlorene Karte wird vom selben Start aus noch einmal gespielt: mit denselben Helden, demselben Gold und derselben Karte. Ein Lauf wartet zwischen den Karten, bis du ihn im Hauptmenü fortsetzt. **Lauf aufgeben** gibt ihn auf, und **Abschließen** beendet einen Lauf, der das Ende erreicht hat. Jede Route, die du abschließt, wird mit deiner Bestzeit in deinen Rekorden festgehalten.
+- **Gruppe**: Bis zu **sechs** Helden gehen weiter. Bis zu **zwölf** warten in Reserve. Ist sie voll, schicke jemanden nach Hause. Die Helden haben wieder volle LP, aber Tote bleiben tot.
+- **Schatzkammer**: das eigene Budget der nächsten Karte, dazu die **Hälfte** des übrigen Golds der letzten Karte (höchstens **1000**) und deren Belohnung.
+- **Bleibt für die ganze Expedition**: Forschung und Burgpfad. Gebäude bleiben zurück.
+- **Verlierst du eine Karte**, spielst du sie noch einmal vom selben Anfang, mit denselben Helden und demselben Gold.
+- **Aufhören**: Zwischen den Karten wartet die Expedition, bis du sie im Hauptmenü fortsetzt. Mit **Expedition aufgeben** brichst du sie ab. Hast du das Ende erreicht, beendest du sie mit **Abschließen**.
+- Das Spiel merkt sich jede Route, die du geschafft hast, und deine beste Zeit.
 
 ### Die Karte der Demo
 
-Die fünf Karten der Demo sind auch auf einer einzigen Pergamentkarte gezeichnet, der **Expeditionskarte**. Zuerst kommt *Die erste Krone*; sie öffnet *Schatten auf dem Handelsweg*, *Dünnes Gold* und *Halte die Straße* zugleich, in beliebiger Reihenfolge. Zwei der drei öffnen *Die Nacht des Knirschzahn*, und der dritte bleibt offen, bis das Ende gewonnen ist – ihn auszulassen ist nie eine Niederlage.
+Die fünf Level der Demo liegen auf einer Pergamentkarte, der **Expeditionskarte**.
 
-| Weg | Seine Belohnung für die nächste Karte |
+- Zuerst kommt *Die erste Krone*. Danach sind *Schatten auf dem Handelsweg*, *Leere Kasse* und *Halte die Straße* offen, in beliebiger Reihenfolge.
+- Gewinne zwei der drei, um *Die Nacht des Knirschzahn* zu öffnen. Das dritte kannst du noch spielen, bis du das letzte Level gewinnst.
+
+| Weg | Belohnung für das nächste Level |
 |---|---|
 | **Schatten auf dem Handelsweg** | 300 Gold in der Schatzkammer |
-| **Dünnes Gold** | Gebäude um ein Viertel billiger, bis 400 Gold gespart sind |
-| **Halte die Straße** | Alle Helden beginnen mit vollen Tränken, und 200 Gold werden als Proviant verteilt |
+| **Leere Kasse** | Gebäude kosten ein Viertel weniger, bis du 400 Gold gespart hast |
+| **Halte die Straße** | Jeder Held beginnt mit vollem Vorrat an Tränken, und 200 Gold werden für Vorräte verteilt |
 
-Eine Belohnung wird auf der nächsten Karte verbraucht; wer diese Karte wiederholt, bekommt sie erneut. Gefolge, die halbe Schatzkammer (höchstens 1000), Forschung und Burgpfad werden wie bei der Grenzexpedition mitgenommen.
-
-Ein Siegel auswählen zeigt seine Karte rechts: Geschichte und Ziele, ungefähre Dauer, die Schatzkammer zu Beginn und die Belohnung. Ein gestrichelter Ring ist eine noch nicht offene Karte (die Leiste sagt, auf wie viele Wege sie noch wartet), ein goldener Ring eine, zu der man aufbrechen kann, ein doppelter Ring eine in dieser Expedition gewonnene. **Aufbrechen** startet sie; **Üben** spielt eine schon gewonnene Karte allein, ohne die Expedition zu berühren. Karten, die vor der Expeditionskarte gewonnen wurden, tragen ihr Siegel. Ziehen verschiebt, das Mausrad zoomt, die Pfeiltasten wechseln zwischen Siegeln, Enter bricht auf, Pos1 zeigt die ganze Karte.
+- Eine Belohnung gilt nur für das nächste Level. Spielst du es noch einmal, bekommst du sie wieder.
+- Die Gruppe, die halbe Schatzkammer (höchstens 1000), Forschung und Burgpfad nimmst du mit wie auf der Grenzexpedition.
+- Wähle ein Siegel, dann stehen rechts Geschichte, Ziele, Dauer, Startgold und Belohnung des Levels.
+- Ein gestrichelter Ring ist ein Level, das noch nicht offen ist. Daneben steht, wie viele Wege noch fehlen. Ein goldener Ring ist jetzt spielbar. Ein doppelter Ring ist in dieser Expedition gewonnen.
+- **Aufbrechen** startet das Level. Mit **Üben** spielst du ein schon gewonnenes Level, ohne dass sich an der Expedition etwas ändert.
+- Ziehe, um die Karte zu verschieben, und zoome mit dem Mausrad. Mit den Pfeiltasten wechselst du das Siegel, mit Enter brichst du auf, und Pos1 zeigt die ganze Karte.
 
 ### Eine Landkarte bauen
 
-Eine eigene Kampagne kann ihre Karten auf eine Landkarte wie diese legen: Gebaut wird sie im Reiter **Karte** des Kampagneneditors. Jeder Ort auf der Landkarte ist eine Karte, gesetzt dorthin, wo er auf dem Blatt liegt, mit den Orten, auf die er wartet, und wie viele davon gewonnen sein müssen (alle, wenn du nicht weniger verlangst). Gib ihm die Minuten, die die Einsatzbesprechung schätzt, und auf Wunsch eine einmalige Belohnung für die nächste Karte (Handelszuschuss, Baurabatt oder Geleitvorräte, jeweils mit einem Betrag). Zeichne die Tintenlinien zwischen den Orten, markiere den letzten und wähle das Kartenbild: die Grenzlande der Demo oder ein PNG- oder JPG-Bild in der Kampagne (höchstens 8192 Pixel je Seite und 16 Millionen insgesamt; sonst schlichtes Pergament). **Route prüfen** zeichnet eine Vorschau. Der eine Ort, der auf nichts wartet, ist der Start; die Landkarte muss in irgendeiner Reihenfolge bis zum Ende spielbar sein, und der Workshop verlangt, dass jeder Ort eine Karte derselben Kampagne oder einer Kampagne des Spiels ist.
+Die Level deiner eigenen Kampagne legst du im Kampagneneditor im Tab **Karte** auf eine solche Karte.
+
+- Jeder Ort auf der Karte ist ein Level. Lege fest, wo er liegt, auf welche Orte er wartet und wie viele davon gewonnen sein müssen (alle, wenn du nicht weniger verlangst).
+- Trage die Minuten ein, die das Briefing zeigt. Du kannst eine einmalige Belohnung für das nächste Level dazugeben: Handelszuschuss, Baurabatt oder Geleitvorräte, jeweils mit einem Betrag.
+- Ziehe Linien zwischen den Orten und markiere den letzten.
+- Wähle das Kartenbild: das Grenzland der Demo oder ein PNG- oder JPG-Bild in der Kampagne (höchstens 8192 Pixel je Seite und 16 Millionen insgesamt). Ohne Bild bekommst du leeres Pergament.
+- Der eine Ort, der auf keinen anderen wartet, ist der Start. Es muss eine Reihenfolge geben, die das Ende erreicht.
+- **Route prüfen** zeichnet eine Vorschau.
+- Für den Workshop muss jeder Ort ein Level derselben Kampagne sein oder eins, das zum Spiel gehört.
 
 ### Die Levelkarte einer Kampagne
 
-Jede Kampagne wird auf Pergament gewählt. Ihre Level werden im Reiter **Levelkarte** des Kampagneneditors gesetzt: Hake *Level auf einer eigenen Karte platzieren (andernfalls reihen sie sich entlang einer Pergamentstraße auf)* an, setze jedes Level dorthin, wo es auf dem Blatt liegt, zeichne die Tintenlinien zwischen zwei Leveln und wähle das Kartenbild (eines des Spiels oder ein PNG- oder JPG-Bild in der Kampagne, mit denselben Grenzen wie bei einer Expeditionskarte). Ohne Levelkarte, oder für ein Level, das sie auslässt, stehen die Level entlang eines Weges auf schlichtem Pergament, verbunden durch die Level, auf die jedes wartet, oder der Reihe nach in einer Kampagne, die in Reihenfolge gespielt wird. Ob ein Level offen ist, bestimmen weiterhin die Level, auf die es wartet. Eine Expeditionsroute setzt ihre Karten genauso, mit einem Kartenbild und einem Ort für jeden Schritt; eine Route ohne sie wird nach ihren Schritten angeordnet.
+Die Level jeder Kampagne wählt man auf Pergament. Ihren Platz bestimmst du im Kampagneneditor im Tab **Levelkarte**.
+
+- Hake *Level auf einer eigenen Karte platzieren* an und lege jedes Level dorthin, wo du es haben willst. Ziehe Linien zwischen den Leveln und wähle das Kartenbild: eins aus dem Spiel oder ein eigenes mit denselben Grenzen wie oben.
+- Level, die du nicht platzierst, liegen an einer Straße auf leerem Pergament. Linien verbinden jedes Level mit denen, auf die es wartet. In einer Kampagne mit fester Reihenfolge folgen sie aufeinander.
+- Ein Level öffnet sich, wenn die Level gewonnen sind, auf die es wartet, egal wo es auf der Karte liegt.
+- Eine Expeditionsroute platzierst du genauso, mit einem Kartenbild und einem Ort für jede Station. Ohne beides wird sie Station für Station aufgereiht.
 
 ### Eine Route bauen
 
-Eine Kampagne wird im Reiter **Expeditionsroute** des Kampagneneditors zur Expedition: Hake *Level dieser Kampagne als Expeditionsroute spielen* an, weise jedem Knoten ein Level der Kampagne und das Gold zu, das er dem nächsten Knoten mitgibt (0 bis 2000), liste die Wege von einem Knoten zum nächsten auf und wähle dann Start und Ende. **Route prüfen** sagt dir, wie viele Routen sich daraus ergeben und wie viele Knoten jede hat. Die Prüfungen des Workshops verlangen, dass jeder Knoten auf ein Level derselben Kampagne oder einer Kampagne des Spiels zeigt. Ein Spieltest kann die Route von ihrem Start an spielen.
+Im Kampagneneditor machst du im Tab **Expeditionsroute** aus einer Kampagne eine Expedition.
 
-Eine Route muss vom Start aus das Ende erreichen und darf keine Schleife haben; jeder Knoten muss auf irgendeiner Route liegen, und alle Routen müssen gleich lang sein. Eine Route, deren Level nicht installiert ist oder die etwas braucht, das diese Ausgabe des Spiels nicht hat (Relikte oder die Lagererweiterung der Goblins), steht trotzdem samt Grund auf dem Expeditionsbildschirm, kann aber nicht gestartet werden. Die Auslöser eines Levels können sich nach dem bisherigen Lauf richten (die Bedingungen `expedition_won` und `expedition_lacks`, die jeweils einen Knoten nennen), und die Ziele *Ruinenarbeit abschließen* und *Feindliche Versorgung kappen* (eine Anzahl feindlicher Nachschubboten getötet, bevor sie abliefern, oder jedes Lager geschleift, das sie losschickt) geben einem Knoten ein Ziel.
+- Hake *Level dieser Kampagne als Expeditionsroute spielen* an.
+- Gib jedem Knoten ein Level der Kampagne und das Gold, das er dem nächsten Knoten bringt (0 bis 2000).
+- Trage die Wege von einem Knoten zum nächsten ein, dann wähle Start und Ende.
+- **Route prüfen** sagt, wie viele Routen es gibt und wie viele Knoten jede hat. Ein Testspiel kann die Route von Anfang an spielen.
 
-## Antikes Leuchtfeuer
+Für die Route gelten diese Regeln:
 
-Auf Karten mit einem antiken Leuchtfeuer zeigt die Auswahl des entdeckten Orts Kosten, Frist und Optionen in den Details. Eine Bautruppe oder ein Baumeister muss zur Reparatur vor Ort sein; auf halbem Weg wartet die Arbeit auf Zusatzmittel oder Rückzug. Der Abschluss warnt vor entdeckten Feinden innerhalb von 20 Feldern. Zur Bergung muss ein Held die Erkundungsflagge freiwillig annehmen, ankommen und arbeiten; Schatzkammer und Arbeiter werden einmal bezahlt. Ignorieren startet keine Frist; Rückzug erstattet nur ungenutzte Mittel. Die Ruine rekrutiert nicht und verbessert keine Flaggen. Wer die Stufe verlässt, gibt angenommene Arbeit an einem Relikt auf und erhält die nicht ausgegebenen Mittel zurück, wie bei einem Rückzug; die Wirkungen eines Relikts bleiben bei seiner Karte, und nur was der Feldzug mitnimmt (Gold, Helden, Forschung), geht zur nächsten Stufe über.
+- Das Ende ist vom Start aus erreichbar, ohne Schleife.
+- Jeder Knoten liegt auf einer Route, und alle Routen sind gleich lang.
+- Für den Workshop muss jeder Knoten ein Level derselben Kampagne sein oder eins, das zum Spiel gehört.
 
-## Optionale Goblin-Versorgung
+Ist ein Level nicht installiert oder braucht es etwas, das deine Version des Spiels nicht hat (Relikte oder Goblin-Vorposten), steht die Route mit dem Grund auf der Expeditionsseite, aber du kannst sie nicht starten.
 
-Eine Karte oder ein Kampagnenlevel kann die Lagererweiterung der Goblins für bis zu vier ihrer Goblinzelte einschalten. Ein Transporteur muss ankommen und ein lebender Arbeiter den Außenposten vor Ort bauen. Konvois, Begleiter, Verteidiger und Überfälle teilen ein endliches Budget: höchstens vier Runden und 64 neue Einheiten je Quelle. Ein verlorener Außenposten verzögert und schwächt nicht gestartete Überfälle; das zerstörte Hauptlager stoppt die Produktion, lässt Überlebende und optionale Außenposten bestehen. Außenposten erhöhen die Pflichtziele für Hauptlager nicht. Ohne Pläne gilt der alte Zeitplan. Transporteure tragen eigene Kisten und haben eigene Animationen und Klänge; sie erscheinen nur in zugewiesenen Konvois. Nach der Erkundung lässt sich ein Kopfgeld auf den beweglichen Transporteur setzen. Sein Tod vernichtet diese Ladung und verzögert die Produktion; überlebende Begleiter bleiben im Kampf. Ladung und Kopfgeld werden jeweils einmal abgerechnet; beim Abbruch gelten die üblichen Erstattungen. Außenposten zeigen eigene Baugerüste, fertige Versorgungsvordächer und Trümmer. Ein lebender Arbeiter baut den angreifbaren Standort; unfertige Bauten erzeugen keine neuen Verteidiger. Die Zerstörung verzögert nicht gestartete Angriffe und verlegt ihre Sammlung zum Hauptlager. Dessen Zerstörung stoppt die Produktion, lässt Überlebende und verwaiste Außenposten bestehen. Jede Quelle behält höchstens eine dekorative Ruine ohne Verteidiger oder zusätzliche Siegziele.
+Zwei Dinge können ein Level mit der Route verbinden:
 
-Das Formular Lagererweiterung gilt für Karten und Kampagnen: bis zu vier Goblinzelte, Schutz-, Vorbereitungs-, Liefer-, Bau-, Sammel- und Wartezeiten, Runden, gemeinsames Einheitenbudget, Begleiter und acht Sperrrechtecke je Quelle. Zeiten sind Spielsekunden in Schritten von 0,2. Übernehmen ändert den Entwurf; Abbrechen behält die Werte. Leere Kartenquellen deaktivieren die Erweiterung. Die ausdrückliche Level-Deaktivierung überschreibt die Karte; sonst erbt eine leere Levelliste deren Einstellungen. Doppelte oder fehlende Quellen und Gebiete außerhalb der Karte werden vor dem Speichern abgewiesen.
+- Die Auslöserbedingungen `expedition_won` und `expedition_lacks` nennen je einen Knoten und prüfen, ob er in dieser Expedition gewonnen ist.
+- Die Ziele *Ruinenarbeit abschließen* und *Feindliche Versorgung kappen* geben einem Knoten eine Aufgabe. Die Versorgung ist gekappt, wenn genug Kuriere vor der Lieferung getötet sind oder jedes Lager zerstört ist, das sie schickt.
 
-Das gemeinsame Außenpostenlimit der Karte ist von eins bis vier einstellbar. Ein Konvoi für einen neuen Standort reserviert vor Abreise einen Platz; bei voller Belegung warten andere Quellen ohne neue Einheiten oder angesammelte Überfälle. Ein lebender verwaister Außenposten belegt seinen Platz bis zur Zerstörung.
+## Reliktorte
 
-Die feindlichen Versorgungsinformationen zeigen nur beobachtete Wegpunkte und Standorte. Produktion, Gesundheit, Schatz und Verteidiger des Hauptlagers, Baustufe/Fortschritt und Konvoipositionen haben getrennte Beobachtungszeiten. Außerhalb der Sicht bleibt der letzte Wert; verborgener Bau oder Abriss ändert das bekannte Bild nicht. Erneute Erkundung aktualisiert es. Wege speichern höchstens sechzehn beobachtete Punkte. Hinweise bleiben nach Laden einmalig; das Briefing erklärt die vier Strategien gegen ein endliches Budget.
+Ein Reliktort ist eine alte Ruine in der Wildnis. Klicke einen an, den du entdeckt hast, um Möglichkeiten, Kosten, Belohnungen und Frist zu sehen. Das Spiel läuft weiter, während du dich entscheidest.
 
-Im freien Spiel ist eine endliche Goblinzelt-Erweiterung optional und zunächst eingeschaltet. Gemischte oder Goblin-Spiele reservieren einen der gewählten Lagerplätze für ein Zelt und binden höchstens vier vorhandene Zelte ein; die Gesamtzahl bleibt gleich. Andere Völker erhalten keine künstliche Quelle. Kampagnen nutzen die Einstellungen des Autors.
+- Du zahlst erst, wenn du dich entscheidest. Einen Ort in Ruhe zu lassen kostet nichts und startet keine Frist.
+- Du kannst dich jederzeit von der Arbeit zurückziehen und bekommst zurück, was nicht ausgegeben ist.
+- Ziehst du dich zurück oder scheitert die Arbeit, wird der Ort wieder von vorn angeboten, solange er steht. Du kannst dasselbe oder etwas anderes wählen, bis eins geschafft ist.
+- Monster greifen Reliktorte nicht an, auch die Wachen des Ortes nicht.
+- Verlässt du das Level, gibst du nicht fertige Arbeit auf und bekommst das nicht ausgegebene Gold zurück. Was ein Relikt bewirkt, bleibt auf seiner Karte.
+- In der Chronik stehen unter **Optional** die Orte, die du gefunden hast, mit deiner Wahl, dem Fortschritt und der restlichen Zeit. **Ort anzeigen** bringt dich hin.
+- Steht die Arbeit still, erfährst du den Grund: Kein Held nimmt sie an, Monster sind in der Nähe, der Bautrupp hat vorher anderes zu tun, oder Wasser, Klippen oder Gebäude sind im Weg.
 
-Gerüst, Depot und Ruine haben eigene Silhouetten und bewegten Stoff; reduzierte Bewegung hält ihn still. Der Kurier hämmert nur bei tatsächlichem Baufortschritt. Sichtung von Konvoi, Baustelle, Fertigstellung und Ruine hat eigene Symbole und Töne. Verborgene Änderungen und Laden wiederholen keine Meldung. Kleine Autorenformulare und Informationen sind scrollbar, das Informationsfeld auch per Tastatur.
+Im Sandkasten-Modus stellst du mit **Reliktorte** ein, wie viele es auf der Karte gibt. 0 heißt keine. Sie liegen 21–80 Felder von der Burg entfernt.
 
-Transportboten warten bis zu 10 Sekunden, bis bewegliche Einheiten die Fläche eines neuen Außenpostens verlassen, nie über die Lieferfrist hinaus; danach liefern sie trotzdem, und wer noch dort steht, wird auf das nächste freie Feld versetzt. Boten und Begleiter halten außerhalb der geplanten Fläche.
+Unten stehen die Standardwerte. Wer ein Level baut, kann sie ändern. Sieh deshalb im Fenster des Ortes nach.
 
-Nach der Bergung an einem alten Signalfeuer bauen Bautrupps es nicht kostenlos wieder auf; Bergung und Reparatur schließen einander aus.
+### Antikes Leuchtfeuer
 
-Monster lassen den Ort eines Relikts in Ruhe, auch seine eigenen Wachen: Sie greifen ihn nicht an und nehmen ihn nicht ins Visier. Nur deine Leute arbeiten dort.
+- **Reparatur finanzieren**: Der Bautrupp oder ein Baumeister muss vor Ort sein. Auf halbem Weg steht die Arbeit still, bis du mehr zahlst oder dich zurückziehst. Ist sie fertig, warnt dich das Leuchtfeuer vor entdeckten Feinden im Umkreis von 20 Feldern.
+- **Schatz bergen**: Ein Held muss die Erkundungsflagge annehmen, hingehen und arbeiten. Schatzkammer und Held werden je einmal bezahlt. Danach kannst du das Leuchtfeuer nicht mehr reparieren.
 
-Ein Relikt ist keine einmalige Wahl. Von angenommener Arbeit kannst du dich jederzeit zurückziehen, und was noch nicht ausgegeben ist, kommt zurück; danach wird der Ort, wie nach gescheiterter Arbeit, wieder ganz von vorn angeboten, solange er steht, sodass du denselben Zweig oder einen anderen wählen kannst, bis einer vollendet ist. *Unberührt lassen* heißt nur: jetzt nicht.
+### Versiegelte Gruft
 
-**Verliese.** Auf der Karte jedes Levels (eines freien Spiels, der Kampagnen und Herausforderungen, des Tutorials, einer eigenen Karte) liegen ein oder zwei Verlieseingänge draußen in der Wildnis; eine Karte, auf die ihr Autor eigene gesetzt hat, behält diese. Wie jede alte Stätte in der Wildnis erscheint ein Eingang erst auf der Karte, wenn das Königreich ihn gesehen hat, und vorher kann niemand hinabgeschickt werden. Eingänge liegen weit von der Stadt entfernt, nichts kann sie beschädigen, und einer gehört niemandem, bis das Königreich ihn findet; dann gehört er dem Königreich. Nichts greift sie an, und sie gehören niemandem. Ihre Treppen führen hinab in eine einzige Unterwelt unter der ganzen Karte: Höhlen, durch Tunnel verbunden, die Monster, die dort hausen, und ihre Unterschlüpfe, Truhen und in der tiefsten Höhle der Wächter der Tiefe. Wähle einen Eingang aus, hake einen bis vier deiner Helden an, und noch bevor du sie losschickst, zeigt das Feld die Stärke der Gruppe neben den Lebenspunkten und Hieben des Wächters; eine weitere Gruppe kann folgen, während eine unten ist. Die Helden gehen zum Eingang und steigen hinab. Unter der Erde kämpfen sie sich Höhle um Höhle zum Wächter vor, nach denselben Regeln wie oben (ihr Angriff, ihre Verteidigung, ihr Ausweichen und ihre Tränke), und nehmen mit, was die Truhen enthalten; vor einem Kampf, den sie verlieren würden, kehren sie zur nächsten Treppe um, ebenso, sobald einer von ihnen schwer verwundet ist und nichts mehr zu trinken hat. Wer unten fällt, ist verloren (ein Todesabwehrring rettet seinen Träger trotzdem einmal). Was eine Gruppe tötet, bleibt tot, und was sie öffnet, bleibt offen, also kommt die nächste Gruppe weiter, und je tiefer die Truhen liegen, desto Feineres enthalten sie, bis hin zum Schatz des Wächters selbst. Die Gruppe kommt mit ihrer Beute wieder herauf und bringt Ausrüstung mit, die keine Schmiede verkauft (die *Uralte Klinge* oder den *Panzer des Gruftwächters*, zwei Stufen über dem Besten der Schmiede; das *Hügelgrab-Amulett*, 60 Lebenspunkte mehr), und Dinge zum Gebrauch wie *Foliant der Einsicht* (sofort eine Stufe) oder *Trunk der Erneuerung* (wieder ganz heil, der Trankgürtel voll). Die Beute wartet auf der Seite **Beutekammer** der Berichte, bis du sie einem Helden gibst; ein Held trägt nur ein Stück Verliesausrüstung, und ein neues schickt das alte in die Beutekammer zurück. Helden unter der Erde bleiben in der Heldenliste, als „Unter der Erde“ vermerkt und mit der Gesundheit, die sie dort unten haben; wer einen davon in der Liste wählt, sieht die Karte zur Treppe springen, die er hinabgestiegen ist. Die Schaltfläche „Unter Tage“ in der oberen Leiste (Z) schaltet die Karte auf den Untergrund selbst und zurück: Dort sind die Höhlen gezeichnet, die das Königreich gesehen hat, dunkel bis auf die Fackeln der Helden und das Licht an den Treppen, mit den Monstern und den Gruppen, die gegen sie kämpfen; unter Tage wird nichts gebaut. Während du zusiehst, spielen die Helden dort es selbst aus: Sie ziehen mit ihrer Gruppe von Höhle zu Höhle, kämpfen gegen alles, was ihnen begegnet, öffnen die Truhen für ihre Funde und ziehen sich zur Treppe zurück, wenn die Gruppe nicht mehr kann. Unter Tage kannst du in Höhlen, die das Königreich gesehen hat, Erkundungs- und Jagdaufträge aushängen und die königlichen Zauber wirken, die sofort wirken (nicht die anhaltenden und nicht das Erkunden): Gruppen unter Tage gehen zuerst zu den Aufträgen, dann zum Wächter der Tiefe, und Helden oben steigen aus eigenem Antrieb für einen Auftrag hinab. Jede Treppe ist unter Tage auch ein Ausgang: Ein Held, der flieht oder heim will, läuft zur nächsten und steigt allein hinauf, die Gruppe zieht ohne ihn weiter. Je tiefer es hinabgeht, desto fremder wird die Unterwelt: Nahe den Treppen liegen moosbewachsene Pilzhöhlen, in der Mitte Kristallgrotten aus hellem Stein und ganz unten der Abgrund aus schwarzem Basalt. In den Pilzhöhlen gibt es Tümpel, in den Kristallgrotten Seen; durch seichtes Wasser waten Helden langsam, tiefes Wasser kann niemand durchqueren, aber kein See versperrt den Weg weiter. Eine Gruppe zieht erst weiter, wenn alle ihre Helden in der Höhle sind: Wer zuerst ankommt, wartet auf die anderen. Jede Treppe mündet unten in eine weite Halle mit breiten Tunneln hinaus, sodass ihr Ausgang nie im Weg steht. Ein Hospitaliter, der mit einer Gruppe geht, gibt der ganzen Gruppe Halt, sich selbst eingeschlossen: Ihr Mut steigt um 50, solange er noch 30 % seiner Gesundheit hat, sodass eine Gruppe mit ihrem Heiler nicht bei der ersten Wunde auseinanderläuft. Beim Aussenden wählst du auch die Schicht, die die Gruppe erkundet: ganz hinab bis zum Wächter oder eine einzelne Schicht (Pilzhöhlen, Kristallgrotten oder der Abgrund), deren Höhlen sie alle durchquert, bevor sie wieder heraufkommt. Beim ersten Mal steigt sie zu Fuß bis dorthin hinab; waren schon Gruppen des Königreichs dort, beginnen spätere direkt in dieser Schicht. Die Heldenliste lässt sich nach Stärke, Stufe, Klasse, Name oder Gesundheit sortieren, und eine weitere Gruppe kann aufbrechen, während sich eine noch am Eingang sammelt. Jede Schicht hat in ihren Höhlen eigenen Wuchs und eigenes Gestein (leuchtende Pilze und Moos, Kristallbüschel und Stalagmiten, Obsidianspitzen, Feuerrisse und alte Knochen), und was leuchtet, erhellt die Dunkelheit um sich. Die Monster dort unten gibt es nur unter der Erde, nie oben: Höhlenkriecher, Sporenwanderer und Myzel-Schamanen in den Pilzhöhlen; Kristallgolems, Tiefenlauerer am Wasser und Splitterirrlichter in den Kristallgrotten; blinde Pirscher, Magmawürmlinge und Abgrundgrauen im Abgrund; und in der tiefsten Höhle der Wächter der Tiefe, der den Boden spaltet und Pirscher herbeiruft. Jede Schicht hat ihren eigenen Hort: ein Sporenbeet, eine Kristallhöhlung und einen Abgrundspalt.
+- **Siegel verstärken**: Zahle mehr, wenn die Arbeit es verlangt. Dann fallen die nächsten 2 geplanten Überfälle des Lagers aus, zu dem die Gruft gehört (Friedhof oder Untotenborg). Dieses Lager muss noch stehen. Seine Wachen, umherziehende Monster und andere Lager machen weiter wie immer.
+- **Forschung finanzieren**: Schaltet einmal „Arkane Affinität“ frei. Kannst du sie nicht bekommen oder hast du sie schon, bekommst du stattdessen 80 Gold. Du brauchst einen Magierturm und die übliche frühere Forschung. Auf halbem Weg steht die Arbeit still, bis du mehr zahlst oder dich zurückziehst.
+- **Gruft öffnen**: Bringt einmal 240 Gold, wenn Helden die Gruft erkundet und 3 Skelettwachen besiegt haben. Mit der Zahlung öffnet sich die Gruft. Wachen, die noch leben, bleiben dort, wenn du dich zurückziehst oder die Zeit abläuft.
+
+### Verlorene Station
+
+Du kannst die Station wieder aufbauen oder den Überlebenden retten, nicht beides.
+
+- **Versorgung wiederaufbauen**: Helden können dort insgesamt 6 Vorräte der Stufe eins zu den üblichen Preisen kaufen: Heilung, Tränke oder Reagenzien. Die Station bringt kein regelmäßiges Einkommen und lässt sich nicht ausbauen.
+- **Überlebenden begleiten**: Helden, die sich melden, müssen den Überlebenden sicher zur Burg bringen. Du bekommst 120 Gold. Außerdem tritt er mit einer Chance von 75 % als Waldläufer bei. Das steht schon fest, wenn du zahlst. Dafür müssen Level und Burgpfad Waldläufer erlauben, und eine fertige Waldläuferhütte muss Platz haben, wenn sie ankommen. Sonst tritt er auch später nicht bei.
+
+### Relikte platzieren
+
+Karten und Kampagnenlevel benutzen denselben Relikt-Editor.
+
+- Lege bis zu zwei Orte fest, mit Möglichkeiten, Kosten, Belohnungen, Arbeit und Fristen.
+- Ein Level ohne eigene Relikte benutzt die der Karte. Ein Level kann die Relikte der Karte auch ausschalten.
+- **Übernehmen** prüft die Orte. „Abbrechen“ behält deinen Entwurf.
+- Entfernst du alle Relikte einer Karte und speicherst, sind sie weg.
+
+## Goblin-Vorposten
+
+Goblinlager können Vorräte schicken, damit Vorposten bauen und dich von dort überfallen. Auf einer Karte tun das bis zu vier Lager. Die anderen machen Überfälle wie immer, und andere Feindvölker bauen keine Vorposten.
+
+- Kuriere tragen mit Begleitern Kisten zum Bauplatz. Der Bau beginnt erst, wenn die Vorräte da sind, und ein lebender Arbeiter muss ihn machen.
+- Jedes Lager hat eine Grenze: höchstens vier Runden und zusammen 64 neue Einheiten für Konvois, Begleiter, Verteidiger und Überfälle.
+- Setze einen Tötungsauftrag auf einen Kurier. Stirbt er, ist seine Ladung verloren, und die nächste seines Lagers kommt später. Die Begleiter kämpfen weiter.
+- Du kannst einen Vorposten schon im Bau angreifen. Eigene Verteidiger hat er erst, wenn er fertig ist.
+- Zerstörst du einen Vorposten, kommen Überfälle, die noch nicht losgezogen sind, später und schwächer. Sie sammeln sich wieder am Hauptlager.
+- Zerstörst du das Hauptlager, kommen keine neuen Einheiten. Einheiten und Vorposten, die schon da sind, bleiben.
+- Vorposten zählen nicht zu den Siegzielen eines Levels.
+- Auf eine Karte passen ein bis vier Vorposten gleichzeitig. Ist sie voll, warten die anderen Lager und schicken nichts. Ein Vorposten ohne Hauptlager belegt seinen Platz, bis du ihn zerstörst.
+
+Die Kartenebene **Feindlicher Nachschub** zeigt die Konvois, Wege und Orte, die du gesehen hast, und wann das war. Außer Sicht ändert sie sich nicht. Erkunde noch einmal, um sie zu aktualisieren. Ein Weg merkt sich bis zu sechzehn Punkte.
+
+Spielst du im Sandkasten-Modus gegen gemischte Feinde oder Goblins, ist eins der gewählten Lager immer ein Goblinlager. Die Zahl der Lager bleibt gleich.
+
+### Vorposten einrichten
+
+Karten- und Kampagneneditor haben dasselbe Formular **Lagererweiterung**.
+
+- Wähle bis zu vier Goblinlager, die auf der Karte stehen.
+- Stelle die Zeiten für Schutz, Vorbereitung, Lieferung, Bau, Sammeln und Warten ein, in Spielsekunden und Schritten von 0,2.
+- Stelle Runden, Einheitengrenze, Begleiter und das Vorpostenlimit der Karte (eins bis vier) ein.
+- Markiere je Lager bis zu acht Gebiete, in denen es nicht bauen darf.
+- Entferne die Lager der Karte, um Vorposten auszuschalten. Ein Level mit leerer Liste benutzt die Einstellungen der Karte, außer du schaltest sie für dieses Level aus.
+- Fehlende oder doppelte Lager und Gebiete außerhalb der Karte verhindern das Speichern.
+
+## Verliese
+
+Jede Karte hat ein oder zwei Eingänge zum Verlies in der Wildnis, weit weg von der Stadt. Hat der Autor einer Karte selbst Eingänge platziert, gibt es nur diese. Alle führen in dasselbe Gebiet unter der ganzen Karte.
+
+Ein Eingang erscheint auf der Karte, sobald dein Königreich ihn gesehen hat. Vorher kannst du keine Gruppe schicken. Beschädigen kann einen Eingang nichts.
+
+### Eine Gruppe losschicken
+
+- Klicke auf einen Eingang und hake einen bis vier Helden an. Du siehst die Stärke der Gruppe neben LP und Schaden des Wächters.
+- Wähle, wie weit sie gehen: bis ganz nach unten zum Wächter oder nur eine Ebene. In einer Ebene gehen sie durch jede Höhle und kommen dann wieder hoch.
+- Die erste Gruppe geht zu Fuß bis zu einer Ebene. Waren deine Helden schon dort, beginnen spätere Gruppen gleich in dieser Ebene.
+- Du kannst eine weitere Gruppe schicken, während sich eine am Eingang sammelt oder schon unten ist.
+- Unten kämpfen Helden wie oben. Eine Gruppe geht weiter, wenn alle in der Höhle angekommen sind.
+- Sie kehren zur nächsten Treppe um, bevor sie einen Kampf verlieren würden oder wenn jemand schwer verletzt ist und keine Tränke mehr hat.
+- Ein Held, der flieht oder nach Hause will, geht allein die nächste Treppe hoch. Die anderen gehen weiter.
+- Wer unten stirbt, ist für immer weg. Ein Todesschutz rettet seinen Träger einmal.
+- Getötete Monster bleiben tot und Truhen offen. So kommt die nächste Gruppe weiter. In tieferen Truhen liegen bessere Dinge, und die besten hat der Wächter.
+- Ein Hospitaliter gibt der ganzen Gruppe 50 Mut, solange er selbst mindestens 30 % LP hat. Dann läuft die Gruppe nicht bei der ersten Wunde auseinander.
+
+Was eine Gruppe mitbringt, wartet in der **Beutekammer**, bis du es einem Helden gibst. Legt ein Held etwas Neues an, kommt das alte Stück zurück in die Beutekammer. In der Tabelle unten steht jeder Gegenstand.
+
+### Unter Tage
+
+Mit **Unter Tage** (Z) oben in der Leiste schaltest du die Karte auf den Untergrund um und wieder zurück. Du siehst die Höhlen, die dein Königreich gesehen hat, und die Kämpfe darin.
+
+- Bauen kannst du dort nicht.
+- Setze Erkundungs- und Tötungsflaggen in Höhlen, die du gesehen hast. Gruppen unten gehen zuerst zu einer Flagge, dann zum Wächter. Auch Helden von oben gehen manchmal von selbst dafür hinunter.
+- Königliche Zauber, die sofort wirken, kannst du dort einsetzen. Zauber, die länger dauern, und „Aufklärung“ gehen dort nicht.
+- Helden unten bleiben im Verzeichnis der Helden, mit dem Vermerk „unter Tage“ und ihren aktuellen LP. Wähle einen, um zu sehen, über welche Treppe er hinuntergegangen ist.
+- Flaches Wasser macht Helden langsamer. Über tiefes Wasser kommt niemand, aber ein See versperrt nie den Weg.
+
+| Ebene | Wie es dort ist | Monster | Lager |
+|---|---|---|---|
+| **Pilzhöhlen** | Nahe der Treppe: Moos, leuchtende Pilze und flache Tümpel | Höhlenkriecher, Sporenwanderer, Myzel-Schamane | Sporenbeet |
+| **Kristallgrotten** | In der Mitte: heller Kristall, Tropfsteine und Seen | Kristallgolem, Splitterirrlicht und am Wasser Tiefenlauerer | Kristallhöhlung |
+| **Der Abgrund** | Ganz unten: schwarzer Basalt, Obsidianspitzen und Feuerspalten | Blinder Pirscher, Magmawürmling, Abgrundgrauen | Abgrundspalt |
+
+Der Wächter der Tiefe lebt in der tiefsten Höhle. Er lässt den Boden aufbrechen und ruft Blinde Pirscher. Keins dieser Monster lebt oben.
 
 <!-- items:begin (written by tools/item_docs.py from the game's data; do not edit) -->
-Jeder Gegenstand des Spiels, aus seinen Daten geschrieben. Gegenstände warten in der Beutekammer, bis du sie einem Helden gibst: Ein Held trägt eine Waffe, eine Rüstung und einen Talisman, ein Verbrauchsgegenstand wird beim Geben verbraucht. Was du nicht brauchst, verkaufst du für Gold; eine volle Beutekammer verkauft, was neu hereinkommt.
+Gegenstände bleiben in der Beutekammer, bis du sie einem Helden gibst. Jeder Held trägt eine Waffe, eine Rüstung und einen Talisman. Verbrauchsgegenstände wirken sofort und sind dann weg. Was du nicht brauchst, kannst du verkaufen. Ist die Beutekammer voll, wird Neues automatisch verkauft.
 
 | Gegenstand | Stufe | Platz | Fundort | Wirkung |
 |---|---|---|---|---|
-| **Rostiges Krummschwert** | 1 | Waffe | Monster | +1 Waffenstufen (stapelt mit Schmiede-Aufwertungen) |
-| **Knochenknüppel** | 1 | Waffe | Monster | +1 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+4 % kritische Trefferchance |
-| **Goblinstecher** | 1 | Waffe | Monster | +1 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>5 % Chance auf Doppelschlag |
-| **Gepolstertes Wams** | 1 | Rüstung | Monster | +1 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen) |
-| **Fellweste** | 1 | Rüstung | Monster | +1 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+15 max. LP, solange ausgerüstet |
-| **Hasenpfote** | 1 | Schmuckstück | Monster | +15 % Gold aus Truhen und von erlegten Monstern |
+| **Rostiges Krummschwert** | 1 | Waffe | Monster | +1 Waffenstufen (zusätzlich zur Schmiede) |
+| **Knochenknüppel** | 1 | Waffe | Monster | +1 Waffenstufen (zusätzlich zur Schmiede)<br>+4 % kritische Trefferchance |
+| **Goblinstecher** | 1 | Waffe | Monster | +1 Waffenstufen (zusätzlich zur Schmiede)<br>5 % Chance, zweimal zu treffen |
+| **Gepolstertes Wams** | 1 | Rüstung | Monster | +1 Rüstungsstufen (zusätzlich zur Schmiede) |
+| **Fellweste** | 1 | Rüstung | Monster | +1 Rüstungsstufen (zusätzlich zur Schmiede)<br>+15 max. LP, solange ausgerüstet |
+| **Hasenpfote** | 1 | Schmuckstück | Monster | +15 % Gold aus Truhen und von Monstern |
 | **Knochenfetisch** | 1 | Schmuckstück | Monster | +20 max. LP, solange ausgerüstet |
-| **Schleimperle** | 1 | Schmuckstück | Monster | Stellt alle 5 s 2 LP wieder her |
-| **Heilsalbe** | 1 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Monster | Stellt sofort 50 % der max. LP wieder her |
-| **Trankbündel** | 1 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Monster, Lager | +2 mitgeführte Tränke |
-| **Eisenhutmesser** | 2 | Waffe | Monster, Lager | +1 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+8 % kritische Trefferchance |
-| **Banditensäbel** | 2 | Waffe | Monster, Lager | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen) |
-| **Gezackter Speer** | 2 | Waffe | Lager | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>6 % Chance auf Doppelschlag |
-| **Genieteter Kettenpanzer** | 2 | Rüstung | Monster, Lager | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen) |
-| **Dornhautkürass** | 2 | Rüstung | Lager | +1 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>Wirft 15 % erlittenen Nahkampfschaden auf Angreifer zurück |
-| **Windläuferstiefel** | 2 | Schmuckstück | Monster, Lager | Bewegt sich schneller in unwegsamem Gelände (+1) |
+| **Schleimperle** | 1 | Schmuckstück | Monster | Heilt alle 5 s 2 LP |
+| **Heilsalbe** | 1 | Verbrauchsgegenstand (wirkt sofort) | Monster | Heilt sofort 50 % der max. LP |
+| **Trankbündel** | 1 | Verbrauchsgegenstand (wirkt sofort) | Monster, Lager | +2 mitgeführte Tränke |
+| **Eisenhutmesser** | 2 | Waffe | Monster, Lager | +1 Waffenstufen (zusätzlich zur Schmiede)<br>+8 % kritische Trefferchance |
+| **Banditensäbel** | 2 | Waffe | Monster, Lager | +2 Waffenstufen (zusätzlich zur Schmiede) |
+| **Gezackter Speer** | 2 | Waffe | Lager | +2 Waffenstufen (zusätzlich zur Schmiede)<br>6 % Chance, zweimal zu treffen |
+| **Genieteter Kettenpanzer** | 2 | Rüstung | Monster, Lager | +2 Rüstungsstufen (zusätzlich zur Schmiede) |
+| **Dornhautkürass** | 2 | Rüstung | Lager | +1 Rüstungsstufen (zusätzlich zur Schmiede)<br>Wirft 15 % des Nahkampfschadens auf den Angreifer zurück |
+| **Windläuferstiefel** | 2 | Schmuckstück | Monster, Lager | Schneller in schwierigem Gelände (+1) |
 | **Falkenaugen-Anhänger** | 2 | Schmuckstück | Lager | +6 % kritische Trefferchance |
-| **Siegelring des Händlers** | 2 | Schmuckstück | Lager | +30 % Gold aus Truhen und von erlegten Monstern |
-| **Tagebuch des Veteranen** | 2 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager | Gewährt 50 % der EP bis zur nächsten Stufe |
-| **Fibel des Raufbolds** | 2 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Monster, Lager | Lehrt dauerhaft: Wuchtschläge<br>+4 Angriff |
-| **Handbuch der Eisenhaut** | 2 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager | Lehrt dauerhaft: Eisenhaut<br>+4 Verteidigung |
-| **Traktat des Jägers** | 2 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Monster, Lager | Lehrt dauerhaft: Scharfblick<br>+6 % kritische Trefferchance |
-| **Ork-Kriegshammer** | 3 | Waffe | Lager | +3 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>-5 % Ausweichchance (schwer) |
-| **Vampirdolch** | 3 | Waffe | Lager, Verliese | +1 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>Stellt LP in Höhe von 12 % des verursachten Schadens wieder her |
-| **Glutklinge** | 3 | Waffe | Lager, Verliese | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+10 % kritische Trefferchance |
-| **Zwergische Runenaxt** | 3 | Waffe | Zwergenessen | +3 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+4 % kritische Trefferchance |
-| **Zwergischer Kriegshammer** | 3 | Waffe | Zwergenessen | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>8 % Chance auf Doppelschlag |
-| **Schattenleder** | 3 | Rüstung | Lager, Verliese | +1 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+10 % Ausweichchance |
-| **Kettenhemd des Gezeitengängers** | 3 | Rüstung | Lager | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>Bewegt sich schneller in unwegsamem Gelände (+1) |
-| **Bollwerk-Plattenpanzer** | 3 | Rüstung | Lager | +3 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>-5 % Ausweichchance (schwer) |
-| **Zwergischer Plattenpanzer** | 3 | Rüstung | Zwergenessen | +3 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+20 max. LP, solange ausgerüstet |
-| **Zwergisches Kettenhemd** | 3 | Rüstung | Zwergenessen | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>Wirft 10 % erlittenen Nahkampfschaden auf Angreifer zurück |
-| **Monokel des Gelehrten** | 3 | Schmuckstück | Lager, Verliese | +25 % gewonnene EP |
-| **Fußreif des Leichtfußes** | 3 | Schmuckstück | Lager | Bewegt sich schneller in unwegsamem Gelände (+1)<br>+6 % Ausweichchance |
-| **Herzstein** | 3 | Schmuckstück | Lager, Verliese | Stellt alle 5 s 6 LP wieder her |
-| **Zwergischer Runenring** | 3 | Schmuckstück | Zwergenessen | 30 % geringere Wahrscheinlichkeit für Panik und Flucht<br>+20 max. LP, solange ausgerüstet |
-| **Trunk der Erneuerung** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager, Verliese | Stellt sofort 100 % der max. LP wieder her<br>+3 mitgeführte Tränke |
-| **Todesabwehr-Talisman** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager, Verliese | Gewährt sofort einen Todesschutz |
-| **Trunk der Schnelligkeit** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Verliese | +2 dauerhafte Gewandtheit |
-| **Kodex des Zorns** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager, Verliese | Lehrt dauerhaft: Kampfeszorn<br>+10 % Angriff |
-| **Schriftrolle des Windschritts** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager, Verliese | Lehrt dauerhaft: Windschritt<br>+6 % Ausweichchance |
-| **Gildenkodex** | 3 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Lager, Verliese | Schaltet die nächste Fertigkeit im Klassenbaum vor der Stufenanforderung frei |
-| **Uralte Klinge** | 4 | Waffe | Verliese | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+6 % kritische Trefferchance |
-| **Zwillingsfänge** | 4 | Waffe | Verliese | +2 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>18 % Chance auf Doppelschlag |
-| **Panzer des Gruftwächters** | 4 | Rüstung | Verliese | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+30 max. LP, solange ausgerüstet |
-| **Trollhautmantel** | 4 | Rüstung | Lager, Verliese | +2 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>Stellt alle 5 s 5 LP wieder her |
+| **Siegelring des Händlers** | 2 | Schmuckstück | Lager | +30 % Gold aus Truhen und von Monstern |
+| **Tagebuch des Veteranen** | 2 | Verbrauchsgegenstand (wirkt sofort) | Lager | Gibt 50 % der EP für die nächste Stufe |
+| **Fibel des Raufbolds** | 2 | Verbrauchsgegenstand (wirkt sofort) | Monster, Lager | Lehrt dauerhaft: Wuchtschläge<br>+4 Angriff |
+| **Handbuch der Eisenhaut** | 2 | Verbrauchsgegenstand (wirkt sofort) | Lager | Lehrt dauerhaft: Eisenhaut<br>+4 Verteidigung |
+| **Traktat des Jägers** | 2 | Verbrauchsgegenstand (wirkt sofort) | Monster, Lager | Lehrt dauerhaft: Scharfblick<br>+6 % kritische Trefferchance |
+| **Ork-Kriegshammer** | 3 | Waffe | Lager | +3 Waffenstufen (zusätzlich zur Schmiede)<br>-5 % Ausweichchance (schwer) |
+| **Vampirdolch** | 3 | Waffe | Lager, Verliese | +1 Waffenstufen (zusätzlich zur Schmiede)<br>Heilt um 12 % des verursachten Schadens |
+| **Glutklinge** | 3 | Waffe | Lager, Verliese | +2 Waffenstufen (zusätzlich zur Schmiede)<br>+10 % kritische Trefferchance |
+| **Zwergische Runenaxt** | 3 | Waffe | Zwergenessen | +3 Waffenstufen (zusätzlich zur Schmiede)<br>+4 % kritische Trefferchance |
+| **Zwergischer Kriegshammer** | 3 | Waffe | Zwergenessen | +2 Waffenstufen (zusätzlich zur Schmiede)<br>8 % Chance, zweimal zu treffen |
+| **Schattenleder** | 3 | Rüstung | Lager, Verliese | +1 Rüstungsstufen (zusätzlich zur Schmiede)<br>+10 % Ausweichchance |
+| **Kettenhemd des Gezeitengängers** | 3 | Rüstung | Lager | +2 Rüstungsstufen (zusätzlich zur Schmiede)<br>Schneller in schwierigem Gelände (+1) |
+| **Bollwerk-Plattenpanzer** | 3 | Rüstung | Lager | +3 Rüstungsstufen (zusätzlich zur Schmiede)<br>-5 % Ausweichchance (schwer) |
+| **Zwergischer Plattenpanzer** | 3 | Rüstung | Zwergenessen | +3 Rüstungsstufen (zusätzlich zur Schmiede)<br>+20 max. LP, solange ausgerüstet |
+| **Zwergisches Kettenhemd** | 3 | Rüstung | Zwergenessen | +2 Rüstungsstufen (zusätzlich zur Schmiede)<br>Wirft 10 % des Nahkampfschadens auf den Angreifer zurück |
+| **Monokel des Gelehrten** | 3 | Schmuckstück | Lager, Verliese | +25 % EP |
+| **Fußreif des Leichtfußes** | 3 | Schmuckstück | Lager | Schneller in schwierigem Gelände (+1)<br>+6 % Ausweichchance |
+| **Herzstein** | 3 | Schmuckstück | Lager, Verliese | Heilt alle 5 s 6 LP |
+| **Zwergischer Runenring** | 3 | Schmuckstück | Zwergenessen | Gerät 30 % seltener in Panik und flieht<br>+20 max. LP, solange ausgerüstet |
+| **Trunk der Erneuerung** | 3 | Verbrauchsgegenstand (wirkt sofort) | Lager, Verliese | Heilt sofort 100 % der max. LP<br>+3 mitgeführte Tränke |
+| **Todesschutz-Talisman** | 3 | Verbrauchsgegenstand (wirkt sofort) | Lager, Verliese | Gibt sofort einen Todesschutz |
+| **Trunk der Schnelligkeit** | 3 | Verbrauchsgegenstand (wirkt sofort) | Verliese | +2 Geschick, dauerhaft |
+| **Kodex des Zorns** | 3 | Verbrauchsgegenstand (wirkt sofort) | Lager, Verliese | Lehrt dauerhaft: Kampfeszorn<br>+10 % Angriff |
+| **Schriftrolle des Windschritts** | 3 | Verbrauchsgegenstand (wirkt sofort) | Lager, Verliese | Lehrt dauerhaft: Windschritt<br>+6 % Ausweichchance |
+| **Gildenkodex** | 3 | Verbrauchsgegenstand (wirkt sofort) | Lager, Verliese | Lehrt die nächste Fähigkeit im Klassenbaum, egal auf welcher Stufe |
+| **Uralte Klinge** | 4 | Waffe | Verliese | +2 Waffenstufen (zusätzlich zur Schmiede)<br>+6 % kritische Trefferchance |
+| **Zwillingsfänge** | 4 | Waffe | Verliese | +2 Waffenstufen (zusätzlich zur Schmiede)<br>18 % Chance, zweimal zu treffen |
+| **Panzer des Gruftwächters** | 4 | Rüstung | Verliese | +2 Rüstungsstufen (zusätzlich zur Schmiede)<br>+30 max. LP, solange ausgerüstet |
+| **Trollhautmantel** | 4 | Rüstung | Lager, Verliese | +2 Rüstungsstufen (zusätzlich zur Schmiede)<br>Heilt alle 5 s 5 LP |
 | **Hügelgrab-Amulett** | 4 | Schmuckstück | Verliese | +60 max. LP, solange ausgerüstet |
-| **Löwenherz-Brosche** | 4 | Schmuckstück | Verliese | 60 % geringere Wahrscheinlichkeit für Panik und Flucht<br>+25 max. LP, solange ausgerüstet |
-| **Spiegelbann** | 4 | Schmuckstück | Verliese | Wirft 25 % erlittenen Nahkampfschaden auf Angreifer zurück<br>+5 % Ausweichchance |
-| **Elixier der Stärke** | 4 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Verliese | +3 dauerhaft auf den primären Angriffswert des Helden |
-| **Foliant der Einsicht** | 4 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Verliese | Gewährt sofort +1 Stufe |
-| **Grimoire der Schattenkünste** | 4 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Verliese | Lehrt dauerhaft: Schattenkünste<br>+8 % Ausweichchance<br>+6 % kritische Trefferchance |
-| **Foliant der Riesenkraft** | 4 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Verliese | Lehrt dauerhaft: Riesenkraft<br>+15 % max. LP |
-| **Drachenbein-Zweihänder** | 5 | Waffe | Verliese, Bosse | +4 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>+12 % kritische Trefferchance |
-| **Kronenbrecher** | 5 | Waffe | Bosse | +3 Waffenstufen (stapelt mit Schmiede-Aufwertungen)<br>15 % Chance auf Doppelschlag<br>Stellt LP in Höhe von 8 % des verursachten Schadens wieder her |
-| **Lindwurmschuppen-Halsberge** | 5 | Rüstung | Verliese, Bosse | +4 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+60 max. LP, solange ausgerüstet |
-| **Leichentuch des Phantoms** | 5 | Rüstung | Verliese, Bosse | +1 Rüstungsstufen (stapelt mit Schmiede-Aufwertungen)<br>+22 % Ausweichchance |
-| **Phönixfeder** | 5 | Schmuckstück | Verliese, Bosse | Gewährt alle 10 Minuten einen neuen Todesschutz |
-| **Siebenmeilenstiefel** | 5 | Schmuckstück | Verliese, Bosse | Bewegt sich schneller in unwegsamem Gelände (+2)<br>+10 % Ausweichchance |
-| **Kronen-Ambrosia** | 5 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Bosse | Gewährt sofort +2 Stufe |
-| **Brevier des Kriegsheiligen** | 5 | Verbrauchsgegenstand (bei Verleihung verbraucht) | Verliese, Bosse | Lehrt dauerhaft: Pfad des Kriegsheiligen<br>+8 % Angriff<br>+3 Verteidigung |
+| **Löwenherz-Brosche** | 4 | Schmuckstück | Verliese | Gerät 60 % seltener in Panik und flieht<br>+25 max. LP, solange ausgerüstet |
+| **Spiegelbann** | 4 | Schmuckstück | Verliese | Wirft 25 % des Nahkampfschadens auf den Angreifer zurück<br>+5 % Ausweichchance |
+| **Elixier der Stärke** | 4 | Verbrauchsgegenstand (wirkt sofort) | Verliese | Dauerhaft +3 auf den wichtigsten Angriffswert |
+| **Foliant der Einsicht** | 4 | Verbrauchsgegenstand (wirkt sofort) | Verliese | Gewährt sofort +1 Stufe |
+| **Grimoire der Schattenkünste** | 4 | Verbrauchsgegenstand (wirkt sofort) | Verliese | Lehrt dauerhaft: Schattenkünste<br>+8 % Ausweichchance<br>+6 % kritische Trefferchance |
+| **Foliant der Riesenkraft** | 4 | Verbrauchsgegenstand (wirkt sofort) | Verliese | Lehrt dauerhaft: Riesenkraft<br>+15 % max. LP |
+| **Drachenbein-Zweihänder** | 5 | Waffe | Verliese, Bosse | +4 Waffenstufen (zusätzlich zur Schmiede)<br>+12 % kritische Trefferchance |
+| **Kronenbrecher** | 5 | Waffe | Bosse | +3 Waffenstufen (zusätzlich zur Schmiede)<br>15 % Chance, zweimal zu treffen<br>Heilt um 8 % des verursachten Schadens |
+| **Lindwurmschuppen-Halsberge** | 5 | Rüstung | Verliese, Bosse | +4 Rüstungsstufen (zusätzlich zur Schmiede)<br>+60 max. LP, solange ausgerüstet |
+| **Leichentuch des Phantoms** | 5 | Rüstung | Verliese, Bosse | +1 Rüstungsstufen (zusätzlich zur Schmiede)<br>+22 % Ausweichchance |
+| **Phönixfeder** | 5 | Schmuckstück | Verliese, Bosse | Gibt alle 10 Minuten einen neuen Todesschutz |
+| **Siebenmeilenstiefel** | 5 | Schmuckstück | Verliese, Bosse | Schneller in schwierigem Gelände (+2)<br>+10 % Ausweichchance |
+| **Kronen-Ambrosia** | 5 | Verbrauchsgegenstand (wirkt sofort) | Bosse | Gewährt sofort +2 Stufe |
+| **Brevier des Kriegsheiligen** | 5 | Verbrauchsgegenstand (wirkt sofort) | Verliese, Bosse | Lehrt dauerhaft: Pfad des Kriegsheiligen<br>+8 % Angriff<br>+3 Verteidigung |
 <!-- items:end -->
 
-Dies sind die Standardbedingungen für Gruft und Station. Ein entdeckter Ort zeigt seine tatsächlichen Autorenkosten, die verbleibende ursprüngliche Frist und Ergebnisse; das Spiel läuft während der Auswahl weiter.
+## Diese Funktionen ein- und ausschalten
 
-Der optionale Abschnitt der Chronik zeigt entdeckte Relikte, den gewählten Zweig, Fortschritt, Hindernisse, die verbleibende ursprüngliche Frist und tatsächliche Ergebnisse. Anzeigen führt zum ursprünglichen Ort, ohne eine Wahl anzunehmen oder Gold auszugeben. Ein Relikt, das in Sicht kommt, ist eine Meldung, ebenso angenommene Arbeit, die auf halbem Weg stillsteht, scheitert oder fertig wird; ein Rückzug, den du wählst, steht als Zeile im Protokoll. Ein Ort zeigt, wie es um ihn steht: eine Ruine, bis Arbeit angenommen ist, Gerüst und gestapeltes Material, solange die Krone dort arbeitet, was die vollendete Wahl hinterlässt (ein brennendes oder ein abgetragenes Leuchtfeuer, ein versiegeltes oder ein geöffnetes Grab, eine wiederaufgebaute Station) oder Trümmer, wenn die Arbeit gescheitert ist. Was die Arbeit aufhält, wird genau genannt: kein Held, der sie übernimmt, der eigene Grund der Helden für ihre Ablehnung, Monster in der Nähe, andere Arbeit der Bautruppe zuerst (mit dem Platz des Ortes in der Reihenfolge) oder Wasser, Klippen oder Gebäude, die den Ort einschließen.
+Demo und Vollversion haben sie beide. Alte Spielstände und Karten bekommen sie nicht von selbst.
 
-**Reliktorte**: Wie viele Reliktorte auf der Karte liegen; 0 für keine. Du zahlst erst, wenn du entscheidest, was mit einem geschieht. Sie liegen 21–80 Felder von der Burg entfernt.
-
-Kartenregeln und Kampagnenabschnitte teilen einen Relikteditor für höchstens zwei ursprüngliche Orte, feste Optionsauswahlen und begrenzte Kosten, Belohnungen, Arbeit und Fristen. Abbrechen erhält den Entwurf; Anwenden prüft Quellen, ohne das Spiel auszuführen. Ein Level, das keine eigenen Relikte setzt, übernimmt die der Karte, und ein Level kann die Relikte der Karte auch abschalten. Werden die Relikte einer Karte geleert, entfernt das Speichern sie.
-
-**Versiegelte Gruft**
-
-- Siegel verstärken: Nach zusätzlicher Finanzierung werden nur 2 geplante Angriffe von Friedhof / Untotenborg unterdrückt. Wachen, gewöhnliche Gegner und andere Quellen bleiben normal. Die ursprüngliche Quelle muss bestehen.
-- Forschung finanzieren: Ein zulässiger Freischaltversuch für Arkane Affinität, sonst 80 Gold bei fehlender Verfügbarkeit oder vorhandenem Wissen. Normale Magierturm- und Forschungsvoraussetzungen gelten. Halbzeitpause: zusätzlich finanzieren oder zurückziehen.
-- Gruft öffnen: Ein Schatz von 240 Gold nach echter Erkundung und dem Sieg über 3 Skelettwachen. Finanzierung öffnet die Gruft; lebende Wachen bleiben nach Rückzug oder Fristablauf.
-
-**Verlorene Station**
-
-- Versorgung wiederaufbauen: Stellt 6 gemeinsame bezahlte Versorgungskäufe auf Stufe 1 wieder her: Heilung, Tränke oder Alchemiereagenzien zu normalen Preisen. Kein regelmäßiges Einkommen oder Ausbau. Aufbau und Rettung schließen sich aus.
-- Überlebenden begleiten: Freiwillige müssen den ursprünglichen Überlebenden zum sicheren Schloss begleiten. Beitrittschance 75%, bei Finanzierung festgelegt: ein Waldläufer nur bei erlaubter Klasse und Ausrichtung sowie freiem Platz in einer fertigen Waldläuferhütte bei Ankunft. Die Schatzkammer erhält in jedem Fall 120 Gold; keine Warteliste. Rettung und Aufbau schließen sich aus.
-
-## Gemeinsame Erweiterungen dieser Version
-
-Demo und Vollspiel haben alle vier; jede ist nur an, wo eine Karte, ein Level oder eine Einstellung sie verlangt. Alte Spielstände, Karten und Plugins schalten sie nicht von selbst ein.
-
-- **Nesterweiterung**: Versorgungskuriere, Außenposten und begrenzte Offensiven eines Goblinzelts. Von einer Karte oder einem Level eingeschaltet (und ein Level kann die der Karte abschalten); im freien Spiel *Goblins bauen Vorposten* (standardmäßig an).
-- **Heldenbande**: Beziehungen, Einladungen, gemeinsames Reisen und Trennen, die Liste und das Gründe-Fenster. An, solange ein Level nicht *Heldenbande deaktivieren* anhakt; im freien Spiel *Heldenbande* (standardmäßig an).
-- **Ruinen**: das alte Leuchtfeuer, die versiegelte Gruft und die verlorene Station, je mit zwei Hauptentscheidungen. Von einer Karte oder einem Level gesetzt (und ein Level kann die der Karte abschalten); im freien Spiel *Reliktorte* (standardmäßig 0).
-- **Expeditionen**: Runden, Routen, eine von Karte zu Karte mitgenommene Liste, Wiederholungen und die *Grenzexpedition* mit sechs Karten und vier Routen. Fehlt einer Route ein Level oder etwas, das diese Ausgabe des Spiels nicht hat, sagt sie was, und sie wird nicht halbfertig angeboten.
-
-Nicht in dieser Version: Erweiterungen anderer Gegnervölker (nur das Goblinzelt erweitert sich), weitere Ruinenvorlagen und Ruinengebäude außer dem Leuchtfeuer, längere Expeditionen, weitere Expeditionsvorlagen und Zufallsrouten.
+| Funktion | Auf einer Karte oder in einem Level | Im Sandkasten-Modus |
+|---|---|---|
+| **Goblin-Vorposten** | Eine Karte oder ein Level schaltet sie ein. Ein Level kann die der Karte ausschalten. | *Goblins bauen Vorposten*, von Anfang an eingeschaltet |
+| **Heldenbande** | An, außer im Level ist *Heldenbande deaktivieren* angehakt | *Heldenbande*, von Anfang an eingeschaltet |
+| **Reliktorte** | Eine Karte oder ein Level platziert sie. Ein Level kann die der Karte ausschalten. | *Reliktorte*, von Anfang an 0 |
 
 ## Kampagnenstruktur
 
-Eine Kampagne ist ein eigenes Projekt: ihr Name, Autor und ihre Beschreibung, ihre Liste von Leveln und eine Karte für jedes Level. Beginne eine mit **Neues Projekt** in **Creator & Steam Workshop** oder mit **Neue Kampagne** im Tab „Kampagnen“ der Kartenverwaltung und bearbeite sie im Kampagneneditor: Der Bereich neben der Karte enthält die Kampagne und die Einstellungen jedes Levels, und Speichern schreibt sie in die Kampagne.
+Eine Kampagne hat einen Namen, einen Autor, eine Beschreibung, eine Liste von Leveln und für jedes Level eine Karte.
+
+Beginne eine mit **Neues Projekt** in „Erstellen & Steam Workshop“ oder mit **Neue Kampagne** unter „Karten & Kampagnen“ im Tab „Kampagnen“. Bearbeite sie im Kampagneneditor. Die Einstellungen stehen im Fenster neben der Karte, und beim Speichern kommen sie in die Kampagne.
 
 ### Level-Einstellungen
 
-Der Kampagneneditor benennt jede Einstellung wie unten.
-
 | Einstellung | Beschreibung |
-|------|-------------|
-| **Titel** | Level-Titel |
-| **Einleitung** | Einleitungstext |
-| **Abspann** | Abschlusstext |
-| **Startgold** | Anfangsgold (0 – 10 Millionen) |
-| **Siegbedingung** | Was das Level gewinnt |
-| **Zielwert** | Die Zahl des Siegs: die zu überlebende Zeit (in Ticks, 300 pro Minute), das zu erreichende Gold, die zu bezahlenden Karawanenrunden… (0 – 1 Milliarde) |
-| **Zieltyp** | Die Festungsart für *Bestimmte Festung zerstören*; darunter steht, ob sie vom Spiel oder einem Plugin stammt und wie viele auf der Karte stehen |
-| **Freigeschaltete Gebäude (leer = alle)** | Schränkt die Bauoptionen des Spielers ein. Eine leere Liste erlaubt alle Gebäude; die Auslöser-Aktion `unlock_building` ergänzt eine nicht leere Liste. |
-| **Übertragen aus voriger Stufe** | Was aus dem vorigen Level übernommen wird: Gold, Helden, Forschung und der Burgweg (mit seiner Spezialisierung), jeweils angehakt oder nicht. Was ein Level übernimmt, wird aus dem Level davor genommen, wenn der Spieler direkt weitergeht, und in diesem Moment festgehalten; jeder neue Versuch des Levels beginnt mit diesem Stand. Ein auf der Karte der Kampagne gestartetes Level übernimmt nichts, und was ein Level nicht anhakt (auch Forschung und Burgweg), überdauert seine Karte nicht. |
-| **Trigger** | Skriptereignisse, angelegt im Trigger-Editor (**Auslöser bearbeiten…**). Jeder Auslöser hat eine **ID**, ein optionales **Nach (Trigger-ID)**, mit dem er auf einen anderen Auslöser wartet, **Nur einmal auslösen**, eine **Bedingung** und eine **Aktion**, jeweils mit eigenen Feldern. Die Bedingungen, wie der Editor sie aufführt: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`. Die Aktionen: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`. `chests_opened`, `enemy_killed_count` und `bounties_completed` zählen ab dem Beginn des Levels. Ein Auslöser, der mehr als einmal feuert, handelt in jedem Moment, in dem seine Bedingung gilt; die Prüfung lehnt daher einen ab, der Gegner erscheinen lässt, Gold zahlt, einen Auftrag aufstellt oder ein Ereignis startet; eine Boss-Begegnung startet einmal und nie erst nach ihrer eigenen Niederlage. Einer `spawn_enemies`-Welle kann ein **Marschziel** gegeben werden (die Burg oder die Straße): Sie marschiert dann auf die Burg oder den nächsten Handelsposten, statt dort umherzuziehen, wo sie erscheint. `reveal` (ein Feld und ein Radius von 1 bis 40) zeigt dem Spieler einen Ort: Das Gelände in diesem Umkreis gilt als erkundet. `ticks_after_step` zählt ab dem Moment, in dem der unter **Nach** genannte Auslöser gefeuert hat. Ein `show_message` kann statt seines Textes einen Sprachschlüssel angeben; so benennt eine Nachricht ein Feld oder ein Gebäude mit den Worten des Spiels, in der Sprache des Spielers. `hero_fallen` gilt, sobald so viele Helden gefallen sind; `page_opened`, sobald der Spieler diese Seite eines Seitenfelds geöffnet hat (etwa `tab_vault`, die Beutekammer); `dungeon_found`, `dungeon_sent` und `item_given`, sobald der Eingang eines Verlieses gesehen wurde, eine Gruppe hinabgestiegen ist und ein Held einen Fund trägt. `grant_item` legt einen Gegenstand in die Beutekammer. |
-| **Burgstufe zu Beginn** | Die Burgstufe, mit der das Level beginnt (1–3); ohne Angabe ein Bergfried |
-| **Zeitlimit (Ticks; 300 = 1 Min.)** | Wie lange das Level dauern darf; ist die Zeit um und es ist nicht gewonnen, ist es verloren. *Keines*: keine Grenze |
-| **Briefing-Hinweise** | Was die Besprechung rät |
-| **Optionales Ziel** | Bis zu zwei optionale Funde auf dem Level, jeder mit seinem Feld: ein belagerter Versorgungstrupp, ein bewachtes Versteck oder der Schatz eines Unterschlupfs |
-| **Zusatzziele** | Bis zu 8 weitere Siegbedingungen, jede mit ihrem **Wert** und **Ziel** und **Pflicht** oder nicht; jeder Sieg außer *Freies Spiel*. Gewonnen ist das Level, wenn sein Hauptsieg (außer *Freies Spiel*) und alle Pflichtziele erfüllt sind; optionale werden in der Zielzeile gezählt und in den Ergebnissen aufgeführt |
-| **Niederlagebedingungen** | Bis zu 4 weitere Arten zu verlieren: gefallene Helden, verlorene Gebäude oder verlorene Karawanen erreichen die festgelegte Zahl (**Scheitern bei**) seit Levelbeginn |
-| **Heldenbande deaktivieren** | Helden knüpfen in diesem Level keine neuen Bande und laden keine Gefährten ein (ihre früheren Bande bleiben) |
+|-------|-------------|
+| **Titel** | Titel des Levels |
+| **Einleitung** | Text am Anfang |
+| **Schlusstext** | Text nach dem Sieg |
+| **Startgold** | 0 – 10 Millionen |
+| **Siegbedingung** | Womit man das Level gewinnt |
+| **Zielwert** | Die Zahl, die der Sieg braucht: Gold, Rundfahrten oder Zeit in Ticks (300 pro Minute). 0 – 1 Milliarde |
+| **Zieltyp** | Die Art der Festung für *Alle Gebäude einer Art zerstören*. Darunter steht, ob sie aus dem Spiel oder einem Plugin stammt und wie viele auf der Karte sind |
+| **Freigeschaltete Gebäude (leer = alle)** | Die Gebäude, die man bauen darf. `unlock_building` in einem Auslöser fügt nur dann etwas hinzu, wenn die Liste nicht leer ist |
+| **Übernahme aus dem vorigen Level** | Gold, Helden, Forschung und der Burgpfad mit seiner Spezialisierung, jeweils angehakt oder nicht. Mehr dazu unten |
+| **Auslöser** | Ereignisse nach Plan. Mehr dazu unten |
+| **Burgstufe zu Beginn** | 1–3. Ohne Angabe ist es ein Bergfried |
+| **Zeitlimit (Ticks; 300 = 1 Min.)** | Ist die Zeit um und das Level nicht gewonnen, ist es verloren. *Keines*: ohne Grenze |
+| **Briefing-Hinweise** | Was das Briefing empfiehlt |
+| **Optionales Ziel** | Bis zu zwei Funde, jeder mit seinem Feld: ein gestrandeter Versorgungstrupp, ein bewachtes Versteck oder ein Schatz unter einem Lager |
+| **Zusatzziele** | Bis zu 8 weitere Siegbedingungen, jede mit **Wert** und **Ziel**. Alle außer *Kein Ziel*. Das Level ist gewonnen, wenn die Siegbedingung und alle Zusatzziele mit **Pflicht** erfüllt sind. Die anderen werden nur gezählt und im Ergebnis genannt |
+| **Niederlagebedingungen** | Bis zu 4 weitere Arten zu verlieren: gefallene Helden, verlorene Gebäude oder verlorene Karawanen seit Beginn des Levels. **Niederlage bei** legt die Zahl fest |
+| **Heldenbande deaktivieren** | Helden schließen in diesem Level keine neuen Bande und laden keine Gefährten ein. Vorhandene Bande bleiben |
 
-Eine Kampagne kann auch als unabhängige Herausforderungen gespielt werden, bei denen ein Sieg nicht ins nächste Level führt; sie kann Zufallsereignisse nennen, die in ihren Leveln nie ausgewürfelt werden, und die Gegnerarten, die in ihren Leveln umherstreifen und einfallen (alle, sofern sie keine nennt).
+Was übernommen wird:
+
+- Übernommen wird nur etwas, wenn man direkt aus dem vorigen Level weiterspielt. Startet man ein Level von der Kampagnenkarte, bringt man nichts mit.
+- Jeder neue Versuch des Levels beginnt mit denselben Dingen.
+- Was nicht angehakt ist, bleibt zurück.
+
+Eine Kampagne kann auch eine Reihe einzelner Herausforderungen sein, bei denen ein Sieg nicht zur nächsten führt. Du kannst Zufallsereignisse nennen, die in ihr nie kommen, und die Arten von Feinden, die umherziehen und angreifen. Nennst du keine, kommen alle.
 
 :::tip[Lokalisierungsunterstützung]
-Jeder Text einer Kampagne kann stattdessen als Sprachschlüssel angegeben werden und erscheint dann in der Sprache des Spielers.
+Schreib statt eines Textes einen Sprachschlüssel, dann sehen Spieler ihn in ihrer eigenen Sprache.
 :::
+
+### Auslöser
+
+Auslöser legst du mit **Auslöser bearbeiten…** an. Jeder hat eine **ID**, eine **Bedingung** und eine **Aktion**. Mit **Nach (Auslöser-ID)** wartet er auf einen anderen Auslöser. Mit **Nur einmal auslösen** wiederholt er sich nicht.
+
+- **Bedingungen**: `always`, `tick_reached`, `tick_after_fire`, `gold_at_least`, `adventurer_count_at_least`, `building_built`, `building_count_at_least`, `any_building_damaged`, `enemy_buildings_destroyed`, `enemy_building_seen`, `chests_opened`, `enemy_killed_count`, `bounties_completed`, `buildings_lost`, `caravan_rounds`, `caravans_lost`, `ticks_after_step`, `site_count_at_least`, `bounty_posted`, `taxes_collected`, `branch_chosen`, `spell_cast`, `hero_geared`, `hero_fallen`, `page_opened`, `dungeon_found`, `dungeon_sent`, `looked_below`, `item_given`.
+- **Aktionen**: `show_message`, `unlock_building`, `spawn_boss`, `start_event`, `spawn_enemies`, `post_bounty`, `grant_gold`, `grant_item`, `reveal`.
+
+Zu den Bedingungen:
+
+- `chests_opened`, `enemy_killed_count` und `bounties_completed` zählen ab Beginn des Levels.
+- `ticks_after_step` zählt ab dem Moment, in dem der unter **Nach** genannte Auslöser ausgelöst wurde.
+- `hero_fallen`: So viele Helden sind gefallen.
+- `page_opened`: Der Spieler hat diese Seite eines Seitenfensters geöffnet, etwa `tab_vault` für die Beutekammer.
+- `dungeon_found`, `dungeon_sent` und `item_given`: Ein Eingang wurde gesehen, eine Gruppe ist hinuntergegangen, ein Held trägt ein Fundstück.
+
+Zu den Aktionen:
+
+- `spawn_enemies` kann ein **Marschziel** haben, die Burg oder die Straße. Die Welle zieht dann zur Burg oder zum nächsten Handelsposten. Ohne Marschziel streift sie dort umher, wo sie erscheint.
+- `reveal` nimmt ein Feld und einen Radius von 1 bis 40 und erkundet das Gelände darin.
+- `show_message` kann einen Sprachschlüssel benutzen. So heißen Fenster und Gebäude in der Nachricht wie in der Sprache des Spielers.
+- `grant_item` legt einen Gegenstand in die Beutekammer.
+- Ein Auslöser, der sich wiederholt, wirkt, solange seine Bedingung gilt. Lässt er etwas erscheinen, zahlt er, setzt er eine Flagge oder startet er ein Ereignis, muss er „Nur einmal auslösen“ haben. Sonst lehnt die Prüfung ihn ab.
+- Ein Bosskampf startet einmal. Er kann nicht auf den Sieg über denselben Boss warten.
 
 ## Ziele
 
-<!-- gameplay-preparation:start -->
-
-Helden vergleichen erreichbare Läden, Preise und die tatsächliche Bettenzahl. Nach einem Rückzug erholen sie sich vor gefährlichen Aufträgen; Expeditionsdetails zeigen Vorbereitung und erreichbare Rastplätze. Eigene Level können bis zu drei vollständige Siegpläne anbieten, wobei gemeinsame Pflichtziele weiter gelten. Ein Level mit einer einzigen Siegbedingung wird auch dann gewonnen, wenn sein Ziel im allerletzten Moment seines Zeitlimits erreicht wird; alternative Siegpläne behalten den Vorrang der Niederlage.
-
-In den Regeln des Editors gibt *Einen vollständigen Plan erfüllen* einem Level bis zu drei Siegpläne, jeder mit einer **Plan-ID**, einem Titel und bis zu vier eigenen Zielen (etwa ein Plan mit zwei bezahlten Karawanenrunden, ein anderer, der das Goblinzelt schleift); gewonnen ist das Level durch den Plan, der zuerst erfüllt ist. Ziele, die alle Pläne teilen, etwa *Bestimmtes Gebäude schützen*, müssen weiterhin halten. Jedes auf der Karte platzierte Gebäude hat eine eigene Ziel-ID, die ein Schutzziel als sein Ziel nennt.
-
-Expeditionsdetails verlinken erreichbare Trankläden und Ruheplätze und zählen erlernte Heilung und Verbündetenschilde. Läden erfassen Besuche, mittlere Reisezeit und Angriffe. Ergebnisse nennen einen Hauptsiegesplan und gleichzeitige Leistungen bei einmaliger Grundabrechnung.
-
-<!-- gameplay-preparation:end -->
+- In den Regeln des Editors gibt **Einen vollständigen Plan erfüllen** einem Level bis zu drei Siegpläne. Jeder hat eine **Plan-ID**, einen Titel und bis zu vier Ziele. Ein Plan könnte zwei Karawanenrundfahrten verlangen, ein anderer das zerstörte Goblinlager. Erfüllst du einen davon, hast du gewonnen.
+- Ziele, die in jedem Plan stehen, etwa **Bestimmtes Gebäude schützen**, müssen trotzdem erfüllt bleiben.
+- Jedes Gebäude auf der Karte hat eine Ziel-ID. Ein Schutzziel sagt damit, welches Gebäude es schützt.
+- Ein Level mit einer Siegbedingung ist auch gewonnen, wenn du sie im letzten Moment des Zeitlimits erfüllst. Bei mehreren Plänen gilt es als Niederlage, wenn Sieg und Niederlage im selben Moment kommen.
+- Das Ergebnis nennt den Plan, den du erfüllt hast, und alle anderen, die du gleichzeitig erfüllt hast. Die Belohnung wird einmal gezahlt.
 
 ## Weiterlesen
 

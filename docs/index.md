@@ -5,7 +5,7 @@ description: "What needs attention in your kingdom?"
 
 ## What needs attention in your kingdom?
 
-You run the town. Heroes decide where to go. Start with a barracks and one exploration flag, or pick the problem you can see on your map.
+You build the town. Heroes decide where to go. If you're new, start with the tutorial. After that, look for your question below.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
@@ -24,7 +24,7 @@ You run the town. Heroes decide where to go. Start with a barracks and one explo
 
 - **[Why is nobody taking my bounty?](gameplay/bounties.md)** · Bounty System
 - **[Why did a hero leave the group?](gameplay/adventurers.md)** · Heroes
-- **[Can my heroes survive this fight?](systems/combat.md)** · Combat System
+- **[Can my heroes survive this fight?](systems/combat.md)** · Combat
 - **[Which enemy stats matter first?](gameplay/enemies.md)** · Enemies
 - **[Why do the raids keep coming?](systems/enemy-buildings.md)** · Enemy Strongholds
 
@@ -39,4 +39,4 @@ You run the town. Heroes decide where to go. Start with a barracks and one explo
 - **[How do I make a playable map?](development/editors.md)** · Map and Campaign Editors
 - **[How do I test my first mission?](development/creator-tutorial.md)** · Creator Tutorial
 - **[Why did enabling a pack change nothing?](development/plugins.md)** · Plugin Development
-- **[How do I change the game language?](development/i18n.md)** · Internationalization
+- **[How do I change the game language?](development/i18n.md)** · Localization

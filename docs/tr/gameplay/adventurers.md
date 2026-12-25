@@ -1,38 +1,40 @@
 ---
-title: "Maceraperestler"
+title: "Kahramanlar"
 description: "Kahraman gruptan neden ayrıldı?"
 ---
 
 ## Kahraman gruptan neden ayrıldı?
 
-1. Omuz omuza savaşan kahramanlar birbirini unutmaz. Bir kahramanın panelinden yoldaşlarını ve durumlarını görebilirsiniz; yoldaşlar birbirinin sırtını kollar.
-
-2. Bir kahraman loncasını kaybetti. Şato onu kısa süreliğine barındırır; sınıfına uygun boş yerli bir lonca sağlayın, yoksa ayrılır. Loncasız kahramanları görmek için Kayıtlar'ı (L) kontrol edin.
-
-3. Bir kahraman ayrılmayı düşünüyor. Paneli nedenini ve ne kadar bekleyeceğini gösterir; ayrılma uyarısı veren herkesi Kayıtlar'da (L) görebilirsiniz.
+Listeler'i açmak için L'ye bas ve kahramanı seç. Panelinde nereye gittiği, ne kadar yaralı olduğu, nerede kaldığı ve yoldaşlarının kim olduğu yazar.
 
 <nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
 
-[Teçhizat ve Dükkanlar](equipment.md)  ·  [Savaş Sistemi](../systems/combat.md)  ·  [Araştırma ve Yetenekler](../systems/research.md)
+[Ekipman ve Dükkânlar](equipment.md)  ·  [Savaş Sistemi](../systems/combat.md)  ·  [Araştırma ve Yetenekler](../systems/research.md)
 
 </nav>
+
+1. Loncası yıkılan kahraman bir süre şatoda kalır. Sınıfına uygun, boş yeri olan bir lonca kur, yoksa gider. Listeler'deki *Loncasız* filtresi bu kahramanları gösterir.
+
+2. Ayrılmak isteyen kahramanın panelinde nedeni ve kalan süre yazar. *Ayrılmayı düşünüyor* filtresi hepsini listeler.
+
+3. Yan yana savaşan kahramanlar yoldaş olur ve birbirine yardım eder.
 
 ## Sınıf Genel Bakışı
 
 <!-- hero-classes:begin (written by tools/hero_docs.py from the game's data; do not edit) -->
-Oyundaki her kahraman sınıfı, oyunun verilerinden yazılmıştır: her krallığın topladığı altı sınıf ve bir şato yolunun kendi binalarının topladığı sınıflar.
+İlk altısı her krallığa gelir. Diğerleri ancak kendi şato yollarının binaları varsa gelir.
 
 | Sınıf | Şato yolu | Toplandığı bina | Can | Saldırı | Saldırı menzili | Yetenekler |
 |---|---|---|---|---|---|---|
 | **Savaşçı** | — | Kışla | 56–120 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Savaş Narası |
 | **Büyücü** | — | Büyücü Kulesi | 20–52 | ZKA | 12 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Ateş Kasırgası |
-| **Kolcu** | — | Kolcu Kulübesi | 36–80 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Rüzgar Kıran |
+| **Kolcu** | — | Kolcu Kulübesi | 36–80 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Rüzgâr Kıran |
 | **Muhafız** | — | Muhafız Mevzisi | 40–96 | GÜÇ | 3 | Teyakkuz, Tahkim, Kışkırtma, Kale, Yakın Koruma |
 | **İnşaatçı** | — | İnşaatçılar Loncası | 24–56 | — | 3 | Hızlı Onarım, Takviye, Usta Zanaat, Mimar, Acil Onarım |
 | **Hırsız** | — | Hırsızlar Loncası | 28–64 | ÇVK | 3 | Sırttan Bıçaklama, Kaçınma, Yankesici, Gölge Dansı, Sıvışma |
-| **Kalkan Şövalyesi** | Muhafız | Burç | 72–136 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Kale, Yemin Kalkanı, Vekil Yemini, İmdada Koşu |
-| **Hospitalye** | Muhafız | Sığınak Tapınağı | 40–80 | ZKA | 3 | Teyakkuz, Mana Kalkanı, Tahkim, Kale, Şifa Duası |
-| **İz Sürücü** | Yaban | Yaban kampı | 40–84 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Avcı İşareti |
+| **Kalkan Şövalyesi** | Koruyucu | Burç | 72–136 | GÜÇ | 3 | Teyakkuz, Kalkan Duvarı, Kışkırtma, Kale, Yemin Kalkanı, Vekil Yemini, İmdada Koşu |
+| **Hospitalye** | Koruyucu | Sığınak Tapınağı | 40–80 | ZKA | 3 | Teyakkuz, Mana Kalkanı, Tahkim, Kale, Şifa Duası |
+| **İz Sürücü** | Yaban | Yaban Kampı | 40–84 | ÇVK | 11 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Avcı İşareti |
 | **Hayvan Bekçisi** | Yaban | Hayvan Ocağı | 52–108 | GÜÇ | 3 | Güçlü Darbe, Kaçınma, Berserker, Kartal Gözü, Şahin Vuruşu, İz Sürme, Yoldaş Hayvan, Yoldaş Siperi, Şifalı Ot Yardımı |
 | **Mezar Şövalyesi** | Ölümsüz | Kemiklik | 76–140 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Kemik Zırh |
 | **Ölüm Büyücüsü** | Ölümsüz | Kripta | 32–72 | ZKA | 3 | Ateş Oku, Mana Kalkanı, Zincir Şimşek, Baş Büyücü, Solduran Mühür, Kemik Muhafız, Ruh Borcu |
@@ -46,14 +48,14 @@ Oyundaki her kahraman sınıfı, oyunun verilerinden yazılmıştır: her krall�
 | **Kervancı** | Ticaret | Kervan Deposu | 44–92 | ÇVK | 3 | Hassas Atış, Kaçınma, Çoklu Atış, Kartal Gözü, Yol İşareti |
 | **Engizitör** | Zorbalık | Mahkeme | 52–104 | ZKA | 3 | Ateş Oku, Mana Kalkanı, Kışkırtma, Baş Büyücü, Dehşet Damgası, Demir Yemin |
 | **İnfazcı** | Zorbalık | Haraç Dairesi | 72–136 | GÜÇ | 3 | Güçlü Darbe, Kalkan Duvarı, Berserker, Savaş Lordu, Zincir Hükmü |
-| **Simyacı** | — | Simyacılar loncası | 36–68 | ZKA | 8 | Ölçülü İğneler, Saha Önlüğü, Hassas Karışım, Damıtma Ustası, Saha Simyası |
+| **Simyacı** | — | Simyacılar Loncası | 36–68 | ZKA | 8 | Ölçülü İğneler, Saha Önlüğü, Hassas Karışım, Damıtma Ustası, Saha Simyası |
 | **Cüce** | — | Cüce Salonu | 72–120 | GÜÇ | 3 | Taştan Doğan, Demir Sakal, Çekiç Ritmi, Dağın Yüreği, Yer Yaran, Taş Deri |
 | **Druid** | — | Druid Korusu | 44–76 | ZKA | 8 | Kabuk Beden, Yaban Dinçliği, Yaprak Fırtınası, Ormanın Yüreği, Dolanan Kökler, Yenilenme, Diken Patlaması |
 <!-- hero-classes:end -->
 
 ## Ayrıntılı İstatistikler
 
-| Sınıf | HP | STR | AGI | INT | LCK |
+| Sınıf | CP | GÜÇ | ÇVK | ZKA | ŞNS |
 | --- | --- | --- | --- | --- | --- |
 | Savaşçı | 56–120 | 2–6 | 1–3 | 1–2 | 1–3 |
 | Büyücü | 20–52 | 1–1 | 1–2 | 3–7 | 1–4 |
@@ -83,116 +85,187 @@ Oyundaki her kahraman sınıfı, oyunun verilerinden yazılmıştır: her krall�
 
 ## Kişilik Sistemi
 
-Her maceraperestin görev kabul etme kararını etkileyen dört kişilik değeri (0.0 – 1.0) vardır:
+Her kahramanın 0,0 ile 1,0 arasında dört değeri vardır. Hangi ödülü alacağı bunlara bağlıdır:
 
-| Özellik | Etki |
-|---------|------|
-| **Açgözlülük** | Değer yükseldikçe maceraperest ödülü daha çok önemser |
-| **Güvenlik** | Değer yükseldikçe maceraperest tehlikeden daha çok kaçınır |
-| **Şan** | Değer yükseldikçe maceraperest savaş görevlerini tercih eder |
-| **Merak** | Değer yükseldikçe maceraperest keşif görevlerini tercih eder |
+| Özellik | Yükseldikçe |
+|---------|-------------|
+| **Açgözlülük** | Paraya daha çok önem verir |
+| **Güvenlik** | Tehlikeden daha çok kaçınır |
+| **Şan** | Savaşmayı daha çok sever |
+| **Merak** | Keşfetmeyi daha çok sever |
 
-Bir kahramanın ayrıntılarında her değer bir sözcükle yazılır: 0,35'in altı **düşük**, 0,7'ye kadar **orta**, 0,7 ve üstü **yüksek**.
+Kahramanın ayrıntılarında her biri bir sözcükle yazar: 0,35'in altı **düşük**, 0,7'ye kadar **orta**, 0,7 ve üstü **yüksek**.
 
-**Bir kahraman bir görevi nasıl tartar**:
+**Kahraman bir ödüle nasıl puan verir**:
 
-- Ödül, kahramanın açgözlülüğüyle, altın başına yüzde bir olarak sayılır ve kahramanın seviyesi yükseldikçe daha az ağırlık taşır (2. seviyeden itibaren kahraman onu seviye × 0,6'ya böler)
-- Görevin şanı kahramanın şan isteğiyle, tehlikesi ise kahramanın aleyhine, temkinine göre sayılır
-- Bir Keşif görevi meraklı bir kahramandan biraz daha fazla alır (0,3 × merak), ün de biraz ekler
-- Uzaklık eksiltir, yine seviye yükseldikçe daha az; canının %40'ının altındaki bir kahraman ise tehlikeyi iki kez daha sayar
+- Para: her 60 altın 1 puandır, açgözlülükle çarpılır. 2. seviyeden itibaren seviye × 0,6'ya bölünür.
+- Şan, şan isteğiyle çarpılıp eklenir. Tehlike, güvenlikle çarpılıp çıkarılır.
+- Keşfet ödülü 0,3 × merak kadar fazla puan alır. İtibarın da biraz ekler.
+- Mesafe puan düşürür, seviye yükseldikçe daha az.
+- Can %40'ın altındaysa tehlike iki kez daha sayılır.
+- Kahraman en yüksek puanlı ödülü alır, puan 0,1'den yüksekse.
 
-- Bir **Uyarı** işareti asla kabul edilmez
-- **Seviye × 20** altından düşük bir ödül doğrudan reddedilir
-- Muhafızlar asla görev almaz: bunun yerine kasabada devriye gezerler
-- 8. seviyenin altındaki kahramanlar bir uyarı bölgesi içindeki görevleri reddeder
-- Bir maceraperest en yüksek puanlı görevi, puanı 0.1'in üzerindeyse alır
+Bunları hep reddeder:
+
+- **Uyarı** bayraklarını. 8. seviyenin altındaysa o bölgenin içindeki her ödülü.
+- **Seviye × 10** altından az ödülleri.
+- Muhafızlar hiç ödül almaz. Kasabada devriye gezerler.
 
 ## Durum Sistemi
 
-Bir kahramanın ayrıntıları ne yaptığını söyler. **Boşta** iken yola çıkar — **Ödüle gidiyor**, **Keşfediyor**, **Devriye** ya da **Onarıyor** (yalnızca İnşaatçı) — ya da **Savaşıyor** durumuna geçer; savaştan sonra eve **Dönüyor**, ardından **Dinleniyor** ve sonra yeniden **Boşta** olur.
+Kahramanın ayrıntılarında ne yaptığı yazar: **Boşta**, **Ödüle gidiyor**, **Keşfediyor**, **Devriyede**, **Onarıyor** (yalnızca İnşaatçılar), **Savaşıyor**, **Dönüyor** ya da **Dinleniyor**.
 
 ## Konaklama Sistemi
 
-- Canı azalan kahramanlar yeri olan en yakın yerde dinlenip iyileşir: kendi loncaları (onları tutan ya da taşındıkları lonca), bir han ya da yaban kampı. Kale yalnızca loncası olmayan kahramanı barındırır; loncası dolu olan orada yatak bekler. Neredeyse aynı yakınlıktaki yerlerden önce kendi loncası gelir (8 kare daha yakın sayılır); canını kurtarmak için kaçan en yakını seçer
-- Konaklayan maceraperestler **Dinleniyor** durumuna girer: haritadan kaybolur ve hasar almazlar
-- Her bina en fazla **3** konuk barındırabilir
-- Bir bina yıkılırsa, içindeki tüm konuklar anında dışarı bırakılır
-- Maceraperestler HP tamamen yenilendiğinde otomatik olarak konaklamadan ayrılır
+- Canı azalan kahraman, boş yatağı olan en yakın yerde dinlenir: kendi loncası, bir Han ya da bir Yaban Kampı.
+- İki yer neredeyse aynı uzaklıktaysa kendi loncasına gider (8 kare daha yakın sayılır). Canını kurtarmak için kaçan kahraman en yakın yere gider.
+- Şato yalnızca loncası olmayan kahramanları alır. Loncası doluysa kahraman orada yatak bekler.
+- Kahraman **Dinleniyor** durumundayken haritada değildir ve zarar görmez. Canı dolunca çıkar.
+- Her binada **3** yatak vardır. Handa 1. seviyenin üstündeki her seviye için bir yatak daha olur.
+- Bina yıkılırsa içindeki herkes haritaya geri çıkar.
 
 ## Seviye Atlama Sistemi
 
 | Öğe | Açıklama |
 |-----|----------|
-| Maksimum seviye | 20 |
-| Temel XP | 40 XP (Seviye 2'ye ulaşmak için) |
-| Sonraki seviye için XP | 40, ilk seviyeden sonraki her seviye için 1,6 ile çarpılır (1. seviyede 40, 2. seviyede 64, 3. seviyede yaklaşık 102) |
-| Savaş damlaması | Her vuruş, öldürme XP'sinin 1/5'ini verir |
-| Paylaşılan öldürme | Bir öldürmenin altını ve XP'si, üstüne bir şey eklenmeden paylaşılır: son darbeyi vuran kahraman, başkaları pay alıyorsa %60'ını tutar; kalanı 6 kare içinde savaşan ya da 10 kare içinde son 30 saniyede başka bir kahramanla ilgilenen en çok 3 kahramana eşit olarak gider |
-| Görev XP | Keşif 15 XP, Savunma 25 XP, Öldürme 30 XP |
+| En yüksek seviye | 20 |
+| Sonraki seviye için TP | 1. seviyede 40, sonra her seviyede 1,6 katı (2. seviyede 64, 3. seviyede yaklaşık 102) |
+| Her vuruş | Öldürme TP'sinin 1/5'i |
+| Öldürme | Son darbeyi vuran kahraman altının ve TP'nin %60'ını alır. Kalanı en çok 3 yardımcı bölüşür |
+| Ödül | Keşfet 15 TP, Savun 25 TP, Öldür 30 TP |
 
-Seviye atlandığında ana ve yan özellikler ile HP artar.
+- Yardımcı, 6 kare içinde savaşan kahramandır. 10 kare içinde olup son 30 saniyede birini iyileştiren ya da ona kalkan veren de sayılır. Yardımcı yoksa hepsi öldürene kalır.
+- Yeni seviye, sınıfın iki ana niteliğini ve canını yükseltir.
 
-**Yetenek ağacı**: bir sınıfın yetenekleri sabit sayıda yuva değil, bir ağaçtır: her yeteneğin öğrenildiği bir seviye vardır ve önce başka yetenekler gerektirebilir; ağaç, sınıfının yeteneği olduğu kadar büyüktür. Bir kahraman, seviyesinin ve öğrendiklerinin izin verdiği her yeteneği öğrenir. Paneli ağacı gösterir: sahip olduğu kalın, henüz gelecek olan geleceği seviyeyle birlikte gri, her biri gerektirdiği yeteneğin altında. (etkin) işaretli yeteneği kahraman kendisi kullanır; diğerleri sayılarını kalıcı olarak değiştirir. Her sınıfın tüm aktif becerileri 1. seviyeden itibaren kullanılabilir. Etkileri başlangıçta %50, 4. seviyede %75 ve 7. seviyede %100 olur. Bekleme süreleri değişmez.
+**Yetenek ağacı**:
+
+- Her yeteneğin öğrenildiği bir seviye vardır. Bazıları önce başka bir yetenek ister. Kahraman öğrenebildiği her yeteneği kendisi öğrenir.
+- Kahraman panelinde öğrenilen yetenekler kalın yazılır. Diğerleri gridir ve geleceği seviye yanında yazar.
+- (etkin) yazan yetenekleri kahraman kendisi kullanır. Diğerleri hep çalışır.
+- Kahramanlar sınıflarının bütün etkin yeteneklerini 1. seviyeden itibaren kullanabilir. Başta %50, 4. seviyeden itibaren %75, 7. seviyeden itibaren tam güçle çalışırlar. Bekleme süresi değişmez.
 
 ## İtibar harcamak
 
-Sol üstteki levha harcayabileceğin itibarı ve kademeni gösterir. Kademe, bugüne kadar kazandığın tüm itibara göre belirlenir; harcamak onu düşürmez. Dört şey satın alınabilir:
+Sol üstteki levhada harcayabileceğin itibar ve kademen yazar. Kademe, bugüne kadar kazandığın bütün itibara bağlıdır, harcamak onu düşürmez.
 
 | Ne | Bedel | Ne yapar |
 |----|-------|----------|
-| **Kıdemli kahraman çağır** | 40 itibar | Bir kahraman hemen loncaya katılır; en iyi kahramanından 2 seviye düşüktür (en az 3, en çok 10. seviye). Loncada boş yer olmalı. |
-| **Sıradaki acemi için özellik seç** | 20 itibar | 3 özellik çeker, birini loncanın sıradaki acemisi için seçersin. Sen seçene kadar lonca kimseyi almaz ve aynı anda yalnızca bir seçim bekletir. |
-| **Kraliyet çağrısı** | 15 itibar | Ödül bitene kadar kahramanları daha güçlü çeker, her ödül için bir kez. Kararı yine kahramanlar verir: çok tehlikeli ya da çok az ödeyen işi almazlar. |
-| **İtibarla dirilt** | 25 itibar + 500 altın | Düşen bir kahramanı her zamanki altının yarısına geri getirir. |
+| **Kıdemli kahraman çağır** | 40 itibar | Bir kahraman hemen loncaya katılır, en iyi kahramanından 2 seviye düşük olur (3–10. seviye). Loncada boş yer olmalı. |
+| **Sıradaki kahramanın özelliğini seç** | 20 itibar | Loncaya sıradaki gelecek kahraman için 3 özellikten birini seçersin. Seçene kadar lonca kimseyi almaz. |
+| **Kraliyet çağrısı** | 15 itibar | Bu ödülü bitene kadar daha çok kahraman ister. Her ödülde bir kez. Çok tehlikeliyse ya da az ödüyorsa yine reddederler. |
+| **Dirilt** | 25 itibar + 500 altın | Ölen bir kahramanı her zamanki altının yarısına geri getirir. |
 
-Düğmeyi görmek için loncayı, ödülü ya da düşen kahramanı seç. Gri düğme neyin eksik olduğunu yazar. Düğmeler toplam 15 itibar kazandığında ortaya çıkar. Krallık sayfası satın alabileceklerini listeler ve her birinin yerine bağlantı verir.
+Düğmeyi görmek için loncayı, ödülü ya da ölen kahramanı seç. Düğme griyse neyin eksik olduğu yazar. Düğmeler 15 itibar kazandıktan sonra çıkar. İtibarla alabileceğin her şey Krallık sayfasında listelenir.
 
 ## Kahramanların kendi yaşamı
 
-Yapacak işi olmayan bir kahraman önündeki her seçeneği tartar ve en iyisini seçer: bir ödül, kasabada bir iş ya da keşif.
+İşi olmayan kahraman kendine en uygun olanı seçer: bir ödül, kasabada bir iş ya da keşif.
 
-- **İşler**: demircide daha iyi ekipman almak, pazarda iksir tazelemek, kütüphanede çalışmak, handa bir akşam geçirmek (15 altın; çeşme veya bahçe ücretsiz) ya da yaralı veya yorgunken eve dönmek. Her biri için bina, altın ve gerçek bir ihtiyaç gerekir ve kahraman o binaya yürüyerek gider. Görünürde bir canavar ya da ayakta bilinen bir in olduğu sürece sağlıklı bir kahraman boş akşam almaz: cesaret edebildiği en yakın hedefin üstüne gider (ine her seviyede, 1. seviye de dahil, şan tutkusu temkininden ağır basıyorsa) ya da keşfe çıkar. Yakın zamanda canavar görülen bir yer, taç orayı boş görene dek üç dakika daha avlanır; bilinen bir ine yürümeyen kahraman onun çevresinde, duvarına kendi menzilinin dışından avlanır.
-- **Bağlılık**: kahraman başladığı yolu bitirir. Yalnızca keşif, 30 saniye sonra, açıkça daha iyi bir şey için bırakılır. Tehlike yine önce gelir: ağır yaralı bir kahraman en yakın dinlenme yerine yönelir.
-- **Kaleler**: her seviyede, 1. seviye de dahil, cesur kahramanlar bilinen düşman kalelerine, tek başına göze alabildiklerinde kendiliğinden saldırır; her kahraman onları soyabilir, en hevesli olan hırsızdır. Ama ücret yokken bir kahraman bir kaleye ancak açıkça daha güçlüyse yürür ya da onu yağmalar; dengi bir ine göndermek için ödül gerekir.
-- **Destek**: sınıfı başkalarıyla ilgilenen (iyileştiren, koruyan, yüreklendiren ya da onların yerine duran) ve kendi işi olmayan bir kahraman bir grupla yürür: 30 kare içinde bir ödül işine ya da yürüyüşe giden veya savaşan en yakın kahraman, ki onun işini o grupla göze alabilsin. Grup hareket ettikçe peşinden gider; grup ölünce, durunca ya da eve dönünce, kendisi yaralanınca veya 2 dakika sonra ayrılır.
-- **Hafıza**: bir kahraman başına gelenlerden birkaçını, her birini birkaç dakika boyunca aklında tutar. Loncası saldırıya uğrayan, savunma ödüllerine %30 daha fazla değer verir; ağır yaralıyken başka bir kahramandan yardım gören ya da bir başkasıyla yan yana ödül ücreti alan, o kahramanın üstlendiği ödüle daha fazla değer verir; ağır yaralı eve dönen ya da böyle bir kahramanın düştüğünü gören, o yerin 12 karesi içinde daha iyi şans ister. Kahraman paneli hatırladıklarını gösterir.
-- **Kaybedilen lonca**: loncası yıkılan ya da sökülen kahraman kaybolmaz. Sınıfını toplayan ve yeri olan en yakın binaya, yeniden kurulan lonca dahil, kendi başına taşınır. O zamana dek şato onu barındırır: şatonun her seviyesi için 3 kahramanı 5 dakika, fazlasını 100 saniye. Süresi dolan kahraman taşıdıklarıyla krallıktan ayrılır; günlük ve vakayiname bunu önceden bildirir, paneli saniyeleri sayar.
-- **Bir kahramanın gösterdikleri**: kahraman darbe alınca irkilir, yeteneği devreye girince elini kaldırır, seviye atlayınca sevinir ve düştüğü yerde toz onu almadan önce yığılır. “Hareketi azalt” (Ayarlar) açıkken bunların hiçbirini yapmaz.
-- **Sınıf eğilimleri**: her sınıfın kendi alışkanlıkları vardır. Savaşçılar ağır yaralanana kadar savaşır ve kalelere saldırmayı sever; büyücüler kasabanın yakınında kalır, erken geri çekilir ve çalışmayı sever; kolcular uzaklara gider ve keşif ödüllerini tercih eder; hırsızlar en çok ödeyen ödülün peşine düşer ve kaleleri soyar; muhafızlar ve inşaatçılar kasabada kalır. Her kahramanın kendi temkini ve merakı bunu biraz değiştirir; kahraman paneli eğilimlerini gösterir. Her kahramanın menzili de kendine özgüdür: ne kadar cesur ve meraklıysa kaleden o kadar uzaklaşır, bu yüzden aynı sınıftan iki kahraman aynı yerde kalmaz. Kahraman önce menzilindeki bilinmeyen topraklara yönelir; hiç kalmayınca biraz daha uzağa gider ve kasabanın çevresinde dönüp durmak yerine menzilinin öbür ucuna yürür.
-- **Karşılık vermek**: bir canavar son iki saniye kadar içinde bir kahramana saldırdıysa (ısırık, darbe, ok ya da yetenek; kahramanın savuşturduğu darbe de sayılır), kahraman karşılık verir: her şeyden önce (yolculuğundan, bir hırsızlıktan, bir işten önce) tam o canavarın üstüne gider, canavar nerede olursa olsun; kahramanın görüşünün dışından ateş ediyorsa kahraman yürüyüp yanına gider ve menziline girince dövüşür. Her sınıf bunu yapar, İnşaatçı da; o başka zaman hiç savaşmaz, yalnızca kendisine saldıran canavarla dövüşür. Karşılık, o canavar yaşadığı ve hâlâ bulunabildiği sürece sürer: kahramanın görüşündedir ya da bir kahramana saldırdığı için hâlâ haritada görünür. Canavar düştüğünde ya da gözden kaybolduğunda, ya da kahramanın cesareti kırılıp kaçmaya karar verdiğinde biter; kahraman o zaman kovalamayı bırakır ve yeniden karar verir. Eve dönen ya da dinlenmeye giden bir kahraman karşılık vermez. Bir kahramana saldıran canavar, nerede olursa olsun 10 saniye haritada görünür; böylece saldıran hemen görülür.
-- **Savaştan kaçmak**: HP'si yarının altına düşen savaşan bir kahraman, HP'si %50, %40, %30, %20 ve %10'dayken kaçıp kaçmamayı tartar, her basamakta bir kez; ne kadar aşağı düştüyse kaçma ihtimali o kadar artar. Her seferinde korkusunu cesaretiyle tartar. Korkusu üç şeyden oluşur: yakınındaki en azılı canavarın korkusu (her canavar türünün kendi korkusu vardır: dev sıçan 1, goblin 3, iskelet 6, trol 14, ejderha 18, seçkin bir canavarınki daha fazla), yarasının derinliği ve sınıfının ne kadar kolay kaçtığı (sınıfın geri çekilme noktası, HP'nin %15'i ile %50'si arası, kahramanın kendi güvenlik isteğiyle biraz kayar; ölümüne savaşan sınıflar, yani Mezar Şövalyesi, Yeminli Savaşçı, İnfazcı ve Kalkan Şövalyesi, hiçbir şey eklemez). Cesareti ise seviyesinden, gözü pek bir özelliğin kattığından (Cesur ve Fanatik 4, Metanetli ve Seçilmiş 3, Dayanıklı 2) ve kuşandıklarının verdiği sağlamlıktan oluşur. Korkusu cesaretini ne kadar aşarsa kaçma ihtimali o kadar artar. Korkusu 5 olan bir canavarla karşı karşıya kalan birinci seviye bir kahraman, bir savaş HP'sini %10'a indirdiğinde Büyücüyse yaklaşık %83, Kolcuysa %64, Savaşçıysa %55, Yeminli Savaşçıysa %32 ihtimalle çoktan kaçmış olur; 20. seviyede bu oranlar %62, %27, %12 ve neredeyse hiçtir, birinci seviyede bir trole karşı ise %89, %76, %69 ve %51. Saldırdığı canavardan karşılık yiyen kahraman da aynı şekilde karar verir. Etrafta canavar kalmayınca, HP'si sınıfının geri çekilme noktasının altındaki kahraman iyileşmeye gider.
-- **Kahramanı okumak**: kahraman paneli onun ne yaptığını ve nedenini, nereye gittiğini, neye ihtiyaç duyduğunu ve her açık ödüle karşı tutumunu gösterir: yolda, meşgul ya da reddetme nedeni ve fikrini değiştirecek ödül. Ödül paneli kahramanları bu nedenlere göre gruplar; en kolay ikna edilecekler başta gelir. Panel kahramanın geçmişiyle biter: her birinin oyun saatiyle son sekiz işi; aldığı donanım ve çalıştıkları, üstlendiği ödüller ve onu neyin ikna ettiği (ücret, zaten peşinde olan başkaları ya da hatırladıkları), ne kadar aldığı ve kimin yanında, ağır yaralıyken kimin yardımına geldiği ve ne zaman eve döndüğü.
+### Kasabadaki işler
+
+- Kahramanlar demirciden daha iyi ekipman, pazardan iksir alır, kütüphanede çalışır. Yaralı ya da yorgunsa eve döner.
+- Handa 15 altına dinlenirler. Çeşme ve bahçe ücretsizdir. Görünürde canavar varken ya da bilinen bir in ayaktayken eğlenmeye gitmezler.
+- Kahraman başladığı yolu bitirir. Yalnızca keşfi, 30 saniye sonra, açıkça daha iyi bir şey için bırakır. Ağır yaralıysa önce dinlenmeye gider.
+
+### Av ve kaleler
+
+- Gözü pek kahraman her seviyede bilinen bir kaleye kendiliğinden saldırır. Her kahraman kale soyabilir, en çok da hırsızlar.
+- Ödül yokken bunu yalnızca açıkça daha güçlülerse yaparlar. Denk bir dövüş için ödül koyman gerekir.
+- Bilinen bir ine saldırmak istemeyen kahraman, çevresindeki canavarları avlar.
+- Kahramanlar bir canavarın son görüldüğü yerde üç dakika avlanır ya da sen oranın boş olduğunu görene kadar.
+
+### Bir ekibe yardım
+
+- İyileştiren, kalkan veren, yüreklendiren ya da başkasının yerine darbe alan kahramanlar, işleri yokken bir ekibi izler.
+- 30 kare içinde, bir ödüle ya da ine giden veya savaşan en yakın kahramanı seçerler.
+- Ekip ölünce, durunca ya da eve dönünce, kendileri yaralanınca ya da 2 dakika sonra ayrılırlar.
+
+### Hafıza
+
+Kahraman bazı şeyleri birkaç dakika unutmaz. Panelinde yazar.
+
+- Loncası saldırıya uğradıysa Savun ödülleri onun için %30 daha değerlidir.
+- Ağır yaralıyken bir kahraman ona yardım ettiyse ya da onunla bir ödülü bölüştüyse, o kahramanın aldığı ödülleri daha çok sever.
+- Ağır yaralı eve kaçtıysa ya da böyle bir kahramanın düştüğünü gördüyse, o yerin 12 kare yakınında daha iyi şans ister.
+
+### Loncası giden kahraman
+
+- Loncası yıkılan kahraman, sınıfını toplayan ve yeri olan en yakın binaya taşınır. Yeniden kurduğun lonca da olur.
+- O zamana kadar şatoda kalır: şatonun her seviyesi için 3 kahraman 5 dakika, fazlası 100 saniye.
+- Süre dolunca üstündeki her şeyle gider. Günlük seni önceden uyarır, panelinde geri sayım vardır.
+
+### Her sınıf neyi sever
+
+- Savaşçılar ağır yaralanana kadar savaşır ve kalelere saldırmayı sever.
+- Büyücüler kasabanın yakınında kalır, erken çekilir ve çalışmayı sever.
+- Kolcular uzağa gider ve Keşfet ödüllerini sever.
+- Hırsızlar en çok ödeyen ödülü alır ve kaleleri soyar.
+- Muhafızlar ve İnşaatçılar kasabada kalır.
+- Her kahraman biraz farklıdır. Eğilimleri panelinde yazar. Gözü pek ve meraklı bir kahraman şatodan daha uzağa gider.
+- Kahramanlar önce kendi menzillerindeki bilinmeyen yerleri keşfeder, sonra biraz daha uzağa gider.
+
+### Karşılık vermek
+
+- Bir canavar kahramana vurursa kahraman her şeyi bırakıp o canavarın peşine düşer. Kaçındığı darbe de sayılır. Canavar görünmeyen bir yerden ateş ettiyse bile oraya yürür.
+- Bütün sınıflar bunu yapar. İnşaatçılar yalnızca bu durumda dövüşür.
+- Canavar ölünce, gözden kaybolunca ya da kahraman kaçmaya karar verince biter. Eve ya da dinlenmeye giden kahraman karşılık vermez.
+- Kahramana vuran canavar 10 saniye haritada görünür.
+
+### Öfke
+
+- Yaralı kahraman öfkelenebilir. Yine iksir içer ama artık geri çekilmez. Kişiliği, canavarların hızı ve kaçış yolu bunu etkiler.
+- Krallık sayfasındaki, acemileri koruyan ferman varken acemiler daha seyrek öfkelenir.
+- Kahramanlar kendi loncaları saldırı altındayken de geri çekilmez.
+
+### Kahraman panelini okumak
+
+- Açık her ödül için kahramanın neden istemediği ve hangi ödüle razı olacağı yazar. Ödülün panelinde ikna edilmesi en kolay kahramanlar başta durur.
+- En altta kahramanın son sekiz işi vardır: ekipman, çalışma, ödüller ve aldığı para, ona kimin yardım ettiği ve ne zaman eve kaçtığı.
 
 ## Kahramanlar ve taraflar
 
-İsyancılar, hainler ve insan casuslar, işe alınan kahramanlarla aynı sınıfları, öğrenilmiş becerileri, ekipmanı ve iksirleri kullanır. Taraf ilişkilerine göre savaşır ve yardım eder, kendi loncalarının sınırlı parasını ve erzağını harcar, ayakta kalan kamplarda iyileşirler. Hainler adlarını ve geçmişlerini korur; açığa çıkmamış casusun tarafı bilinmiyor olarak gösterilir. Yabancı kahramanlar Krallığın araştırmalarını veya işe alım kapasitesini paylaşmaz. Düzenleyicideki kahraman fırçası Krallığa ait, dost, tarafsız veya düşman kahramanlar yerleştirebilir.
+- Asiler, hainler ve insan casuslar, senin kahramanlarınla aynı sınıflara, yeteneklere, ekipmana ve iksirlere sahiptir. Kendi loncalarının altınını ve ikmalini kullanır, hâlâ ayakta olan bir kampta dinlenirler.
+- Hain, adını ve geçmişini korur. Henüz bulmadığın casusun tarafı bilinmiyor diye görünür.
+- Yabancı kahramanlar senin araştırmalarını ve lonca yerlerini kullanmaz.
 
-**Boz ayı · Av şahini** — Bir tazı çağırır. Seviye 8’den sonra menzilli düşmanlara çevik şahin, ağır zırh veya üçlü gruplara dayanıklı ayı, diğer durumlarda tazı seçer. Yürünebilir zeminde sahibini izler, ganimet vermez ve sonraki göreve taşınmazlar.
+**Boz ayı · Av şahini**: Hayvan Bekçisi bir tazı çağırır. 8. seviyeden itibaren menzilli düşmanlara karşı şahin, ağır zırha ya da üçlü bir sürüye karşı ayı, diğer durumlarda tazı çağırır. Hayvanlar onu yürüyerek izler, ganimet bırakmaz ve sonraki bölüme geçmez.
 
 ### Kalıcı yoldaşlar
 
-Tehlikeli ortak çatışmaya gerçek katkı, karşılıklı silah arkadaşlığı kurar. Etkili iyileştirme, kalkanın emdiği hasar veya kritik durumdaki bir kahraman adına üstlenilen hasar, kurtarılanın yardım edene borç duymasını sağlayabilir; tekrarlanan tamamlayıcı iş birliği karşılıklı ortaklık kurabilir. Her kahraman en fazla üç önemli yoldaşı kayıtlarda ve kahramanları devralan sefer bölümlerinde korur. Zayıf bağlar etkileşim olmazsa zayıflar; ölüm veya kalıcı ayrılış ilgili bağları temizler. Yalnızca ganimet paylaşımı, yakında durmak, etkisiz yardım ve iptal edilen bayraklar bağı güçlendirmez. Tamamlanan ortak iş kahramanın geçmişine yazılır; ilişkiler kalıcı saldırı veya zırh bonusu vermez.
+- Tehlikeli canavarlarla birlikte savaşan kahramanlar silah arkadaşı olur.
+- Ölmek üzere olan kahraman onu kimin iyileştirdiğini, kimin kalkan verdiğini ya da yerine darbe aldığını unutmaz.
+- Yetenekleri birbirine uyan ve sık sık birlikte çalışan kahramanlar ortak olur.
+- Her kahramanın en çok üç yoldaşı olur. Kayıtlarda ve kahramanları sonraki bölüme taşıyan kampanyalarda korunurlar.
+- İkisi artık birlikte çalışmıyorsa zayıf bağlar silinir. Ölüm ya da ayrılık bağı bitirir.
+- Yakında durmak ya da ganimet bölüşmek sayılmaz. Yoldaşlar saldırı ya da zırh vermez.
 
 ### Yoldaş davetleri
 
-Bir düşman üssünün ödüllü görevine gönüllü olan kahraman, yakındaki boşta duran en fazla üç yoldaşı davet edebilir. Her biri mevcut sağlık, erzak, tehlike, yol ve beklenen ödül payını değerlendirir; başka işi seçebilir. Bekleyen davetler sınırlı toplanma yerlerini ayırırken diğer gönüllülere de yer bırakır. Süreleri ve yeniden davet beklemeleri vardır; toplanmayı yeniden başlatmaz, dinlenme, kurtarma, savaş veya başka işleri kesmezler. Kabul ve ret bağın gücünü değiştirmez. Kayıt mevcut davetleri saklar; yeni sefer haritası davetleri ve beklemeleri temizler, yoldaş kimliklerini korur.
+- Bir kale ödülünü alan kahraman, yakındaki boşta olan en çok üç yoldaşını davet edebilir. Dinlenen, savaşan, birini kurtaran ya da işi olan kahramanlar davet edilmez.
+- Her biri kendi canına, ikmaline, tehlikeye, yola ve ödülden alacağı paya bakıp karar verir. Reddetmek bağı bozmaz.
+- Davet, süresi dolana kadar ekipte bir yer tutar. Başka kahramanlar yine katılabilir.
+- Yeni bir kampanya bölümünde açık davetler silinir, yoldaşlar kalır.
 
 ### Yoldaki yoldaşlar
 
-Kahramanlar kendi yollarını ve geri çekilme kararlarını korur. Güvenli bir üs yürüyüşünde yakındaki geri kalan yoldaşı bir kez, en fazla sekiz saniye beklerler. Destekçiler güvenle ulaşabildikleri yoldaşları seçer, iş değişince veya tehlikeli olunca takibi bırakır ve normal menzili aşmaz. Kayıp, kısa ve sınırlı yerel temkin ile tarih kaydı bırakır, hoşnutsuzluğu artırmaz. Kayıt ilk bekleme süresini korur; yeni harita beklemeyi temizler.
+- Bir kaleye giderken kahraman geride kalan yoldaşını bir kez bekleyebilir, en çok sekiz saniye ve güvenliyse.
+- Başkalarına yardım eden kahramanlar, güvenle ulaşabiliyorlarsa önce yoldaşlarına gider.
+- Yoldaşını kaybeden kahraman bir süre o yerin yakınında daha dikkatli olur.
 
 ### Yoldaşları anlamak
 
-Kahraman ayrıntıları en fazla üç yoldaşı, bağın kaynağını ve birlikte çalışıp çalışmadıklarını, krallıkta başka yerde veya yedekte olduklarını gösterir. Ödül ayrıntıları yanıtları, ret nedenlerini ve ilk sürenin kalanını gösterir. Yaşayan yoldaşların adları yerlerini bulur. Önemli kurtarma, işbirliği ve kayıplar günceye ve sonuç hikâyelerine girer; tekrarlanan haberler birleşir, ölüm ve kalıcı ayrılış ayrı kaydedilir.
+- Kahraman panelinde en çok üç yoldaş, nereden tanıştıkları ve nerede oldukları yazar. Yaşayan birini bulmak için adına tıkla.
+- Ödülün panelinde kimin davet edildiği, ne cevap verdiği, nedeni ve kalan süre yazar.
+- Kurtarmalar, birlikte yapılan işler ve kayıplar Kronik'e yazılır.
 
 <!-- BEGIN COMBAT PAIRINGS -->
 ### Savaş birleşimleri
 
-Her bağımsız deneme sekiz Sv.8 kahraman ve binaları, gerekli yükseltmeleri, araştırmaları, kahraman başına bir iksiri, sınırlı simya ya da kuşatma ikmalini ve kahraman başına 200 altını kapsayan toplam 7000 altın sermayeyle başlar (kalanı hazinede durur). Kahramanlar kendi başlarına hareket eder ve beceri kullanır; onları binalar ve ödüllerle yönlendir. Her düşman en az kıdemli düzeydedir ve uzaktan görünmeden yürür; her deneme en fazla 20 dakika sürer.
+Her deneme sekiz Sv.8 kahraman ve 7000 altınlık bütçeyle başlar. Binalar, gerekli yükseltmeler, araştırmalar, sınırlı simya veya hücum ikmali, kahraman başına bir iksir ve 200 altın buna dahildir. Kalanı hazinededir. Kahramanlar kendileri yürür ve yetenek kullanır; onları binalar ve ödüllerle yönlendir. Düşmanlar en az Kıdemli olur ve görünmeyen uzak bir yerden gelir. Süre sınırı 20 dakikadır.
 
 #### Kalkan dayanıklılığı
 
-Kalkan ve şifa, ağır zırhı yarmak için yine de hasar veren kahramanlara muhtaçtır.
+Kalkan ve iyileştirme yetmez. Ağır zırhı kırmak için hasar da gerekir.
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
@@ -201,16 +274,16 @@ Kalkan ve şifa, ağır zırhı yarmak için yine de hasar veren kahramanlara mu
 
 #### Zehir kontrolü
 
-Zehir ücretli şişe tüketir; arınma ve dağınık hedeflere karşı değer kaybeder.
+Zehir, parayla aldığın şişeleri harcar. Arınan veya dağınık düşmanlara karşı zayıftır.
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Simyacı ×2, Kalkan Şövalyesi ×2, Hospitalye ×2, Kolcu ×2 | Simyacılar loncası, Burç, Sığınak Tapınağı, Arınma Sunağı | Aşındırıcı reaktifler, Kalkan örgüsü, Arındırma menzili | 7000 | 84–134 | 8 | 25.01–35.1 | 0 / 67, 62 / 49 |
+| 1 | Simyacı ×2, Kalkan Şövalyesi ×2, Hospitalye ×2, Kolcu ×2 | Simyacılar Loncası, Burç, Sığınak Tapınağı, Arınma Sunağı | Aşındırıcı reaktifler, Kalkan örgüsü, Arındırma menzili | 7000 | 84–134 | 8 | 25.01–35.1 | 0 / 67, 62 / 49 |
 | 2 | Büyücü ×3, Kolcu ×3, Savaşçı ×2 | Büyücü Kulesi, Kolcu Kulübesi, Arınma Sunağı | Arkan Yakınlık, Keskin Gözler, Arındırma menzili | 7000 | 92.6–104.6 | 8 | 29.16–31.97 | 0 / 0, 0 / 0 |
 
 #### Menzilli kuleler
 
-Kuleler sabit alanı korur; avcılar ve lağımcılar açıkta kalan arka safları cezalandırır.
+Kuleler yalnızca yakınını korur. Avcılar ve Lağımcılar korumasız arka hatta saldırır.
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
@@ -219,16 +292,16 @@ Kuleler sabit alanı korur; avcılar ve lağımcılar açıkta kalan arka saflar
 
 #### Hayvanlı sefer
 
-Yoldaş hayvanlar yaşayan bekçilerine bağlıdır; sağlam ön saflar ani hasarlarını köreltir.
+Hayvanlar için bekçinin hayatta olması gerekir. Sağlam bir ön hat onları yavaşlatır.
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Hayvan Bekçisi ×3, İz Sürücü ×3, Kolcu ×2 | Hayvan Ocağı, Yaban kampı, Kolcu Kulübesi | Sürü eğitimi, Canavar muhafızı, İsabetli uçuş | 7000 | 64–74 | 8 | 34.32–35.44 | 0 / 0, 0 / 0 |
+| 1 | Hayvan Bekçisi ×3, İz Sürücü ×3, Kolcu ×2 | Hayvan Ocağı, Yaban Kampı, Kolcu Kulübesi | Sürü eğitimi, Bekçi savunması, İsabetli uçuş | 7000 | 64–74 | 8 | 34.32–35.44 | 0 / 0, 0 / 0 |
 | 2 | Savaşçı ×2, Kolcu ×3, Büyücü ×3 | Kışla, Kolcu Kulübesi, Büyücü Kulesi | Keskin Gözler, Savaş Taktikleri | 7000 | 64–72.6 | 8 | 30.34–32.45 | 0 / 0, 0 / 0 |
 
 #### Yakın dövüş akını
 
-Hızlı bir yakın dövüş hücumu zehir bulutlarına ve çapraz ateşe açıktır.
+Hızlı yakın dövüş hücumu, zehir bulutlarından ve dört yandan gelen atışlardan çok hasar alır.
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|
@@ -237,7 +310,7 @@ Hızlı bir yakın dövüş hücumu zehir bulutlarına ve çapraz ateşe açıkt
 
 #### Kuşatma yarma
 
-Kuşatma ikmali sınırlıdır; ikmal hattını koru ve takviyeler gelmeden ini yerle bir et.
+Hücum ikmali sınırlıdır. Onu koru ve takviye gelmeden ini yık.
 
 | # | Kahramanlar | Binalar | Araştırma | Sermaye | Süre (sn) | Yaşayan | Hasar/sn | Şifa / kalkan emişi |
 |---|---|---|---|---|---|---|---|---|

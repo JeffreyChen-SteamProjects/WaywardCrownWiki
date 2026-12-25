@@ -5,7 +5,7 @@ description: "Gdzie królestwo potrzebuje pomocy?"
 
 ## Gdzie królestwo potrzebuje pomocy?
 
-Na początek zbuduj koszary i ustaw flagę zwiadu. Wybierz pytanie pasujące do sytuacji na mapie.
+Ty budujesz miasto. Bohaterowie sami decydują, dokąd iść. Jeśli grasz pierwszy raz, zacznij od samouczka. Potem poszukaj poniżej swojego pytania.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
@@ -39,4 +39,4 @@ Na początek zbuduj koszary i ustaw flagę zwiadu. Wybierz pytanie pasujące do 
 - **[Jak stworzyć grywalną mapę?](development/editors.md)** · Edytor map i kampanii
 - **[Jak sprawdzić pierwszą misję?](development/creator-tutorial.md)** · Samouczek twórcy
 - **[Dlaczego nie widać zmian?](development/plugins.md)** · Tworzenie pluginów
-- **[Jak zmienić język?](development/i18n.md)** · Internacjonalizacja
+- **[Jak zmienić język?](development/i18n.md)** · Lokalizacja

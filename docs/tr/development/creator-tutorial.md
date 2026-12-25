@@ -5,95 +5,133 @@ description: "İlk görevimi nasıl denerim?"
 
 ## İlk görevimi nasıl denerim?
 
-**Frostfang örneği (içerik paketi + harita)** → **İçeriği doğrulama** → **Oyun testi**
+Bir örneği kopyala ve tek bir zafer koşulu bırak. Önce kazandırmaması gereken bir şey yap, sonra hedefi tamamla. Yalnızca ikincisi kazandırıyorsa bir dalga daha ekle.
 
 <nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
 
-[Harita ve Kampanya Editörleri](editors.md)  ·  [Eklenti Geliştirme](plugins.md)  ·  [Uluslararasılaştırma](i18n.md)
+[Harita ve Kampanya Editörü](editors.md)  ·  [Eklenti Geliştirme](plugins.md)  ·  [Yerelleştirme](i18n.md)
 
 </nav>
 
-Dosyaları ve hedefi gözden geçirin. Yayını gönder'e tıklayana dek Steam'e hiçbir şey gönderilmez.
+**Frostfang örneği (içerik paketi + harita)** → **İçeriği doğrula** → **Deneme oyunu**
 
-Her şablon **Yaratıcı ve Steam Atölyesi** içinde (ana menü, harita yöneticisi ya da eklenti yöneticisi) başlar ve **Yeni proje** adımından özel bir Atölye öğesine aynı yoldan gider. Yalnızca son adım Steam ister.
+**Yaratıcı ve Steam Atölyesi** sayfasından başla (ana menü, Haritalar ve Kampanyalar ya da Eklenti Yöneticisi). Steam yalnızca yayımlamak için gerekir.
 
 ## Ortak adımlar
 
-1. **Yeni proje**: bir şablon, bir ad ve bir klasör seçin. Pencere bir şey yazmadan önce projenin nereye gideceğini gösterir.
-2. **Projeyi düzenle**: bir eklenti eklenti düzenleyicisinde açılır; bir harita ya da kampanya **Harita / Kampanya Düzenleyicisini Aç** ile, yalnızca projenin gerektirdiklerini yükleyen ayrı bir pencerede açılır. Sonraki adımdan önce kaydedin: denetimler, denemeler ve yayımlama kaydedilmiş dosyaları kullanır.
-3. **İçeriği doğrulama**: her sorun nerede olduğunu söyler; çift tıklamak düzenleyiciyi orada açar.
-4. **Oyun testi**: yalnızca bu proje ve gerektirdikleriyle ayrı bir oyun. Raporu neyin yüklendiğini ve çalışırken tik süresini, belleği ve sprite atlasını iyiden çok ağıra derecelendirerek listeler.
-5. **Dışa aktar…**: aynı proje kimliğiyle bir ZIP ya da klasör; saklamak ya da paylaşmak için.
-6. **Atölyede yayınla**: Steam açıkken ilk deneme için **Gizli** seçin, ardından **Kontrol et ve gözden geçir** ve **Yayını gönder**. Yayımlamak yüklemeyi sınamaz: öğeyi **Atölyeye Göz Atın** içinde bulun, **Abone ol** kullanın ve kullanılabilir olana dek **Abonelikler** içinde izleyin.
+1. **Yeni proje**: bir şablon, ad ve klasör seç. Pencere projenin nereye konacağını gösterir.
+2. **Projeyi düzenle**: değiştir, sonra kaydet. Denetim, deneme oyunu ve yayımlama kaydedilmiş dosyaları kullanır.
+   - Eklenti, eklenti editöründe açılır.
+   - Harita ya da kampanya, **Harita / Kampanya Editörünü Aç** ile ayrı bir pencerede açılır. Orada yalnızca projenin gerektirdiği içerik vardır.
+3. **İçeriği doğrula**: her sorunun yerini söyler. Editörü orada açmak için soruna çift tıkla.
+4. **Deneme oyunu**: yalnızca bu proje ve gerektirdikleriyle ayrı bir oyun. Raporda neyin yüklendiği yazar. Oyun açıkken tick süresini, belleği ve resim atlasını “iyi”den “çok ağır”a kadar değerlendirir.
+5. **Dışa aktar…**: saklamak ya da paylaşmak için ZIP ya da klasör olarak kaydet. Proje kimliği değişmez.
+6. **Atölye'de yayımla**: önce Steam'i aç.
+   - İlk deneme için **Gizli** seç.
+   - **Kontrol et ve gözden geçir**'e, sonra **Yayını gönder**'e tıkla. Ondan önce Steam'e hiçbir şey gönderilmez.
+   - Yayımlamak, öğenin yüklenip yüklenmediğini denemez. Onu **Atölyeye Göz At** içinde bul, **Abone ol**'a tıkla ve **Abonelikler**'de kullanılabilir görünmesini bekle.
 
 ## Frostfang örneği (bitmiş bir içerik paketi ve haritası)
 
-Şablon, söküp incelenecek bitmiş bir örnektir: bir kahraman sınıfı (Ayaz Muhafızı), bir canavar (Kırağı Yetisi), sınıfı toplayan salon, canavarın geldiği in, iki yetenek, bir araştırma ve adlı bir boss içeren, her birinin kendi resmi ve sesi olan bir içerik paketi ile bu paketi gerektiren ve boss yenilerek kazanılan bir harita. Aynı pencere, diğer Atölye kategorileri için de bitmiş birer örnek sunar; her biri **Örnek: <kategori>** adıyla yer alır (aralarında bir harita, bir kampanya, bir hikâye, bir dizi meydan okuma ve araştırma, etkinlik ve dil paketleri vardır): oynamak, incelemek ve değiştirmek için kendi projeniz olarak kopyalanır.
+Açıp inceleyebileceğin bitmiş bir örnek.
 
-1. Haritayı arazi editöründe açın ve **Nesneler…** düğmesine basarak her tanımın oyundaki hangi şeyi temel aldığını görün; bir sayıyı ya da adı değiştirin, kaydedin ve sonucu haritaya yerleştirin.
-2. **Deneme oyunu** düğmesine basarak haritayı yalnızca bu paketle oynayın (önce haritayı kaydeder).
-3. Önce paketi, sonra haritayı yayımlayın: yayımlama penceresi paketin Atölye öğesini gerekli öğe olarak önerir.
+- Pakette bir kahraman sınıfı (Ayaz Muhafızı), bir canavar (Kırağı Yetisi), sınıfı getiren salon, canavarın çıktığı in, iki yetenek, bir araştırma ve adlı bir boss var. Her birinin kendi resmi ve sesi var.
+- Harita bu paketi gerektirir. Boss'u yenince kazanırsın.
+- **Yeni proje**'de öteki Atölye kategorilerinin de bitmiş örnekleri var. Adları **Örnek:** ve kategoriyle başlar. Her biri kendi projen olarak kopyalanır.
+
+1. Haritayı arazi editöründe aç ve **Nesneler…** düğmesine bas. Her tanımın oyundaki hangi şeyi temel aldığını görürsün. Bir sayıyı ya da adı değiştir, kaydet ve haritaya yerleştir.
+2. **Deneme oyunu**'na bas. Haritayı kaydeder, sonra yalnızca bu paketle oynatır.
+3. Önce paketi, sonra haritayı yayımla. Yayımlama penceresi paketin Atölye öğesini gerekli öğe olarak önerir.
 
 ## Harita
 
-Şablon; bir kalesi, iki kare doğusunda 100 altınlık bir sandığı, 500 başlangıç altını olan ve sandıkları toplayınca kazanılan 32×32 bir haritadır.
+32×32 bir harita. Bir şato, onun iki kare doğusunda 100 altınlık bir sandık ve 500 başlangıç altını var. Sandıkları toplayınca kazanırsın.
 
-1. Arazi düzenleyicisinde araziyi boyayın, yapıları, kaleleri ve sandıkları yerleştirin, sonra kaydedin.
-2. **İçeriği doğrulama**, kahramanların kaleden ulaşamadığı bir kale, sandık ya da patron için uyarır.
-3. Sürüm: yayımladığınız her değişiklikte **Proje versiyonu** değerini yükseltin. Eski sürümle yapılan kayıtlar onun bir kopyasını saklar.
+1. Arazi editöründe araziyi boya, binaları, kaleleri ve sandıkları yerleştir. Kaydet.
+2. **İçeriği doğrula**, kahramanların şatodan ulaşamadığı kale, sandık ya da boss için uyarır.
+3. Yayımladığın her değişiklikte **Proje sürümü**'nü yükselt. Eski sürümle yapılan kayıtlar onun bir kopyasını saklar.
 
 ## Kampanya
 
-Şablon, her biri aynı kale ve sandıkla kendi haritasına sahip iki bölümdür; kampanya dosyası onları sıralar ve her birine bir başlık, hikâye metni ve başlangıç altını verir.
+İki bölüm, her birinin kendi haritası var. İki haritada da aynı şato ve sandık bulunur. Kampanya dosyası sırayı ve her bölümün başlığını, hikâye metnini ve başlangıç altınını belirler.
 
-1. Bölüm sırasını, zaferleri, hikâye metnini, aktarılanları ve tetikleyicileri ayarlamak için arazi düzenleyicisinde kampanya panelini açın.
-2. **Oyun testi** herhangi bir bölümden başlayabilir.
-3. Bağımlılıklar: bir bölüm bir eklentinin birimlerini kullanıyorsa, o eklentinin projesini **Bağımlılıklar** içine `>=1.0.0, <2.0.0` gibi bir sürüm aralığıyla ekleyin.
+1. Arazi editöründe kampanya panelini aç. Bölüm sırasını, zafer koşullarını, hikâye metnini, aktarılanları ve tetikleyicileri ayarla.
+2. **Deneme oyunu** istediğin bölümden başlayabilir.
+3. Bir bölüm bir eklentinin birimlerini kullanıyorsa, o eklentinin projesini `>=1.0.0, <2.0.0` gibi bir sürüm aralığıyla **Bağımlılıklar**'a ekle.
 
 ## Krallık görevi (tek bölüm: brifing, ödüller, dalgalar, boss)
 
-Şablon; brifing, kasaba, in, tacın Keşfet, Öldür ve Savun bayrakları, duyurulan iki dalga, adı olan bir patron ve isteğe bağlı bir buluntu içeren tek bir krallık bölümüdür. Kampanya panelinde bölüm bölüm parçalarına ayırın, sonra ortak adımları izleyin.
+Tek bir krallık bölümü. İçinde brifing, kasaba, bir in, krallığın “Keşfet”, “Öldür” ve “Savun” bayrakları, önceden haber verilen iki dalga, adlı bir boss ve isteğe bağlı bir hedef var. Onu kampanya panelinde aç, sonra ortak adımları izle.
 
 ## Eklenti
 
-Şablonda bir kahraman sınıfı, bir düşman, sınıfı toplayan bir yapı, düşmanı gönderen bir kale, bir yetenek, bir araştırma, bir olay, adı olan bir patron, bir kare görünümü ve bir İngilizce dil dosyası vardır; hepsi projenin kendi ad alanındadır.
+Şablonda bir kahraman sınıfı, bir düşman, sınıfı getiren bir bina, düşmanı gönderen bir kale, bir yetenek, bir araştırma, bir olay, adlı bir boss, bir kare görünümü ve İngilizce bir dil dosyası var. Hepsi projenin kendi ad alanını kullanır.
 
-1. **Nesneler** sekmesinde düzenleyin. Çubuk bir tür seçer; her tanım, oyunun ona vereceği ad ve resimle listelenir ve seçili olan önizlenir (yürüyen birim yürür). **Yeni…** bir tanımı neyi temel aldığına ve adına göre ekler; resmi ve sesi kendi satırlarında seçilir ya da içe aktarılır; özellik formu temel tanımdan alınan değerleri gri gösterir ve oyunun sınırları dışındaki bir değeri hemen işaretler. **Gelişmiş**, ID ile ekleme satırını ve tanımın JSON'unu gösterir. Ad, eklentinin her dilinde ayrı verilir; altındaki satırlarda (**Dil ekle** eklentiye bir dil daha verir). Bir şato yolunun etkileri ve uzmanlıkları için tabloları, öteki metinleri için satırları vardır.
-2. Varlıklar: **Varlıklar** sekmesi üzerine bırakılan resim dosyalarını alır ve her birini boyut ve bellek sınırlarıyla karşılaştırır. Şablonun kare görünümü örnek resim olarak `preview.png` kullanır; onu orada değiştirin.
-3. Geçersiz kılmalar: **Oyundan kopyala…**, oyunun bir karakterinin tam kopyasını kendi kimliğinizle ekler; kopya, kullanıldığı yerde aslının yerini alır. Yerleşik bir kimlikli tanım (örneğin tabanı `SLIME` olan `SLIME`) eklenti açıkken oyunun kendi balçığını değiştirir; hangi eklentinin geçersiz kılmasının kazandığını **İçerik profilleri** gösterir.
-4. Sürümler: **Proje versiyonu** projenin kendi sürümüdür; **Desteklenen oyun versiyonları** kabul ettiği oyun sürümleri aralığıdır (`*` hepsi için).
+1. **Nesneler** sekmesinde düzenle.
+   - Çubuktan bir tür seç. Tanımlar oyundaki adı ve resmiyle listelenir, seçili olanın önizlemesi görünür.
+   - **Yeni…** bir tanım ekler. Neyi temel alacağını seç ve ona bir ad ver.
+   - Resmi ve sesi tanımın kendi satırlarında seç ya da içe aktar.
+   - Özellik formundaki gri değerler temel tanımdan gelir. Oyunun sınırları dışındaki bir değer hemen işaretlenir.
+   - Eklentinin her dili için adın altında bir satır var. **Dil ekle** ile eklentiye yeni bir dil eklersin.
+   - Bir şato yolunun etkileri ve uzmanlıkları için tabloları, öteki metinleri için satırları var.
+   - **Gelişmiş**, ID ile ekleme satırını ve tanımın JSON'unu gösterir.
+2. Resim dosyalarını **Varlıklar** sekmesine bırak. Her biri boyut ve bellek sınırlarıyla birlikte gösterilir. Şablondaki kare görünümü örnek resim olarak `preview.png` kullanır, onu burada değiştir.
+3. Gerekirse oyunun kendi içeriğinin yerine seninkini koy.
+   - **Oyundan kopyala…**, oyundaki bir karakterin tam kopyasını özgün ID'siyle ekler. Kopyan, kullanıldığı her yerde aslının yerini alır.
+   - Yerleşik bir ID'si olan tanım (örneğin tabanı `SLIME` olan `SLIME`), eklenti açıkken oyunun kendi balçığını değiştirir.
+   - Birkaç eklenti aynı şeyi değiştiriyorsa hangisinin geçerli olduğunu **İçerik profilleri** gösterir.
+4. Sürümleri ayarla. **Proje sürümü** projenin kendi sürümüdür. **Desteklenen oyun sürümleri** kabul ettiği oyun sürümlerinin aralığıdır (`*` hepsi demektir).
 
-## Baş düşman eğitimi (eklenti + iki bölümlü sefer)
+## Boss eğitimi (eklenti + iki bölümlük kampanya)
 
-Şablon, bir eklenti ve onu gerektiren iki bölümlük bir kampanya içeren bir klasördür; ikinci bölüm eklentinin adı olan patronunu yenerek kazanılır.
+İçinde bir eklenti ve onu gerektiren iki bölümlük bir kampanya olan bir klasör. İkinci bölümü, eklentideki adlı boss'u yenerek kazanırsın.
 
-1. Kampanyanın **Bağımlılıklar** alanı eklentinin projesini ve sürümünü verir, bu yüzden deneme eklentiyi de yanında götürür.
-2. Önce eklentiyi, sonra kampanyayı yayımlayın: yayımlama penceresi eklentinin Atölye öğesini gerekli öğe olarak önerir.
-3. Her değişiklikte eklentinin **Proje versiyonu** değerini yükseltin; kampanyanın aralığını onu kabul edecek genişlikte tutun.
+1. Kampanyanın **Bağımlılıklar** alanında eklentinin projesi ve sürümü yazar, bu yüzden deneme oyunu eklentiyi de yükler.
+2. Önce eklentiyi, sonra kampanyayı yayımla. Yayımlama penceresi eklentinin Atölye öğesini gerekli öğe olarak önerir.
+3. Her değişiklikte eklentinin **Proje sürümü**'nü yükselt. Kampanyanın sürüm aralığını onu kabul edecek kadar geniş tut.
 
 ## İsteğe bağlı harabe verileri
 
-Bir harita ya da kampanya bölümü, kalıntı düzenleyicisinde (**Kalıntı dalları**) yapılan en fazla iki kalıntı alanı taşıyabilir: her biri haritaya önceden yerleştirilmiş bir binanın üzerine konan bir antik işaret kulesi, bir mühürlü mezar ya da bir kayıp istasyondur. Bir alan, sabit seçeneklerinden en fazla iki karar sunar; bunun dışındaki her şey reddedilir. Keşif tek başına ücret almaz veya süre başlatmaz. Kayıtlar kabul edilen seçimleri, masrafları, iadeleri ve tek seferlik ödülleri korur.
+Bir haritada ya da kampanya bölümünde en fazla iki harabe olabilir. Bunları harabe editöründe (**Harabe dalları**) ayarla.
+
+- Harabe, haritada zaten duran bir binaya konan Antik işaret kulesi, Mühürlü mezar ya da Kayıp istasyondur.
+- Bir harabe, sabit seçeneklerinden en fazla iki karar sunar. Başka bir şey kabul edilmez.
+- Harabeyi bulmak bedavadır ve süre başlatmaz.
 
 ## İsteğe bağlı goblin ikmali
 
-Bir harita ya da kampanya bölümü, goblinlerin yuva genişlemesini Goblin Çadırlarından en fazla dördü için açabilir. Taşıyıcı gerçekten gelmeli ve yaşayan işçi yerinde inşa etmelidir. Konvoy, refakatçiler, savunucular ve baskınlar sonlu bütçeyi paylaşır: kaynak başına en fazla dört tur ve 64 yeni birim. Karakol kaybı çıkmamış baskını geciktirip zayıflatır; ana üs yıkılırsa yeni üretim durur ama yaşayan birimler ve isteğe bağlı karakollar kalır. Karakollar zafer için gereken ana üsleri artırmaz. Genişlemeye katılmayan bir çadır her zamanki baskınlarını sürdürür. Taşıyıcılar özel sandıklar, animasyonlar ve sesler kullanır; yalnızca atanmış konvoylarda görünür. Keşiften sonra hareket eden taşıyıcıya ödül konabilir. Ölümü o yükü iptal eder ve üretimi geciktirir; sağ kalan muhafızlar savaşta kalır. Yük ve ödül birer kez sonuçlandırılır; iptalde normal iade kuralları uygulanır. Karakolların iskele, tamamlanmış ikmal sundurması ve yıkıntı görselleri ayrıdır. Yaşayan işçi saldırılabilir alanı inşa eder; tamamlanmadan yeni savunucu üretilmez. Karakolun yıkılması çıkmamış saldırıları geciktirir ve toplanmayı ana yuvaya taşır. Ana yuvanın yıkılması üretimi durdurur ama sağ kalan birlikler ve sahipsiz karakollar kalır. Her kaynak en fazla bir dekoratif yıkıntı tutar; savunucu veya zafer hedefi eklemez.
+Bir haritada ya da kampanya bölümünde en fazla dört Goblin Kampı karakol kurabilir. Listeye almadığın kamplar her zamanki gibi baskın yapar.
 
-Yuva genişlemesi formu harita ve kampanyalarda ortaktır: dört Goblin Çadırına kadar kaynak, koruma, hazırlık, teslim, inşaat, toplanma ve bekleme süreleri, döngüler, ortak bütçe, muhafızlar ve kaynak başına sekiz yasak dikdörtgen. Süreler 0,2 adımlı oyun saniyesidir. Uygula taslağı günceller; iptal değerleri korur. Harita kaynaklarını boşaltmak genişlemeyi kapatır. Seviyedeki açık kapatma haritadan önceliklidir; aksi halde boş seviye listesi harita ayarlarını devralır. Yinelenen veya eksik kaynaklar ile harita dışı bölgeler kaydetmeden önce reddedilir.
+Goblinler şunları yapar:
 
-Ortak harita karakol sınırı birden dörde ayarlanır. Yeni alanı finanse eden konvoy çıkmadan yer ayırır; sınır dolunca diğer kaynaklar birlik çıkarmadan veya baskın biriktirmeden bekler. Yaşayan sahipsiz karakol yıkılana kadar yerini tutar.
+- Bir ikmal taşıyıcısı ve eskortları kurulacak yere yürür. İş, taşıyıcı varınca başlar ve yaşayan bir işçi ister.
+- Konvoylar, eskortlar, savunucular ve baskınlar tek bir birim sınırını paylaşır: kaynak başına en fazla dört tur ve 64 yeni birim.
+- Oyuncular keşfettikleri taşıyıcıya “Öldür” ödülü koyabilir. Taşıyıcı ölünce yükü yok olur ve üretim gecikir. Eskortları savaşmaya devam eder.
+- Karakola yapılırken de saldırılabilir. Bitene kadar yeni savunucusu olmaz.
+- Karakol yıkılırsa henüz çıkmamış baskınlar gecikir ve zayıflar. Akıncılar yine ana inde toplanır.
+- Ana in yıkılırsa yeni üretim durur. Yaşayan birimler ve karakollar kalır.
+- Karakollar ve yıkıntıları zafer için sayılmaz.
 
-Uyarılı canavar ve BOSS becerilerinde isteğe bağlı kullanım menzili (1–32 kare) hedefi seçer; yarıçap isabet alanıdır. Büyücü ölürse uyarı iptal edilir.
+Harita ya da kampanya editöründeki **İn genişlemesi** formunda ayarla:
 
-Düşman ikmal istihbaratı yalnızca gözlenen noktaları ve alanları gösterir. Ana yuvanın üretim, sağlık, hazine ve savunucuları, karakol aşaması/ilerlemesi ve konvoy konumları ayrı gözlem saatleri tutar. Görüş dışında son değer kalır; gizli inşaat veya yıkım bilinen görüntüyü değiştirmez. Yeniden keşif günceller. Rota en fazla on altı gözlenmiş nokta tutar. Yükleme sonrası bildirim tekrarlanmaz; brifing sonlu bütçeye karşı dört stratejiyi açıklar.
+- Haritada zaten duran en fazla dört Goblin Kampı seç.
+- Koruma, hazırlık, teslim, inşaat, toplanma ve bekleme sürelerini ayarla. Süreler oyun saniyesidir, 0,2 adımla değişir.
+- Tur sayısını, ortak birim sınırını ve eskortları ayarla.
+- Kaynak başına en fazla sekiz yasak dikdörtgen işaretle.
+- Haritadaki karakol sınırını birden dörde kadar ayarla. Konvoy yola çıkmadan bir yer ayırır, karakol da yıkılana kadar o yeri tutar. Boş yer yoksa öteki kaynaklar bekler ve birim göndermez.
+- Genişlemeyi kapatmak için haritadaki bütün kaynakları temizle.
+- Haritada açık olsa bile bir kampanya bölümü genişlemeyi kapatabilir. Kapatmazsa ve kendi listesi boşsa haritanın ayarlarını kullanır.
+- Aynı kaynak iki kez seçilmişse, kaynak haritada yoksa ya da dikdörtgen haritanın dışındaysa form kaydedilmez.
 
-Serbest oyunda sonlu goblin çadırı genişlemesi isteğe bağlıdır ve başlangıçta kapalıdır. Karma veya goblin oyunları seçilen yuva sayısından bir yeri çadıra ayırır ve en fazla dört mevcut çadırı bağlar; toplam artmaz. Diğer ırklara yeni kaynak eklenmez. Seferler yazar ayarlarını kullanır.
+Önceden uyarı veren canavar ve boss yetenekleri, hedef seçmek için bir kullanım menzili (1–32 kare) alabilir. Yarıçap yine vurduğu alandır. Yeteneği kullanan ölürse uyarı iptal olur.
 
-İskele, depo ve harabe ayrı siluetler ve hareketli kumaş taşır; azaltılmış hareket kumaşı durdurur. Kurye yalnızca gerçek çalışma ilerlerken çekiç kullanır. Konvoy keşfi ve gözlenen inşaat, tamamlanma ve harabe kendi simge ve seslerine sahiptir. Gizli değişimler ve yükleme bildirimleri tekrarlamaz. Küçük yazar formları ve istihbarat kaydırılabilir; bilgi paneli klavyeyle de kaydırılır.
+Haritadaki **Düşman ikmal istihbaratı** katmanı inleri, karakolları, konvoyları ve yolları krallığın son gördüğü hâliyle gösterir. Bir yolda en fazla on altı nokta tutulur. Yeniden keşfedince güncellenir.
+
+Sandbox Modu'nda **Goblinler ileri karakol kurar** baştan açıktır. Kampanyalar kendi ayarlarını kullanır.
 
 ## Şablonlarda asla bulunmayanlar
 
-Bir şablonda gerçek bir Atölye öğe kimliği, bir Steam hesabı ya da mutlak bir yol bulunmaz: proje kimlikleri bilgisayarınızda yeniden oluşturulur ve her dosya projeye göre adlandırılır.
+Şablonda gerçek bir Atölye öğe kimliği, Steam hesabı ya da tam dosya yolu yoktur. Proje kimliğini senin bilgisayarın üretir. Dosya adları projeye göre yazılır.
 
 ## Sırada ne var?
 

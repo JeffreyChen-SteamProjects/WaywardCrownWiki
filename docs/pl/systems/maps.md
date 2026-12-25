@@ -5,11 +5,7 @@ description: "Dlaczego cel jest poza zasięgiem?"
 
 ## Dlaczego cel jest poza zasięgiem?
 
-1. Kamera: przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. Kółko myszy przybliża i oddala.
-
-2. Ciemny teren jest niezbadany. Bohaterowie rozpraszają mgłę w marszu, a łowcy zapuszczają się najdalej. Odsłonięty teren zostaje na mapie, lecz potwory widać tylko tam, gdzie sięga obecny wzrok bohatera.
-
-3. Twoje królestwo wykryło legowisko. Kliknij Warstwy (M), aby przełączać nakładki mapy: znane zagrożenia, zaopatrzenie, złoto w drodze, prace ekipy i zasięg zaklęć.
+Sprawdź drogę od bramy zamku do wolnego pola przy celu. Zanim zlecisz prace terenowe, wyślij tam jeszcze raz zwiad. Zbadany teren zostaje na mapie, ale wrogowie mogli się przenieść.
 
 <nav class="guide-links" data-search="Szukaj" aria-label="Czytaj dalej">
 
@@ -17,74 +13,77 @@ description: "Dlaczego cel jest poza zasięgiem?"
 
 </nav>
 
-## prace terenowe
+1. Przytrzymaj prawy przycisk myszy i przeciągnij, by przesunąć mapę. Kółkiem myszy ją przybliżysz i oddalisz.
 
-Oznacz pola na mapie, a właściwi robotnicy zajmą się resztą. Złoto pobierane jest przy oznaczeniu i zwracane w całości, jeśli anulujesz przed rozpoczęciem prac.
+2. Ciemny teren jest niezbadany. Bohaterowie odkrywają go po drodze, a najdalej chodzą łowcy. Potwory widać tylko tam, gdzie twoje królestwo widzi w tej chwili.
 
-Wybierz projekt, a następnie kliknij pole lub przeciągnij po mapie.
+3. Kliknij Warstwy (M), by pokazać na mapie znane zagrożenia, zaopatrzenie, złoto w drodze, prace ekipy i zasięg zaklęć.
+
+## Prace terenowe
+
+Wybierz projekt, a potem kliknij pole albo przeciągnij po mapie. Zajmą się tym odpowiedni robotnicy. Płacisz, gdy oznaczasz pole. Jeśli anulujesz, zanim zaczną, dostaniesz całość z powrotem.
 
 | Nazwa | Funkcja |
 | --- | --- |
-| Droga | Wieśniacy kładą kamienną drogę na otwartym, niezabudowanym terenie. |
-| Trawa | Druidzi zamieniają piasek, śnieg, błoto, łąkę lub las z powrotem w otwartą trawę. |
-| Drzewo | Druidzi sadzą drzewa, zmieniając pole w las spowalniający ruch i zasłaniający wzrok. |
-| Rośliny | Druidzi sieją dzikie kwiaty i zarośla na otwartym terenie. |
-| Góra | Krasnoludy spiętrzają otwarty teren w góry, przez które idzie się powoli. Sąsiadujące pola górskie wznoszą się wspólnie wyżej. |
-| Kopanie | Krasnoludy drążą skałę przylegającą do tunelu lub innego oznaczonego pola. Przełącz widok na podziemia, by oznaczać. |
-| Kopalnia | Wydobywaj 20 złota co porę roku przez sześć pór. |
-| Tunel | Przebij drogę przez jedno pole gór. |
-| Obrona przełęczy | Wybrukuj przełęcz. Posterunki i wieże spowalniają wrogów. Latarnie zwiększają zasięg, bastiony siłę efektu. |
-| Most zwodzony | Wybierz brzeg przy 1–4 polach wody. Steruj w podsumowaniu i napraw na tym brzegu po czterech porach roku. |
+| Droga | Wieśniacy kładą ją na otwartym terenie bez budynków. |
+| Trawa | Druidzi zamieniają piasek, śnieg, błoto, kwietną łąkę lub las w łąkę. |
+| Drzewo | Druidzi zamieniają pole w las. Spowalnia on ruch i zasłania widok. |
+| Rośliny | Druidzi sadzą kwiaty i krzewy na otwartym terenie. |
+| Góra | Krasnoludy usypują na otwartym terenie górę, przez którą idzie się wolno. Góry na sąsiednich polach są wyższe. |
+| Kopanie | Krasnoludy kopią w skale przy tunelu albo przy innym oznaczonym polu. Najpierw przełącz widok pod ziemię. |
+| Kopalnia | Góra daje 20 zł co sezon przez sześć sezonów. |
+| Tunel | Przebija drogę przez jedno pole góry. |
+| Obrona przełęczy | Brukuje przejście między górami. Posterunek strażnika lub Wieża strzelnicza w pobliżu spowalnia wrogów. Stos sygnałowy sięga dalej, a Bastion spowalnia mocniej. |
+| Most zwodzony | Kliknij brzeg przy 1–4 polach wody. Podnosisz go i opuszczasz w Przeglądzie królestwa. Po czterech sezonach napraw go z tego samego brzegu. |
 
 ## Typy terenu
 
-| Teren | Przejezdny | Koszt ruchu | Położenie | Odradzanie wrogów |
+| Teren | Da się przejść | Koszt ruchu | Położenie | Pojawiający się wrogowie |
 |-------|------------|-------------|-----------------|---------------------|
 | **Łąka** | Tak | 1 | Płasko | Olbrzymi szczur, Bandyta, Harpia |
-| **Las** | Tak | 2 | Nieco wyżej | Szlam, Zombie, Wilkor, Olbrzymi pająk, Mroczny kultysta |
-| **Góry** | Tak | 3 | Wysoko | Goblin, Szkielet, Smok, Ork siłacz, Goblin łucznik, Troll |
+| **Las** | Tak | 2 | Nieco wyżej | Szlam, Zombie, Wilkor, Mroczny kultysta, Olbrzymi pająk, Saper, Gobliński szaman, Bandycki sabotażysta, Wiązacz klątw |
+| **Góry** | Tak | 3 | Wysoko | Goblin, Szkielet, Smok, Ork siłacz, Goblin łucznik, Troll, Pikinier, Tarczownik, Bestia oblężnicza, Wrogi nekromanta, Widmowy łowca, Nietoperz wampir |
 | **Woda** | Nie | — | Nisko | — |
 | **Miasto** | Tak | 1 | Płasko | — |
 | **Droga** | Tak | 1 | Płasko | — |
-| **Bagno** | Tak | 3 | Nieco niżej | — |
-| **Pustynia** | Tak | 2 | Nieco wyżej | Piaskowa zjawa |
+| **Bagno** | Tak | 3 | Nieco niżej | Plujnik jadu, Dzielący się szlam |
+| **Pustynia** | Tak | 2 | Nieco wyżej | Piaskowa zjawa, Jadowity skorpion, Piaskowcowy strażnik |
 | **Błoto** | Tak | 2 | Nieco niżej | — |
-| **Śnieg** | Tak | 1 | Nieco wyżej | Olbrzymi szczur, Bandyta, Harpia |
-| **Wzgórza** | Tak | 1 | Wyżej | Olbrzymi szczur, Bandyta, Harpia |
-| **Pustkowie** | Tak | 2 | Nieco wyżej | Piaskowa zjawa |
-| **Kwietna łąka** | Tak | 1 | Płasko | Olbrzymi szczur, Bandyta, Harpia |
-| **Preria** | Tak | 1 | Płasko | Olbrzymi szczur, Bandyta, Harpia |
+| **Śnieg** | Tak | 1 | Nieco wyżej | Jak na Łące |
+| **Wzgórza** | Tak | 1 | Wyżej | Jak na Łące |
+| **Pustkowie** | Tak | 2 | Nieco wyżej | Jak na Pustyni |
+| **Kwietna łąka** | Tak | 1 | Płasko | Jak na Łące |
+| **Preria** | Tak | 1 | Płasko | Jak na Łące |
 
 :::tip[Koszt ruchu]
-Niższe wartości oznaczają szybsze poruszanie się. Droga i Miasto mają najniższy koszt ruchu (1), podczas gdy Góry i Bagno mają najwyższy (3). Dobre wykorzystanie dróg może znacznie poprawić efektywność podróżowania bohaterów.
+Im mniej, tym szybciej. Na polu z drogą koszt wynosi 1, więc droga najbardziej pomaga w górach i na bagnach (3).
 :::
 
 ## Skrzynie ze skarbami
 
 | Właściwość | Wartość |
 |------------|---------|
-| Początkowa liczba | 250 na mapie 1000 × 1000, proporcjonalnie mniej na mniejszej, co najmniej 10 |
-| Zakres złota | 20 ~ 55 szt. złota |
-| Lokalizacja | Przejezdne obszary poza Miastami |
+| Początkowa liczba | 250 na mapie 1000 × 1000, mniej na mniejszej, co najmniej 10 |
+| Złoto w skrzyni | 20 ~ 55 zł |
+| Miejsce | Tam, gdzie da się przejść, poza Miastem |
 
-Bohaterowie automatycznie podnoszą skrzynie ze skarbami, gdy po nich przechodzą. Dzięki umiejętności badawczej „Zmysł skarbów” ilość złota jest zwiększona o +50%. Otwarta skrzynia zostaje na miejscu z odchylonym wiekiem przez dwie minuty czasu gry, a potem znika. Nie blokuje placu budowy, a postawiony na niej budynek ją usuwa.
+Bohater otwiera skrzynię, gdy na nią wejdzie. Z badaniem „Zmysł skarbów” jest w niej o 50% więcej złota. Otwarta skrzynia znika po dwóch minutach gry i można na niej budować.
 
 ## Specyfikacja mapy
 
 | Właściwość | Wartość |
 |------------|---------|
 | Domyślny rozmiar | 1000 × 1000 pól |
-| Regulowany zakres | 250 ~ 1000 pól |
+| Zakres do wyboru | 250 ~ 1000 pól |
 
 ## Generowanie mapy
 
-Mapy piaskownicy powstają za każdym razem losowo:
+Każda mapa w trybie piaskownicy jest losowa:
 
-1. Rozkłada się teren
-2. Ląd dostaje wysokości: góry wznoszą się od podnóża ku środkowi pasma, wzgórza wspinają się ku górom, które otaczają, a stoki są wygładzone, więc wyżyny wyglądają jak zbocza, a nie stopnie. Poziom, którego mapa nie ma własnych wysokości (samouczek, królestwo z wersji demo, wyprawy), dostaje je z terenu w ten sam sposób. Budynek postawiony na zboczu lub na górze stoi na wyrównanym gruncie na średniej wysokości swojego obrysu.
-3. Zamek i strefa Miasta stają w losowym miejscu środkowej połowy mapy (pozostałe kształty krainy ustawiają go według własnej reguły)
-4. Na dzikich terenach rozrzuca się skrzynie ze skarbami: 250 na mapie 1000 × 1000 pól, na mniejszej mapie mniej, proporcjonalnie do jej powierzchni, nigdy mniej niż 10
-5. Twierdze wrogów stają z dala od Zamku
+- Zamek i Miasto stoją w losowym miejscu środkowej połowy mapy. Przy niektórych kształtach krainy stoją gdzie indziej
+- Twierdze wrogów są daleko od zamku
+- Góry są tym wyższe, im bliżej środka pasma, a wzgórza rosną w stronę gór, przy których leżą
+- Budynek na zboczu lub górze wyrównuje pod sobą teren
 
 <!-- land-shapes:begin (written by tools/opening_docs.py; do not edit) -->
 ### Kształt krainy
@@ -97,7 +96,7 @@ Mapy piaskownicy powstają za każdym razem losowo:
 | Górska przełęcz | Góry dzielą mapę i prowadzi przez nie jedna przełęcz. Najazdy nadchodzą tylko z drugiej strony. |
 | Wielka rzeka | Rzeka dzieli mapę. Przejść ją można tylko trzema brodami. |
 | Dolina | Zamek stoi między dwoma pasmami gór. Dolina jest otwarta tylko na obu końcach. |
-| Wybrzeże | Za zamkiem leży morze. Nie da się na nim budować i nie przychodzi stamtąd żaden wróg. |
+| Wybrzeże | Za zamkiem jest morze. Nie można na nim budować, a wrogowie stamtąd nie przychodzą. |
 | Bagno | Prawie cała mapa to bagna i stawy, a po bagnie idzie się wolno. Pięć suchych dróg prowadzi z zamku do krawędzi. |
 | Pustynia | Mapę pokrywają piasek i skały, a po piasku idzie się wolno. Las i trawa rosną tylko w oazach. |
 <!-- land-shapes:end -->

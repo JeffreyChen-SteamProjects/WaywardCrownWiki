@@ -5,95 +5,131 @@ description: "Wie teste ich meine erste Mission?"
 
 ## Wie teste ich meine erste Mission?
 
-**Frostfang-Beispiel (Inhaltspaket + Karte)** → **Inhalt validieren** → **Spieltest**
+Kopiere ein Beispiel und lass nur eine Siegbedingung drin. Mach zuerst etwas, das nicht zum Sieg führen darf, und erfülle dann das Ziel. Gewinnst du nur beim zweiten Mal, füge eine weitere Welle hinzu.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
-[Karten- und Kampagnen-Editor](editors.md)  ·  [Plugin-Entwicklung](plugins.md)  ·  [Internationalisierung](i18n.md)
+[Karten- und Kampagneneditor](editors.md)  ·  [Plugin-Entwicklung](plugins.md)  ·  [Lokalisierung](i18n.md)
 
 </nav>
 
-Prüfe Dateien und Ziel. Erst mit einem Klick auf „Veröffentlichung einreichen“ wird etwas an Steam gesendet.
+**Frostfang-Beispiel (Inhaltspaket + Karte)** → **Inhalt prüfen** → **Testspiel**
 
-Jede Vorlage beginnt in **Creator & Steam Workshop** (Hauptmenü, Kartenverwaltung oder Pluginverwaltung) und führt auf demselben Weg von **Neues Projekt** zu einem privaten Workshop-Artikel. Nur der letzte Schritt braucht Steam.
+Beginne in **Erstellen & Steam Workshop** (im Hauptmenü, unter „Karten & Kampagnen“ oder in der Plugin-Verwaltung). Steam brauchst du nur zum Veröffentlichen.
 
 ## Die gemeinsamen Schritte
 
-1. **Neues Projekt**: Wähle eine Vorlage, einen Namen und einen Ordner. Der Dialog zeigt, wohin das Projekt kommt, bevor er etwas schreibt.
-2. **Projekt bearbeiten**: Ein Plugin öffnet sich im Plugin-Editor; eine Karte oder Kampagne öffnet sich mit **Karten-/Kampagnen-Editor öffnen** in einem eigenen Fenster, das nur lädt, was das Projekt benötigt. Speichere vor dem nächsten Schritt: Prüfungen, Testspiele und Veröffentlichung nutzen die gespeicherten Dateien.
-3. **Inhalt validieren**: Jedes Problem sagt, wo es liegt; ein Doppelklick öffnet den Editor dort.
-4. **Spieltest**: ein eigenes Spiel nur mit diesem Projekt und dem, was es benötigt. Sein Bericht nennt, was geladen wurde, und während es läuft Tickzeit, Speicher und Sprite-Atlas, eingestuft von in Ordnung bis zu hoch.
-5. **Exportieren…**: ein ZIP oder Ordner mit derselben Projekt-ID, zum Aufbewahren oder Teilen.
-6. **Im Workshop veröffentlichen**: Wähle bei laufendem Steam für einen ersten Test **Privat**, dann **Prüfen und durchsehen** und **Veröffentlichung einreichen**. Das Veröffentlichen testet das Laden nicht: Finde den Artikel unter **Workshop durchsuchen**, nutze **Abonnieren** und beobachte ihn unter **Abonnements**, bis er verfügbar ist.
+1. **Neues Projekt**: Wähle eine Vorlage, einen Namen und einen Ordner. Das Fenster zeigt, wo das Projekt landet.
+2. **Projekt bearbeiten**: Ändere es und speichere. Prüfen, Testspielen und Veröffentlichen benutzen die gespeicherten Dateien.
+   - Ein Plugin öffnet sich im Plugin-Editor.
+   - Eine Karte oder Kampagne öffnest du mit **Karten-/Kampagnen-Editor öffnen**. Der Editor hat ein eigenes Fenster und lädt nur, was das Projekt braucht.
+3. **Inhalt prüfen**: Bei jedem Problem steht, wo es liegt. Doppelklicke darauf, um die Stelle im Editor zu öffnen.
+4. **Testspiel**: ein eigenes Spiel, nur mit diesem Projekt und dem, was es braucht. Der Bericht zeigt, was geladen wurde. Solange das Spiel läuft, bewertet er auch Tickzeit, Speicher und Sprite-Atlas von „in Ordnung“ bis „zu hoch“.
+5. **Exportieren…**: Speichere eine ZIP-Datei oder einen Ordner zum Aufheben oder Weitergeben. Die Projekt-ID bleibt gleich.
+6. **Im Workshop veröffentlichen**: Starte zuerst Steam.
+   - Wähle für den ersten Test **Privat**.
+   - Klicke auf **Prüfen und durchsehen**, dann auf **Veröffentlichung einreichen**. Vorher wird nichts an Steam gesendet.
+   - Beim Veröffentlichen wird nicht getestet, ob der Eintrag lädt. Such ihn unter **Workshop durchsuchen**, klicke auf **Abonnieren** und warte, bis er unter **Abonnements** verfügbar ist.
 
 ## Frostfang-Beispiel (ein fertiges Inhaltspaket und seine Karte)
 
-Die Vorlage ist ein fertiges Beispiel zum Auseinandernehmen: ein Inhaltspaket mit einer Heldenklasse (dem Frostwächter), einem Monster (dem Raureif-Yeti), der Halle, die die Klasse rekrutiert, dem Bau, aus dem das Monster kommt, zwei Fähigkeiten, einer Forschung und einem benannten Boss, jeweils mit eigenem Bild und Ton, und eine Karte, die das Paket voraussetzt und durch den Sieg über den Boss gewonnen wird. Dasselbe Fenster bietet auch für andere Workshop-Kategorien ein fertiges Beispiel an, jeweils als **Beispiel: <Kategorie>** (darunter eine Karte, eine Kampagne, eine Geschichte, eine Reihe von Herausforderungen sowie Pakete mit Forschung, Ereignissen und einer Sprache): Es wird als eigenes Projekt kopiert, zum Spielen, Auseinandernehmen und Ändern.
+- Das Paket enthält eine Heldenklasse (Frost Warden), ein Monster (Rime Yeti), die Halle, die die Klasse anwirbt, den Bau, aus dem das Monster kommt, zwei Fähigkeiten, eine Forschung und einen Boss. Alle haben eigene Bilder und Töne.
+- Die Karte braucht das Paket. Du gewinnst, wenn du den Boss besiegst.
+- Unter **Neues Projekt** gibt es auch für andere Workshop-Kategorien fertige Beispiele. Sie heißen **Beispiel:** und dann die Kategorie. Jedes wird als dein eigenes Projekt kopiert.
 
-1. Öffne die Karte im Geländeeditor und drücke **Objekte…**, um zu sehen, wie jede Definition auf einer des Spiels aufbaut; ändere eine Zahl oder einen Namen, speichere und platziere das Ergebnis auf der Karte.
-2. Drücke **Testspiel**, um die Karte mit dem Paket und sonst nichts von dir zu spielen (die Karte wird vorher gespeichert).
-3. Veröffentliche zuerst das Paket, dann die Karte: Das Veröffentlichungsfenster schlägt das Workshop-Objekt des Pakets als erforderliches Objekt vor.
+1. Öffne die Karte im Karteneditor und klicke auf **Objekte…**, um zu sehen, auf welcher Definition des Spiels jede aufbaut. Ändere eine Zahl oder einen Namen, speichere und platziere das Ergebnis auf der Karte.
+2. Klicke auf **Testspiel**. Die Karte wird gespeichert und startet dann mit dem Paket und nichts anderem von dir.
+3. Veröffentliche zuerst das Paket, dann die Karte. Das Fenster zum Veröffentlichen schlägt den Workshop-Eintrag des Pakets als benötigten Eintrag vor.
 
 ## Karte
 
-Die Vorlage ist eine 32×32-Karte mit einer Burg, einer Truhe mit 100 Gold zwei Felder östlich davon, 500 Startgold und einem Sieg durch das Einsammeln der Truhen.
+Eine Karte von 32×32 mit einer Burg, einer Truhe mit 100 Gold zwei Felder östlich davon und 500 Startgold. Du gewinnst, wenn du die Truhen einsammelst.
 
-1. Male im Gelände-Editor das Gelände, setze Gebäude, Festungen und Truhen und speichere.
-2. **Inhalt validieren** warnt vor einer Festung, Truhe oder einem Boss, den Helden von der Burg aus nicht erreichen.
-3. Version: Erhöhe **Projektversion** bei jeder veröffentlichten Änderung. Spielstände mit der alten Version behalten eine aufbewahrte Kopie davon.
+1. Male im Karteneditor das Gelände und setze Gebäude, Festungen und Truhen. Speichere.
+2. **Inhalt prüfen** warnt dich, wenn Helden von der Burg aus nicht zu einer Festung, einer Truhe oder einem Boss kommen.
+3. Erhöhe die **Projektversion** bei jeder Änderung, die du veröffentlichst. Spielstände mit der alten Version behalten eine Kopie davon.
 
 ## Kampagne
 
-Die Vorlage sind zwei Level, jedes mit einer eigenen Karte mit derselben Burg und Truhe; die Kampagnendatei ordnet sie und gibt jedem einen Titel, Story-Text und Startgold.
+Zwei Level, jedes mit eigener Karte. Beide Karten haben dieselbe Burg und dieselbe Truhe. Die Kampagnendatei bestimmt die Reihenfolge und für jedes Level Titel, Story-Text und Startgold.
 
-1. Öffne im Gelände-Editor das Kampagnenpanel, um Reihenfolge, Siege, Story-Text, Übernahmen und Auslöser festzulegen.
-2. **Spieltest** kann bei jedem Level beginnen.
-3. Abhängigkeiten: Nutzt ein Level die Einheiten eines Plugins, füge dessen Projekt unter **Abhängigkeiten** mit einem Versionsbereich wie `>=1.0.0, <2.0.0` hinzu.
+1. Öffne im Karteneditor das Fenster der Kampagne. Lege Reihenfolge, Siegbedingungen, Story-Text, Übernahmen und Auslöser fest.
+2. Ein **Testspiel** kann bei jedem Level beginnen.
+3. Benutzt ein Level Einheiten eines Plugins, trage dessen Projekt unter **Abhängigkeiten** ein, mit einem Versionsbereich wie `>=1.0.0, <2.0.0`.
 
 ## Königreich-Mission (einzelnes Level: Briefing, Aufträge, Wellen, Boss)
 
-Die Vorlage ist ein Königreichslevel mit Einsatzbesprechung, Stadt, Bau, den Erkunden-, Töten- und Verteidigen-Flaggen der Krone, zwei angekündigten Wellen, einem benannten Boss und einem optionalen Fund. Zerlege sie Level für Level im Kampagnenpanel und folge dann den gemeinsamen Schritten.
+Ein Königreich-Level mit Einsatzbesprechung, Stadt, Monsterlager, den Flaggen der Krone zum Erkunden, Töten und Verteidigen, zwei angekündigten Wellen, einem Boss und einem optionalen Fund. Öffne es im Fenster der Kampagne und folge dann den gemeinsamen Schritten.
 
 ## Plugin
 
-Die Vorlage enthält eine Heldenklasse, einen Gegner, ein Gebäude, das die Klasse anwirbt, eine Festung, die den Gegner schickt, eine Fähigkeit, eine Forschung, ein Ereignis, einen benannten Boss, einen Gelände-Skin und eine englische Sprachdatei, alles im eigenen Namensraum des Projekts.
+Die Vorlage enthält eine Heldenklasse, einen Feind, ein Gebäude, das die Klasse anwirbt, eine Festung, die den Feind schickt, eine Fähigkeit, eine Forschung, ein Ereignis, einen Boss, einen Gelände-Skin und eine englische Sprachdatei. Alles liegt im eigenen Namensraum des Projekts.
 
-1. Bearbeite im Reiter **Objekte**. Die Leiste wählt eine Art; jede Definition steht unter dem Namen und mit dem Bild, das ihr das Spiel geben würde, und die gewählte wird in der Vorschau gezeigt (ein Läufer läuft). **Neu…** fügt eine nach dem hinzu, worauf sie aufbaut, und nach ihrem Namen; Bild und Ton werden in ihren eigenen Zeilen gewählt oder importiert; das Eigenschaftsformular graut Werte aus, die aus der Basisdefinition stammen, und markiert sofort Werte außerhalb der Grenzen des Spiels. **Erweitert** zeigt die Zeile zum Hinzufügen per ID und das JSON der Definition. Der Name wird in jeder Sprache des Plugins vergeben, in den Zeilen darunter (**Sprache hinzufügen** gibt dem Plugin eine weitere); ein Weg der Burg hat Tabellen für seine Wirkungen und Spezialisierungen und Zeilen für seine übrigen Texte.
-2. Assets: Der Tab **Assets** nimmt hineingezogene Bilddateien an und zeigt jede gegenüber den Größen- und Speichergrenzen. Der Gelände-Skin der Vorlage nutzt `preview.png` als Beispielbild; ersetze es dort.
-3. Überschreibungen: **Spielinhalt kopieren…** fügt eine vollständige Kopie einer Figur des Spiels unter deiner eigenen ID hinzu, die das Original dort ersetzt, wo es genutzt wird. Eine Definition mit einer eingebauten ID (etwa `SLIME` mit Basis `SLIME`) ändert den Schleim des Spiels, solange das Plugin aktiv ist; **Inhaltsprofile** zeigt, wessen Überschreibung gewinnt.
-4. Versionen: **Projektversion** ist die eigene Version des Projekts; **Unterstützte Spielversionen** ist der Bereich der Spielversionen, die es annimmt (`*` für jede).
+1. Bearbeite sie im Tab **Objekte**.
+   - Wähle in der Leiste eine Art. Jede Definition steht dort mit dem Namen und dem Bild aus dem Spiel, und von der gewählten siehst du eine Vorschau.
+   - **Neu…** fügt eine Definition hinzu: Wähle, worauf sie aufbaut, und gib ihr einen Namen.
+   - Bilder und Töne wählst oder importierst du in den Zeilen der Definition.
+   - Graue Werte im Formular kommen aus der Basisdefinition. Ein Wert außerhalb der Grenzen des Spiels wird sofort markiert.
+   - Unter dem Namen hat jede Sprache des Plugins eine Zeile. **Sprache hinzufügen** gibt dem Plugin eine weitere Sprache.
+   - Ein Burgpfad hat Tabellen für Wirkungen und Spezialisierungen und Zeilen für seine anderen Texte.
+   - **Erweitert** zeigt die Zeile zum Hinzufügen per ID und das JSON der Definition.
+2. Zieh Bilddateien in den Tab **Assets**. Zu jeder siehst du die Grenzen für Größe und Speicher. Der Gelände-Skin der Vorlage benutzt `preview.png` als Beispielbild. Tausche es hier aus.
+3. Ersetze Inhalte des Spiels, wenn du das brauchst.
+   - **Spielinhalt kopieren…** fügt eine vollständige Kopie einer Figur des Spiels unter ihrer ursprünglichen ID hinzu. Deine Kopie ersetzt das Original überall, wo es vorkommt.
+   - Eine Definition mit einer eingebauten ID (zum Beispiel `SLIME` mit der Basis `SLIME`) ändert den Schleim des Spiels, solange das Plugin an ist.
+   - **Inhaltsprofile** zeigt, welches Plugin sich durchsetzt.
+4. Lege die Versionen fest. **Projektversion** ist die des Projekts. **Unterstützte Spielversionen** ist der Bereich der Spielversionen, mit denen es läuft (`*` für jede).
 
-## Boss-Tutorial (Plugin + Kampagne mit zwei Levels)
+## Boss-Tutorial (Plugin + Kampagne mit zwei Leveln)
 
-Die Vorlage ist ein Ordner mit einem Plugin und einer zweistufigen Kampagne, die es benötigt; das zweite Level gewinnt man, indem man den benannten Boss des Plugins besiegt.
+Ein Ordner mit einem Plugin und einer Kampagne aus zwei Leveln, die es braucht. Das zweite Level gewinnst du, wenn du den Boss des Plugins besiegst.
 
-1. Die **Abhängigkeiten** der Kampagne nennen Projekt und Version des Plugins, daher nimmt ein Testspiel das Plugin mit.
-2. Veröffentliche zuerst das Plugin, dann die Kampagne: Das Veröffentlichungsfenster schlägt den Workshop-Artikel des Plugins als benötigten Artikel vor.
-3. Erhöhe die **Projektversion** des Plugins bei jeder Änderung; halte den Bereich der Kampagne weit genug, um sie anzunehmen.
+1. Unter **Abhängigkeiten** nennt die Kampagne Projekt und Version des Plugins. Deshalb lädt ein Testspiel auch das Plugin.
+2. Veröffentliche zuerst das Plugin, dann die Kampagne. Das Fenster zum Veröffentlichen schlägt den Workshop-Eintrag des Plugins als benötigten Eintrag vor.
+3. Erhöhe bei jeder Änderung die **Projektversion** des Plugins. Der Versionsbereich der Kampagne muss die neue Version noch zulassen.
 
 ## Optionale Ruinendaten
 
-Eine Karte oder ein Kampagnenlevel kann bis zu zwei Reliktstätten enthalten, angelegt im Relikt-Editor (**Reliktzweige**): Jede ist ein uraltes Leuchtfeuer, ein versiegeltes Grab oder eine verlorene Station und sitzt auf einem Gebäude, das bereits auf der Karte steht. Eine Stätte bietet aus ihren festen Optionen höchstens zwei Entscheidungen an; alles andere wird abgewiesen. Die Entdeckung allein kostet nichts und startet keine Frist. Spielstände erhalten angenommene Entscheidungen, Kosten, Rückerstattungen und einmalige Belohnungen.
+Eine Karte oder ein Kampagnenlevel kann bis zu zwei Reliktorte haben. Lege sie im Relikt-Editor (**Reliktzweige**) fest.
+
+- Ein Reliktort ist ein antikes Leuchtfeuer, eine versiegelte Gruft oder eine verlorene Station. Er gehört zu einem Gebäude, das schon auf der Karte steht.
+- Ein Ort bietet höchstens zwei Entscheidungen aus seinen festen Möglichkeiten. Alles andere wird abgelehnt.
+- Einen Ort zu finden kostet nichts und startet keine Frist.
 
 ## Optionale Goblin-Versorgung
 
-Eine Karte oder ein Kampagnenlevel kann die Lagererweiterung der Goblins für bis zu vier ihrer Goblinzelte einschalten. Ein Transporteur muss ankommen und ein lebender Arbeiter den Außenposten vor Ort bauen. Konvois, Begleiter, Verteidiger und Überfälle teilen ein endliches Budget: höchstens vier Runden und 64 neue Einheiten je Quelle. Ein verlorener Außenposten verzögert und schwächt nicht gestartete Überfälle; das zerstörte Hauptlager stoppt die Produktion, lässt Überlebende und optionale Außenposten bestehen. Außenposten erhöhen die Pflichtziele für Hauptlager nicht. Ein nicht gewähltes Zelt behält seine üblichen Überfälle. Transporteure tragen eigene Kisten und haben eigene Animationen und Klänge; sie erscheinen nur in zugewiesenen Konvois. Nach der Erkundung lässt sich ein Kopfgeld auf den beweglichen Transporteur setzen. Sein Tod vernichtet diese Ladung und verzögert die Produktion; überlebende Begleiter bleiben im Kampf. Ladung und Kopfgeld werden jeweils einmal abgerechnet; beim Abbruch gelten die üblichen Erstattungen. Außenposten zeigen eigene Baugerüste, fertige Versorgungsvordächer und Trümmer. Ein lebender Arbeiter baut den angreifbaren Standort; unfertige Bauten erzeugen keine neuen Verteidiger. Die Zerstörung verzögert nicht gestartete Angriffe und verlegt ihre Sammlung zum Hauptlager. Dessen Zerstörung stoppt die Produktion, lässt Überlebende und verwaiste Außenposten bestehen. Jede Quelle behält höchstens eine dekorative Ruine ohne Verteidiger oder zusätzliche Siegziele.
+Auf einer Karte oder in einem Kampagnenlevel können bis zu vier Goblinlager Vorposten bauen. Ein Lager, das du nicht auswählst, macht Überfälle wie immer.
 
-Das Formular Lagererweiterung gilt für Karten und Kampagnen: bis zu vier Goblinzelte, Schutz-, Vorbereitungs-, Liefer-, Bau-, Sammel- und Wartezeiten, Runden, gemeinsames Einheitenbudget, Begleiter und acht Sperrrechtecke je Quelle. Zeiten sind Spielsekunden in Schritten von 0,2. Übernehmen ändert den Entwurf; Abbrechen behält die Werte. Leere Kartenquellen deaktivieren die Erweiterung. Die ausdrückliche Level-Deaktivierung überschreibt die Karte; sonst erbt eine leere Levelliste deren Einstellungen. Doppelte oder fehlende Quellen und Gebiete außerhalb der Karte werden vor dem Speichern abgewiesen.
+Das tun die Goblins:
 
-Das gemeinsame Außenpostenlimit der Karte ist von eins bis vier einstellbar. Ein Konvoi für einen neuen Standort reserviert vor Abreise einen Platz; bei voller Belegung warten andere Quellen ohne neue Einheiten oder angesammelte Überfälle. Ein lebender verwaister Außenposten belegt seinen Platz bis zur Zerstörung.
+- Ein Versorgungskurier und seine Begleiter gehen zum Bauplatz. Der Bau beginnt, wenn der Kurier ankommt, und braucht einen lebenden Arbeiter.
+- Konvois, Begleiter, Verteidiger und Überfälle teilen sich ein Budget an Einheiten: höchstens vier Runden und 64 neue Einheiten je Quelle.
+- Haben Spieler einen Kurier entdeckt, können sie einen Tötungsauftrag auf ihn setzen. Stirbt er, ist die Ladung verloren und die Produktion verzögert sich. Seine Begleiter kämpfen weiter.
+- Ein Vorposten kann schon im Bau angegriffen werden. Neue Verteidiger bekommt er erst, wenn er fertig ist.
+- Ein zerstörter Vorposten verzögert und schwächt Überfälle, die noch nicht losgezogen sind. Sie sammeln sich wieder am Hauptlager.
+- Ein zerstörtes Hauptlager produziert nichts mehr. Lebende Einheiten und Vorposten bleiben.
+- Vorposten und ihre Ruinen zählen nicht für den Sieg.
 
-Bei gewarnten Monster- und Bossfertigkeiten wählt eine optionale Wirkreichweite (1–32 Felder) das Ziel; der Radius bleibt das Einschlaggebiet. Ein gefallener Zauberer löscht seine Warnung.
+Das stellst du im Formular **Lagererweiterung** ein, im Karten- oder Kampagneneditor:
 
-Die feindlichen Versorgungsinformationen zeigen nur beobachtete Wegpunkte und Standorte. Produktion, Gesundheit, Schatz und Verteidiger des Hauptlagers, Baustufe/Fortschritt und Konvoipositionen haben getrennte Beobachtungszeiten. Außerhalb der Sicht bleibt der letzte Wert; verborgener Bau oder Abriss ändert das bekannte Bild nicht. Erneute Erkundung aktualisiert es. Wege speichern höchstens sechzehn beobachtete Punkte. Hinweise bleiben nach Laden einmalig; das Briefing erklärt die vier Strategien gegen ein endliches Budget.
+- Wähle bis zu vier Goblinlager, die schon auf der Karte stehen.
+- Stelle die Zeiten für Schutz, Vorbereitung, Lieferung, Bau, Sammeln und Warten ein, in Spielsekunden und Schritten von 0,2.
+- Stelle Runden, gemeinsames Einheitenbudget und Begleiter ein.
+- Markiere bis zu acht verbotene Rechtecke je Quelle.
+- Stelle das Vorpostenlimit der Karte ein, von eins bis vier. Ein Konvoi belegt vor der Abreise einen Platz, und der Vorposten behält ihn, bis er zerstört wird. Ist kein Platz frei, warten andere Quellen und schicken keine Einheiten.
+- Entferne alle Quellen einer Karte, um die Erweiterung auszuschalten.
+- Ein Kampagnenlevel kann die Erweiterung ausschalten, auch wenn sie auf seiner Karte an ist. Tut es das nicht und ist seine eigene Liste leer, gelten die Einstellungen der Karte.
+- Doppelte oder fehlende Quellen und Rechtecke außerhalb der Karte werden vor dem Speichern abgelehnt.
 
-Im freien Spiel ist eine endliche Goblinzelt-Erweiterung optional und zunächst ausgeschaltet. Gemischte oder Goblin-Spiele reservieren einen der gewählten Lagerplätze für ein Zelt und binden höchstens vier vorhandene Zelte ein; die Gesamtzahl bleibt gleich. Andere Völker erhalten keine künstliche Quelle. Kampagnen nutzen die Einstellungen des Autors.
+Eine Monster- oder Bossfähigkeit mit Vorwarnung kann eine Wirkreichweite (1–32 Felder) haben, mit der sie ihr Ziel wählt. Der Radius bestimmt weiter, welche Fläche sie trifft. Stirbt der Angreifer, wird die Vorwarnung abgebrochen.
 
-Gerüst, Depot und Ruine haben eigene Silhouetten und bewegten Stoff; reduzierte Bewegung hält ihn still. Der Kurier hämmert nur bei tatsächlichem Baufortschritt. Sichtung von Konvoi, Baustelle, Fertigstellung und Ruine hat eigene Symbole und Töne. Verborgene Änderungen und Laden wiederholen keine Meldung. Kleine Autorenformulare und Informationen sind scrollbar, das Informationsfeld auch per Tastatur.
+Die Kartenebene **Feindlicher Nachschub** zeigt Lager, Vorposten, Konvois und Wege so, wie dein Königreich sie zuletzt gesehen hat, mit höchstens sechzehn Wegpunkten je Weg. Neues Erkunden aktualisiert sie.
+
+Im Sandkasten-Modus ist **Goblins bauen Vorposten** von Anfang an eingeschaltet. In Kampagnen gelten deren eigene Einstellungen.
 
 ## Was Vorlagen nie enthalten
 
-Eine Vorlage enthält keine echte Workshop-Artikel-ID, kein Steam-Konto und keinen absoluten Pfad: Projekt-IDs entstehen neu auf deinem Computer, und jede Datei wird relativ zum Projekt benannt.
+Eine Vorlage enthält keine echte ID eines Workshop-Eintrags, kein Steam-Konto und keinen absoluten Pfad. Die Projekt-ID entsteht auf deinem Computer, und Dateinamen gelten innerhalb des Projekts.
 
 ## Weiterlesen
 

@@ -5,11 +5,7 @@ description: "Gibt es einen sicheren Rückweg?"
 
 ## Gibt es einen sicheren Rückweg?
 
-1. Charakter, Tempo und Fluchtwege beeinflussen die Wut. Wütende Helden fliehen nicht. Schütze Anfänger per Erlass.
-
-2. Helden, die Seite an Seite kämpfen, merken sich einander. Im Fenster eines Helden siehst du seine Gefährten und ihren Zustand; Gefährten decken einander den Rücken.
-
-3. Rettungsflaggen locken Begleiter an. Prüfe die Chancen und erlasse einen Jagdbefehl.
+Sieh dir zuerst Reichweite und Tempo des Feindes an, dann den Heimweg. Steht dort eine zweite Gruppe Monster, kommen deine Helden nicht mehr weg. Magier treffen aus der Ferne, haben aber wenig LP. Achte darauf, dass Nahkämpfer dabei sind.
 
 <nav class="guide-links" data-search="Suche" aria-label="Weiterlesen">
 
@@ -17,71 +13,81 @@ description: "Gibt es einen sicheren Rückweg?"
 
 </nav>
 
+- Klicke vor einer Jagd den Auftrag an. Dort siehst du, wer schon da ist und wie die Chancen stehen.
+- Ein verletzter Held kann in Raserei geraten. Er trinkt dann noch Tränke, flieht aber nicht mehr.
+
 ## Schadensberechnung
 
 ### Verteidigung
 
-Erlittener Schaden = der Schaden abzüglich der DEF des Ziels, aber immer mindestens 1
+Erlittener Schaden = Schaden minus VER des Ziels, aber immer mindestens 1.
 
 ## Projektilsystem
 
-Jede Einheit, die aus der Ferne kämpft, verschießt ein eigenes Projektil, sodass man einen Schuss an dem erkennt, was fliegt. Die übrigen Klassen kämpfen im Nahkampf, auch wenn sie 3 Felder weit reichen:
+Diese Helden und Monster schießen. Alle anderen Helden kämpfen im Nahkampf, auch mit einer Reichweite von 3 Feldern. Einige andere Monster schießen auch. Das steht dann bei ihren Details.
 
-| Klasse | Projektiltyp |
-|--------|-------------|
+| Klasse | Geschoss |
+|-------|----------------|
 | Waldläufer | Pfeil |
 | Pfadfinder | Wurfspeer |
 | Straßenwächter | Armbrustbolzen |
 | Magier | Feuerball |
 | Adept | Lichtsplitter |
+| Alchemist | Wurfnadel |
+| Druide | Dornensamen |
 | Goblin-Bogenschütze (Feind) | Grober Pfeil |
 | Dunkler Kultist (Feind) | Dunkle Kugel |
 | Drache (Feind) | Flammenstoß |
 
-Projektile fliegen nach dem Abfeuern auf das Ziel zu und verursachen beim Treffer Schaden. Jedes wird in der Richtung gezeichnet, in die es fliegt: Eines, das die Karte hinauffliegt, sieht man von hinten, eines, das quer fliegt, von der Seite.
-
 ## Pfeilturm
 
-Der Pfeilturm ist ein automatisiertes Verteidigungsgebäude:
+Ein Pfeilturm schießt von selbst auf den nächsten Feind in Reichweite.
 
 | Eigenschaft | Wert |
-|-------------|------|
-| Angriffsreichweite | 20 Felder |
-| Basisschaden | 16 + 8 × (Lv − 1) |
-| Upgrade-Skalierung | Steigt mit dem Level |
-
-Pfeiltürme greifen automatisch den nächsten Feind in Reichweite an.
+|----------|-------|
+| Reichweite | 20 Felder, pro Stufe über 1 noch 2 mehr |
+| Grundschaden | 16 + 8 × (Stufe − 1) |
 
 ## Erfahrungsbelohnungen
 
-| Quelle | XP |
+| Quelle | EP |
 |--------|-----|
-| Pro Treffer (Tropf-XP) | 1/5 der Kill-XP |
-| Schleim besiegen | 10 XP |
-| Goblin besiegen | 25 XP |
-| Skelett besiegen | 40 XP |
-| Zombie besiegen | 60 XP |
-| Drache besiegen | 150 XP |
-
-:::note[Tropf-XP]
-Jedes Mal, wenn ein Held einen Feind trifft — ob im Nahkampf oder mit einem Projektil — erhält er 1/5 der Kill-XP dieses Feindes. So verdienen Helden auch ohne den letzten Schlag Erfahrung.
-:::
+| Jeder Treffer, nah oder fern | 1/5 der EP, die es fürs Töten gibt |
+| Schleim töten | 10 EP |
+| Goblin töten | 25 EP |
+| Skelett töten | 40 EP |
+| Zombie töten | 60 EP |
+| Drache töten | 150 EP |
 
 ## Kampf-KI
 
 ### Zielpriorität der Feinde
 
-1. Helden im Kampf (Nicht-Pazifisten)
-2. Baumeister (Pazifisten)
-3. Bedrohliche Gebäude wie Pfeiltürme
-4. Burg
+1. Helden, die kämpfen
+2. Baumeister
+3. Gebäude, die angreifen, zum Beispiel Pfeiltürme
+4. Die Burg
 5. Andere Gebäude
 
-Gift behält beim Speichern seine Restdauer, den nächsten Schaden und die Zuordnung des Sieges. Die Reinigung am Altar oder im Badehaus entfernt auch Diebesgift, aber keine Schilde. Nach dem Grundwiderstand des Bosses dauern wiederholte Kontrolleffekte in einem festen Zehnsekundenfenster 100 %, 50 % und 25 %; weitere Versuche wirken bis zum Ende des Fensters nicht. Kürzere erneute Anwendungen verkürzen vorhandene Kontrolle nicht, und Versuche verschieben die Rücksetzung nicht. Normale Gegner erhalten diese Immunität nicht.
+## Gift und Kontrolleffekte
 
-Missionen erlauben bis zu acht geordnete Phasen mit Pflicht- und Zusatzzielen. Abgeschlossene Phasen und Zusatzergebnisse werden gespeichert; ein gescheitertes Zusatzziel verhindert den Grundsieg nicht. Benannte Gegner und Festungen müssen wirklich fallen: das Entfernen lebender Ziele zählt nicht. Schutz verfolgt die ursprüngliche verbündete Einheit oder das Gebäude bis zum Missionsende, ohne Ersatz anzunehmen. Autoren können Ruhmschwellen, endliche Wellen und Ziellisten nutzen; fehlende Verweise werden vor Spielbeginn abgewiesen.
+- Ein Altar der Reinigung oder ein Badehaus entfernt Gift, auch das eines Diebs. Schilde bleiben.
+- Verlangsamung, Stille und andere Kontrolleffekte wirken bei Bossen schwächer. Wiederholst du sie innerhalb von 10 Sekunden, hält der zweite nur 50 % der Zeit, der dritte 25 %. Danach wirken sie nicht mehr, bis die 10 Sekunden um sind.
+- Ein kürzerer Effekt verkürzt nie einen längeren.
 
-**Alchemist · Alchemistengilde** — 230 Gold, HP 750, Lv.2 → 320, Lv.3 → 480. Wurfweite 8 Felder. Gegenmittel entfernen zuerst nur Gift bei Verbündeten. Gift trifft bis zu 8 Gegner im Radius 2 für 5s mit 4 LP/s. Höchstens 6 Fläschchen, je 30 Gold am Markt oder in der Gilde. Bossgift ist begrenzt; ohne Vorrat bleiben Wurfnadeln.
+## Phasen einer Mission
+
+- Eine Mission kann bis zu acht Phasen haben, die nacheinander kommen. Jede hat Pflichtziele und optionale Ziele.
+- Auch wenn du ein optionales Ziel verpasst, kannst du noch gewinnen.
+- Nennt ein Ziel einen Feind oder eine Festung, musst du ihn töten oder sie zerstören. Verschwinden sie anders, zählt das nicht.
+- Musst du jemanden oder etwas schützen, muss er oder es bis zum Ende der Mission durchhalten. Ersatz zählt nicht.
+
+## Alchemist
+
+- Die **Alchemistengilde** kostet 230 Gold und hat 750 LP. Stufe 2 kostet 320, Stufe 3 kostet 480.
+- Alchemisten werfen bis zu 8 Felder weit. Ist ein Verbündeter vergiftet, werfen sie zuerst ein Gegengift. Es hilft nur gegen Gift.
+- Eine Giftphiole trifft im Umkreis von 2 Feldern bis zu 8 Feinde, 5 Sekunden lang mit 4 LP pro Sekunde. Der Schaden an Bossen ist begrenzt.
+- Sie haben bis zu 6 Phiolen dabei. Eine kostet 30 Gold auf dem Markt oder in einer Gilde. Ohne Phiolen werfen sie Wurfnadeln.
 
 ## Weiterlesen
 

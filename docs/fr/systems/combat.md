@@ -5,11 +5,7 @@ description: "La retraite est-elle possible ?"
 
 ## La retraite est-elle possible ?
 
-1. Tempérament, vitesse et issues influencent la fureur. Un héros furieux ne fuit pas. Protège les novices par décret.
-
-2. Les héros qui combattent côte à côte se souviennent les uns des autres. Consultez le panneau d'un héros pour voir ses compagnons et leur état ; les compagnons se couvrent mutuellement.
-
-3. Les drapeaux de secours attirent des escortes. Vérifie les chances et décrète la chasse.
+Regardez la portée et la vitesse de l'ennemi, puis le chemin du retour. Un deuxième groupe de monstres peut y couper la route à vos héros. Les Mages frappent de loin mais ont peu de PV. Veillez à ce que des héros au corps à corps les accompagnent.
 
 <nav class="guide-links" data-search="Recherche" aria-label="À lire ensuite">
 
@@ -17,15 +13,18 @@ description: "La retraite est-elle possible ?"
 
 </nav>
 
+- Avant une chasse, ouvrez le panneau de la prime pour voir qui est arrivé et vos chances.
+- Un héros blessé peut entrer en fureur. Il boit encore des potions mais ne se replie plus.
+
 ## Calcul des dégâts
 
 ### Défense
 
-Dégâts subis = les dégâts moins la DEF de la cible, mais toujours au moins 1
+Dégâts subis = les dégâts moins la DÉF de la cible, mais toujours au moins 1.
 
 ## Système de projectiles
 
-Chaque unité qui combat à distance tire un projectile qui lui est propre : on reconnaît un tir à ce qui vole. Les autres classes combattent au corps à corps même si elles atteignent 3 cases :
+Ces héros et ces monstres tirent. Tous les autres héros se battent au corps à corps, même avec une portée de 3 cases. Quelques autres monstres tirent aussi ; leurs détails le disent.
 
 | Classe | Type de projectile |
 |--------|--------------------|
@@ -34,54 +33,61 @@ Chaque unité qui combat à distance tire un projectile qui lui est propre : on 
 | Garde des routes | Carreau d'arbalète |
 | Mage | Boule de feu |
 | Adepte | Éclat de lumière |
+| Alchimiste | Fléchette |
+| Druide | Graine épineuse |
 | Archer gobelin (ennemi) | Flèche grossière |
 | Cultiste sombre (ennemi) | Orbe sombre |
 | Dragon (ennemi) | Jet de flammes |
 
-Les projectiles volent vers la cible après avoir été tirés et infligent des dégâts à l'impact. Chacun est dessiné selon le cap qu'il suit : celui qui remonte la carte est vu de dos, celui qui la traverse est vu de côté.
-
 ## Tour à flèches
 
-La Tour à flèches est un bâtiment défensif automatisé :
+Une Tour à flèches attaque seule l'ennemi le plus proche à portée.
 
 | Propriété | Valeur |
 |-----------|--------|
-| Portée d'attaque | 20 cases |
-| Dégâts de base | 16 + 8 × (Lv − 1) |
-| Progression par amélioration | Augmente avec le niveau |
-
-Les Tours à flèches attaquent automatiquement l'ennemi le plus proche à portée.
+| Portée d'attaque | 20 cases, 2 de plus par niveau au-dessus de 1 |
+| Dégâts de base | 16 + 8 × (Niv. − 1) |
 
 ## Récompenses d'expérience
 
 | Source | XP |
 |--------|-----|
-| Par coup (progressif) | 1/5 de l'XP de mise à mort |
+| Chaque coup, de près ou de loin | 1/5 de l'XP que donne la mort de l'ennemi |
 | Tuer un Slime | 10 XP |
 | Tuer un Gobelin | 25 XP |
 | Tuer un Squelette | 40 XP |
 | Tuer un Zombie | 60 XP |
 | Tuer un Dragon | 150 XP |
 
-:::note[XP progressive]
-Chaque fois qu'un héros frappe un ennemi -- que ce soit en mêlée ou par projectile -- il reçoit 1/5 de l'XP de mise à mort de cet ennemi. Cela garantit que les héros gagnent de l'expérience même sans porter le coup fatal.
-:::
-
 ## IA de combat
 
 ### Priorité de ciblage des ennemis
 
-1. Héros en combat (non-pacifistes)
-2. Bâtisseurs (pacifistes)
-3. Bâtiments menaçants comme les Tours à flèches
-4. Château
-5. Autres bâtiments
+1. Les héros qui se battent
+2. Les Bâtisseurs
+3. Les bâtiments qui attaquent, comme les Tours à flèches
+4. Le château
+5. Les autres bâtiments
 
-Le poison conserve sa durée restante, le prochain dégât et l'attribution de la mort dans les sauvegardes. Le poison du voleur est purifié par l'autel ou les bains sans retirer les boucliers. Après la résistance de base du boss, les contrôles répétés dans une fenêtre fixe de 10 secondes durent 100 %, 50 %, puis 25 % ; les suivants restent sans effet jusqu'à sa fin. Une réapplication plus courte ne raccourcit pas le contrôle existant et les tentatives ne retardent pas la réinitialisation. Les ennemis ordinaires n'ont pas cette immunité.
+## Poison et effets de contrôle
 
-Les missions peuvent avoir huit étapes ordonnées avec objectifs obligatoires et facultatifs. Étapes accomplies et résultats facultatifs sont sauvegardés ; un échec facultatif ne bloque pas la victoire de base. Les ennemis et bastions nommés doivent réellement périr : retirer une cible vivante ne valide rien. La protection suit l’unité ou le bâtiment allié d’origine jusqu’à la fin, sans accepter de remplacement. Les créateurs peuvent utiliser renommée, vagues finies et listes de cibles ; les références absentes sont refusées avant la partie.
+- Un Autel de purification ou des Bains enlèvent le poison, celui d'un Voleur aussi. Les boucliers restent.
+- Les boss résistent aux ralentissements, aux silences et aux autres effets de contrôle. Si vous les répétez en moins de 10 secondes, le deuxième dure 50 % du temps et le troisième 25 %. Ensuite, ils ne font plus rien jusqu'à la fin des 10 secondes.
+- Un effet plus court n'en raccourcit jamais un plus long.
 
-**Alchimiste · Guilde des alchimistes** — 230 Or, HP 750, Lv.2 → 320, Lv.3 → 480. Portée de 8 cases. Retire en priorité uniquement le poison des alliés. Le poison couvre un rayon de 2, jusqu’à 8 ennemis pendant 5s à 4 PV/s. Jusqu’à 6 fioles, 30 pièces chacune au marché ou à la guilde. Poison limité sur les boss ; sans réserve, lance des aiguilles.
+## Étapes de mission
+
+- Une mission peut avoir jusqu'à huit étapes, dans l'ordre. Chacune a des objectifs obligatoires et facultatifs.
+- Vous pouvez manquer un objectif facultatif et gagner quand même.
+- Un ennemi nommé dans un objectif doit être tué, une forteresse doit être détruite. S'ils disparaissent autrement, cela ne compte pas.
+- Une personne ou un bâtiment à protéger doit tenir jusqu'à la fin de la mission. Un remplaçant ne compte pas.
+
+## Alchimiste
+
+- La **Guilde des alchimistes** coûte 230 or et a 750 PV. Le Niv. 2 coûte 320 or, le Niv. 3 coûte 480 or.
+- Les Alchimistes lancent jusqu'à 8 cases. Si un allié est empoisonné, ils lancent d'abord un antidote. Il n'enlève que le poison.
+- Une fiole de poison touche jusqu'à 8 ennemis à 2 cases ou moins, 4 PV par seconde pendant 5 secondes. Les boss en subissent une quantité limitée.
+- Ils portent jusqu'à 6 fioles, 30 or pièce au marché ou à la guilde. Quand ils n'en ont plus, ils lancent des fléchettes.
 
 ## À lire ensuite
 

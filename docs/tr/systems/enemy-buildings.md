@@ -5,153 +5,153 @@ description: "Baskınları nasıl durdururum?"
 
 ## Baskınları nasıl durdururum?
 
-1. Krallığınız bir in tespit etti. Harita katmanlarını açıp kapatmak için Katmanlar'a (M) tıklayın: bilinen tehditler, ikmal, yoldaki altın, ekip işleri ve büyü menzili.
-
-2. Basın, sonra haritada bayrağın dikileceği yere tıklayın. Ödülün yola değip değmeyeceğine kahramanlar kendileri karar verir. Tüm zorunlu görevleri tamamla
-
-3. Kurtarma bayrakları muhafız çeker. Şansı kontrol et ve av fermanı çıkar.
+Akıncıların geldiği yolu geriye doğru keşfettir ve onları gönderen kaleyi bul. Evde muhafız bırak, kaleye “Öldür” ödülü koy. Hedef kaleyi yıkmaksa bir devriyeyi öldürmek yetmez.
 
 <nav class="guide-links" data-search="Ara" aria-label="Sırada ne var?">
 
-[Görev Sistemi](../gameplay/bounties.md)  ·  [Düşmanlar](../gameplay/enemies.md)  ·  [Haritalar ve Arazi](maps.md)
+[Ödül Sistemi](../gameplay/bounties.md)  ·  [Düşmanlar](../gameplay/enemies.md)  ·  [Haritalar ve Arazi](maps.md)
 
 </nav>
+
+1. Bilinen tehditleri haritada görmek için Katmanlar'a (M) tıkla.
+
+2. Sürükleyerek birkaç kahraman seç ve durumlarına bak. Onlara emir veremezsin. Tehlikeli yere Uyarı bayrağı, yardım gereken yere “Savun” bayrağı dik. Kimin geleceğini görmek için bayrağı seç.
+
+3. “Kurtar” bayrağı refakatçi getirir. Avdan önce ekibe ve kazanma şansına bak. Krallık sayfasındaki av emri daha çok gönüllü getirir.
 
 ## Kalelere Saldırma
 
 ### Saldırı Sırası
 
-1. Maceraperestler kalenin yakınına ulaşır
-2. Önce **muhafız düşmanlarla** (en fazla 3) savaşırlar; hazineyi soyan ya da duvarlara vuran herkese, uzaktan bile olsa, muhafızlar saldırır
-3. Kalenin yakınındayken **altın çalabilirler**, ama dövüşün ortasında değil: soygun dövüş bitene kadar bekler
-4. Altın tükendiğinde **surlara saldırabilirler**
-5. Sur HP'si sıfıra düştüğünde kale yıkılır
+1. Kahramanlar kaleye varır
+2. Kalenin **muhafızlarıyla** dövüşürler, en fazla 3 tanedir. Muhafızlar altın çalana ve surlara vurana da saldırır, uzakta olsa bile
+3. Kalenin yanındayken **altın çalabilirler**, ama dövüş sırasında değil
+4. Altın bitince **surlara saldırırlar**
+5. Surların CP'si 0 olunca kale yıkılır
 
 ### Strateji İpuçları
 
 :::tip[Kaleleri Etkili Şekilde Yok Etme]
-1. Kalenin yakınına (yüksek ödüllü) bir **görev** yerleştirin
-2. Yeterli menzilli maceraperestiniz olduğundan emin olun (Büyücüler / Kolcular)
-3. Büyücüler (saldırı menzili 12) ve Kolcular (saldırı menzili 11) güvenli mesafeden ateş edebilir
-4. Menzilli birimlerinizi korumak için Muhafızları da götürün
-5. Hasar görmüş binaları onarmak için İnşaatçıları hazır bulundurun
+1. Kaleye yüksek bir **“Öldür” ödülü** koy
+2. Yeterince Büyücün (saldırı menzili 12) ve Kolcun (saldırı menzili 11) olsun. Güvenli mesafeden ateş ederler
+3. Onları korusun diye Muhafız da götür
+4. Hasarlı binaları onaracak İnşaatçıların hazır olsun
 :::
 
 :::caution[Not]
-Kale surlarına saldırmak **deneyim puanı kazandırmaz**. Yalnızca muhafız düşmanları öldürmek deneyim verir. Bir kaleyi yerle bir etmek +25 ün kazandırır ve üzerindeki ödülü öder; ganimet düşmez.
+Surlara vurmak **TP kazandırmaz**. Muhafızları öldürmek kazandırır. Bir kaleyi yıkmak +25 itibar verir ve üzerindeki ödülü öder. Ayrıca bir eşya bulursun, Ganimet Deposu'na gider.
 :::
 
 ## Kale Türleri
 
 | Kale | Üretilen Düşmanlar | Boyut | Kısıtlama |
 |------|---------------------|-------|-----------|
-| **Balçık Gölü** | Slime / Bölünen balçık | 11 karo | -- |
-| **Goblin Kampı** | Goblin / Dev Kurt / Goblin Okçu | 11 karo | -- |
-| **Goblin Kalesi** | Goblin / Ork Kabadayı / Goblin Okçu / Trol / Mızrakçı / Kalkan Taşıyıcı / Lağımcı / Kuşatma Canavarı / Goblin şamanı | 23 karo | Harita başına bir |
-| **Mezarlık** | İskelet / Zombi | 11 karo | -- |
-| **Ölümsüz Kalesi** | İskelet / Zombi / Karanlık Tarikatçı / Düşman nekromans / Hayalet avcısı / Vampir yarasa | 23 karo | Harita başına bir |
-| **Ejderha Yuvası** | Ejderha / Harpi | 16 karo | -- |
-| **Örümcek Yuvası** | Dev Örümcek / Dev Sıçan / Zehir tükürücü | 11 karo | -- |
-| **Haydut Kampı** | Haydut / Dev Kurt / Haydut sabotajcı | 11 karo | -- |
-| **Kum Mezarı** | Kum Hortlağı / İskelet / Zehirli akrep / Kumtaşı muhafızı | 13 karo | -- |
-| **Kurt İni** | Dev Kurt | 11 karo | -- |
-| **Ork Savaş Kampı** | Ork Kabadayı / Goblin / Mızrakçı / Kalkan Taşıyıcı / Lağımcı / Kuşatma Canavarı | 13 karo | -- |
-| **Goblin Gözetleme Kulesi** | Goblin Okçu / Goblin | 9 karo | -- |
-| **Karanlık Tapınak** | Karanlık Tarikatçı / İskelet / Lanet bağlayıcı | 11 karo | -- |
-| **Trol Mağarası** | Trol | 13 karo | -- |
-| **Sıçan Yuvası** | Dev Sıçan | 9 karo | -- |
-| **Harpi Yuvası** | Harpi | 11 karo | -- |
-| **Zırhlı kışla** | Kalkan Taşıyıcı / Mızrakçı / Goblin Okçu / Goblin şamanı | 13 karo | -- |
-| **Veba kuluçkası** | Bölünen balçık / Zehir tükürücü / Lanet bağlayıcı / Vampir yarasa | 11 karo | -- |
-| **Kuşatma kampı** | Kuşatma Canavarı / Lağımcı / Goblin Okçu / Kalkan Taşıyıcı | 15 karo | -- |
-| **Şaman Kulübesi** | Goblin şamanı / Goblin / Goblin Okçu | 9 karo | -- |
-| **Sabotajcı Sığınağı** | Haydut sabotajcı / Haydut | 9 karo | -- |
-| **Akrep Yuvası** | Zehirli akrep | 11 karo | -- |
-| **Kuma Gömülü Tapınak** | Kumtaşı muhafızı / İskelet | 13 karo | -- |
-| **Nekromans Mahzeni** | Düşman nekromans / İskelet / Zombi | 11 karo | -- |
-| **Hayalet Höyüğü** | Hayalet avcısı / İskelet | 11 karo | -- |
-| **Tükürücü Bataklığı** | Zehir tükürücü / Slime | 11 karo | -- |
-| **Lanet Çemberi** | Lanet bağlayıcı / Karanlık Tarikatçı | 11 karo | -- |
-| **Yarasa Mağarası** | Vampir yarasa | 11 karo | -- |
-| **Asi Lonca** | Haydut | 9 karo | Yalnızca olayla |
+| **Balçık Gölü** | Balçık / Bölünen balçık | 11 kare | -- |
+| **Goblin Kampı** | Goblin / Dev Kurt / Goblin Okçu | 11 kare | -- |
+| **Goblin Kalesi** | Goblin / Ork Kabadayı / Goblin Okçu / Trol / Mızrakçı / Kalkan Taşıyıcı / Lağımcı / Kuşatma Canavarı / Goblin şamanı | 23 kare | Haritada bir tane |
+| **Mezarlık** | İskelet / Zombi | 11 kare | -- |
+| **Ölümsüz Kalesi** | İskelet / Zombi / Karanlık Tarikatçı / Düşman nekromans / Hayalet avcısı / Vampir yarasa | 23 kare | Haritada bir tane |
+| **Ejderha Yuvası** | Ejderha / Harpi | 16 kare | -- |
+| **Örümcek Yuvası** | Dev Örümcek / Dev Sıçan / Zehir tükürücü | 11 kare | -- |
+| **Haydut Kampı** | Haydut / Dev Kurt / Haydut sabotajcı | 11 kare | -- |
+| **Kum Mezarı** | Kum Hortlağı / İskelet / Zehirli akrep / Kumtaşı muhafızı | 13 kare | -- |
+| **Kurt İni** | Dev Kurt | 11 kare | -- |
+| **Ork Savaş Kampı** | Ork Kabadayı / Goblin / Mızrakçı / Kalkan Taşıyıcı / Lağımcı / Kuşatma Canavarı | 13 kare | -- |
+| **Goblin Gözetleme Kulesi** | Goblin Okçu / Goblin | 9 kare | -- |
+| **Karanlık Tapınak** | Karanlık Tarikatçı / İskelet / Lanet bağlayıcı | 11 kare | -- |
+| **Trol Mağarası** | Trol | 13 kare | -- |
+| **Sıçan Yuvası** | Dev Sıçan | 9 kare | -- |
+| **Harpi Yuvası** | Harpi | 11 kare | -- |
+| **Zırhlı kışla** | Kalkan Taşıyıcı / Mızrakçı / Goblin Okçu / Goblin şamanı | 13 kare | -- |
+| **Veba kuluçkası** | Bölünen balçık / Zehir tükürücü / Lanet bağlayıcı / Vampir yarasa | 11 kare | -- |
+| **Kuşatma kampı** | Kuşatma Canavarı / Lağımcı / Goblin Okçu / Kalkan Taşıyıcı | 15 kare | -- |
+| **Şaman Kulübesi** | Goblin şamanı / Goblin / Goblin Okçu | 9 kare | -- |
+| **Sabotajcı Sığınağı** | Haydut sabotajcı / Haydut | 9 kare | -- |
+| **Akrep Yuvası** | Zehirli akrep | 11 kare | -- |
+| **Kuma Gömülü Tapınak** | Kumtaşı muhafızı / İskelet | 13 kare | -- |
+| **Nekromans Mahzeni** | Düşman nekromans / İskelet / Zombi | 11 kare | -- |
+| **Hayalet Höyüğü** | Hayalet avcısı / İskelet | 11 kare | -- |
+| **Tükürücü Bataklığı** | Zehir tükürücü / Balçık | 11 kare | -- |
+| **Lanet Çemberi** | Lanet bağlayıcı / Karanlık Tarikatçı | 11 kare | -- |
+| **Yarasa Mağarası** | Vampir yarasa | 11 kare | -- |
+| **Asi Lonca** | Haydut | 9 kare | Yalnızca olayla |
 
-:::note[Harita Başına Bir]
-Goblin Kalesi ve Ölümsüz Kalesi, tüm haritada en fazla birer kez görünebilir.
-:::
+Zırhlı kışla Orman'da ya da Dağ'da, Veba kuluçkası Orman'da ya da Bataklık'ta, Kuşatma kampı Çöl'de ya da Çayırlık'ta çıkar.
 
 ## İn baskınları
 
-Her kale türüne göre baskın yapar:
+Bir inin ilk baskınında küçük sayı kadar akıncı gelir. Sonraki her baskında bir fazlası gelir, en çok büyük sayı kadar.
 
 | İn | İlk baskın | Sonra her | Akıncılar | Hedef |
 |------|------|------|------|------|
-| **Balçık Gölü** | — | — | yok | — |
-| **Goblin Kampı** | 8:00 | 5:00 | 3, her baskında bir fazla, en çok 6 | kasaba |
-| **Haydut Kampı** | 6:00 | 4:00 | 2, her baskında bir fazla, en çok 5 | ticaret yolu (en yakın Ticaret Karakolu), yoksa kasaba |
-| **Goblin Kalesi** | 11:00 | 6:00 | 4, her baskında bir fazla, en çok 8 | kasaba |
-| **Ork Savaş Kampı** | 10:00 | 6:00 | 2, her baskında bir fazla, en çok 5 | inşa edilmekte olan, yoksa kale |
-| **Goblin Gözetleme Kulesi** | 8:00 | 5:00 | 3, her baskında bir fazla, en çok 6 | kasaba |
-| **Karanlık Tapınak** | 11:00 | 7:00 | 2, her baskında bir fazla, en çok 4 | kasaba |
+| **Goblin Kampı** | 8:00 | 5:00 | 3–6 | kasaba |
+| **Haydut Kampı** | 6:00 | 4:00 | 2–5 | en yakın Ticaret Karakolu, yoksa kasaba |
+| **Goblin Kalesi** | 11:00 | 6:00 | 4–8 | kasaba |
+| **Ölümsüz Kalesi** | 12:00 | 7:00 | 4–8 | kasaba |
+| **Ejderha Yuvası** | 15:00 | 10:00 | 1 | kasaba |
+| **Ork Savaş Kampı** | 10:00 | 6:00 | 2–5 | şantiyeler, yoksa şato |
+| **Goblin Gözetleme Kulesi** | 8:00 | 5:00 | 3–6 | kasaba |
+| **Karanlık Tapınak** | 11:00 | 7:00 | 2–4 | kasaba |
 | **Trol Mağarası** | 14:00 | 10:00 | 1 | kasaba |
-| **Harpi Yuvası** | 9:00 | 6:00 | 2, her baskında bir fazla, en çok 4 | kasaba |
-| **Zırhlı kışla** | 9:00 | 6:00 | 4, her baskında bir fazla, en çok 8 | kasaba |
-| **Veba kuluçkası** | 8:00 | 5:30 | 3, her baskında bir fazla, en çok 7 | kasaba |
-| **Kuşatma kampı** | 12:00 | 8:00 | 3, her baskında bir fazla, en çok 6 | inşa edilmekte olan, yoksa kale |
-| **Şaman Kulübesi** | 9:00 | 6:00 | 2, her baskında bir fazla, en çok 5 | kasaba |
-| **Sabotajcı Sığınağı** | 8:00 | 5:00 | 2, her baskında bir fazla, en çok 4 | inşa edilmekte olan, yoksa kale |
-| **Akrep Yuvası** | — | — | yok | — |
-| **Kuma Gömülü Tapınak** | 12:00 | 8:00 | 2, her baskında bir fazla, en çok 4 | kasaba |
-| **Nekromans Mahzeni** | 11:00 | 7:00 | 2, her baskında bir fazla, en çok 5 | kasaba |
-| **Hayalet Höyüğü** | 10:00 | 6:30 | 2, her baskında bir fazla, en çok 4 | kasaba |
-| **Tükürücü Bataklığı** | 9:00 | 6:00 | 2, her baskında bir fazla, en çok 4 | kasaba |
-| **Lanet Çemberi** | 11:00 | 7:00 | 2, her baskında bir fazla, en çok 4 | kasaba |
-| **Yarasa Mağarası** | 8:00 | 5:00 | 3, her baskında bir fazla, en çok 6 | kasaba |
+| **Harpi Yuvası** | 9:00 | 6:00 | 2–4 | kasaba |
+| **Zırhlı kışla** | 9:00 | 6:00 | 4–8 | kasaba |
+| **Veba kuluçkası** | 8:00 | 5:30 | 3–7 | kasaba |
+| **Kuşatma kampı** | 12:00 | 8:00 | 3–6 | şantiyeler, yoksa şato |
+| **Şaman Kulübesi** | 9:00 | 6:00 | 2–5 | kasaba |
+| **Sabotajcı Sığınağı** | 8:00 | 5:00 | 2–4 | şantiyeler, yoksa şato |
+| **Kuma Gömülü Tapınak** | 12:00 | 8:00 | 2–4 | kasaba |
+| **Nekromans Mahzeni** | 11:00 | 7:00 | 2–5 | kasaba |
+| **Hayalet Höyüğü** | 10:00 | 6:30 | 2–4 | kasaba |
+| **Tükürücü Bataklığı** | 9:00 | 6:00 | 2–4 | kasaba |
+| **Lanet Çemberi** | 11:00 | 7:00 | 2–4 | kasaba |
+| **Yarasa Mağarası** | 8:00 | 5:00 | 3–6 | kasaba |
+| **Mezarlık**, **Kum Mezarı** | 10:00 | 6:40 | 3–6 | kasaba |
 
-- Her baskın 30 saniye önce kronikte duyurulur; kahramanların ini gördüyse yeriyle birlikte, görmediyse yersiz. Yani keşif karşılığını verir.
-- Fazla sessiz kalan krallık en yakın inden haber alır: Görülmüş hiçbir in beş dakika içinde baskın yapmayacaksa ve şatonun yakınında canavar yoksa, görülmüş en yakın in her zamanki gibi duyurularak erken baskın yapar.
-- Bir baskın inin yanından tek bir birlik olarak yola çıkar. Kolayda bir akıncı az, zorda iki fazla.
-- Her in kendi türünden en çok 3 muhafız tutar, 30 saniyede bir yenisi gelir.
-- Bir ini yıkmak baskınlarını bitirir ve istifinden kalanın yarısını taca kazandırır; kahramanların daha önce yağmaladığı onlarındır.
-- Bir ini seçmek orada kimin yaşadığını ve neyin karşı koyduğunu, sıradaki baskının ne zaman yola çıkacağını ve yıkmanın ne kazandıracağını gösterir.
-- Diğer inler kasabaya varsayılan düzenle baskın yapar (ilki 10:00 sonra, ardından her 6:40'ta, 3 ile 6 akıncı); Örümcek Yuvası, Kurt İni ve Sıçan Yuvası baskın göndermez.
+- Balçık Gölü, Örümcek Yuvası, Kurt İni, Sıçan Yuvası ve Akrep Yuvası baskın göndermez
+- Kronik her baskını 30 saniye önce haber verir. Yerini yalnızca kahramanların ini gördüyse söyler
+- Gördüğün inlerden hiçbiri beş dakika içinde saldırmayacaksa ve şatonun yakınında canavar yoksa, gördüğün en yakın in erken saldırır. Yine aynı şekilde haber verilir
+- Akıncılar inin yanından birlikte yola çıkar. Kolayda bir eksik, zorda iki fazla gelir
+- Kampanyada yalnızca o kampanyanın izin verdiği düşmanlar baskına gelir
+- Bir ini yıkarsan baskınları biter. Dışarıdaki canavarlar kalır. İçinde kalan altının yarısını alırsın, kahramanların çaldığı onlarda kalır
+- Bir ini seçersen orada kimin yaşadığını, nasıl savaşacağını, sıradaki baskının ne zaman çıkacağını ve kaç altın alacağını görürsün
 
 ## Canavarların Dönüşü
 
-Haritada ayakta kale kalmadığında canavarlar birini yeniden kurmak için geri döner:
+Haritada hiç kale kalmayınca canavarlar birini yeniden kurmak için döner:
 
 | Adım | Ne olur |
 |------|-------------|
-| Bekleme | Son kale düştükten yaklaşık 3 dakika sonra |
-| Grup | Haritanın kale türlerinden birine ait beş canavar en yakın harita kenarından içeri yürür |
-| Yer | Eski kale yerlerinden biri; şatodan ve binalarınızdan uzakta |
-| Şantiye | Üçü vardığında: kale, surlarının yaklaşık üçte biriyle başlar; hiç düşman üretmez ve baskın göndermez |
-| Tamamlanma | 2 dakika sonra sıradan bir kale olarak eksiksiz ayakta durur |
-| Durdurma | Grubu yolda öldürün ya da şantiyeyi yerle bir edin; sonraki deneme 5 dakika sonra gelir |
+| Bekleme | Son kale yıkıldıktan yaklaşık 3 dakika sonra |
+| Grup | Beş canavar haritanın en yakın kenarından yürüyerek gelir |
+| Yer | Şatodan ve binalarından uzakta, eski bir kale yeri |
+| Şantiye | Üçü varınca iş başlar. Surlar yaklaşık üçte bir CP ile durur. Canavar üretmez, baskın göndermez |
+| Tamamlanma | 2 dakika sonra sıradan bir kale olur |
+| Durdurma | Grubu yolda öldür ya da şantiyeyi yık. Sonraki deneme 5 dakika sonra gelir |
 
-Bir harita başladığından fazla kaleyi asla geri almaz; hiç kaleyle başlamamış bir harita da hiçbir zaman kale almaz.
+Bir haritaya baştakinden fazla kale geri gelmez. Başta hiç yoksa sonra da gelmez.
 
 ## Kale İstatistikleri
 
 | İstatistik | Değer |
 |------------|-------|
-| HP | 2.500 |
-| Maksimum Muhafız | 3 |
-| Muhafız Takviyesi | Her 30 saniyede bir, azami sayıya kadar |
-| Altın Hırsızlığı | 5g × (1 + luck ÷ 10) |
-| Saldırı Hasarı | 8 + ATK/4 |
+| CP | 2.500. Veba kuluçkası 2.200, Zırhlı kışla 3.200, Kuşatma kampı 3.800 |
+| En fazla muhafız | 3 |
+| Muhafız Takviyesi | En fazla sayıya kadar 30 saniyede bir |
+| Altın Hırsızlığı | 5 altın × (1 + şans ÷ 10) |
+| Saldırı Hasarı | Surlara her vuruşta 8 + SLD/4 |
 | Hırsızlık Bekleme Süresi | 9 saniye |
 
 ## Kale Oluşturma Kuralları
 
 | Kural | Değer |
 |-------|-------|
-| Kaleden Minimum Mesafe | 60 karo |
-| Kaleler Arası Minimum Mesafe | 30 karo |
-| Varsayılan Sayı | 3 (zorluk ayarlarından değiştirilebilir) |
+| Şatoya en az uzaklık | 60 kare |
+| Kaleler arası en az uzaklık | 30 kare |
+| Varsayılan Sayı | 3 (zorluk ayarlarından değişir) |
 
 ## Grup Hizipler
 
-Kaleler hizip bazında gruplandırılır. Sandbox modunda belirli hizipleri seçebilirsiniz:
+Sandbox modunda hangi hiziplerin çıkacağını seçebilirsin:
 
 | Hizip | Dahil Olan Kaleler |
 |-------|-------------------|
@@ -159,14 +159,14 @@ Kaleler hizip bazında gruplandırılır. Sandbox modunda belirli hizipleri seç
 | **Goblin** | Goblin Kampı, Goblin Kalesi, Goblin Gözetleme Kulesi, Ork Savaş Kampı, Şaman Kulübesi |
 | **Ölümsüz** | Mezarlık, Ölümsüz Kalesi, Karanlık Tapınak, Nekromans Mahzeni, Hayalet Höyüğü, Lanet Çemberi |
 | **Ejderha** | Ejderha Yuvası |
-| **Canavar** | Örümcek Yuvası, Kurt İni, Sıçan Yuvası, Trol Mağarası, Harpi Yuvası, Yarasa Mağarası |
+| **Hayvan** | Örümcek Yuvası, Kurt İni, Sıçan Yuvası, Trol Mağarası, Harpi Yuvası, Yarasa Mağarası |
 | **Haydut** | Haydut Kampı, Sabotajcı Sığınağı |
 | **Çöl** | Kum Mezarı, Akrep Yuvası, Kuma Gömülü Tapınak |
 | **Lejyon** | Zırhlı kışla, Kuşatma kampı |
 
 ## Sırada ne var?
 
-- [Görevi neden kimse almıyor?](../gameplay/bounties.md)
+- [Ödülü neden kimse almıyor?](../gameplay/bounties.md)
 - [Hangi düşman daha tehlikeli?](../gameplay/enemies.md)
 - [Hedefe neden ulaşılamıyor?](maps.md)
 - [Wayward Crown](../index.md)

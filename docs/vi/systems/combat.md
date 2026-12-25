@@ -5,83 +5,89 @@ description: "Có đường rút lui không?"
 
 ## Có đường rút lui không?
 
-1. Tính cách, tốc độ và đường lui ảnh hưởng đến cơn thịnh nộ. Anh hùng nổi giận sẽ không chạy. Hãy bảo vệ tân binh bằng sắc lệnh.
-
-2. Những anh hùng từng sát cánh chiến đấu sẽ nhớ đến nhau. Xem bảng anh hùng để biết đồng đội và tình trạng của họ; đồng đội luôn bọc lót cho nhau.
-
-3. Cờ cứu hộ thu hút người hộ tống. Xem cơ hội thắng rồi ban lệnh săn.
+Xem tầm đánh và tốc độ của kẻ địch, rồi xem đường về nhà. Nếu trên đường về có thêm một nhóm quái vật, anh hùng có thể không thoát được. Pháp sư đánh xa nhưng ít máu, nên phải có anh hùng cận chiến đi cùng.
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Anh hùng](../gameplay/adventurers.md)  ·  [Kẻ thù](../gameplay/enemies.md)  ·  [Hệ thống truy nã](../gameplay/bounties.md)
+[Anh hùng](../gameplay/adventurers.md)  ·  [Kẻ địch](../gameplay/enemies.md)  ·  [Hệ thống treo thưởng](../gameplay/bounties.md)
 
 </nav>
+
+- Trước khi đi săn, mở bảng của lệnh treo thưởng để xem ai đã tới và cơ hội thắng bao nhiêu.
+- Anh hùng bị thương có thể nổi cuồng nộ. Lúc đó họ vẫn uống thuốc nhưng không rút lui nữa.
 
 ## Tính toán sát thương
 
 ### Phòng thủ
 
-Sát thương nhận vào = sát thương trừ đi DEF của mục tiêu, nhưng luôn ít nhất là 1
+Sát thương nhận vào = sát thương trừ DEF của mục tiêu, nhưng ít nhất là 1.
 
 ## Hệ thống đạn
 
-Mỗi đơn vị chiến đấu từ xa bắn một loại đạn riêng, nên nhìn vật đang bay là biết ai bắn. Các lớp còn lại đánh cận chiến dù với tới 3 ô:
+Các anh hùng và quái vật dưới đây đánh từ xa. Mọi anh hùng khác đều đánh cận chiến, kể cả khi có tầm 3 ô. Một số quái vật khác cũng đánh từ xa, phần chi tiết của chúng có ghi.
 
 | Lớp | Loại đạn |
-|-----|---------|
+|-------|----------------|
 | Xạ thủ | Mũi tên |
 | Người dẫn đường | Lao |
 | Người gác đường | Tên nỏ |
 | Pháp sư | Cầu lửa |
 | Thuật sĩ Cộng hưởng | Mảnh ánh sáng |
-| Cung thủ Goblin (kẻ thù) | Mũi tên thô |
-| Giáo đồ bóng tối (kẻ thù) | Cầu bóng tối |
-| Rồng (kẻ thù) | Luồng lửa |
-
-Đạn bay về phía mục tiêu sau khi được bắn ra và gây sát thương khi trúng. Mỗi loại được vẽ theo hướng nó bay: viên bay lên phía trên bản đồ được nhìn từ phía sau, viên bay ngang được nhìn từ bên cạnh.
+| Nhà giả kim | Phi tiêu |
+| Tu sĩ rừng | Hạt gai |
+| Cung thủ Goblin (kẻ địch) | Mũi tên thô |
+| Giáo đồ bóng tối (kẻ địch) | Cầu bóng tối |
+| Rồng (kẻ địch) | Luồng lửa |
 
 ## Tháp bắn tên
 
-Tháp bắn tên là công trình phòng thủ tự động:
+Tháp bắn tên tự tấn công kẻ địch gần nhất trong tầm.
 
 | Thuộc tính | Giá trị |
-|------------|---------|
-| Tầm tấn công | 20 ô |
+|----------|-------|
+| Tầm tấn công | 20 ô, mỗi cấp trên cấp 1 thêm 2 ô |
 | Sát thương cơ bản | 16 + 8 × (Lv − 1) |
-| Tăng theo cấp | Tăng theo cấp độ |
-
-Tháp bắn tên tự động tấn công kẻ thù gần nhất trong tầm.
 
 ## Phần thưởng kinh nghiệm
 
 | Nguồn | XP |
-|-------|-----|
-| Mỗi đòn đánh (Nhỏ giọt) | 1/5 XP tiêu diệt |
-| Tiêu diệt Slime | 10 XP |
-| Tiêu diệt Goblin | 25 XP |
-| Tiêu diệt Bộ xương | 40 XP |
-| Tiêu diệt Zombie | 60 XP |
-| Tiêu diệt Rồng | 150 XP |
-
-:::note[XP nhỏ giọt]
-Mỗi lần anh hùng đánh trúng kẻ thù — dù bằng cận chiến hay đạn — họ nhận được 1/5 XP tiêu diệt của kẻ thù đó. Điều này đảm bảo anh hùng kiếm được kinh nghiệm ngay cả khi không giết được mục tiêu.
-:::
+|--------|-----|
+| Mỗi đòn trúng, cận chiến hay tầm xa | 1/5 XP hạ gục |
+| Hạ Slime | 10 XP |
+| Hạ Goblin | 25 XP |
+| Hạ Bộ xương | 40 XP |
+| Hạ Zombie | 60 XP |
+| Hạ Rồng | 150 XP |
 
 ## AI chiến đấu
 
-### Ưu tiên mục tiêu của kẻ thù
+### Ưu tiên mục tiêu của kẻ địch
 
-1. Anh hùng đang chiến đấu (không hòa bình)
-2. Thợ xây (hòa bình)
-3. Công trình đe dọa như Tháp bắn tên
+1. Anh hùng đang chiến đấu
+2. Thợ xây
+3. Công trình biết tấn công, như Tháp bắn tên
 4. Lâu đài
 5. Các công trình khác
 
-Chất độc giữ thời gian còn lại, thời điểm gây sát thương tiếp theo và người được ghi công khi lưu. Độc của đạo tặc được bàn thờ hoặc nhà tắm thanh tẩy mà không mất lá chắn. Sau kháng khống chế cơ bản của trùm, khống chế lặp lại trong cửa sổ cố định 10 giây có thời lượng 100%, 50%, rồi 25%; lần sau vô hiệu tới hết cửa sổ. Áp dụng lại ngắn hơn không rút ngắn hiệu ứng đang có và không trì hoãn việc đặt lại. Kẻ địch thường không nhận miễn nhiễm này.
+## Độc và hiệu ứng khống chế
 
-Nhiệm vụ có tối đa tám giai đoạn theo thứ tự với mục tiêu bắt buộc và tùy chọn. Giai đoạn hoàn tất và kết quả tùy chọn được lưu; thất bại mục tiêu phụ không chặn chiến thắng cơ bản. Địch và cứ điểm chỉ định phải thực sự chết: xóa mục tiêu còn sống không hoàn thành mục tiêu. Bảo vệ theo đơn vị hoặc công trình đồng minh ban đầu tới hết nhiệm vụ, không chấp nhận thay thế. Tác giả dùng danh tiếng, đợt địch hữu hạn và danh sách mục tiêu; tham chiếu thiếu bị từ chối trước khi chơi.
+- Bàn thờ thanh tẩy và Nhà tắm giải được độc, cả độc của Kẻ trộm. Khiên vẫn giữ nguyên.
+- Trùm kháng làm chậm, câm lặng và các hiệu ứng khống chế khác. Nếu dùng lặp lại trong vòng 10 giây, lần thứ hai chỉ còn 50% thời gian, lần thứ ba còn 25%. Sau đó phải chờ hết 10 giây mới có tác dụng lại.
+- Hiệu ứng ngắn không làm hiệu ứng dài hơn đang có bị ngắn lại.
 
-**Nhà giả kim · Hội giả kim** — 230 Vàng, HP 750, Lv.2 → 320, Lv.3 → 480. Tầm ném 8 ô. Ưu tiên chỉ giải độc cho đồng minh. Độc bán kính 2 ô, tối đa 8 kẻ địch trong 5 giây, 4 HP/giây. Tối đa 6 lọ, mỗi lọ 30 vàng tại chợ hoặc hội. Độc lên trùm có giới hạn; hết thuốc vẫn phóng kim.
+## Các giai đoạn của nhiệm vụ
+
+- Một nhiệm vụ có tối đa tám giai đoạn, làm theo thứ tự. Mỗi giai đoạn có mục tiêu bắt buộc và mục tiêu tùy chọn.
+- Không đạt mục tiêu tùy chọn thì vẫn thắng được.
+- Kẻ địch hoặc cứ điểm được nêu trong mục tiêu phải bị giết hoặc bị phá. Biến mất theo cách khác thì không tính.
+- Người hoặc công trình bạn phải bảo vệ phải còn đến hết nhiệm vụ. Thay cái mới thì không tính.
+
+## Nhà giả kim
+
+- **Hội giả kim** giá 230 vàng và có 750 HP. Lv.2 giá 320, Lv.3 giá 480.
+- Nhà giả kim ném xa tối đa 8 ô. Có đồng minh trúng độc thì họ ném thuốc giải trước. Thuốc giải chỉ giải độc.
+- Lọ độc trúng tối đa 8 kẻ địch trong vòng 2 ô, mỗi giây 4 HP trong 5 giây. Độc lên trùm có giới hạn.
+- Họ mang tối đa 6 lọ, mua 30 vàng mỗi lọ ở chợ hoặc hội quán. Hết lọ thì phóng phi tiêu.
 
 ## Đọc tiếp
 

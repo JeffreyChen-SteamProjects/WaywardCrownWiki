@@ -1,58 +1,59 @@
 ---
-title: "Căn cứ kẻ thù"
+title: "Cứ điểm địch"
 description: "Làm sao để ngăn các đợt tập kích?"
 ---
 
 ## Làm sao để ngăn các đợt tập kích?
 
-1. Vương quốc đã phát hiện một hang ổ. Bấm Lớp phủ (M) để bật tắt các lớp bản đồ: mối đe dọa đã biết, tiếp tế, vàng đang chuyển, công trình của đội thợ và tầm phép.
-
-2. Nhấn, rồi nhấp vào bản đồ nơi cắm cờ. Các anh hùng tự quyết định phần thưởng có đáng để đi hay không. Hoàn thành mọi nhiệm vụ bắt buộc
-
-3. Cờ cứu hộ thu hút người hộ tống. Xem cơ hội thắng rồi ban lệnh săn.
+Trinh sát ngược theo hướng quân địch đi tới, cho đến khi tìm ra cứ điểm đã cử chúng đi. Để người canh ở nhà và đặt lệnh Tiêu diệt lên cứ điểm đó. Nếu mục tiêu là phá cứ điểm thì chỉ giết quân đi tuần là chưa đủ.
 
 <nav class="guide-links" data-search="Tìm kiếm" aria-label="Đọc tiếp">
 
-[Hệ thống truy nã](../gameplay/bounties.md)  ·  [Kẻ thù](../gameplay/enemies.md)  ·  [Bản đồ và địa hình](maps.md)
+[Hệ thống treo thưởng](../gameplay/bounties.md)  ·  [Kẻ địch](../gameplay/enemies.md)  ·  [Bản đồ và địa hình](maps.md)
 
 </nav>
 
-## Tấn công căn cứ
+1. Nhấp Lớp phủ (M) để xem các mối đe dọa đã biết trên bản đồ.
+
+2. Kéo khung để chọn một nhóm anh hùng và xem tình trạng của họ. Bạn không ra lệnh cho họ được. Cắm cờ cảnh báo gần chỗ nguy hiểm và cờ phòng thủ ở chỗ cần giúp. Chọn một lá cờ để xem ai sẽ đến.
+
+3. Cờ Giải cứu gọi người đến hộ tống. Trước khi đi săn, hãy xem đội có mấy người và khả năng thắng. Ban Lệnh săn ở trang Vương quốc thì có nhiều người nhận việc hơn.
+
+## Tấn công cứ điểm
 
 ### Trình tự tấn công
 
-1. Anh hùng đến gần căn cứ
-2. Họ đầu tiên giao chiến với **lính canh** (tối đa 3); ai cướp kho hay đánh vào tường, dù đứng xa, lính canh cũng lao tới
-3. Khi ở gần căn cứ, họ có thể **cướp vàng**, nhưng không phải lúc đang đánh nhau: vụ cướp đợi đến khi trận đánh kết thúc
-4. Khi vàng cạn kiệt, họ có thể **tấn công tường thành**
-5. Khi HP tường thành về không, căn cứ bị phá hủy
+1. Anh hùng tới cứ điểm
+2. Họ đánh **lính canh**, tối đa 3 tên. Ai cướp vàng hoặc đánh tường, lính canh cũng lao tới, dù ở xa
+3. Ở gần cứ điểm, họ có thể **cướp vàng**, nhưng không cướp khi đang đánh nhau
+4. Hết vàng thì họ **đánh tường**
+5. Tường còn 0 HP thì cứ điểm bị phá
 
 ### Mẹo chiến thuật
 
-:::tip[Cách phá hủy căn cứ hiệu quả]
-1. Đặt một **lệnh truy nã** (với phần thưởng cao) gần căn cứ
-2. Đảm bảo bạn có đủ anh hùng tầm xa (Pháp sư / Xạ thủ)
-3. Pháp sư (tầm tấn công 12) và Xạ thủ (tầm tấn công 11) có thể bắn từ khoảng cách an toàn
-4. Mang theo Vệ binh để bảo vệ đơn vị tầm xa
-5. Chuẩn bị sẵn Thợ xây để sửa chữa công trình bị hư hại
+:::tip[Cách phá cứ điểm hiệu quả]
+1. Đặt **lệnh Tiêu diệt** với tiền thưởng cao lên cứ điểm
+2. Có đủ Pháp sư (tầm đánh 12) và Xạ thủ (tầm đánh 11). Họ bắn được từ chỗ an toàn
+3. Có Vệ binh đi cùng để bảo vệ họ
+4. Có sẵn Thợ xây để sửa công trình bị hư hại
 :::
 
 :::caution[Lưu ý]
-Tấn công tường thành căn cứ **không cấp kinh nghiệm**. Chỉ tiêu diệt lính canh mới nhận được kinh nghiệm. Phá hủy một căn cứ cho +25 danh vọng và trả khoản tiền thưởng đặt trên nó; không rơi chiến lợi phẩm.
+Đánh tường **không được kinh nghiệm**. Giết lính canh thì được. Phá một cứ điểm được +25 danh tiếng và nhận tiền của lệnh treo thưởng đặt trên nó. Bạn còn được một vật phẩm, cất vào kho.
 :::
 
-## Các loại căn cứ
+## Các loại cứ điểm
 
-| Căn cứ | Kẻ thù sinh ra | Kích thước | Giới hạn |
-|--------|----------------|------------|----------|
-| **Ao Slime** | Slime / Chất nhầy phân đôi | 11 ô | -- |
+| Cứ điểm | Kẻ địch xuất hiện | Kích thước | Giới hạn |
+|------------|----------------|------|-------------|
+| **Ao Slime** | Slime / Slime phân đôi | 11 ô | -- |
 | **Trại Goblin** | Goblin / Sói dữ / Cung thủ Goblin | 11 ô | -- |
-| **Pháo đài Goblin** | Goblin / Orc lực lưỡng / Cung thủ Goblin / Troll / Lính giáo dài / Lính khiên / Lính phá hoại / Quái thú công thành / Pháp sư goblin | 23 ô | Một trên mỗi bản đồ |
+| **Pháo đài Goblin** | Goblin / Orc lực lưỡng / Cung thủ Goblin / Troll / Lính giáo dài / Lính khiên / Lính phá hoại / Quái thú công thành / Pháp sư Goblin | 23 ô | Mỗi bản đồ một cái |
 | **Nghĩa trang** | Bộ xương / Zombie | 11 ô | -- |
-| **Lâu đài Bất tử** | Bộ xương / Zombie / Giáo đồ bóng tối / Thuật sĩ gọi hồn địch / Thợ săn vong hồn / Dơi hút máu | 23 ô | Một trên mỗi bản đồ |
+| **Lâu đài Vong linh** | Bộ xương / Zombie / Giáo đồ bóng tối / Thuật sĩ gọi hồn địch / Thợ săn vong hồn / Dơi hút máu | 23 ô | Mỗi bản đồ một cái |
 | **Hang Rồng** | Rồng / Harpy | 16 ô | -- |
 | **Tổ Nhện** | Nhện khổng lồ / Chuột khổng lồ / Kẻ phun nọc | 11 ô | -- |
-| **Trại Thổ phỉ** | Thổ phỉ / Sói dữ / Kẻ phá hoại cướp | 11 ô | -- |
+| **Trại Thổ phỉ** | Thổ phỉ / Sói dữ / Thổ phỉ phá hoại | 11 ô | -- |
 | **Lăng mộ Cát** | Oan hồn cát / Bộ xương / Bọ cạp độc / Vệ binh sa thạch | 13 ô | -- |
 | **Hang Sói** | Sói dữ | 11 ô | -- |
 | **Trại Chiến Orc** | Orc lực lưỡng / Goblin / Lính giáo dài / Lính khiên / Lính phá hoại / Quái thú công thành | 13 ô | -- |
@@ -61,11 +62,11 @@ Tấn công tường thành căn cứ **không cấp kinh nghiệm**. Chỉ tiê
 | **Hang Troll** | Troll | 13 ô | -- |
 | **Ổ Chuột** | Chuột khổng lồ | 9 ô | -- |
 | **Tổ Harpy** | Harpy | 11 ô | -- |
-| **Doanh trại thiết giáp** | Lính khiên / Lính giáo dài / Cung thủ Goblin / Pháp sư goblin | 13 ô | -- |
-| **Ổ ấp dịch bệnh** | Chất nhầy phân đôi / Kẻ phun nọc / Kẻ trói nguyền / Dơi hút máu | 11 ô | -- |
+| **Doanh trại thiết giáp** | Lính khiên / Lính giáo dài / Cung thủ Goblin / Pháp sư Goblin | 13 ô | -- |
+| **Ổ ấp dịch bệnh** | Slime phân đôi / Kẻ phun nọc / Kẻ trói nguyền / Dơi hút máu | 11 ô | -- |
 | **Trại công thành** | Quái thú công thành / Lính phá hoại / Cung thủ Goblin / Lính khiên | 15 ô | -- |
-| **Lều Pháp Sư** | Pháp sư goblin / Goblin / Cung thủ Goblin | 9 ô | -- |
-| **Hang Ổ Kẻ Phá Hoại** | Kẻ phá hoại cướp / Thổ phỉ | 9 ô | -- |
+| **Lều Pháp Sư** | Pháp sư Goblin / Goblin / Cung thủ Goblin | 9 ô | -- |
+| **Hang Ổ Kẻ Phá Hoại** | Thổ phỉ phá hoại / Thổ phỉ | 9 ô | -- |
 | **Hang Bọ Cạp** | Bọ cạp độc | 11 ô | -- |
 | **Thánh Điện Vùi Cát** | Vệ binh sa thạch / Bộ xương | 13 ô | -- |
 | **Hầm Mộ Thuật Sĩ Gọi Hồn** | Thuật sĩ gọi hồn địch / Bộ xương / Zombie | 11 ô | -- |
@@ -73,91 +74,90 @@ Tấn công tường thành căn cứ **không cấp kinh nghiệm**. Chỉ tiê
 | **Đầm Phun Nọc** | Kẻ phun nọc / Slime | 11 ô | -- |
 | **Vòng Đá Nguyền** | Kẻ trói nguyền / Giáo đồ bóng tối | 11 ô | -- |
 | **Hang Dơi** | Dơi hút máu | 11 ô | -- |
-| **Phường hội nổi loạn** | Thổ phỉ | 9 ô | Chỉ từ sự kiện |
+| **Hội nổi loạn** | Thổ phỉ | 9 ô | Chỉ do sự kiện |
 
-:::note[Một trên mỗi bản đồ]
-Pháo đài Goblin và Lâu đài Bất tử chỉ có thể xuất hiện tối đa một lần trên toàn bộ bản đồ.
-:::
+Doanh trại thiết giáp xuất hiện ở Rừng hoặc Núi, Ổ ấp dịch bệnh ở Rừng hoặc Đầm lầy, Trại công thành ở Sa mạc hoặc Đồng cỏ.
 
-## Đợt cướp từ sào huyệt
+## Đợt tấn công từ hang ổ
 
-Mỗi cứ điểm đi cướp theo loại của mình:
+Đợt đầu của mỗi hang ổ có số quân nhỏ hơn trong bảng. Mỗi đợt sau thêm một tên, cho tới số lớn hơn.
 
-| Sào huyệt | Đợt cướp đầu | Sau đó mỗi | Quân cướp | Mục tiêu |
+| Hang ổ | Đợt đầu | Sau đó cứ mỗi | Số quân | Mục tiêu |
 |------|------|------|------|------|
-| **Ao Slime** | — | — | không | — |
-| **Trại Goblin** | 8:00 | 5:00 | 3 tên, mỗi đợt thêm một, nhiều nhất 6 | thị trấn |
-| **Trại Thổ phỉ** | 6:00 | 4:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 5 | đường buôn (Trạm giao thương gần nhất), nếu không thì thị trấn |
-| **Pháo đài Goblin** | 11:00 | 6:00 | 4 tên, mỗi đợt thêm một, nhiều nhất 8 | thị trấn |
-| **Trại Chiến Orc** | 10:00 | 6:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 5 | công trình đang xây, nếu không thì lâu đài |
-| **Tháp Canh Goblin** | 8:00 | 5:00 | 3 tên, mỗi đợt thêm một, nhiều nhất 6 | thị trấn |
-| **Điện Thờ Bóng Tối** | 11:00 | 7:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 4 | thị trấn |
+| **Trại Goblin** | 8:00 | 5:00 | 3 đến 6 | thị trấn |
+| **Trại Thổ phỉ** | 6:00 | 4:00 | 2 đến 5 | Trạm giao thương gần nhất, không có thì thị trấn |
+| **Pháo đài Goblin** | 11:00 | 6:00 | 4 đến 8 | thị trấn |
+| **Lâu đài Vong linh** | 12:00 | 7:00 | 4 đến 8 | thị trấn |
+| **Hang Rồng** | 15:00 | 10:00 | 1 | thị trấn |
+| **Trại Chiến Orc** | 10:00 | 6:00 | 2 đến 5 | công trình đang xây, không có thì lâu đài |
+| **Tháp Canh Goblin** | 8:00 | 5:00 | 3 đến 6 | thị trấn |
+| **Điện Thờ Bóng Tối** | 11:00 | 7:00 | 2 đến 4 | thị trấn |
 | **Hang Troll** | 14:00 | 10:00 | 1 | thị trấn |
-| **Tổ Harpy** | 9:00 | 6:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 4 | thị trấn |
-| **Doanh trại thiết giáp** | 9:00 | 6:00 | 4 tên, mỗi đợt thêm một, nhiều nhất 8 | thị trấn |
-| **Ổ ấp dịch bệnh** | 8:00 | 5:30 | 3 tên, mỗi đợt thêm một, nhiều nhất 7 | thị trấn |
-| **Trại công thành** | 12:00 | 8:00 | 3 tên, mỗi đợt thêm một, nhiều nhất 6 | công trình đang xây, nếu không thì lâu đài |
-| **Lều Pháp Sư** | 9:00 | 6:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 5 | thị trấn |
-| **Hang Ổ Kẻ Phá Hoại** | 8:00 | 5:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 4 | công trình đang xây, nếu không thì lâu đài |
-| **Hang Bọ Cạp** | — | — | không | — |
-| **Thánh Điện Vùi Cát** | 12:00 | 8:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 4 | thị trấn |
-| **Hầm Mộ Thuật Sĩ Gọi Hồn** | 11:00 | 7:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 5 | thị trấn |
-| **Gò Mộ Vong Hồn** | 10:00 | 6:30 | 2 tên, mỗi đợt thêm một, nhiều nhất 4 | thị trấn |
-| **Đầm Phun Nọc** | 9:00 | 6:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 4 | thị trấn |
-| **Vòng Đá Nguyền** | 11:00 | 7:00 | 2 tên, mỗi đợt thêm một, nhiều nhất 4 | thị trấn |
-| **Hang Dơi** | 8:00 | 5:00 | 3 tên, mỗi đợt thêm một, nhiều nhất 6 | thị trấn |
+| **Tổ Harpy** | 9:00 | 6:00 | 2 đến 4 | thị trấn |
+| **Doanh trại thiết giáp** | 9:00 | 6:00 | 4 đến 8 | thị trấn |
+| **Ổ ấp dịch bệnh** | 8:00 | 5:30 | 3 đến 7 | thị trấn |
+| **Trại công thành** | 12:00 | 8:00 | 3 đến 6 | công trình đang xây, không có thì lâu đài |
+| **Lều Pháp Sư** | 9:00 | 6:00 | 2 đến 5 | thị trấn |
+| **Hang Ổ Kẻ Phá Hoại** | 8:00 | 5:00 | 2 đến 4 | công trình đang xây, không có thì lâu đài |
+| **Thánh Điện Vùi Cát** | 12:00 | 8:00 | 2 đến 4 | thị trấn |
+| **Hầm Mộ Thuật Sĩ Gọi Hồn** | 11:00 | 7:00 | 2 đến 5 | thị trấn |
+| **Gò Mộ Vong Hồn** | 10:00 | 6:30 | 2 đến 4 | thị trấn |
+| **Đầm Phun Nọc** | 9:00 | 6:00 | 2 đến 4 | thị trấn |
+| **Vòng Đá Nguyền** | 11:00 | 7:00 | 2 đến 4 | thị trấn |
+| **Hang Dơi** | 8:00 | 5:00 | 3 đến 6 | thị trấn |
+| **Nghĩa trang**, **Lăng mộ Cát** | 10:00 | 6:40 | 3 đến 6 | thị trấn |
 
-- Mỗi đợt cướp được báo trước 30 giây trong biên niên sử, kèm vị trí sào huyệt nếu anh hùng của bạn đã thấy nó; sào huyệt chưa thấy thì báo không kèm vị trí, nên trinh sát rất đáng giá.
-- Vương quốc quá yên ắng sẽ nghe tin từ hang ổ gần nhất: nếu không hang ổ nào đã thấy sẽ tập kích trong năm phút tới và không có quái vật gần lâu đài, hang ổ đã thấy gần nhất sẽ tập kích sớm hơn, vẫn báo trước như thường lệ.
-- Một đợt cướp xuất phát thành một toán từ cạnh sào huyệt. Mức dễ ít hơn một tên, mức khó nhiều hơn hai tên.
-- Mỗi sào huyệt giữ tối đa 3 lính gác cùng loại, cứ 30 giây thêm một.
-- Phá hủy sào huyệt sẽ chấm dứt các đợt cướp và đem về cho hoàng gia một nửa phần còn lại trong kho của nó; những gì anh hùng đã cướp trước đó là của họ.
-- Chọn một sào huyệt sẽ cho biết ai sống ở đó và cách đối phó, khi nào đợt cướp tới xuất phát và phá hủy sẽ thu lại bao nhiêu.
-- Các sào huyệt khác cướp thị trấn theo mặc định (đợt đầu sau 10:00, sau đó mỗi 6:40, từ 3 đến 6 tên); Tổ Nhện, Hang Sói và Ổ Chuột không gửi đợt nào.
+- Ao Slime, Tổ Nhện, Hang Sói, Ổ Chuột và Hang Bọ Cạp không cử quân đi tấn công
+- Biên niên sử báo trước mỗi đợt tấn công 30 giây. Anh hùng đã thấy hang ổ thì mới có vị trí
+- Nếu trong năm phút tới không hang ổ nào bạn đã thấy sẽ tấn công, và gần lâu đài không có quái vật, hang ổ gần nhất bạn đã thấy sẽ tấn công sớm hơn. Bạn vẫn được báo trước như thường
+- Cả toán xuất phát cùng lúc từ bên cạnh hang ổ. Mức dễ ít hơn một tên, mức khó nhiều hơn hai tên
+- Trong chiến dịch, các đợt tấn công chỉ có những loại địch mà chiến dịch cho phép
+- Phá hang ổ thì hết bị nó tấn công. Quái vật đã ra ngoài vẫn còn. Bạn được một nửa số vàng còn lại trong hang, anh hùng giữ những gì họ đã cướp
+- Chọn một hang ổ để xem ai sống ở đó, cách đánh, khi nào đợt sau xuất phát và phá được thì bạn nhận bao nhiêu vàng
 
 ## Quái vật quay lại
 
-Khi trên bản đồ không còn căn cứ nào đứng vững, quái vật sẽ quay lại dựng lại một căn cứ:
+Khi trên bản đồ không còn cứ điểm nào, quái vật quay lại dựng một cái:
 
 | Bước | Điều gì xảy ra |
 |------|-------------|
-| Thời gian chờ | Khoảng 3 phút sau khi căn cứ cuối cùng sụp đổ |
-| Toán quái | Năm quái vật thuộc một trong các loại căn cứ của bản đồ đi vào từ mép bản đồ gần nhất |
-| Địa điểm | Một trong các vị trí căn cứ cũ, xa lâu đài và xa các công trình của bạn |
-| Công trường | Khi ba con tới nơi: căn cứ với khoảng một phần ba tường thành; không sinh quái và không gửi đợt cướp nào |
-| Hoàn thành | Sau 2 phút căn cứ đứng vững trọn vẹn như một căn cứ bình thường |
-| Bị chặn | Giết toán quái trên đường hoặc phá hủy công trường; lần thử tiếp theo đến sau 5 phút |
+| Thời gian chờ | Khoảng 3 phút sau khi cứ điểm cuối cùng bị phá |
+| Toán quái | Năm con quái đi vào từ rìa bản đồ gần nhất |
+| Địa điểm | Chỗ của một cứ điểm cũ, xa lâu đài và không sát công trình của bạn |
+| Công trường | Ba con tới nơi thì bắt đầu dựng. Tường có khoảng một phần ba. Nó chưa sinh quái và chưa cử quân đi tấn công |
+| Hoàn thành | Sau 2 phút, nó thành một cứ điểm bình thường |
+| Bị chặn | Giết toán quái trên đường đi hoặc phá công trường. 5 phút sau chúng thử lại |
 
-Một bản đồ không bao giờ nhận lại nhiều căn cứ hơn số nó có lúc đầu, và bản đồ bắt đầu không có căn cứ nào thì sẽ không bao giờ có.
+Số cứ điểm được dựng lại không bao giờ nhiều hơn lúc đầu. Nếu lúc đầu bản đồ không có cứ điểm nào thì cũng không có cái nào mọc lên.
 
-## Chỉ số căn cứ
+## Chỉ số cứ điểm
 
 | Chỉ số | Giá trị |
-|--------|---------|
-| HP | 2.500 |
+|------|-------|
+| HP | 2.500. Ổ ấp dịch bệnh 2.200, Doanh trại thiết giáp 3.200, Trại công thành 3.800 |
 | Lính canh tối đa | 3 |
-| Bổ sung lính canh | Một lính mỗi 30 giây cho đến tối đa |
-| Cướp vàng | 5g × (1 + luck ÷ 10) |
-| Sát thương tấn công | 8 + ATK/4 |
-| Thời gian hồi cướp | 9 giây |
+| Bù lính canh | Cứ 30 giây thêm một tên, cho đến mức tối đa |
+| Vàng cướp được | 5g × (1 + may mắn ÷ 10) |
+| Sát thương tấn công | 8 + ATK/4 mỗi lần đánh trúng tường |
+| Thời gian chờ giữa hai lần cướp | 9 giây |
 
-## Quy tắc sinh căn cứ
+## Quy tắc sinh cứ điểm
 
 | Quy tắc | Giá trị |
-|---------|---------|
-| Khoảng cách tối thiểu từ Lâu đài | 60 ô |
-| Khoảng cách tối thiểu giữa các căn cứ | 30 ô |
-| Số lượng mặc định | 3 (có thể điều chỉnh trong cài đặt độ khó) |
+|------|-------|
+| Cách lâu đài ít nhất | 60 ô |
+| Các cứ điểm cách nhau ít nhất | 30 ô |
+| Số lượng mặc định | 3 (đổi được trong cài đặt độ khó) |
 
 ## Nhóm phe phái
 
-Các căn cứ được nhóm theo phe phái. Trong Chế độ tự do, bạn có thể chọn các phe phái cụ thể:
+Trong Chế độ tự do, bạn có thể chọn những phe sẽ xuất hiện:
 
-| Phe phái | Căn cứ bao gồm |
-|----------|----------------|
+| Phe phái | Cứ điểm gồm có |
+|---------|---------------------|
 | **Slime** | Ao Slime, Ổ ấp dịch bệnh, Đầm Phun Nọc |
 | **Goblin** | Trại Goblin, Pháo đài Goblin, Tháp Canh Goblin, Trại Chiến Orc, Lều Pháp Sư |
-| **Bất tử** | Nghĩa trang, Lâu đài Bất tử, Điện Thờ Bóng Tối, Hầm Mộ Thuật Sĩ Gọi Hồn, Gò Mộ Vong Hồn, Vòng Đá Nguyền |
+| **Vong linh** | Nghĩa trang, Lâu đài Vong linh, Điện Thờ Bóng Tối, Hầm Mộ Thuật Sĩ Gọi Hồn, Gò Mộ Vong Hồn, Vòng Đá Nguyền |
 | **Rồng** | Hang Rồng |
 | **Dã thú** | Tổ Nhện, Hang Sói, Ổ Chuột, Hang Troll, Tổ Harpy, Hang Dơi |
 | **Thổ phỉ** | Trại Thổ phỉ, Hang Ổ Kẻ Phá Hoại |

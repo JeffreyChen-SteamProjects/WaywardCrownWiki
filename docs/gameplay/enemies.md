@@ -5,25 +5,29 @@ description: "Which enemy stats matter first?"
 
 ## Which enemy stats matter first?
 
-Pause and check the enemy’s rank before comparing it with the base values below. Reach tells you who can strike first. Speed can decide whether an injured hero gets away. For a boss, also check where reinforcements come from.
+Pause, click the enemy and check its rank, then look it up in the table below. Attack range tells you who can hit first. Speed tells you whether a hurt hero can get away. For a boss, also check where its reinforcements come from.
 
 <nav class="guide-links" data-search="Search" aria-label="Read next">
 
-[Combat System](../systems/combat.md)  ·  [Enemy Strongholds](../systems/enemy-buildings.md)  ·  [Campaign Mode](../systems/campaigns.md)
+[Combat](../systems/combat.md)  ·  [Enemy Strongholds](../systems/enemy-buildings.md)  ·  [Campaign Mode](../systems/campaigns.md)
 
 </nav>
 
-1. Your kingdom has spotted a lair. Click Layers (M) to toggle map overlays: known threats, supply, gold in transit, crew works, and spell reach.
+1. Click Layers (M) to see known threats on the map.
 
-2. Temperament, speed and escape routes affect fury. A furious hero drinks potions but will not retreat. Heroes also stand fast when their home is attacked. Protect novices by decree in Kingdom.
+2. A hurt hero may go into a fury. Temperament, speed and escape routes decide it. A furious hero drinks potions but won't retreat. Heroes also hold their ground when their home is attacked. In Kingdom you can issue a decree that protects novices.
 
 ## Boss challenges
 
 | № | Levels | Advice |
 | --- | --- | --- |
-| 1 | **Chief Gnashfang's War Camp** | He throws guards ahead of him, winds up a telegraphed cleave, and rallies for a desperate push below one-third health. Thin his escorts with towers, or break his charge against shields. |
-| 2 | **The Dune Scorpion's Hollow** | Its shell shrugs off light blows at full health. Below two-thirds it poisons the sand and burrows up beside heroes (up to three times); below one-third it charges after a warning. Keep healers close and step clear of the venom. |
-| 3 | **The Ash Tyrant's Peak** | Its breath scorches the ground ahead. Below two-thirds it seals off lanes with fire and calls guards from the nearby cultist shrine: raze the shrine to cut them off. Below one-third its armour cracks. |
+| 1 | **Chief Gnashfang's War Camp** | He sends guards ahead, and his cleave shows a warning first. Below one-third health he makes a last push. Thin out his guards with towers, or hold him with shields. |
+| 2 | **The Dune Scorpion's Hollow** | At full health its shell stops light blows. Below two-thirds it poisons the sand and burrows up beside heroes, up to three times. Below one-third it charges after a warning. Keep healers close and stay off the venom. |
+| 3 | **The Ash Tyrant's Peak** | Its breath burns the ground ahead. Below two-thirds it blocks lanes with fire and calls guards from the Dark Shrine nearby. Raze it to stop them. Below one-third its armor cracks. |
+
+- Gnashfang calls six guards at a time: a pikeman, a shieldbearer, a goblin archer, a goblin shaman, a sapper and a siege beast. He can call twelve in all, or twenty-four while his Goblin Fortress stands, so raze it first. They fight on after he dies
+- His cleave warns for 2.4s and hits a radius of 3 tiles. Below one-third health he calls two more archers
+- The Dune Scorpion digs up four venom scorpions at a time, twelve in all. Bring antidotes and keep ranged heroes away from the holes
 
 ## Enemy Types
 
@@ -70,15 +74,19 @@ Pause and check the enemy’s rank before comparing it with the base values belo
 | **Abyssal Horror** | 912 | 6 | 5 | 0.55 | 220 | 90 | 3 | 14 | Basalt | 8 | 15 |
 | **Warden of the Depths** | 744 | 6 | 4 | 0.6 | 300 | 160 | 3 | 16 | Basalt | 9 | 20 |
 
-**The host**: four enemies fight as a line and its siege. A Pikeman's blow holds the hero it lands on back for a moment. A Shieldbearer now and then raises a shield over itself and the monsters beside it. A Sapper lays a charge that is marked on the ground before it goes off (it never does if the Sapper falls first) and hits buildings three times as hard. A Siege Beast is slow, hard to bring down, and hits buildings four times as hard.
+An attack range of 3 means the enemy fights up close. Anything higher is a ranged attack.
 
-Dragon, Goblin Archer, Dark Cultist, Venom Spitter, Hex Binder — fire their own ranged projectiles; every other ordinary kind strikes within 3 tiles.
+An enemy takes a turn every 0.8 seconds. Its speed decides how often it takes a step:
 
-An enemy takes a turn every 0.8 seconds. Its speed gives it a step every 3 ÷ speed turns, rounded down (at least 1), and every enemy then walks three tenths faster: that wait is divided by 1.3, the fraction carried over to its next steps, and is never under one turn. So a step comes every turn at speed 1.6 and above, about two steps in 3 turns at 1.1–1.4, about three in 7 at 0.8–1.0, about one in 3 for the Troll and one in 4 or 5 at 0.5–0.6.
+- 1.6 and above: every turn
+- 1.1–1.5: about two steps in 3 turns
+- 0.8–1.0: about three steps in 7 turns
+- 0.65–0.7: about one step in 3 turns
+- 0.6 and below: about one step in 4 or 5 turns
 
 ### Ranks
 
-As your guild grows (heroes plus Markets), some monsters spawn with a rank that multiplies their stats and rewards. At most a quarter of the living monsters are ranked, except during a Monster Uprising, when every spawn is at least a Veteran.
+Count your heroes and Markets together: that's your guild size. As it grows, some monsters spawn with a rank, which multiplies their stats and rewards. At most a quarter of the living monsters are ranked. During a Monster Uprising, every new monster is at least a Veteran.
 
 | Rank | From a guild size of | Chance | HP | ATK | DEF | XP | Gold | Vision |
 |------|---------------------|--------|----|-----|-----|----|------|--------|
@@ -90,119 +98,104 @@ As your guild grows (heroes plus Markets), some monsters spawn with a rank that 
 
 ### Roaming
 
-- Enemies wander near their spawn point
-- They have a vision range and will actively chase heroes they detect
-- Each enemy decides afresh where to roam about every 0.8 seconds
+- Enemies wander near their spawn point and pick a new direction about every 0.8 seconds
+- They chase any hero they see
 
 ### Target Priority
 
-Enemies attack targets in the following order:
+Enemies attack in this order:
 
-1. **Combat-ready heroes** (non-pacifists)
-2. **Builders** (pacifist heroes)
-3. **Arrow towers** (threatening buildings)
+1. **Heroes who can fight**
+2. **Builders**
+3. **Arrow towers**
 4. **Castle**
 5. **Other buildings**
 
 ### Invasion Pathing
 
-When an invasion event triggers, enemies head straight for the player's castle along the shortest path.
+Monsters from an invasion event take the shortest path to your castle.
 
 ## Enemy Spawning
 
 | Setting | Value |
 |---------|-------|
-| Spawn interval | 35 seconds of game time, 1 second less per hero or Market, at least 5 seconds (halved in Defend campaign levels) |
-| Maximum count | Twice the number of heroes and Markets (adjustable in difficulty settings), shrinking as Enemy Strongholds are razed to as little as 25% |
-| Base minimum | At least 6 enemies |
+| Spawn interval | 35 seconds of game time, 1 second less per hero or Market, at least 5 seconds. Half as long in Defend campaign levels |
+| Maximum count | Twice your heroes and Markets (adjustable in difficulty settings). It drops as you raze Enemy Strongholds, to 25% at the lowest |
+| Base minimum | The maximum is always at least 6 |
 
-Enemies spawn based on **terrain type**:
+Which enemies spawn depends on the **terrain type**:
 
-- **Forest** — Slime, Zombie, Dire Wolf, Dark Cultist, Giant Spider, Sapper, Goblin Shaman, Bandit Saboteur, Hex Binder
-- **Mountain** — Goblin, Skeleton, Dragon, Orc Brute, Goblin Archer, Troll, Pikeman, Shieldbearer, Siege Beast, Enemy Necromancer, Wraith Hunter, Vampire Bat
-- **Grassland** — Giant Rat, Bandit, Harpy
-- **Desert** — Sand Wraith, Venom Scorpion, Sand Guardian
-- **Swamp** — Venom Spitter, Fission Slime
-- **Basalt** — Blind Stalker, Magma Wyrmling, Abyssal Horror, Warden of the Depths
-- **Crystal floor** — Crystal Golem, Deep Lurker, Shard Wisp
-- **Moss** — Cave Crawler, Spore Shambler, Mycelid Shaman
+- **Forest**: Slime, Zombie, Dire Wolf, Dark Cultist, Giant Spider, Sapper, Goblin Shaman, Bandit Saboteur, Hex Binder
+- **Mountain**: Goblin, Skeleton, Dragon, Orc Brute, Goblin Archer, Troll, Pikeman, Shieldbearer, Siege Beast, Enemy Necromancer, Wraith Hunter, Vampire Bat
+- **Grassland**: Giant Rat, Bandit, Harpy
+- **Desert**: Sand Wraith, Venom Scorpion, Sand Guardian
+- **Swamp**: Venom Spitter, Fission Slime
+- **Basalt**: Blind Stalker, Magma Wyrmling, Abyssal Horror, Warden of the Depths
+- **Crystal floor**: Crystal Golem, Deep Lurker, Shard Wisp
+- **Moss**: Cave Crawler, Spore Shambler, Mycelid Shaman
 
 :::note[Dragons]
-Dragons and Trolls are the most dangerous enemies (danger level 5). With an attack range of 16, 550 HP, and gouts of flame for projectiles, Dragons are best dealt with using ranged heroes and arrow towers; the Troll has more HP and attack but must close in.
+Shoot Dragons with ranged heroes and arrow towers. A Troll has more HP and attack, but it has to come close.
 :::
 
 ## Dragon Special Mechanics
 
-- **Ranged Attack**: Attack range of 16, breathes gouts of flame
-- **High Mobility**: Speed of 1.4, about two steps every 3 turns: as fast as Giant Rats, Giant Spiders and Bandits; only Harpies and Dire Wolves (a step every turn) are faster
-- **Wide Vision**: 32-tile vision range, able to spot heroes from a great distance
-- **Evasion**: All enemies have a base 5% dodge rate
+- **Ranged Attack**: breathes fire from 16 tiles away
+- **High Mobility**: speed 1.4, as fast as Giant Rats, Giant Spiders and Bandits. Harpies, Vampire Bats and Dire Wolves are faster
+- **Wide Vision**: sees heroes from 32 tiles away
+- **Evasion**: dodges 5% of attacks, like every enemy
 
-**Pressures**: three threats come of how the kingdom is kept, not of a lair. Each is announced a minute ahead in the chronicle and the overview, sends a pack of 3 (never more than 6 of its monsters alive, the same whatever your strength), and is called off when its cause is put right. *Squalor*: a town of 16 buildings with no fountain or garden draws giant rats; each fountain or garden answers for 6 buildings. *The restless dead*: 3 heroes lying dead with no temple rise as skeletons where the last fell; a temple, or reviving them, keeps them down, and a kingdom on the Undead path with an Ossuary takes them as guards instead. *The wilds*: a building more than 60 tiles from the castle with no arrow tower or guard post within 12 draws dire wolves; trading posts do not count, nor a Wilds kingdom's camps. Nothing presses a kingdom in its first 5 minutes, or in a level that does not allow the building that answers it. Orc Warcamps raid what is being built: the nearest site or upgrade under way.
+## Pressures
 
-**Invasions from beyond the map** (free games only): once the kingdom has stood 12 minutes, an invasion comes every 7 minutes. A great warning comes first, 45 s ahead: a crisis on the notices' row and the crown's banner where the wave will come in at the edge of the map, saying what the wave was chosen against and which monsters are in it. Then the whole wave walks in at once and marches on the castle. How many come follows how many heroes the kingdom has when the wave comes: 0.6 monsters a hero (at least 3, at most 24), and every 5 heroes bring more dangerous kinds. The kinds are picked against how the kingdom stands: mostly archers and casters meet fast or armoured monsters, a front line of fighters meets monsters that strike from afar or poison, many towers and walls meet siege monsters and fast ones, and a kingdom with no temple meets poison. A wave never brings more monsters than the land can hold. Invaders carry the invasion's boon: they move three times as fast as their kind, and their details say so.
+These three threats come from how you run the kingdom. The Chronicle and the Kingdom tab warn you a minute ahead. Fix the cause in time and nothing comes.
 
-**Goblin Shaman** — Heals up to four wounded allies within 4 tiles for 18 HP, every 20s, at most six times in its life. Kill the support first or outlast its remedies.
+| Pressure | What causes it | What comes | How to stop it |
+|----------|----------------|------------|----------------|
+| *Squalor* | 16 buildings without a fountain or garden | Giant Rats | Build fountains or gardens. Each one covers 6 buildings |
+| *The restless dead* | 3 heroes lying dead and no temple | Skeletons, where the last hero fell | Build a temple or revive the heroes |
+| *The wilds* | A building more than 60 tiles from the castle, with no arrow tower or guard post within 12 | Dire Wolves | Build a tower or post near it |
 
-**Bandit Saboteur** — Prioritizes nearby buildings and deals 2.5× normal damage to structures. Still fights an intercepting hero; its light armor makes interception effective.
+- Each one sends a pack of 3, however strong you are. No more than 6 of its monsters are alive at once
+- On the Undead path, a kingdom with an Ossuary gets the skeletons as guards instead
+- Trading posts and a Wilds kingdom's camps don't count for *the wilds*
+- Nothing comes in the first 5 minutes, or in a level where you can't build what stops it
 
-**Venom Scorpion** — A landed sting leaves one poison dose: 3 HP/s for 5s, without stacking. Antidotes and cleansing remove it; escort fragile heroes through scorpion ground.
+## Invasions from beyond the map
 
-**Sand Guardian** — Slow and heavily armored. At half health, gains an 80-HP shield for 10s once in its life, only on itself. Use ranged attrition or poison rather than repeated frontal blows.
+Only in free games. The first invasion comes after 12 minutes, then one every 7 minutes.
 
-**Enemy Necromancer** — Calls two ordinary skeletons every 30s while a hostile hero is visible: four per life, at most 32 living called skeletons worldwide. A green bone ring marks the cast. Kill the fragile caller early; its existing skeletons remain and cannot call more.
+- You get a warning 45 s ahead. It says what the wave was chosen against and which monsters are in it. A banner at the edge of the map shows where they'll come in
+- The whole wave comes in at once and marches on the castle
+- It brings 0.6 monsters for each hero you have when it comes, at least 3 and at most 24. Every 5 heroes bring more dangerous kinds
+- Invaders move three times as fast as usual
 
-**Wraith Hunter** — Fast, fragile melee hunter that chases visible ranged and medical or command heroes first. Intercept it with a front line or slow it. Guards keep their leash; the spectral body uses ground paths and cannot cross water.
+| Your kingdom | What comes |
+|--------------|------------|
+| Mostly archers and casters | Fast or armored monsters |
+| Mostly melee fighters | Ranged or poisonous monsters |
+| Many towers and walls | Siege monsters and fast ones |
+| No temple | Poisonous monsters |
 
-**Tactical reinforcements in raids**: Goblin Fortress → Goblin Shaman; Bandit Camp → Bandit Saboteur; Sand Tomb → Venom Scorpion, Sand Guardian; Undead Castle → Enemy Necromancer, Wraith Hunter.
+## Enemy Abilities
 
-Campaign raids obey the campaign enemy list; Sandbox Mode uses the full lair troop pool.
+- **Goblin Shaman**: every 20s it heals up to four wounded allies within 4 tiles for 18 HP, six times at most. Kill it first
+- **Bandit Saboteur**: goes for nearby buildings and hits them 2.5× as hard. It fights back if a hero stops it, but its armor is light
+- **Venom Scorpion**: its sting poisons for 3 HP/s over 5s, without stacking. Antidotes and cleansing remove it. Give fragile heroes an escort
+- **Sand Guardian**: slow, with heavy armor. Once, at half health, it gets an 80-HP shield for 10s. Wear it down from range or with poison
+- **Enemy Necromancer**: calls two skeletons every 30s while it sees a hero, four at most. No more than 32 called skeletons are alive at once. A green bone ring shows it's casting. Kill it early: its skeletons stay, but they can't call more
+- **Wraith Hunter**: fast but fragile. It goes for ranged heroes, healers and commanders first. Block it with your front line or slow it. It can't cross water
+- **Venom Spitter**: every 18s it marks a 2-tile zone up to 8 tiles away. After 3s the zone poisons for 4 HP/s over 5s. Leave the zone, or kill the spitter before then. Antidotes and cleansing remove the poison
+- **Hex Binder**: every 20s it marks a 2-tile zone up to 9 tiles away. After 2s, heroes in it take 25% more damage for 4s. It doesn't stack, and cleansing removes it
+- **Vampire Bat**: fast but fragile. A hit heals it by up to 4 HP, 60 HP in its life. It heals nothing from a shielded hero. It has wings but walks like the others, so shoot it or slow it
+- **Fission Slime**: when it dies it splits once into up to two slimes with 35% of its max HP and half its attack and defense. They don't split again and give no gold or XP. No more than 64 are alive at once. Area damage works best
+- **Pikeman**: a hit slows its target for 3s. Cleansing removes it
+- **Shieldbearer**: every 24s it gives up to four allies within 2 tiles a 40-HP shield for 8s, six times at most. Kill it first or use poison
+- **Sapper**: fragile. Every 18s it aims a charge at a hero within 3 tiles. After 3s it does 40 damage in a 2-tile radius. Kill the sapper and nothing goes off. It hits buildings three times as hard
+- **Siege Beast**: slow and hard to kill. It hits buildings four times as hard. Hold it with your front line and shoot it
 
-**Venom Spitter** — Warns for 3s before poisoning a 2-tile zone from up to 8 tiles away: 4 HP/s for 5s, every 18s. Kill the fragile spitter before impact, leave the warning, or provide antidotes and cleansing.
+To clear a named wave, you also have to kill its called skeletons and the slimes that split off.
 
-**Hex Binder** — Marks a 2-tile zone from up to 9 tiles away, warns for 2s, then causes 25% extra incoming damage for 4s, every 20s. It does not stack and can be cleansed. Prioritize the binder or keep support near the front.
-
-**Vampire Bat** — Fast and fragile. Actual melee HP loss heals it by at most 4 HP per hit and 60 HP over its life, never above maximum HP. Shields deny healing. Its winged appearance still uses ground paths; ranged focus and slows counter it.
-
-**Fission Slime** — On death splits once into at most two ordinary slimes, each with 35% of its maximum HP and half its attack and defense, including rank. Children cannot split and drop no gold or kill XP. At most 64 living children globally. Use area damage and expect a second front.
-
-Clearing a named wave also requires defeating its called skeletons and slime children; killing their source alone does not clear the wave.
-
-**Pikeman** — A landed pike blow slows its target for 3s. Protect fragile heroes behind a front line; cleansing removes the slow.
-
-**Shieldbearer** — A 40-HP shield for 8s within 2 tiles, at most four allies per cast and six casts per life, every 24s. Rank does not multiply it. Stronger shields remain. Focus the bearer or use poison.
-
-**Sapper** — Frail demolition support: warns 3s before a 40-damage blast in radius 2, aiming from 3 tiles, every 18s. Killing it cancels the warning. Building blows use its already ranked attack, then ×3 once.
-
-**Siege Beast** — Slow heavy that hits structures at ×4 of its already ranked half attack. Intercept with a front line and focus it from range; its high defense makes an unsupported melee rush costly.
-
-Gnashfang musters the whole legion at each call — a pikeman, a shieldbearer, a goblin archer, a goblin shaman, a sapper and a siege beast — twelve over his life. They follow his guard center and survive his death. His cleave warns for 2.4s, aims within 4 tiles and hits radius 3; the final two archers remain a separate finite call. While his goblin fortress still stands he can call up to twenty-four instead, so razing it first halves his guard.
-
-The Dune Scorpion digs up its brood in every phase: four venom scorpions a call, twelve over its life. Bring antidotes, and keep ranged heroes away from the holes.
-
-**Armored Barracks** — Armored front, archers and finite healing support. Kill the healer first or use ranged damage and poison. 3200 HP. Garrison: Shieldbearer, Goblin Archer, Goblin Shaman. Raid cycle: Shieldbearer, Pikeman, Goblin Archer, Goblin Shaman, Pikeman, Goblin Archer. Native terrain: Forest, Mountain. First raid 9:00; then every 6:00; 4 troops initially, growing by one up to 8. Razing stops new guards and raids; living troops remain.
-
-**Plague Hatchery** — A splitting front with warned venom and hex support. Evade zones, cleanse and prepare for the finite children. 2200 HP. Garrison: Fission Slime, Venom Spitter, Hex Binder. Raid cycle: Fission Slime, Venom Spitter, Hex Binder, Vampire Bat, Venom Spitter, Fission Slime. Native terrain: Forest, Swamp. First raid 8:00; then every 5:30; 3 troops initially, growing by one up to 7. Razing stops new guards and raids; living troops remain.
-
-**Siege Camp** — A siege beast, archers and shields guard the camp; sappers join raids against construction, or the castle while no work is underway. Intercept and destroy the source. 3800 HP. Garrison: Siege Beast, Goblin Archer, Shieldbearer. Raid cycle: Siege Beast, Sapper, Goblin Archer, Shieldbearer, Sapper, Goblin Archer. Native terrain: Desert, Grassland. First raid 12:00; then every 8:00; 3 troops initially, growing by one up to 6. Razing stops new guards and raids; living troops remain.
-
-**Shaman Hut** — A goblin shaman keeps the hut's band on its feet, mending its wounded six times at most; goblins and archers march with its raids. Kill the shaman first.
-
-**Saboteur Hideout** — Saboteurs raid whatever is being built, and the castle when nothing is: they wreck walls fast but wear light armour. Guard a far site or meet them on the way.
-
-**Scorpion Burrow** — Venom scorpions hunt close to their burrow and leave the town alone. Their stings poison: bring antidotes, or a cleansing altar, before clearing it.
-
-**Sunken Sanctum** — Sand guardians wake in the sanctum and march slowly on the town. Each shields itself once at half health: wear them down from range or with poison.
-
-**Necromancer's Crypt** — Necromancers raise skeletons while heroes are in sight, so their raids grow as they march. Kill the caller first; its skeletons cannot raise more.
-
-**Wraith Barrow** — Wraith hunters run past the front line for archers, mages and healers. Keep the fragile behind a wall of shields, or slow the hunters down.
-
-**Spitter Bog** — Venom spitters foul the ground from afar, three seconds after the warning shows. Step out of the mark, carry antidotes, and kill the spitters first.
-
-**Hex Circle** — Hex binders mark heroes to take more damage for a moment, and cultists march beside them. A cleanse washes the hex off; strike the binders before it lands.
-
-**Bat Cave** — Vampire bats pour out fast and heal on what they bite. Shields deny them their meal; archers and towers bring them down.
+Which stronghold sends which monsters, and how often, is on [Enemy Strongholds](../systems/enemy-buildings.md).
 
 ## Read next
 
